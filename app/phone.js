@@ -284,6 +284,63 @@
       '<div class="goal-bar"><span style="width:' + pct.toFixed(1) + '%"></span></div>' + (big ? picks + own + '<button class="btn block" style="margin-top:12px" data-act="preview-party">Preview celebration</button>' : "") + "</section>";
   }
 
+  // ------------------------------------------------------------ notifications
+
+  function isIos() { return /iphone|ipad|ipod/i.test(navigator.userAgent) || (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1); }
+  function notifySupported() { return "Notification" in window && "serviceWorker" in navigator; }
+  function notifyOn() { return !!D.notify && notifySupported() && Notification.permission === "granted"; }
+  function toSw(msg) {
+    if (!("serviceWorker" in navigator)) return;
+    navigator.serviceWorker.ready.then(function (reg) { if (reg.active) reg.active.postMessage(msg); });
+  }
+  function enableNotifications() {
+    if (isIos() && !standalone()) { notifyHelpSheet(); return; }
+    if (!notifySupported()) { toast("This browser can't show notifications. Try Chrome, or add the app to your home screen"); return; }
+    Notification.requestPermission().then(function (perm) {
+      if (perm !== "granted") { toast(perm === "denied" ? "Notifications are blocked. Allow them in your phone's settings for this app" : "Notifications not turned on"); return; }
+      D.notify = true; save();
+      toSw({ type: "notify-on", on: true, lastId: latestId() });
+      return navigator.serviceWorker.ready.then(function (reg) {
+        var jobs = [reg.showNotification("Notifications are on \uD83C\uDF89", { body: "You'll get a note when the Friday update is out.", icon: "icons/icon-192.png", badge: "icons/favicon.png", tag: "welcome", data: { url: "./#updates" } })];
+        // Android (Chrome): look for the Friday update in the background, about once a day
+        if (reg.periodicSync) {
+          jobs.push(navigator.permissions.query({ name: "periodic-background-sync" }).then(function (st) {
+            if (st.state === "granted") return reg.periodicSync.register("weekly-update", { minInterval: 12 * 60 * 60 * 1000 });
+          }).catch(function () { }));
+        }
+        if (window.SNSync && SNSync.registerPush) jobs.push(SNSync.registerPush(reg).catch(function () { }));
+        return Promise.all(jobs);
+      }).then(function () { render(); });
+    });
+  }
+  function disableNotifications() {
+    D.notify = false; save(); toSw({ type: "notify-on", on: false });
+    if ("serviceWorker" in navigator) navigator.serviceWorker.ready.then(function (reg) { if (reg.periodicSync) reg.periodicSync.unregister("weekly-update").catch(function () { }); });
+    render(); toast("Notifications off");
+  }
+  function notifyHelpSheet() {
+    var wrap = $("sheet-wrap");
+    wrap.innerHTML = '<div class="backdrop" data-act="close"></div><div class="sheet"><div class="grab"></div>' +
+      '<div style="text-align:center;font-size:44px">\uD83D\uDD14</div><h2 style="text-align:center;margin:6px 0">One step first</h2>' +
+      '<p class="meta" style="text-align:center;font-size:15px">On iPhone, notifications only work when Stock Notifier is on your home screen.</p>' +
+      '<ol class="steps"><li>Tap <svg class="share-ico" viewBox="0 0 24 24"><path d="M12 3v12M8 7l4-4 4 4M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-7"/></svg> <b>Share</b> at the bottom of Safari.</li><li>Tap <b>Add to Home Screen</b>, then <b>Add</b>.</li><li>Open <b>Stocks</b> from the home screen and tap <b>Turn on notifications</b> again.</li></ol>' +
+      '<button class="btn block" data-act="close" style="margin-top:14px">OK</button></div>';
+    wrap.onclick = function (e) { if (e.target.closest("[data-act]")) closeSheet(); };
+  }
+  function notifyCard(inSettings) {
+    if (notifyOn()) {
+      if (!inSettings) return "";
+      return '<section class="card"><div class="head"><div><h2>Notifications</h2><div class="sub">On. You get a note when the Friday update is out.</div></div><button class="sw on" data-act="notify-off" aria-label="Turn off"></button></div>' +
+        '<button class="btn block" data-act="notify-test">Send a test notification</button></section>';
+    }
+    if (!inSettings && D.notifyHidden) return "";
+    var blocked = notifySupported() && Notification.permission === "denied";
+    return '<section class="card notify"><div class="bell">\uD83D\uDD14</div><div style="flex:1"><b>Get a note every Friday</b><div class="meta" style="margin-top:2px">' +
+      (blocked ? "Notifications are blocked for this app. Allow them in your phone's settings, then try again." : "A notification on your phone when the weekly update is out.") + "</div>" +
+      '<button class="btn primary" style="margin-top:10px" data-act="notify-on">Turn on notifications</button></div>' +
+      (inSettings ? "" : '<button class="icon-btn" data-act="notify-hide" aria-label="Hide"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button>') + "</section>";
+  }
+
   function installCard() {
     var standalone = window.matchMedia("(display-mode: standalone)").matches || window.navigator.standalone === true;
     if (standalone || D.installHidden) return "";
@@ -304,7 +361,7 @@
         (day !== null ? "Today" : "Values you entered") + "</span>" + (day !== null ? '<span class="chip-pill">≈ ' + signPct(day) + "</span>" : "") + "</div></section>"
       : '<section class="card hero"><div class="label">Your portfolio</div><div class="big">Add what you own</div><div class="row2"><span>Stocks and funds, with approximate live values.</span></div>' +
         '<button class="btn" style="margin-top:14px;background:#fff" data-act="add">Add a holding</button></section>';
-    return "<h1>" + hi + '</h1><p class="lead">Your savings and the market this week.</p>' + installCard() + hero +
+    return "<h1>" + hi + '</h1><p class="lead">Your savings and the market this week.</p>' + installCard() + notifyCard(false) + hero +
       '<div class="tiles"><div class="tile blue"><div class="t">Next update</div><div class="v">' + nextFriday() + '</div></div>' +
       '<div class="tile teal"><div class="t">Holdings</div><div class="v">' + D.holdings.length + "</div></div></div>" +
       goalCard(false) +
@@ -367,7 +424,7 @@
     var topics = CATS.map(function (c) {
       return '<div class="opt"><i class="dot" style="background:' + c.color + ';margin-top:0"></i><div class="text"><div>' + esc(c.name) + '</div><div class="d">' + esc(c.desc) + "</div></div>" + sw(c.id, D.topics[c.id] !== false) + "</div>";
     }).join("");
-    return '<h1>Settings</h1><p class="lead">' + (account.signedIn ? "Synced with your account." : "Everything here is saved on this phone only.") + "</p>" + accountCard() +
+    return '<h1>Settings</h1><p class="lead">' + (account.signedIn ? "Synced with your account." : "Everything here is saved on this phone only.") + "</p>" + notifyCard(true) + accountCard() +
       '<section class="card"><div class="head"><div><h2>Your name</h2></div></div><input class="input" id="name-in" placeholder="What should we call you?" value="' + esc(D.userName || "") + '"></section>' + goalCard(true) +
       '<section class="card"><div class="head"><div><h2>What to show</h2><div class="sub">Topics from the Friday update.</div></div></div>' + topics + "</section>" +
       '<section class="card"><div class="head"><div><h2>Move your portfolio</h2><div class="sub">Scan this with another phone\'s camera, or copy the link and paste it on the PC (Settings, Phone app). Your holdings are in the part after #, which is never sent to the website.</div></div></div>' +
@@ -548,6 +605,7 @@
       save(); btn.classList.remove("spin");
       if (!$("sheet-wrap").innerHTML) render();
       checkGoal();
+      if (D.notify) toSw({ type: "notify-on", on: notifyOn(), lastId: D.seen || "" });
       if (userAsked) toast("Up to date");
     });
   }
@@ -578,6 +636,15 @@
         else if (navigator.clipboard) navigator.clipboard.writeText(url).then(done, function () { prompt("Copy this link:", url); });
         else prompt("Copy this link:", url);
       }
+      else if (act === "notify-on") enableNotifications();
+      else if (act === "notify-off") disableNotifications();
+      else if (act === "notify-hide") { D.notifyHidden = true; save(); render(); }
+      else if (act === "notify-test") {
+        navigator.serviceWorker.ready.then(function (reg) {
+          var u = updatesList()[0];
+          return reg.showNotification(u ? u.title || "Weekly update" : "Stock Notifier", { body: u ? "This is how the Friday note looks. Tap to open the update." : "Test notification", icon: "icons/icon-192.png", badge: "icons/favicon.png", tag: "test", data: { url: "./#updates" } });
+        }).catch(function () { toast("Could not show a notification"); });
+      }
       else if (act === "sign-in") {
         SNSync.signIn().catch(function (err) { toast(err && err.code === "auth/popup-closed-by-user" ? "Sign-in cancelled" : "Could not sign in: " + (err && (err.code || err.message) || "")); });
       }
@@ -605,6 +672,8 @@
 
   try { prices = JSON.parse(localStorage.getItem(KEY + "-prices") || "null"); } catch (e) { prices = null; }
   readImport();
+  if (/#updates/.test(location.hash)) { tab = "updates"; try { history.replaceState(null, "", location.pathname); } catch (e) { } }
+  if ("serviceWorker" in navigator) navigator.serviceWorker.addEventListener("message", function (e) { if (e.data && e.data.type === "open") go(e.data.tab || "updates"); });
   if (window.SNSync) {
     account = SNSync.init({ config: window.SN_FIREBASE, app: "phone", getData: syncData, applyData: applySync,
       localChangedMs: function () { return D.changedMs || 0; },

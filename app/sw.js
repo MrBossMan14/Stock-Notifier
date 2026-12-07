@@ -1,6 +1,7 @@
-// Stock Notifier phone app: works offline with the last data it saw.
+// Stock Notifier phone app: works offline with the last data it saw, and shows notifications.
 // Always tries the network first, so new versions and prices show up right away.
-var CACHE = "sn-phone-4";
+var CACHE = "sn-phone-5";
+var STATE = "sn-state";
 var SHELL = ["./", "index.html", "phone.css", "phone.js", "snchart.js", "snqr.js", "snsync.js", "snconfig.js", "manifest.webmanifest", "icons/icon-192.png", "icons/favicon.png"];
 
 self.addEventListener("install", function (e) {
@@ -9,7 +10,7 @@ self.addEventListener("install", function (e) {
 
 self.addEventListener("activate", function (e) {
   e.waitUntil(caches.keys().then(function (keys) {
-    return Promise.all(keys.filter(function (k) { return k !== CACHE; }).map(function (k) { return caches.delete(k); }));
+    return Promise.all(keys.filter(function (k) { return k !== CACHE && k !== STATE; }).map(function (k) { return caches.delete(k); }));
   }).then(function () { return self.clients.claim(); }));
 });
 
@@ -25,5 +26,65 @@ self.addEventListener("fetch", function (e) {
     return res;
   }).catch(function () {
     return caches.match(req.url.split("?")[0]).then(function (hit) { return hit || caches.match("index.html"); });
+  }));
+});
+
+// ---------------------------------------------------------------- notifications
+
+function getState(key) {
+  return caches.open(STATE).then(function (c) { return c.match("/state/" + key); }).then(function (r) { return r ? r.text() : ""; });
+}
+function setState(key, value) {
+  return caches.open(STATE).then(function (c) { return c.put("/state/" + key, new Response(String(value))); });
+}
+function show(title, body, tag) {
+  return self.registration.showNotification(title, {
+    body: body, tag: tag || "stock-notifier", icon: "icons/icon-192.png", badge: "icons/favicon.png", data: { url: "./#updates" }
+  });
+}
+
+// Look at the shared weekly update; notify once per new update.
+function checkFeed() {
+  return getState("notify").then(function (on) {
+    if (on !== "1") return;
+    return fetch("../feed/latest.json?t=" + Date.now(), { cache: "no-store" }).then(function (r) { return r.json(); }).then(function (u) {
+      if (!u || !u.id) return;
+      return getState("lastId").then(function (last) {
+        if (last === u.id) return;
+        return setState("lastId", u.id).then(function () {
+          if (!last) return; // first check after switching on: just remember it
+          var first = (u.items || []).filter(function (it) { return it.category === "summary"; })[0] || (u.items || [])[0];
+          return show(u.title || "New weekly update", (first && first.text) || "Tap to read this week's update.", "weekly");
+        });
+      });
+    });
+  }).catch(function () { });
+}
+
+self.addEventListener("periodicsync", function (e) {
+  if (e.tag === "weekly-update") e.waitUntil(checkFeed());
+});
+
+// Pushed messages (from the Stock Notifier server, when set up)
+self.addEventListener("push", function (e) {
+  var d = {};
+  try { d = e.data ? e.data.json() : {}; } catch (x) { d = { body: e.data && e.data.text() }; }
+  e.waitUntil(show(d.title || "Stock Notifier", d.body || "A new weekly update is out.", d.tag || "weekly"));
+});
+
+self.addEventListener("message", function (e) {
+  var m = e.data || {};
+  if (m.type === "notify-on") e.waitUntil(setState("notify", m.on ? "1" : "").then(function () { return m.lastId ? setState("lastId", m.lastId) : null; }));
+  if (m.type === "check") e.waitUntil(checkFeed());
+});
+
+self.addEventListener("notificationclick", function (e) {
+  e.notification.close();
+  var url = new URL((e.notification.data && e.notification.data.url) || "./", self.registration.scope).href;
+  e.waitUntil(self.clients.matchAll({ type: "window", includeUncontrolled: true }).then(function (list) {
+    for (var i = 0; i < list.length; i++) {
+      if (list[i].url.indexOf(self.registration.scope) === 0 && "focus" in list[i]) { list[i].postMessage({ type: "open", tab: "updates" }); return list[i].focus(); }
+    }
+    return self.clients.openWindow(url);
   }));
 });
