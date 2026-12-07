@@ -46,9 +46,12 @@ def get_json(url):
 
 def quote(symbol):
     url = "https://query1.finance.yahoo.com/v8/finance/chart/" + urllib.parse.quote(symbol) + "?range=5d&interval=1d"
-    meta = get_json(url)["chart"]["result"][0]["meta"]
+    result = get_json(url)["chart"]["result"][0]
+    meta = result["meta"]
     price = meta.get("regularMarketPrice")
-    prev = meta.get("chartPreviousClose") or meta.get("previousClose")
+    # previous close = the second-to-last daily close (the chart's own "previous close" is from before the 5 days)
+    closes = [c for c in ((result.get("indicators") or {}).get("quote") or [{}])[0].get("close") or [] if c is not None]
+    prev = closes[-2] if len(closes) >= 2 else (meta.get("previousClose") or meta.get("chartPreviousClose"))
     if price is None:
         return None
     return {
