@@ -37,8 +37,39 @@
     d.period = d.period || "today";
     return d;
   }
+  var applying = false;
   function save() {
+    if (!applying) D.changedMs = Date.now();
     try { localStorage.setItem(KEY, JSON.stringify(D)); } catch (e) { toast("Could not save on this phone"); }
+    if (!applying && window.SNSync) SNSync.changed();
+  }
+
+  // ------------------------------------------------------------ account (sign in with Google, optional)
+
+  var account = { configured: false, signedIn: false };
+  function syncData() {
+    return { holdings: D.holdings.map(function (h) { return { name: h.name, type: h.type, ticker: h.ticker || "", shares: h.sharesEstimated ? 0 : h.shares || 0, value: Math.round(h.value || 0), paid: Math.round(h.paid || 0), bought: h.bought || "" }; }),
+      moneyGoal: D.moneyGoal, celebrated: D.celebrated, userName: D.userName || "" };
+  }
+  function applySync(d) {
+    applying = true;
+    if (Array.isArray(d.holdings)) D.holdings = d.holdings.map(function (h) { var x = { name: h.name, type: h.type || "Other", ticker: h.ticker || "", shares: Number(h.shares) || 0, sharesEstimated: false, value: Number(h.value) || 0, paid: Number(h.paid) || 0, bought: h.bought || "" }; link(x); return x; });
+    if (typeof d.moneyGoal === "number") D.moneyGoal = d.moneyGoal;
+    if (typeof d.celebrated === "number") D.celebrated = d.celebrated;
+    if (typeof d.userName === "string") D.userName = d.userName;
+    save(); applying = false;
+    if (!$("sheet-wrap").innerHTML) render();
+  }
+  function accountCard() {
+    if (!account.configured) return "";
+    if (!account.signedIn) {
+      return '<section class="card"><div class="head"><div><h2>Account</h2><div class="sub">Sign in with Google to get the same holdings, goal and name on your phone and PC. Optional: without it, everything stays on this phone.</div></div></div>' +
+        '<button class="btn primary block" data-act="sign-in"><svg viewBox="0 0 24 24" style="width:18px;height:18px"><path d="M21 12.2c0-.7-.1-1.3-.2-1.9H12v3.6h5c-.2 1.2-.9 2.2-1.9 2.8v2.3h3.1c1.8-1.7 2.8-4.1 2.8-6.8z" fill="#fff" stroke="none"/><path d="M12 21c2.6 0 4.7-.9 6.3-2.3l-3.1-2.3c-.9.6-2 .9-3.2.9-2.5 0-4.6-1.7-5.3-3.9H3.5v2.4C5 18.8 8.2 21 12 21z" fill="#fff" stroke="none" opacity=".75"/></svg>Sign in with Google</button></section>';
+    }
+    return '<section class="card"><div class="head"><div><h2>Account</h2><div class="sub">Signed in. Holdings, goal and name are kept in sync with your other devices.</div></div></div>' +
+      '<div style="display:flex;align-items:center;gap:12px">' + (account.photo ? '<img src="' + esc(account.photo) + '" alt="" style="width:40px;height:40px;border-radius:50%">' : "") +
+      '<div style="flex:1;min-width:0"><b>' + esc(account.name) + '</b><div class="meta" style="overflow:hidden;text-overflow:ellipsis">' + esc(account.email) + "</div></div>" +
+      '<button class="btn" data-act="sign-out">Sign out</button></div></section>';
   }
 
   // ------------------------------------------------------------ helpers
@@ -263,7 +294,7 @@
 
   function viewHome() {
     var t = total(), day = portfolioDay(), u = updatesList()[0];
-    var hour = new Date().getHours(), hi = hour < 10 ? "Good morning" : hour < 18 ? "Hello" : "Good evening";
+    var hour = new Date().getHours(), hi = (hour < 10 ? "Good morning" : hour < 18 ? "Hello" : "Good evening") + (D.userName ? ", " + esc(D.userName) : "");
     var hero = D.holdings.length
       ? '<section class="card hero" data-tab-go="portfolio"><div class="label">Your portfolio</div><div class="big num">' + approx(t) + '</div><div class="row2"><span>' +
         (day !== null ? "Today" : "Values you entered") + "</span>" + (day !== null ? '<span class="chip-pill">≈ ' + signPct(day) + "</span>" : "") + "</div></section>"
@@ -332,7 +363,8 @@
     var topics = CATS.map(function (c) {
       return '<div class="opt"><i class="dot" style="background:' + c.color + ';margin-top:0"></i><div class="text"><div>' + esc(c.name) + '</div><div class="d">' + esc(c.desc) + "</div></div>" + sw(c.id, D.topics[c.id] !== false) + "</div>";
     }).join("");
-    return '<h1>Settings</h1><p class="lead">Everything here is saved on this phone only.</p>' + goalCard(true) +
+    return '<h1>Settings</h1><p class="lead">' + (account.signedIn ? "Synced with your account." : "Everything here is saved on this phone only.") + "</p>" + accountCard() +
+      '<section class="card"><div class="head"><div><h2>Your name</h2></div></div><input class="input" id="name-in" placeholder="What should we call you?" value="' + esc(D.userName || "") + '"></section>' + goalCard(true) +
       '<section class="card"><div class="head"><div><h2>What to show</h2><div class="sub">Topics from the Friday update.</div></div></div>' + topics + "</section>" +
       '<section class="card"><div class="head"><div><h2>Move your portfolio</h2><div class="sub">Copy a link with your holdings and goal, and open it on another phone or computer. The link is never sent to the website.</div></div></div>' +
       '<button class="btn block" data-act="export">Copy link with my portfolio</button></section>' +
@@ -514,12 +546,19 @@
         else if (navigator.clipboard) navigator.clipboard.writeText(url).then(done, function () { prompt("Copy this link:", url); });
         else prompt("Copy this link:", url);
       }
+      else if (act === "sign-in") {
+        SNSync.signIn().catch(function (err) { toast(err && err.code === "auth/popup-closed-by-user" ? "Sign-in cancelled" : "Could not sign in: " + (err && (err.code || err.message) || "")); });
+      }
+      else if (act === "sign-out") { SNSync.signOut().then(function () { toast("Signed out. Your data stays on this phone"); }); }
       else if (act === "reset") {
         if (confirm("Remove your holdings, goal and saved updates from this phone?")) { localStorage.removeItem(KEY); D = load(); render(); toast("Cleared"); }
       }
     }
   });
   $("refresh").addEventListener("click", function () { refresh(true); });
+  document.addEventListener("change", function (e) {
+    if (e.target.id === "name-in") { D.userName = e.target.value.trim(); save(); toast("Name saved"); }
+  });
   document.addEventListener("visibilitychange", function () { if (!document.hidden) refresh(false); });
   window.addEventListener("beforeinstallprompt", function (e) { e.preventDefault(); installEvent = e; if (tab === "home") render(); });
   window.addEventListener("appinstalled", function () { installEvent = null; D.installHidden = true; save(); render(); });
@@ -528,6 +567,16 @@
 
   try { prices = JSON.parse(localStorage.getItem(KEY + "-prices") || "null"); } catch (e) { prices = null; }
   readImport();
+  if (window.SNSync) {
+    account = SNSync.init({ config: window.SN_FIREBASE, app: "phone", getData: syncData, applyData: applySync,
+      localChangedMs: function () { return D.changedMs || 0; },
+      onState: function (st, kind, err) {
+        account = st;
+        if (kind === "error") toast("Sync: " + (err && (err.code || err.message) || "error"));
+        if (kind === "pulled") toast("Synced from your account");
+        if (!$("sheet-wrap").innerHTML) render();
+      } });
+  }
   render();
   refresh(false);
   if ("serviceWorker" in navigator) navigator.serviceWorker.register("sw.js").catch(function () { });
