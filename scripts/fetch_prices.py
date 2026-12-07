@@ -35,6 +35,59 @@ SYMBOLS = {
 }
 # funds: looked up by name, because fund symbols are not human readable
 FUNDS = ["Avanza Global", "Avanza Zero", "Länsförsäkringar Global Indexnära", "Spiltan Investmentbolag"]
+# company website per name, for the small logo shown in the app (the site's own icon)
+DOMAINS = {
+    "ABB": "abb.com", "Alfa Laval": "alfalaval.com", "Assa Abloy B": "assaabloy.com", "AstraZeneca": "astrazeneca.com",
+    "Atlas Copco A": "atlascopco.com", "Atlas Copco B": "atlascopco.com", "Boliden": "boliden.com",
+    "Electrolux B": "electroluxgroup.com", "Epiroc A": "epiroc.com", "EQT": "eqtgroup.com", "Ericsson B": "ericsson.com",
+    "Essity B": "essity.com", "Evolution": "evolution.com", "Getinge B": "getinge.com", "H&M B": "hm.com",
+    "Handelsbanken A": "handelsbanken.se", "Hexagon B": "hexagon.com", "Investor A": "investorab.com",
+    "Investor B": "investorab.com", "Industrivarden C": "industrivarden.se", "Kinnevik B": "kinnevik.com",
+    "Lifco B": "lifco.se", "Nibe B": "nibe.com", "Nordea": "nordea.com", "Saab B": "saab.com", "Sandvik": "home.sandvik",
+    "SCA B": "sca.com", "SEB A": "sebgroup.com", "SKF B": "skf.com", "Sobi": "sobi.com", "Swedbank A": "swedbank.se",
+    "Tele2 B": "tele2.com", "Telia": "teliacompany.com", "Volvo B": "volvogroup.com", "Volvo Car B": "volvocars.com",
+    "BioArctic B": "bioarctic.com", "Xvivo Perfusion": "xvivogroup.com", "Embracer B": "embracer.com",
+    "Sinch": "sinch.com", "Avanza": "avanza.se", "Nordnet": "nordnet.se",
+    "Apple": "apple.com", "Microsoft": "microsoft.com", "Nvidia": "nvidia.com", "Amazon": "amazon.com",
+    "Alphabet": "google.com", "Meta": "meta.com", "Tesla": "tesla.com", "Berkshire Hathaway B": "berkshirehathaway.com",
+    "Avanza Global": "avanza.se", "Avanza Zero": "avanza.se", "Länsförsäkringar Global Indexnära": "lansforsakringar.se",
+    "Spiltan Investmentbolag": "spiltanfonder.se",
+}
+LOGOS = os.path.join(os.path.dirname(__file__), "..", "feed", "logos")
+US = {"Apple", "Microsoft", "Nvidia", "Amazon", "Alphabet", "Meta", "Tesla", "Berkshire Hathaway B"}
+
+
+def safe(symbol):
+    return "".join(c if c.isalnum() or c == "-" else "_" for c in symbol)
+
+
+def kind(name, symbol):
+    if name in FUNDS:
+        return "Swedish fund" if "Zero" in name or "Spiltan" in name else "Global fund"
+    if name in US:
+        return "Foreign stock"
+    return "Swedish stock"
+
+
+def fetch_logo(domain, path):
+    """Download the site's icon once (64 px). Kept in the repo so apps never contact anyone else for it."""
+    if os.path.exists(path):
+        return True
+    url = "https://www.google.com/s2/favicons?" + urllib.parse.urlencode({"domain": domain, "sz": 64})
+    try:
+        req = urllib.request.Request(url, headers={"User-Agent": UA})
+        with urllib.request.urlopen(req, timeout=20) as r:
+            data = r.read()
+        if len(data) < 100 or not data.startswith(b"\x89PNG"):
+            return False
+        with open(path, "wb") as f:
+            f.write(data)
+        return True
+    except Exception as e:
+        print("logo failed", domain, e)
+        return False
+
+
 FX = {"USD": "USDSEK=X", "EUR": "EURSEK=X", "NOK": "NOKSEK=X", "DKK": "DKKSEK=X", "GBP": "GBPSEK=X"}
 
 
@@ -112,8 +165,20 @@ def main():
             errors.append(sym)
         time.sleep(0.25)
 
+    os.makedirs(LOGOS, exist_ok=True)
+    catalog = []
+    for name, sym in symbols.items():
+        if sym.startswith("^"):
+            continue
+        entry = {"name": name, "symbol": sym, "type": kind(name, sym)}
+        dom = DOMAINS.get(name)
+        if dom and fetch_logo(dom, os.path.join(LOGOS, safe(sym) + ".png")):
+            entry["logo"] = "logos/" + safe(sym) + ".png"
+        catalog.append(entry)
+
     out = {
         "updated": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
+        "catalog": catalog,
         "note": "Prices from Yahoo Finance, may be about 15 minutes delayed. Funds update once a day.",
         "symbols": symbols,
         "quotes": quotes,
