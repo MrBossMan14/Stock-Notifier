@@ -25,12 +25,14 @@ jobs:
         with:
           python-version: "3.12"
       - name: Fetch prices
-        run: python scripts/fetch_prices.py
+        run: |
+          python scripts/fetch_prices.py
+          python scripts/history_index.py
       - name: Save
         run: |
           git config user.name "Mr.Agent"
           git config user.email "mr-agent@stock-notifier.invalid"
-          git add feed/prices.json feed/logos
+          git add feed/prices.json feed/logos feed/history/index.json
           git diff --cached --quiet && exit 0
           git commit -m "Prices $(date -u +%Y-%m-%dT%H:%MZ)"
           git pull --rebase origin main

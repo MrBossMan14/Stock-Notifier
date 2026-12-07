@@ -1,0 +1,496 @@
+// Stock Notifier phone app. Everything you enter stays in this phone's browser storage;
+// the app only downloads the shared weekly update and the shared price list from the website.
+(function () {
+  "use strict";
+
+  var FEED = "../feed/latest.json", HISTORY = "../feed/history/", PRICES = "../feed/prices.json", SITE = "../feed/";
+  var KEY = "stock-notifier-phone";
+  var CATS = [
+    { id: "summary", name: "Weekly summary", desc: "The week's headline in a line.", color: "#1d3cf2" },
+    { id: "holdings", name: "My holdings", desc: "News for what you own.", color: "#55aeae" },
+    { id: "bigMoves", name: "Big moves", desc: "When something you own moves more than 5 % in a week.", color: "#ec5e6a" },
+    { id: "market", name: "Market overview", desc: "OMXS30, S&P 500 and the world in brief.", color: "#f6c84f" },
+    { id: "plan", name: "Plan reminders", desc: "Monthly saving and the next step.", color: "#9a5cf5" },
+    { id: "upcoming", name: "Coming up", desc: "Reports and rate decisions next week.", color: "#3fb36b" },
+    { id: "analysts", name: "Analyst views", desc: "What named analysts say about your companies. Their opinion, not advice.", color: "#f39a5b" }
+  ];
+  var TYPES = ["Global fund", "Swedish fund", "Swedish stock", "Foreign stock", "Cash", "Other"];
+  var GOALS = [25000, 50000, 100000, 250000, 500000, 1000000];
+
+  // ------------------------------------------------------------ state
+
+  var D = load();
+  var latest = null, prices = null, tab = "home", installEvent = null;
+
+  function load() {
+    var d = {};
+    try { d = JSON.parse(localStorage.getItem(KEY) || "{}") || {}; } catch (e) { d = {}; }
+    d.holdings = Array.isArray(d.holdings) ? d.holdings : [];
+    d.moneyGoal = Number(d.moneyGoal) || 0;
+    d.celebrated = Number(d.celebrated) || 0;
+    d.topics = d.topics || { summary: true, holdings: true, bigMoves: true, market: true, plan: true, upcoming: true, analysts: false };
+    d.updates = d.updates || {};
+    d.seen = d.seen || "";
+    d.installHidden = !!d.installHidden;
+    return d;
+  }
+  function save() {
+    try { localStorage.setItem(KEY, JSON.stringify(D)); } catch (e) { toast("Could not save on this phone"); }
+  }
+
+  // ------------------------------------------------------------ helpers
+
+  function esc(v) {
+    return String(v == null ? "" : v).replace(/[&<>"']/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]; });
+  }
+  function kr(n) { return Math.round(n).toLocaleString("sv-SE") + " kr"; }
+  function signPct(p) { return (p > 0 ? "+" : "") + p.toFixed(1).replace(".", ",") + " %"; }
+  function catOf(id) { return CATS.filter(function (c) { return c.id === id; })[0] || CATS[0]; }
+  function $(id) { return document.getElementById(id); }
+  var toastTimer;
+  function toast(t) {
+    var el = $("toast"); el.textContent = t; el.classList.add("show");
+    clearTimeout(toastTimer); toastTimer = setTimeout(function () { el.classList.remove("show"); }, 2600);
+  }
+  function getJson(url) {
+    return fetch(url + (url.indexOf("?") < 0 ? "?" : "&") + "t=" + Date.now(), { cache: "no-store" }).then(function (r) {
+      if (!r.ok) throw new Error("HTTP " + r.status);
+      return r.json();
+    });
+  }
+
+  // ------------------------------------------------------------ prices (approximate, same rules as the PC app)
+
+  function normName(n) { return String(n || "").toLowerCase().replace(/\s+ab\b/g, "").replace(/\s+/g, " ").trim(); }
+  function words(x) { return x.replace(/\s+[abc]$/, "").replace(/[^a-z0-9åäö ]/g, " ").split(/\s+/).filter(Boolean).sort().join(" "); }
+  function editDistance(a, b) {
+    var prev = [], cur, i, j;
+    for (j = 0; j <= b.length; j++) prev[j] = j;
+    for (i = 1; i <= a.length; i++) {
+      cur = [i];
+      for (j = 1; j <= b.length; j++) cur[j] = Math.min(prev[j] + 1, cur[j - 1] + 1, prev[j - 1] + (a.charAt(i - 1) === b.charAt(j - 1) ? 0 : 1));
+      prev = cur;
+    }
+    return prev[b.length];
+  }
+  function symbolFor(name) {
+    var map = (prices && prices.symbols) || {}, n = normName(name), keys = Object.keys(map), hit = "";
+    keys.forEach(function (k) { if (!hit && normName(k) === n) hit = map[k]; });
+    if (hit) return hit;
+    keys.forEach(function (k) {
+      var m = normName(k);
+      if (!hit && ["a", "b", "c"].some(function (l) { return m === n + " " + l || n === m + " " + l; })) hit = map[k];
+    });
+    if (hit) return hit;
+    var nw = words(n);
+    keys.forEach(function (k) { if (!hit && nw && words(normName(k)) === nw) hit = map[k]; });
+    if (hit) return hit;
+    var nb = nw.replace(/ /g, ""), best = null, bestD = 99, tie = false;
+    if (nb.length < 5) return "";
+    keys.forEach(function (k) {
+      var mb = words(normName(k)).replace(/ /g, "");
+      if (mb.length < 5) return;
+      var d = editDistance(nb, mb);
+      if (d < bestD) { bestD = d; best = map[k]; tie = false; } else if (d === bestD) tie = true;
+    });
+    return best && bestD <= (nb.length >= 9 ? 2 : 1) && !tie ? best : "";
+  }
+  function quote(h) { return prices && prices.quotes && h.ticker ? prices.quotes[h.ticker] || null : null; }
+  function fx(cur) {
+    if (!cur || cur === "SEK") return 1;
+    var f = prices && prices.fx && prices.fx[cur];
+    return f ? Number(f) : 0;
+  }
+  function isLive(h) { var q = quote(h); return !!(q && h.shares > 0 && fx(q.currency)); }
+  function value(h) { if (!isLive(h)) return Number(h.value) || 0; var q = quote(h); return h.shares * Number(q.price) * fx(q.currency); }
+  function dayPct(h) { var q = quote(h); return q && q.prevClose ? (Number(q.price) / Number(q.prevClose) - 1) * 100 : null; }
+  function total() { return D.holdings.reduce(function (a, h) { return a + value(h); }, 0); }
+  function anyLive() { return D.holdings.some(isLive); }
+  function portfolioDay() {
+    var now = 0, before = 0;
+    D.holdings.forEach(function (h) {
+      var d = dayPct(h);
+      if (!isLive(h) || d === null) return;
+      var v = value(h); now += v; before += v / (1 + d / 100);
+    });
+    return before > 0 ? (now / before - 1) * 100 : null;
+  }
+  function approx(n) { return (anyLive() ? "≈ " : "") + kr(n); }
+  function catalog() { return (prices && prices.catalog) || []; }
+  function catalogEntry(sym) { return catalog().filter(function (c) { return c.symbol === sym; })[0] || null; }
+  function initials(name) {
+    var w = String(name || "?").replace(/\s+[ABC]$/, "").split(/\s+/);
+    return ((w[0] || "?").charAt(0) + (w[1] ? w[1].charAt(0) : (w[0] || "").charAt(1) || "")).toUpperCase();
+  }
+  function logo(name, sym, sz, cash) {
+    var txt = '<span class="logo-txt" style="width:' + sz + "px;height:" + sz + "px;font-size:" + Math.round(sz * .36) + 'px">' + (cash ? "kr" : esc(initials(name))) + "</span>";
+    var c = sym ? catalogEntry(sym) : null;
+    if (!c || !c.logo) return txt;
+    return '<span class="logo-box" style="width:' + sz + "px;height:" + sz + 'px">' + txt + '<img class="logo-img" alt="" src="' + esc(SITE + c.logo) + '" onerror="this.remove()"></span>';
+  }
+  // Fill in ticker/type from the name, and estimate shares from the value at today's price.
+  function link(h) {
+    if (h.type === "Cash") return;
+    if (!h.ticker) {
+      var sym = symbolFor(h.name);
+      if (sym) { h.ticker = sym; var ce = catalogEntry(sym); if (ce && ce.type) h.type = ce.type; }
+    }
+    var q = quote(h);
+    if (q && !(h.shares > 0) && h.value > 0 && Number(q.price) > 0 && fx(q.currency)) {
+      h.shares = Math.round(h.value / (Number(q.price) * fx(q.currency)) * 10000) / 10000;
+      h.sharesEstimated = true;
+    }
+  }
+  function suggest(query) {
+    var q = normName(query).replace(/[^a-z0-9åäö ]/g, "");
+    if (!q) return [];
+    var scored = catalog().map(function (c) {
+      var n = normName(c.name), s = c.symbol.toLowerCase(), score = 99;
+      if (n.indexOf(q) === 0 || s.indexOf(q) === 0) score = 0;
+      else if (n.indexOf(" " + q) >= 0) score = 1;
+      else if (n.indexOf(q) >= 0) score = 2;
+      else if (q.length >= 4) { var d = editDistance(q, n.slice(0, q.length)); if (d <= (q.length >= 8 ? 2 : 1)) score = 3 + d; }
+      return { c: c, score: score };
+    }).filter(function (x) { return x.score < 99; });
+    scored.sort(function (a, b) { return a.score - b.score || a.c.name.localeCompare(b.c.name); });
+    return scored.slice(0, 6).map(function (x) { return x.c; });
+  }
+  function priceText(sym) {
+    var q = prices && prices.quotes && prices.quotes[sym];
+    if (!q) return "";
+    return "≈ " + Number(q.price).toLocaleString("sv-SE", { maximumFractionDigits: 2 }) + " " + (q.currency === "SEK" || !q.currency ? "kr" : q.currency);
+  }
+
+  // ------------------------------------------------------------ weekly updates
+
+  function updatesList() {
+    return Object.keys(D.updates).map(function (k) { return D.updates[k]; }).sort(function (a, b) { return String(b.id).localeCompare(String(a.id)); });
+  }
+  function follows(it) {
+    var list = Array.isArray(it.companies) ? it.companies : [];
+    if (!list.length) return true;
+    var mine = D.holdings.map(function (h) { return normName(h.name); }).filter(function (n) { return n.length >= 3; });
+    return list.some(function (c) {
+      var a = normName(c);
+      return a.length >= 3 && mine.some(function (b) { return a === b || a.indexOf(b) >= 0 || b.indexOf(a) >= 0; });
+    });
+  }
+  function visible(u) {
+    var all = u.items && u.items.length ? u.items : (u.lines || []).map(function (t) { return { category: "summary", text: t }; });
+    return all.filter(function (it) {
+      var cat = catOf(it.category).id;
+      if (D.topics[cat] === false) return false;
+      if ((cat === "holdings" || cat === "bigMoves" || cat === "analysts") && !follows(it)) return false;
+      if (cat === "bigMoves" && typeof it.movePercent === "number" && Math.abs(it.movePercent) < 5) return false;
+      return true;
+    });
+  }
+  function itemHtml(it) {
+    var c = catOf(it.category);
+    var src = it.source ? (it.url ? ' <a class="src" href="' + esc(it.url) + '" target="_blank" rel="noopener">' + esc(it.source) + "</a>" : ' <span class="src meta">' + esc(it.source) + "</span>") : "";
+    var extra = "";
+    if (Array.isArray(it.views) && it.views.length) {
+      var neg = it.rating === "sell", mixed = it.level === "mixed";
+      if (it.label) extra += ' <span class="pill ' + (mixed ? "mixed" : neg ? "down" : it.level === "high" ? "rec" : "rec1") + '">' + esc(it.label) + "</span>";
+      extra += '<div class="views">' + it.views.map(function (v) {
+        return "<div><b>" + esc(v.firm) + "</b>: " + esc(v.rating || "") + (v.target ? ", target " + esc(v.target) : "") +
+          (v.date ? ' <span class="meta">' + esc(v.date) + "</span>" : "") +
+          (v.source ? ' <a class="src" href="' + esc(v.url || "#") + '" target="_blank" rel="noopener">' + esc(v.source) + "</a>" : "") + "</div>";
+      }).join("") + "</div>";
+      src = "";
+    }
+    return '<li><i class="dot" style="background:' + c.color + '"></i><div><span class="cat">' + esc(c.name) + "</span>" + esc(it.text) + src + extra + "</div></li>";
+  }
+  function updateCard(u, limit) {
+    var items = visible(u), shown = limit ? items.slice(0, limit) : items;
+    var isNew = u.id === latestId() && D.seen !== u.id;
+    var hasViews = items.some(function (it) { return Array.isArray(it.views) && it.views.length; });
+    return '<section class="card"><div class="head"><div><h2>' + esc(u.title || "Weekly update") + (isNew ? ' <span class="pill new">New</span>' : "") + "</h2>" +
+      '<div class="sub">' + esc([u.weekLabel, u.date].filter(Boolean).join(" · ")) + "</div></div>" +
+      (limit ? '<button class="link" data-tab-go="updates">All</button>' : "") + "</div>" +
+      (shown.length ? '<ul class="items">' + shown.map(itemHtml).join("") + "</ul>" : '<div class="meta">Nothing in this update matched your topics or holdings.</div>') +
+      (limit && items.length > limit ? '<button class="btn block" style="margin-top:12px" data-tab-go="updates">Read all ' + items.length + " lines</button>" : "") +
+      (!limit ? '<div class="disc">Summarised from the linked sources. Not financial advice.' + (hasViews ? " Analyst views are the named firms' own opinions." : "") + "</div>" : "") +
+      "</section>";
+  }
+  function latestId() { var l = updatesList()[0]; return l ? l.id : ""; }
+  function markSeen() { var id = latestId(); if (id && D.seen !== id) { D.seen = id; save(); } }
+
+  // ------------------------------------------------------------ views
+
+  function nextFriday() {
+    // Every Friday 09:00 Swedish time
+    var now = new Date(), d = new Date(now);
+    d.setHours(9, 0, 0, 0);
+    var add = (5 - d.getDay() + 7) % 7;
+    if (add === 0 && now >= d) add = 7;
+    d.setDate(d.getDate() + add);
+    var days = Math.round((d - new Date(now.getFullYear(), now.getMonth(), now.getDate())) / 864e5);
+    return days === 0 ? "Today 09:00" : days === 1 ? "Tomorrow 09:00" : "Fri 09:00";
+  }
+
+  function goalCard(big) {
+    var goal = D.moneyGoal, t = total(), pct = goal ? Math.min(100, t / goal * 100) : 0, reached = goal > 0 && t >= goal, live = anyLive();
+    var picks = '<div class="chips">' + GOALS.map(function (v) {
+      return '<button class="chip' + (v === goal ? " on" : "") + '" data-goal="' + v + '">' + kr(v) + "</button>";
+    }).join("") + "</div>";
+    var own = '<label class="f" for="goal-in">Or type your own</label><div style="display:flex;gap:10px"><input class="input num" id="goal-in" inputmode="numeric" placeholder="e.g. 50 000" value="' + (goal || "") + '"><button class="btn primary" data-act="goal-save">Set</button></div>';
+    if (!goal) {
+      return '<section class="card" id="goal"><div class="head"><div><h2>Money goal</h2><div class="sub">Pick an amount to save towards. You get a celebration when you reach it.</div></div></div>' + picks + (big ? own : "") + "</section>";
+    }
+    var body = reached
+      ? '<div class="goal-won">🎉 <b>Whoopee! You reached ' + kr(goal) + "!</b> Let's set a new goal.</div>"
+      : '<div class="goal-row"><div><div class="goal-now num">' + approx(t) + '</div><div class="meta">of ' + kr(goal) + '</div></div><div><div class="goal-pct num">' + (live ? "≈ " : "") + Math.floor(pct) + ' %</div><div class="meta" style="text-align:right">' + (live ? "≈ " : "") + kr(goal - t) + " to go</div></div></div>";
+    return '<section class="card' + (reached ? " won" : "") + '" id="goal"><div class="head"><div><h2>Money goal</h2><div class="sub">' + (live ? "Approximate, from current prices" : "From the values you entered") + "</div></div>" +
+      (big ? "" : '<button class="link" data-tab-go="settings">' + (reached ? "New goal" : "Change") + "</button>") + "</div>" + body +
+      '<div class="goal-bar"><span style="width:' + pct.toFixed(1) + '%"></span></div>' + (big ? picks + own + '<button class="btn block" style="margin-top:12px" data-act="preview-party">Preview celebration</button>' : "") + "</section>";
+  }
+
+  function installCard() {
+    var standalone = window.matchMedia("(display-mode: standalone)").matches || window.navigator.standalone === true;
+    if (standalone || D.installHidden) return "";
+    var ios = /iphone|ipad|ipod/i.test(navigator.userAgent) || (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1);
+    var how = ios
+      ? 'In Safari, tap <svg class="share-ico" viewBox="0 0 24 24"><path d="M12 3v12M8 7l4-4 4 4M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-7"/></svg> <b>Share</b>, then <b>Add to Home Screen</b>.'
+      : installEvent ? "Get Stock Notifier as an app on your home screen." : "In your browser menu (⋮), tap <b>Add to Home screen</b> or <b>Install app</b>.";
+    return '<section class="card install"><img src="icons/icon-192.png" alt=""><div style="flex:1"><b>Put it on your home screen</b><div class="meta" style="margin-top:2px">' + how + "</div>" +
+      (installEvent ? '<button class="btn primary" style="margin-top:10px" data-act="install">Install app</button>' : "") +
+      '</div><button class="icon-btn" data-act="hide-install" aria-label="Hide"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button></section>';
+  }
+
+  function viewHome() {
+    var t = total(), day = portfolioDay(), u = updatesList()[0];
+    var hour = new Date().getHours(), hi = hour < 10 ? "Good morning" : hour < 18 ? "Hello" : "Good evening";
+    var hero = D.holdings.length
+      ? '<section class="card hero"><div class="label">Your portfolio</div><div class="big num">' + approx(t) + '</div><div class="row2"><span>' +
+        (day !== null ? "Today" : "Values you entered") + "</span>" + (day !== null ? '<span class="chip-pill">≈ ' + signPct(day) + "</span>" : "") + "</div></section>"
+      : '<section class="card hero"><div class="label">Your portfolio</div><div class="big">Add what you own</div><div class="row2"><span>Stocks and funds, with approximate live values.</span></div>' +
+        '<button class="btn" style="margin-top:14px;background:#fff" data-act="add">Add a holding</button></section>';
+    return "<h1>" + hi + '</h1><p class="lead">Your savings and the market this week.</p>' + installCard() + hero +
+      '<div class="tiles"><div class="tile blue"><div class="t">Next update</div><div class="v">' + nextFriday() + '</div></div>' +
+      '<div class="tile teal"><div class="t">Holdings</div><div class="v">' + D.holdings.length + "</div></div></div>" +
+      goalCard(false) +
+      (u ? updateCard(u, 3) : '<section class="card"><div class="empty">The weekly update arrives every Friday at 09:00.</div></section>') +
+      '<p class="disc" style="text-align:center">Values marked ≈ are approximate. Not financial advice.</p>';
+  }
+
+  function viewUpdates() {
+    var list = updatesList();
+    setTimeout(function () { markSeen(); renderBadge(); }, 600);
+    return '<h1>Updates</h1><p class="lead">Every Friday at 09:00, filtered by your topics and holdings.</p>' +
+      (list.length ? list.map(function (u) { return updateCard(u, 0); }).join("") : '<section class="card"><div class="empty">No updates yet. Pull down or tap refresh.</div></section>');
+  }
+
+  function viewPortfolio() {
+    var rows = D.holdings.map(function (h, i) {
+      var live = isLive(h), d = dayPct(h);
+      return '<button class="hold" data-edit="' + i + '">' + logo(h.name, h.ticker, 40, h.type === "Cash") +
+        '<div class="grow"><div class="nm">' + esc(h.name) + '</div><div class="meta">' + esc(h.type || "") + (h.ticker ? " · " + esc(h.ticker) : "") + "</div></div>" +
+        '<div class="right"><div class="nm num">' + (live ? "≈ " : "") + kr(value(h)) + "</div>" +
+        (live && d !== null ? '<div class="meta num ' + (d >= 0 ? "pos" : "neg") + '">' + signPct(d) + " today</div>" : '<div class="meta">' + (h.type === "Cash" ? "cash" : "as entered") + "</div>") + "</div></button>";
+    }).join("");
+    var when = prices && prices.updated ? new Date(prices.updated).toLocaleString("sv-SE", { day: "numeric", month: "short", hour: "2-digit", minute: "2-digit" }) : "";
+    return '<h1>Portfolio</h1><p class="lead">' + (D.holdings.length ? approx(total()) + " in " + D.holdings.length + (D.holdings.length === 1 ? " holding" : " holdings") : "Add the stocks and funds you own.") + "</p>" +
+      '<section class="card">' + (rows || '<div class="empty">Nothing here yet.</div>') +
+      '<button class="btn primary block" style="margin-top:12px" data-act="add">+ Add a holding</button></section>' +
+      '<p class="disc">≈ = approximate. Prices can be about 15 minutes behind, and funds update once a day' + (when ? ". Price list from " + esc(when) : "") +
+      ". Your holdings are saved only on this phone.</p>";
+  }
+
+  function sw(key, on) { return '<button class="sw' + (on ? " on" : "") + '" data-topic="' + key + '" aria-label="Toggle"></button>'; }
+  function viewSettings() {
+    var topics = CATS.map(function (c) {
+      return '<div class="opt"><i class="dot" style="background:' + c.color + ';margin-top:0"></i><div class="text"><div>' + esc(c.name) + '</div><div class="d">' + esc(c.desc) + "</div></div>" + sw(c.id, D.topics[c.id] !== false) + "</div>";
+    }).join("");
+    return '<h1>Settings</h1><p class="lead">Everything here is saved on this phone only.</p>' + goalCard(true) +
+      '<section class="card"><div class="head"><div><h2>What to show</h2><div class="sub">Topics from the Friday update.</div></div></div>' + topics + "</section>" +
+      '<section class="card"><div class="head"><div><h2>Move your portfolio</h2><div class="sub">Copy a link with your holdings and goal, and open it on another phone or computer. The link is never sent to the website.</div></div></div>' +
+      '<button class="btn block" data-act="export">Copy link with my portfolio</button></section>' +
+      '<section class="card"><div class="head"><div><h2>About</h2></div></div><div class="meta">Stock Notifier summarises public news once a week and shows approximate values from a shared price list. It never tells you to buy or sell. Not financial advice.</div>' +
+      '<div class="btn-row"><a class="btn" href="../" target="_blank" rel="noopener">Website</a><button class="btn danger" data-act="reset">Clear my data</button></div></section>';
+  }
+
+  function render() {
+    var v = tab === "updates" ? viewUpdates() : tab === "portfolio" ? viewPortfolio() : tab === "settings" ? viewSettings() : viewHome();
+    $("main").innerHTML = v;
+    [].forEach.call(document.querySelectorAll(".tabs button"), function (b) { b.classList.toggle("on", b.getAttribute("data-tab") === tab); });
+    renderBadge();
+  }
+  function renderBadge() { $("new-dot").classList.toggle("show", !!latestId() && D.seen !== latestId() && tab !== "updates"); }
+  function go(t) { tab = t; render(); window.scrollTo(0, 0); }
+
+  // ------------------------------------------------------------ add / edit sheet
+
+  function openSheet(i) {
+    var h = i >= 0 ? D.holdings[i] : { name: "", type: "Swedish stock", value: 0 };
+    var draft = { name: h.name, ticker: h.ticker || "", type: h.type || "Swedish stock" };
+    var wrap = $("sheet-wrap");
+    wrap.innerHTML = '<div class="backdrop" data-act="close"></div><div class="sheet"><div class="grab"></div>' +
+      "<h2 style=\"margin:4px 0 0\">" + (i >= 0 ? "Edit holding" : "Add a holding") + "</h2>" +
+      '<label class="f" for="h-name">Stock or fund</label><div class="ac"><input class="input" id="h-name" autocomplete="off" placeholder="Search, e.g. Investor or Avanza Global" value="' + esc(h.name) + '"><div class="ac-list" id="ac" hidden></div></div>' +
+      '<div class="hint" id="h-pick">' + (draft.ticker ? esc(draft.ticker) + " · " + esc(draft.type) : "") + "</div>" +
+      '<label class="f" for="h-value">What it is worth now (kr)</label><input class="input num" id="h-value" inputmode="numeric" placeholder="e.g. 10 000" value="' + (h.value ? Math.round(h.value) : "") + '">' +
+      '<label class="f" for="h-shares">Number of shares (optional)</label><input class="input num" id="h-shares" inputmode="decimal" placeholder="' + (h.shares && h.sharesEstimated ? "≈ " + String(Math.round(h.shares * 100) / 100).replace(".", ",") + " (worked out for you)" : "Worked out for you from the value") + '" value="' + (h.shares && !h.sharesEstimated ? String(h.shares).replace(".", ",") : "") + '">' +
+      '<label class="f" for="h-type">Type</label><select class="input" id="h-type">' + TYPES.map(function (t) { return "<option" + (t === draft.type ? " selected" : "") + ">" + t + "</option>"; }).join("") + "</select>" +
+      '<div class="btn-row">' + (i >= 0 ? '<button class="btn danger" data-act="delete">Remove</button>' : '<button class="btn" data-act="close">Cancel</button>') + '<button class="btn primary" data-act="save-holding">Save</button></div></div>';
+    var name = $("h-name"), ac = $("ac");
+    function showAc() {
+      var list = suggest(name.value);
+      ac.hidden = !list.length;
+      ac.innerHTML = list.map(function (c) {
+        return '<button class="ac-item" data-sym="' + esc(c.symbol) + '">' + logo(c.name, c.symbol, 34) + '<div class="grow"><div><b>' + esc(c.name) + '</b></div><div class="meta">' + esc(c.type || "") + " · " + esc(c.symbol) + "</div></div>" +
+          '<span class="meta num">' + esc(priceText(c.symbol)) + "</span></button>";
+      }).join("");
+    }
+    name.addEventListener("input", function () { draft.ticker = ""; $("h-pick").textContent = ""; showAc(); });
+    ac.addEventListener("click", function (e) {
+      var b = e.target.closest(".ac-item"); if (!b) return;
+      var c = catalogEntry(b.getAttribute("data-sym")); if (!c) return;
+      name.value = c.name; draft.ticker = c.symbol; draft.type = c.type || draft.type;
+      $("h-type").value = draft.type; $("h-pick").textContent = c.symbol + " · " + (c.type || "") + (priceText(c.symbol) ? " · " + priceText(c.symbol) : "");
+      ac.hidden = true; $("h-value").focus();
+    });
+    wrap.onclick = function (e) {
+      var t = e.target.closest("[data-act]"); if (!t) return;
+      var act = t.getAttribute("data-act");
+      if (act === "close") closeSheet();
+      else if (act === "delete") { D.holdings.splice(i, 1); save(); closeSheet(); render(); toast("Removed"); }
+      else if (act === "save-holding") {
+        var n = name.value.trim();
+        if (!n) { toast("Type the name of a stock or fund"); return; }
+        var val = Number(String($("h-value").value).replace(/[^\d,.]/g, "").replace(",", ".")) || 0;
+        var sh = Number(String($("h-shares").value).replace(/\s/g, "").replace(",", ".")) || 0;
+        var type = $("h-type").value;
+        var nh = { name: n, type: type, value: val, ticker: n === h.name && !draft.ticker ? h.ticker || "" : draft.ticker, shares: sh, sharesEstimated: false };
+        if (type === "Cash") { nh.ticker = ""; nh.shares = 0; }
+        link(nh);
+        if (i >= 0) D.holdings[i] = nh; else D.holdings.push(nh);
+        save(); closeSheet(); render(); checkGoal();
+        toast(nh.ticker ? "Saved. Live ≈ value from " + nh.ticker : "Saved");
+      }
+    };
+    if (i < 0) setTimeout(function () { name.focus(); }, 280);
+  }
+  function closeSheet() { $("sheet-wrap").innerHTML = ""; }
+
+  // ------------------------------------------------------------ celebration
+
+  function party(goal) {
+    var box = document.createElement("div");
+    box.className = "party";
+    var colors = ["#1d3cf2", "#f6c84f", "#ec5e6a", "#3fb36b", "#9a5cf5", "#55aeae"], bits = "";
+    for (var k = 0; k < 70; k++) {
+      bits += '<i class="confetti" style="left:' + (Math.random() * 100).toFixed(1) + "%;background:" + colors[k % colors.length] +
+        ";animation-duration:" + (2.2 + Math.random() * 2.4).toFixed(2) + "s;animation-delay:" + (Math.random() * .8).toFixed(2) + "s;transform:rotate(" + Math.round(Math.random() * 360) + 'deg)"></i>';
+    }
+    box.innerHTML = bits + '<div class="party-box"><div class="emoji">🎉</div><h2>Whoopee!</h2><p>You reached <b>' + kr(goal) + "</b>.</p><p>Your savings are now about " + kr(total()) + ". Well done!</p>" +
+      '<p style="font-weight:650;color:var(--ink)">Let\'s set a new goal!</p><div class="btn-row"><button class="btn" data-p="close">Later</button><button class="btn primary" data-p="new">Set a new goal</button></div>' +
+      '<p class="meta" style="margin-top:12px">Based on approximate prices. Not financial advice.</p></div>';
+    box.addEventListener("click", function (e) {
+      var b = e.target.closest("[data-p]"); if (!b && e.target !== box) return;
+      box.remove();
+      if (b && b.getAttribute("data-p") === "new") go("settings");
+    });
+    document.body.appendChild(box);
+    if (navigator.vibrate) navigator.vibrate([60, 40, 60]);
+  }
+  function checkGoal() {
+    if (D.moneyGoal > 0 && D.celebrated !== D.moneyGoal && total() >= D.moneyGoal) {
+      D.celebrated = D.moneyGoal; save(); party(D.moneyGoal);
+    }
+  }
+  function setGoal(v) {
+    if (!(v > 0)) { toast("Type an amount in kronor, e.g. 50000"); return; }
+    D.moneyGoal = v; save(); render();
+    toast("Goal set: " + kr(v));
+    checkGoal();
+  }
+
+  // ------------------------------------------------------------ move portfolio between devices (link fragment, never sent to a server)
+
+  function b64encode(s) { return btoa(unescape(encodeURIComponent(s))).replace(/\+/g, "-").replace(/\//g, "_").replace(/=+$/, ""); }
+  function b64decode(s) { s = s.replace(/-/g, "+").replace(/_/g, "/"); while (s.length % 4) s += "="; return decodeURIComponent(escape(atob(s))); }
+  function exportLink() {
+    var data = { v: 1, g: D.moneyGoal, h: D.holdings.map(function (h) { return [h.name, h.type, h.ticker || "", h.sharesEstimated ? 0 : h.shares || 0, Math.round(h.value || 0)]; }) };
+    return location.href.split("#")[0].split("?")[0] + "#import=" + b64encode(JSON.stringify(data));
+  }
+  function readImport() {
+    var m = /[#&]import=([A-Za-z0-9_-]+)/.exec(location.hash);
+    if (!m) return;
+    try { history.replaceState(null, "", location.pathname); } catch (e) { }
+    var data;
+    try { data = JSON.parse(b64decode(m[1])); } catch (e) { toast("That portfolio link could not be read"); return; }
+    var list = (data.h || []).map(function (a) { return { name: String(a[0] || ""), type: a[1] || "Other", ticker: a[2] || "", shares: Number(a[3]) || 0, sharesEstimated: false, value: Number(a[4]) || 0 }; }).filter(function (h) { return h.name; });
+    var msg = "Use " + list.length + (list.length === 1 ? " holding" : " holdings") + (data.g ? " and your " + kr(data.g) + " goal" : "") + " from the link?" +
+      (D.holdings.length ? " This replaces the " + D.holdings.length + " on this phone." : "");
+    if (!confirm(msg)) return;
+    D.holdings = list; if (data.g) { D.moneyGoal = Number(data.g) || 0; D.celebrated = 0; }
+    save(); toast("Portfolio added");
+    if (D.moneyGoal && total() >= D.moneyGoal) D.celebrated = D.moneyGoal; // don't celebrate an old goal right after moving
+    save();
+  }
+
+  // ------------------------------------------------------------ data
+
+  function refresh(userAsked) {
+    var btn = $("refresh"); btn.classList.add("spin");
+    var p1 = getJson(PRICES).then(function (p) { prices = p; try { localStorage.setItem(KEY + "-prices", JSON.stringify(p)); } catch (e) { } }).catch(function () { });
+    var p2 = getJson(FEED).then(function (u) {
+      if (u && u.id) { D.updates[u.id] = u; latest = u; }
+      return getJson(HISTORY + "index.json").then(function (idx) {
+        var ids = (idx && idx.ids || []).filter(function (id) { return !D.updates[id]; }).slice(0, 8);
+        return Promise.all(ids.map(function (id) { return getJson(HISTORY + encodeURIComponent(id) + ".json").then(function (h) { if (h && h.id) D.updates[h.id] = h; }).catch(function () { }); }));
+      }).catch(function () { });
+    }).catch(function () { if (userAsked) toast("Offline: showing what was saved"); });
+    return Promise.all([p1, p2]).then(function () {
+      var changed = false;
+      D.holdings.forEach(function (h) { var b = h.ticker + "|" + h.shares; link(h); if (b !== h.ticker + "|" + h.shares) changed = true; });
+      save(); btn.classList.remove("spin");
+      if (!$("sheet-wrap").innerHTML) render();
+      checkGoal();
+      if (userAsked) toast("Up to date");
+    });
+  }
+
+  // ------------------------------------------------------------ events
+
+  document.addEventListener("click", function (e) {
+    var t = e.target.closest("[data-tab],[data-tab-go],[data-goal],[data-topic],[data-edit],[data-act]");
+    if (!t || t.closest("#sheet-wrap")) return;
+    if (t.hasAttribute("data-tab")) go(t.getAttribute("data-tab"));
+    else if (t.hasAttribute("data-tab-go")) go(t.getAttribute("data-tab-go"));
+    else if (t.hasAttribute("data-goal")) setGoal(Number(t.getAttribute("data-goal")));
+    else if (t.hasAttribute("data-topic")) { var k = t.getAttribute("data-topic"); D.topics[k] = D.topics[k] === false; save(); render(); }
+    else if (t.hasAttribute("data-edit")) openSheet(Number(t.getAttribute("data-edit")));
+    else {
+      var act = t.getAttribute("data-act");
+      if (act === "add") openSheet(-1);
+      else if (act === "goal-save") setGoal(Number(String($("goal-in").value).replace(/[^\d]/g, "")));
+      else if (act === "preview-party") party(D.moneyGoal || 50000);
+      else if (act === "hide-install") { D.installHidden = true; save(); render(); }
+      else if (act === "install" && installEvent) { installEvent.prompt(); installEvent = null; render(); }
+      else if (act === "export") {
+        var url = exportLink();
+        var done = function () { toast("Link copied. Open it on your other device"); };
+        if (navigator.share) navigator.share({ title: "My Stock Notifier portfolio", url: url }).catch(function () { });
+        else if (navigator.clipboard) navigator.clipboard.writeText(url).then(done, function () { prompt("Copy this link:", url); });
+        else prompt("Copy this link:", url);
+      }
+      else if (act === "reset") {
+        if (confirm("Remove your holdings, goal and saved updates from this phone?")) { localStorage.removeItem(KEY); D = load(); render(); toast("Cleared"); }
+      }
+    }
+  });
+  $("refresh").addEventListener("click", function () { refresh(true); });
+  document.addEventListener("visibilitychange", function () { if (!document.hidden) refresh(false); });
+  window.addEventListener("beforeinstallprompt", function (e) { e.preventDefault(); installEvent = e; if (tab === "home") render(); });
+  window.addEventListener("appinstalled", function () { installEvent = null; D.installHidden = true; save(); render(); });
+
+  // ------------------------------------------------------------ start
+
+  try { prices = JSON.parse(localStorage.getItem(KEY + "-prices") || "null"); } catch (e) { prices = null; }
+  readImport();
+  render();
+  refresh(false);
+  if ("serviceWorker" in navigator) navigator.serviceWorker.register("sw.js").catch(function () { });
+})();
