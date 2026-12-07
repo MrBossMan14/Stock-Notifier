@@ -13,6 +13,7 @@ from datetime import datetime, timezone
 
 UA = "Mozilla/5.0 (StockNotifier price job; +https://mrbossman14.github.io/Stock-Notifier/)"
 OUT = os.path.join(os.path.dirname(__file__), "..", "feed", "prices.json")
+CHARTS = os.path.join(os.path.dirname(__file__), "..", "feed", "charts.json")
 
 # name people write -> Yahoo symbol
 SYMBOLS = {
@@ -115,6 +116,80 @@ def quote(symbol):
     }
 
 
+def series(symbol, rng, interval):
+    """Closes from Yahoo's chart data as two lists: unix minutes and prices (gaps skipped)."""
+    url = ("https://query1.finance.yahoo.com/v8/finance/chart/" + urllib.parse.quote(symbol) +
+           "?range=" + rng + "&interval=" + interval)
+    result = get_json(url)["chart"]["result"][0]
+    ts = result.get("timestamp") or []
+    closes = ((result.get("indicators") or {}).get("quote") or [{}])[0].get("close") or []
+    t, c = [], []
+    for a, b in zip(ts, closes):
+        if b is None:
+            continue
+        t.append(int(a) // 60)
+        c.append(float("%.6g" % b))
+    return t, c
+
+
+def thin(t, c, keep_days=400, every=5):
+    """Keep every day for the last ~13 months and every 5th day before that (enough for a 5-year line)."""
+    if not t:
+        return t, c
+    cut = t[-1] - keep_days * 1440
+    nt, nc = [], []
+    for i, (a, b) in enumerate(zip(t, c)):
+        if a >= cut or i % every == 0:
+            nt.append(a)
+            nc.append(b)
+    return nt, nc
+
+
+def write_charts(symbols, old_charts):
+    """feed/charts.json: price history for the graphs in the apps. Same file for everyone.
+    intraday: last 5 trading days in 15-minute steps (Today and Week). daily: up to 5 years (Month, Year, Overall)."""
+    now = datetime.now(timezone.utc)
+    day = now.strftime("%Y-%m-%d")
+    old_daily = old_charts.get("daily") or {}
+    refresh_daily = old_charts.get("dailyDay") != day or now.hour >= 21 or not old_daily
+    intraday, daily = {}, {}
+    all_syms = [s for s in symbols.values() if not s.startswith("^")] + list(FX.values())
+    for sym in all_syms:
+        try:
+            if sym not in FX.values():
+                t, c = series(sym, "5d", "15m")
+                if t:
+                    intraday[sym] = {"t": t, "c": c}
+            time.sleep(0.2)
+        except Exception as e:
+            print("intraday failed", sym, e)
+            if sym in (old_charts.get("intraday") or {}):
+                intraday[sym] = old_charts["intraday"][sym]
+        if refresh_daily or sym not in old_daily:
+            try:
+                t, c = thin(*series(sym, "5y", "1d"))
+                if t:
+                    daily[sym] = {"t": t, "c": c}
+                time.sleep(0.2)
+            except Exception as e:
+                print("daily failed", sym, e)
+                if sym in old_daily:
+                    daily[sym] = old_daily[sym]
+        else:
+            daily[sym] = old_daily[sym]
+    out = {
+        "updated": now.strftime("%Y-%m-%dT%H:%M:%SZ"),
+        "dailyDay": day if refresh_daily else old_charts.get("dailyDay", day),
+        "note": "Closing prices from Yahoo Finance (unix minutes, price). Approximate.",
+        "fxSymbols": FX,
+        "intraday": intraday,
+        "daily": daily,
+    }
+    with open(CHARTS, "w", encoding="utf-8") as f:
+        json.dump(out, f, separators=(",", ":"))
+    print(len(intraday), "intraday,", len(daily), "daily series")
+
+
 def find_fund(name):
     url = "https://query2.finance.yahoo.com/v1/finance/search?" + urllib.parse.urlencode({"q": name, "quotesCount": 5, "newsCount": 0})
     for q in get_json(url).get("quotes", []):
@@ -191,6 +266,17 @@ def main():
     with open(OUT, "w", encoding="utf-8") as f:
         json.dump(out, f, ensure_ascii=False, indent=1)
     print(len(quotes), "prices,", len(errors), "errors")
+
+    old_charts = {}
+    try:
+        with open(CHARTS, encoding="utf-8") as f:
+            old_charts = json.load(f)
+    except Exception:
+        pass
+    try:
+        write_charts(symbols, old_charts)
+    except Exception as e:
+        print("charts failed", e)
 
 
 if __name__ == "__main__":

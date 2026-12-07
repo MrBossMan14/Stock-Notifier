@@ -18,7 +18,7 @@ concurrency:
 jobs:
   prices:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 20
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -32,7 +32,7 @@ jobs:
         run: |
           git config user.name "Mr.Agent"
           git config user.email "mr-agent@stock-notifier.invalid"
-          git add feed/prices.json feed/logos feed/history/index.json
+          git add feed/prices.json feed/charts.json feed/logos feed/history/index.json
           git diff --cached --quiet && exit 0
           git commit -m "Prices $(date -u +%Y-%m-%dT%H:%MZ)"
           git pull --rebase origin main
