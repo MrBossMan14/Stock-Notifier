@@ -3,6 +3,7 @@
 (function () {
   "use strict";
 
+  var CHARTS = "../feed/charts.json";
   var FEED = "../feed/latest.json", HISTORY = "../feed/history/", PRICES = "../feed/prices.json", SITE = "../feed/";
   var KEY = "stock-notifier-phone";
   var CATS = [
@@ -20,7 +21,8 @@
   // ------------------------------------------------------------ state
 
   var D = load();
-  var latest = null, prices = null, tab = "home", installEvent = null;
+  var latest = null, prices = null, charts = null, tab = "home", installEvent = null;
+  var PERIODS = [["today", "Today"], ["week", "Week"], ["month", "Month"], ["year", "Year"], ["overall", "Overall"]];
 
   function load() {
     var d = {};
@@ -32,6 +34,7 @@
     d.updates = d.updates || {};
     d.seen = d.seen || "";
     d.installHidden = !!d.installHidden;
+    d.period = d.period || "today";
     return d;
   }
   function save() {
@@ -262,7 +265,7 @@
     var t = total(), day = portfolioDay(), u = updatesList()[0];
     var hour = new Date().getHours(), hi = hour < 10 ? "Good morning" : hour < 18 ? "Hello" : "Good evening";
     var hero = D.holdings.length
-      ? '<section class="card hero"><div class="label">Your portfolio</div><div class="big num">' + approx(t) + '</div><div class="row2"><span>' +
+      ? '<section class="card hero" data-tab-go="portfolio"><div class="label">Your portfolio</div><div class="big num">' + approx(t) + '</div><div class="row2"><span>' +
         (day !== null ? "Today" : "Values you entered") + "</span>" + (day !== null ? '<span class="chip-pill">≈ ' + signPct(day) + "</span>" : "") + "</div></section>"
       : '<section class="card hero"><div class="label">Your portfolio</div><div class="big">Add what you own</div><div class="row2"><span>Stocks and funds, with approximate live values.</span></div>' +
         '<button class="btn" style="margin-top:14px;background:#fff" data-act="add">Add a holding</button></section>';
@@ -281,6 +284,33 @@
       (list.length ? list.map(function (u) { return updateCard(u, 0); }).join("") : '<section class="card"><div class="empty">No updates yet. Pull down or tap refresh.</div></section>');
   }
 
+  function growthCard() {
+    var seg = '<div class="seg">' + PERIODS.map(function (p) { return '<button class="' + (D.period === p[0] ? "on" : "") + '" data-period="' + p[0] + '">' + p[1] + "</button>"; }).join("") + "</div>";
+    if (!D.holdings.length) return "";
+    if (!charts || !prices || !window.SNChart) return '<section class="card">' + seg + '<div class="empty">Loading the graph...</div></section>';
+    var r = SNChart.build({ holdings: D.holdings, quotes: prices.quotes, fx: prices.fx, charts: charts, period: D.period });
+    if (!r.hasData) return '<section class="card">' + seg + '<div class="empty">The graph needs at least one stock or fund with a live price.</div></section>';
+    var up = r.change >= 0;
+    var head = '<div class="g-head"><div class="meta">' + esc(r.label) + '</div><div class="g-change num ' + (up ? "pos" : "neg") + '">\u2248 ' + (up ? "+" : "\u2212") + kr(Math.abs(r.change)) +
+      (r.pct !== null ? ' <span class="g-pct">(' + signPct(r.pct) + ")</span>" : "") + '</div><div class="meta num">' + approx(r.end) + " now</div></div>";
+    var rows = r.rows.slice().sort(function (a, b) { return b.change - a.change; }).map(function (x) {
+      var h = D.holdings[x.i], cup = x.change >= 0;
+      return '<button class="hold" data-edit="' + x.i + '">' + logo(h.name, h.ticker, 34, h.type === "Cash") + '<div class="grow"><div class="nm">' + esc(h.name) + '</div><div class="meta num">' + approx(x.end) +
+        (D.period === "overall" ? (x.paid ? " \u00b7 paid " + kr(x.start) : " \u00b7 add what you paid") : "") + "</div></div>" +
+        '<div class="right">' + (x.tracked ? '<div class="nm num ' + (cup ? "pos" : "neg") + '">' + (cup ? "+" : "\u2212") + kr(Math.abs(x.change)) + "</div>" + (x.pct !== null ? '<div class="meta num ' + (cup ? "pos" : "neg") + '">' + signPct(x.pct) + "</div>" : "") : '<div class="meta">no price</div>') + "</div></button>";
+    }).join("");
+    var foot = D.period === "overall"
+      ? '<p class="disc">Overall compares today\'s value with what you paid. Tap a holding to add what you paid and when you bought it; without that, Overall shows the past year.</p>'
+      : '<p class="disc">\u2248 Approximate, using the number of shares you have today for the whole period.</p>';
+    return '<section class="card">' + seg + head + '<div id="chart" class="chart"></div>' + rows + foot + "</section>";
+  }
+  function drawChart() {
+    var el = $("chart");
+    if (!el || !charts || !prices) return;
+    var r = SNChart.build({ holdings: D.holdings, quotes: prices.quotes, fx: prices.fx, charts: charts, period: D.period });
+    SNChart.draw(el, r, { height: 200 });
+  }
+
   function viewPortfolio() {
     var rows = D.holdings.map(function (h, i) {
       var live = isLive(h), d = dayPct(h);
@@ -291,7 +321,7 @@
     }).join("");
     var when = prices && prices.updated ? new Date(prices.updated).toLocaleString("sv-SE", { day: "numeric", month: "short", hour: "2-digit", minute: "2-digit" }) : "";
     return '<h1>Portfolio</h1><p class="lead">' + (D.holdings.length ? approx(total()) + " in " + D.holdings.length + (D.holdings.length === 1 ? " holding" : " holdings") : "Add the stocks and funds you own.") + "</p>" +
-      '<section class="card">' + (rows || '<div class="empty">Nothing here yet.</div>') +
+      growthCard() + '<section class="card"><div class="head"><div><h2>Holdings</h2></div></div>' + (rows || '<div class="empty">Nothing here yet.</div>') +
       '<button class="btn primary block" style="margin-top:12px" data-act="add">+ Add a holding</button></section>' +
       '<p class="disc">≈ = approximate. Prices can be about 15 minutes behind, and funds update once a day' + (when ? ". Price list from " + esc(when) : "") +
       ". Your holdings are saved only on this phone.</p>";
@@ -313,6 +343,7 @@
   function render() {
     var v = tab === "updates" ? viewUpdates() : tab === "portfolio" ? viewPortfolio() : tab === "settings" ? viewSettings() : viewHome();
     $("main").innerHTML = v;
+    drawChart();
     [].forEach.call(document.querySelectorAll(".tabs button"), function (b) { b.classList.toggle("on", b.getAttribute("data-tab") === tab); });
     renderBadge();
   }
@@ -331,6 +362,9 @@
       '<div class="hint" id="h-pick">' + (draft.ticker ? esc(draft.ticker) + " · " + esc(draft.type) : "") + "</div>" +
       '<label class="f" for="h-value">What it is worth now (kr)</label><input class="input num" id="h-value" inputmode="numeric" placeholder="e.g. 10 000" value="' + (h.value ? Math.round(h.value) : "") + '">' +
       '<label class="f" for="h-shares">Number of shares (optional)</label><input class="input num" id="h-shares" inputmode="decimal" placeholder="' + (h.shares && h.sharesEstimated ? "≈ " + String(Math.round(h.shares * 100) / 100).replace(".", ",") + " (worked out for you)" : "Worked out for you from the value") + '" value="' + (h.shares && !h.sharesEstimated ? String(h.shares).replace(".", ",") : "") + '">' +
+      '<div style="display:flex;gap:10px"><div style="flex:1"><label class="f" for="h-paid">Paid in total (kr)</label><input class="input num" id="h-paid" inputmode="numeric" placeholder="optional" value="' + (h.paid ? Math.round(h.paid) : "") + '"></div>' +
+      '<div style="flex:1"><label class="f" for="h-bought">Bought</label><input class="input" id="h-bought" type="month" value="' + esc(h.bought || "") + '"></div></div>' +
+      '<div class="hint">For the Overall graph: how much you paid and when. Optional.</div>' +
       '<label class="f" for="h-type">Type</label><select class="input" id="h-type">' + TYPES.map(function (t) { return "<option" + (t === draft.type ? " selected" : "") + ">" + t + "</option>"; }).join("") + "</select>" +
       '<div class="btn-row">' + (i >= 0 ? '<button class="btn danger" data-act="delete">Remove</button>' : '<button class="btn" data-act="close">Cancel</button>') + '<button class="btn primary" data-act="save-holding">Save</button></div></div>';
     var name = $("h-name"), ac = $("ac");
@@ -361,7 +395,8 @@
         var val = Number(String($("h-value").value).replace(/[^\d,.]/g, "").replace(",", ".")) || 0;
         var sh = Number(String($("h-shares").value).replace(/\s/g, "").replace(",", ".")) || 0;
         var type = $("h-type").value;
-        var nh = { name: n, type: type, value: val, ticker: n === h.name && !draft.ticker ? h.ticker || "" : draft.ticker, shares: sh, sharesEstimated: false };
+        var paid = Number(String($("h-paid").value).replace(/[^\d]/g, "")) || 0, bought = $("h-bought").value || "";
+        var nh = { name: n, type: type, value: val, paid: paid, bought: bought, ticker: n === h.name && !draft.ticker ? h.ticker || "" : draft.ticker, shares: sh, sharesEstimated: false };
         if (type === "Cash") { nh.ticker = ""; nh.shares = 0; }
         link(nh);
         if (i >= 0) D.holdings[i] = nh; else D.holdings.push(nh);
@@ -411,7 +446,7 @@
   function b64encode(s) { return btoa(unescape(encodeURIComponent(s))).replace(/\+/g, "-").replace(/\//g, "_").replace(/=+$/, ""); }
   function b64decode(s) { s = s.replace(/-/g, "+").replace(/_/g, "/"); while (s.length % 4) s += "="; return decodeURIComponent(escape(atob(s))); }
   function exportLink() {
-    var data = { v: 1, g: D.moneyGoal, h: D.holdings.map(function (h) { return [h.name, h.type, h.ticker || "", h.sharesEstimated ? 0 : h.shares || 0, Math.round(h.value || 0)]; }) };
+    var data = { v: 1, g: D.moneyGoal, h: D.holdings.map(function (h) { return [h.name, h.type, h.ticker || "", h.sharesEstimated ? 0 : h.shares || 0, Math.round(h.value || 0), Math.round(h.paid || 0), h.bought || ""]; }) };
     return location.href.split("#")[0].split("?")[0] + "#import=" + b64encode(JSON.stringify(data));
   }
   function readImport() {
@@ -420,7 +455,7 @@
     try { history.replaceState(null, "", location.pathname); } catch (e) { }
     var data;
     try { data = JSON.parse(b64decode(m[1])); } catch (e) { toast("That portfolio link could not be read"); return; }
-    var list = (data.h || []).map(function (a) { return { name: String(a[0] || ""), type: a[1] || "Other", ticker: a[2] || "", shares: Number(a[3]) || 0, sharesEstimated: false, value: Number(a[4]) || 0 }; }).filter(function (h) { return h.name; });
+    var list = (data.h || []).map(function (a) { return { name: String(a[0] || ""), type: a[1] || "Other", ticker: a[2] || "", shares: Number(a[3]) || 0, sharesEstimated: false, value: Number(a[4]) || 0, paid: Number(a[5]) || 0, bought: a[6] || "" }; }).filter(function (h) { return h.name; });
     var msg = "Use " + list.length + (list.length === 1 ? " holding" : " holdings") + (data.g ? " and your " + kr(data.g) + " goal" : "") + " from the link?" +
       (D.holdings.length ? " This replaces the " + D.holdings.length + " on this phone." : "");
     if (!confirm(msg)) return;
@@ -442,7 +477,8 @@
         return Promise.all(ids.map(function (id) { return getJson(HISTORY + encodeURIComponent(id) + ".json").then(function (h) { if (h && h.id) D.updates[h.id] = h; }).catch(function () { }); }));
       }).catch(function () { });
     }).catch(function () { if (userAsked) toast("Offline: showing what was saved"); });
-    return Promise.all([p1, p2]).then(function () {
+    var p3 = getJson(CHARTS).then(function (c) { charts = c; }).catch(function () { });
+    return Promise.all([p1, p2, p3]).then(function () {
       var changed = false;
       D.holdings.forEach(function (h) { var b = h.ticker + "|" + h.shares; link(h); if (b !== h.ticker + "|" + h.shares) changed = true; });
       save(); btn.classList.remove("spin");
@@ -455,6 +491,8 @@
   // ------------------------------------------------------------ events
 
   document.addEventListener("click", function (e) {
+    var pb = e.target.closest("[data-period]");
+    if (pb && !pb.closest("#sheet-wrap")) { D.period = pb.getAttribute("data-period"); save(); render(); return; }
     var t = e.target.closest("[data-tab],[data-tab-go],[data-goal],[data-topic],[data-edit],[data-act]");
     if (!t || t.closest("#sheet-wrap")) return;
     if (t.hasAttribute("data-tab")) go(t.getAttribute("data-tab"));

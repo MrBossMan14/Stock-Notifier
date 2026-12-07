@@ -159,3 +159,12 @@ label.f { display: block; font-size: 13px; font-weight: 600; color: var(--ink-2)
 
 #toast { position: fixed; left: 50%; bottom: calc(86px + var(--bottom)); transform: translateX(-50%) translateY(20px); background: #161827; color: #fff; padding: 10px 16px; border-radius: 12px; font-size: 14px; opacity: 0; transition: all .25s; z-index: 70; pointer-events: none; max-width: 90vw; text-align: center; }
 #toast.show { opacity: 1; transform: translateX(-50%) translateY(0); }
+
+/* growth graph */
+.seg { display: flex; background: #eef0f6; border-radius: 12px; padding: 3px; margin-bottom: 14px; }
+.seg button { flex: 1; padding: 8px 0; border-radius: 10px; font-size: 13.5px; font-weight: 600; color: var(--ink-2); }
+.seg button.on { background: #fff; color: var(--ink); box-shadow: 0 1px 3px rgba(22,24,39,.12); }
+.g-change { font-size: 28px; font-weight: 750; letter-spacing: -.02em; margin: 2px 0; }
+.g-pct { font-size: 18px; font-weight: 650; }
+.chart { margin: 10px -6px 6px; min-height: 200px; }
+.hero[data-tab-go] { cursor: pointer; }
