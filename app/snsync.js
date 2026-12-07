@@ -41,8 +41,14 @@
     loading.catch(function () { loading = null; });
     return loading;
   }
+  function toEmail(name) {
+    var n = String(name || "").trim().toLowerCase();
+    return n.indexOf("@") > 0 ? n : n.replace(/[^a-z0-9._-]/g, "") + "@users.stock-notifier.app";
+  }
   function state() {
-    return { configured: !!CONFIG, signedIn: !!user, name: user ? user.displayName || "" : "", email: user ? user.email || "" : "", photo: user ? user.photoURL || "" : "" };
+    var email = user ? user.email || "" : "";
+    if (/@users\.stock-notifier\.app$/.test(email)) email = "Username: " + email.split("@")[0];
+    return { configured: !!CONFIG, signedIn: !!user, name: user ? user.displayName || "" : "", email: email, photo: user ? user.photoURL || "" : "" };
   }
   function report(kind, e) { if (opts && opts.onState) opts.onState(state(), kind, e); }
 
@@ -109,6 +115,25 @@
           throw e;
         });
       });
+    },
+    // Username + password. A username without "@" becomes a private sign-in name (no e-mail is ever sent to it).
+    logIn: function (name, password) {
+      return loadSdk().then(function () { return auth.signInWithEmailAndPassword(toEmail(name), password); });
+    },
+    createAccount: function (name, password) {
+      return loadSdk().then(function () { return auth.createUserWithEmailAndPassword(toEmail(name), password); })
+        .then(function (cred) { var n = String(name).split("@")[0]; return cred.user.updateProfile({ displayName: n }).then(function () { onUser(cred.user); return cred; }); });
+    },
+    explain: function (e) {
+      var c = e && e.code || "";
+      if (c === "auth/invalid-credential" || c === "auth/wrong-password" || c === "auth/user-not-found" || c === "auth/invalid-login-credentials") return "Wrong username or password";
+      if (c === "auth/email-already-in-use") return "That username is taken. Pick another, or log in";
+      if (c === "auth/weak-password") return "Use a password with at least 6 characters";
+      if (c === "auth/invalid-email") return "Use letters, numbers, dots or dashes in the username";
+      if (c === "auth/too-many-requests") return "Too many tries. Wait a minute and try again";
+      if (c === "auth/network-request-failed") return "No connection. Try again";
+      if (c === "auth/popup-closed-by-user") return "Sign-in cancelled";
+      return "Could not log in: " + (c || (e && e.message) || "unknown error");
     },
     signOut: function () {
       ls(FLAG, null); ls(SYNCED, null);

@@ -63,8 +63,12 @@
   function accountCard() {
     if (!account.configured) return "";
     if (!account.signedIn) {
-      return '<section class="card"><div class="head"><div><h2>Account</h2><div class="sub">Sign in with Google to get the same holdings, goal and name on your phone and PC. Optional: without it, everything stays on this phone.</div></div></div>' +
-        '<button class="btn primary block" data-act="sign-in"><svg viewBox="0 0 24 24" style="width:18px;height:18px"><path d="M21 12.2c0-.7-.1-1.3-.2-1.9H12v3.6h5c-.2 1.2-.9 2.2-1.9 2.8v2.3h3.1c1.8-1.7 2.8-4.1 2.8-6.8z" fill="#fff" stroke="none"/><path d="M12 21c2.6 0 4.7-.9 6.3-2.3l-3.1-2.3c-.9.6-2 .9-3.2.9-2.5 0-4.6-1.7-5.3-3.9H3.5v2.4C5 18.8 8.2 21 12 21z" fill="#fff" stroke="none" opacity=".75"/></svg>Sign in with Google</button></section>';
+      return '<section class="card"><div class="head"><div><h2>Account</h2><div class="sub">Log in to get the same holdings, goal and name on your phone and PC. Optional: without it, everything stays on this phone.</div></div></div>' +
+        '<label class="f" for="acc-user">Username</label><input class="input" id="acc-user" autocomplete="username" autocapitalize="none" placeholder="e.g. thebigboss">' +
+        '<label class="f" for="acc-pass">Password</label><input class="input" id="acc-pass" type="password" autocomplete="current-password" placeholder="At least 6 characters">' +
+        '<div class="btn-row"><button class="btn" data-act="acc-create">Create account</button><button class="btn primary" data-act="acc-login">Log in</button></div>' +
+        '<div class="meta" style="text-align:center;margin:12px 0 8px">or</div>' +
+        '<button class="btn block" data-act="sign-in"><svg viewBox="0 0 24 24" style="width:18px;height:18px"><path d="M21 12.2c0-.7-.1-1.3-.2-1.9H12v3.6h5c-.2 1.2-.9 2.2-1.9 2.8v2.3h3.1c1.8-1.7 2.8-4.1 2.8-6.8z" fill="#4285f4" stroke="none"/><path d="M12 21c2.6 0 4.7-.9 6.3-2.3l-3.1-2.3c-.9.6-2 .9-3.2.9-2.5 0-4.6-1.7-5.3-3.9H3.5v2.4C5 18.8 8.2 21 12 21z" fill="#34a853" stroke="none"/></svg>Sign in with Google</button></section>';
     }
     return '<section class="card"><div class="head"><div><h2>Account</h2><div class="sub">Signed in. Holdings, goal and name are kept in sync with your other devices.</div></div></div>' +
       '<div style="display:flex;align-items:center;gap:12px">' + (account.photo ? '<img src="' + esc(account.photo) + '" alt="" style="width:40px;height:40px;border-radius:50%">' : "") +
@@ -366,7 +370,8 @@
     return '<h1>Settings</h1><p class="lead">' + (account.signedIn ? "Synced with your account." : "Everything here is saved on this phone only.") + "</p>" + accountCard() +
       '<section class="card"><div class="head"><div><h2>Your name</h2></div></div><input class="input" id="name-in" placeholder="What should we call you?" value="' + esc(D.userName || "") + '"></section>' + goalCard(true) +
       '<section class="card"><div class="head"><div><h2>What to show</h2><div class="sub">Topics from the Friday update.</div></div></div>' + topics + "</section>" +
-      '<section class="card"><div class="head"><div><h2>Move your portfolio</h2><div class="sub">Copy a link with your holdings and goal, and open it on another phone or computer. The link is never sent to the website.</div></div></div>' +
+      '<section class="card"><div class="head"><div><h2>Move your portfolio</h2><div class="sub">Scan this with another phone\'s camera, or copy the link and paste it on the PC (Settings, Phone app). Your holdings are in the part after #, which is never sent to the website.</div></div></div>' +
+      (D.holdings.length && window.SNQR ? '<div class="qr">' + SNQR.svg(exportLink(), 220) + "</div>" : "") +
       '<button class="btn block" data-act="export">Copy link with my portfolio</button></section>' +
       '<section class="card"><div class="head"><div><h2>About</h2></div></div><div class="meta">Stock Notifier summarises public news once a week and shows approximate values from a shared price list. It never tells you to buy or sell. Not financial advice.</div>' +
       '<div class="btn-row"><a class="btn" href="../" target="_blank" rel="noopener">Website</a><button class="btn danger" data-act="reset">Clear my data</button></div></section>';
@@ -440,6 +445,24 @@
   }
   function closeSheet() { $("sheet-wrap").innerHTML = ""; }
 
+  function installSheet() {
+    var ios = /iphone|ipad|ipod/i.test(navigator.userAgent) || (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1);
+    var wrap = $("sheet-wrap");
+    wrap.innerHTML = '<div class="backdrop" data-act="close"></div><div class="sheet"><div class="grab"></div>' +
+      '<div style="text-align:center;font-size:44px">\u2705</div><h2 style="text-align:center;margin:6px 0">Your portfolio is here</h2>' +
+      '<p class="meta" style="text-align:center;font-size:15px">' + D.holdings.length + (D.holdings.length === 1 ? " holding" : " holdings") + (D.moneyGoal ? " and your " + kr(D.moneyGoal) + " goal" : "") + ". Last step: put the app on your home screen.</p>" +
+      (ios
+        ? '<ol class="steps"><li>Tap <svg class="share-ico" viewBox="0 0 24 24"><path d="M12 3v12M8 7l4-4 4 4M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-7"/></svg> <b>Share</b> at the bottom of Safari.</li><li>Scroll and tap <b>Add to Home Screen</b>, then <b>Add</b>.</li><li>Open <b>Stocks</b> from your home screen. Your portfolio comes along.</li></ol>'
+        : installEvent ? '<button class="btn primary block" data-act="install" style="margin-top:12px">Install app</button>'
+          : '<ol class="steps"><li>Tap the browser menu <b>\u22ee</b>.</li><li>Tap <b>Install app</b> or <b>Add to Home screen</b>.</li></ol>') +
+      '<button class="btn block" data-act="close" style="margin-top:12px">Later</button></div>';
+    wrap.onclick = function (e) {
+      var t = e.target.closest("[data-act]"); if (!t) return;
+      if (t.getAttribute("data-act") === "install" && installEvent) { installEvent.prompt(); installEvent = null; }
+      closeSheet();
+    };
+  }
+
   // ------------------------------------------------------------ celebration
 
   function party(goal) {
@@ -478,21 +501,30 @@
   function b64encode(s) { return btoa(unescape(encodeURIComponent(s))).replace(/\+/g, "-").replace(/\//g, "_").replace(/=+$/, ""); }
   function b64decode(s) { s = s.replace(/-/g, "+").replace(/_/g, "/"); while (s.length % 4) s += "="; return decodeURIComponent(escape(atob(s))); }
   function exportLink() {
-    var data = { v: 1, g: D.moneyGoal, h: D.holdings.map(function (h) { return [h.name, h.type, h.ticker || "", h.sharesEstimated ? 0 : h.shares || 0, Math.round(h.value || 0), Math.round(h.paid || 0), h.bought || ""]; }) };
+    var data = { v: 1, g: D.moneyGoal, n: D.userName || "", h: D.holdings.map(function (h) { return [h.name, h.type, h.ticker || "", h.sharesEstimated ? 0 : h.shares || 0, Math.round(h.value || 0), Math.round(h.paid || 0), h.bought || ""]; }) };
     return location.href.split("#")[0].split("?")[0] + "#import=" + b64encode(JSON.stringify(data));
   }
+  function standalone() { return window.matchMedia("(display-mode: standalone)").matches || window.navigator.standalone === true; }
+  function sig(t) { var h = 0; for (var i = 0; i < t.length; i++) h = (h * 31 + t.charCodeAt(i)) | 0; return String(h); }
+  var justImported = false;
   function readImport() {
     var m = /[#&]import=([A-Za-z0-9_-]+)/.exec(location.hash);
     if (!m) return;
-    try { history.replaceState(null, "", location.pathname); } catch (e) { }
+    // In the browser the link stays in the address bar, so "Add to Home Screen" takes it along:
+    // the home-screen app has its own storage (on iPhone) and reads the portfolio from it on its first start.
+    if (standalone()) { try { history.replaceState(null, "", location.pathname); } catch (e) { } }
+    D.imported = D.imported || [];
+    if (D.imported.indexOf(sig(m[1])) >= 0) return; // already added on this device
     var data;
     try { data = JSON.parse(b64decode(m[1])); } catch (e) { toast("That portfolio link could not be read"); return; }
     var list = (data.h || []).map(function (a) { return { name: String(a[0] || ""), type: a[1] || "Other", ticker: a[2] || "", shares: Number(a[3]) || 0, sharesEstimated: false, value: Number(a[4]) || 0, paid: Number(a[5]) || 0, bought: a[6] || "" }; }).filter(function (h) { return h.name; });
     var msg = "Use " + list.length + (list.length === 1 ? " holding" : " holdings") + (data.g ? " and your " + kr(data.g) + " goal" : "") + " from the link?" +
       (D.holdings.length ? " This replaces the " + D.holdings.length + " on this phone." : "");
-    if (!confirm(msg)) return;
-    D.holdings = list; if (data.g) { D.moneyGoal = Number(data.g) || 0; D.celebrated = 0; }
-    save(); toast("Portfolio added");
+    D.imported.push(sig(m[1])); save();
+    if (D.holdings.length && !confirm(msg)) return;
+    D.holdings = list; justImported = !standalone();
+    if (data.n && !D.userName) D.userName = String(data.n); if (data.g) { D.moneyGoal = Number(data.g) || 0; D.celebrated = 0; }
+    save(); if (standalone()) toast("Portfolio added");
     if (D.moneyGoal && total() >= D.moneyGoal) D.celebrated = D.moneyGoal; // don't celebrate an old goal right after moving
     save();
   }
@@ -549,6 +581,12 @@
       else if (act === "sign-in") {
         SNSync.signIn().catch(function (err) { toast(err && err.code === "auth/popup-closed-by-user" ? "Sign-in cancelled" : "Could not sign in: " + (err && (err.code || err.message) || "")); });
       }
+      else if (act === "acc-login" || act === "acc-create") {
+        var u = $("acc-user").value.trim(), pw = $("acc-pass").value;
+        if (!u || pw.length < 6) { toast("Type a username and a password of at least 6 characters"); return; }
+        (act === "acc-create" ? SNSync.createAccount(u, pw) : SNSync.logIn(u, pw)).then(function () { toast(act === "acc-create" ? "Account created" : "Logged in"); })
+          .catch(function (err) { toast(SNSync.explain(err)); });
+      }
       else if (act === "sign-out") { SNSync.signOut().then(function () { toast("Signed out. Your data stays on this phone"); }); }
       else if (act === "reset") {
         if (confirm("Remove your holdings, goal and saved updates from this phone?")) { localStorage.removeItem(KEY); D = load(); render(); toast("Cleared"); }
@@ -578,6 +616,6 @@
       } });
   }
   render();
-  refresh(false);
+  refresh(false).then(function () { if (justImported) installSheet(); });
   if ("serviceWorker" in navigator) navigator.serviceWorker.register("sw.js").catch(function () { });
 })();
