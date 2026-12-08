@@ -39,10 +39,46 @@
    "today still now month months year years week weeks day price value since after before other every alone just only also maybe " +
    "ska jag mer mindre pengar eller och att det den som har hade köpa köpt sälja sålt behålla lägga lägger in i på av till för med om " +
    "vad vilken vilka varför hur när bättre bäst bra dålig aktie aktier fond fonder kronor ungefär runt cirka typ nu idag " +
-   "about around roughly approx like want wants wanted need tell me please hey hi").split(" ").forEach(function (w) { STOP[w] = 1; });
+   "about around roughly approx like want wants wanted need tell me please hey hi thoughts thought stuff vs versus mot no yes lol bro man dude guys ok okay yo sup " +
+   "tank tanked dump dumped moon mooned pump pumped doing going thanks something look looks looking up down happening happened going on guess honestly really " +
+   "apply applied investors investing invested shares stocken kinda sorta lot lots bit little big small rich million thousand grand lax mille mil worth").split(" ").forEach(function (w) { STOP[w] = 1; });
   // Everyday names for some stocks
   var ALIAS = { astra: "astrazeneca", az: "astrazeneca", hm: "hm", hennes: "hm", handels: "handelsbanken", shb: "handelsbanken",
     swed: "swedbank", eric: "ericsson", ericson: "ericsson", erikson: "ericsson", atlas: "atlascopco", volvocars: "volvocar", sandvik: "sandvik" };
+  // ---------- informal writing: slang and short forms, then common topic words with typos
+  var SLANG = { u: "you", ur: "your", r: "are", wat: "what", wut: "what", wht: "what", whta: "what", whats: "what is", hows: "how is", whys: "why is",
+    abt: "about", bout: "about", abour: "about", shud: "should", shld: "should", shoud: "should", sould: "should", shoudl: "should", shuold: "should", shoul: "should",
+    gonna: "going to", wanna: "want to", gotta: "have to", rn: "right now", pls: "please", plz: "please", cuz: "because", coz: "because", bc: "because", bcuz: "because",
+    im: "i am", n: "and", doin: "doing", goin: "going", sth: "something", thx: "thanks", ty: "thanks", nah: "no", yea: "yes", yeah: "yes", ye: "yes",
+    stonks: "stocks", stonk: "stock", mkt: "market", pf: "portfolio", ptf: "portfolio", recs: "recommendations", divs: "dividends", tmrw: "tomorrow", "2day": "today", b4: "before",
+    va: "vad", vaa: "vad", e: "är", ja: "jag", nån: "någon", nåt: "något", hur: "hur", aktien: "aktie" };
+  var VOCAB = ("portfolio portfölj insider insiders analyst analysts analytiker recommended recommend recommendation highly dividend dividends utdelning interest " +
+    "volatile market marknaden börsen goal saving savings sparande short shorting blankning holdings innehav happened happen because profit invest investing should " +
+    "either months thousand million miljon dropped crashed jumped moved moving explain buffer emergency index fund funds gold insurance timing today").split(" ");
+  function informal(q) {
+    var t = String(q || "").replace(/\bh\s*(?:and|&|n|o|och)\s*m\b/gi, "hm").replace(/[’`]/g, "'").replace(/\bw\/\s*/gi, "with ");
+    t = t.replace(/(^|[^A-Za-z0-9åäöÅÄÖ])y(?=\s+(did|is|are|does|do|has|was|would)\b)/gi, "$1why");
+    t = t.replace(/[A-Za-zåäöÅÄÖ0-9']+/g, function (w) {
+      var lw = w.toLowerCase().replace(/'/g, "");
+      if (SLANG.hasOwnProperty(lw) && w !== w.toUpperCase()) return SLANG[lw];
+      if (SLANG.hasOwnProperty(lw) && lw.length <= 2) return SLANG[lw];
+      return w;
+    });
+    return t;
+  }
+  function fixWords(ql) {
+    return ql.replace(/[a-zåäö]{5,}/g, function (w) {
+      if (STOP[w] || VOCAB.indexOf(w) >= 0) return w;
+      var best = w, bd = 9;
+      VOCAB.forEach(function (v) { if (v[0] !== w[0] || Math.abs(v.length - w.length) > 2) return; var d = dist(w, v); if (d <= (v.length >= 8 ? 2 : 1) && d < bd) { bd = d; best = v; } });
+      return best;
+    });
+  }
+  // How a name sounds, roughly: "klas olsson" and "clas ohlson" become the same
+  function sound(w) {
+    return w.replace(/é/g, "e").replace(/ph/g, "f").replace(/ck/g, "k").replace(/c/g, "k").replace(/q/g, "k").replace(/x/g, "ks").replace(/z/g, "s").replace(/w/g, "v")
+      .replace(/([a-zåäö])h/g, "$1").replace(/(.)\1+/g, "$1");
+  }
   // Edit distance with swapped letters counted as one change ("clsa" ~ "clas")
   function dist(a, b) {
     var m = a.length, n = b.length, d = [], i, j;
@@ -65,7 +101,7 @@
   // ("class ohlson" -> Clas Ohlson, "astra zenesca" -> AstraZeneca).
   function findStocks(q, ctx) {
     var cands = candidates(ctx), tk = tokens(q), hits = [];
-    var keys = cands.map(function (c) { var k = key(c.name); return { c: c, k: k, first: short(c.name).toLowerCase().split(/\s+/)[0].replace(/[^a-z0-9åäöéü]/g, "") }; });
+    var keys = cands.map(function (c) { var k = key(c.name); return { c: c, k: k, s: sound(k), first: short(c.name).toLowerCase().split(/\s+/)[0].replace(/[^a-z0-9åäöéü]/g, "") }; });
     for (var i = 0; i < tk.length; i++) for (var len = 1; len <= 3 && i + len <= tk.length; len++) {
       var words = tk.slice(i, i + len);
       if (words.every(function (w) { return STOP[w]; })) continue;
@@ -76,6 +112,10 @@
         if (o.k === joined || (al && o.k === al)) d = 0;
         else if (len === 1 && o.first.length >= 5 && o.first === joined && o.first !== o.k) d = 0.5;
         else if (o.k.length >= 5 && joined.length >= 4 && o.k[0] === joined[0]) { var x = dist(joined, o.k); if (x <= allowed(o.k.length)) d = x; }
+        if (d > 0.5 && o.k.length >= 4 && joined.length >= 4) {
+          var sj = sound(joined), sk = o.s;
+          if (sj === sk) d = Math.min(d, 0.8); else if (sk.length >= 6 && sj[0] === sk[0]) { var y = dist(sj, sk); if (y <= allowed(sk.length)) d = Math.min(d, y + 0.5); }
+        }
         if (d < 9) hits.push({ c: o.c, i: i, end: i + len, d: d, len: o.k.length });
       });
     }
@@ -84,7 +124,7 @@
       var tick = c.symbol ? c.symbol.split(".")[0].replace(/-/g, " ") : "";
       if (tick.length >= 3 && (" " + q.replace(/[^A-Za-z0-9 ]/g, " ") + " ").indexOf(" " + tick + " ") >= 0) hits.push({ c: c, i: q.indexOf(tick) / 1000, end: q.indexOf(tick) / 1000, d: 0, len: 9, tick: true });
     });
-    hits.sort(function (a, b) { return a.d - b.d || (b.end - b.i) - (a.end - a.i) || (b.c.owned ? 1 : 0) - (a.c.owned ? 1 : 0) || b.len - a.len; });
+    hits.sort(function (a, b) { return a.d / a.len - b.d / b.len || (b.end - b.i) - (a.end - a.i) || (b.c.owned ? 1 : 0) - (a.c.owned ? 1 : 0) || b.len - a.len; });
     var used = {}, taken = [], out = [];
     hits.forEach(function (h) {
       if (taken.indexOf(h.c) >= 0) return;
@@ -111,13 +151,13 @@
     return best.sort(function (a, b) { return a.d - b.d; }).slice(0, 3).map(function (x) { return x.c; });
   }
   function numbers(q) {
-    return (q.replace(/(\d)[\s\u00a0](?=\d{3}\b)/g, "$1").match(/\d+(?:[.,]\d+)?(?:\s*(?:k|tusen|m|miljon(?:er)?)(?![a-zåäö]))?/gi) || []).map(function (t) {
+    var U = "miljoner|miljon|millions|million|mille|mil|mn|m|thousand|tusen|grand|lax|k";
+    return (String(q).replace(/(\d)[\s ](?=\d{3}\b)/g, "$1").match(new RegExp("\\d+(?:[.,]\\d+)?(?:\\s*(?:" + U + ")(?![a-zåäö]))?", "gi")) || []).map(function (t) {
       var n = parseFloat(t.replace(",", ".")), u = (t.match(/[a-zåäö]+$/i) || [""])[0].toLowerCase();
-      if (u === "k" || u === "tusen") n *= 1000; else if (u === "m" || u.indexOf("miljon") === 0) n *= 1e6;
+      if (/^(k|tusen|thousand|grand|lax)$/.test(u)) n *= 1000; else if (u) n *= 1e6;
       return n;
     });
   }
-
   // ---------- facts about one stock
   function quote(ctx, sym) { return sym && ctx.prices && ctx.prices.quotes ? ctx.prices.quotes[sym] : null; }
   function change(ctx, sym, days) {
@@ -364,22 +404,23 @@
   var EXAMPLES = ["Should I put more money into Saab?", "Why did Boliden move?", "What do analysts say about Volvo?", "How is my portfolio doing?", "If I save 3 000 kr a month, when do I reach 500 000?", "Any insider trades in my stocks?", "Which stocks are highly recommended?"];
 
   function answer(question, ctx) {
-    var q = String(question || "").trim(), ql = q.toLowerCase();
-    if (!q) return { html: "", examples: EXAMPLES };
+    var raw = String(question || "").trim();
+    if (!raw) return { html: "", examples: EXAMPLES };
+    var q = informal(raw), ql = fixWords(q.toLowerCase());
     var stocks = findStocks(q, ctx), stock = stocks[0] || null;
     if (has(ql, /insider|insyn|ledning|bought shares|köpt aktier|vd köp|ceo (buy|bought|sold)/)) return { html: insidersAnswer(ql, ctx, stock) };
     if (has(ql, /short|blank/)) return { html: (has(ql, /what (is|does|are)|mean|betyder|vad är|explain|förklara/) ? '<div class="ag-title">Short selling</div><p>Short selling means a fund borrows shares, sells them, and hopes to buy them back cheaper later. A high number (above about 2 % of the shares) means several big investors expect the price to fall. They are often wrong too, and when they buy back the price can jump.</p><hr class="ag-hr">' : "") + shortsAnswer(ql, ctx, stock) };
     if (!stock && has(ql, /highly|best stock|bästa|top stock|starkast rekommend|mest rekommend|what (should|to|can) i buy|which stocks? (should|to)|vad ska jag köpa|vilken aktie|vilka aktier|recommend/)) return { html: highlyAnswer(ql, ctx) };
-    if (!stock && has(ql, /goal|reach|save .* (a|per) month|a month|per month|spara|i månaden|mål|when will i/) && numbers(q).length && !has(ql, /should|buy|köpa|invest/)) return { html: goalAnswer(q, ctx) };
+    if (!stock && has(ql, /goal|reach|save .* (a|per) month|a month|per month|spara|i månaden|mål|when will i|millionaire|miljonär/) && numbers(q).length && !has(ql, /should|buy|köpa|invest/)) return { html: goalAnswer(q, ctx) };
     if (!stock) { var t = topicAnswer(ql, ctx); if (t) return { html: t }; }
-    if (has(ql, /goal|reach|spara|mål|when will i|\bsave\b|saving|sparande/) && !stock) return { html: goalAnswer(q, ctx) };
-    var whyQ = has(ql, /why|move|moved|happen|varför|hände|rasa|rusa|föll|steg|drop|jump|going (up|down)|go (up|down)|fell|rose|crash/);
-    var anQ = has(ql, /analyst|rating|riktkurs|target|bank|what do .* say|vad säger|vad tycker/);
+    if (has(ql, /goal|reach|spara|mål|when will i|\bsave\b|saving|sparande|millionaire|miljonär|get rich|bli rik/) && !stock) return { html: goalAnswer(q, ctx) };
+    var whyQ = has(ql, /why|move|moved|happen|varför|hände|rasa|rusa|föll|steg|sjönk|stack|dippa|drop|jump|going (up|down)|go (up|down)|fell|rose|crash|tank|dump|plummet|pump|moon|skyrocket|soar|what is up with|going on with|wrong with|what is going on/);
+    var anQ = has(ql, /analyst|analytiker|rating|riktkurs|target|\bbanks?\b|bankerna|experts?|what do .* (say|think)|vad säger|vad tycker/);
     if (stocks.length >= 2 && !whyQ && !anQ) return { html: compare(q, ctx, stocks) };
     if (stock && whyQ) return { html: stocks.slice(0, 3).map(function (s) { return why(ql, ctx, s); }).join('<hr class="ag-hr">') };
     if (stock && anQ) return { html: stocks.slice(0, 3).map(function (s) { return analystsAnswer(ql, ctx, s); }).join('<hr class="ag-hr">') };
     if (stock) return { html: decision(q, ctx, stock) };
-    if (has(ql, /portfolio|portfölj|profit|vinst|my stocks|mina aktier|my holdings|how am i|how is my|how are my|risk|spread|diversif|sprid|innehav/)) return { html: portfolioAnswer(ql, ctx) };
+    if (has(ql, /portfolio|portfölj|profit|vinst|my stocks|my stuff|my money|mina aktier|my holdings|how am i|how is my|how are my|am i doing|risk|spread|diversif|sprid|innehav|hur går det för mig/)) return { html: portfolioAnswer(ql, ctx) };
     var near = nearest(q, ctx);
     if (near.length) return {
       html: '<p class="meta">I\'m not sure which stock you mean. Did you mean ' + near.map(function (c) { return "<b>" + esc(short(c.name)) + "</b>"; }).join(" or ") + "?</p>",
