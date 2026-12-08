@@ -1,10 +1,10 @@
 name: Live news
 
+# GitHub starts scheduled jobs late and less often than asked, so each run keeps going for
+# about half an hour and checks every 5 minutes itself.
 on:
   schedule:
-    # every 5 minutes 06:00-22:59 Swedish winter time, every 30 minutes at night (times are UTC)
-    - cron: "*/5 5-21 * * *"
-    - cron: "*/30 0-4,22,23 * * *"
+    - cron: "*/30 * * * *"
   workflow_dispatch:
 
 permissions:
@@ -17,7 +17,7 @@ concurrency:
 jobs:
   news:
     runs-on: ubuntu-latest
-    timeout-minutes: 8
+    timeout-minutes: 45
     steps:
       - uses: actions/checkout@v4
         with:
@@ -28,21 +28,27 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - name: Read the news feeds
-        run: python main/scripts/news_watch.py main live/live.json
-      - name: Send phone notifications
-        continue-on-error: true
+      - name: Install the push sender
+        run: pip install --quiet "pywebpush>=2,<3" || true
+      - name: Check every 5 minutes for about 30 minutes
         env:
           PUSH_SECRETS: ${{ secrets.PUSH_SECRETS }}
         run: |
-          if [ -n "$PUSH_SECRETS" ]; then pip install --quiet "pywebpush>=2,<3" && python main/scripts/push_send.py main live; else echo "PUSH_SECRETS not added yet"; fi
-      - name: Save
-        working-directory: live
-        run: |
-          git config user.name "Mr.Agent"
-          git config user.email "mr-agent@stock-notifier.invalid"
-          git add live.json
-          if [ -f push-state.enc ]; then git add push-state.enc; fi
-          git diff --cached --quiet && exit 0
-          git commit -m "Live news $(date -u +%Y-%m-%dT%H:%MZ)"
-          git push origin HEAD:live
+          git -C live config user.name "Mr.Agent"
+          git -C live config user.email "mr-agent@stock-notifier.invalid"
+          for round in 1 2 3 4 5 6 7; do
+            git -C main pull --quiet --ff-only origin main || true
+            python main/scripts/news_watch.py main live/live.json || echo "news check failed"
+            if [ -n "$PUSH_SECRETS" ]; then python main/scripts/push_send.py main live || echo "push failed"; fi
+            (
+              cd live
+              git add live.json
+              [ -f push-state.enc ] && git add push-state.enc
+              if ! git diff --cached --quiet; then
+                git commit --quiet -m "Live news $(date -u +%Y-%m-%dT%H:%MZ)"
+                git pull --quiet --rebase origin live || true
+                git push --quiet origin HEAD:live || echo "save failed"
+              fi
+            )
+            [ "$round" -lt 7 ] && sleep 270
+          done
