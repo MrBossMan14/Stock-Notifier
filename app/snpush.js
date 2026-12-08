@@ -44,8 +44,14 @@
   function register(info) {
     if (!supported()) return Promise.reject(new Error("not supported"));
     return navigator.serviceWorker.ready.then(function (reg) {
+      var key = b64uToBytes(P.vapid);
+      var fresh = function () { return reg.pushManager.subscribe({ userVisibleOnly: true, applicationServerKey: key }); };
       return reg.pushManager.getSubscription().then(function (s) {
-        return s || reg.pushManager.subscribe({ userVisibleOnly: true, applicationServerKey: b64uToBytes(P.vapid) });
+        if (!s) return fresh();
+        // An address made with older keys is refused by the push service (403): replace it.
+        var k = s.options && s.options.applicationServerKey ? new Uint8Array(s.options.applicationServerKey) : null;
+        var same = k && k.length === key.length && Array.prototype.every.call(k, function (b, i) { return b === key[i]; });
+        return same ? s : s.unsubscribe().then(fresh, fresh);
       });
     }).then(function (sub) {
       return encrypt({ v: 1, id: info.id, sub: sub.toJSON(), names: info.names || [], tickers: info.tickers || [], ts: Date.now() }).then(post).then(function () { return sub.endpoint; });
