@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-08T20:17:21Z",
+"updated": "2026-12-08T20:26:59Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -7,15 +7,55 @@
 "realtid": "ok 10 from https://www.realtid.se/feed/",
 "affarsvarlden": "HTTPError: HTTP Error 404: Not Found (https://www.affarsvarlden.se/rss)",
 "borsvarlden": "HTTPError: HTTP Error 404: Not Found (https://borsvarlden.com/feed.xml)",
-"gnews-ratings": "ok 9 from https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-target": "ok 8 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-ratings": "ok 10 from https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-target": "ok 9 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-upgrade": "ok 10 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-cover": "ok 9 from https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-market": "ok 31 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-market": "ok 29 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
-"yahoo": "ok 19"
+"yahoo": "ok 19",
+"fi-insiders": "ok 50",
+"fi-shorts": "ok 331"
 },
 "news": [
+{
+"id": "b22e5187939e",
+"title": "Nvidia Wavers As CEO Huang Heads For 'Classified' Testimony. Is Nvidia Stock A Buy Now?",
+"url": "https://finance.yahoo.com/m/1109dea0-286f-35fd-b009-cdcb93c73549/nvidia-wavers-as-ceo-huang.html?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-08T20:16:05Z",
+"seen": "2026-12-08T20:26:59Z",
+"companies": [
+"Nvidia"
+],
+"kind": "news",
+"cause": "Management change",
+"effect": 0,
+"effects": {
+"Nvidia": 0
+}
+},
+{
+"id": "aeaa9a2f9397",
+"title": "FORTSATT MYNDIGHETSGRANSKNING",
+"url": "https://www.placera.se/telegram/citigroup-fortsatt-myndighetsgranskning-aktien-sjunker-20261208",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-08T20:10:02Z",
+"seen": "2026-12-08T20:26:59Z",
+"companies": [
+"Citigroup",
+"Citigroup Pref II"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Citigroup": 0,
+"Citigroup Pref II": 0
+}
+},
 {
 "id": "156f143e4bfb",
 "title": "Tesla Merger Talks With SpaceX Ending May Shift Investor Focus to Automaking, UBS Says",
@@ -6731,6 +6771,26 @@
 "name": "Idl Diagnostics"
 },
 {
+"id": "A004E4141",
+"published": "2026-12-08",
+"company": "Goldsky Resources Corp.",
+"person": "RUSSELL BRADFORD",
+"role": "board member",
+"related": false,
+"kind": "Tilldelning",
+"action": "was given",
+"instrument": "Option entitling shares in the issuer",
+"type": "Option",
+"date": "2026-12-07",
+"volume": 451000.0,
+"price": 2.39,
+"currency": "CAD",
+"amount": 1077890,
+"status": "",
+"url": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Rapportsammanst%C3%A4llning/Index/A004E414-1?s%C3%B6kfunktion=Insyn",
+"name": "Goldsky Resources Corp"
+},
+{
 "id": "A004E3991",
 "published": "2026-12-08",
 "company": "Front Ventures AB (publ) (556935-4946)",
@@ -9532,6 +9592,6 @@
 "sell": 1
 }
 },
-"fiAt": "2026-12-08T20:12:21Z",
+"fiAt": "2026-12-08T20:26:59Z",
 "checked": "2026-12-08T20:00:00Z"
 }
