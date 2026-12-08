@@ -417,7 +417,7 @@ def main():
                                   "time": when.strftime("%Y-%m-%dT%H:%M:%SZ"), "seen": now.strftime("%Y-%m-%dT%H:%M:%SZ")}
         entry["companies"] = mentions(title, idx, US_NAMES if it["sourceId"] == "yahoo" else None)
         for tg in it.get("tags") or []:
-            n = find_name(tg, idx)
+            n = find_name(tg, idx) or tg  # unknown companies keep the page's own tag, so owners still get alerts
             if n and n not in entry["companies"]:
                 entry["companies"].append(n)
         r = parse_rating(title)
@@ -429,8 +429,9 @@ def main():
             ptxt, up = price_info(name, stocks, r.get("target")) if name else ("", None)
             entry["summary"] = sentence(r, ptxt, up)
             entry["kind"] = "rating"
-            if name and name not in entry["companies"]:
-                entry["companies"].insert(0, name)
+            nm = name or r["company"].strip()
+            if nm and not any(nm == c or (name is None and key(c) == key(nm)) for c in entry["companies"]):
+                entry["companies"].insert(0, nm)
             if not name and not r.get("target", "").endswith(" kr"):
                 news[nid] = entry
                 continue  # a foreign stock the apps do not list: keep the headline only
