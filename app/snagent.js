@@ -679,7 +679,7 @@
     if (has(ql, /insider|insyn|ledning|bought shares|köpt aktier|vd köp|ceo (buy|bought|sold)/)) return { html: insidersAnswer(ql, ctx, stock) };
     if (has(ql, /short|blank/)) return { html: (has(ql, /what (is|does|are)|mean|betyder|vad är|explain|förklara/) ? '<div class="ag-title">Short selling</div><p>Short selling means a fund borrows shares, sells them, and hopes to buy them back cheaper later. A high number (above about 2 % of the shares) means several big investors expect the price to fall. They are often wrong too, and when they buy back the price can jump.</p><hr class="ag-hr">' : "") + shortsAnswer(ql, ctx, stock) };
     var goodQ = !stock && has(ql, /good buy|bra köp|what makes .*good|how (do|should|would) i (pick|choose)|how to (pick|choose)|hur väljer|what (should|do) i look (for|at)|what to look for|good stock look|good buy look/);
-    var splitQ = has(ql, /split|fördela|dela upp|divide|how much (in|into|on) each|spread (it|my|the|out)/) && !(stocks.length >= 2 && has(ql, /compare|vs|versus|\bor\b|eller/));
+    var splitQ = has(ql, /\bsplit|fördela|dela upp|\bdivide\b|how much (in|into|on) each|spread (it|my|the|out)/) && !(stocks.length >= 2 && has(ql, /compare|vs|versus|\bor\b|eller/));
     if (goodQ && splitQ) return { html: goodBuyAnswer() + '<hr class="ag-hr">' + splitAnswer(q, ctx) };
     if (goodQ) return { html: goodBuyAnswer() };
     if (splitQ) return { html: splitAnswer(q, ctx) };
