@@ -30,6 +30,7 @@
   </div>
   <div class="step">
     <b>2.</b> <button id="copy" class="soft" disabled>Copy the secret part</button><span id="copied" class="ok"></span>
+    <div id="manual" style="display:none;margin-top:10px"><p class="muted">The secret part is selected below. Press <b>Ctrl+C</b> to copy it. Don't share it with anyone.</p><textarea id="secret-box" readonly></textarea></div>
     <p class="muted">Then go to the GitHub tab, click in the <b>Secret</b> box, press <b>Ctrl+V</b> and click <b>Add secret</b>. The name is already filled in: PUSH_SECRETS.</p>
   </div>
   <div class="step">
@@ -64,10 +65,26 @@
       document.getElementById("copy").disabled = false;
     }).catch(function (e) { btn.disabled = false; document.getElementById("made").textContent = "Could not make keys: " + e.message; });
   };
+  // Some browsers block the modern clipboard; fall back to the old copy command, then to a box to copy by hand.
+  function oldCopy(text) {
+    var ta = document.createElement("textarea");
+    ta.value = text; ta.setAttribute("readonly", ""); ta.style.position = "fixed"; ta.style.opacity = "0";
+    document.body.appendChild(ta); ta.select();
+    var ok = false; try { ok = document.execCommand("copy"); } catch (e) { ok = false; }
+    document.body.removeChild(ta);
+    return ok;
+  }
+  function done() { document.getElementById("copied").textContent = "\u2713 Copied. Now paste it in GitHub"; }
+  function manual() {
+    document.getElementById("manual").style.display = "block";
+    var ta = document.getElementById("secret-box");
+    ta.value = secretText; ta.focus(); ta.select();
+    document.getElementById("copied").textContent = "Press Ctrl+C now to copy the selected text";
+  }
   document.getElementById("copy").onclick = function () {
-    navigator.clipboard.writeText(secretText).then(function () {
-      document.getElementById("copied").textContent = "✓ Copied. Now paste it in GitHub";
-    }).catch(function () { document.getElementById("copied").textContent = "Could not copy. Try again"; });
+    if (oldCopy(secretText)) { done(); return; }
+    if (navigator.clipboard) navigator.clipboard.writeText(secretText).then(done).catch(manual);
+    else manual();
   };
 })();
 </script>
