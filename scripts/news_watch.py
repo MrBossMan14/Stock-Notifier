@@ -35,6 +35,10 @@ SOURCES = [
     ("affarsvarlden", "Affärsvärlden", ["https://www.affarsvarlden.se/rss.xml", "https://www.affarsvarlden.se/rss"]),
     ("borsvarlden", "Börsvärlden", ["https://borsvarlden.com/feed", "https://borsvarlden.com/rss.xml", "https://borsvarlden.com/feed/"]),
     ("gnews-ratings", "Google News", [gnews('riktkurs (höjer OR sänker OR inleder OR upprepar) when:2d')]),
+    ("gnews-target", "Google News", [gnews('"riktkursen för" when:2d')]),
+    ("gnews-upgrade", "Google News", [gnews('("höjer" OR "sänker") ("till köp" OR "till sälj" OR "till behåll" OR "till neutral") when:2d')]),
+    ("gnews-cover", "Google News", [gnews('"inleder bevakning" when:3d')]),
+    ("gnews-placera", "Google News", [gnews('site:placera.se when:1d')]),
     ("gnews-market", "Google News", [gnews('Stockholmsbörsen OR OMXS30 when:1d')]),
 ]
 YAHOO = "https://feeds.finance.yahoo.com/rss/2.0/headline?s={}&region=US&lang=en-US"
@@ -142,7 +146,10 @@ def prev_money(s, unit_of):
     return money(re.match(MONEY, m.group(1) + " " + unit_of))
 
 
-def clean_title(t):
+def clean_title(t, publisher=""):
+    if publisher and t.endswith(" - " + publisher):
+        t = t[: -len(publisher) - 3]
+    t = re.sub(r"\s*\((?:Finwire News|Finwire|Direkt)\)\s*$", "", t)
     t = re.sub(r"\s+-\s+[A-ZÅÄÖ][\w.& ]{0,30}$", "", t)  # " - BN", " - Placera" etc.
     return t.strip()
 
@@ -338,12 +345,14 @@ def main():
         when = it["time"] or now
         if (now - when).total_seconds() > KEEP_DAYS * 86400 or when > now.replace(year=now.year + 1):
             continue
-        title = clean_title(it["title"])
+        title = clean_title(it["title"], it.get("publisher", ""))
         nid = hashlib.sha1(re.sub(r"\W", "", title.lower()).encode()).hexdigest()[:12]
         entry = news.get(nid) or {"id": nid, "title": title, "url": it["url"], "source": it["source"], "sourceId": it["sourceId"],
                                   "time": when.strftime("%Y-%m-%dT%H:%M:%SZ"), "seen": now.strftime("%Y-%m-%dT%H:%M:%SZ")}
         entry["companies"] = mentions(title, idx)
         r = parse_rating(title)
+        if it["sourceId"] == "yahoo" and not entry["companies"]:
+            continue
         if r:
             name = find_name(r["company"], idx)
             r["name"] = name or r["company"].strip()
@@ -352,6 +361,9 @@ def main():
             entry["kind"] = "rating"
             if name and name not in entry["companies"]:
                 entry["companies"].insert(0, name)
+            if not name and not r.get("target", "").endswith(" kr"):
+                news[nid] = entry
+                continue  # a foreign stock the apps do not list: keep the headline only
             rid = hashlib.sha1((r["name"] + r["firm"] + entry["time"][:10]).lower().encode()).hexdigest()[:12]
             r["firm"] = FIRMS.get(r["firm"], r["firm"])
             ratings[rid] = {"id": rid, "name": r["name"], "symbol": (stocks.get(name) or {}).get("symbol", "") if name else "",
