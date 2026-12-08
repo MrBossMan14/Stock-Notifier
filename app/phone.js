@@ -749,9 +749,9 @@
   function viewAgent() {
     var ex = (window.SNAgent ? SNAgent.examples : []).map(function (x) { return '<button class="chip" data-ask="' + esc(x) + '">' + esc(x) + "</button>"; }).join("");
     var log = agentLog.map(function (m) { return '<div class="ag-q">' + esc(m.q) + '</div><div class="ag-a card">' + m.html + (m.examples ? '<div class="chips" style="margin-top:8px">' + m.examples.map(function (x) { return '<button class="chip" data-ask="' + esc(x) + '">' + esc(x) + "</button>"; }).join("") + "</div>" : "") + "</div>"; }).join("");
-    return '<h1>Agent</h1><p class="lead">Ask about a stock, your portfolio or your goal. It puts together what the app knows: banks\' ratings, news, insider trades, short selling, prices and your holdings. It never tells you to buy or sell.</p>' +
+    return '<h1>Agent</h1><p class="lead">Ask me anything about stocks, your portfolio or your savings goal. Typos and slang are fine. I won\'t tell you what to buy though, that\'s your call.</p>' +
       (log || '<div class="chips">' + ex + "</div>") +
-      '<form class="ag-form" id="ag-form"><input class="input" id="ag-in" placeholder="e.g. Should I put more money into Saab?" autocomplete="off"><button class="btn primary">Ask</button></form>' +
+      '<form class="ag-form" id="ag-form"><input class="input" id="ag-in" placeholder="e.g. volvo or atlas copco? / shud i buy more saab" autocomplete="off"><button class="btn primary">Ask</button></form>' +
       (agentLog.length ? '<button class="link-btn" data-act="ag-clear">Clear</button>' : "");
   }
   function ask(q) {
@@ -1063,7 +1063,7 @@
       else if (act === "notify-off") disableNotifications();
       else if (act === "notify-hide") { D.notifyHidden = true; save(); render(); }
       else if (act === "link-code") { linkWithCode(); }
-      else if (act === "ag-clear") { agentLog = []; render(); }
+      else if (act === "ag-clear") { agentLog = []; if (window.SNAgent && SNAgent.reset) SNAgent.reset(); render(); }
       else if (act === "marker-add") { markerForm = !markerForm; render(); }
       else if (act === "marker-save") {
         var md = $("mk-date").value, ml = $("mk-label").value.trim();
