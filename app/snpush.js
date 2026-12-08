@@ -48,16 +48,22 @@
         return s || reg.pushManager.subscribe({ userVisibleOnly: true, applicationServerKey: b64uToBytes(P.vapid) });
       });
     }).then(function (sub) {
-      return encrypt({ v: 1, id: info.id, sub: sub.toJSON(), names: info.names || [], tickers: info.tickers || [], ts: Date.now() });
-    }).then(post);
+      return encrypt({ v: 1, id: info.id, sub: sub.toJSON(), names: info.names || [], tickers: info.tickers || [], ts: Date.now() }).then(post).then(function () { return sub.endpoint; });
+    });
   }
 
+  // Tell the job to stop. The phone keeps its push address, so turning notifications on again
+  // right after works at once (removing the address here raced with signing up again).
   function unregister(id) {
     if (!supported()) return Promise.resolve();
-    return encrypt({ v: 1, id: id, off: true, ts: Date.now() }).then(post).catch(function () { }).then(function () {
-      return navigator.serviceWorker.ready.then(function (reg) { return reg.pushManager.getSubscription(); }).then(function (s) { return s && s.unsubscribe(); });
-    }).catch(function () { });
+    return encrypt({ v: 1, id: id, off: true, ts: Date.now() }).then(post).catch(function () { });
   }
 
-  root.SNPush = { supported: supported, register: register, unregister: unregister };
+  // The phone's current push address, to notice when the browser has replaced it.
+  function endpoint() {
+    if (!supported()) return Promise.resolve("");
+    return navigator.serviceWorker.ready.then(function (reg) { return reg.pushManager.getSubscription(); }).then(function (s) { return s ? s.endpoint : ""; }).catch(function () { return ""; });
+  }
+
+  root.SNPush = { supported: supported, register: register, unregister: unregister, endpoint: endpoint };
 })(window);

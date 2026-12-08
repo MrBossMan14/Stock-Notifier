@@ -307,8 +307,10 @@
   function pushRegister(force) {
     if (!notifyOn() || !window.SNPush || !SNPush.supported()) return Promise.resolve();
     var info = pushInfo(), sig = JSON.stringify([info.names, info.tickers]);
-    if (!force && D.pushSig === sig && Date.now() - (D.pushAt || 0) < 3 * 864e5) return Promise.resolve();
-    return SNPush.register(info).then(function () { D.pushSig = sig; D.pushAt = Date.now(); save(); }).catch(function () { });
+    return SNPush.endpoint().then(function (ep) {
+      if (!force && ep && ep === D.pushEp && D.pushSig === sig && Date.now() - (D.pushAt || 0) < 3 * 864e5) return;
+      return SNPush.register(info).then(function (sent) { D.pushSig = sig; D.pushEp = sent || ""; D.pushAt = Date.now(); save(); });
+    }).catch(function () { });
   }
 
   function enableNotifications() {
