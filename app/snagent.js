@@ -30,17 +30,85 @@
     ((ctx.prices && ctx.prices.catalog) || []).forEach(function (c) { if (/stock/i.test(c.type || "")) add(c.name, c.symbol); });
     return out;
   }
-  function findStock(q, ctx) {
-    var ql = " " + q.toLowerCase().replace(/[^a-z0-9åäöéü& ]/g, " ") + " ", best = null;
-    candidates(ctx).forEach(function (c) {
-      var base = short(c.name).toLowerCase().replace(/&/g, "&");
-      // a ticker only counts when typed in capitals (SAVE, not "save")
+  // Words that are never a stock name on their own (so "since" doesn't become Sinch)
+  var STOP = {};
+  ("i me my mine you your we a an the and or either both but if in into on of to for from with at by about over than then " +
+   "should would could can will shall do does did is are was were be been have has had get got put more less much many most some any all " +
+   "money cash kr sek usd buy sell sold bought hold keep invest investing put add adding stock stocks share shares fund funds " +
+   "what which who why how when where there these those this that it its they them it's think worth better best good bad great right " +
+   "today still now month months year years week weeks day price value since after before other every alone just only also maybe " +
+   "ska jag mer mindre pengar eller och att det den som har hade köpa köpt sälja sålt behålla lägga lägger in i på av till för med om " +
+   "vad vilken vilka varför hur när bättre bäst bra dålig aktie aktier fond fonder kronor ungefär runt cirka typ nu idag " +
+   "about around roughly approx like want wants wanted need tell me please hey hi").split(" ").forEach(function (w) { STOP[w] = 1; });
+  // Everyday names for some stocks
+  var ALIAS = { astra: "astrazeneca", az: "astrazeneca", hm: "hm", hennes: "hm", handels: "handelsbanken", shb: "handelsbanken",
+    swed: "swedbank", eric: "ericsson", ericson: "ericsson", erikson: "ericsson", atlas: "atlascopco", volvocars: "volvocar", sandvik: "sandvik" };
+  // Edit distance with swapped letters counted as one change ("clsa" ~ "clas")
+  function dist(a, b) {
+    var m = a.length, n = b.length, d = [], i, j;
+    if (Math.abs(m - n) > 3) return 9;
+    for (i = 0; i <= m; i++) { d[i] = [i]; }
+    for (j = 0; j <= n; j++) d[0][j] = j;
+    for (i = 1; i <= m; i++) for (j = 1; j <= n; j++) {
+      var c = a[i - 1] === b[j - 1] ? 0 : 1;
+      d[i][j] = Math.min(d[i - 1][j] + 1, d[i][j - 1] + 1, d[i - 1][j - 1] + c);
+      if (i > 1 && j > 1 && a[i - 1] === b[j - 2] && a[i - 2] === b[j - 1]) d[i][j] = Math.min(d[i][j], d[i - 2][j - 2] + 1);
+    }
+    return d[m][n];
+  }
+  function allowed(len) { return len >= 9 ? 2 : len >= 5 ? 1 : 0; }
+  function key(name) { return norm(short(name).replace(/\s+(ab|group|holding|plc|inc|corp|asa|oyj)\.?$/i, "")); }
+  function tokens(q) {
+    return q.toLowerCase().replace(/h\s*&\s*m/g, "hm").replace(/[’']s\b/g, "").replace(/[^a-z0-9åäöéü]+/g, " ").trim().split(" ").filter(Boolean);
+  }
+  // Every stock the question names, in the order they appear. Spelling mistakes and missing or extra spaces are fine
+  // ("class ohlson" -> Clas Ohlson, "astra zenesca" -> AstraZeneca).
+  function findStocks(q, ctx) {
+    var cands = candidates(ctx), tk = tokens(q), hits = [];
+    var keys = cands.map(function (c) { var k = key(c.name); return { c: c, k: k, first: short(c.name).toLowerCase().split(/\s+/)[0].replace(/[^a-z0-9åäöéü]/g, "") }; });
+    for (var i = 0; i < tk.length; i++) for (var len = 1; len <= 3 && i + len <= tk.length; len++) {
+      var words = tk.slice(i, i + len);
+      if (words.every(function (w) { return STOP[w]; })) continue;
+      if (STOP[words[0]] || STOP[words[len - 1]]) continue;
+      var joined = words.join(""), al = len === 1 ? ALIAS[joined] : null;
+      keys.forEach(function (o) {
+        var d = 9;
+        if (o.k === joined || (al && o.k === al)) d = 0;
+        else if (len === 1 && o.first.length >= 5 && o.first === joined && o.first !== o.k) d = 0.5;
+        else if (o.k.length >= 5 && joined.length >= 4 && o.k[0] === joined[0]) { var x = dist(joined, o.k); if (x <= allowed(o.k.length)) d = x; }
+        if (d < 9) hits.push({ c: o.c, i: i, end: i + len, d: d, len: o.k.length });
+      });
+    }
+    // a ticker counts only when typed in capitals (SAVE, not "save")
+    cands.forEach(function (c) {
       var tick = c.symbol ? c.symbol.split(".")[0].replace(/-/g, " ") : "";
-      var hit = base.length >= 3 && (ql.indexOf(" " + base + " ") >= 0 || ql.indexOf(" " + base.replace(/&/g, "") + " ") >= 0 || (tick.length >= 3 && (" " + q + " ").indexOf(" " + tick + " ") >= 0));
-      if (!hit && base.indexOf(" ") > 0) hit = ql.indexOf(" " + base.split(" ")[0] + " ") >= 0 && base.split(" ")[0].length >= 5;
-      if (hit && (!best || base.length > short(best.name).length || (c.owned && !best.owned))) best = c;
+      if (tick.length >= 3 && (" " + q.replace(/[^A-Za-z0-9 ]/g, " ") + " ").indexOf(" " + tick + " ") >= 0) hits.push({ c: c, i: q.indexOf(tick) / 1000, end: q.indexOf(tick) / 1000, d: 0, len: 9, tick: true });
     });
-    return best;
+    hits.sort(function (a, b) { return a.d - b.d || (b.end - b.i) - (a.end - a.i) || (b.c.owned ? 1 : 0) - (a.c.owned ? 1 : 0) || b.len - a.len; });
+    var used = {}, taken = [], out = [];
+    hits.forEach(function (h) {
+      if (taken.indexOf(h.c) >= 0) return;
+      if (!h.tick) { for (var j = h.i; j < h.end; j++) if (used[j]) return; for (j = h.i; j < h.end; j++) used[j] = 1; }
+      taken.push(h.c); out.push(h);
+    });
+    return out.sort(function (a, b) { return a.i - b.i; }).map(function (h) { return h.c; });
+  }
+  function findStock(q, ctx) { return findStocks(q, ctx)[0] || null; }
+  // For "did you mean": the closest names to the words typed, even when too far off to be sure
+  function nearest(q, ctx) {
+    var tk = tokens(q), best = [];
+    candidates(ctx).forEach(function (c) {
+      var k = key(c.name), d = 9;
+      for (var i = 0; i < tk.length; i++) for (var len = 1; len <= 2 && i + len <= tk.length; len++) {
+        var w = tk.slice(i, i + len);
+        if (STOP[w[0]] || STOP[w[len - 1]]) continue;
+        var j = w.join("");
+        if (j.length >= 4 && k.length >= 4) d = Math.min(d, dist(j, k) / Math.max(k.length, 1) * 10);
+        if (j.length >= 4 && k.indexOf(j) === 0) d = Math.min(d, 1);
+      }
+      if (d <= 3.5) best.push({ c: c, d: d });
+    });
+    return best.sort(function (a, b) { return a.d - b.d; }).slice(0, 3).map(function (x) { return x.c; });
   }
   function numbers(q) {
     return (q.replace(/(\d)[\s\u00a0](?=\d{3}\b)/g, "$1").match(/\d+(?:[.,]\d+)?(?:\s*(?:k|tusen|m|miljon(?:er)?)(?![a-zåäö]))?/gi) || []).map(function (t) {
@@ -137,7 +205,7 @@
       if (share >= 20) f.downs.push("It is already " + share.toFixed(0) + " % of your money, so a fall in this one stock would hit you hard");
     } else me.push("You don't own " + short(stock.name) + " today.");
     var amount = nums.filter(function (n) { return n >= 100; })[0];
-    if (amount && tot) me.push("Putting in " + kr(amount) + " would make it about " + ((amount + (h ? ctx.value(h) : 0)) / (tot + amount) * 100).toFixed(0) + " % of your portfolio.");
+    if (amount && tot) me.push("Putting in " + kr(amount) + " would make it about " + ((amount + (h ? ctx.value(h) : 0)) / (tot + amount) * 100).toFixed(0) + " % of your portfolio" + (amount > tot ? " (" + kr(amount) + " is more than everything you have invested today, " + kr(tot) + ")" : "") + ".");
     if (f.swing != null) {
       f.downs.push("It usually moves about ±" + f.swing.toFixed(0) + " % in a month" + (amount ? ", so " + kr(amount) + " could be worth about " + kr(amount * (1 - f.swing / 100)) + "–" + kr(amount * (1 + f.swing / 100)) + " a month later" : ""));
     }
@@ -147,6 +215,46 @@
       section("Pointing up", list(f.ups, "up")) + section("Worth being careful about", list(f.downs, "down")) +
       section("You", list(me)) + section("News this week", newsList(f, 3)) +
       '<p class="ag-note">I can\'t tell you to buy, sell or put in more: that depends on your plan, how long you will keep the money invested and how big a drop you can live with. These are the facts the app has; the banks\' ratings are their opinions. A common rule of thumb for long-term savers is to keep any single stock to a small part of your savings.</p>';
+  }
+
+  // Two or more stocks side by side: the same facts in one table, then each one's points
+  function compare(q, ctx, stocks) {
+    var tot = ctx.total || 0, amount = numbers(q).filter(function (n) { return n >= 100; })[0];
+    var fs = stocks.slice(0, 3).map(function (st) { return stockFacts(ctx, st); });
+    function cell(t, cls) { return "<td" + (cls ? ' class="' + cls + '"' : "") + ">" + esc(t) + "</td>"; }
+    function row(label, fn) { return "<tr><th>" + esc(label) + "</th>" + fs.map(function (f) { var r = fn(f); return typeof r === "string" ? cell(r) : cell(r[0], r[1]); }).join("") + "</tr>"; }
+    function sgn(n, d) { return n == null ? "–" : [pct(n, d), n >= 0 ? "pos" : "neg"]; }
+    var rows = [
+      row("Banks (2 weeks)", function (f) { var c = f.counts, p = []; if (c.buy) p.push(c.buy + " buy"); if (c.hold) p.push(c.hold + " hold"); if (c.sell) p.push(c.sell + " sell"); return p.join(" · ") || "No ratings"; }),
+      row("Banks' buy targets", function (f) { return f.upside == null ? "–" : [pct(f.upside, 0) + " from today", f.upside >= 0 ? "pos" : "neg"]; }),
+      row("Price, 1 month", function (f) { return sgn(f.m1); }),
+      row("Price, 1 year", function (f) { return sgn(f.y1); }),
+      row("Usual swing in a month", function (f) { return f.swing == null ? "–" : "±" + f.swing.toFixed(0) + " %"; }),
+      row("News this week", function (f) { var p = 0, n = 0; f.news.forEach(function (x) { var e = x.effect || 0; if (e > 0) p++; else if (e < 0) n++; }); return f.news.length ? (p + " ▲ · " + n + " ▼ · " + (f.news.length - p - n) + " neutral") : "None"; }),
+      row("Insiders (2 weeks)", function (f) {
+        var b = 0, s2 = 0; f.insiders.forEach(function (x) { if (x.action === "bought") b += x.amount || 0; else if (x.action === "sold") s2 += x.amount || 0; });
+        return b && !s2 ? ["Bought " + kr(b), "pos"] : s2 && !b ? ["Sold " + kr(s2), "neg"] : b ? "Bought " + kr(b) + ", sold " + kr(s2) : "None";
+      }),
+      row("Short selling", function (f) { return f.short ? String(f.short.pct).replace(".", ",") + " % of shares" : "None reported"; }),
+      row("You own", function (f) { var h = owned(ctx, f.stock); return h ? kr(ctx.value(h)) + (tot ? " (" + (ctx.value(h) / tot * 100).toFixed(0) + " %)" : "") : "No"; })
+    ];
+    if (amount && tot) rows.push(row("With " + kr(amount) + " more", function (f) { var h = owned(ctx, f.stock); return "≈" + ((amount + (h ? ctx.value(h) : 0)) / (tot + amount) * 100).toFixed(0) + " % of your portfolio"; }));
+    var head = "<tr><th></th>" + fs.map(function (f) { return '<th class="ag-col">' + esc(short(f.stock.name)) + (f.label ? '<br><span class="pill ' + (f.label === "Highly recommended" ? "rec2" : f.label === "Recommended" ? "rec1" : f.label === "Not recommended" ? "rec0" : "") + '">' + esc(f.label) + "</span>" : "") + "</th>"; }).join("") + "</tr>";
+    var each = fs.map(function (f) {
+      return '<div class="ag-sec"><div class="ag-h">' + esc(short(f.stock.name)) + "</div>" + list(f.ups, "up") + list(f.downs, "down") + (!f.ups.length && !f.downs.length ? '<p class="meta">Nothing special in the app\'s sources right now.</p>' : "") + "</div>";
+    }).join("");
+    var money = [];
+    if (amount) {
+      if (tot && amount > tot) money.push(kr(amount) + " is more than everything you have invested today (" + kr(tot) + "). Put in one stock, that one company would be about " + (amount / (tot + amount) * 100).toFixed(0) + " % of your money.");
+      if (fs.length >= 2 && tot) money.push("Split evenly between " + fs.map(function (f) { return short(f.stock.name); }).join(" and ") + ", each part would be about " + (amount / fs.length / (tot + amount) * 100).toFixed(0) + " % of your money.");
+      var sw = fs.filter(function (f) { return f.swing != null; });
+      if (sw.length) money.push("In a normal month, " + kr(amount) + " could move about " + sw.map(function (f) { return "±" + kr(amount * f.swing / 100) + " in " + short(f.stock.name); }).join(", or ") + ".");
+    }
+    return '<div class="ag-title">' + esc(fs.map(function (f) { return short(f.stock.name); }).join(" or ")) + "</div>" +
+      '<div class="ag-tw"><table class="ag-table">' + head + rows.join("") + "</table></div>" + each +
+      (money.length ? section("Your " + kr(amount), list(money)) : "") +
+      '<p class="ag-note">I can\'t pick one for you: that depends on your plan, how long the money stays invested and how big a drop you can live with. ' +
+      "These are the facts the app has; the banks' ratings are their opinions. Many long-term savers spread money over several companies or a broad fund, so one company's bad news hurts less.</p>";
   }
   function why(q, ctx, stock) {
     var f = stockFacts(ctx, stock), d = f.q && f.q.prevClose ? (f.q.price / f.q.prevClose - 1) * 100 : null, w = change(ctx, stock.symbol, 7);
@@ -207,23 +315,78 @@
       '<p class="ag-note">2 or more banks say buy and none say sell, in the last 2 weeks. Their opinion, not advice.</p>';
   }
 
+
+  // ---------- general questions: plain explanations (never a pick)
+  function stockRows(ctx) {
+    var seen = {};
+    return ((ctx.prices && ctx.prices.catalog) || []).filter(function (c) { var k = norm(c.name); if (!/stock/i.test(c.type || "") || seen[k]) return false; seen[k] = 1; return true; }).map(function (c) {
+      var q = quote(ctx, c.symbol); return { c: c, d: q && q.prevClose ? (q.price / q.prevClose - 1) * 100 : null };
+    });
+  }
+  function marketAnswer(q, ctx) {
+    var r = stockRows(ctx).filter(function (x) { return x.d != null && /swedish/i.test(x.c.type || ""); });
+    if (!r.length) r = stockRows(ctx).filter(function (x) { return x.d != null; });
+    if (!r.length) return '<p class="meta">No prices loaded yet. Pull down to refresh and ask again.</p>';
+    r.sort(function (a, b) { return b.d - a.d; });
+    var up = r.filter(function (x) { return x.d > 0; }).length, avg = r.reduce(function (a, x) { return a + x.d; }, 0) / r.length;
+    var top = r.slice(0, 3).map(function (x) { return short(x.c.name) + " " + pct(x.d); }), low = r.slice(-3).reverse().map(function (x) { return short(x.c.name) + " " + pct(x.d); });
+    var news = ((ctx.live && ctx.live.news) || []).slice(0, 3).map(function (n) { return n.summary || n.title; });
+    return '<div class="ag-title">The market today</div><div class="meta">' + r.length + " Swedish stocks the app follows: " + up + " up, " + (r.length - up) + " down, on average " + pct(avg) + "</div>" +
+      section("Up the most", list(top, "up")) + section("Down the most", list(low, "down")) + (news.length ? section("Latest news", list(news)) : "");
+  }
+  function swingAnswer(q, ctx) {
+    var r = stockRows(ctx).map(function (x) { x.s = monthlySwing(ctx, x.c.symbol); return x; }).filter(function (x) { return x.s != null; });
+    if (!r.length) return '<p class="meta">Not enough price history loaded yet.</p>';
+    r.sort(function (a, b) { return a.s - b.s; });
+    var f = function (x) { return short(x.c.name) + " ±" + x.s.toFixed(0) + " %"; };
+    return '<div class="ag-title">How much stocks usually move in a month</div>' + section("Calmest", list(r.slice(0, 5).map(f))) + section("Moves the most", list(r.slice(-5).reverse().map(f))) +
+      '<p class="ag-note">From the last year of prices. A calm past is no promise: any single company can drop on bad news. A broad fund usually moves less than one stock.</p>';
+  }
+  var TOPICS = [
+    [/^(hi|hello|hey|hej|hallå|tjena|yo)\b/, function () { return '<div class="ag-title">Hi!</div><p>Ask me about a stock (or two to compare), why something moved, what banks say, your portfolio, the market today, or your savings goal. Spelling mistakes are fine.</p>'; }],
+    [/buffer|buffert|emergency|savings account|sparkonto|keep in savings|how much (cash|money) should i (keep|have)/, function () { return '<div class="ag-title">Money to keep aside</div><p>A common rule is to keep a buffer of about 3–6 months of your costs in a savings account before investing, so you never have to sell stocks after a drop to pay for something. Money you need within a few years is usually kept out of stocks for the same reason.</p>'; }],
+    [/index ?fund|indexfond|(fund|fond)s? (or|vs|eller) (single |enskilda )?(stock|aktie)|single stocks|enskilda aktier|what is a fund|vad är en fond|spara i fond|good to save in fund|bra att spara i fond/, function () { return '<div class="ag-title">Funds and single stocks</div><p>A fund holds many companies at once. An index fund simply follows a whole market (for example the world or Sweden), usually with low fees around 0,1–0,4 % a year. If one company does badly, it is a small part of the fund.</p><p>A single stock can rise or fall much more, both ways, because everything rides on one company. Many long-term savers keep most of their money in broad funds and a smaller part in single stocks they follow closely.</p>'; }],
+    [/dividend|utdelning/, function () { return '<div class="ag-title">Dividends</div><p>A dividend is part of the company\'s profit paid out to shareholders, usually once or a few times a year. On the day after the "X-day" the share price normally drops by about the same amount, so a dividend is not free money: it is value moved from the share to your account. Companies can cut it in bad years.</p>'; }],
+    [/what (is|does|are)|mean|betyder|vad är|explain|förklara/, null], // marker: explanation requests (used below for short selling)
+    [/crash|krasch|market (falls?|drops?)|börsen (rasar|faller)|what happens if .* (fall|drop)/, function () { return '<div class="ag-title">When the market falls</div><p>Big falls happen every few years. The Swedish market fell about 50 % in 2008 and around 30 % in early 2020, and both times it later climbed back, though it took months to years. People who had to sell during the fall locked in the loss.</p><p>That is why a buffer, a long time horizon and spreading money over many companies matter more than timing.</p>'; }],
+    [/good time|right time|bra tid|rätt tid|timing|wait (for|until)|vänta/, function () { return '<div class="ag-title">Is now a good time?</div><p>Nobody can reliably tell, not even the banks. Studies show that time in the market has mattered far more than picking the moment. Saving the same amount every month is one way people avoid the question: you buy a bit at high prices and a bit at low prices.</p>'; }],
+    [/interest rate|ränta|riksbank|styrränta/, function () { return '<div class="ag-title">Interest rates and stocks</div><p>When the Riksbank raises its policy rate, loans cost more and safe savings pay more, which often weighs on stock prices, especially for property companies and fast-growing firms. When rates are cut, the opposite tends to happen. Banks often earn more when rates are higher.</p>'; }],
+    [/\bgold\b|\bguld\b/, function () { return '<div class="ag-title">Gold</div><p>Gold pays no dividend or interest; its price moves with fear, interest rates and the dollar. It has often held up when stocks fell, but it can also stand still for years. Some savers keep a small part in gold as a counterweight; the app doesn\'t follow its price.</p>'; }],
+    [/sell (everything|all)|sälja allt|sell all my/, function (q, ctx) { return portfolioAnswer(q, ctx) + '<p class="ag-note">Selling everything is a big step that I can\'t decide for you. Selling after a fall locks in the loss, and selling with a profit can mean tax (unless it is an ISK). It can help to write down why you bought each holding and check if that reason still holds.</p>'; }],
+    [/börs|\bmarket\b|marknaden|omx|stockholm (today|idag)|how are stocks|hur går/, marketAnswer],
+    [/volatil|safe(st)? stock|säker|calm|stable|stabil|riskiest|move the most|svänger/, swingAnswer]
+  ];
+  function topicAnswer(q, ctx) {
+    for (var i = 0; i < TOPICS.length; i++) if (TOPICS[i][1] && TOPICS[i][0].test(q)) return TOPICS[i][1](q, ctx);
+    return null;
+  }
+
   var EXAMPLES = ["Should I put more money into Saab?", "Why did Boliden move?", "What do analysts say about Volvo?", "How is my portfolio doing?", "If I save 3 000 kr a month, when do I reach 500 000?", "Any insider trades in my stocks?", "Which stocks are highly recommended?"];
 
   function answer(question, ctx) {
     var q = String(question || "").trim(), ql = q.toLowerCase();
     if (!q) return { html: "", examples: EXAMPLES };
-    var stock = findStock(q, ctx);
+    var stocks = findStocks(q, ctx), stock = stocks[0] || null;
     if (has(ql, /insider|insyn|ledning|bought shares|köpt aktier|vd köp|ceo (buy|bought|sold)/)) return { html: insidersAnswer(ql, ctx, stock) };
-    if (has(ql, /short|blank/)) return { html: shortsAnswer(ql, ctx, stock) };
-    if (has(ql, /highly|best stocks|bästa|top stocks|starkast rekommend|mest rekommend/)) return { html: highlyAnswer(ql, ctx) };
-    if (has(ql, /goal|reach|save .* (a|per) month|a month|per month|spara|i månaden|mål|when will i/) && numbers(q).length && !has(ql, /should|buy|köpa|invest/)) return { html: goalAnswer(q, ctx) };
-    if (has(ql, /goal|reach|spara|mål|when will i/) && !stock) return { html: goalAnswer(q, ctx) };
-    if (stock && has(ql, /why|move|moved|happen|varför|hände|rasa|rusa|föll|steg|drop|jump/)) return { html: why(ql, ctx, stock) };
-    if (stock && has(ql, /analyst|rating|recommend|rekommend|riktkurs|target|bank/)) return { html: analystsAnswer(ql, ctx, stock) };
+    if (has(ql, /short|blank/)) return { html: (has(ql, /what (is|does|are)|mean|betyder|vad är|explain|förklara/) ? '<div class="ag-title">Short selling</div><p>Short selling means a fund borrows shares, sells them, and hopes to buy them back cheaper later. A high number (above about 2 % of the shares) means several big investors expect the price to fall. They are often wrong too, and when they buy back the price can jump.</p><hr class="ag-hr">' : "") + shortsAnswer(ql, ctx, stock) };
+    if (!stock && has(ql, /highly|best stock|bästa|top stock|starkast rekommend|mest rekommend|what (should|to|can) i buy|which stocks? (should|to)|vad ska jag köpa|vilken aktie|vilka aktier|recommend/)) return { html: highlyAnswer(ql, ctx) };
+    if (!stock && has(ql, /goal|reach|save .* (a|per) month|a month|per month|spara|i månaden|mål|when will i/) && numbers(q).length && !has(ql, /should|buy|köpa|invest/)) return { html: goalAnswer(q, ctx) };
+    if (!stock) { var t = topicAnswer(ql, ctx); if (t) return { html: t }; }
+    if (has(ql, /goal|reach|spara|mål|when will i|\bsave\b|saving|sparande/) && !stock) return { html: goalAnswer(q, ctx) };
+    var whyQ = has(ql, /why|move|moved|happen|varför|hände|rasa|rusa|föll|steg|drop|jump|going (up|down)|go (up|down)|fell|rose|crash/);
+    var anQ = has(ql, /analyst|rating|riktkurs|target|bank|what do .* say|vad säger|vad tycker/);
+    if (stocks.length >= 2 && !whyQ && !anQ) return { html: compare(q, ctx, stocks) };
+    if (stock && whyQ) return { html: stocks.slice(0, 3).map(function (s) { return why(ql, ctx, s); }).join('<hr class="ag-hr">') };
+    if (stock && anQ) return { html: stocks.slice(0, 3).map(function (s) { return analystsAnswer(ql, ctx, s); }).join('<hr class="ag-hr">') };
     if (stock) return { html: decision(q, ctx, stock) };
-    if (has(ql, /portfolio|portfölj|profit|vinst|my stocks|mina aktier|how am i|how is my|risk|spread|diversif|sprid/)) return { html: portfolioAnswer(ql, ctx) };
-    return { html: '<p class="meta">I didn\'t find a stock name or a topic I know in that. Try one of these:</p>', examples: EXAMPLES };
+    if (has(ql, /portfolio|portfölj|profit|vinst|my stocks|mina aktier|my holdings|how am i|how is my|how are my|risk|spread|diversif|sprid|innehav/)) return { html: portfolioAnswer(ql, ctx) };
+    var near = nearest(q, ctx);
+    if (near.length) return {
+      html: '<p class="meta">I\'m not sure which stock you mean. Did you mean ' + near.map(function (c) { return "<b>" + esc(short(c.name)) + "</b>"; }).join(" or ") + "?</p>",
+      examples: near.map(function (c) { return (stocks.length ? "" : "Tell me about ") + short(c.name); }).concat(near.length >= 2 ? [short(near[0].name) + " or " + short(near[1].name) + "?"] : [])
+    };
+    return { html: '<p class="meta">I didn\'t find a stock name or a topic I know in that. You can name one or two stocks (spelling mistakes are fine), or try one of these:</p>', examples: EXAMPLES };
   }
 
-  root.SNAgent = { answer: answer, examples: EXAMPLES, stockFacts: stockFacts };
+  root.SNAgent = { answer: answer, examples: EXAMPLES, stockFacts: stockFacts, findStocks: findStocks };
 })(window);
