@@ -295,18 +295,21 @@ def find_name(company, idx):
     return None
 
 
-def mentions(title, idx):
-    t = " " + re.sub(r"[^a-z0-9åäöéü ]", " ", title.lower()) + " "
+US_NAMES = {"Apple", "Microsoft", "Nvidia", "Amazon", "Alphabet", "Meta", "Tesla", "Spotify", "Berkshire Hathaway B"}
+
+
+def mentions(title, idx, only=None):
+    # Case-sensitive on purpose: "Investor" (the company) but not "investor" (a person).
+    t = " " + re.sub(r"[^\wåäöÅÄÖéü ]", " ", title) + " "
     found = []
     for k, n in idx.items():
-        if len(k) < 4:
+        if len(k) < 4 or (only and n not in only):
             continue
-        words = n.lower().replace("&", "").split()
-        if len(words) > 1 and words[-1] in ("a", "b", "c", "d", "sdb"):
+        words = n.replace("&", "").split()
+        if len(words) > 1 and words[-1].lower() in ("a", "b", "c", "d", "sdb"):
             words = words[:-1]
-        base = " ".join(words)
-        base = re.sub(r"[^a-z0-9åäöéü ]", " ", base).strip()
-        if len(base) >= 4 and f" {base} " in t and n not in found:
+        base = re.sub(r"[^\wåäöÅÄÖéü ]", " ", " ".join(words)).strip()
+        if len(base) >= 4 and (f" {base} " in t or f" {base.upper()} " in t or (base == "Alphabet" and " Google " in t)) and n not in found:
             found.append(n)
     return found[:4]
 
@@ -326,6 +329,27 @@ def price_info(name, stocks, target):
         except ValueError:
             pass
     return txt, up
+
+
+def placera_telegram(page):
+    """Finwire wire headlines from placera.se/telegram (the page has no RSS feed)."""
+    out, seen = [], set()
+    for m in re.finditer(r'href="(/telegram/[a-z0-9\-]+-(\d{8}))"[^>]*>(.*?)</a>', page, re.S):
+        url, day, inner = m.group(1), m.group(2), m.group(3)
+        if url in seen:
+            continue
+        texts = [html.unescape(x).strip() for x in re.findall(r">([^<>]{12,300})<", ">" + inner + "<")]
+        title = max(texts, key=len) if texts else ""
+        if not title:
+            continue
+        seen.add(url)
+        when = datetime.strptime(day, "%Y%m%d").replace(tzinfo=timezone.utc)
+        tm = re.search(r"(\d{1,2}):(\d{2})", inner)
+        if tm:
+            # Swedish time on the page; winter UTC+1
+            when = when.replace(hour=int(tm.group(1)), minute=int(tm.group(2))) - __import__("datetime").timedelta(hours=1)
+        out.append({"title": title, "url": "https://www.placera.se" + url, "time": when, "publisher": "", "source": "Placera (Finwire)", "sourceId": "placera-wire"})
+    return out
 
 
 def main():
@@ -353,6 +377,15 @@ def main():
                 status[sid] = f"empty {u}"
             except Exception as e:
                 status[sid] = f"{type(e).__name__}: {str(e)[:80]} ({u})"
+    try:
+        page = fetch("https://www.placera.se/telegram").decode("utf-8", "replace")
+        if os.environ.get("NEWS_DEBUG"):
+            open(os.path.join(os.path.dirname(out_path), "debug-placera.html"), "w", encoding="utf-8").write(page[:400000])
+        got = placera_telegram(page)
+        raw_items += got
+        status["placera-wire"] = f"ok {len(got)} from page"
+    except Exception as e:
+        status["placera-wire"] = f"{type(e).__name__}: {str(e)[:80]}"
     us = [n for n, s in stocks.items() if s["symbol"] and "." not in s["symbol"] and not s["symbol"].startswith("^")]
     if us:
         try:
@@ -374,7 +407,7 @@ def main():
         nid = hashlib.sha1(re.sub(r"\W", "", title.lower()).encode()).hexdigest()[:12]
         entry = news.get(nid) or {"id": nid, "title": title, "url": it["url"], "source": it["source"], "sourceId": it["sourceId"],
                                   "time": when.strftime("%Y-%m-%dT%H:%M:%SZ"), "seen": now.strftime("%Y-%m-%dT%H:%M:%SZ")}
-        entry["companies"] = mentions(title, idx)
+        entry["companies"] = mentions(title, idx, US_NAMES if it["sourceId"] == "yahoo" else None)
         r = parse_rating(title)
         if it["sourceId"] == "yahoo" and not entry["companies"]:
             continue

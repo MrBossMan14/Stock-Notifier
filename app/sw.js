@@ -1,8 +1,8 @@
 // Stock Notifier phone app: works offline with the last data it saw, and shows notifications.
 // Always tries the network first, so new versions and prices show up right away.
-var CACHE = "sn-phone-10";
+var CACHE = "sn-phone-11";
 var STATE = "sn-state";
-var SHELL = ["./", "index.html", "phone.css", "phone.js", "snchart.js", "snqr.js", "snstocks.js", "snbudget.js", "snsync.js", "snconfig.js", "manifest.webmanifest", "icons/icon-192.png", "icons/favicon.png"];
+var SHELL = ["./", "index.html", "phone.css", "phone.js", "snchart.js", "snqr.js", "snstocks.js", "snlive.js", "snbudget.js", "snsync.js", "snconfig.js", "manifest.webmanifest", "icons/icon-192.png", "icons/favicon.png"];
 
 self.addEventListener("install", function (e) {
   e.waitUntil(caches.open(CACHE).then(function (c) { return c.addAll(SHELL); }).then(function () { return self.skipWaiting(); }));
@@ -61,8 +61,31 @@ function checkFeed() {
   }).catch(function () { });
 }
 
+// Live news about the stocks you own (names are stored by the app); one notification per new headline.
+function checkLive() {
+  return getState("notify").then(function (on) {
+    if (on !== "1") return;
+    return Promise.all([getState("names"), getState("liveSeen")]).then(function (st) {
+      var names = []; try { names = JSON.parse(st[0] || "[]"); } catch (x) { }
+      var seen = {}; (st[1] || "").split(",").forEach(function (id) { if (id) seen[id] = 1; });
+      if (!names.length) return;
+      return fetch("https://raw.githubusercontent.com/MrBossMan14/Stock-Notifier/live/live.json?t=" + Date.now(), { cache: "no-store" }).then(function (r) { return r.json(); }).then(function (l) {
+        var norm = function (n) { return String(n || "").toLowerCase().replace(/&/g, "").replace(/\s+(a|b|c|d|sdb)$/, "").replace(/[^a-z0-9åäöéü]/g, ""); };
+        var mine = names.map(norm).filter(function (n) { return n.length >= 3; });
+        var fresh = (l.news || []).filter(function (n) {
+          return !seen[n.id] && Date.now() - Date.parse(n.time) < 6 * 3600e3 && (n.companies || []).some(function (c) { c = norm(c); return mine.some(function (m) { return c === m || c.indexOf(m) === 0 || m.indexOf(c) === 0; }); });
+        });
+        var ids = Object.keys(seen).concat((l.news || []).map(function (n) { return n.id; }));
+        return setState("liveSeen", ids.slice(-600).join(",")).then(function () {
+          return Promise.all(fresh.slice(0, 3).map(function (n) { return show((n.companies && n.companies[0]) || "Stock news", n.summary || n.title, "live-" + n.id); }));
+        });
+      });
+    });
+  }).catch(function () { });
+}
+
 self.addEventListener("periodicsync", function (e) {
-  if (e.tag === "weekly-update") e.waitUntil(checkFeed());
+  if (e.tag === "weekly-update") e.waitUntil(Promise.all([checkFeed(), checkLive()]));
 });
 
 // Pushed messages (from the Stock Notifier server, when set up)
@@ -74,7 +97,8 @@ self.addEventListener("push", function (e) {
 
 self.addEventListener("message", function (e) {
   var m = e.data || {};
-  if (m.type === "notify-on") e.waitUntil(setState("notify", m.on ? "1" : "").then(function () { return m.lastId ? setState("lastId", m.lastId) : null; }));
+  if (m.type === "notify-on") e.waitUntil(setState("notify", m.on ? "1" : "").then(function () { return m.lastId ? setState("lastId", m.lastId) : null; })
+    .then(function () { return m.names ? setState("names", JSON.stringify(m.names)) : null; }));
   if (m.type === "check") e.waitUntil(checkFeed());
 });
 

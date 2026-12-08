@@ -21,7 +21,7 @@
   // ------------------------------------------------------------ state
 
   var D = load();
-  var analysts = null, stockFilter = "all", stockQuery = "", openStock = "", stockPeriod = "year";
+  var live = null, liveMine = true, analysts = null, stockFilter = "all", stockQuery = "", openStock = "", stockPeriod = "year";
   var STOCK_PERIODS = [["today", "Today"], ["week", "Week"], ["month", "Month"], ["year", "Year"], ["5y", "5 years"]];
   var latest = null, prices = null, charts = null, tab = "home", installEvent = null;
   var PERIODS = [["today", "Today"], ["week", "Week"], ["month", "Month"], ["year", "Year"], ["overall", "Overall"]];
@@ -38,6 +38,8 @@
     d.installHidden = !!d.installHidden;
     d.period = d.period || "today";
     d.budget = d.budget || { amount: 0, method: "equal", picks: [] };
+    d.liveSeen = Array.isArray(d.liveSeen) ? d.liveSeen : [];
+    d.moveSeen = d.moveSeen || {};
     return d;
   }
   var applying = false;
@@ -367,15 +369,81 @@
     return "<h1>" + hi + '</h1><p class="lead">Your savings and the market this week.</p>' + installCard() + notifyCard(false) + hero +
       '<div class="tiles"><div class="tile blue"><div class="t">Next update</div><div class="v">' + nextFriday() + '</div></div>' +
       '<div class="tile teal"><div class="t">Holdings</div><div class="v">' + D.holdings.length + "</div></div></div>" +
-      goalCard(false) +
+      goalCard(false) + liveCard(4, true) +
       (u ? updateCard(u, 3) : '<section class="card"><div class="empty">The weekly update arrives every Friday at 09:00.</div></section>') +
       '<p class="disc" style="text-align:center">Values marked ≈ are approximate. Not financial advice.</p>';
+  }
+
+  // ------------------------------------------------------------ live news (checked every 5 minutes, no AI)
+
+  function mergedAnalysts() { return window.SNLive && live ? SNLive.merge(analysts, live) : analysts; }
+  function myNames() {
+    return D.holdings.filter(function (h) { return h.type !== "Cash"; }).map(function (h) { return h.name; });
+  }
+  function liveItems(onlyMine) {
+    if (!live || !live.news) return [];
+    var names = myNames();
+    return live.news.filter(function (n) { return !onlyMine || SNLive.mine(n, names); });
+  }
+  function liveCard(limit, home) {
+    if (!window.SNLive) return "";
+    var mine = liveItems(true), all = liveItems(false);
+    var show = home ? mine : (liveMine && D.holdings.length ? mine : all);
+    if (home && !mine.length) return "";
+    var when = live && live.updated ? SNLive.ago(live.updated) : "";
+    var seg = home ? "" : '<div class="seg">' + [["mine", "For you"], ["all", "All news"]].map(function (p) {
+      return '<button class="' + ((p[0] === "mine") === (liveMine && !!D.holdings.length) ? "on" : "") + '" data-live="' + p[0] + '">' + p[1] + (p[0] === "mine" && mine.length ? " (" + mine.length + ")" : "") + "</button>";
+    }).join("") + "</div>";
+    return '<section class="card live"><div class="head"><div><h2><span class="live-dot"></span>' + (home ? "News about your stocks" : "Live news") + '</h2><div class="sub">Checked every 5 minutes' + (when ? " \u00b7 last " + when : "") + "</div></div></div>" + seg +
+      (show.length ? SNLive.rowsHtml(show.slice(0, limit), myNames()) : '<div class="empty">' + (live ? (liveMine && D.holdings.length ? "No news about your stocks in the last 3 days." : "No news right now.") : "Loading news...") + "</div>") +
+      (show.length > limit ? '<div class="meta" style="margin-top:6px">' + (show.length - limit) + " more in the last 3 days</div>" : "") +
+      '<p class="disc">Headlines from Placera, Finwire, Affärsvärlden, Google News and Yahoo Finance. Analyst ratings are their opinions, not advice.</p></section>';
+  }
+  function refreshLive() {
+    if (!window.SNLive) return Promise.resolve();
+    return SNLive.load().then(function (l) {
+      live = l;
+      try { localStorage.setItem(KEY + "-live", JSON.stringify(l)); } catch (e) { }
+      notifyLive();
+      if (!$("sheet-wrap").innerHTML && (tab === "updates" || tab === "home" || tab === "stocks")) render();
+    }).catch(function () { });
+  }
+  // A phone notification for new headlines about what you own, and for big moves today (once per stock per day).
+  function notifyLive() {
+    if (!live) return;
+    var names = myNames(), fresh = [];
+    var seen = {}; D.liveSeen.forEach(function (id) { seen[id] = 1; });
+    var first = !D.liveSeen.length;
+    (live.news || []).forEach(function (n) {
+      if (seen[n.id]) return;
+      D.liveSeen.push(n.id);
+      if (!first && SNLive.mine(n, names) && Date.now() - Date.parse(n.time) < 6 * 3600e3) fresh.push(n);
+    });
+    if (D.liveSeen.length > 600) D.liveSeen = D.liveSeen.slice(-600);
+    var moves = SNLive.bigMoves(prices, D.holdings, 3).filter(function (m) {
+      var k = m.name + "|" + m.day, sign = m.pct >= 0 ? "+" : "-";
+      if (D.moveSeen[k] === sign) return false;
+      D.moveSeen[k] = sign; return true;
+    });
+    Object.keys(D.moveSeen).forEach(function (k) { if (k.split("|")[1] < new Date(Date.now() - 3 * 864e5).toISOString().slice(0, 10)) delete D.moveSeen[k]; });
+    save();
+    if (!notifyOn() || (!fresh.length && !moves.length)) return;
+    navigator.serviceWorker.ready.then(function (reg) {
+      fresh.slice(0, 3).forEach(function (n) {
+        reg.showNotification((n.companies && n.companies[0]) || "Stock news", { body: n.summary || n.title, icon: "icons/icon-192.png", badge: "icons/favicon.png", tag: "live-" + n.id, data: { url: "./#updates" } });
+      });
+      moves.forEach(function (m) {
+        reg.showNotification(m.name + " " + (m.pct >= 0 ? "+" : "\u2212") + Math.abs(m.pct).toFixed(1) + "% today", {
+          body: m.name + " is at " + m.price.toLocaleString("sv-SE", { maximumFractionDigits: 2 }) + " " + (m.currency === "SEK" ? "kr" : m.currency) + ", " + (m.pct >= 0 ? "up" : "down") + " " + Math.abs(m.pct).toFixed(1) + "% since yesterday's close.",
+          icon: "icons/icon-192.png", badge: "icons/favicon.png", tag: "move-" + m.name, data: { url: "./#portfolio" } });
+      });
+    }).catch(function () { });
   }
 
   function viewUpdates() {
     var list = updatesList();
     setTimeout(function () { markSeen(); renderBadge(); }, 600);
-    return '<h1>Updates</h1><p class="lead">Every Friday at 09:00, filtered by your topics and holdings.</p>' +
+    return '<h1>Updates</h1><p class="lead">Live news every 5 minutes, and the full update every Friday at 09:00.</p>' + liveCard(12, false) +
       (list.length ? list.map(function (u) { return updateCard(u, 0); }).join("") : '<section class="card"><div class="empty">No updates yet. Pull down or tap refresh.</div></section>');
   }
 
@@ -444,7 +512,7 @@
   function stockItems() {
     if (!window.SNStocks) return [];
     var q = normName(stockQuery);
-    return SNStocks.list(analysts, prices).filter(function (it) {
+    return SNStocks.list(mergedAnalysts(), prices).filter(function (it) {
       if (stockFilter === "high" && it.label !== "high") return false;
       if (stockFilter === "rec" && it.label !== "rec") return false;
       if (stockFilter === "not" && it.label !== "not" && it.label !== "mixed") return false;
@@ -461,7 +529,7 @@
       (L.text ? '<span class="pill ' + L.cls + '">' + L.text + "</span>" : '<span class="meta">' + (it.views.length ? "Hold" : "") + "</span>") + "</button>";
     if (open) {
       html += '<div class="views-box">' + stockChartHtml(it) + '<div class="meta" style="margin:8px 0 2px;font-weight:600">What analysts said</div>' + (it.views.length ? it.views.map(function (v) {
-        return '<div class="view"><span class="vk ' + v.kind + '"></span><div><b>' + esc(v.firm) + "</b>: " + esc(v.rating) + (v.target ? ", target " + esc(v.target) : "") +
+        return '<div class="view"><span class="vk ' + v.kind + '"></span><div>' + (v.summary ? esc(v.summary) : "<b>" + esc(v.firm) + "</b>: " + esc(v.rating) + (v.target ? ", target " + esc(v.target) : "")) +
           '<div class="meta">' + esc(SNStocks.fmtDate(v.date)) + (v.url ? ' \u00b7 <a href="' + esc(v.url) + '" target="_blank" rel="noopener">' + esc(v.source) + "</a>" : "") + "</div></div></div>";
       }).join("") : '<div class="meta">No analyst ratings reported in the last 2 weeks.</div>') +
         '<div class="btn-row">' + (it.symbol && prices.quotes[it.symbol] ? '<button class="btn" data-badd="' + esc(it.symbol) + '">' + (inBudget(it.symbol) ? "\u2713 In budget" : "+ Add to budget") + "</button>" : "") +
@@ -482,7 +550,7 @@
   function drawStockChart() {
     var el = $("stock-chart");
     if (!el) return;
-    var it = SNStocks.list(analysts, prices).filter(function (x) { return (x.symbol || x.name) === openStock; })[0];
+    var it = SNStocks.list(mergedAnalysts(), prices).filter(function (x) { return (x.symbol || x.name) === openStock; })[0];
     var r = it && SNChart.buildStock(it.symbol, prices.quotes, charts, stockPeriod);
     if (r) SNChart.draw(el, r, { height: 150, percent: true, format: function (n) { return SNChart.fmtPrice(n, it.currency); } });
   }
@@ -497,7 +565,7 @@
   function budgetPlan() {
     var owned = {};
     D.holdings.forEach(function (h) { if (h.ticker) owned[h.ticker] = (owned[h.ticker] || 0) + value(h); });
-    return SNBudget.plan(D.budget, { quotes: prices.quotes, fx: prices.fx, charts: charts, stocks: SNStocks.list(analysts, prices), portfolioTotal: total(), owned: owned });
+    return SNBudget.plan(D.budget, { quotes: prices.quotes, fx: prices.fx, charts: charts, stocks: SNStocks.list(mergedAnalysts(), prices), portfolioTotal: total(), owned: owned });
   }
   function budgetCard() {
     var B = D.budget;
@@ -720,13 +788,15 @@
     }).catch(function () { if (userAsked) toast("Offline: showing what was saved"); });
     var p3 = getJson(CHARTS).then(function (c) { charts = c; }).catch(function () { });
     var p4 = getJson(ANALYSTS).then(function (a) { analysts = a; }).catch(function () { });
-    return Promise.all([p1, p2, p3, p4]).then(function () {
+    var p5 = window.SNLive ? SNLive.load().then(function (l) { live = l; try { localStorage.setItem(KEY + "-live", JSON.stringify(l)); } catch (e) { } }).catch(function () { }) : null;
+    return Promise.all([p1, p2, p3, p4, p5]).then(function () {
       var changed = false;
       D.holdings.forEach(function (h) { var b = h.ticker + "|" + h.shares; link(h); if (b !== h.ticker + "|" + h.shares) changed = true; });
       save(); btn.classList.remove("spin");
       if (!$("sheet-wrap").innerHTML) render();
       checkGoal();
-      if (D.notify) toSw({ type: "notify-on", on: notifyOn(), lastId: D.seen || "" });
+      if (D.notify) toSw({ type: "notify-on", on: notifyOn(), lastId: D.seen || "", names: myNames() });
+      notifyLive();
       if (userAsked) toast("Up to date");
     });
   }
@@ -743,7 +813,7 @@
         var sym = bb.getAttribute("data-badd"), at = -1;
         B.picks.forEach(function (p, i) { if (p.symbol === sym) at = i; });
         if (at >= 0) B.picks.splice(at, 1);
-        else { var si = SNStocks.list(analysts, prices).filter(function (x) { return x.symbol === sym; })[0]; B.picks.push({ symbol: sym, name: si ? si.name : sym, horizon: "long", own: 0 }); toast("Added to your budget plan"); }
+        else { var si = SNStocks.list(mergedAnalysts(), prices).filter(function (x) { return x.symbol === sym; })[0]; B.picks.push({ symbol: sym, name: si ? si.name : sym, horizon: "long", own: 0 }); toast("Added to your budget plan"); }
       } else if (bb.hasAttribute("data-bmethod")) B.method = bb.getAttribute("data-bmethod");
       else if (bb.hasAttribute("data-bhz")) { var pk = B.picks[+bb.getAttribute("data-bhz")]; pk.horizon = pk.horizon === "short" ? "long" : "short"; }
       else if (bb.hasAttribute("data-bremove")) B.picks.splice(+bb.getAttribute("data-bremove"), 1);
@@ -755,10 +825,12 @@
     if (sf) { stockFilter = sf.getAttribute("data-sfilter"); render(); return; }
     var as = e.target.closest("[data-add-stock]");
     if (as) {
-      var key = as.getAttribute("data-add-stock"), it = SNStocks.list(analysts, prices).filter(function (x) { return (x.symbol || x.name) === key; })[0];
+      var key = as.getAttribute("data-add-stock"), it = SNStocks.list(mergedAnalysts(), prices).filter(function (x) { return (x.symbol || x.name) === key; })[0];
       if (it) openSheet(-1, { name: it.name, ticker: it.symbol, type: it.type || "Swedish stock" });
       return;
     }
+    var lb = e.target.closest("[data-live]");
+    if (lb) { liveMine = lb.getAttribute("data-live") === "mine"; render(); return; }
     var pb = e.target.closest("[data-period]");
     if (pb && !pb.closest("#sheet-wrap")) { D.period = pb.getAttribute("data-period"); save(); render(); return; }
     var t = e.target.closest("[data-tab],[data-tab-go],[data-goal],[data-topic],[data-edit],[data-act]");
@@ -818,6 +890,8 @@
     }
   });
   document.addEventListener("visibilitychange", function () { if (!document.hidden) refresh(false); });
+  setInterval(function () { if (!document.hidden) refreshLive(); }, 5 * 60 * 1000);
+  try { live = JSON.parse(localStorage.getItem(KEY + "-live") || "null"); } catch (e) { live = null; }
   window.addEventListener("beforeinstallprompt", function (e) { e.preventDefault(); installEvent = e; if (tab === "home") render(); });
   window.addEventListener("appinstalled", function () { installEvent = null; D.installHidden = true; save(); render(); });
 
