@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-08T21:44:27Z",
+"updated": "2026-12-08T21:54:09Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -11,11 +11,31 @@
 "gnews-target": "ok 9 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-upgrade": "ok 10 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-cover": "ok 9 from https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-market": "ok 29 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-market": "ok 28 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
-"yahoo": "ok 20"
+"yahoo": "ok 20",
+"fi-insiders": "ok 50",
+"fi-shorts": "ok 331"
 },
 "news": [
+{
+"id": "87e120ec4961",
+"title": "Chance of an AI accident 'is growing,' Microsoft president explains",
+"url": "https://finance.yahoo.com/video/chance-of-an-ai-accident-is-growing-microsoft-president-explains-214550924.html?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-08T21:45:50Z",
+"seen": "2026-12-08T21:54:09Z",
+"companies": [
+"Microsoft"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Microsoft": 0
+}
+},
 {
 "id": "5212980fd862",
 "title": "US Equity Markets End Higher Amid Gains in Technology Stocks Ahead of Nvidia's Quarterly Result Deadline",
@@ -6813,20 +6833,6 @@
 "effects": {
 "Tesla": 0
 }
-},
-{
-"id": "89c7d323d807",
-"title": "SBB:s förslag om återköp och inlösen av D-aktier faller",
-"url": "https://www.placera.se/nyheter/sbb-s-forslag-om-aterkop-och-inlosen-av-d-aktier-faller-2026-12-07",
-"source": "Placera",
-"sourceId": "placera",
-"time": "2026-12-07T10:49:55Z",
-"seen": "2026-12-08T13:44:17Z",
-"companies": [],
-"kind": "news",
-"cause": "Dividend or buyback",
-"effect": -1,
-"effects": {}
 }
 ],
 "ratings": [
@@ -8087,20 +8093,6 @@
 "prev": 1.8,
 "changed": "2026-12-08"
 },
-"Ncab": {
-"pct": 0.4,
-"date": "2026-12-08",
-"issuer": "NCAB Group AB (publ)",
-"prev": 0.3,
-"changed": "2026-12-08"
-},
-"Mips": {
-"pct": 9.72,
-"date": "2026-12-07",
-"issuer": "Mips AB",
-"prev": 9.82,
-"changed": "2026-12-08"
-},
 "Swedish Orphan Biovitrum": {
 "pct": 1.55,
 "date": "2026-12-07",
@@ -8516,6 +8508,13 @@
 "date": "2026-12-03",
 "issuer": "New Wave Group AB"
 },
+"Mips": {
+"pct": 9.82,
+"date": "2026-12-07",
+"issuer": "Mips AB",
+"prev": 9.72,
+"changed": "2026-12-08"
+},
 "Vicore Pharma": {
 "pct": 6.45,
 "date": "2026-12-07",
@@ -8565,6 +8564,13 @@
 "pct": 0.8,
 "date": "2026-12-04",
 "issuer": "Guldbrev Holding AB (publ)"
+},
+"Ncab": {
+"pct": 0.3,
+"date": "2026-11-30",
+"issuer": "NCAB Group AB (publ)",
+"prev": 0.4,
+"changed": "2026-12-08"
 },
 "Beijer Ref B": {
 "pct": 7.89,
@@ -9744,6 +9750,22 @@
 },
 "shortChanges": [
 {
+"id": "6e7ef40e0f70",
+"name": "Ncab",
+"from": 0.4,
+"to": 0.3,
+"date": "2026-11-30",
+"seen": "2026-12-08T21:54:09Z"
+},
+{
+"id": "9f8b0b832a8a",
+"name": "Mips",
+"from": 9.72,
+"to": 9.82,
+"date": "2026-12-07",
+"seen": "2026-12-08T21:54:09Z"
+},
+{
 "id": "f96c4221b930",
 "name": "Mips",
 "from": 9.82,
@@ -10092,6 +10114,6 @@
 "sell": 0
 }
 },
-"fiAt": "2026-12-08T21:39:23Z",
+"fiAt": "2026-12-08T21:54:09Z",
 "checked": "2026-12-08T21:00:00Z"
 }
