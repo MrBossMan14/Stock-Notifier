@@ -71,9 +71,9 @@ function checkLive() {
       if (!names.length) return;
       return fetch("https://raw.githubusercontent.com/MrBossMan14/Stock-Notifier/live/live.json?t=" + Date.now(), { cache: "no-store" }).then(function (r) { return r.json(); }).then(function (l) {
         var norm = function (n) { return String(n || "").toLowerCase().replace(/&/g, "").replace(/\s+(a|b|c|d|sdb)$/, "").replace(/[^a-z0-9åäöéü]/g, ""); };
-        var mine = names.map(norm).filter(function (n) { return n.length >= 3; });
+        var mine = names.map(norm).filter(function (n) { return n.length >= 2; });
         var fresh = (l.news || []).filter(function (n) {
-          return !seen[n.id] && Date.now() - Date.parse(n.time) < 6 * 3600e3 && (n.companies || []).some(function (c) { c = norm(c); return mine.some(function (m) { return c === m || c.indexOf(m) === 0 || m.indexOf(c) === 0; }); });
+          return !seen[n.id] && Date.now() - Date.parse(n.time) < 6 * 3600e3 && (n.companies || []).some(function (c) { c = norm(c); return mine.some(function (m) { return c === m; }); });
         });
         var ids = Object.keys(seen).concat((l.news || []).map(function (n) { return n.id; }));
         return setState("liveSeen", ids.slice(-600).join(",")).then(function () {

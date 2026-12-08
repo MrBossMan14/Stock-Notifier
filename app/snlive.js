@@ -12,7 +12,8 @@
     });
   }
   function norm(n) { return String(n || "").toLowerCase().replace(/&/g, "").replace(/\s+(a|b|c|d|sdb)$/, "").replace(/[^a-z0-9åäöéü]/g, ""); }
-  function same(a, b) { a = norm(a); b = norm(b); return a.length >= 3 && b.length >= 3 && (a === b || a.indexOf(b) === 0 || b.indexOf(a) === 0); }
+  // Same company? "Saab B" = "Saab" = "SAAB", but "Avanza" (the bank) is not "Avanza Global" (a fund).
+  function same(a, b) { a = norm(a); b = norm(b); return a.length >= 2 && a === b; }
   function cap(s) { return s ? s.charAt(0).toUpperCase() + s.slice(1) : s; }
 
   // The weekly analyst list with the newer live ratings added. A firm's newest rating replaces its older one.
@@ -50,7 +51,7 @@
   function rowsHtml(items, names) {
     return items.map(function (n) {
       var own = names && mine(n, names);
-      return '<div class="live-row' + (own ? " own" : "") + (n.kind === "rating" ? " rating" : "") + '">' +
+      return '<div class="live-row' + (own ? " mine" : "") + (n.kind === "rating" ? " rating" : "") + '">' +
         '<div class="live-text">' + esc(n.summary || n.title) + "</div>" +
         '<div class="live-meta">' + (own ? '<span class="live-tag">Yours</span>' : "") + esc(ago(n.time)) + " · " +
         '<a href="' + esc(n.url) + '" target="_blank" rel="noopener">' + esc(n.source) + "</a></div></div>";

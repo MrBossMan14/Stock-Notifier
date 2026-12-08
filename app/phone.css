@@ -212,8 +212,8 @@ label.f { display: block; font-size: 12px; font-weight: 600; color: var(--ink-2)
 .live-row { padding: 8px 0; border-top: 1px solid var(--line); }
 .live-row:first-of-type { border-top: 0; }
 .live-row .live-text { font-size: 13.5px; line-height: 1.38; color: var(--ink); }
-.live-row.rating .live-text::before { content: "Analyst \00b7 "; font-weight: 700; color: #c26a1f; }
-.live-row.own { background: linear-gradient(90deg, #eef6ff, transparent); margin: 0 -8px; padding-left: 8px; padding-right: 8px; border-radius: 8px; }
+.live-row.rating .live-text::before { content: "Analyst \00b7\00a0"; font-weight: 700; color: #c26a1f; }
+.live-row.mine { background: linear-gradient(90deg, #eef6ff, transparent); margin: 0 -8px; padding-left: 8px; padding-right: 8px; border-radius: 8px; }
 .live-meta { color: var(--muted); font-size: 11.5px; margin-top: 2px; }
 .live-meta a { color: var(--muted); }
 .live-tag { background: var(--blue-soft); color: var(--blue-ink); font-weight: 700; border-radius: 999px; padding: 0 6px; margin-right: 6px; font-size: 10.5px; }
