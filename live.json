@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-08T16:28:04Z",
+"updated": "2026-12-08T16:58:29Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -7,15 +7,397 @@
 "realtid": "ok 10 from https://www.realtid.se/feed/",
 "affarsvarlden": "HTTPError: HTTP Error 404: Not Found (https://www.affarsvarlden.se/rss)",
 "borsvarlden": "HTTPError: HTTP Error 404: Not Found (https://borsvarlden.com/feed.xml)",
-"gnews-ratings": "ok 10 from https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-target": "ok 8 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-ratings": "ok 9 from https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-target": "ok 9 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-upgrade": "ok 10 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-cover": "ok 9 from https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-market": "ok 29 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-cover": "ok 10 from https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-market": "ok 31 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
-"yahoo": "ok 19"
+"yahoo": "ok 20"
 },
 "news": [
+{
+"id": "68d57b35a143",
+"title": "Stockholmsbörsen stängde kring nollan – Rusta rusade",
+"url": "https://www.placera.se/nyheter/stockholmsborsen-stangde-kring-nollan-rusta-rusade-2026-12-08",
+"source": "Placera",
+"sourceId": "placera",
+"time": "2026-12-08T16:47:49Z",
+"seen": "2026-12-08T16:58:29Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": -1,
+"effects": {}
+},
+{
+"id": "86fbc7a0ada3",
+"title": "Ståljättens besked får aktien att falla – lägre resultat än väntat",
+"url": "https://www.realtid.se/bors-finans/staljattens-besked-far-aktien-att-falla-lagre-resultat-an-vantat/",
+"source": "Realtid (Finwire)",
+"sourceId": "realtid",
+"time": "2026-12-08T16:47:00Z",
+"seen": "2026-12-08T16:58:29Z",
+"companies": [],
+"kind": "news",
+"cause": "Quarterly report",
+"effect": 0,
+"effects": {}
+},
+{
+"id": "f991e9a137ed",
+"title": "Nvidia needs to make its valuation look cheap again: 3 charts to watch",
+"url": "https://finance.yahoo.com/video/nvidia-needs-to-make-its-valuation-look-cheap-again-3-charts-to-watch-164320874.html?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-08T16:43:20Z",
+"seen": "2026-12-08T16:58:29Z",
+"companies": [
+"Nvidia"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Nvidia": 0
+}
+},
+{
+"id": "7a43b041271a",
+"title": "Update: Amazon.com, Microsoft Cloud Services Placed Under European Commission 'Big Tech' Rules",
+"url": "https://finance.yahoo.com/technology/articles/amazon-com-microsoft-cloud-services-163836864.html?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-08T16:38:36Z",
+"seen": "2026-12-08T16:58:29Z",
+"companies": [
+"Microsoft",
+"Amazon"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Microsoft": 0,
+"Amazon": 0
+}
+},
+{
+"id": "c3665c3461b9",
+"title": "Stockholmsbörsen stängde oregelbundet, Boliden sjönk medan Rusta rusade",
+"url": "https://www.placera.se/telegram/stockholmsborsen-stangde-oregelbundet-boliden-sjonk-medan-rusta-rusade-20261208",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-08T16:37:56Z",
+"seen": "2026-12-08T16:58:29Z",
+"companies": [
+"Boliden"
+],
+"kind": "news",
+"cause": "News",
+"effect": -1,
+"effects": {
+"Boliden": -1
+}
+},
+{
+"id": "a117d4c8cc82",
+"title": "Storägaren Christen Sveaas har exponering mot 15,5 procent av aktierna i Intrum",
+"url": "https://www.placera.se/telegram/intrum-storagaren-christen-sveaas-har-exponering-mot-15-5-procent-av-aktierna-i-intrum-20261208",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-08T16:37:10Z",
+"seen": "2026-12-08T16:58:29Z",
+"companies": [
+"Intrum"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Intrum": 0
+}
+},
+{
+"id": "11d4d9153e61",
+"title": "Luften gick ur börsen – Rusta rapportrusade",
+"url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5GZGFLWjlkY3g0amd0X3JsOHNyRmJ1X3FDZ3ZQUWpSMHJ3dkFBLVdZUVlUcG5wTzdaSUNwNVlGMElMRmJfNlNtQWxEa1RGN1hHZi1XLURDZi1zU0Rpa0VmMFVHZFhOMkxvZVUyNTJnd19BTmc?oc=5",
+"source": "DI",
+"sourceId": "gnews-market",
+"time": "2026-12-08T16:34:25Z",
+"seen": "2026-12-08T16:58:29Z",
+"companies": [],
+"kind": "news",
+"cause": "Quarterly report",
+"effect": 0,
+"effects": {}
+},
+{
+"id": "78ce70f0f1ce",
+"title": "Budgivaren Telenor ökar sitt ägande i Bahnhof till knappt 96 procent",
+"url": "https://www.placera.se/telegram/bahnhof-budgivaren-telenor-okar-sitt-agande-i-bahnhof-till-knappt-96-procent-20261208",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-08T16:34:15Z",
+"seen": "2026-12-08T16:58:29Z",
+"companies": [
+"Bahnhof",
+"Telenor"
+],
+"kind": "news",
+"cause": "News",
+"effect": 1,
+"effects": {
+"Bahnhof": 1,
+"Telenor": 1
+}
+},
+{
+"id": "9f74c6f8a420",
+"title": "UPPGÅNG KOM AV SIG, BOLIDEN BACKADE, OMXS30 -0,1%",
+"url": "https://www.placera.se/telegram/borsen-uppgang-kom-av-sig-boliden-backade-omxs30-0-1-20261208",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-08T16:34:14Z",
+"seen": "2026-12-08T16:58:29Z",
+"companies": [
+"Boliden",
+"SKF Vertevo A",
+"SKF Vertevo",
+"H\\u0026M",
+"Rusta",
+"Biogaia",
+"Thule"
+],
+"kind": "news",
+"cause": "News",
+"effect": 1,
+"effects": {
+"Boliden": 1,
+"SKF Vertevo A": 1,
+"SKF Vertevo": 1,
+"H\\u0026M": 1,
+"Rusta": 1,
+"Biogaia": 1,
+"Thule": 1
+}
+},
+{
+"id": "c337619543b1",
+"title": "STÄNGDE LÄGRE, FORDONSAKTIER NED, STOXX 600 -0,3%",
+"url": "https://www.placera.se/telegram/europaborser-stangde-lagre-fordonsaktier-ned-stoxx-600-0-3-20261208",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-08T16:33:51Z",
+"seen": "2026-12-08T16:58:29Z",
+"companies": [
+"STMicroelectronics N.V. ADR",
+"BMW",
+"Infineon Technologies",
+"Stellantis",
+"British American Tobacco ADR",
+"STMicroelectronics",
+"British American Tobacco PLC"
+],
+"kind": "news",
+"cause": "News",
+"effect": -1,
+"effects": {
+"STMicroelectronics N.V. ADR": -1,
+"BMW": -1,
+"Infineon Technologies": -1,
+"Stellantis": -1,
+"British American Tobacco ADR": -1,
+"STMicroelectronics": -1,
+"British American Tobacco PLC": -1
+}
+},
+{
+"id": "ef25608f28c1",
+"title": "$10,000 in Meta Stock vs. $10,000 in PLTR: Which Could Be Worth More by 2030?",
+"url": "https://247wallst.com/investing/2026/12/08/10000-in-meta-stock-vs-10000-in-pltr-which-could-be-worth-more-by-2030/?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-08T16:33:21Z",
+"seen": "2026-12-08T16:58:29Z",
+"companies": [
+"Meta"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Meta": 0
+}
+},
+{
+"id": "0c19295a5c16",
+"title": "Scott Galloway makes a grim prediction about Nvidia's leadership",
+"url": "https://www.thestreet.com/investing/galloway-nvidia-jensen-huang-prediction?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-08T16:33:00Z",
+"seen": "2026-12-08T16:58:29Z",
+"companies": [
+"Nvidia"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Nvidia": 0
+}
+},
+{
+"id": "445c28c23d41",
+"title": "Stockholmsbörsen slog dubbla rekord – trots den sena kallduschen",
+"url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNMHNPZWNpLWUtcVU4SWpXRjFSeHpSd2xMX3BMMmhKc1dISHBhaDVqd0ZUSzdGRUdKMHJWcDJvZXJGMFJLRWVKLWZ0STlpZnBCVDhpRml5MXJXbFlWS3BwLTRuZ2xzNHJGVTUtb1E4Y2VBMmN5ZXVjX2VDd2tTVGNmWjczOA?oc=5",
+"source": "EFN",
+"sourceId": "gnews-market",
+"time": "2026-12-08T16:32:42Z",
+"seen": "2026-12-08T16:58:29Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": 1,
+"effects": {}
+},
+{
+"id": "721d2882cb9b",
+"title": "Musk Admits Tesla Is Selling Its First $29,990 Cybercabs Partly Because Of A YouTuber’s Bet. ‘I Do Hate Losing Bets’",
+"url": "https://247wallst.com/investing/2026/12/08/musk-admits-tesla-is-selling-its-first-29990-cybercabs-partly-because-of-a-youtubers-bet-i-do-hate-losing-bets/?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-08T16:31:33Z",
+"seen": "2026-12-08T16:58:29Z",
+"companies": [
+"Tesla"
+],
+"kind": "news",
+"cause": "News",
+"effect": -1,
+"effects": {
+"Tesla": -1
+}
+},
+{
+"id": "12c63714b7e7",
+"title": "RÖD STÄNGNING, FRAKTBOLAG MOT STRÖMMEN, VINX 30 -0,2%",
+"url": "https://www.placera.se/telegram/norden-rod-stangning-fraktbolag-mot-strommen-vinx-30-0-2-20261208",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-08T16:31:03Z",
+"seen": "2026-12-08T16:58:29Z",
+"companies": [
+"Genmab ADR",
+"Tieto Evry",
+"SalMar",
+"Equinor",
+"Qt Group",
+"Ørsted",
+"BW LPG",
+"Ambu",
+"Aker BP",
+"Vestas",
+"Fortum",
+"TORM A",
+"AbbVie",
+"Genmab"
+],
+"kind": "news",
+"cause": "News",
+"effect": -1,
+"effects": {
+"Genmab ADR": -1,
+"Tieto Evry": -1,
+"SalMar": -1,
+"Equinor": -1,
+"Qt Group": -1,
+"Ørsted": -1,
+"BW LPG": -1,
+"Ambu": -1,
+"Aker BP": -1,
+"Vestas": -1,
+"Fortum": -1,
+"TORM A": -1,
+"AbbVie": -1,
+"Genmab": -1
+}
+},
+{
+"id": "2beb08c661e1",
+"title": "Super Micro Sinks 7% as Nvidia Lawyer Testifies It Was Able to “Block Several Super Micro Opportunities”",
+"url": "https://www.tikr.com/blog/super-micro-sinks-7-as-nvidia-lawyer-testifies-it-was-able-to-block-several-super-micro-opportunities?ref=yahoofinance&tlnk=yf-261208-3pxxv6p7&.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-08T16:29:22Z",
+"seen": "2026-12-08T16:58:29Z",
+"companies": [
+"Nvidia"
+],
+"kind": "news",
+"cause": "News",
+"effect": -1,
+"effects": {
+"Nvidia": -1
+}
+},
+{
+"id": "a30b3426d0b8",
+"title": "Bezos’ Blue Origin Is Now Worth Over $140 Billion, and Amazon and Nvidia Just Bought In",
+"url": "https://247wallst.com/investing/2026/12/08/bezos-blue-origin-is-now-worth-over-140-billion-and-amazon-and-nvidia-just-bought-in/?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-08T16:27:14Z",
+"seen": "2026-12-08T16:58:29Z",
+"companies": [
+"Nvidia",
+"Amazon"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Nvidia": 0,
+"Amazon": 0
+}
+},
+{
+"id": "26011bbcaa5e",
+"title": "A Trump Admin Stake in Nvidia Would Cost Far More Than Intel’s. But There Is a Cheaper Route",
+"url": "https://www.tikr.com/blog/a-trump-admin-stake-in-nvidia-would-cost-far-more-than-intels-but-there-is-a-cheaper-route?ref=yahoofinance&tlnk=yf-261208-63p344xp&.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-08T16:23:45Z",
+"seen": "2026-12-08T16:58:29Z",
+"companies": [
+"Nvidia"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Nvidia": 0
+}
+},
+{
+"id": "53b22a400be3",
+"title": "Sergey Brin’s Alphabet Stake Has Lost $83 Billion Since May. Alphabet’s Proxy Counts Only About Half of It",
+"url": "https://www.tikr.com/blog/sergey-brins-alphabet-stake-has-lost-83-billion-since-may-alphabets-proxy-counts-only-about-half-of-it?ref=yahoofinance&tlnk=yf-261208-jvqv9p67&.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-08T16:23:40Z",
+"seen": "2026-12-08T16:58:29Z",
+"companies": [
+"Alphabet"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Alphabet": 0
+}
+},
 {
 "id": "527ea79a6921",
 "title": "Amazon tecknar flerårigt avtal med streamingprofilen Kai Cenat",
@@ -169,6 +551,20 @@
 "companies": [],
 "kind": "news",
 "cause": "News",
+"effect": 0,
+"effects": {}
+},
+{
+"id": "f0b5991bf55b",
+"title": "AMF miljardköper – går in tungt i verkstadsjätten",
+"url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9LUlAtVmJqdEprTTFoQjJxODgyTU9CcmZ4Z1owcmhVMDFic0NheElOb25oRy1VMmlzOUZvTHAtOHZBRlQxeVZZbkRfWmN1YVdXa1MxQU1PRXZQc2JRSnAwWGVEcXNvRFVQcTNNc09sYw?oc=5",
+"source": "EFN",
+"sourceId": "gnews-market",
+"time": "2026-12-08T15:56:13Z",
+"seen": "2026-12-08T16:58:29Z",
+"companies": [],
+"kind": "news",
+"cause": "Deal or takeover",
 "effect": 0,
 "effects": {}
 },
@@ -981,6 +1377,20 @@
 "sourceId": "placera-wire",
 "time": "2026-12-08T14:45:18Z",
 "seen": "2026-12-08T14:48:24Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {}
+},
+{
+"id": "cf3b35aee02d",
+"title": "Stockholmsbörsen fortsatt på plus",
+"url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPR1V5eDBlVWwteWJjNVdhcFNaeU0tMDRTeDg3dVEwUnBlSUhzSDFscGt0WU52dy1NU3NMejF1LU1vRm85cV90cTlnSHVUWjVFMUFPbzdhamRJVW93T3BSbFdzYm83ZGp0RWtkM2lySlY1Y3RLR2g4cU5oQ3IyWEVST2owMHdGZlBMRnd6OTVOOXA3R1dFR2RRTHEtaFc?oc=5",
+"source": "Göteborgs-Posten",
+"sourceId": "gnews-market",
+"time": "2026-12-08T14:44:19Z",
+"seen": "2026-12-08T16:58:29Z",
 "companies": [],
 "kind": "news",
 "cause": "News",
@@ -3998,6 +4408,20 @@
 "effects": {}
 },
 {
+"id": "4bc44f3b9631",
+"title": "Stockholmsbörsen stiger – även USA öppnar på plus",
+"url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQS2EzNHk1bGNZSmxFRl9jVWFibkNlazFoYk5zbWZpcHFrTnRlNThlNlJZczBpeERCZzdIQ0JJVlR6SXZCMlhLdUFZbGZoUFlkRmZqU0VNYTBldjFWcFZ4NDZZUHNHWV9Gb1o3eTdGZkd6LWtteHkxZEpET3pxRkhIcWN4b2M3TDJreFVRSy0ybVQzQmsyejNMbGtB?oc=5",
+"source": "Börskollen",
+"sourceId": "gnews-market",
+"time": "2026-12-08T04:16:00Z",
+"seen": "2026-12-08T16:58:29Z",
+"companies": [],
+"kind": "news",
+"cause": "Share move",
+"effect": 1,
+"effects": {}
+},
+{
 "id": "39cc2e8ea1ac",
 "title": "Börsen vänder till plus – går mot supersvit",
 "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBFT2RXN3dEUGRORzFOekdKWlI0UDlna0syY21iY1haQTFQZXd1QlFTMGNtOGE4blE0OWdqNk4tWVBHMmUxTHB2YjBjcF9xSmhQQmFqR2NLWQ?oc=5",
@@ -4666,10 +5090,10 @@
 ],
 "since": "2026-12-04",
 "expires": "2026-12-17",
-"price": 412.4,
+"price": 409.6,
 "currency": "SEK",
 "avgTarget": 455.0,
-"upside": 10.3
+"upside": 11.1
 },
 {
 "name": "AstraZeneca",
@@ -4680,7 +5104,7 @@
 ],
 "since": "2026-12-03",
 "expires": "2026-12-15",
-"price": 1958.5,
+"price": 1955.5,
 "currency": "SEK"
 },
 {
@@ -4692,10 +5116,10 @@
 ],
 "since": "2026-12-04",
 "expires": "2026-12-16",
-"price": 192.2,
+"price": 191.5,
 "currency": "SEK",
 "avgTarget": 240.0,
-"upside": 24.9
+"upside": 25.3
 },
 {
 "name": "Clas Ohlson B",
@@ -4707,10 +5131,10 @@
 ],
 "since": "2026-12-04",
 "expires": "2026-12-18",
-"price": 545.5,
+"price": 548.5,
 "currency": "SEK",
 "avgTarget": 565.0,
-"upside": 3.6
+"upside": 3.0
 },
 {
 "name": "Epiroc A",
@@ -4721,10 +5145,10 @@
 ],
 "since": "2026-12-04",
 "expires": "2026-12-17",
-"price": 243.0,
+"price": 242.8,
 "currency": "SEK",
 "avgTarget": 290.0,
-"upside": 19.3
+"upside": 19.4
 },
 {
 "name": "Spotify",
@@ -4736,10 +5160,10 @@
 ],
 "since": "2026-12-03",
 "expires": "2026-12-17",
-"price": 643.77,
+"price": 641.92,
 "currency": "USD",
 "avgTarget": 740.0,
-"upside": 14.9
+"upside": 15.3
 },
 {
 "name": "Volvo B",
@@ -4750,10 +5174,10 @@
 ],
 "since": "2026-12-04",
 "expires": "2026-12-17",
-"price": 344.2,
+"price": 343.2,
 "currency": "SEK",
 "avgTarget": 407.0,
-"upside": 18.2
+"upside": 18.6
 }
 ],
 "dropped": [],
