@@ -411,28 +411,78 @@ def placera_telegram(page):
     return out
 
 
-def highly_recommended(main_dir, ratings, now):
-    """Stocks where 2 or more firms say buy and none say sell in the last 14 days (weekly list + live ratings)."""
+def target_value(t):
+    """'455 kr' -> (455.0, 'SEK'); '730 USD' -> (730.0, 'USD'); else None."""
+    m = re.match(r"^\s*([\d\s\u00a0]+(?:[.,]\d+)?)\s*(kr|kronor|SEK|USD|EUR|GBP|CHF|DKK|NOK)\b", t or "")
+    if not m:
+        return None
+    try:
+        v = float(re.sub(r"[\s\u00a0]", "", m.group(1)).replace(",", "."))
+    except ValueError:
+        return None
+    cur = {"kr": "SEK", "kronor": "SEK"}.get(m.group(2), m.group(2))
+    return v, cur
+
+
+def analyst_views(main_dir, ratings, now):
+    """Every stock's ratings from the last 14 days: the weekly list plus live ratings (a firm's newest one counts)."""
     try:
         weekly = json.load(open(os.path.join(main_dir, "feed", "analysts.json"), encoding="utf-8")).get("stocks", [])
     except Exception:
         weekly = []
     stocks = {}
     for s_ in weekly:
-        stocks[key(s_["name"])] = {"name": s_["name"], "symbol": s_.get("symbol", ""), "views": {v["firm"].lower(): (v.get("date", ""), v.get("kind", ""), v["firm"]) for v in s_.get("views", [])}}
+        stocks[key(s_["name"])] = {"name": s_["name"], "symbol": s_.get("symbol", ""),
+                                   "views": {v["firm"].lower(): (v.get("date", ""), v.get("kind", ""), v["firm"], v.get("target", "")) for v in s_.get("views", [])}}
     for r in ratings:
         st = stocks.setdefault(key(r["name"]), {"name": r["name"], "symbol": r.get("symbol", ""), "views": {}})
         old = st["views"].get(r["firm"].lower())
         if not old or old[0] <= r["date"]:
-            st["views"][r["firm"].lower()] = (r["date"], r["kind"], r["firm"])
+            st["views"][r["firm"].lower()] = (r["date"], r["kind"], r["firm"], r.get("target", "") or (old[3] if old else ""))
     cutoff = time.strftime("%Y-%m-%d", time.gmtime(now.timestamp() - RATING_DAYS * 86400))
-    out = []
     for st in stocks.values():
-        vs = [v for v in st["views"].values() if v[0] >= cutoff]
+        st["all"] = list(st["views"].values())
+        st["recent"] = [v for v in st["all"] if v[0] >= cutoff]
+    return stocks
+
+
+def highly_recommended(main_dir, ratings, now, quotes=None):
+    """Stocks where 2 or more firms say buy and none say sell in the last 14 days, with today's price
+    against the buying firms' targets (re-checked on every run, so at least every hour)."""
+    out = []
+    for st in analyst_views(main_dir, ratings, now).values():
+        vs = st["recent"]
         buys = sorted((v for v in vs if v[1] == "buy"), key=lambda v: v[0])
         if len(buys) >= 2 and not any(v[1] == "sell" for v in vs):
-            out.append({"name": st["name"], "symbol": st["symbol"], "firms": [v[2] for v in buys], "since": buys[1][0]})
+            item = {"name": st["name"], "symbol": st["symbol"], "firms": [v[2] for v in buys], "since": buys[1][0],
+                    "expires": time.strftime("%Y-%m-%d", time.gmtime(datetime.strptime(buys[-2][0], "%Y-%m-%d").replace(tzinfo=timezone.utc).timestamp() + RATING_DAYS * 86400))}
+            q = (quotes or {}).get(st["symbol"]) if st["symbol"] else None
+            if q and q.get("price"):
+                cur = q.get("currency", "SEK")
+                tv = [t[0] for t in (target_value(v[3]) for v in buys) if t and t[1] == cur]
+                item["price"] = round(float(q["price"]), 2)
+                item["currency"] = cur
+                if tv:
+                    avg = sum(tv) / len(tv)
+                    item["avgTarget"] = round(avg, 2)
+                    item["upside"] = round((avg / float(q["price"]) - 1) * 100, 1)
+            out.append(item)
     return sorted(out, key=lambda x: x["name"])
+
+
+def why_dropped(main_dir, ratings, now, name):
+    """Plain reason a stock left the Highly recommended list."""
+    st = analyst_views(main_dir, ratings, now).get(key(name))
+    if not st:
+        return "its ratings are older than 2 weeks"
+    sells = [v for v in st["recent"] if v[1] == "sell"]
+    if sells:
+        v = max(sells, key=lambda v: v[0])
+        return f"{v[2]} now says sell"
+    buys = [v for v in st["recent"] if v[1] == "buy"]
+    if len(buys) < 2:
+        return "fewer than 2 banks say buy in the last 2 weeks" if any(v[1] == "buy" for v in st["all"]) else "no bank says buy any more"
+    return "the ratings changed"
 
 
 def main():
@@ -529,8 +579,22 @@ def main():
     rcut = now.timestamp() - RATING_DAYS * 86400
     rating_list = sorted((r for r in ratings.values() if datetime.fromisoformat(r["date"] + "T12:00:00+00:00").timestamp() >= rcut),
                          key=lambda r: r["date"], reverse=True)[:600]
-    body = {"news": news_list, "ratings": rating_list, "highly": highly_recommended(main_dir, rating_list, now)}
-    if json.dumps(body, sort_keys=True) == json.dumps({"news": old.get("news"), "ratings": old.get("ratings"), "highly": old.get("highly")}, sort_keys=True):
+    quotes = {}
+    try:
+        quotes = json.load(open(os.path.join(main_dir, "feed", "prices.json"), encoding="utf-8")).get("quotes", {})
+    except Exception:
+        pass
+    highly = highly_recommended(main_dir, rating_list, now, quotes)
+    # Stocks that dropped off the list in the last 3 days, and why
+    now_names = {h["name"] for h in highly}
+    dropped = [d for d in old.get("dropped", []) if d["name"] not in now_names and d["date"] >= time.strftime("%Y-%m-%d", time.gmtime(now.timestamp() - 3 * 86400))]
+    for h in old.get("highly", []):
+        if h["name"] not in now_names and not any(d["name"] == h["name"] for d in dropped):
+            dropped.insert(0, {"name": h["name"], "date": now.strftime("%Y-%m-%d"), "time": now.strftime("%Y-%m-%dT%H:%M:%SZ"),
+                               "why": why_dropped(main_dir, rating_list, now, h["name"])})
+    body = {"news": news_list, "ratings": rating_list, "highly": highly, "dropped": dropped,
+            "checked": now.strftime("%Y-%m-%dT%H:00:00Z")}
+    if json.dumps(body, sort_keys=True) == json.dumps({k: old.get(k) for k in body}, sort_keys=True):
         print("no change", status)
         return
     out = {"updated": now.strftime("%Y-%m-%dT%H:%M:%SZ"), "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",

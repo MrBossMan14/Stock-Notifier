@@ -86,6 +86,18 @@ def joined(xs):
     return xs[0] if len(xs) == 1 else ", ".join(xs[:-1]) + " and " + xs[-1]
 
 
+def money(v, cur):
+    s = f"{v:,.0f}" if v >= 100 else f"{v:,.2f}"
+    return s.replace(",", " ") + (" kr" if cur == "SEK" else " " + cur)
+
+
+def high_body(x):
+    b = joined(x["firms"]) + " say buy (last 2 weeks)."
+    if x.get("upside") is not None:
+        b += f" Price {money(x['price'], x['currency'])}, their targets average {money(x['avgTarget'], x['currency'])} ({'+' if x['upside'] >= 0 else ''}{x['upside']:.0f}%)."
+    return b + " Their opinion, not advice."
+
+
 def news_note(n, comp):
     """Short note: company, likely effect, what happened."""
     eff = (n.get("effects") or {}).get(comp, n.get("effect", 0))
@@ -202,13 +214,31 @@ def main():
             fresh = [(n, mine(n, d.get("names", []))) for n in news if n["id"] not in d["sent"]]
             for n, comp in [x for x in fresh if x[1]][:MAX_NEWS]:
                 msgs.append(news_note(n, comp))
-            # A stock that just became "Highly recommended" (2+ firms say buy, none sell), owned or not
+            # "Highly recommended" (2+ banks say buy, none sell), owned or not: new ones, ones that dropped off,
+            # and ones whose price has reached the banks' average target. Re-checked on every run.
             highly = live.get("highly", [])
             known = set(d.get("high", []))
-            for x in [x for x in highly if x["name"] not in known][:3]:
-                msgs.append({"title": short(x["name"]) + " is now Highly recommended",
-                             "body": joined(x["firms"]) + " say buy (last 2 weeks). Their opinion, not advice.",
+            now_names = {x["name"] for x in highly}
+            just_new = [x for x in highly if x["name"] not in known]
+            for x in just_new[:3]:
+                msgs.append({"title": short(x["name"]) + " is now Highly recommended", "body": high_body(x),
                              "tag": "high-" + norm(x["name"]), "url": APP + "#stocks"})
+            for name in [n for n in known if n not in now_names][:3]:
+                why = next((x["why"] for x in live.get("dropped", []) if x["name"] == name), "the ratings changed")
+                msgs.append({"title": short(name) + " is no longer Highly recommended", "body": "Because " + why + ".",
+                             "tag": "high-" + norm(name), "url": APP + "#stocks"})
+            reached = set(d.get("reached", [])) | {x["name"] for x in just_new if (x.get("upside") or 1) <= 0}
+            for x in highly:
+                if x.get("upside") is None:
+                    continue
+                if x["upside"] <= 0 and x["name"] not in reached:
+                    reached.add(x["name"])
+                    msgs.append({"title": short(x["name"]) + " has reached the banks' targets",
+                                 "body": f"The price {money(x['price'], x['currency'])} is at or above the average target {money(x['avgTarget'], x['currency'])} from {joined(x['firms'])}. Their opinion, not advice.",
+                                 "tag": "target-" + norm(x["name"]), "url": APP + "#stocks"})
+                elif x["upside"] > 2:
+                    reached.discard(x["name"])
+            d["reached"] = sorted(n for n in reached if n in now_names)
             d["high"] = [x["name"] for x in highly]
             d["sent"] = ([n["id"] for n in news if n["id"] not in d["sent"]] + d["sent"])[:500]
             if latest.get("id") and latest["id"] != d.get("weekly"):

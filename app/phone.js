@@ -556,7 +556,7 @@
       '<div class="grow"><div class="nm">' + esc(it.name) + (own ? ' <span class="own">You own</span>' : "") + '</div><div class="meta num">' + (price || esc(it.type)) + day + "</div></div>" +
       (L.text ? '<span class="pill ' + L.cls + '">' + L.text + "</span>" : '<span class="meta">' + (it.views.length ? "Hold" : "") + "</span>") + "</button>";
     if (open) {
-      html += '<div class="views-box">' + stockChartHtml(it) + '<div class="meta" style="margin:8px 0 2px;font-weight:600">What analysts said</div>' + (it.views.length ? it.views.map(function (v) {
+      html += '<div class="views-box">' + stockChartHtml(it) + (window.SNLive ? SNLive.highInfoHtml(live, it.name) : "") + '<div class="meta" style="margin:8px 0 2px;font-weight:600">What analysts said</div>' + (it.views.length ? it.views.map(function (v) {
         return '<div class="view"><span class="vk ' + v.kind + '"></span><div>' + (v.summary ? esc(v.summary) : "<b>" + esc(v.firm) + "</b>: " + esc(v.rating) + (v.target ? ", target " + esc(v.target) : "")) +
           '<div class="meta">' + esc(SNStocks.fmtDate(v.date)) + (v.url ? ' \u00b7 <a href="' + esc(v.url) + '" target="_blank" rel="noopener">' + esc(v.source) + "</a>" : "") + "</div></div></div>";
       }).join("") : '<div class="meta">No analyst ratings reported in the last 2 weeks.</div>') +

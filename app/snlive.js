@@ -81,5 +81,23 @@
     return out;
   }
 
-  root.SNLive = { effectFor: effectFor, url: URL, load: load, merge: merge, mine: mine, rowsHtml: rowsHtml, bigMoves: bigMoves, ago: ago, same: same };
+  // For a stock's detail view: is it still Highly recommended, and how does today's price compare with the
+  // buying banks' targets? Re-checked by the news job on every run (at least hourly).
+  function highInfoHtml(live, name) {
+    if (!live) return "";
+    var h = (live.highly || []).filter(function (x) { return same(x.name, name); })[0];
+    var d = (live.dropped || []).filter(function (x) { return same(x.name, name); })[0];
+    function money(v, cur) { return Number(v).toLocaleString("sv-SE", { maximumFractionDigits: v >= 100 ? 0 : 2 }) + " " + (cur === "SEK" ? "kr" : cur); }
+    var when = live.updated ? "Checked " + ago(live.updated) : "";
+    if (h) {
+      var line = "Still Highly recommended: " + h.firms.join(", ").replace(/, ([^,]*)$/, " and $1") + " say buy, none say sell.";
+      if (h.upside != null) line += " Price " + money(h.price, h.currency) + ", their targets average " + money(h.avgTarget, h.currency) + " (" + (h.upside >= 0 ? "+" : "") + h.upside.toFixed(0) + "%)" + (h.upside <= 0 ? ", so the price has reached their targets." : ".");
+      if (h.expires) line += " Without new ratings the label ends " + new Date(h.expires + "T12:00:00Z").toLocaleDateString("en-GB", { day: "numeric", month: "short" }) + ".";
+      return '<div class="high-info ok">' + esc(line) + '<span class="live-meta">' + esc(when) + "</span></div>";
+    }
+    if (d) return '<div class="high-info off">' + esc("No longer Highly recommended (" + new Date(Date.parse(d.time || d.date)).toLocaleDateString("en-GB", { day: "numeric", month: "short" }) + "): " + d.why + ".") + "</div>";
+    return "";
+  }
+
+  root.SNLive = { highInfoHtml: highInfoHtml,  effectFor: effectFor, url: URL, load: load, merge: merge, mine: mine, rowsHtml: rowsHtml, bigMoves: bigMoves, ago: ago, same: same };
 })(window);
