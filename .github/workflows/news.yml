@@ -17,7 +17,7 @@ concurrency:
 jobs:
   news:
     runs-on: ubuntu-latest
-    timeout-minutes: 6
+    timeout-minutes: 8
     steps:
       - uses: actions/checkout@v4
         with:
@@ -30,12 +30,19 @@ jobs:
           python-version: "3.12"
       - name: Read the news feeds
         run: python main/scripts/news_watch.py main live/live.json
+      - name: Send phone notifications
+        continue-on-error: true
+        env:
+          PUSH_SECRETS: ${{ secrets.PUSH_SECRETS }}
+        run: |
+          if [ -n "$PUSH_SECRETS" ]; then pip install --quiet "pywebpush>=2,<3" && python main/scripts/push_send.py main live; else echo "PUSH_SECRETS not added yet"; fi
       - name: Save
         working-directory: live
         run: |
           git config user.name "Mr.Agent"
           git config user.email "mr-agent@stock-notifier.invalid"
           git add live.json
+          if [ -f push-state.enc ]; then git add push-state.enc; fi
           git diff --cached --quiet && exit 0
           git commit -m "Live news $(date -u +%Y-%m-%dT%H:%MZ)"
           git push origin HEAD:live

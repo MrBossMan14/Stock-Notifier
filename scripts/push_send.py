@@ -1,0 +1,207 @@
+"""Stock Notifier phone push sender. Runs right after news_watch.py in the "Live news" job.
+
+Phones sign up by posting an encrypted note to a mailbox on ntfy.sh (see app/snpush.js). Only this
+job can open it: the keys are in the private GitHub setting PUSH_SECRETS. The list of phones and what
+they own is kept encrypted in push-state.enc on the live branch, so nothing personal is public.
+
+For each phone it sends: news and analyst ratings about what it owns (seen in the last 6 hours, each
+once), big moves of 3 % or more today (once per stock and direction per day), and the Friday update.
+
+Usage: python push_send.py <main checkout> <live checkout>
+"""
+import base64
+import calendar
+import hashlib
+import json
+import os
+import re
+import sys
+import time
+import urllib.request
+
+from cryptography.hazmat.primitives import hashes, serialization
+from cryptography.hazmat.primitives.asymmetric import padding
+from cryptography.hazmat.primitives.ciphers.aead import AESGCM
+
+APP = "https://mrbossman14.github.io/Stock-Notifier/app/"
+MAX_NEWS = 3
+
+
+def load_public(main):
+    js = open(os.path.join(main, "app", "snconfig.js"), encoding="utf-8").read()
+    m = re.search(r"window\.SN_PUSH\s*=\s*(\{.*?\});", js, re.S)
+    return json.loads(m.group(1))
+
+
+def b64d(s):
+    return base64.b64decode(s + "=" * (-len(s) % 4))
+
+
+def open_note(text, rsa_key):
+    parts = text.strip().split(".")
+    if len(parts) != 4 or parts[0] != "snp1":
+        return None
+    key = rsa_key.decrypt(b64d(parts[1]), padding.OAEP(mgf=padding.MGF1(hashes.SHA256()), algorithm=hashes.SHA256(), label=None))
+    return json.loads(AESGCM(key).decrypt(b64d(parts[2]), b64d(parts[3]), None))
+
+
+def read_state(path, key):
+    try:
+        raw = open(path, "rb").read()
+        return json.loads(AESGCM(key).decrypt(raw[:12], raw[12:], None))
+    except FileNotFoundError:
+        return {}
+
+
+def write_state(path, key, state, before=None):
+    if before is not None and json.dumps(state, sort_keys=True) == before:
+        return  # unchanged: keep the file as it is, so there is nothing to save
+    iv = os.urandom(12)
+    open(path, "wb").write(iv + AESGCM(key).encrypt(iv, json.dumps(state, separators=(",", ":")).encode(), None))
+
+
+def get(url, timeout=20):
+    req = urllib.request.Request(url, headers={"User-Agent": "StockNotifier/1.0"})
+    with urllib.request.urlopen(req, timeout=timeout) as r:
+        return r.read(2_000_000).decode("utf-8", "replace")
+
+
+def norm(n):
+    n = (n or "").lower().replace("&", "")
+    n = re.sub(r"\s+(a|b|c|d|sdb)$", "", n.strip())
+    return re.sub(r"[^a-z0-9åäöéü]", "", n)
+
+
+def mine(item, names):
+    keys = {norm(n) for n in names if len(norm(n)) >= 2}
+    return any(norm(c) in keys for c in item.get("companies") or [])
+
+
+def h(s):
+    return hashlib.sha256(s.encode()).hexdigest()[:16]
+
+
+def main():
+    main_dir, live_dir = sys.argv[1], sys.argv[2]
+    secret = os.environ.get("PUSH_SECRETS", "").strip()
+    if not secret:
+        print("push: the PUSH_SECRETS setting is not added yet, nothing to do")
+        return
+    sec = json.loads(secret)
+    pub = load_public(main_dir)
+    rsa_key = serialization.load_pem_private_key(sec["rsa"].encode(), password=None)
+    state_key = b64d(sec["state"].replace("-", "+").replace("_", "/"))
+    state_path = os.path.join(live_dir, "push-state.enc")
+    state = read_state(state_path, state_key)
+    before = json.dumps(state, sort_keys=True)
+    devices = state.setdefault("devices", {})
+
+    # 1. New sign-ups from the mailbox (ntfy keeps notes for 12 hours; the job reads every 5 minutes)
+    since = state.get("since") or "12h"
+    try:
+        lines = get(pub["mailbox"] + "/json?poll=1&since=" + since).splitlines()
+    except Exception as e:
+        print("push: mailbox not reachable:", e)
+        lines = []
+    for line in lines:
+        try:
+            ev = json.loads(line)
+        except ValueError:
+            continue
+        if ev.get("event") != "message":
+            continue
+        state["since"] = ev.get("id") or state.get("since")
+        text = ev.get("message") or ""
+        if ev.get("attachment", {}).get("url"):
+            try:
+                text = get(ev["attachment"]["url"])
+            except Exception:
+                continue
+        try:
+            note = open_note(text, rsa_key)
+        except Exception:
+            note = None  # not for us, or damaged
+        if not note or not note.get("id"):
+            continue
+        did = str(note["id"])[:40]
+        if note.get("off"):
+            devices.pop(did, None)
+            print("push: phone signed off")
+            continue
+        d = devices.get(did) or {"sent": [], "moves": [], "weekly": "", "new": True}
+        if d.get("ts", 0) > note.get("ts", 0):
+            continue
+        d.update(sub=note.get("sub"), names=note.get("names") or [], tickers=note.get("tickers") or [], ts=note.get("ts", 0))
+        devices[did] = d
+        print("push: phone signed up or updated")
+
+    if not devices:
+        write_state(state_path, state_key, state, before)
+        return
+
+    live = json.load(open(os.path.join(live_dir, "live.json"), encoding="utf-8"))
+    prices = json.load(open(os.path.join(main_dir, "feed", "prices.json"), encoding="utf-8"))
+    latest = json.load(open(os.path.join(main_dir, "feed", "latest.json"), encoding="utf-8"))
+    now = time.time()
+    today = time.strftime("%Y-%m-%d", time.gmtime())
+    news = [n for n in live.get("news", []) if now - calendar.timegm(time.strptime(n["time"], "%Y-%m-%dT%H:%M:%SZ")) < 6 * 3600]
+
+    from pywebpush import webpush, WebPushException
+    from py_vapid import Vapid
+    vapid = Vapid.from_pem(sec["vapid"].encode())
+
+    def push(d, msg):
+        webpush(subscription_info=d["sub"], data=json.dumps(msg), vapid_private_key=vapid,
+                vapid_claims={"sub": sec.get("contact", "mailto:mr-agent@stock-notifier.invalid")}, ttl=6 * 3600, timeout=15)
+
+    sent_total = 0
+    for did, d in list(devices.items()):
+        msgs = []
+        if d.pop("new", False):
+            # First contact: don't flood with old news; say hello so the owner sees it works.
+            d["sent"] = [n["id"] for n in news]
+            d["weekly"] = latest.get("id", "")
+            msgs.append({"title": "Stock Notifier is connected \U0001F389", "body": "You'll get news about your stocks, big moves and the Friday update here, even when the app is closed.", "tag": "hello", "url": APP})
+        else:
+            fresh = [n for n in news if n["id"] not in d["sent"] and mine(n, d.get("names", []))]
+            for n in fresh[:MAX_NEWS]:
+                comp = re.sub(r"\s+(A|B|C|D|SDB)$", "", (n.get("companies") or ["Stock news"])[0])
+                msgs.append({"title": comp + (" · analyst" if n.get("kind") == "rating" else ""), "body": n.get("summary") or n["title"], "tag": "live-" + n["id"], "url": APP + "#updates"})
+            d["sent"] = ([n["id"] for n in news if n["id"] not in d["sent"]] + d["sent"])[:500]
+            if latest.get("id") and latest["id"] != d.get("weekly"):
+                first = next((i["text"] for i in latest.get("items", []) if i.get("category") == "summary"), "Tap to read this week's update.")
+                msgs.append({"title": latest.get("title") or "New weekly update", "body": first, "tag": "weekly", "url": APP + "#updates"})
+                d["weekly"] = latest["id"]
+        for t in d.get("tickers", []):
+            q = prices.get("quotes", {}).get(t.get("ticker"))
+            if not q or not q.get("prevClose") or not str(q.get("time", "")).startswith(today):
+                continue
+            pct = (float(q["price"]) / float(q["prevClose"]) - 1) * 100
+            if abs(pct) < 3:
+                continue
+            k = h(today + t["ticker"] + ("+" if pct > 0 else "-"))
+            if k in d["moves"]:
+                continue
+            d["moves"] = [k] + d["moves"][:40]
+            cur = "kr" if q.get("currency", "SEK") == "SEK" else q.get("currency")
+            msgs.append({"title": f"{t['name']} {'+' if pct > 0 else '−'}{abs(pct):.1f}% today",
+                         "body": f"{t['name']} is at {float(q['price']):,.2f} {cur}, {'up' if pct > 0 else 'down'} {abs(pct):.1f}% since yesterday's close.".replace(",", " "),
+                         "tag": "move-" + t["ticker"], "url": APP + "#portfolio"})
+        for m in msgs:
+            try:
+                push(d, m)
+                sent_total += 1
+            except WebPushException as e:
+                code = getattr(e.response, "status_code", 0)
+                print("push: send failed", code)
+                if code in (404, 410):
+                    devices.pop(did, None)  # the phone turned notifications off or removed the app
+                    break
+            except Exception as e:
+                print("push: send failed", type(e).__name__)
+    write_state(state_path, state_key, state, before)
+    print(f"push: {len(devices)} phone(s), {sent_total} notification(s) sent")
+
+
+if __name__ == "__main__":
+    main()

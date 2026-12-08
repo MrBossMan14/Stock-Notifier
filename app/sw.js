@@ -1,8 +1,8 @@
 // Stock Notifier phone app: works offline with the last data it saw, and shows notifications.
 // Always tries the network first, so new versions and prices show up right away.
-var CACHE = "sn-phone-11";
+var CACHE = "sn-phone-12";
 var STATE = "sn-state";
-var SHELL = ["./", "index.html", "phone.css", "phone.js", "snchart.js", "snqr.js", "snstocks.js", "snlive.js", "snbudget.js", "snsync.js", "snconfig.js", "manifest.webmanifest", "icons/icon-192.png", "icons/favicon.png"];
+var SHELL = ["./", "index.html", "phone.css", "phone.js", "snchart.js", "snqr.js", "snstocks.js", "snlive.js", "snpush.js", "snbudget.js", "snsync.js", "snconfig.js", "manifest.webmanifest", "icons/icon-192.png", "icons/favicon.png"];
 
 self.addEventListener("install", function (e) {
   e.waitUntil(caches.open(CACHE).then(function (c) { return c.addAll(SHELL); }).then(function () { return self.skipWaiting(); }));
@@ -37,9 +37,9 @@ function getState(key) {
 function setState(key, value) {
   return caches.open(STATE).then(function (c) { return c.put("/state/" + key, new Response(String(value))); });
 }
-function show(title, body, tag) {
+function show(title, body, tag, url) {
   return self.registration.showNotification(title, {
-    body: body, tag: tag || "stock-notifier", icon: "icons/icon-192.png", badge: "icons/favicon.png", data: { url: "./#updates" }
+    body: body, tag: tag || "stock-notifier", icon: "icons/icon-192.png", badge: "icons/favicon.png", data: { url: url || "./#updates" }
   });
 }
 
@@ -92,7 +92,7 @@ self.addEventListener("periodicsync", function (e) {
 self.addEventListener("push", function (e) {
   var d = {};
   try { d = e.data ? e.data.json() : {}; } catch (x) { d = { body: e.data && e.data.text() }; }
-  e.waitUntil(show(d.title || "Stock Notifier", d.body || "A new weekly update is out.", d.tag || "weekly"));
+  e.waitUntil(show(d.title || "Stock Notifier", d.body || "There is news about your stocks.", d.tag || "push", d.url));
 });
 
 self.addEventListener("message", function (e) {

@@ -298,6 +298,19 @@
     if (!("serviceWorker" in navigator)) return;
     navigator.serviceWorker.ready.then(function (reg) { if (reg.active) reg.active.postMessage(msg); });
   }
+  // Push to this phone even when the app is closed (see snpush.js). Re-sent when holdings change, and every few days.
+  function pushInfo() {
+    if (!D.pushId) { D.pushId = "ph-" + Math.random().toString(36).slice(2, 10) + Date.now().toString(36).slice(-4); save(); }
+    var tickers = D.holdings.filter(function (h) { return h.ticker && h.type !== "Cash"; }).map(function (h) { return { name: h.name, ticker: h.ticker }; });
+    return { id: D.pushId, names: myNames(), tickers: tickers };
+  }
+  function pushRegister(force) {
+    if (!notifyOn() || !window.SNPush || !SNPush.supported()) return Promise.resolve();
+    var info = pushInfo(), sig = JSON.stringify([info.names, info.tickers]);
+    if (!force && D.pushSig === sig && Date.now() - (D.pushAt || 0) < 3 * 864e5) return Promise.resolve();
+    return SNPush.register(info).then(function () { D.pushSig = sig; D.pushAt = Date.now(); save(); }).catch(function () { });
+  }
+
   function enableNotifications() {
     if (isIos() && !standalone()) { notifyHelpSheet(); return; }
     if (!notifySupported()) { toast("This browser can't show notifications. Try Chrome, or add the app to your home screen"); return; }
@@ -306,20 +319,21 @@
       D.notify = true; save();
       toSw({ type: "notify-on", on: true, lastId: latestId() });
       return navigator.serviceWorker.ready.then(function (reg) {
-        var jobs = [reg.showNotification("Notifications are on \uD83C\uDF89", { body: "You'll get a note when the Friday update is out.", icon: "icons/icon-192.png", badge: "icons/favicon.png", tag: "welcome", data: { url: "./#updates" } })];
+        var jobs = [reg.showNotification("Notifications are on \uD83C\uDF89", { body: "You'll get a note about news on your stocks, big moves and the Friday update, even when the app is closed.", icon: "icons/icon-192.png", badge: "icons/favicon.png", tag: "welcome", data: { url: "./#updates" } })];
         // Android (Chrome): look for the Friday update in the background, about once a day
         if (reg.periodicSync) {
           jobs.push(navigator.permissions.query({ name: "periodic-background-sync" }).then(function (st) {
             if (st.state === "granted") return reg.periodicSync.register("weekly-update", { minInterval: 12 * 60 * 60 * 1000 });
           }).catch(function () { }));
         }
-        if (window.SNSync && SNSync.registerPush) jobs.push(SNSync.registerPush(reg).catch(function () { }));
+        jobs.push(pushRegister(true));
         return Promise.all(jobs);
       }).then(function () { render(); });
     });
   }
   function disableNotifications() {
     D.notify = false; save(); toSw({ type: "notify-on", on: false });
+    if (window.SNPush && D.pushId) { SNPush.unregister(D.pushId); D.pushSig = ""; save(); }
     if ("serviceWorker" in navigator) navigator.serviceWorker.ready.then(function (reg) { if (reg.periodicSync) reg.periodicSync.unregister("weekly-update").catch(function () { }); });
     render(); toast("Notifications off");
   }
@@ -335,13 +349,13 @@
   function notifyCard(inSettings) {
     if (notifyOn()) {
       if (!inSettings) return "";
-      return '<section class="card"><div class="head"><div><h2>Notifications</h2><div class="sub">On. You get a note when the Friday update is out.</div></div><button class="sw on" data-act="notify-off" aria-label="Turn off"></button></div>' +
+      return '<section class="card"><div class="head"><div><h2>Notifications</h2><div class="sub">On. News about your stocks, big moves (3 % or more in a day) and the Friday update, even when the app is closed.</div></div><button class="sw on" data-act="notify-off" aria-label="Turn off"></button></div>' +
         '<button class="btn block" data-act="notify-test">Send a test notification</button></section>';
     }
     if (!inSettings && D.notifyHidden) return "";
     var blocked = notifySupported() && Notification.permission === "denied";
-    return '<section class="card notify"><div class="bell">\uD83D\uDD14</div><div style="flex:1"><b>Get a note every Friday</b><div class="meta" style="margin-top:2px">' +
-      (blocked ? "Notifications are blocked for this app. Allow them in your phone's settings, then try again." : "A notification on your phone when the weekly update is out.") + "</div>" +
+    return '<section class="card notify"><div class="bell">\uD83D\uDD14</div><div style="flex:1"><b>Get notes about your stocks</b><div class="meta" style="margin-top:2px">' +
+      (blocked ? "Notifications are blocked for this app. Allow them in your phone's settings, then try again." : "News and analyst ratings about what you own, big moves, and the Friday update, even when the app is closed.") + "</div>" +
       '<button class="btn primary" style="margin-top:10px" data-act="notify-on">Turn on notifications</button></div>' +
       (inSettings ? "" : '<button class="icon-btn" data-act="notify-hide" aria-label="Hide"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button>') + "</section>";
   }
@@ -405,6 +419,7 @@
       live = l;
       try { localStorage.setItem(KEY + "-live", JSON.stringify(l)); } catch (e) { }
       notifyLive();
+      pushRegister(false);
       if (!$("sheet-wrap").innerHTML && (tab === "updates" || tab === "home" || tab === "stocks")) render();
     }).catch(function () { });
   }
@@ -797,6 +812,7 @@
       checkGoal();
       if (D.notify) toSw({ type: "notify-on", on: notifyOn(), lastId: D.seen || "", names: myNames() });
       notifyLive();
+      pushRegister(false);
       if (userAsked) toast("Up to date");
     });
   }
