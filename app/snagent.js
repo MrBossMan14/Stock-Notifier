@@ -619,6 +619,18 @@
       "When you own a US stock, your result in kronor also depends on the dollar. If the dollar falls against the krona, your US stocks are worth less in kronor even if the share price stands still."],
     [/\b(pros?|professionals?|proffs|proffsen|experts?|fund managers?|funds|institutions?|big investors|investors|traders|banks|hedge funds?|förvaltare|fonder)\b.*\b(sell|sälj)|\b(sell|sälj)\w*\b.*\b(pros?|professionals?|proffs|experts?|fund managers?|institutions?|investors|traders)\b/, "When professionals sell",
       "There's no secret signal, but pros usually sell for a handful of reasons: 1) The price has reached what they think the company is worth (their target). 2) The reason they bought no longer holds, like weaker profits, lost customers or a bad report. 3) They found something they like more. 4) The holding has grown too big a part of the fund, so they trim it to keep risk in check. 5) Risk rules, like selling if it drops a set amount. 6) Their own customers take money out, so the fund has to sell. Even pros can't reliably time the top, and many funds end up doing worse than a plain index fund over time. In this app you can see some of what pros do: bank ratings turning to sell, insider sales, and short selling."],
+    [/stock splits?|share splits?|aktiesplit|splits? (mean|happen)|when (a|the) (stock|share|company) splits|reverse split|sammanläggning/, "Stock splits",
+      "A split is when a company cuts each share into several, say 1 share into 4. You then own 4 times as many shares, each at a quarter of the price, so your money is worth exactly the same. Companies do it to make the share price look less scary. A reverse split is the opposite, often done when the price has fallen very low."],
+    [/growth (stocks?|companies)|value (stocks?|companies|investing)|tillväxtbolag|värdebolag/, "Growth vs value",
+      "Growth stocks are companies expected to grow fast, like many tech firms. People pay a lot compared to today's profit, hoping for much more later, so they swing a lot. Value stocks are steadier companies that look cheap compared to what they earn, like banks or industrial firms, and often pay dividends. Many people own some of both, and a broad index fund has plenty of each."],
+    [/(make|earn|tjäna) (money|pengar) (from|on|with|på|med) (stocks?|shares?|aktier)|how do (stocks|shares) make (you )?money|how do i (make|earn) money/, "How you make money from stocks",
+      "Two ways: 1) The price goes up and you sell for more than you paid. 2) Dividends, where the company pays you part of its profit, usually once a year. Over long periods, most of the gain has come from companies growing their profits, and from reinvesting dividends."],
+    [/(stock|share|aktie|it|my \w+) (goes|went|is going|falls?|fell|drops?|dropped|sjunker|faller) (down|lower)?|is it bad (if|when)|my stock (is )?(down|dropping|falling)|lost money|in the red|minus/, "When your stock drops",
+      "It happens to every stock, even great ones, so a drop on its own isn't a disaster. First check why: ask me \"why did X move?\" and I'll look for news. If it's the whole market falling, that's normal and usually passes. If it's bad news about the company, ask yourself if the reason you bought still holds. Selling in a panic often locks in the loss right before a recovery."],
+    [/economy|recession|inflation|lågkonjunktur|högkonjunktur|ekonomi|konjunktur|unemployment|arbetslöshet/, "The economy and stocks",
+      "When the economy slows (a recession), companies sell less and profits fall, so stocks often drop. Banks and industrial companies are usually hit harder, while healthcare and everyday goods hold up better. High inflation tends to push interest rates up, which also weighs on stocks. The stock market often moves before the economy does, both down and back up, which is why timing it is so hard."],
+    [/(one|1|a single|single|same) (company|stock|share|aktie|bolag)|all in\b|all my money|everything (in|on|into)|put (it )?all|stack (money|it|everything|cash)|concentrat|koncentr|allt i (en|ett)|bara en aktie/, "Putting a lot in one company",
+      "Some people do it, and when it works it can pay off big. But it's the riskiest way to own stocks: if that one company has a bad year, a scandal or goes bust, a big part of your money goes with it. People who put a lot in one company usually: know the business really well, can afford to lose that money without it hurting their life, and plan to hold for many years. A common rule of thumb is to keep any single stock to around 5–10 % of your savings, and put the rest in many companies or a broad fund. Ask \"how's my portfolio doing?\" and I'll show you how big your biggest holding is."],
     [/when (should|do|am|will|would|can|must) i (be supposed to |have to |need to |want to |ever )?sell|when (is|'s) (it )?(the right time|a good time|time) to sell|när (ska|bör|borde|måste) jag sälja|when to sell|should i (ever )?sell|time to sell/, "When to sell",
       "There's no one right answer. Common reasons people sell: they need the money, the reason they bought no longer holds, or one stock has grown into too big a part of their savings. Selling just because it dropped often locks in the loss."],
     [/can i lose|lose (all|everything|money)|förlora (allt|pengar)|what if it goes to zero/, "Can you lose money?",
@@ -637,6 +649,10 @@
   var CONCEPTS = [
     [["sell", "sälj", "selling", "sold"], ["pro", "professional", "proffs", "expert", "fund", "institution", "investor", "trader", "bank", "förvaltare"], "When professionals sell"],
     [["sell", "sälj", "selling"], [], "When to sell"],
+    [["drop", "falls", "fell", "falling", "goes down", "went down", "sjunk", "faller"], [], "When your stock drops"],
+    [["economy", "recession", "inflation", "ekonomi", "konjunktur"], [], "The economy and stocks"],
+    [["make money", "earn", "tjäna", "profit from"], [], "How you make money from stocks"],
+    [["one company", "one stock", "single stock", "all in", "all my", "everything", "concentrat", "stack"], [], "Putting a lot in one company"],
     [["dividend", "utdeln"], [], "Dividends"],
     [["price", "prize", "pris", "kurs", "expensive", "cheap", "dyr", "billig"], [], "Does the share price matter?"],
     [["fee", "courtage", "avgift", "commission", "cost"], [], "Fees (courtage)"],
@@ -670,6 +686,18 @@
     if (hit) return '<div class="ag-title">' + esc(hit[1]) + "</div><p>" + esc(hit[2]) + "</p>";
     var t = TOPICS.filter(function (x) { return x[1] && /dividend/.test(String(x[0])) && best === "Dividends"; })[0];
     return t ? t[1](ql) : null;
+  }
+
+  // Last try: compare the question's words with everything the Agent can explain
+  var BASIC_Q = {"Stock splits": "What is a stock split?", "Growth vs value": "Growth or value stocks?", "How you make money from stocks": "How do you make money from stocks?", "When your stock drops": "What if my stock drops?", "The economy and stocks": "How does the economy affect stocks?", "Putting a lot in one company": "Should I put a lot in one company?", "When professionals sell": "When do professionals sell?", "When to sell": "When should I sell?", "Shares, in plain words": "What are shares?", "Does the share price matter?": "Does the share price matter?", "Market cap": "What is market cap?", "P/E (price/earnings)": "What is P/E?", "ISK and tax": "What is an ISK?", "Fees (courtage)": "What do fees cost?", "ETFs": "What is an ETF?", "Index": "What is an index?", "Bull and bear": "What is a bear market?", "Where to buy": "Where do I buy stocks?", "Getting started": "How do I get started?", "How much to start with": "How much do I need to start?", "Compound growth": "What is compound growth?", "Risk and spreading it": "What is risk?", "Price targets": "What is a price target?", "What the ratings mean": "What do the ratings mean?", "Placing an order": "What is a limit order?", "Currency": "Does the currency matter?", "Can you lose money?": "Can I lose money?", "How long to keep it": "How long should I keep stocks?", "Reports": "What are reports?", "Why prices move": "Why do prices move?", "Insiders": "What are insiders?"};
+  function closestBasics(ql) {
+    var words = ql.split(/[^a-zåäöé]+/).filter(function (w) { return w.length >= 4 && !STOP[w]; }).map(function (w) { return w.slice(0, 5); });
+    if (!words.length) return [];
+    return BASICS.map(function (b) {
+      var text = (b[1] + " " + b[2]).toLowerCase(), sc = 0;
+      words.forEach(function (w) { if (new RegExp("\\b" + w.replace(/[^a-zåäöé]/g, "")).test(text)) sc++; });
+      return { b: b, sc: sc };
+    }).filter(function (x) { return x.sc > 0; }).sort(function (a, b) { return b.sc - a.sc; }).slice(0, 3);
   }
   function basicsAnswer(q) {
     var hit = BASICS.filter(function (b) { return b[0].test(q); })[0];
@@ -710,18 +738,18 @@
     if (amt && !has(ql, /\b(marker|markers|markör|markera)\b/)) memo.amount = amt;
     // follow-ups: "compare them", "why that one", "and Volvo?"
     var follow = has(ql, /\b(them|they|those|these|it|that one|this one|both|all of them|dem|dom|de|den|dessa|båda)\b|^(and|what about|how about|och|vad sägs om)\b/);
-    var topical = TOPICS.some(function (t) { return t[1] && t[0].test(ql); });
+    var topical = TOPICS.some(function (t) { return t[1] && t[0].test(ql); }) || !!basicsAnswer(ql) || !!conceptAnswer(ql);
     if (!stocks.length && follow && memo.stocks.length && !topical && !has(ql, /split|fördela|dela upp|spread|sprid|good buy|bra köp|my portfolio|my stocks|portfölj/)) stocks = candidatesFor(memo.stocks, ctx);
     if (stocks.length) memo.stocks = stocks.map(function (c) { return c.name; });
     var stock = stocks[0] || null;
     if (has(ql, /\b(marker|markers|markör|markörer|markera)\b|\bmark (it|this|that|the|when|today|on)\b|\bput a mark/)) { memo.stocks = []; return markerAnswer(ql, raw, ctx); }
     var basic = basicsAnswer(ql);
-    if (basic && stock && /When (professionals sell|to sell)/.test(basic)) return { html: basic + '<hr class="ag-hr">' + decision(q, ctx, stock) };
+    if (basic && stock && /When (professionals sell|to sell)|Putting a lot in one company|When your stock drops/.test(basic)) return { html: basic + '<hr class="ag-hr">' + decision(q, ctx, stock) };
     if (basic && (!stock || has(ql, /^(what|vad|does|is a|how do|can i|when should|why do)/))) return { html: basic, examples: ["Does the share price matter?", "What is an ISK?", "How do I get started?"] };
     if (has(ql, /insider|insyn|ledning|bought shares|köpt aktier|vd köp|ceo (buy|bought|sold)/)) return { html: insidersAnswer(ql, ctx, stock) };
     if (has(ql, /short|blank/)) return { html: (has(ql, /what (is|does|are)|mean|betyder|vad är|explain|förklara/) ? '<div class="ag-title">Short selling</div><p>Short selling means a fund borrows shares, sells them, and hopes to buy them back cheaper later. A high number (above about 2 % of the shares) means several big investors expect the price to fall. They are often wrong too, and when they buy back the price can jump.</p><hr class="ag-hr">' : "") + shortsAnswer(ql, ctx, stock) };
     var goodQ = !stock && has(ql, /good buy|bra köp|what makes .*good|how (do|should|would) i (pick|choose)|how to (pick|choose)|hur väljer|what (should|do) i look (for|at)|what to look for|good stock look|good buy look/);
-    var splitQ = has(ql, /\bsplit|fördela|dela upp|\bdivide\b|how much (in|into|on) each|spread (it|my|the|out)/) && !(stocks.length >= 2 && has(ql, /compare|vs|versus|\bor\b|eller/));
+    var splitQ = !has(ql, /stock splits?|share splits?|aktiesplit|splits? (mean|happen)|when (a|the) (stock|share|company) splits/) && has(ql, /\bsplit|fördela|dela upp|\bdivide\b|how much (in|into|on) each|spread (it|my|the|out)/) && !(stocks.length >= 2 && has(ql, /compare|vs|versus|\bor\b|eller/));
     if (goodQ && splitQ) return { html: goodBuyAnswer() + '<hr class="ag-hr">' + splitAnswer(q, ctx) };
     if (goodQ) return { html: goodBuyAnswer() };
     if (splitQ) return { html: splitAnswer(q, ctx) };
@@ -745,6 +773,12 @@
       html: '<p class="meta">Hmm, not 100 % sure which one you mean. ' + near.map(function (c) { return "<b>" + esc(short(c.name)) + "</b>"; }).join(" or ") + "?</p>",
       examples: near.map(function (c) { return (stocks.length ? "" : "Tell me about ") + short(c.name); }).concat(near.length >= 2 ? [short(near[0].name) + " or " + short(near[1].name) + "?"] : [])
     };
+    var cb = closestBasics(ql);
+    if (cb.length && cb[0].sc >= 2 && (cb.length === 1 || cb[0].sc > cb[1].sc)) return {
+      html: '<p class="ag-open">I think you\'re asking about this:</p><div class="ag-title">' + esc(cb[0].b[1]) + "</div><p>" + esc(cb[0].b[2]) + "</p>",
+      examples: cb.slice(1).map(function (x) { return BASIC_Q[x.b[1]]; }).filter(Boolean).concat(["Something else? Name a stock"]).slice(0, 3)
+    };
+    if (cb.length) return { html: '<p class="meta">Hmm, not 100 % sure what you mean 🤔 Is it one of these?</p>', examples: cb.map(function (x) { return BASIC_Q[x.b[1]]; }).filter(Boolean).concat(["What makes a good buy?"]) };
     return { html: '<p class="meta">Hmm, I didn\'t quite get that 🤔 Try naming a stock (typos are fine), or tap one of these:</p>', examples: EXAMPLES };
   }
 
