@@ -47,12 +47,23 @@
   }
   function esc(s) { return String(s == null ? "" : s).replace(/[&<>"']/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]; }); }
 
+  // Likely good or bad for the share, by simple word rules on the headline (no AI): a hint, not a verdict.
+  function effectFor(n, names) {
+    var e = n.effect || 0;
+    if (n.effects && names) Object.keys(n.effects).forEach(function (c) { if (names.some(function (x) { return same(c, x); })) e = n.effects[c]; });
+    return e;
+  }
+  function effectBadge(n, names) {
+    var e = effectFor(n, names);
+    return e > 0 ? '<span class="live-eff pos" title="Likely positive for the share">\u25B2</span>' : e < 0 ? '<span class="live-eff neg" title="Likely negative for the share">\u25BC</span>' : "";
+  }
+
   // One row per headline: the clear one-sentence summary when there is one, else the headline itself.
   function rowsHtml(items, names) {
     return items.map(function (n) {
       var own = names && mine(n, names);
       return '<div class="live-row' + (own ? " mine" : "") + (n.kind === "rating" ? " rating" : "") + '">' +
-        '<div class="live-text">' + esc(n.summary || n.title) + "</div>" +
+        '<div class="live-text">' + effectBadge(n, names) + (n.cause && n.cause !== "News" && n.kind !== "rating" ? '<span class="live-cause">' + esc(n.cause) + ":</span> " : "") + esc(n.summary || n.title) + "</div>" +
         '<div class="live-meta">' + (own ? '<span class="live-tag">Yours</span>' : "") + esc(ago(n.time)) + " · " +
         '<a href="' + esc(n.url) + '" target="_blank" rel="noopener">' + esc(n.source) + "</a></div></div>";
     }).join("");
@@ -70,5 +81,5 @@
     return out;
   }
 
-  root.SNLive = { url: URL, load: load, merge: merge, mine: mine, rowsHtml: rowsHtml, bigMoves: bigMoves, ago: ago, same: same };
+  root.SNLive = { effectFor: effectFor, url: URL, load: load, merge: merge, mine: mine, rowsHtml: rowsHtml, bigMoves: bigMoves, ago: ago, same: same };
 })(window);

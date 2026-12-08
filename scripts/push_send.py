@@ -74,7 +74,25 @@ def norm(n):
 
 def mine(item, names):
     keys = {norm(n) for n in names if len(norm(n)) >= 2}
-    return any(norm(c) in keys for c in item.get("companies") or [])
+    return next((c for c in item.get("companies") or [] if norm(c) in keys), None)
+
+
+def short(n):
+    return re.sub(r"\s+(A|B|C|D|SDB)$", "", n or "")
+
+
+def joined(xs):
+    return xs[0] if len(xs) == 1 else ", ".join(xs[:-1]) + " and " + xs[-1]
+
+
+def news_note(n, comp):
+    """Short note: company, likely effect, what happened."""
+    eff = (n.get("effects") or {}).get(comp, n.get("effect", 0))
+    arrow = " \u25B2 likely positive" if eff > 0 else " \u25BC likely negative" if eff < 0 else ""
+    cause = n.get("cause") or "News"
+    text = n.get("summary") or n["title"]
+    return {"title": short(comp) + arrow, "body": (cause + ": " if cause not in ("News", "Analyst rating") else "") + text,
+            "tag": "live-" + n["id"], "url": APP + "#updates"}
 
 
 def h(s):
@@ -161,12 +179,20 @@ def main():
             # First contact: don't flood with old news; say hello so the owner sees it works.
             d["sent"] = [n["id"] for n in news]
             d["weekly"] = latest.get("id", "")
-            msgs.append({"title": "Stock Notifier is connected \U0001F389", "body": "You'll get news about your stocks, big moves and the Friday update here, even when the app is closed.", "tag": "hello", "url": APP})
+            d["high"] = [x["name"] for x in live.get("highly", [])]
+            msgs.append({"title": "Stock Notifier is connected \U0001F389", "body": "You'll get news about your stocks, big moves, newly Highly recommended stocks and the Friday update here, even when the app is closed.", "tag": "hello", "url": APP})
         else:
-            fresh = [n for n in news if n["id"] not in d["sent"] and mine(n, d.get("names", []))]
-            for n in fresh[:MAX_NEWS]:
-                comp = re.sub(r"\s+(A|B|C|D|SDB)$", "", (n.get("companies") or ["Stock news"])[0])
-                msgs.append({"title": comp + (" · analyst" if n.get("kind") == "rating" else ""), "body": n.get("summary") or n["title"], "tag": "live-" + n["id"], "url": APP + "#updates"})
+            fresh = [(n, mine(n, d.get("names", []))) for n in news if n["id"] not in d["sent"]]
+            for n, comp in [x for x in fresh if x[1]][:MAX_NEWS]:
+                msgs.append(news_note(n, comp))
+            # A stock that just became "Highly recommended" (2+ firms say buy, none sell), owned or not
+            highly = live.get("highly", [])
+            known = set(d.get("high", []))
+            for x in [x for x in highly if x["name"] not in known][:3]:
+                msgs.append({"title": short(x["name"]) + " is now Highly recommended",
+                             "body": joined(x["firms"]) + " say buy (last 2 weeks). Their opinion, not advice.",
+                             "tag": "high-" + norm(x["name"]), "url": APP + "#stocks"})
+            d["high"] = [x["name"] for x in highly]
             d["sent"] = ([n["id"] for n in news if n["id"] not in d["sent"]] + d["sent"])[:500]
             if latest.get("id") and latest["id"] != d.get("weekly"):
                 first = next((i["text"] for i in latest.get("items", []) if i.get("category") == "summary"), "Tap to read this week's update.")

@@ -256,6 +256,57 @@ def sentence(r, price_txt, upside):
     return s
 
 
+# ---------- what kind of news, and is it likely good or bad for the share (simple word rules, no AI) ----------
+CAUSES = [
+    ("Profit warning", r"vinstvarn|\bprofit warning"),
+    ("Analyst view", r"sätter (köp|behåll|sälj)|riktkurs|kursmål|analytiker|analyshus|storbank.* tror|uppsida|nedsida|\bprice target|\banalyst"),
+    ("Quarterly report", r"rapport|kvartal|delår|bokslut|resultat|omsättning|\bearnings|\bquarter|\brevenue|\bq[1-4]\b"),
+    ("New order", r"order|ordrar|kontrakt|avtal|miljardaffär|beställ|tilldela|\bcontract|\bwins? .{0,30}deal"),
+    ("Outlook", r"prognos|guidning|utsikt|\bguidance|\boutlook|\bforecast"),
+    ("Deal or takeover", r"förvärv|uppköp|\bbud\b|köper|avyttr|samgående|fusion|\bmerger|\bacqui|\btakeover|\bbuyout|\btalks\b"),
+    ("Dividend or buyback", r"utdelning|återköp|\bdividend|\bbuyback"),
+    ("Management change", r"\bvd\b|\bceo\b|avgår|\bsteps down|\bresign"),
+    ("Legal or probe", r"stämn|böter|utredning|åtal|rätten|\blawsuit|\bfined?\b|\bprobe|\binvestigation"),
+    ("Approval or launch", r"godkänn|\bfda\b|lanser|\bapproval|\bapproved|\blaunch"),
+    ("Cost cuts", r"varsel|sparprogram|neddragning|\blayoffs?|\bjob cuts|\brestructur"),
+    ("Share move", r"rusar|rasar|stiger|faller|sjunker|lyfter|backar|tappar|\bjumps?|\bsoars?|\bsurges?|\bfalls?\b|\bslides?|\btumbles?|\bplunges?|\bdrops?\b|\brall(y|ies)"),
+]
+# Likely good or bad for the share. Swedish stems match inside words; English words need a word start.
+POS = (r"rusar|stiger|lyfter|höj|ökar|ökade|växer|rekord|vinner|\btar\b.{0,20}order|miljardorder|köpstämpl|starkare|\bstark\b|över förväntan|slog förväntning|"
+       r"godkänn|återhämt|uppgång|positiv|bättre än|\bbeats?\b|\bjumps?|\bsoars?|\bsurges?|\brises?\b|\brall(y|ies)|\brecord|\bupgrade|\bwins?\b|\braises?|\bstrong|\bapprov|\bgains?\b|\brebounds?")
+NEG = (r"rasar|faller|sjunker|backar|tappar|sänk|minskar|minskade|vinstvarn|förlust|\bsvag|under förväntan|säljstämpl|varnar|stämn|böter|utredning|avgår|nedgång|sämre än|\boro\b|"
+       r"nått toppen|begränsad uppsida|stäng|\btumbles?|\bfalls?\b|\bslides?|\bdrops?\b|\bplunges?|\bcuts?\b|\bdowngrade|\bmiss(es)?\b|\bweak|\bloss|\blawsuit|\bprobe|"
+       r"\bfined?\b|\bwarning|\bcalled off|\bdelay|\bsinks?\b|\bslumps?|\blosing")
+def effect_for(title, company, rating=None):
+    """Effect for one company in a headline that may name several ("Rusta rusar – Boliden faller")."""
+    if rating:
+        return classify(title, rating)[1]
+    words = company.replace("&", "").split()
+    if len(words) > 1 and words[-1].lower() in ("a", "b", "c", "d", "sdb"):
+        words = words[:-1]
+    base = " ".join(words).lower()
+    parts = re.split(r"\s[–—-]\s|,\s(?=[A-ZÅÄÖ][\wåäö]+ (?:faller|stiger|rasar|rusar|backar|lyfter))", title)
+    mine = [x for x in parts if base and base in x.lower()]
+    return classify(mine[0] if len(mine) == 1 and len(parts) > 1 else title)[1]
+
+
+DEFAULT_EFFECT = {"New order": 1, "Approval or launch": 1, "Profit warning": -1, "Legal or probe": -1}
+
+
+def classify(title, rating=None):
+    """(cause, effect) where effect is 1 likely positive, -1 likely negative, 0 unclear."""
+    t = title.lower()
+    if rating:
+        a, k = rating["action"], rating["kind"]
+        eff = {"upgrade": 1, "downgrade": -1, "target_up": 1, "target_down": -1}.get(a, {"buy": 1, "sell": -1}.get(k, 0))
+        return "Analyst rating", eff
+    cause = next((c for c, rx in CAUSES if re.search(rx, t)), "News")
+    if cause == "Profit warning":
+        return cause, -1
+    p, n = len(re.findall(POS, t)), len(re.findall(NEG, t))
+    return cause, (1 if p > n else -1 if n > p else DEFAULT_EFFECT.get(cause, 0))
+
+
 # ---------- matching names to known stocks ----------
 def key(n):
     n = (n or "").lower().replace("&", "").replace("-", " ")
@@ -360,6 +411,30 @@ def placera_telegram(page):
     return out
 
 
+def highly_recommended(main_dir, ratings, now):
+    """Stocks where 2 or more firms say buy and none say sell in the last 14 days (weekly list + live ratings)."""
+    try:
+        weekly = json.load(open(os.path.join(main_dir, "feed", "analysts.json"), encoding="utf-8")).get("stocks", [])
+    except Exception:
+        weekly = []
+    stocks = {}
+    for s_ in weekly:
+        stocks[key(s_["name"])] = {"name": s_["name"], "symbol": s_.get("symbol", ""), "views": {v["firm"].lower(): (v.get("date", ""), v.get("kind", ""), v["firm"]) for v in s_.get("views", [])}}
+    for r in ratings:
+        st = stocks.setdefault(key(r["name"]), {"name": r["name"], "symbol": r.get("symbol", ""), "views": {}})
+        old = st["views"].get(r["firm"].lower())
+        if not old or old[0] <= r["date"]:
+            st["views"][r["firm"].lower()] = (r["date"], r["kind"], r["firm"])
+    cutoff = time.strftime("%Y-%m-%d", time.gmtime(now.timestamp() - RATING_DAYS * 86400))
+    out = []
+    for st in stocks.values():
+        vs = [v for v in st["views"].values() if v[0] >= cutoff]
+        buys = sorted((v for v in vs if v[1] == "buy"), key=lambda v: v[0])
+        if len(buys) >= 2 and not any(v[1] == "sell" for v in vs):
+            out.append({"name": st["name"], "symbol": st["symbol"], "firms": [v[2] for v in buys], "since": buys[1][0]})
+    return sorted(out, key=lambda x: x["name"])
+
+
 def main():
     main_dir, out_path = sys.argv[1], sys.argv[2]
     now = datetime.now(timezone.utc)
@@ -444,6 +519,8 @@ def main():
                             "source": entry["source"], "url": entry["url"]}
         else:
             entry.setdefault("kind", "news")
+        entry["cause"], entry["effect"] = classify(title, r)
+        entry["effects"] = {c: effect_for(title, c, r) for c in entry["companies"]}
         news[nid] = entry
 
     cutoff = now.timestamp() - KEEP_DAYS * 86400
@@ -452,8 +529,8 @@ def main():
     rcut = now.timestamp() - RATING_DAYS * 86400
     rating_list = sorted((r for r in ratings.values() if datetime.fromisoformat(r["date"] + "T12:00:00+00:00").timestamp() >= rcut),
                          key=lambda r: r["date"], reverse=True)[:600]
-    body = {"news": news_list, "ratings": rating_list}
-    if json.dumps(body, sort_keys=True) == json.dumps({"news": old.get("news"), "ratings": old.get("ratings")}, sort_keys=True):
+    body = {"news": news_list, "ratings": rating_list, "highly": highly_recommended(main_dir, rating_list, now)}
+    if json.dumps(body, sort_keys=True) == json.dumps({"news": old.get("news"), "ratings": old.get("ratings"), "highly": old.get("highly")}, sort_keys=True):
         print("no change", status)
         return
     out = {"updated": now.strftime("%Y-%m-%dT%H:%M:%SZ"), "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",

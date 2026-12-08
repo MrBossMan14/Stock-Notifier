@@ -349,13 +349,13 @@
   function notifyCard(inSettings) {
     if (notifyOn()) {
       if (!inSettings) return "";
-      return '<section class="card"><div class="head"><div><h2>Notifications</h2><div class="sub">On. News about your stocks, big moves (3 % or more in a day) and the Friday update, even when the app is closed.</div></div><button class="sw on" data-act="notify-off" aria-label="Turn off"></button></div>' +
+      return '<section class="card"><div class="head"><div><h2>Notifications</h2><div class="sub">On. News about your stocks (with whether it is likely good or bad), big moves of 3 % or more, newly Highly recommended stocks and the Friday update, even when the app is closed.</div></div><button class="sw on" data-act="notify-off" aria-label="Turn off"></button></div>' +
         '<button class="btn block" data-act="notify-test">Send a test notification</button></section>';
     }
     if (!inSettings && D.notifyHidden) return "";
     var blocked = notifySupported() && Notification.permission === "denied";
     return '<section class="card notify"><div class="bell">\uD83D\uDD14</div><div style="flex:1"><b>Get notes about your stocks</b><div class="meta" style="margin-top:2px">' +
-      (blocked ? "Notifications are blocked for this app. Allow them in your phone's settings, then try again." : "News and analyst ratings about what you own, big moves, and the Friday update, even when the app is closed.") + "</div>" +
+      (blocked ? "Notifications are blocked for this app. Allow them in your phone's settings, then try again." : "News about what you own (likely good or bad), big moves, newly Highly recommended stocks and the Friday update, even when the app is closed.") + "</div>" +
       '<button class="btn primary" style="margin-top:10px" data-act="notify-on">Turn on notifications</button></div>' +
       (inSettings ? "" : '<button class="icon-btn" data-act="notify-hide" aria-label="Hide"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button>') + "</section>";
   }
@@ -442,10 +442,21 @@
     });
     Object.keys(D.moveSeen).forEach(function (k) { if (k.split("|")[1] < new Date(Date.now() - 3 * 864e5).toISOString().slice(0, 10)) delete D.moveSeen[k]; });
     save();
-    if (!notifyOn() || (!fresh.length && !moves.length)) return;
+    // Stocks that just became Highly recommended (2+ firms say buy, none sell), owned or not
+    var highNow = (live.highly || []).map(function (x) { return x.name; });
+    var firstHigh = !Array.isArray(D.highSeen);
+    var highs = firstHigh ? [] : (live.highly || []).filter(function (x) { return D.highSeen.indexOf(x.name) < 0; });
+    D.highSeen = highNow; save();
+    if (!notifyOn() || (!fresh.length && !moves.length && !highs.length)) return;
     navigator.serviceWorker.ready.then(function (reg) {
       fresh.slice(0, 3).forEach(function (n) {
-        reg.showNotification((n.companies && n.companies[0]) || "Stock news", { body: n.summary || n.title, icon: "icons/icon-192.png", badge: "icons/favicon.png", tag: "live-" + n.id, data: { url: "./#updates" } });
+        var comp = ((n.companies || []).filter(function (c) { return names.some(function (x) { return SNLive.same(c, x); }); })[0] || (n.companies && n.companies[0]) || "Stock news").replace(/\s+(A|B|C|D|SDB)$/, "");
+        var e = SNLive.effectFor(n, names), cause = n.cause && n.cause !== "News" && n.kind !== "rating" ? n.cause + ": " : "";
+        reg.showNotification(comp + (e > 0 ? " \u25B2 likely positive" : e < 0 ? " \u25BC likely negative" : ""), { body: cause + (n.summary || n.title), icon: "icons/icon-192.png", badge: "icons/favicon.png", tag: "live-" + n.id, data: { url: "./#updates" } });
+      });
+      highs.slice(0, 3).forEach(function (x) {
+        reg.showNotification(x.name.replace(/\s+(A|B|C|D|SDB)$/, "") + " is now Highly recommended", { body: x.firms.join(", ").replace(/, ([^,]*)$/, " and $1") + " say buy (last 2 weeks). Their opinion, not advice.",
+          icon: "icons/icon-192.png", badge: "icons/favicon.png", tag: "high-" + x.name, data: { url: "./#stocks" } });
       });
       moves.forEach(function (m) {
         reg.showNotification(m.name + " " + (m.pct >= 0 ? "+" : "\u2212") + Math.abs(m.pct).toFixed(1) + "% today", {
@@ -915,6 +926,8 @@
 
   try { prices = JSON.parse(localStorage.getItem(KEY + "-prices") || "null"); } catch (e) { prices = null; }
   readImport();
+  if (/#stocks/.test(location.hash)) { tab = "stocks"; try { history.replaceState(null, "", location.pathname); } catch (e) { } }
+  if (/#portfolio/.test(location.hash)) { tab = "portfolio"; try { history.replaceState(null, "", location.pathname); } catch (e) { } }
   if (/#updates/.test(location.hash)) { tab = "updates"; try { history.replaceState(null, "", location.pathname); } catch (e) { } }
   if ("serviceWorker" in navigator) navigator.serviceWorker.addEventListener("message", function (e) { if (e.data && e.data.type === "open") go(e.data.tab || "updates"); });
   if (window.SNSync) {

@@ -1,6 +1,6 @@
 // Stock Notifier phone app: works offline with the last data it saw, and shows notifications.
 // Always tries the network first, so new versions and prices show up right away.
-var CACHE = "sn-phone-12";
+var CACHE = "sn-phone-13";
 var STATE = "sn-state";
 var SHELL = ["./", "index.html", "phone.css", "phone.js", "snchart.js", "snqr.js", "snstocks.js", "snlive.js", "snpush.js", "snbudget.js", "snsync.js", "snconfig.js", "manifest.webmanifest", "icons/icon-192.png", "icons/favicon.png"];
 
@@ -107,7 +107,7 @@ self.addEventListener("notificationclick", function (e) {
   var url = new URL((e.notification.data && e.notification.data.url) || "./", self.registration.scope).href;
   e.waitUntil(self.clients.matchAll({ type: "window", includeUncontrolled: true }).then(function (list) {
     for (var i = 0; i < list.length; i++) {
-      if (list[i].url.indexOf(self.registration.scope) === 0 && "focus" in list[i]) { list[i].postMessage({ type: "open", tab: "updates" }); return list[i].focus(); }
+      if (list[i].url.indexOf(self.registration.scope) === 0 && "focus" in list[i]) { list[i].postMessage({ type: "open", tab: (url.split("#")[1] || "updates") }); return list[i].focus(); }
     }
     return self.clients.openWindow(url);
   }));
