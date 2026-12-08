@@ -56,7 +56,9 @@
       return '<path d="' + d + '" fill="none" stroke="' + s.color + '" stroke-width="' + (s.key === "typical" ? 2.6 : 1.6) + '"' + (s.key === "none" ? ' stroke-dasharray="4 4"' : "") + "/>";
     }).join("");
     var gy = Y(p.goal).toFixed(1), years = Math.round(maxM / 12), labels = "";
-    for (var j = 0; j <= 3; j++) { var mm = Math.round(maxM * j / 3); labels += '<text x="6" y="' + (+gy - 5) + '" font-size="10.5" fill="#858a9c" text-anchor="start">Goal ' + kr(p.goal) + "</text>" +
+    for (var j = 0; j <= 3; j++) { var mm = Math.round(maxM * j / 3); labels += '<text x="' + X(mm).toFixed(1) + '" y="' + (H - 6) + '" font-size="10.5" fill="#858a9c" text-anchor="' + (j === 0 ? "start" : j === 3 ? "end" : "middle") + '">' + (mm === 0 ? "Now" : maxM <= 36 ? new Date(new Date().getFullYear(), new Date().getMonth() + mm).toLocaleDateString("en-GB", { month: "short", year: "2-digit" }) : new Date(new Date().getFullYear(), new Date().getMonth() + mm).getFullYear()) + "</text>"; }
+    return '<svg viewBox="0 0 ' + W + " " + H + '" preserveAspectRatio="xMinYMid meet" style="display:block;width:100%;max-width:' + W + "px;height:auto;aspect-ratio:" + W + "/" + H + ';fill:none;stroke:none;overflow:visible">' +
+      '<line x1="0" x2="' + W + '" y1="' + gy + '" y2="' + gy + '" stroke="#c9cfe0" stroke-dasharray="5 4"/><text x="6" y="' + (+gy - 5) + '" font-size="10.5" fill="#858a9c" text-anchor="start">Goal ' + kr(p.goal) + "</text>" +
       lines + labels + "</svg>";
   }
 
