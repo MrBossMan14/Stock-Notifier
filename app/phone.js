@@ -430,6 +430,7 @@
     return '<h1>Settings</h1><p class="lead">' + (account.signedIn ? "Synced with your account." : "Everything here is saved on this phone only.") + "</p>" + notifyCard(true) + accountCard() +
       '<section class="card"><div class="head"><div><h2>Your name</h2></div></div><input class="input" id="name-in" placeholder="What should we call you?" value="' + esc(D.userName || "") + '"></section>' + goalCard(true) +
       '<section class="card"><div class="head"><div><h2>What to show</h2><div class="sub">Topics from the Friday update.</div></div></div>' + topics + "</section>" +
+      (D.accountId ? '<section class="card"><div class="head"><div><h2>Your account code</h2><div class="sub">This phone is linked to the portfolio from your PC with this code.</div></div></div><div class="acct-code">' + esc(D.accountId) + "</div></section>" : "") +
       '<section class="card"><div class="head"><div><h2>Move your portfolio</h2><div class="sub">Scan this with another phone\'s camera, or copy the link and paste it on the PC (Settings, Phone app). Your holdings are in the part after #, which is never sent to the website.</div></div></div>' +
       (D.holdings.length && window.SNQR ? '<div class="qr">' + SNQR.svg(exportLink(), 190) + "</div>" : "") +
       '<button class="btn block" data-act="export">Copy link with my portfolio</button></section>' +
@@ -667,7 +668,7 @@
   function b64encode(s) { return btoa(unescape(encodeURIComponent(s))).replace(/\+/g, "-").replace(/\//g, "_").replace(/=+$/, ""); }
   function b64decode(s) { s = s.replace(/-/g, "+").replace(/_/g, "/"); while (s.length % 4) s += "="; return decodeURIComponent(escape(atob(s))); }
   function exportLink() {
-    var data = { v: 1, g: D.moneyGoal, n: D.userName || "", h: D.holdings.map(function (h) { return [h.name, h.type, h.ticker || "", h.sharesEstimated ? 0 : h.shares || 0, Math.round(h.value || 0), Math.round(h.paid || 0), h.bought || ""]; }) };
+    var data = { v: 2, i: D.accountId || "", t: Math.floor(Date.now() / 60000), x: 24 * 60, g: D.moneyGoal, n: D.userName || "", h: D.holdings.map(function (h) { return [h.name, h.type, h.ticker || "", h.sharesEstimated ? 0 : h.shares || 0, Math.round(h.value || 0), Math.round(h.paid || 0), h.bought || ""]; }) };
     return location.href.split("#")[0].split("?")[0] + "#import=" + b64encode(JSON.stringify(data));
   }
   function standalone() { return window.matchMedia("(display-mode: standalone)").matches || window.navigator.standalone === true; }
@@ -683,6 +684,16 @@
     if (D.imported.indexOf(sig(m[1])) >= 0) return; // already added on this device
     var data;
     try { data = JSON.parse(b64decode(m[1])); } catch (e) { toast("That portfolio link could not be read"); return; }
+    // Codes only work for a while (QR: 30 minutes), so an old photo or screenshot can't be used.
+    // (The home-screen app reads the same code on its first start, which can be later: it gets 7 days.)
+    if (data.t && data.x && Date.now() / 60000 - data.t > (standalone() ? Math.max(data.x, 7 * 24 * 60) : data.x)) {
+      D.imported.push(sig(m[1])); save();
+      setTimeout(function () { alert("This code has expired.\n\nOpen Stock Notifier on your PC (Settings, Phone app) and scan the new code shown there."); }, 300);
+      return;
+    }
+    if (data.i && D.accountId && data.i !== D.accountId && D.holdings.length &&
+      !confirm("This code is from another account (" + data.i + "). This phone is linked to " + D.accountId + ". Replace the holdings on this phone?")) { D.imported.push(sig(m[1])); save(); return; }
+    if (data.i) D.accountId = data.i;
     var list = (data.h || []).map(function (a) { return { name: String(a[0] || ""), type: a[1] || "Other", ticker: a[2] || "", shares: Number(a[3]) || 0, sharesEstimated: false, value: Number(a[4]) || 0, paid: Number(a[5]) || 0, bought: a[6] || "" }; }).filter(function (h) { return h.name; });
     var msg = "Use " + list.length + (list.length === 1 ? " holding" : " holdings") + (data.g ? " and your " + kr(data.g) + " goal" : "") + " from the link?" +
       (D.holdings.length ? " This replaces the " + D.holdings.length + " on this phone." : "");
