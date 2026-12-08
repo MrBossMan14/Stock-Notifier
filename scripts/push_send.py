@@ -91,6 +91,38 @@ def money(v, cur):
     return s.replace(",", " ") + (" kr" if cur == "SEK" else " " + cur)
 
 
+def big_money(v, cur):
+    unit = "kr" if cur == "SEK" else cur
+    if abs(v) >= 1e6:
+        return f"{v / 1e6:.1f} m {unit}".replace(".", ",")
+    return f"{v:,.0f} {unit}".replace(",", " ")
+
+
+def day_txt(d):
+    try:
+        return time.strftime("%-d %b", time.strptime(d, "%Y-%m-%d"))
+    except Exception:
+        return d or ""
+
+
+def why_moved(live, name):
+    """'Likely after: <news>. Analysts: 2 buy, 1 hold. ' for a stock that moved a lot today."""
+    now = time.time()
+    hits = [n for n in live.get("news", []) if mine(n, [name]) and now - calendar.timegm(time.strptime(n["time"], "%Y-%m-%dT%H:%M:%SZ")) < 24 * 3600]
+    out = ""
+    if hits:
+        n = hits[0]
+        cause = n.get("cause") if n.get("cause") not in (None, "News", "Analyst rating") else ""
+        out = "Likely after: " + (cause + ": " if cause else "") + (n.get("summary") or n["title"]).rstrip(".") + ". "
+    else:
+        out = "No news found about it in the last 24 hours. "
+    c = (live.get("analystCounts") or {}).get(name) or next((v for k, v in (live.get("analystCounts") or {}).items() if norm(k) == norm(name)), None)
+    if c:
+        parts = [f"{c[k]} {k}" for k in ("buy", "hold", "sell") if c.get(k)]
+        out += "Analysts (2 weeks): " + ", ".join(parts) + ". "
+    return out
+
+
 def high_body(x):
     b = joined(x["firms"]) + " say buy (last 2 weeks)."
     if x.get("upside") is not None:
@@ -205,6 +237,8 @@ def main():
             d["sent"] = [n["id"] for n in news]
             d["weekly"] = latest.get("id", "")
             d["high"] = [x["name"] for x in live.get("highly", [])]
+            d["ins"] = [x["id"] for x in live.get("insiders", [])]
+            d["sc"] = [c["id"] for c in live.get("shortChanges", [])]
             msgs.append({"title": "Stock Notifier is connected \U0001F389", "body": "You'll get news about your stocks, big moves, newly Highly recommended stocks and the Friday update here, even when the app is closed.", "tag": "hello", "url": APP})
         else:
             if d.pop("test", False):
@@ -239,6 +273,42 @@ def main():
                 elif x["upside"] > 2:
                     reached.discard(x["name"])
             d["reached"] = sorted(n for n in reached if n in now_names)
+            # Insider trades (Finansinspektionen) in stocks this phone owns: buys and sales of shares
+            seen_ins = set(d.get("ins", []))
+            groups = {}
+            for x in live.get("insiders", []):
+                if x["id"] in seen_ins:
+                    continue
+                seen_ins.add(x["id"])
+                if x.get("type") != "Aktie" or x.get("action") not in ("bought", "sold") or not mine({"companies": [x.get("name")]}, d.get("names", [])):
+                    continue
+                k = (x["name"], x["person"], x["action"])
+                g = groups.setdefault(k, {"x": x, "amount": 0, "volume": 0})
+                g["amount"] += x.get("amount") or 0
+                g["volume"] += x.get("volume") or 0
+            d["ins"] = list(seen_ins)[-800:]
+            for (name, person, action), g in list(groups.items())[:3]:
+                x = g["x"]
+                who = ("Someone close to the " + x["role"] + " " + person) if x.get("related") else (x["role"][0].upper() + x["role"][1:] + " " + person)
+                what = f"{action} shares for {big_money(g['amount'], x.get('currency', 'SEK'))}" if g["amount"] else f"{action} {g['volume']:,.0f} shares".replace(",", " ")
+                kind_txt = "insider buy \u25B2" if action == "bought" else "insider sale \u25BC"
+                msgs.append({"title": short(name) + " \u00b7 " + kind_txt,
+                             "body": f"{who} {what} ({day_txt(x.get('date'))}). Source: Finansinspektionen.", "tag": "ins-" + x["id"], "url": x.get("url") or APP})
+            # Short selling: funds betting against a stock this phone owns (change of 0.2 points or more)
+            seen_sc = set(d.get("sc", []))
+            for c in live.get("shortChanges", []):
+                if c["id"] in seen_sc:
+                    continue
+                seen_sc.add(c["id"])
+                if abs(c["to"] - c["from"]) < 0.2 or not mine({"companies": [c["name"]]}, d.get("names", [])):
+                    continue
+                up = c["to"] > c["from"]
+                sc_txt = "short selling up \u25BC" if up else "short selling down \u25B2"
+                msgs.append({"title": short(c["name"]) + " \u00b7 " + sc_txt,
+                             "body": f"Funds now bet against {c['to']:.2f}% of the shares (was {c['from']:.2f}%)." +
+                                     (" More short selling means more investors expect the price to fall." if up else " Fewer bets on a fall."),
+                             "tag": "short-" + norm(c["name"]), "url": "https://www.fi.se/sv/vara-register/blankningsregistret/"})
+            d["sc"] = list(seen_sc)[-400:]
             d["high"] = [x["name"] for x in highly]
             d["sent"] = ([n["id"] for n in news if n["id"] not in d["sent"]] + d["sent"])[:500]
             if latest.get("id") and latest["id"] != d.get("weekly"):
@@ -257,8 +327,8 @@ def main():
                 continue
             d["moves"] = [k] + d["moves"][:40]
             cur = "kr" if q.get("currency", "SEK") == "SEK" else q.get("currency")
-            msgs.append({"title": f"{t['name']} {'+' if pct > 0 else '−'}{abs(pct):.1f}% today",
-                         "body": f"{t['name']} is at {float(q['price']):,.2f} {cur}, {'up' if pct > 0 else 'down'} {abs(pct):.1f}% since yesterday's close.".replace(",", " "),
+            msgs.append({"title": f"{short(t['name'])} {'+' if pct > 0 else '−'}{abs(pct):.1f}% today",
+                         "body": why_moved(live, t["name"]) + f"Now {money(float(q['price']), q.get('currency', 'SEK'))}.",
                          "tag": "move-" + t["ticker"], "url": APP + "#portfolio"})
         for m in msgs:
             try:
