@@ -91,6 +91,11 @@ def money(v, cur):
     return s.replace(",", " ") + (" kr" if cur == "SEK" else " " + cur)
 
 
+def stock_url(name):
+    """Tapping the note opens that stock in the app (Stocks tab, unfolded), not a website."""
+    return APP + "#stock=" + urllib.parse.quote(name or "")
+
+
 def big_money(v, cur):
     unit = "kr" if cur == "SEK" else cur
     if abs(v) >= 1e6:
@@ -137,7 +142,7 @@ def news_note(n, comp):
     cause = n.get("cause") or "News"
     text = n.get("summary") or n["title"]
     return {"title": short(comp) + arrow, "body": (cause + ": " if cause not in ("News", "Analyst rating") else "") + text,
-            "tag": "live-" + n["id"], "url": APP + "#updates"}
+            "tag": "live-" + n["id"], "url": stock_url(comp)}
 
 
 def h(s):
@@ -256,7 +261,7 @@ def main():
             just_new = [x for x in highly if x["name"] not in known]
             for x in just_new[:3]:
                 msgs.append({"title": short(x["name"]) + " is now Highly recommended", "body": high_body(x),
-                             "tag": "high-" + norm(x["name"]), "url": APP + "#stocks"})
+                             "tag": "high-" + norm(x["name"]), "url": stock_url(x["name"])})
             for name in [n for n in known if n not in now_names][:3]:
                 why = next((x["why"] for x in live.get("dropped", []) if x["name"] == name), "the ratings changed")
                 msgs.append({"title": short(name) + " is no longer Highly recommended", "body": "Because " + why + ".",
@@ -269,7 +274,7 @@ def main():
                     reached.add(x["name"])
                     msgs.append({"title": short(x["name"]) + " has reached the banks' targets",
                                  "body": f"The price {money(x['price'], x['currency'])} is at or above the average target {money(x['avgTarget'], x['currency'])} from {joined(x['firms'])}. Their opinion, not advice.",
-                                 "tag": "target-" + norm(x["name"]), "url": APP + "#stocks"})
+                                 "tag": "target-" + norm(x["name"]), "url": stock_url(x["name"])})
                 elif x["upside"] > 2:
                     reached.discard(x["name"])
             d["reached"] = sorted(n for n in reached if n in now_names)
@@ -293,7 +298,7 @@ def main():
                 what = f"{action} shares for {big_money(g['amount'], x.get('currency', 'SEK'))}" if g["amount"] else f"{action} {g['volume']:,.0f} shares".replace(",", " ")
                 kind_txt = "insider buy \u25B2" if action == "bought" else "insider sale \u25BC"
                 msgs.append({"title": short(name) + " \u00b7 " + kind_txt,
-                             "body": f"{who} {what} ({day_txt(x.get('date'))}). Source: Finansinspektionen.", "tag": "ins-" + x["id"], "url": x.get("url") or APP})
+                             "body": f"{who} {what} ({day_txt(x.get('date'))}). Source: Finansinspektionen.", "tag": "ins-" + x["id"], "url": stock_url(name)})
             # Short selling: funds betting against a stock this phone owns (change of 0.2 points or more)
             seen_sc = set(d.get("sc", []))
             for c in live.get("shortChanges", []):
@@ -307,7 +312,7 @@ def main():
                 msgs.append({"title": short(c["name"]) + " \u00b7 " + sc_txt,
                              "body": f"Funds now bet against {c['to']:.2f}% of the shares (was {c['from']:.2f}%)." +
                                      (" More short selling means more investors expect the price to fall." if up else " Fewer bets on a fall."),
-                             "tag": "short-" + norm(c["name"]), "url": "https://www.fi.se/sv/vara-register/blankningsregistret/"})
+                             "tag": "short-" + norm(c["name"]), "url": stock_url(c["name"])})
             d["sc"] = list(seen_sc)[-400:]
             d["high"] = [x["name"] for x in highly]
             d["sent"] = ([n["id"] for n in news if n["id"] not in d["sent"]] + d["sent"])[:500]
@@ -329,7 +334,7 @@ def main():
             cur = "kr" if q.get("currency", "SEK") == "SEK" else q.get("currency")
             msgs.append({"title": f"{short(t['name'])} {'+' if pct > 0 else '−'}{abs(pct):.1f}% today",
                          "body": why_moved(live, t["name"]) + f"Now {money(float(q['price']), q.get('currency', 'SEK'))}.",
-                         "tag": "move-" + t["ticker"], "url": APP + "#portfolio"})
+                         "tag": "move-" + t["ticker"], "url": stock_url(t["name"])})
         for m in msgs:
             try:
                 push(d, m)

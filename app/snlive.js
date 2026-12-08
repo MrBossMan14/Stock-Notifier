@@ -59,9 +59,9 @@
   }
 
   // One row per headline: the clear one-sentence summary when there is one, else the headline itself.
-  function rowsHtml(items, names) {
+  function rowsHtml(items, names, opts) {
     return items.map(function (n) {
-      var own = names && mine(n, names);
+      var own = names && mine(n, names) && !(opts && opts.plain);
       return '<div class="live-row' + (own ? " mine" : "") + (n.kind === "rating" ? " rating" : "") + '">' +
         '<div class="live-text">' + effectBadge(n, names) + (n.cause && n.cause !== "News" && n.kind !== "rating" ? '<span class="live-cause">' + esc(n.cause) + ":</span> " : "") + esc(n.summary || n.title) + "</div>" +
         '<div class="live-meta">' + (own ? '<span class="live-tag">Yours</span>' : "") + esc(ago(n.time)) + " · " +
@@ -99,5 +99,43 @@
     return "";
   }
 
-  root.SNLive = { highInfoHtml: highInfoHtml,  effectFor: effectFor, url: URL, load: load, merge: merge, mine: mine, rowsHtml: rowsHtml, bigMoves: bigMoves, ago: ago, same: same };
+  // What happened to one holding in the last 24 hours or week: price, news, analyst ratings, insider trades
+  // and short selling. ctx: { live, name, ticker, quotes, charts, span: "day" | "week" }
+  function recap(ctx) {
+    var live = ctx.live || {}, name = ctx.name, span = ctx.span === "week" ? 7 : 1, since = Date.now() - span * 864e5;
+    var sinceDay = new Date(since).toISOString().slice(0, 10);
+    var parts = [], items = [];
+    // price
+    var q = ctx.quotes && ctx.ticker ? ctx.quotes[ctx.ticker] : null, pct = null;
+    if (q && q.price) {
+      if (span === 1 && q.prevClose) pct = (q.price / q.prevClose - 1) * 100;
+      else if (ctx.charts) {
+        var s = (ctx.charts.daily || {})[ctx.ticker] || (ctx.charts.intraday || {})[ctx.ticker], t0 = Math.floor(since / 60000), p0 = null;
+        if (s) for (var i = s.t.length - 1; i >= 0; i--) if (s.t[i] <= t0) { p0 = s.c[i]; break; }
+        if (p0) pct = (q.price / p0 - 1) * 100;
+      }
+    }
+    var news = (live.news || []).filter(function (n) { return Date.parse(n.time) >= since && mine(n, [name]); });
+    var ins = (live.insiders || []).filter(function (x) { return x.published >= sinceDay && same(x.name, name) && x.type === "Aktie"; });
+    var sh = null; Object.keys(live.shorts || {}).forEach(function (k) { if (same(k, name)) sh = live.shorts[k]; });
+    var shChanged = sh && sh.changed && sh.changed >= sinceDay;
+    var ratings = news.filter(function (n) { return n.kind === "rating"; }).length;
+    if (pct !== null) parts.push((pct >= 0 ? "\u25B2 +" : "\u25BC \u2212") + Math.abs(pct).toFixed(1).replace(".", ",") + " %");
+    if (news.length - ratings) parts.push((news.length - ratings) + " news");
+    if (ratings) parts.push(ratings + (ratings === 1 ? " analyst rating" : " analyst ratings"));
+    if (ins.length) parts.push(ins.length === 1 ? "1 insider trade" : ins.length + " insider trades");
+    if (shChanged) parts.push("short selling " + (sh.pct > sh.prev ? "up" : "down"));
+    news.forEach(function (n) { items.push(rowsHtml([n], [name], { plain: true })); });
+    var agg = {};
+    ins.forEach(function (x) { var k = x.person + "|" + x.action; agg[k] = agg[k] || { x: x, amount: 0 }; agg[k].amount += x.amount || 0; });
+    Object.keys(agg).forEach(function (k) {
+      var g = agg[k], x = g.x, who = (x.related ? "Someone close to the " + x.role + " " : x.role.charAt(0).toUpperCase() + x.role.slice(1) + " ") + x.person;
+      var amt = g.amount >= 1e6 ? (g.amount / 1e6).toFixed(1).replace(".", ",") + " m kr" : Math.round(g.amount).toLocaleString("sv-SE") + " kr";
+      items.push('<div class="live-row"><div class="live-text"><span class="live-eff ' + (x.action === "bought" ? "pos" : "neg") + '">' + (x.action === "bought" ? "\u25B2" : "\u25BC") + '</span><span class="live-cause">Insider:</span> ' + esc(who + " " + (x.action || x.kind.toLowerCase()) + (g.amount ? " shares for " + amt : " shares")) + '</div><div class="live-meta">' + esc(x.date) + ' \u00b7 <a href="' + esc(x.url) + '" target="_blank" rel="noopener">Finansinspektionen</a></div></div>');
+    });
+    if (sh) items.push('<div class="live-row"><div class="live-text"><span class="live-cause">Short selling:</span> ' + esc("funds bet against " + String(sh.pct).replace(".", ",") + " % of the shares" + (sh.prev != null && shChanged ? " (was " + String(sh.prev).replace(".", ",") + " %)" : "")) + '</div><div class="live-meta">' + esc(sh.date || "") + ' \u00b7 <a href="https://www.fi.se/sv/vara-register/blankningsregistret/" target="_blank" rel="noopener">Finansinspektionen</a></div></div>');
+    return { summary: parts.join(" \u00b7 ") || "Nothing new", html: items.join("") || '<div class="meta">No news, ratings or insider trades in this period.</div>', count: news.length + ins.length + (shChanged ? 1 : 0) };
+  }
+
+  root.SNLive = { recap: recap,  highInfoHtml: highInfoHtml,  effectFor: effectFor, url: URL, load: load, merge: merge, mine: mine, rowsHtml: rowsHtml, bigMoves: bigMoves, ago: ago, same: same };
 })(window);

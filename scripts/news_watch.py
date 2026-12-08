@@ -271,12 +271,12 @@ CAUSES = [
     ("Legal or probe", r"stämn|böter|utredning|åtal|rätten|\blawsuit|\bfined?\b|\bprobe|\binvestigation"),
     ("Approval or launch", r"godkänn|\bfda\b|lanser|\bapproval|\bapproved|\blaunch"),
     ("Cost cuts", r"varsel|sparprogram|neddragning|\blayoffs?|\bjob cuts|\brestructur"),
-    ("Share move", r"rusar|rasar|stiger|faller|sjunker|lyfter|backar|tappar|\bjumps?|\bsoars?|\bsurges?|\bfalls?\b|\bslides?|\btumbles?|\bplunges?|\bdrops?\b|\brall(y|ies)"),
+    ("Share move", r"rusar|rusade|rasar|rasade|stiger|steg\\b|faller|föll|sjunker|sjönk|lyfter|backar|backade|tappar|tappade|\bjumps?|\bsoars?|\bsurges?|\bfalls?\b|\bslides?|\btumbles?|\bplunges?|\bdrops?\b|\brall(y|ies)"),
 ]
 # Likely good or bad for the share. Swedish stems match inside words; English words need a word start.
-POS = (r"rusar|stiger|lyfter|höj|ökar|ökade|växer|rekord|vinner|\btar\b.{0,20}order|miljardorder|köpstämpl|starkare|\bstark\b|över förväntan|slog förväntning|"
+POS = (r"rusar|rusade|stiger|steg\\b|lyfter|lyfte|höj|ökar|ökade|växer|rekord|vinner|\btar\b.{0,20}order|miljardorder|köpstämpl|starkare|\bstark\b|över förväntan|slog förväntning|"
        r"godkänn|återhämt|uppgång|positiv|bättre än|\bbeats?\b|\bjumps?|\bsoars?|\bsurges?|\brises?\b|\brall(y|ies)|\brecord|\bupgrade|\bwins?\b|\braises?|\bstrong|\bapprov|\bgains?\b|\brebounds?")
-NEG = (r"rasar|faller|sjunker|backar|tappar|sänk|minskar|minskade|vinstvarn|förlust|\bsvag|under förväntan|säljstämpl|varnar|stämn|böter|utredning|avgår|nedgång|sämre än|\boro\b|"
+NEG = (r"rasar|rasade|faller|föll|sjunker|sjönk|backar|backade|tappar|tappade|sänk|minskar|minskade|vinstvarn|förlust|\bsvag|under förväntan|säljstämpl|varnar|stämn|böter|utredning|avgår|nedgång|sämre än|\boro\b|"
        r"nått toppen|begränsad uppsida|stäng|\btumbles?|\bfalls?\b|\bslides?|\bdrops?\b|\bplunges?|\bcuts?\b|\bdowngrade|\bmiss(es)?\b|\bweak|\bloss|\blawsuit|\bprobe|"
        r"\bfined?\b|\bwarning|\bcalled off|\bdelay|\bsinks?\b|\bslumps?|\blosing")
 def effect_for(title, company, rating=None):

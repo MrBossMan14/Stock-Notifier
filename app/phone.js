@@ -397,6 +397,7 @@
 
   // ------------------------------------------------------------ live news (checked every 5 minutes, no AI)
 
+  function liveRef() { return live; }
   function mergedAnalysts() { return window.SNLive && live ? SNLive.merge(analysts, live) : analysts; }
   function myNames() {
     return D.holdings.filter(function (h) { return h.type !== "Cash"; }).map(function (h) { return h.name; });
@@ -427,6 +428,7 @@
       try { localStorage.setItem(KEY + "-live", JSON.stringify(l)); } catch (e) { }
       notifyLive();
       pushRegister(false);
+      if (pendingStock && openFromHash("stock=" + encodeURIComponent(pendingStock))) render();
       if (!$("sheet-wrap").innerHTML && (tab === "updates" || tab === "home" || tab === "stocks")) render();
     }).catch(function () { });
   }
@@ -484,28 +486,57 @@
     var seg = '<div class="seg">' + PERIODS.map(function (p) { return '<button class="' + (D.period === p[0] ? "on" : "") + '" data-period="' + p[0] + '">' + p[1] + "</button>"; }).join("") + "</div>";
     if (!D.holdings.length) return "";
     if (!charts || !prices || !window.SNChart) return '<section class="card">' + seg + '<div class="empty">Loading the graph...</div></section>';
-    var r = SNChart.build({ holdings: D.holdings, quotes: prices.quotes, fx: prices.fx, charts: charts, period: D.period });
+    var r = growthResult();
     if (!r.hasData) return '<section class="card">' + seg + '<div class="empty">The graph needs at least one stock or fund with a live price.</div></section>';
-    var up = r.change >= 0;
-    var longP = D.period === "5y" || D.period === "10y";
-    var head = '<div class="g-head"><div class="meta">' + esc(r.label) + (longP ? " \u00b7 price change, not your profit" : "") + '</div><div class="g-change num ' + (up ? "pos" : "neg") + '">\u2248 ' + (up ? "+" : "\u2212") + kr(Math.abs(r.change)) +
-      (r.pct !== null ? ' <span class="g-pct">(' + signPct(r.pct) + ")</span>" : "") + '</div><div class="meta num">' + approx(r.end) + " now</div></div>";
+    var head = '<div class="g-head" id="g-head">' + growthHead(r) + "</div>";
+    var custom = D.period === "custom";
+    var tools = '<div class="row-between" style="margin-top:6px"><button class="link-btn" data-period="' + (custom ? "year" : "custom") + '">' + (custom ? "\u2190 Back to quick choices" : "\uD83D\uDCC5 Drag a timeline to pick exact dates") + "</button></div>" +
+      (custom ? '<div id="range"></div>' : "") + markersHtml();
     var rows = r.rows.slice().sort(function (a, b) { return b.change - a.change; }).map(function (x) {
       var h = D.holdings[x.i], cup = x.change >= 0;
       return '<button class="hold" data-edit="' + x.i + '">' + logo(h.name, h.ticker, 28, h.type === "Cash") + '<div class="grow"><div class="nm">' + esc(h.name) + '</div><div class="meta num">' + approx(x.end) +
         (D.period === "overall" ? (x.paid ? " \u00b7 paid " + kr(x.start) : " \u00b7 add what you paid") : "") + "</div></div>" +
         '<div class="right">' + (x.tracked ? '<div class="nm num ' + (cup ? "pos" : "neg") + '">' + (cup ? "+" : "\u2212") + kr(Math.abs(x.change)) + "</div>" + (x.pct !== null ? '<div class="meta num ' + (cup ? "pos" : "neg") + '">' + signPct(x.pct) + "</div>" : "") : '<div class="meta">no price</div>') + "</div></button>";
     }).join("");
-    var foot = longP
+    var foot = D.period !== "today" && D.period !== "week" && D.period !== "month"
       ? '<p class="disc">This shows how the prices moved, as if you had owned today\'s shares the whole time. It is not your profit: see Your profits above.</p>'
       : '<p class="disc">\u2248 Approximate, using the number of shares you have today for the whole period.</p>';
-    return '<section class="card">' + seg + head + '<div id="chart" class="chart"></div>' + rows + foot + "</section>";
+    return '<section class="card">' + seg + head + '<div id="chart" class="chart"></div>' + tools + rows + foot + "</section>";
   }
+  function nowMin() { return Math.floor(Date.now() / 60000); }
+  function growthResult() {
+    var o = { holdings: D.holdings, quotes: prices.quotes, fx: prices.fx, charts: charts, period: D.period };
+    if (D.period === "custom") { D.range = D.range || { from: nowMin() - 365 * 1440, to: nowMin() }; o.from = D.range.from; o.to = D.range.to; }
+    return SNChart.build(o);
+  }
+  function growthHead(r) {
+    var up = r.change >= 0, longP = D.period !== "today" && D.period !== "week" && D.period !== "month";
+    return '<div class="meta">' + esc(r.label) + (longP ? " \u00b7 price change, not your profit" : "") + '</div><div class="g-change num ' + (up ? "pos" : "neg") + '">\u2248 ' + (up ? "+" : "\u2212") + kr(Math.abs(r.change)) +
+      (r.pct !== null ? ' <span class="g-pct">(' + signPct(r.pct) + ")</span>" : "") + '</div><div class="meta num">' + approx(r.end) + (D.period === "custom" && D.range && D.range.to < nowMin() - 720 ? " then" : " now") + "</div>";
+  }
+  // Markers on the graph: your own ("Started", a date and a word) plus "Bought X" from the holdings
+  function allMarkers() {
+    var list = (D.markers || []).map(function (m, i) { return { t: SNChart.boughtMinutes(m.d), label: m.label, i: i }; });
+    D.holdings.forEach(function (h) { if (h.bought) list.push({ t: SNChart.boughtMinutes(h.bought), label: "Bought " + h.name.replace(/\s+(A|B|C|D|SDB)$/, "") }); });
+    return list.filter(function (m) { return m.t; });
+  }
+  function markersHtml() {
+    var chips = (D.markers || []).map(function (m, i) { return '<button class="marker-chip" data-marker-del="' + i + '" title="Remove">' + esc(m.label) + " \u00b7 " + esc(m.d) + " \u00d7</button>"; }).join("");
+    return '<div class="markers">' + chips + '<button class="marker-chip" data-act="marker-add" style="background:none;border:1px dashed #b9a9ff">+ Marker</button></div>' +
+      (markerForm ? '<div class="marker-form"><input class="input" id="mk-date" type="date" value="' + new Date().toISOString().slice(0, 10) + '"><input class="input" id="mk-label" maxlength="18" placeholder="e.g. Started"><button class="btn primary" data-act="marker-save">Add</button></div>' : "");
+  }
+  var markerForm = false;
   function drawChart() {
     var el = $("chart");
     if (!el || !charts || !prices) return;
-    var r = SNChart.build({ holdings: D.holdings, quotes: prices.quotes, fx: prices.fx, charts: charts, period: D.period });
-    SNChart.draw(el, r, { height: 160 });
+    var r = growthResult();
+    SNChart.draw(el, r, { height: 160, markers: allMarkers() });
+    var rg = $("range");
+    if (rg && D.period === "custom" && !rg.firstChild) {
+      SNChart.rangeBar(rg, { min: SNChart.earliest(D.holdings, charts), max: nowMin(), from: D.range.from, to: D.range.to,
+        onInput: function (f, t) { D.range = { from: f, to: t }; var rr = growthResult(); SNChart.draw($("chart"), rr, { height: 160, markers: allMarkers() }); $("g-head").innerHTML = growthHead(rr); },
+        onChange: function (f, t) { D.range = { from: f, to: t }; save(); render(); } });
+    }
   }
 
   // Your real profit per holding: the profit typed from Avanza is stored as "what you paid" (value now minus
@@ -527,17 +558,57 @@
     return '<section class="card"><div class="head"><div><h2>Your profits</h2><div class="sub">Tap a holding and type the profit Avanza shows (minus for a loss). After that it follows the price by itself.</div></div></div>' + head + rows + "</section>";
   }
 
+  // Under each holding: what happened in the last 24 hours or week (news, ratings, insider trades, short selling)
+  var recapOpen = -1, recapSpan = "day";
+  function recapHtml(h, i) {
+    if (h.type === "Cash" || !window.SNLive) return "";
+    var ctx = { live: liveRef(), name: h.name, ticker: h.ticker, quotes: prices && prices.quotes, charts: charts, span: recapSpan };
+    var r = SNLive.recap(ctx), open = recapOpen === i;
+    return '<button class="recap-line" data-recap="' + i + '"><span>' + (recapSpan === "week" ? "Week" : "24 h") + ": " + esc(r.summary) + "</span><span>" + (open ? "\u25B4" : "\u25BE") + "</span></button>" +
+      (open ? '<div class="recap-panel"><div class="seg seg-sm">' + [["day", "24 h"], ["week", "Week"]].map(function (p) { return '<button class="' + (recapSpan === p[0] ? "on" : "") + '" data-recap-span="' + p[0] + '">' + p[1] + "</button>"; }).join("") + "</div>" + r.html + "</div>" : "");
+  }
+
+  // Goal planner: when do I reach my goal if I save X a month? A range, not one number (snplan.js)
+  function planInputs() {
+    var pl = D.plan || {};
+    return { start: pl.start != null && pl.start !== "" ? Number(pl.start) : Math.round(total()), monthly: pl.monthly != null ? Number(pl.monthly) : 3000, goal: pl.goal || D.moneyGoal || 500000 };
+  }
+  function planCard() {
+    if (!window.SNPlan) return "";
+    var v = planInputs();
+    var f = function (id, label, val) { return '<div style="flex:1;min-width:0"><label class="f" for="' + id + '">' + label + '</label><input class="input num" id="' + id + '" inputmode="numeric" value="' + Math.round(val).toLocaleString("sv-SE") + '"></div>'; };
+    return '<section class="card"><div class="head"><div><h2>When do I reach my goal?</h2><div class="sub">Change the numbers and see a range of outcomes.</div></div></div>' +
+      '<div style="display:flex;gap:8px">' + f("plan-start", "Have now (kr)", v.start) + f("plan-monthly", "Save a month", v.monthly) + f("plan-goal", "Goal (kr)", v.goal) + "</div>" +
+      '<div id="plan-res" style="margin-top:12px">' + SNPlan.resultHtml(SNPlan.plan(v.start, v.monthly, v.goal)) + "</div>" +
+      '<p class="disc">' + esc(SNPlan.note) + "</p></section>";
+  }
+  document.addEventListener("input", function (e) {
+    var id = e.target && e.target.id;
+    if (id !== "plan-start" && id !== "plan-monthly" && id !== "plan-goal") return;
+    var num = function (x) { return Number(String($(x).value).replace(/[^\d]/g, "")) || 0; };
+    D.plan = { start: num("plan-start"), monthly: num("plan-monthly"), goal: num("plan-goal") };
+    var v = planInputs();
+    $("plan-res").innerHTML = SNPlan.resultHtml(SNPlan.plan(v.start, v.monthly, v.goal));
+    clearTimeout(planInputs.t); planInputs.t = setTimeout(save, 800);
+  });
+
+  // In a stock's detail: the last week's news, insider trades and short selling
+  function weekRecap(it) {
+    var r = SNLive.recap({ live: liveRef(), name: it.name, ticker: it.symbol, quotes: prices && prices.quotes, charts: charts, span: "week" });
+    return '<div class="meta" style="margin:8px 0 2px;font-weight:600">Last week: ' + esc(r.summary) + "</div>" + r.html;
+  }
+
   function viewPortfolio() {
     var rows = D.holdings.map(function (h, i) {
       var live = isLive(h), d = dayPct(h);
       return '<button class="hold" data-edit="' + i + '">' + logo(h.name, h.ticker, 32, h.type === "Cash") +
         '<div class="grow"><div class="nm">' + esc(h.name) + '</div><div class="meta">' + esc(h.type || "") + (h.ticker ? " · " + esc(h.ticker) : "") + "</div></div>" +
         '<div class="right"><div class="nm num">' + (live ? "≈ " : "") + kr(value(h)) + "</div>" +
-        (live && d !== null ? '<div class="meta num ' + (d >= 0 ? "pos" : "neg") + '">' + signPct(d) + " today</div>" : '<div class="meta">' + (h.type === "Cash" ? "cash" : "as entered") + "</div>") + "</div></button>";
+        (live && d !== null ? '<div class="meta num ' + (d >= 0 ? "pos" : "neg") + '">' + signPct(d) + " today</div>" : '<div class="meta">' + (h.type === "Cash" ? "cash" : "as entered") + "</div>") + "</div></button>" + recapHtml(h, i);
     }).join("");
     var when = prices && prices.updated ? new Date(prices.updated).toLocaleString("sv-SE", { day: "numeric", month: "short", hour: "2-digit", minute: "2-digit" }) : "";
     return '<h1>Portfolio</h1><p class="lead">' + (D.holdings.length ? approx(total()) + " in " + D.holdings.length + (D.holdings.length === 1 ? " holding" : " holdings") : "Add the stocks and funds you own.") + "</p>" +
-      profitsCard() + growthCard() + '<section class="card"><div class="head"><div><h2>Holdings</h2></div></div>' + (rows || '<div class="empty">Nothing here yet.</div>') +
+      profitsCard() + growthCard() + planCard() + '<section class="card"><div class="head"><div><h2>Holdings</h2></div></div>' + (rows || '<div class="empty">Nothing here yet.</div>') +
       '<button class="btn primary block" style="margin-top:12px" data-act="add">+ Add a holding</button></section>' +
       '<p class="disc">≈ = approximate. Prices can be about 15 minutes behind, and funds update once a day' + (when ? ". Price list from " + esc(when) : "") +
       ". Your holdings are saved only on this phone.</p>";
@@ -586,7 +657,7 @@
       '<div class="grow"><div class="nm">' + esc(it.name) + (own ? ' <span class="own">You own</span>' : "") + '</div><div class="meta num">' + (price || esc(it.type)) + day + "</div></div>" +
       (L.text ? '<span class="pill ' + L.cls + '">' + L.text + "</span>" : '<span class="meta">' + (it.views.length ? "Hold" : "") + "</span>") + "</button>";
     if (open) {
-      html += '<div class="views-box">' + stockChartHtml(it) + (window.SNLive ? SNLive.highInfoHtml(live, it.name) : "") + '<div class="meta" style="margin:8px 0 2px;font-weight:600">What analysts said</div>' + (it.views.length ? it.views.map(function (v) {
+      html += '<div class="views-box">' + stockChartHtml(it) + (window.SNLive ? SNLive.highInfoHtml(live, it.name) + weekRecap(it) : "") + '<div class="meta" style="margin:8px 0 2px;font-weight:600">What analysts said</div>' + (it.views.length ? it.views.map(function (v) {
         return '<div class="view"><span class="vk ' + v.kind + '"></span><div>' + (v.summary ? esc(v.summary) : "<b>" + esc(v.firm) + "</b>: " + esc(v.rating) + (v.target ? ", target " + esc(v.target) : "")) +
           '<div class="meta">' + esc(SNStocks.fmtDate(v.date)) + (v.url ? ' \u00b7 <a href="' + esc(v.url) + '" target="_blank" rel="noopener">' + esc(v.source) + "</a>" : "") + "</div></div></div>";
       }).join("") : '<div class="meta">No analyst ratings reported in the last 2 weeks.</div>') +
@@ -669,8 +740,32 @@
       '<section class="card" id="stock-list">' + stockListHtml() + "</section>";
   }
 
+  // ------------------------------------------------------------ Agent: ask a question, get the facts (snagent.js)
+  var agentLog = [];
+  function agentCtx() {
+    return { holdings: D.holdings, value: value, profit: function (h) { return h.paid > 0 ? value(h) - h.paid : null; }, live: live,
+      analysts: mergedAnalysts(), prices: prices, charts: charts, goal: D.moneyGoal, total: total() };
+  }
+  function viewAgent() {
+    var ex = (window.SNAgent ? SNAgent.examples : []).map(function (x) { return '<button class="chip" data-ask="' + esc(x) + '">' + esc(x) + "</button>"; }).join("");
+    var log = agentLog.map(function (m) { return '<div class="ag-q">' + esc(m.q) + '</div><div class="ag-a card">' + m.html + (m.examples ? '<div class="chips" style="margin-top:8px">' + m.examples.map(function (x) { return '<button class="chip" data-ask="' + esc(x) + '">' + esc(x) + "</button>"; }).join("") + "</div>" : "") + "</div>"; }).join("");
+    return '<h1>Agent</h1><p class="lead">Ask about a stock, your portfolio or your goal. It puts together what the app knows: banks\' ratings, news, insider trades, short selling, prices and your holdings. It never tells you to buy or sell.</p>' +
+      (log || '<div class="chips">' + ex + "</div>") +
+      '<form class="ag-form" id="ag-form"><input class="input" id="ag-in" placeholder="e.g. Should I put more money into Saab?" autocomplete="off"><button class="btn primary">Ask</button></form>' +
+      (agentLog.length ? '<button class="link-btn" data-act="ag-clear">Clear</button>' : "");
+  }
+  function ask(q) {
+    if (!window.SNAgent || !q) return;
+    var r = SNAgent.answer(q, agentCtx());
+    agentLog.push({ q: q, html: r.html, examples: r.examples });
+    if (agentLog.length > 12) agentLog.shift();
+    render();
+    setTimeout(function () { var a = document.querySelectorAll(".ag-q"); if (a.length) a[a.length - 1].scrollIntoView({ behavior: "smooth", block: "start" }); }, 30);
+  }
+  document.addEventListener("submit", function (e) { if (e.target && e.target.id === "ag-form") { e.preventDefault(); ask($("ag-in").value.trim()); } });
+
   function render() {
-    var v = tab === "updates" ? viewUpdates() : tab === "stocks" ? viewStocks() : tab === "portfolio" ? viewPortfolio() : tab === "settings" ? viewSettings() : viewHome();
+    var v = tab === "updates" ? viewUpdates() : tab === "stocks" ? viewStocks() : tab === "agent" ? viewAgent() : tab === "portfolio" ? viewPortfolio() : tab === "settings" ? viewSettings() : viewHome();
     $("main").innerHTML = v;
     drawChart();
     drawStockChart();
@@ -896,6 +991,7 @@
       if (D.notify) toSw({ type: "notify-on", on: notifyOn(), lastId: D.seen || "", names: myNames() });
       notifyLive();
       pushRegister(false);
+      if (pendingStock && openFromHash("stock=" + encodeURIComponent(pendingStock))) render();
       if (userAsked) toast("Up to date");
     });
   }
@@ -930,6 +1026,14 @@
     }
     var lb = e.target.closest("[data-live]");
     if (lb) { liveMine = lb.getAttribute("data-live") === "mine"; render(); return; }
+    var ak = e.target.closest("[data-ask]");
+    if (ak) { ask(ak.getAttribute("data-ask")); return; }
+    var rc = e.target.closest("[data-recap]");
+    if (rc) { var ri = +rc.getAttribute("data-recap"); recapOpen = recapOpen === ri ? -1 : ri; render(); return; }
+    var rs = e.target.closest("[data-recap-span]");
+    if (rs) { recapSpan = rs.getAttribute("data-recap-span"); render(); return; }
+    var md = e.target.closest("[data-marker-del]");
+    if (md) { D.markers.splice(+md.getAttribute("data-marker-del"), 1); save(); render(); return; }
     var pb = e.target.closest("[data-period]");
     if (pb && !pb.closest("#sheet-wrap")) { D.period = pb.getAttribute("data-period"); save(); render(); return; }
     var t = e.target.closest("[data-tab],[data-tab-go],[data-goal],[data-topic],[data-edit],[data-act]");
@@ -959,6 +1063,13 @@
       else if (act === "notify-off") disableNotifications();
       else if (act === "notify-hide") { D.notifyHidden = true; save(); render(); }
       else if (act === "link-code") { linkWithCode(); }
+      else if (act === "ag-clear") { agentLog = []; render(); }
+      else if (act === "marker-add") { markerForm = !markerForm; render(); }
+      else if (act === "marker-save") {
+        var md = $("mk-date").value, ml = $("mk-label").value.trim();
+        if (!md || !ml) { toast("Pick a date and type a word"); return; }
+        D.markers = (D.markers || []).concat([{ d: md, label: ml }]); markerForm = false; save(); render();
+      }
       else if (act === "unlink") {
         if (confirm("Stop syncing this phone with your PC? Your holdings stay on both.")) { D.syncKey = ""; save(); if (window.SNLink) SNLink.stop(); render(); toast("Sync off"); }
       }
@@ -1011,7 +1122,23 @@
   if (/#stocks/.test(location.hash)) { tab = "stocks"; try { history.replaceState(null, "", location.pathname); } catch (e) { } }
   if (/#portfolio/.test(location.hash)) { tab = "portfolio"; try { history.replaceState(null, "", location.pathname); } catch (e) { } }
   if (/#updates/.test(location.hash)) { tab = "updates"; try { history.replaceState(null, "", location.pathname); } catch (e) { } }
-  if ("serviceWorker" in navigator) navigator.serviceWorker.addEventListener("message", function (e) { if (e.data && e.data.type === "open") go(e.data.tab || "updates"); });
+  // A tapped note can open one stock: "#stock=Saab B" (opens the Stocks tab with it unfolded)
+  function openFromHash(h) {
+    var m = /stock=([^&]+)/.exec(h || "");
+    if (!m) return false;
+    var name = decodeURIComponent(m[1]);
+    var list = window.SNStocks && analysts && prices ? SNStocks.list(mergedAnalysts(), prices) : [];
+    var it = list.filter(function (x) { return window.SNLive && SNLive.same(x.name, name); })[0];
+    tab = "stocks"; stockFilter = "all"; stockQuery = it ? "" : name; openStock = it ? (it.symbol || it.name) : "";
+    pendingStock = it ? "" : name;
+    return true;
+  }
+  var pendingStock = "";
+  if (openFromHash(location.hash)) { try { history.replaceState(null, "", location.pathname); } catch (e) { } }
+  if ("serviceWorker" in navigator) navigator.serviceWorker.addEventListener("message", function (e) {
+    if (!e.data || e.data.type !== "open") return;
+    if (openFromHash(e.data.tab)) { render(); window.scrollTo(0, 0); } else go(e.data.tab || "updates");
+  });
   if (window.SNSync) {
     account = SNSync.init({ config: window.SN_FIREBASE, app: "phone", getData: syncData, applyData: applySync,
       localChangedMs: function () { return D.changedMs || 0; },
