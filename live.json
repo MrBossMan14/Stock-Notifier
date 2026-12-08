@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-08T21:23:49Z",
+"updated": "2026-12-08T21:39:23Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -7,17 +7,103 @@
 "realtid": "ok 10 from https://www.realtid.se/feed/",
 "affarsvarlden": "HTTPError: HTTP Error 404: Not Found (https://www.affarsvarlden.se/rss)",
 "borsvarlden": "HTTPError: HTTP Error 404: Not Found (https://borsvarlden.com/feed.xml)",
-"gnews-ratings": "HTTPError: HTTP Error 503: Service Unavailable (https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv)",
-"gnews-target": "HTTPError: HTTP Error 503: Service Unavailable (https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv)",
-"gnews-upgrade": "HTTPError: HTTP Error 503: Service Unavailable (https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv)",
-"gnews-cover": "HTTPError: HTTP Error 503: Service Unavailable (https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv)",
-"gnews-market": "HTTPError: HTTP Error 503: Service Unavailable (https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv)",
+"gnews-ratings": "ok 9 from https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-target": "ok 8 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-upgrade": "ok 10 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-cover": "ok 9 from https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-market": "ok 29 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
 "yahoo": "ok 20",
 "fi-insiders": "ok 50",
 "fi-shorts": "ok 331"
 },
 "news": [
+{
+"id": "5212980fd862",
+"title": "US Equity Markets End Higher Amid Gains in Technology Stocks Ahead of Nvidia's Quarterly Result Deadline",
+"url": "https://finance.yahoo.com/markets/stocks/articles/us-equity-markets-end-higher-213300100.html?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-08T21:33:00Z",
+"seen": "2026-12-08T21:39:23Z",
+"companies": [
+"Nvidia"
+],
+"kind": "news",
+"cause": "Quarterly report",
+"effect": 1,
+"effects": {
+"Nvidia": 1
+}
+},
+{
+"id": "f24d45d7fa9d",
+"title": "TECKNAR AVTAL MED USA:S MARINKÅR VÄRT 292 MLN USD (NY)",
+"url": "https://www.placera.se/telegram/saab-tecknar-avtal-med-usa-s-marinkar-vart-292-mln-usd-ny-20261208",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-08T21:23:49Z",
+"seen": "2026-12-08T21:39:23Z",
+"companies": [
+"Saab B"
+],
+"kind": "news",
+"cause": "New order",
+"effect": 1,
+"effects": {
+"Saab B": 1
+}
+},
+{
+"id": "67bd6e1d1df0",
+"title": "Dow Jones Futures: Stocks Bounce But Watch These Levels With Fed Rate Hike, Nvidia 10-Q Ahead",
+"url": "https://finance.yahoo.com/m/07fba4a0-6912-3eae-ac22-c1448333b503/dow-jones-futures%3A-stocks.html?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-08T21:20:23Z",
+"seen": "2026-12-08T21:39:23Z",
+"companies": [
+"Nvidia"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Nvidia": 0
+}
+},
+{
+"id": "fc7605c38e9a",
+"title": "RÄNTEHÖJNINGARNA RÄCKER FÖR ATT DÄMPA INFLATIONEN",
+"url": "https://www.placera.se/telegram/ecb-rantehojningarna-racker-for-att-dampa-inflationen-vujcic-20261208",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-08T21:19:35Z",
+"seen": "2026-12-08T21:39:23Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": 1,
+"effects": {}
+},
+{
+"id": "15f596625cfc",
+"title": "Amazon.com (AMZN), What Is Behind The Fresh Attention?",
+"url": "https://finance.yahoo.com/markets/stocks/articles/amazon-com-amzn-behind-fresh-211144023.html?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-08T21:11:44Z",
+"seen": "2026-12-08T21:39:23Z",
+"companies": [
+"Amazon"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Amazon": 0
+}
+},
 {
 "id": "d25a59a8e68e",
 "title": "Why Tesla Stock Could Drop to $300 Now That a SpaceX Deal Is Dead",
@@ -128,6 +214,24 @@
 "Alphabet Pref A": -1,
 "Apple": -1,
 "SpaceX": -1
+}
+},
+{
+"id": "17c19c1939c1",
+"title": "“Do You Really Need an iPhone Anymore?” Asks M.G. Siegler. Apple Is Weighing an App Store for AI Agents",
+"url": "https://www.tikr.com/blog/do-you-really-need-an-iphone-anymore-asks-m-g-siegler-apple-is-weighing-an-app-store-for-ai-agents?ref=yahoofinance&tlnk=yf-261208-mqm64mvg&.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-08T21:05:37Z",
+"seen": "2026-12-08T21:39:23Z",
+"companies": [
+"Apple"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Apple": 0
 }
 },
 {
@@ -1559,13 +1663,15 @@
 "time": "2026-12-08T17:14:04Z",
 "seen": "2026-12-08T20:12:21Z",
 "companies": [
-"Boliden"
+"Boliden",
+"Rusta"
 ],
 "kind": "news",
 "cause": "Quarterly report",
 "effect": 0,
 "effects": {
-"Boliden": -1
+"Boliden": -1,
+"Rusta": 1
 }
 },
 {
@@ -1848,11 +1954,15 @@
 "sourceId": "gnews-market",
 "time": "2026-12-08T16:34:25Z",
 "seen": "2026-12-08T16:58:29Z",
-"companies": [],
+"companies": [
+"Rusta"
+],
 "kind": "news",
 "cause": "Quarterly report",
 "effect": 1,
-"effects": {}
+"effects": {
+"Rusta": 1
+}
 },
 {
 "id": "78ce70f0f1ce",
@@ -5377,13 +5487,15 @@
 "time": "2026-12-08T11:52:40Z",
 "seen": "2026-12-08T13:44:17Z",
 "companies": [
-"Boliden"
+"Boliden",
+"Rusta"
 ],
 "kind": "news",
 "cause": "Share move",
 "effect": 0,
 "effects": {
-"Boliden": -1
+"Boliden": -1,
+"Rusta": 1
 }
 },
 {
@@ -5436,11 +5548,15 @@
 "sourceId": "gnews-market",
 "time": "2026-12-08T11:22:40Z",
 "seen": "2026-12-08T13:44:17Z",
-"companies": [],
+"companies": [
+"Rusta"
+],
 "kind": "news",
 "cause": "Quarterly report",
 "effect": 1,
-"effects": {}
+"effects": {
+"Rusta": 1
+}
 },
 {
 "id": "088c3bdc1b24",
@@ -5450,11 +5566,15 @@
 "sourceId": "gnews-market",
 "time": "2026-12-08T11:13:04Z",
 "seen": "2026-12-08T13:44:17Z",
-"companies": [],
+"companies": [
+"Rusta"
+],
 "kind": "news",
 "cause": "Quarterly report",
 "effect": -1,
-"effects": {}
+"effects": {
+"Rusta": -1
+}
 },
 {
 "id": "473e59271349",
@@ -5552,11 +5672,15 @@
 "sourceId": "gnews-target",
 "time": "2026-12-08T09:17:00Z",
 "seen": "2026-12-08T13:44:17Z",
-"companies": [],
+"companies": [
+"Vestas"
+],
 "kind": "news",
 "cause": "Analyst view",
 "effect": -1,
-"effects": {}
+"effects": {
+"Vestas": -1
+}
 },
 {
 "id": "f36cc44e586e",
@@ -5706,13 +5830,15 @@
 "time": "2026-12-08T08:38:23Z",
 "seen": "2026-12-08T13:44:17Z",
 "companies": [
-"Boliden"
+"Boliden",
+"Rusta"
 ],
 "kind": "news",
 "cause": "Quarterly report",
 "effect": 0,
 "effects": {
-"Boliden": -1
+"Boliden": -1,
+"Rusta": 1
 }
 },
 {
@@ -5826,11 +5952,15 @@
 "sourceId": "gnews-market",
 "time": "2026-12-08T08:15:42Z",
 "seen": "2026-12-08T18:08:38Z",
-"companies": [],
+"companies": [
+"Rusta"
+],
 "kind": "news",
 "cause": "Share move",
 "effect": 0,
-"effects": {}
+"effects": {
+"Rusta": 1
+}
 },
 {
 "id": "00eb50a0eaad",
@@ -6008,8 +6138,13 @@
 "companies": [
 "Pandora"
 ],
-"summary": "SEB raised its Pandora target to 1 300 DKK from 1 100 DKK and still says buy.",
-"kind": "rating"
+"summary": "SEB raised its Pandora target to 1 300 DKK from 1 100 DKK and still says buy. The share is at 928 DKK, 40% below the target.",
+"kind": "rating",
+"cause": "Analyst rating",
+"effect": 1,
+"effects": {
+"Pandora": 1
+}
 },
 {
 "id": "e07f3ab342b0",
@@ -6232,11 +6367,15 @@
 "sourceId": "gnews-market",
 "time": "2026-12-08T02:34:00Z",
 "seen": "2026-12-08T15:03:29Z",
-"companies": [],
+"companies": [
+"Rusta"
+],
 "kind": "news",
 "cause": "Share move",
 "effect": 1,
-"effects": {}
+"effects": {
+"Rusta": 1
+}
 },
 {
 "id": "a955c9f23fe2",
@@ -6327,13 +6466,13 @@
 "time": "2026-12-07T19:27:49Z",
 "seen": "2026-12-08T13:44:17Z",
 "companies": [
-"Volvo B"
+"Volvo A"
 ],
 "kind": "news",
 "cause": "News",
 "effect": 0,
 "effects": {
-"Volvo B": 0
+"Volvo A": 0
 }
 },
 {
@@ -6550,13 +6689,13 @@
 "time": "2026-12-07T13:32:33Z",
 "seen": "2026-12-08T13:44:17Z",
 "companies": [
-"Volvo B"
+"Volvo A"
 ],
 "kind": "news",
 "cause": "Analyst view",
 "effect": 1,
 "effects": {
-"Volvo B": 1
+"Volvo A": 1
 }
 },
 {
@@ -6686,96 +6825,6 @@
 "cause": "News",
 "effect": -1,
 "effects": {}
-},
-{
-"id": "6999b84f4d87",
-"title": "Försvarsaktier sjunker på sval börs",
-"url": "https://www.placera.se/nyheter/forsvarsaktier-sjunker-pa-sval-bors-2026-12-07",
-"source": "Placera",
-"sourceId": "placera",
-"time": "2026-12-07T08:55:33Z",
-"seen": "2026-12-08T13:44:17Z",
-"companies": [],
-"kind": "news",
-"cause": "Share move",
-"effect": -1,
-"effects": {}
-},
-{
-"id": "317f8814c87e",
-"title": "Vestas störtdyker på trasigt turbinblad",
-"url": "https://www.placera.se/nyheter/vestas-stortdyker-pa-trasigt-turbinblad-2026-12-07",
-"source": "Placera",
-"sourceId": "placera",
-"time": "2026-12-07T08:41:12Z",
-"seen": "2026-12-08T13:44:17Z",
-"companies": [],
-"kind": "news"
-},
-{
-"id": "b3af914be0db",
-"title": "DNB Carnegie sänker Envipco till sälj (köp), riktkurs 25 norska kronor",
-"url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNNUxNeWpXUjgwTjl0MnRFV3MwckVHakxfUHZ1QzhYdVJZcVZqTjNfTzNTdUlCOXp5Z1VsbXRGMlpjMk1OTVhOSFlUeEhrOUhndExYOTZjeTNhVkhYRmJRbWJ4NUl0Wk1Ka2YyUDdnTmV2bmpfRmZtbldHM1VJRmt0VlVINzY2Q2t6dS1ZSEJReTV5RHFQc0VsanpFb1hVMkZZUWp2RkEzM25LaHdu?oc=5",
-"source": "Affärsvärlden",
-"sourceId": "gnews-ratings",
-"time": "2026-12-07T08:37:54Z",
-"seen": "2026-12-08T13:44:17Z",
-"companies": [
-"Envipco"
-],
-"summary": "DNB Carnegie cut Envipco to sell (from buy), target 25 NOK.",
-"kind": "rating"
-},
-{
-"id": "55f620a5342b",
-"title": "SEB höjer Wärtsilä till köp (behåll), riktkurs 30 euro (29)",
-"url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQbW9Ca3RUTFdWN0Z1UjlSdXJuc25MWkMyWE9ndjJ5MmNBSlFianFPMGFUREZScjdNbHVsTWFXVlBfVGdaV19ZeENfeXVsbmM3NzFYcjVaOUwyblN4SjVyams1QnNFdnhmdGtDX0paYktDcFdYekhXUHl2LXFqWWpCRFRPVFNpT091ell4cFI3YXdSQnlOMjhUb1d3NA?oc=5",
-"source": "Affärsvärlden",
-"sourceId": "gnews-ratings",
-"time": "2026-12-07T08:17:23Z",
-"seen": "2026-12-08T13:44:17Z",
-"companies": [
-"Wärtsilä"
-],
-"summary": "SEB upgraded Wärtsilä to buy (from hold), target 30 EUR (was 29 EUR).",
-"kind": "rating"
-},
-{
-"id": "6aa062d1003b",
-"title": "Morgan Stanley inleder bevakning på SKF Vertevo med jämvikt och riktkurs 66 kronor",
-"url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPWGRvRVVITlV3Sk0ycW84dUxkeFhqSnh6cUZla2pnUnNWNVd0ZUJjZFBVbU9GTDZRcHp3RU9CMnh6WlNtdkVWV2JCZm93bTgwY1FfNzNfbk9nWVZ3UnNYMTl4alcwR0NQMXY2Rncwank3THhMVFNUWVBvQWt2NDZMdFlVcldWME5lZk50Y2VybFJ4RkN0MGpSWHNWSVgybks4dloyb21vYXBZNmtjbUNhYnpmSXEyeV9OdlZTREpkUUs?oc=5",
-"source": "Affärsvärlden",
-"sourceId": "gnews-ratings",
-"time": "2026-12-07T07:50:29Z",
-"seen": "2026-12-08T13:44:17Z",
-"companies": [
-"SKF Vertevo"
-],
-"summary": "Morgan Stanley started covering SKF Vertevo with equal weight, target 66 kr.",
-"kind": "rating",
-"cause": "Analyst rating",
-"effect": 0,
-"effects": {
-"SKF Vertevo": 0
-}
-},
-{
-"id": "a67be2065174",
-"title": "Lastbilsordrar lyfter riktkursen för Volvo",
-"url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOazliYTQxdTZxbC02UUN2ajVEbW8xSVFBemx1WUpsODlwWGtrUzRpdHl4UVoybWZPZUlUNF9PblBVczJpWXYtTnU2UTlDUksyUV9SYWFqR3ZMM3RHNHA3T3NrVF9mcW5tc1pKMDhPYy1xZ2NMMGN2VmpLYVh3elEyZEYxdm93dw?oc=5",
-"source": "Affärsvärlden",
-"sourceId": "gnews-target",
-"time": "2026-12-07T07:38:25Z",
-"seen": "2026-12-08T13:44:17Z",
-"companies": [
-"Volvo B"
-],
-"kind": "news",
-"cause": "Analyst view",
-"effect": 1,
-"effects": {
-"Volvo B": 1
-}
 }
 ],
 "ratings": [
@@ -6840,6 +6889,21 @@
 "url": "https://www.placera.se/telegram/tesla-bnp-paribas-sanker-tesla-till-underperform-neutral-riktkurs-268-dollar-20261208"
 },
 {
+"id": "9ff9e8b85fc1",
+"name": "Pandora",
+"symbol": "PNDORA.CO",
+"known": true,
+"firm": "SEB",
+"kind": "buy",
+"action": "target_up",
+"rating": "repeats",
+"target": "1 300 DKK",
+"date": "2026-12-08",
+"summary": "SEB raised its Pandora target to 1 300 DKK from 1 100 DKK and still says buy. The share is at 928 DKK, 40% below the target.",
+"source": "Aktiellt",
+"url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1SX3M3QXJ5RTA2Y3B4SW5FaVNYMURoNnowelh1OHVEMXIzUXpwT2c2a1VqRXc0YVBQMVFoaU5DMVRuZzdzT0N6cVEzdVl2RFV3SGM2ZmZESGNGeWpwZTg0?oc=5"
+},
+{
 "id": "d3dc10c51d96",
 "name": "SKF Vertevo",
 "symbol": "",
@@ -6853,6 +6917,21 @@
 "summary": "Morgan Stanley started covering SKF Vertevo with equal weight, target 66 kr.",
 "source": "Affärsvärlden",
 "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPWGRvRVVITlV3Sk0ycW84dUxkeFhqSnh6cUZla2pnUnNWNVd0ZUJjZFBVbU9GTDZRcHp3RU9CMnh6WlNtdkVWV2JCZm93bTgwY1FfNzNfbk9nWVZ3UnNYMTl4alcwR0NQMXY2Rncwank3THhMVFNUWVBvQWt2NDZMdFlVcldWME5lZk50Y2VybFJ4RkN0MGpSWHNWSVgybks4dloyb21vYXBZNmtjbUNhYnpmSXEyeV9OdlZTREpkUUs?oc=5"
+},
+{
+"id": "af113c19b0da",
+"name": "Wärtsilä",
+"symbol": "WRT1V.HE",
+"known": true,
+"firm": "SEB",
+"kind": "buy",
+"action": "upgrade",
+"rating": "upgrade",
+"target": "30 EUR",
+"date": "2026-12-07",
+"summary": "SEB upgraded Wärtsilä to buy (from hold), target 30 EUR (was 29 EUR). The share is at 25.6 EUR, 17% below the target.",
+"source": "Affärsvärlden",
+"url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQbW9Ca3RUTFdWN0Z1UjlSdXJuc25MWkMyWE9ndjJ5MmNBSlFianFPMGFUREZScjdNbHVsTWFXVlBfVGdaV19ZeENfeXVsbmM3NzFYcjVaOUwyblN4SjVyams1QnNFdnhmdGtDX0paYktDcFdYekhXUHl2LXFqWWpCRFRPVFNpT091ell4cFI3YXdSQnlOMjhUb1d3NA?oc=5"
 }
 ],
 "highly": [
@@ -7999,6 +8078,27 @@
 }
 ],
 "shorts": {
+"Sedana Medical": {
+"pct": 1.9,
+"date": "2026-12-08",
+"issuer": "Sedana Medical AB (publ)",
+"prev": 1.8,
+"changed": "2026-12-08"
+},
+"Ncab": {
+"pct": 0.4,
+"date": "2026-12-08",
+"issuer": "NCAB Group AB (publ)",
+"prev": 0.3,
+"changed": "2026-12-08"
+},
+"Mips": {
+"pct": 9.72,
+"date": "2026-12-07",
+"issuer": "Mips AB",
+"prev": 9.82,
+"changed": "2026-12-08"
+},
 "Swedish Orphan Biovitrum": {
 "pct": 1.55,
 "date": "2026-12-07",
@@ -8063,11 +8163,6 @@
 "pct": 8.83,
 "date": "2026-12-07",
 "issuer": "Xvivo Perfusion Aktiebolag"
-},
-"Sedana Medical": {
-"pct": 1.8,
-"date": "2026-12-07",
-"issuer": "Sedana Medical AB (publ)"
 },
 "Bioinvent International": {
 "pct": 1.46,
@@ -8419,13 +8514,6 @@
 "date": "2026-12-03",
 "issuer": "New Wave Group AB"
 },
-"Mips": {
-"pct": 9.82,
-"date": "2026-12-07",
-"issuer": "Mips AB",
-"prev": 9.72,
-"changed": "2026-12-08"
-},
 "Vicore Pharma": {
 "pct": 6.45,
 "date": "2026-12-07",
@@ -8475,13 +8563,6 @@
 "pct": 0.8,
 "date": "2026-12-04",
 "issuer": "Guldbrev Holding AB (publ)"
-},
-"Ncab": {
-"pct": 0.3,
-"date": "2026-11-30",
-"issuer": "NCAB Group AB (publ)",
-"prev": 0.4,
-"changed": "2026-12-08"
 },
 "Beijer Ref B": {
 "pct": 7.89,
@@ -9661,6 +9742,30 @@
 },
 "shortChanges": [
 {
+"id": "f96c4221b930",
+"name": "Mips",
+"from": 9.82,
+"to": 9.72,
+"date": "2026-12-07",
+"seen": "2026-12-08T21:39:23Z"
+},
+{
+"id": "1200720a5554",
+"name": "Ncab",
+"from": 0.3,
+"to": 0.4,
+"date": "2026-12-08",
+"seen": "2026-12-08T21:39:23Z"
+},
+{
+"id": "515d96208f4b",
+"name": "Sedana Medical",
+"from": 1.8,
+"to": 1.9,
+"date": "2026-12-08",
+"seen": "2026-12-08T21:39:23Z"
+},
+{
 "id": "6e7ef40e0f70",
 "name": "Ncab",
 "from": 0.4,
@@ -9973,8 +10078,18 @@
 "buy": 0,
 "hold": 0,
 "sell": 1
+},
+"Pandora": {
+"buy": 1,
+"hold": 0,
+"sell": 0
+},
+"Wärtsilä": {
+"buy": 1,
+"hold": 0,
+"sell": 0
 }
 },
-"fiAt": "2026-12-08T21:23:49Z",
+"fiAt": "2026-12-08T21:39:23Z",
 "checked": "2026-12-08T21:00:00Z"
 }
