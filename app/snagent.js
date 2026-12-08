@@ -355,6 +355,74 @@
     return { html: '<p class="ag-open">Done ✅ I put a marker called <b>' + esc(label) + "</b> on " + esc(date) + '. You\'ll see it on your graph in Portfolio.</p><p class="ag-note">Say "remove the ' + esc(label) + ' marker" if you want it gone.</p>', action: { type: "marker-add", d: date, label: label } };
   }
 
+
+  // ---------- "what's a reasonable price to sell Volvo?": the levels the sources and the price history point to
+  function allTargets(ctx, stock, cur) {
+    var st = ((ctx.analysts && ctx.analysts.stocks) || []).filter(function (x) { return (stock.symbol && x.symbol === stock.symbol) || same(x.name, stock.name); })[0];
+    return (st ? st.views : []).map(function (v) { var t = targetValue(v.target); return t && t.cur === cur ? { v: v, t: t.v } : null; }).filter(Boolean)
+      .sort(function (a, b) { return String(b.v.date).localeCompare(String(a.v.date)); });
+  }
+  function yearRange(ctx, sym) {
+    var s = ctx.charts && ctx.charts.daily && ctx.charts.daily[sym];
+    if (!s || !s.t.length) return null;
+    var cut = s.t[s.t.length - 1] - 365 * 1440, lo = Infinity, hi = -Infinity, ath = -Infinity;
+    for (var i = 0; i < s.t.length; i++) { ath = Math.max(ath, s.c[i]); if (s.t[i] >= cut) { lo = Math.min(lo, s.c[i]); hi = Math.max(hi, s.c[i]); } }
+    return lo < Infinity ? { lo: lo, hi: hi, ath: ath } : null;
+  }
+  function priceAnswer(q, ctx, stock, mode) {
+    var f = stockFacts(ctx, stock), qt = f.q, name = short(stock.name);
+    if (!qt) return '<p class="meta">I don\'t have a price for ' + esc(name) + " right now, so I can't say much about levels. Try again in a minute.</p>";
+    var cur = qt.currency || "SEK", unit = cur === "SEK" ? "kr" : cur, p = qt.price;
+    var money = function (n) { return Number(n).toLocaleString("sv-SE", { maximumFractionDigits: n < 100 ? 2 : 0 }) + " " + unit; };
+    var vs = function (n) { return pct((n / p - 1) * 100, 0) + " from today"; };
+    var now = ["Today: " + money(p) + (qt.prevClose ? " (" + pct((p / qt.prevClose - 1) * 100) + " today)" : "")];
+    var yr = yearRange(ctx, stock.symbol);
+    if (yr) {
+      now.push("Past year: lowest " + money(yr.lo) + ", highest " + money(yr.hi) + ". Today it's " + Math.round((p - yr.lo) / Math.max(yr.hi - yr.lo, 1e-9) * 100) + " % of the way from the low to the high.");
+      if (yr.ath > yr.hi * 1.02) now.push("Highest in the app's history: " + money(yr.ath) + " (" + vs(yr.ath) + ").");
+    }
+    if (f.swing != null) now.push("It usually moves about ±" + f.swing.toFixed(0) + " % in a month, so ±" + Math.round(p * f.swing / 100).toLocaleString("sv-SE") + " " + unit + " from today is normal without any news.");
+    var tg = allTargets(ctx, stock, cur), tl = tg.map(function (x) { return x.v.firm + " (" + String(x.v.rating).replace(/\s*\(.*\)\s*/g, "").toLowerCase() + "): " + money(x.t) + ", " + vs(x.t) + " · " + (x.v.source || "") + ", " + x.v.date; });
+    var banks = "";
+    if (tg.length) {
+      var vals = tg.map(function (x) { return x.t; }), avg = vals.reduce(function (a, b) { return a + b; }, 0) / vals.length;
+      banks = list(tl) + '<p>' + (tg.length > 1 ? "Average target <b>" + esc(money(avg)) + "</b> (" + esc(vs(avg)) + "), lowest " + esc(money(Math.min.apply(null, vals))) + ", highest " + esc(money(Math.max.apply(null, vals))) + "." : "Only one target so far.") +
+        " " + (avg > p * 1.03 ? "So the banks think it's worth more than today's price." : avg < p * 0.97 ? "So the banks think it's worth less than today's price." : "So the banks think today's price is about right.") + "</p>";
+    } else banks = '<p class="meta">No bank has published a target for ' + esc(name) + " in the app's sources lately. A target is the price a bank thinks it'll reach in about 12 months.</p>";
+    var h = owned(ctx, stock), mine = [];
+    if (h) {
+      var val = ctx.value(h), prof = ctx.profit ? ctx.profit(h) : null;
+      if (h.shares > 0 && h.paid > 0) {
+        var avgPaid = h.paid / h.shares;
+        mine.push("You paid about " + money(avgPaid) + " per share on average, so today you're " + (p >= avgPaid ? "up " : "down ") + pct((p / avgPaid - 1) * 100, 0).replace(/^[+−]/, "") + ".");
+        if (tg.length) mine.push("If it reached the banks' average target, your " + h.shares + " shares would be worth about " + kr(avg * h.shares * (cur === "SEK" ? 1 : val / (p * h.shares || 1))) + ".");
+        mine.push("Selling below " + money(avgPaid) + " would mean a loss; above it, a profit.");
+      } else {
+        mine.push("You own about " + kr(val) + " of it" + (prof != null ? ", " + (prof >= 0 ? "a profit of " : "a loss of ") + kr(Math.abs(prof)) : "") + ".");
+        mine.push("Add how many shares you own and what you paid under Portfolio and I can show your break-even price.");
+      }
+      if (ctx.total) mine.push("It's " + (val / ctx.total * 100).toFixed(0) + " % of your portfolio" + (val / ctx.total > 0.2 ? ", which is a lot in one company. Some people sell part of it just to bring that down." : "."));
+    }
+    var how = mode === "buy" ? [
+      "Some people pick a level and put in a limit order below today's price, so it only buys if the price comes down to it.",
+      "Others buy in steps, for example a third now and the rest over a few months, so one bad day doesn't decide everything.",
+      "If the price is already near or above the banks' targets, there's less room left by their own estimates."
+    ] : mode === "sell" ? [
+      "Many decide a selling price in advance, so the decision isn't made in a panic or in a rush. Some use the banks' average target as a reference.",
+      "Some sell in steps: part at one price, part higher up, so they don't have to get the top exactly right.",
+      "What you paid doesn't change what the company is worth today. The useful question is: would I buy it at today's price?",
+      "Selling because it has become too big a part of your money is also a common reason."
+    ] : [
+      "A target is a 12-month guess, and banks change them often.",
+      "Nobody knows how high it can go. The past year's range shows what's been normal recently."
+    ];
+    var title = mode === "sell" ? "A reasonable price to sell " + name + "?" : mode === "buy" ? "A good price to buy " + name + "?" : "What is " + name + " worth?";
+    return '<p class="ag-open">I can\'t name a price for you, but here\'s what the sources and the price history say:</p><div class="ag-title">' + esc(title) + "</div>" +
+      section("Where it is now", list(now)) + section("What the banks think it's worth", banks) + (mine.length ? section("Your side", list(mine)) : "") +
+      section("How people usually think about it", list(how)) +
+      '<p class="ag-note">The targets are the banks\' opinions, not the app\'s. They\'re often wrong, so treat them as one reference point among others.</p>' + linksHtml(sourceInfo(f).links);
+  }
+
   // ---------- answers
   function section(title, body) { return body ? '<div class="ag-sec"><div class="ag-h">' + esc(title) + "</div>" + body + "</div>" : ""; }
   function list(items, cls) { return items.length ? '<ul class="ag-list ' + (cls || "") + '">' + items.map(function (x) { return "<li>" + esc(x) + "</li>"; }).join("") + "</ul>" : ""; }
@@ -1014,6 +1082,15 @@
     if (!stocks.length && follow && memo.stocks.length && !topical && !has(ql, /split|fördela|dela upp|spread|sprid|good buy|bra köp|my portfolio|my stocks|portfölj/)) stocks = candidatesFor(memo.stocks, ctx);
     if (stocks.length) memo.stocks = stocks.map(function (c) { return c.name; });
     var stock = stocks[0] || null;
+    var priceQ = has(ql, /\b(reasonable|good|fair|right|best|ok|smart|bra|rimlig|vettig|lagom|bästa)?\s*(price|prize|pris|kurs|level|nivå|point)\s+(to|för att|att)\s+(sell|buy|get in|get out|exit|take profit|sälja|köpa)|(sell|buy|sälja|köpa)\s+(\w+\s+){0,3}(at|for|på|vid)\s+(what|which|vilken|vilket|what kind of)\s*(price|prize|pris|kurs|level)?|what (price|prize|level) (should|would|to|do)|vilket pris|vilken kurs|till vilket pris|fair value|what('s| is) (\w+ ){1,3}worth|vad är (\w+ ){1,3}värd|how (high|low|far) (can|could|will|might)|hur (högt|lågt|långt) kan|price target|riktkurs(en)? (för|på)|target (price )?(for|on)|sell price|buy price|säljkurs|exit price|when (should|do) i sell (\w+ ){1,3}(at|price)/);
+    if (priceQ && !stock && has(ql, /what('s| is| are) (a |the )?(price target|target price|riktkurs)|vad (är|betyder) (en )?riktkurs|price targets? mean/)) priceQ = false;
+    var priceStock = stock || (priceQ && memo.stocks.length ? candidatesFor(memo.stocks, ctx)[0] : null);
+    if (priceQ && priceStock) {
+      memo.stocks = [priceStock.name];
+      var pm = has(ql, /\b(buy|get in|köpa|köp|enter)\b/) && !has(ql, /\b(sell|sälja|exit|get out)\b/) ? "buy" : has(ql, /\b(sell|sälja|exit|get out|take profit)\b/) ? "sell" : "worth";
+      return { html: priceAnswer(ql, ctx, priceStock, pm), examples: [pm === "sell" ? "What's a good price to buy " + short(priceStock.name) + "?" : "What's a reasonable price to sell " + short(priceStock.name) + "?", "What do the banks say about " + short(priceStock.name) + "?", "When do professionals sell?"] };
+    }
+    if (priceQ && !priceStock) return { html: '<p class="meta">Sure, which stock? For example "what\'s a reasonable price to sell Volvo?"</p>', examples: ["What's a reasonable price to sell Volvo?", "What is Saab worth?"] };
     if (has(ql, /\b(marker|markers|markör|markörer|markera)\b|\bmark (it|this|that|the|when|today|on)\b|\bput a mark/)) { memo.stocks = []; return markerAnswer(ql, raw, ctx); }
     var basic = basicsAnswer(ql);
     if (basic && /Can I buy for you\?|Is this advice\?/.test(basic)) return { html: basic };
@@ -1037,7 +1114,7 @@
     if (stocks.length >= 2 && !whyQ && !anQ) return { html: compare(q, ctx, stocks), examples: ["How should I split it?", "Why did " + short(stocks[0].name) + " move?"] };
     if (stock && whyQ) return { html: stocks.slice(0, 3).map(function (s) { return why(ql, ctx, s); }).join('<hr class="ag-hr">') };
     if (stock && anQ) return { html: stocks.slice(0, 3).map(function (s) { return analystsAnswer(ql, ctx, s); }).join('<hr class="ag-hr">') };
-    if (stock) return { html: decision(q, ctx, stock) };
+    if (stock) return { html: decision(q, ctx, stock), examples: ["What's a reasonable price to sell " + short(stock.name) + "?", "Why did " + short(stock.name) + " move?", "What do the banks say about " + short(stock.name) + "?"] };
     if (has(ql, /portfolio|portfölj|profit|vinst|my stocks|my stuff|my money|mina aktier|my holdings|how am i|how is my|how are my|am i doing|risk|spread|diversif|sprid|innehav|hur går det för mig/)) return { html: portfolioAnswer(ql, ctx) };
     if (has(ql, /compare|jämför|\bvs\b|versus/) || (follow && !memo.stocks.length)) return { html: '<p class="meta">Sure, which ones? Name 2 or 3 stocks, like "Volvo or Atlas Copco?"</p>', examples: ["Volvo or Atlas Copco?", "What do the banks like right now?"] };
     if (!stock) { var ca = conceptAnswer(ql); if (ca) return { html: ca, examples: ["When should I sell?", "What makes a good buy?", "Does the share price matter?"] }; }
