@@ -137,14 +137,16 @@ def series(symbol, rng, interval):
     return t, c
 
 
-def thin(t, c, keep_days=400, every=5):
-    """Keep every day for the last ~13 months and every 5th day before that (enough for a 5-year line)."""
+def thin(t, c, keep_days=400, every=5, old_years=5, old_every=20):
+    """Keep every day for the last ~13 months, every 5th day back to 5 years, and every 20th day
+    before that (enough for the 5-year and "10 years+" lines without a huge file)."""
     if not t:
         return t, c
     cut = t[-1] - keep_days * 1440
+    old = t[-1] - old_years * 365 * 1440
     nt, nc = [], []
     for i, (a, b) in enumerate(zip(t, c)):
-        if a >= cut or i % every == 0:
+        if a >= cut or (a >= old and i % every == 0) or (a < old and i % old_every == 0):
             nt.append(a)
             nc.append(b)
     return nt, nc
@@ -152,11 +154,11 @@ def thin(t, c, keep_days=400, every=5):
 
 def write_charts(symbols, old_charts):
     """feed/charts.json: price history for the graphs in the apps. Same file for everyone.
-    intraday: last 5 trading days in 15-minute steps (Today and Week). daily: up to 5 years (Month, Year, Overall)."""
+    intraday: last 5 trading days in 15-minute steps (Today and Week). daily: all the history there is (Month, Year, 5 years, 10 years+)."""
     now = datetime.now(timezone.utc)
     day = now.strftime("%Y-%m-%d")
     old_daily = old_charts.get("daily") or {}
-    refresh_daily = old_charts.get("dailyDay") != day or now.hour >= 21 or not old_daily
+    refresh_daily = old_charts.get("dailyDay") != day or now.hour >= 21 or not old_daily or old_charts.get("dailyRange") != "max"
     intraday, daily = {}, {}
     all_syms = [s for s in symbols.values() if not s.startswith("^")] + list(FX.values())
     for sym in all_syms:
@@ -172,7 +174,7 @@ def write_charts(symbols, old_charts):
                 intraday[sym] = old_charts["intraday"][sym]
         if refresh_daily or sym not in old_daily:
             try:
-                t, c = thin(*series(sym, "5y", "1d"))
+                t, c = thin(*series(sym, "max", "1d"))
                 if t:
                     daily[sym] = {"t": t, "c": c}
                 time.sleep(0.2)
@@ -185,6 +187,7 @@ def write_charts(symbols, old_charts):
     out = {
         "updated": now.strftime("%Y-%m-%dT%H:%M:%SZ"),
         "dailyDay": day if refresh_daily else old_charts.get("dailyDay", day),
+        "dailyRange": "max" if refresh_daily else old_charts.get("dailyRange", ""),
         "note": "Closing prices from Yahoo Finance (unix minutes, price). Approximate.",
         "fxSymbols": FX,
         "intraday": intraday,

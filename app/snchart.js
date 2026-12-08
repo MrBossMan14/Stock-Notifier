@@ -64,6 +64,13 @@
     else if (period === "month") { t0 = now - 31 * DAY; label = "Past month"; }
     else if (period === "year") { t0 = now - 365 * DAY; label = "Past year"; }
     else if (period === "5y") { t0 = now - 5 * 365 * DAY; label = "Past 5 years"; }
+    else if (period === "10y") {
+      // "10 years+": as far back as the price history goes (at least 10 years where there is data)
+      var first10 = 0;
+      items.forEach(function (it) { if (it.s && it.s.t.length && (!first10 || it.s.t[0] < first10)) first10 = it.s.t[0]; });
+      t0 = first10 || now - 10 * 365 * DAY; // starts where the price history starts
+      label = "Since " + new Date(t0 * 60000).getFullYear();
+    }
     else {
       var earliest = 0;
       items.forEach(function (it) { if (it.since && (!earliest || it.since < earliest)) earliest = it.since; });
@@ -145,7 +152,7 @@
     if (period === "today") return d.toLocaleTimeString("sv-SE", { hour: "2-digit", minute: "2-digit" });
     if (period === "week") return d.toLocaleDateString("en-GB", { weekday: "short" });
     if (period === "month") return d.toLocaleDateString("en-GB", { day: "numeric", month: "short" });
-    if (period === "5y") return String(d.getFullYear());
+    if (period === "5y" || period === "10y") return String(d.getFullYear());
     return d.toLocaleDateString("en-GB", { month: "short", year: "2-digit" });
   }
 

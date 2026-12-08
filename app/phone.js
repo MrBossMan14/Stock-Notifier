@@ -22,9 +22,9 @@
 
   var D = load();
   var live = null, liveMine = true, analysts = null, stockFilter = "all", stockQuery = "", openStock = "", stockPeriod = "year";
-  var STOCK_PERIODS = [["today", "Today"], ["week", "Week"], ["month", "Month"], ["year", "Year"], ["5y", "5 years"]];
+  var STOCK_PERIODS = [["today", "Today"], ["week", "Week"], ["month", "Month"], ["year", "Year"], ["5y", "5 yrs"], ["10y", "10 yrs+"]];
   var latest = null, prices = null, charts = null, tab = "home", installEvent = null;
-  var PERIODS = [["today", "Today"], ["week", "Week"], ["month", "Month"], ["year", "Year"], ["overall", "Overall"]];
+  var PERIODS = [["today", "Today"], ["week", "Week"], ["month", "Month"], ["year", "Year"], ["5y", "5 yrs"], ["10y", "10 yrs+"]];
 
   function load() {
     var d = {};
@@ -36,7 +36,7 @@
     d.updates = d.updates || {};
     d.seen = d.seen || "";
     d.installHidden = !!d.installHidden;
-    d.period = d.period || "today";
+    d.period = d.period && d.period !== "overall" ? d.period : "today";
     d.budget = d.budget || { amount: 0, method: "equal", picks: [] };
     d.liveSeen = Array.isArray(d.liveSeen) ? d.liveSeen : [];
     d.moveSeen = d.moveSeen || {};
