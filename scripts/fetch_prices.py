@@ -28,6 +28,8 @@ SYMBOLS = {
     "Sobi": "SOBI.ST", "Swedbank A": "SWED-A.ST", "Tele2 B": "TEL2-B.ST", "Telia": "TELIA.ST", "Volvo B": "VOLV-B.ST",
     "Volvo Car B": "VOLCAR-B.ST", "BioArctic B": "BIOA-B.ST", "Xvivo Perfusion": "XVIVO.ST", "Embracer B": "EMBRAC-B.ST",
     "Sinch": "SINCH.ST", "Avanza": "AZA.ST", "Nordnet": "SAVE.ST",
+    # stocks with recent analyst ratings (Stocks tab)
+    "Clas Ohlson B": "CLAS-B.ST", "Truecaller B": "TRUE-B.ST", "NCAB Group": "NCAB.ST", "Verisure": "VSURE.ST", "Proact IT": "PACT.ST", "Systemair": "SYSR.ST", "Securitas B": "SECU-B.ST", "Hemnet": "HEM.ST", "Axfood": "AXFO.ST", "Camurus": "CAMX.ST", "SSAB A": "SSAB-A.ST", "Spotify": "SPOT", "Traton": "8TRA.ST", "Alimak Group": "ALIG.ST", "Fabege": "FABG.ST", "Catena": "CATE.ST", "Elekta B": "EKTA-B.ST", "Munters": "MTRS.ST", "Hansa Biopharma": "HNSA.ST", "Autoliv SDB": "ALIV-SDB.ST", "Wihlborgs": "WIHL.ST", "NP3": "NP3.ST", "Sagax B": "SAGA-B.ST", "Logistea B": "LOGI-B.ST", "Boozt": "BOOZT.ST", "Heba B": "HEBA-B.ST", "Ovzon": "OVZON.ST",
     # US mega caps
     "Apple": "AAPL", "Microsoft": "MSFT", "Nvidia": "NVDA", "Amazon": "AMZN", "Alphabet": "GOOGL",
     "Meta": "META", "Tesla": "TSLA", "Berkshire Hathaway B": "BRK-B",
@@ -49,13 +51,14 @@ DOMAINS = {
     "Tele2 B": "tele2.com", "Telia": "teliacompany.com", "Volvo B": "volvogroup.com", "Volvo Car B": "volvocars.com",
     "BioArctic B": "bioarctic.com", "Xvivo Perfusion": "xvivogroup.com", "Embracer B": "embracer.com",
     "Sinch": "sinch.com", "Avanza": "avanza.se", "Nordnet": "nordnet.se",
+    "Clas Ohlson B": "clasohlson.com", "Truecaller B": "truecaller.com", "NCAB Group": "ncabgroup.com", "Verisure": "verisure.com", "Proact IT": "proact.eu", "Systemair": "systemair.com", "Securitas B": "securitas.com", "Hemnet": "hemnet.se", "Axfood": "axfood.se", "Camurus": "camurus.com", "SSAB A": "ssab.com", "Spotify": "spotify.com", "Traton": "traton.com", "Alimak Group": "alimakgroup.com", "Fabege": "fabege.se", "Catena": "catenafastigheter.se", "Elekta B": "elekta.com", "Munters": "munters.com", "Hansa Biopharma": "hansabiopharma.com", "Autoliv SDB": "autoliv.com", "Wihlborgs": "wihlborgs.se", "NP3": "np3fastigheter.se", "Sagax B": "sagax.se", "Logistea B": "logistea.se", "Boozt": "boozt.com", "Heba B": "hebafast.se", "Ovzon": "ovzon.com",
     "Apple": "apple.com", "Microsoft": "microsoft.com", "Nvidia": "nvidia.com", "Amazon": "amazon.com",
     "Alphabet": "google.com", "Meta": "meta.com", "Tesla": "tesla.com", "Berkshire Hathaway B": "berkshirehathaway.com",
     "Avanza Global": "avanza.se", "Avanza Zero": "avanza.se", "Länsförsäkringar Global Indexnära": "lansforsakringar.se",
     "Spiltan Investmentbolag": "spiltanfonder.se",
 }
 LOGOS = os.path.join(os.path.dirname(__file__), "..", "feed", "logos")
-US = {"Apple", "Microsoft", "Nvidia", "Amazon", "Alphabet", "Meta", "Tesla", "Berkshire Hathaway B"}
+US = {"Spotify", "Apple", "Microsoft", "Nvidia", "Amazon", "Alphabet", "Meta", "Tesla", "Berkshire Hathaway B"}
 
 
 def safe(symbol):
