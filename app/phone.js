@@ -458,12 +458,12 @@
       });
       highs.slice(0, 3).forEach(function (x) {
         reg.showNotification(x.name.replace(/\s+(A|B|C|D|SDB)$/, "") + " is now Highly recommended", { body: x.firms.join(", ").replace(/, ([^,]*)$/, " and $1") + " say buy (last 2 weeks). Their opinion, not advice.",
-          icon: "icons/icon-192.png", badge: "icons/favicon.png", tag: "high-" + x.name, data: { url: "./#stocks" } });
+          icon: "icons/icon-192.png", badge: "icons/favicon.png", tag: "high-" + x.name.toLowerCase().replace(/&/g, "").replace(/\s+(a|b|c|d|sdb)$/, "").replace(/[^a-z0-9åäöéü]/g, ""), data: { url: "./#stocks" } });
       });
       moves.forEach(function (m) {
         reg.showNotification(m.name + " " + (m.pct >= 0 ? "+" : "\u2212") + Math.abs(m.pct).toFixed(1) + "% today", {
           body: m.name + " is at " + m.price.toLocaleString("sv-SE", { maximumFractionDigits: 2 }) + " " + (m.currency === "SEK" ? "kr" : m.currency) + ", " + (m.pct >= 0 ? "up" : "down") + " " + Math.abs(m.pct).toFixed(1) + "% since yesterday's close.",
-          icon: "icons/icon-192.png", badge: "icons/favicon.png", tag: "move-" + m.name, data: { url: "./#portfolio" } });
+          icon: "icons/icon-192.png", badge: "icons/favicon.png", tag: "move-" + (m.ticker || m.name), data: { url: "./#portfolio" } });
       });
     }).catch(function () { });
   }

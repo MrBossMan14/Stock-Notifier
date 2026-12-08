@@ -76,7 +76,7 @@
       var x = h.ticker && q[h.ticker];
       if (!x || !x.prevClose) return;
       var pct = (Number(x.price) / Number(x.prevClose) - 1) * 100;
-      if (Math.abs(pct) >= (limit || 3)) out.push({ name: h.name, pct: pct, price: Number(x.price), currency: x.currency || "SEK", day: String(x.time || "").slice(0, 10) });
+      if (Math.abs(pct) >= (limit || 3)) out.push({ name: h.name, ticker: h.ticker, pct: pct, price: Number(x.price), currency: x.currency || "SEK", day: String(x.time || "").slice(0, 10) });
     });
     return out;
   }
