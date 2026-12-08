@@ -42,9 +42,14 @@
     d.moveSeen = d.moveSeen || {};
     return d;
   }
-  var applying = false;
+  var applying = false, linkApplying = false;
   function save() {
     if (!applying) D.changedMs = Date.now();
+    // PC <-> phone sync: a change to the holdings or goal made here is sent to the PC (see snlink.js)
+    if (!linkApplying && window.SNLink) {
+      var hs = SNLink.signature(D.holdings, D.moneyGoal);
+      if (hs !== D.holdSig) { D.holdSig = hs; D.holdMs = Date.now(); if (D.syncKey) setTimeout(SNLink.changed, 0); }
+    }
     try { localStorage.setItem(KEY, JSON.stringify(D)); } catch (e) { toast("Could not save on this phone"); }
     if (!applying && window.SNSync) SNSync.changed();
   }
@@ -527,6 +532,11 @@
       '<section class="card"><div class="head"><div><h2>Your name</h2></div></div><input class="input" id="name-in" placeholder="What should we call you?" value="' + esc(D.userName || "") + '"></section>' + goalCard(true) +
       '<section class="card"><div class="head"><div><h2>What to show</h2><div class="sub">Topics from the Friday update.</div></div></div>' + topics + "</section>" +
       (D.accountId ? '<section class="card"><div class="head"><div><h2>Your account code</h2><div class="sub">This phone is linked to the portfolio from your PC with this code.</div></div></div><div class="acct-code">' + esc(D.accountId) + "</div></section>" : "") +
+      '<section class="card"><div class="head"><div><h2>Sync with your PC</h2><div class="sub">' + (D.syncKey
+        ? "\u2713 On. When you change your holdings or goal here or on the PC, the other one updates within a minute or two (when it is open). Encrypted; only your PC and phone can read it."
+        : "Off. On your PC, open Stock Notifier, go to Settings, Phone app, and click Show link code. Type the code here.") + "</div></div>" +
+        (D.syncKey ? '<button class="sw on" data-act="unlink" aria-label="Turn off sync"></button>' : "") + "</div>" +
+        (D.syncKey ? "" : '<div class="btn-row" style="margin-top:4px"><input class="input" id="link-code" placeholder="Code, e.g. K7P2-9QXM" autocapitalize="characters" autocomplete="off" style="flex:1;text-transform:uppercase"><button class="btn primary" data-act="link-code">Link</button></div>') + "</section>" +
       '<section class="card"><div class="head"><div><h2>Move your portfolio</h2><div class="sub">Scan this with another phone\'s camera, or copy the link and paste it on the PC (Settings, Phone app). Your holdings are in the part after #, which is never sent to the website.</div></div></div>' +
       (D.holdings.length && window.SNQR ? '<div class="qr">' + SNQR.svg(exportLink(), 190) + "</div>" : "") +
       '<button class="btn block" data-act="export">Copy link with my portfolio</button></section>' +
@@ -787,19 +797,59 @@
       setTimeout(function () { alert("This code has expired.\n\nOpen Stock Notifier on your PC (Settings, Phone app) and scan the new code shown there."); }, 300);
       return;
     }
+    useImport(data, sig(m[1]));
+  }
+  // Apply a portfolio from the PC (QR link or typed link code). mark: remembered so it is used once.
+  function useImport(data, mark) {
+    D.imported = D.imported || [];
     if (data.i && D.accountId && data.i !== D.accountId && D.holdings.length &&
-      !confirm("This code is from another account (" + data.i + "). This phone is linked to " + D.accountId + ". Replace the holdings on this phone?")) { D.imported.push(sig(m[1])); save(); return; }
+      !confirm("This code is from another account (" + data.i + "). This phone is linked to " + D.accountId + ". Replace the holdings on this phone?")) { D.imported.push(mark); save(); return false; }
     if (data.i) D.accountId = data.i;
+    var linkKey = data.k || "";
     var list = (data.h || []).map(function (a) { return { name: String(a[0] || ""), type: a[1] || "Other", ticker: a[2] || "", shares: Number(a[3]) || 0, sharesEstimated: false, value: Number(a[4]) || 0, paid: Number(a[5]) || 0, bought: a[6] || "" }; }).filter(function (h) { return h.name; });
     var msg = "Use " + list.length + (list.length === 1 ? " holding" : " holdings") + (data.g ? " and your " + kr(data.g) + " goal" : "") + " from the link?" +
       (D.holdings.length ? " This replaces the " + D.holdings.length + " on this phone." : "");
-    D.imported.push(sig(m[1])); save();
-    if (D.holdings.length && !confirm(msg)) return;
+    D.imported.push(mark); save();
+    if (D.holdings.length && !confirm(msg)) return false;
     D.holdings = list; justImported = !standalone();
     if (data.n && !D.userName) D.userName = String(data.n); if (data.g) { D.moneyGoal = Number(data.g) || 0; D.celebrated = 0; }
+    if (linkKey && window.SNLink) {
+      // Linked with the PC from now on: changes on either side show up on the other
+      D.syncKey = linkKey; linkApplying = true;
+      D.holdSig = SNLink.signature(D.holdings, D.moneyGoal); D.holdMs = data.hm || (data.t || 0) * 60000;
+      save(); linkApplying = false; startLink();
+    }
     save(); if (standalone()) toast("Portfolio added");
     if (D.moneyGoal && total() >= D.moneyGoal) D.celebrated = D.moneyGoal; // don't celebrate an old goal right after moving
     save();
+    return true;
+  }
+  function linkWithCode() {
+    var el = $("link-code"), code = el ? el.value : "";
+    if (!window.SNLink) return;
+    toast("Looking for your portfolio...");
+    SNLink.pairFetch(code).then(function (data) {
+      if (data.t && data.x && Date.now() / 60000 - data.t > data.x) { toast("That code has expired. Make a new one on the PC"); return; }
+      if (useImport(data, "code-" + code)) { render(); toast("Linked with your PC \u2713"); }
+    }).catch(function (e) { toast(e && e.message && e.message.length < 90 ? e.message : "That code didn't work. Make a new one on the PC"); });
+  }
+
+  // ------------------------------------------------------------ PC <-> phone sync (snlink.js)
+
+  function startLink() {
+    if (!D.syncKey || !window.SNLink) return;
+    SNLink.start({ key: D.syncKey, me: "phone",
+      get: function () { return { t: D.holdMs || 0, h: SNLink.pack(D.holdings), g: D.moneyGoal || 0 }; },
+      apply: function (snap) {
+        linkApplying = true;
+        D.holdings = SNLink.unpack(snap.h); D.holdings.forEach(link);
+        if (snap.g != null) D.moneyGoal = Number(snap.g) || 0;
+        D.holdMs = snap.t; D.holdSig = SNLink.signature(D.holdings, D.moneyGoal);
+        save(); linkApplying = false;
+        if (!$("sheet-wrap").innerHTML) render();
+        toast("Portfolio updated from your PC");
+        pushRegister(false);
+      } });
   }
 
   // ------------------------------------------------------------ data
@@ -885,6 +935,10 @@
       else if (act === "notify-on") enableNotifications();
       else if (act === "notify-off") disableNotifications();
       else if (act === "notify-hide") { D.notifyHidden = true; save(); render(); }
+      else if (act === "link-code") { linkWithCode(); }
+      else if (act === "unlink") {
+        if (confirm("Stop syncing this phone with your PC? Your holdings stay on both.")) { D.syncKey = ""; save(); if (window.SNLink) SNLink.stop(); render(); toast("Sync off"); }
+      }
       else if (act === "notify-test") {
         // Ask the news job to push a test note: close the app now, and it arrives within about 5 minutes.
         if (window.SNPush && SNPush.supported()) {
@@ -920,7 +974,7 @@
       save(); var y2 = window.scrollY; render(); window.scrollTo(0, y2);
     }
   });
-  document.addEventListener("visibilitychange", function () { if (!document.hidden) refresh(false); });
+  document.addEventListener("visibilitychange", function () { if (!document.hidden) { refresh(false); if (window.SNLink && SNLink.active()) SNLink.poll(); } });
   setInterval(function () { if (!document.hidden) refreshLive(); }, 5 * 60 * 1000);
   try { live = JSON.parse(localStorage.getItem(KEY + "-live") || "null"); } catch (e) { live = null; }
   window.addEventListener("beforeinstallprompt", function (e) { e.preventDefault(); installEvent = e; if (tab === "home") render(); });
@@ -930,6 +984,7 @@
 
   try { prices = JSON.parse(localStorage.getItem(KEY + "-prices") || "null"); } catch (e) { prices = null; }
   readImport();
+  startLink();
   if (/#stocks/.test(location.hash)) { tab = "stocks"; try { history.replaceState(null, "", location.pathname); } catch (e) { } }
   if (/#portfolio/.test(location.hash)) { tab = "portfolio"; try { history.replaceState(null, "", location.pathname); } catch (e) { } }
   if (/#updates/.test(location.hash)) { tab = "updates"; try { history.replaceState(null, "", location.pathname); } catch (e) { } }
