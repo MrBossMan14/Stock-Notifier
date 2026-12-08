@@ -21,7 +21,8 @@
   // ------------------------------------------------------------ state
 
   var D = load();
-  var analysts = null, stockFilter = "all", stockQuery = "", openStock = "";
+  var analysts = null, stockFilter = "all", stockQuery = "", openStock = "", stockPeriod = "year";
+  var STOCK_PERIODS = [["today", "Today"], ["week", "Week"], ["month", "Month"], ["year", "Year"], ["5y", "5 years"]];
   var latest = null, prices = null, charts = null, tab = "home", installEvent = null;
   var PERIODS = [["today", "Today"], ["week", "Week"], ["month", "Month"], ["year", "Year"], ["overall", "Overall"]];
 
@@ -457,7 +458,7 @@
       '<div class="grow"><div class="nm">' + esc(it.name) + (own ? ' <span class="own">You own</span>' : "") + '</div><div class="meta num">' + (price || esc(it.type)) + day + "</div></div>" +
       (L.text ? '<span class="pill ' + L.cls + '">' + L.text + "</span>" : '<span class="meta">' + (it.views.length ? "Hold" : "") + "</span>") + "</button>";
     if (open) {
-      html += '<div class="views-box">' + (it.views.length ? it.views.map(function (v) {
+      html += '<div class="views-box">' + stockChartHtml(it) + '<div class="meta" style="margin:8px 0 2px;font-weight:600">What analysts said</div>' + (it.views.length ? it.views.map(function (v) {
         return '<div class="view"><span class="vk ' + v.kind + '"></span><div><b>' + esc(v.firm) + "</b>: " + esc(v.rating) + (v.target ? ", target " + esc(v.target) : "") +
           '<div class="meta">' + esc(SNStocks.fmtDate(v.date)) + (v.url ? ' \u00b7 <a href="' + esc(v.url) + '" target="_blank" rel="noopener">' + esc(v.source) + "</a>" : "") + "</div></div></div>";
       }).join("") : '<div class="meta">No analyst ratings reported in the last 2 weeks.</div>') +
@@ -465,6 +466,24 @@
     }
     return html;
   }
+  function stockChartHtml(it) {
+    if (!it.symbol || !charts || !prices || !prices.quotes[it.symbol]) return '<div class="meta">No price history for this stock.</div>';
+    var seg = '<div class="seg">' + STOCK_PERIODS.map(function (p) { return '<button class="' + (stockPeriod === p[0] ? "on" : "") + '" data-speriod="' + p[0] + '">' + p[1] + "</button>"; }).join("") + "</div>";
+    var r = SNChart.buildStock(it.symbol, prices.quotes, charts, stockPeriod);
+    if (!r || !r.hasData) return seg + '<div class="meta">No price history for this period.</div>';
+    var up = r.change >= 0;
+    return seg + '<div class="s-head"><span class="meta">' + esc(r.label) + '</span><span class="s-change num ' + (up ? "pos" : "neg") + '">' + (r.pct !== null ? signPct(r.pct) : "") + "</span></div>" +
+      '<div class="meta num">' + esc(SNChart.fmtPrice(r.start, it.currency)) + " \u2192 " + esc(SNChart.fmtPrice(r.end, it.currency)) + "</div>" +
+      '<div id="stock-chart" class="chart" style="min-height:150px"></div>';
+  }
+  function drawStockChart() {
+    var el = $("stock-chart");
+    if (!el) return;
+    var it = SNStocks.list(analysts, prices).filter(function (x) { return (x.symbol || x.name) === openStock; })[0];
+    var r = it && SNChart.buildStock(it.symbol, prices.quotes, charts, stockPeriod);
+    if (r) SNChart.draw(el, r, { height: 150, percent: true, format: function (n) { return SNChart.fmtPrice(n, it.currency); } });
+  }
+  function refreshStockList() { $("stock-list").innerHTML = stockListHtml(); drawStockChart(); }
   function stockListHtml() {
     var items = stockItems();
     return items.length ? items.map(stockRow).join("") : '<div class="empty">No stocks match.</div>';
@@ -485,6 +504,7 @@
     var v = tab === "updates" ? viewUpdates() : tab === "stocks" ? viewStocks() : tab === "portfolio" ? viewPortfolio() : tab === "settings" ? viewSettings() : viewHome();
     $("main").innerHTML = v;
     drawChart();
+    drawStockChart();
     [].forEach.call(document.querySelectorAll(".tabs button"), function (b) { b.classList.toggle("on", b.getAttribute("data-tab") === tab); });
     renderBadge();
   }
@@ -662,7 +682,9 @@
 
   document.addEventListener("click", function (e) {
     var sr = e.target.closest("[data-stock]");
-    if (sr && !e.target.closest("a")) { var k = sr.getAttribute("data-stock"); openStock = openStock === k ? "" : k; $("stock-list").innerHTML = stockListHtml(); return; }
+    if (sr && !e.target.closest("a")) { var k = sr.getAttribute("data-stock"); openStock = openStock === k ? "" : k; refreshStockList(); return; }
+    var spb = e.target.closest("[data-speriod]");
+    if (spb) { stockPeriod = spb.getAttribute("data-speriod"); refreshStockList(); return; }
     var sf = e.target.closest("[data-sfilter]");
     if (sf) { stockFilter = sf.getAttribute("data-sfilter"); render(); return; }
     var as = e.target.closest("[data-add-stock]");
@@ -719,7 +741,7 @@
   });
   $("refresh").addEventListener("click", function () { refresh(true); });
   document.addEventListener("input", function (e) {
-    if (e.target.id === "stock-search") { stockQuery = e.target.value; $("stock-list").innerHTML = stockListHtml(); }
+    if (e.target.id === "stock-search") { stockQuery = e.target.value; refreshStockList(); }
   });
   document.addEventListener("change", function (e) {
     if (e.target.id === "name-in") { D.userName = e.target.value.trim(); save(); toast("Name saved"); }

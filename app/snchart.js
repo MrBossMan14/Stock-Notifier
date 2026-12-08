@@ -63,6 +63,7 @@
     } else if (period === "week") { t0 = now - 7 * DAY; label = "Past week"; }
     else if (period === "month") { t0 = now - 31 * DAY; label = "Past month"; }
     else if (period === "year") { t0 = now - 365 * DAY; label = "Past year"; }
+    else if (period === "5y") { t0 = now - 5 * 365 * DAY; label = "Past 5 years"; }
     else {
       var earliest = 0;
       items.forEach(function (it) { if (it.since && (!earliest || it.since < earliest)) earliest = it.since; });
@@ -144,12 +145,14 @@
     if (period === "today") return d.toLocaleTimeString("sv-SE", { hour: "2-digit", minute: "2-digit" });
     if (period === "week") return d.toLocaleDateString("en-GB", { weekday: "short" });
     if (period === "month") return d.toLocaleDateString("en-GB", { day: "numeric", month: "short" });
+    if (period === "5y") return String(d.getFullYear());
     return d.toLocaleDateString("en-GB", { month: "short", year: "2-digit" });
   }
 
   // Draws the line into el (a div). Hover or touch shows the value at that moment.
   function draw(el, r, o) {
     o = o || {};
+    var fmt = o.format || function (n) { return "\u2248 " + fmtKr(n); };
     var W = el.clientWidth || 600, Hh = o.height || 220, padL = 4, padR = 4, padT = 14, padB = 24;
     var pts = r.points;
     if (!pts.length) { el.innerHTML = ""; return; }
@@ -196,7 +199,8 @@
       line.setAttribute("x1", px); line.setAttribute("x2", px); line.setAttribute("visibility", "visible");
       dot.setAttribute("cx", px); dot.setAttribute("cy", py); dot.setAttribute("visibility", "visible");
       var ch = pts[best][1] - (r.period === "overall" && r.paidTotal > 0 ? r.paidTotal : pts[0][1]);
-      tip.innerHTML = "<b>≈ " + fmtKr(pts[best][1]) + '</b> <span style="color:' + (ch >= 0 ? "#7fe0a6" : "#ff9aa5") + '">' + (ch >= 0 ? "+" : "−") + fmtKr(Math.abs(ch)) + "</span><br>" + fmtTime(pts[best][0], r.period);
+      var chTxt = o.percent ? (ch >= 0 ? "+" : "\u2212") + Math.abs(ch / (pts[0][1] || 1) * 100).toFixed(1).replace(".", ",") + " %" : (ch >= 0 ? "+" : "\u2212") + fmtKr(Math.abs(ch));
+      tip.innerHTML = "<b>" + fmt(pts[best][1]) + '</b> <span style="color:' + (ch >= 0 ? "#7fe0a6" : "#ff9aa5") + '">' + chTxt + "</span><br>" + fmtTime(pts[best][0], r.period);
       tip.style.visibility = "visible";
       var tw = tip.offsetWidth;
       tip.style.left = Math.max(0, Math.min(W - tw, px - tw / 2)) + "px";
@@ -207,5 +211,15 @@
     svg.addEventListener("pointerleave", hide);
   }
 
-  root.SNChart = { build: build, draw: draw };
+  // One stock's price over a period, in its own currency (no currency conversion).
+  function buildStock(symbol, quotes, charts, period) {
+    var q = quotes && quotes[symbol];
+    if (!q) return null;
+    var fx = {}; fx[q.currency || "SEK"] = 1;
+    return build({ holdings: [{ name: symbol, ticker: symbol, shares: 1, value: Number(q.price), type: "Stock" }], quotes: quotes, fx: fx,
+      charts: { intraday: (charts || {}).intraday, daily: (charts || {}).daily, fxSymbols: {} }, period: period });
+  }
+  function fmtPrice(n, cur) { return "\u2248 " + Number(n).toLocaleString("sv-SE", { maximumFractionDigits: n < 100 ? 2 : 1 }) + " " + (!cur || cur === "SEK" ? "kr" : cur); }
+
+  root.SNChart = { build: build, draw: draw, buildStock: buildStock, fmtPrice: fmtPrice };
 })(window);

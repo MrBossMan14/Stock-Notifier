@@ -182,7 +182,11 @@ label.f { display: block; font-size: 12px; font-weight: 600; color: var(--ink-2)
 .info .pill { margin-left: 0; }
 .stock-row .pill { margin-left: 6px; flex: none; }
 .own { font-size: 10px; font-weight: 700; color: var(--blue-ink); background: var(--blue-soft); border-radius: 999px; padding: 1px 6px; vertical-align: 1px; }
-.views-box { padding: 2px 0 10px 40px; }
+.views-box { padding: 4px 0 10px; }
 .view { display: flex; gap: 8px; font-size: 13px; padding: 4px 0; line-height: 1.35; }
 .vk { width: 8px; height: 8px; border-radius: 50%; flex: none; margin-top: 5px; background: #c9cfe0; }
 .vk.buy { background: var(--green); } .vk.sell { background: var(--red); }
+
+.views-box .seg { margin: 4px 0 6px; }
+.s-head { display: flex; justify-content: space-between; align-items: baseline; }
+.s-change { font-size: 18px; font-weight: 750; }
