@@ -183,7 +183,7 @@ def main():
     def push(d, msg):
         # Apple's push service refuses a contact it can't use, so give the website address.
         webpush(subscription_info=d["sub"], data=json.dumps(msg), vapid_private_key=vapid,
-                vapid_claims={"sub": "https://mrbossman14.github.io/Stock-Notifier/"}, ttl=6 * 3600, timeout=15)
+                vapid_claims={"sub": "https://mrbossman14.github.io"}, ttl=6 * 3600, timeout=15)
 
     sent_total = 0
     for did, d in list(devices.items()):
@@ -234,7 +234,12 @@ def main():
             try:
                 push(d, m)
                 sent_total += 1
-            except WebPushException as e:
+            except Exception as e:
+                if m["tag"] in ("hello", "test"):
+                    d[m["tag"]] = True  # try again next round
+                if not isinstance(e, WebPushException):
+                    print("push: send failed", type(e).__name__, str(e)[:160])
+                    continue
                 code = getattr(e.response, "status_code", 0)
                 host = urllib.parse.urlparse(d["sub"].get("endpoint", "")).netloc
                 body = (getattr(e.response, "text", "") or "")[:160].replace("\n", " ")
@@ -242,8 +247,6 @@ def main():
                 if code in (404, 410):
                     devices.pop(did, None)  # the phone turned notifications off or removed the app
                     break
-            except Exception as e:
-                print("push: send failed", type(e).__name__)
     write_state(state_path, state_key, state, before)
     print(f"push: {len(devices)} phone(s), {sent_total} notification(s) sent")
 
