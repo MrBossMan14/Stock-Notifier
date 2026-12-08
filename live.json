@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-08T15:13:17Z",
+"updated": "2026-12-08T15:15:57Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -7,15 +7,35 @@
 "realtid": "ok 10 from https://www.realtid.se/feed/",
 "affarsvarlden": "HTTPError: HTTP Error 404: Not Found (https://www.affarsvarlden.se/rss)",
 "borsvarlden": "HTTPError: HTTP Error 404: Not Found (https://borsvarlden.com/feed.xml)",
-"gnews-ratings": "ok 10 from https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-target": "ok 8 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-upgrade": "ok 10 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-cover": "ok 10 from https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-market": "ok 31 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-ratings": "HTTPError: HTTP Error 429: Too Many Requests (https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv)",
+"gnews-target": "HTTPError: HTTP Error 429: Too Many Requests (https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv)",
+"gnews-upgrade": "ok 9 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-cover": "HTTPError: HTTP Error 429: Too Many Requests (https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv)",
+"gnews-market": "ok 30 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
 "yahoo": "ok 20"
 },
 "news": [
+{
+"id": "96ab02663330",
+"title": "L3Harris får order värd 544 miljoner dollar från Lockheed Martin",
+"url": "https://www.placera.se/telegram/l3harris-technologies-l3harris-far-order-vard-544-miljoner-dollar-fran-lockheed-martin-20261208",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-08T15:14:47Z",
+"seen": "2026-12-08T15:15:57Z",
+"companies": [
+"Lockheed Martin",
+"L3Harris Technologies"
+],
+"kind": "news",
+"cause": "New order",
+"effect": 1,
+"effects": {
+"Lockheed Martin": 1,
+"L3Harris Technologies": 1
+}
+},
 {
 "id": "7ea1de51ce05",
 "title": "Källor: Flera chefer hos Megaspeed har haft kontakt med kinesisk underrättelsetjänst – NYT",
@@ -32,6 +52,38 @@
 "effect": 0,
 "effects": {
 "Nvidia": 0
+}
+},
+{
+"id": "fd9b4f3f8f1e",
+"title": "Frankrike försöker tillverka sin egen Alvedon – kantas av störningar",
+"url": "https://www.realtid.se/bors-finans/frankrike-forsoker-tillverka-sin-egen-alvedon-kantas-av-storningar/",
+"source": "Realtid (Finwire)",
+"sourceId": "realtid",
+"time": "2026-12-08T15:08:00Z",
+"seen": "2026-12-08T15:15:57Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {}
+},
+{
+"id": "fe9d23d01114",
+"title": "Why Tesla's valuation may have been too hard to price for a SpaceX merger",
+"url": "https://finance.yahoo.com/video/why-teslas-valuation-may-have-been-too-hard-to-price-for-a-spacex-merger-150640710.html?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-08T15:06:40Z",
+"seen": "2026-12-08T15:15:57Z",
+"companies": [
+"Tesla"
+],
+"kind": "news",
+"cause": "Deal or takeover",
+"effect": 0,
+"effects": {
+"Tesla": 0
 }
 },
 {
@@ -71,6 +123,24 @@
 }
 },
 {
+"id": "0e7b1fa4450d",
+"title": "Cathie Wood makes a $7.8 million bet on SpaceX despite Tesla merger collapse",
+"url": "https://finance.yahoo.com/markets/stocks/articles/cathie-wood-makes-7-8-150331123.html?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-08T15:03:31Z",
+"seen": "2026-12-08T15:15:57Z",
+"companies": [
+"Tesla"
+],
+"kind": "news",
+"cause": "Deal or takeover",
+"effect": 0,
+"effects": {
+"Tesla": 0
+}
+},
+{
 "id": "c519f56c17f7",
 "title": "Bofa upprepar underperform för Nike – ser risk för lägre vinstestimat",
 "url": "https://www.placera.se/telegram/nike-bofa-upprepar-underperform-for-nike-ser-risk-for-lagre-vinstestimat-20261208",
@@ -86,6 +156,24 @@
 "effect": 0,
 "effects": {
 "Nike": 0
+}
+},
+{
+"id": "01a55169aa3c",
+"title": "Nvidia's top lawyer reveals why the company blocked certain Super Micro deals",
+"url": "https://finance.yahoo.com/technology/articles/nvidias-top-lawyer-reveals-why-150027836.html?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-08T15:00:27Z",
+"seen": "2026-12-08T15:15:57Z",
+"companies": [
+"Nvidia"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Nvidia": 0
 }
 },
 {
