@@ -387,7 +387,7 @@
       (r.pct !== null ? ' <span class="g-pct">(' + signPct(r.pct) + ")</span>" : "") + '</div><div class="meta num">' + approx(r.end) + " now</div></div>";
     var rows = r.rows.slice().sort(function (a, b) { return b.change - a.change; }).map(function (x) {
       var h = D.holdings[x.i], cup = x.change >= 0;
-      return '<button class="hold" data-edit="' + x.i + '">' + logo(h.name, h.ticker, 34, h.type === "Cash") + '<div class="grow"><div class="nm">' + esc(h.name) + '</div><div class="meta num">' + approx(x.end) +
+      return '<button class="hold" data-edit="' + x.i + '">' + logo(h.name, h.ticker, 28, h.type === "Cash") + '<div class="grow"><div class="nm">' + esc(h.name) + '</div><div class="meta num">' + approx(x.end) +
         (D.period === "overall" ? (x.paid ? " \u00b7 paid " + kr(x.start) : " \u00b7 add what you paid") : "") + "</div></div>" +
         '<div class="right">' + (x.tracked ? '<div class="nm num ' + (cup ? "pos" : "neg") + '">' + (cup ? "+" : "\u2212") + kr(Math.abs(x.change)) + "</div>" + (x.pct !== null ? '<div class="meta num ' + (cup ? "pos" : "neg") + '">' + signPct(x.pct) + "</div>" : "") : '<div class="meta">no price</div>') + "</div></button>";
     }).join("");
@@ -400,13 +400,13 @@
     var el = $("chart");
     if (!el || !charts || !prices) return;
     var r = SNChart.build({ holdings: D.holdings, quotes: prices.quotes, fx: prices.fx, charts: charts, period: D.period });
-    SNChart.draw(el, r, { height: 200 });
+    SNChart.draw(el, r, { height: 160 });
   }
 
   function viewPortfolio() {
     var rows = D.holdings.map(function (h, i) {
       var live = isLive(h), d = dayPct(h);
-      return '<button class="hold" data-edit="' + i + '">' + logo(h.name, h.ticker, 40, h.type === "Cash") +
+      return '<button class="hold" data-edit="' + i + '">' + logo(h.name, h.ticker, 32, h.type === "Cash") +
         '<div class="grow"><div class="nm">' + esc(h.name) + '</div><div class="meta">' + esc(h.type || "") + (h.ticker ? " · " + esc(h.ticker) : "") + "</div></div>" +
         '<div class="right"><div class="nm num">' + (live ? "≈ " : "") + kr(value(h)) + "</div>" +
         (live && d !== null ? '<div class="meta num ' + (d >= 0 ? "pos" : "neg") + '">' + signPct(d) + " today</div>" : '<div class="meta">' + (h.type === "Cash" ? "cash" : "as entered") + "</div>") + "</div></button>";
@@ -428,7 +428,7 @@
       '<section class="card"><div class="head"><div><h2>Your name</h2></div></div><input class="input" id="name-in" placeholder="What should we call you?" value="' + esc(D.userName || "") + '"></section>' + goalCard(true) +
       '<section class="card"><div class="head"><div><h2>What to show</h2><div class="sub">Topics from the Friday update.</div></div></div>' + topics + "</section>" +
       '<section class="card"><div class="head"><div><h2>Move your portfolio</h2><div class="sub">Scan this with another phone\'s camera, or copy the link and paste it on the PC (Settings, Phone app). Your holdings are in the part after #, which is never sent to the website.</div></div></div>' +
-      (D.holdings.length && window.SNQR ? '<div class="qr">' + SNQR.svg(exportLink(), 220) + "</div>" : "") +
+      (D.holdings.length && window.SNQR ? '<div class="qr">' + SNQR.svg(exportLink(), 190) + "</div>" : "") +
       '<button class="btn block" data-act="export">Copy link with my portfolio</button></section>' +
       '<section class="card"><div class="head"><div><h2>About</h2></div></div><div class="meta">Stock Notifier summarises public news once a week and shows approximate values from a shared price list. It never tells you to buy or sell. Not financial advice.</div>' +
       '<div class="btn-row"><a class="btn" href="../" target="_blank" rel="noopener">Website</a><button class="btn danger" data-act="reset">Clear my data</button></div></section>';

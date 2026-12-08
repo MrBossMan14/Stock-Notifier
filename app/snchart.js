@@ -58,7 +58,8 @@
         for (var q = 0; q < it.s.t.length; q++) if (it.s.t[q] >= t0) { if (!first || it.s.t[q] < first) first = it.s.t[q]; break; }
       });
       if (first) t0 = first - 15;
-      label = "Today";
+      var lastDay = new Date((last || now) * 60000), today = new Date();
+      label = lastDay.toDateString() === today.toDateString() ? "Today" : "Last trading day (" + lastDay.toLocaleDateString("en-GB", { weekday: "long" }) + ")";
     } else if (period === "week") { t0 = now - 7 * DAY; label = "Past week"; }
     else if (period === "month") { t0 = now - 31 * DAY; label = "Past month"; }
     else if (period === "year") { t0 = now - 365 * DAY; label = "Past year"; }
@@ -82,7 +83,9 @@
       times = times.filter(function (t, k) { return k % step === 0; });
     }
     times.unshift(t0);
-    times.push(now);
+    // the last point is "now" with today's price; before the market opens, put it at the last trade instead
+    var lastTrade = times.length ? times[times.length - 1] : now;
+    times.push(period === "today" && label !== "Today" && lastTrade < now ? lastTrade + 1 : now);
 
     function priceAt(it, t, k) {
       if (k === times.length - 1) return Number(it.q.price);
