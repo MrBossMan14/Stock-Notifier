@@ -1,6 +1,6 @@
 // Stock Notifier phone app: works offline with the last data it saw, and shows notifications.
 // Always tries the network first, so new versions and prices show up right away.
-var CACHE = "sn-phone-34";
+var CACHE = "sn-phone-35";
 var STATE = "sn-state";
 var SHELL = ["./", "index.html", "phone.css", "phone.js", "snchart.js", "snqr.js", "snstocks.js", "snlive.js", "snpush.js", "snlink.js", "snplan.js", "snagent.js", "snbudget.js", "snsync.js", "snconfig.js", "manifest.webmanifest", "icons/icon-192.png", "icons/favicon.png"];
 

@@ -11,9 +11,9 @@
   function esc(s) { return String(s == null ? "" : s).replace(/[&<>"']/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]; }); }
   function kr(n) { return Math.round(n).toLocaleString("sv-SE") + " kr"; }
   function pct(n, d) { return (n >= 0 ? "+" : "−") + Math.abs(n).toFixed(d == null ? 1 : d).replace(".", ",") + " %"; }
-  function norm(n) { return String(n || "").toLowerCase().replace(/&/g, "").replace(/\s+(a|b|c|d|sdb)$/, "").replace(/[^a-z0-9åäöéü]/g, ""); }
+  function norm(n) { return String(n || "").toLowerCase().replace(/ø/g, "o").replace(/æ/g, "ae").replace(/&/g, "").replace(/\s+(a|b|c|d|r|sdb)$/, "").replace(/[^a-z0-9åäöéü]/g, ""); }
   function same(a, b) { return norm(a) && norm(a) === norm(b); }
-  function short(n) { return String(n || "").replace(/\s+(A|B|C|D|SDB)$/, ""); }
+  function short(n) { return String(n || "").replace(/\s+(A|B|C|D|R|SDB)$/, ""); }
   function has(q, rx) { return rx.test(q); }
 
   // ---------- finding the stock the question is about
@@ -39,12 +39,17 @@
    "today still now month months year years week weeks day price value since after before other every alone just only also maybe " +
    "ska jag mer mindre pengar eller och att det den som har hade köpa köpt sälja sålt behålla lägga lägger in i på av till för med om " +
    "vad vilken vilka varför hur när bättre bäst bra dålig aktie aktier fond fonder kronor ungefär runt cirka typ nu idag " +
-   "about around roughly approx like want wants wanted need tell me please hey hi thoughts thought stuff vs versus mot no yes lol bro man dude guys ok okay yo sup " +
+   "getting rates rate nice being boring forum rösta rusa rösa niche bring sinking nio tio fem sex sju åtta about around roughly approx like want wants wanted need tell me please hey hi thoughts thought stuff vs versus mot no yes lol bro man dude guys ok okay yo sup " +
    "tank tanked dump dumped moon mooned pump pumped doing going thanks something look looks looking up down happening happened going on guess honestly really " +
    "apply applied investors investing invested shares stocken marker markers markera markör markörer mark called named label kallad remove delete kinda sorta lot lots bit little big small rich million thousand grand lax mille mil worth").split(" ").forEach(function (w) { STOP[w] = 1; });
+  // First words of company names that are everyday words on their own ("smart" is not Smart Eye)
+  var FIRSTSTOP = {};
+  "stora smart general super rocket strategy nordic intuitive electronic united global first johnson procter bank home take scandic fingerprint lundin danske aker atrium beijer orrön kongsberg arm".split(" ").forEach(function (w) { FIRSTSTOP[w] = 1; });
   // Everyday names for some stocks
   var ALIAS = { astra: "astrazeneca", az: "astrazeneca", hm: "hm", hennes: "hm", handels: "handelsbanken", shb: "handelsbanken",
-    swed: "swedbank", eric: "ericsson", ericson: "ericsson", erikson: "ericsson", atlas: "atlascopco", volvocars: "volvocar", sandvik: "sandvik" };
+    swed: "swedbank", novo: "novonordisk", jpmorgan: "jpmorganchase", jpm: "jpmorganchase", chase: "jpmorganchase", lilly: "elililly", vw: "volkswagen", mercedes: "mercedesbenz", merc: "mercedesbenz",
+    bofa: "bankofamerica", goldman: "goldmansachs", lockheed: "lockheedmartin", supermicro: "supermicrocomputer", microstrategy: "strategymicrostrategy", tsm: "tsmc", "pg": "proctergamble", jnj: "johnsonjohnson", maersk: "maersk", orsted: "orsted",
+    cocacola: "cocacola", coke: "cocacola", pepsi: "pepsico", mcd: "mcdonalds", mcdonald: "mcdonalds", nestle: "nestle", eric: "ericsson", ericson: "ericsson", erikson: "ericsson", atlas: "atlascopco", volvocars: "volvocar", sandvik: "sandvik" };
   // ---------- informal writing: slang and short forms, then common topic words with typos
   var SLANG = { u: "you", ur: "your", r: "are", wat: "what", wut: "what", wht: "what", whta: "what", whats: "what is", hows: "how is", whys: "why is",
     abt: "about", bout: "about", abour: "about", shud: "should", shld: "should", shoud: "should", sould: "should", shoudl: "should", shuold: "should", shoul: "should",
@@ -95,7 +100,7 @@
   function allowed(len) { return len >= 9 ? 2 : len >= 5 ? 1 : 0; }
   function key(name) { return norm(short(name).replace(/\s+(ab|group|holding|plc|inc|corp|asa|oyj)\.?$/i, "")); }
   function tokens(q) {
-    return q.toLowerCase().replace(/h\s*&\s*m/g, "hm").replace(/[’']s\b/g, "").replace(/[^a-z0-9åäöéü]+/g, " ").trim().split(" ").filter(Boolean);
+    return q.toLowerCase().replace(/ø/g, "o").replace(/æ/g, "ae").replace(/\bvisa (?=(mig|min|mina|mitt|hur|vad|alla|de|dem|portfölj\w*|listan|en|ett|grafen|markör\w*)\b)/g, "show ").replace(/h\s*&\s*m/g, "hm").replace(/[’']s\b/g, "").replace(/[^a-z0-9åäöéü]+/g, " ").trim().split(" ").filter(Boolean);
   }
   // Every stock the question names, in the order they appear. Spelling mistakes and missing or extra spaces are fine
   // ("class ohlson" -> Clas Ohlson, "astra zenesca" -> AstraZeneca).
@@ -106,11 +111,11 @@
       var words = tk.slice(i, i + len);
       if (words.every(function (w) { return STOP[w]; })) continue;
       if (STOP[words[0]] || STOP[words[len - 1]]) continue;
-      var joined = words.join(""), al = len === 1 ? ALIAS[joined] : null;
+      var joined = words.join(""), al = ALIAS.hasOwnProperty(joined) ? ALIAS[joined] : null;
       keys.forEach(function (o) {
         var d = 9;
         if (o.k === joined || (al && o.k === al)) d = 0;
-        else if (len === 1 && o.first.length >= 5 && o.first === joined && o.first !== o.k) d = 0.5;
+        else if (len === 1 && o.first.length >= 5 && o.first === joined && o.first !== o.k && !FIRSTSTOP[joined]) d = 0.5;
         else if (o.k.length >= 5 && joined.length >= 4 && o.k[0] === joined[0]) { var x = dist(joined, o.k); if (x <= allowed(o.k.length)) d = x; }
         if (d > 0.5 && o.k.length >= 4 && joined.length >= 4) {
           var sj = sound(joined), sk = o.s;
@@ -161,13 +166,15 @@
 
   // What kind of company each one is, so the Agent can say when two picks are basically the same bet
   var KIND = {};
-  [["Industry & machines", "abb alfalaval assaabloy atlascopco epiroc sandvik skf hexagon lifco indutrade nibe systemair munters alimak"],
-   ["Trucks & cars", "volvo traton volvocar autoliv tesla"], ["Mining & steel", "boliden ssab"],
-   ["Healthcare", "astrazeneca getinge sobi bioarctic xvivoperfusion camurus elekta hansabiopharma askerhealthcare"],
-   ["Banks & finance", "handelsbanken nordea seb swedbank avanza nordnet eqt"], ["Investment company", "investor industrivarden kinnevik berkshirehathaway"],
-   ["Telecom", "ericsson tele2 telia"], ["Tech & internet", "sinch truecaller ncab proactit ovzon hemnet spotify apple microsoft nvidia alphabet meta amazon"],
-   ["Games & gambling", "embracer evolution"], ["Shops & consumer", "hm clasohlson axfood boozt electrolux essity skistar"],
-   ["Property", "fabege catena wihlborgs np3 sagax logistea heba"], ["Defence", "saab"], ["Forest & paper", "sca"], ["Security services", "securitas verisure"],
+  [["Industry & machines", "abb alfalaval assaabloy atlascopco epiroc sandvik skf hexagon lifco indutrade nibe systemair munters alimak addtech beijeralma beijerref bufab electroluxprofessional engcon hexpol lagercrantz mycronic nolato sdiptech trelleborg troax alleima gränges dometic husqvarna thule mips instalco kone wärtsilä metso siemens caterpillar"],
+   ["Trucks & cars", "volvo traton volvocar autoliv tesla bilia volkswagen mercedesbenz bmw ferrari ford generalmotors toyota rivian nio"], ["Mining & steel", "boliden ssab lundinmining lundingold"],
+   ["Healthcare", "astrazeneca getinge sobi bioarctic xvivoperfusion camurus elekta hansabiopharma askerhealthcare addlife arjo medicover vitrolife sectra ambea attendo novonordisk genmab coloplast novartis roche johnsonjohnson pfizer elililly unitedhealth intuitivesurgical moderna"],
+   ["Banks & finance", "handelsbanken nordea seb swedbank avanza nordnet eqt intrum danskebank dnb sampo hsbc visa mastercard jpmorganchase goldmansachs bankofamerica paypal coinbase"], ["Investment company", "investor industrivarden kinnevik berkshirehathaway latour lundbergföretagen bureequity ratos"],
+   ["Telecom", "ericsson tele2 telia nokia telenor"], ["Tech & internet", "sinch truecaller ncab proactit ovzon hemnet spotify apple microsoft nvidia alphabet meta amazon hexatronic fingerprintcards smarteye limetechnologies vitec netflix amd intel broadcom tsmc palantir uber airbnb shopify salesforce oracle ibm adobe qualcomm supermicrocomputer armholdings micron snowflake crowdstrike dell zoom asml sap nordicsemiconductor sony alibaba strategymicrostrategy"],
+   ["Games & gambling", "embracer evolution betsson kambi paradoxinteractive stillfront roblox nintendo taketwointeractive electronicarts gamestop"], ["Shops & consumer", "hm clasohlson axfood boozt electrolux essity skistar aak cloetta byggmax rusta pandora carlsberg mowi lvmh adidas nestlé unilever cocacola pepsico mcdonalds disney nike walmart costco starbucks homedepot proctergamble scandichotels"],
+   ["Media", "mtg viaplay storytel"],
+   ["Property", "fabege catena wihlborgs np3 sagax logistea heba atriumljungberg balder castellum hufvudstaden nyfosa pandox sbb wallenstam"], ["Defence", "saab rheinmetall kongsberggruppen lockheedmartin airbus boeing rocketlab"], ["Forest & paper", "sca holmen storaenso upm"], ["Security services", "securitas verisure loomis"],
+   ["Building & construction", "ncc peab skanska afry sweco nobia"], ["Energy", "orrönenergy equinor akerbp neste fortum orsted vestas shell bp exxonmobil chevron"], ["Transport & shipping", "dsv maersk"], ["Services", "coor yara"],
    ["Fund", "avanzaglobal avanzazero"]].forEach(function (g) { g[1].split(" ").forEach(function (k) { KIND[k] = g[0]; }); });
   function kindOf(name) { return KIND[key(name)] || ""; }
   // What was talked about last, so "split it", "compare them" and "why that one" work
@@ -627,11 +634,11 @@
   var KIND_WORDS = [[/\bbank|finans|finance/, "Banks & finance"], [/health|pharma|medic|vård|läkemedel|biotech/, "Healthcare"], [/\btech|internet|software|\bai\b/, "Tech & internet"],
     [/telecom|\btele\b|telekom/, "Telecom"], [/propert|fastighet|real estate/, "Property"], [/industr|machine|verkstad/, "Industry & machines"],
     [/\bcars?\b|trucks?|\bbil|lastbil|vehicle/, "Trucks & cars"], [/mining|steel|gruv|stål|metal/, "Mining & steel"], [/defen[cs]e|försvar|weapon|military/, "Defence"],
-    [/gaming|games|gambl|casino|\bspel/, "Games & gambling"], [/shops?\b|retail|consumer|handel|butik/, "Shops & consumer"], [/investment compan|investmentbolag/, "Investment company"]];
+    [/gaming|games|gambl|casino|\bspel/, "Games & gambling"], [/shops?\b|retail|consumer|handel|butik/, "Shops & consumer"], [/investment compan|investmentbolag/, "Investment company"], [/energy|energi|\boil\b|olja|wind|vind/, "Energy"], [/construction|bygg|building/, "Building & construction"], [/shipping|transport|frakt/, "Transport & shipping"], [/media|streaming/, "Media"]];
   function sectorAnswer(q, ctx) {
     var rows = stockRows(ctx).map(function (x) { x.k = kindOf(x.c.name); x.m = change(ctx, x.c.symbol, 31); return x; }).filter(function (x) { return x.k && x.k !== "Fund"; });
     var want = null; KIND_WORDS.forEach(function (w) { if (!want && w[0].test(q)) want = w[1]; });
-    if (/energy|oil|olja|energi|solar|vind|wind/.test(q) && !want) return '<p class="ag-open">The app doesn\'t follow any energy companies, so I can\'t say much there.</p><p class="meta">Closest thing: Nibe (heat pumps) is in "industry & machines". Ask me "what about the industry stocks?"</p>';
+    if (/solar|sol/.test(q) && !want) return '<p class="ag-open">The app doesn\'t follow any energy companies, so I can\'t say much there.</p><p class="meta">Closest thing: Nibe (heat pumps) is in "industry & machines". Ask me "what about the industry stocks?"</p>';
     if (want) {
       var l = rows.filter(function (x) { return x.k === want; }).sort(function (a, b) { return (b.m || 0) - (a.m || 0); });
       memo.stocks = l.map(function (x) { return x.c.name; });
@@ -1056,7 +1063,7 @@
     [/sell (everything|all)|sälja allt|sell all my/, function (q, ctx) { return portfolioAnswer(q, ctx) + '<p class="ag-note">Selling everything is a big step that I can\'t decide for you. Selling after a fall locks in the loss, and selling with a profit can mean tax (unless it is an ISK). It can help to write down why you bought each holding and check if that reason still holds.</p>'; }],
     [/börs|\bmarket\b|marknaden|omx|stockholm (today|idag)|how are stocks|hur går/, marketAnswer],
     [/volatil|safe(st)? stock|säker|calm|stable|stabil|riskiest|move the most|svänger/, swingAnswer],
-    [/sector|sektor|bransch|industries|(bank|health|tech|telecom|tele|property|industry|industrial|machine|car|truck|mining|steel|defen[cs]e|gaming|game|retail|shop|consumer|energy|oil)\w*( \w+)? (stocks|companies|shares|sector|bolag|aktier)|kind of compan|type of compan/, sectorAnswer]
+    [/sector|sektor|bransch|industries|(bank|health|tech|telecom|tele|property|industry|industrial|machine|car|truck|mining|steel|defen[cs]e|gaming|game|retail|shop|consumer|energy|oil|construction|shipping|media)\w*( \w+)? (stocks|companies|shares|sector|bolag|aktier)|kind of compan|type of compan/, sectorAnswer]
   ];
   function topicAnswer(q, ctx) {
     for (var i = 0; i < TOPICS.length; i++) if (TOPICS[i][1] && TOPICS[i][0].test(q)) return TOPICS[i][1](q, ctx);
