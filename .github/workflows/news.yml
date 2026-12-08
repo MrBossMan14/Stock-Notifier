@@ -30,12 +30,15 @@ jobs:
           python-version: "3.12"
       - name: Read the news feeds
         run: python main/scripts/news_watch.py main live/live.json
+        env:
+          NEWS_DEBUG: ${{ github.event_name == 'workflow_dispatch' && '1' || '' }}
       - name: Save
         working-directory: live
         run: |
           git config user.name "Mr.Agent"
           git config user.email "mr-agent@stock-notifier.invalid"
           git add live.json
+          if [ -f debug-placera.html ]; then git add -f debug-placera.html; fi
           git diff --cached --quiet && exit 0
           git commit -m "Live news $(date -u +%Y-%m-%dT%H:%MZ)"
           git push origin HEAD:live
