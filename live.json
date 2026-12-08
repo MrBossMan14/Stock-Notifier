@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-08T15:23:43Z",
+"updated": "2026-12-08T15:30:47Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -7,15 +7,51 @@
 "realtid": "ok 10 from https://www.realtid.se/feed/",
 "affarsvarlden": "HTTPError: HTTP Error 404: Not Found (https://www.affarsvarlden.se/rss)",
 "borsvarlden": "HTTPError: HTTP Error 404: Not Found (https://borsvarlden.com/feed.xml)",
-"gnews-ratings": "ok 9 from https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-ratings": "ok 10 from https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-target": "ok 9 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-upgrade": "ok 10 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-cover": "ok 10 from https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-cover": "ok 9 from https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-market": "ok 30 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
 "yahoo": "ok 19"
 },
 "news": [
+{
+"id": "3873b91d944f",
+"title": "3 things Meta needs to get right to stay ahead of Big Tech",
+"url": "https://finance.yahoo.com/video/3-things-meta-needs-to-get-right-to-stay-ahead-of-big-tech-152550275.html?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-08T15:25:50Z",
+"seen": "2026-12-08T15:30:47Z",
+"companies": [
+"Meta"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Meta": 0
+}
+},
+{
+"id": "690e5d104198",
+"title": "How Jensen Huang's testimony contradicted Nvidia's lawyer Tim Teter's",
+"url": "https://finance.yahoo.com/video/how-jensen-huangs-testimony-contradicted-nvidias-lawyer-tim-teters-152537452.html?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-08T15:25:37Z",
+"seen": "2026-12-08T15:30:47Z",
+"companies": [
+"Nvidia"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Nvidia": 0
+}
+},
 {
 "id": "d67ece67f601",
 "title": "Källor: Saudiskt intresse för Manchester United, aktien klättrar rejält",
@@ -53,6 +89,20 @@
 }
 },
 {
+"id": "4d560a0261c5",
+"title": "PM RÄNTOR/VALUTOR KL 16.15",
+"url": "https://www.placera.se/telegram/pm-rantor-valutor-kl-16-15-20261208",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-08T15:15:10Z",
+"seen": "2026-12-08T15:30:47Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {}
+},
+{
 "id": "96ab02663330",
 "title": "L3Harris får order värd 544 miljoner dollar från Lockheed Martin",
 "url": "https://www.placera.se/telegram/l3harris-technologies-l3harris-far-order-vard-544-miljoner-dollar-fran-lockheed-martin-20261208",
@@ -71,6 +121,20 @@
 "Lockheed Martin": 1,
 "L3Harris Technologies": 1
 }
+},
+{
+"id": "bede102c1607",
+"title": "STÄLLER SIG BAKOM NCSC:S REKOMMENDATION OM KVANTSÄKER KRYPTOGRAFI",
+"url": "https://www.placera.se/telegram/riksbanken-staller-sig-bakom-ncsc-s-rekommendation-om-kvantsaker-kryptografi-20261208",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-08T15:14:31Z",
+"seen": "2026-12-08T15:30:47Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {}
 },
 {
 "id": "aa147e0fa0c6",
@@ -2918,7 +2982,12 @@
 "companies": [
 "Saab B"
 ],
-"kind": "news"
+"kind": "news",
+"cause": "Analyst view",
+"effect": 0,
+"effects": {
+"Saab B": 0
+}
 },
 {
 "id": "03f0f9732570",
