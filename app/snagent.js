@@ -617,7 +617,9 @@
       "When you buy, you set a limit: the highest price you'll pay. If you set it at or just above the current price, the order usually goes through right away. The spread is the gap between the best buy and sell price; it's small for big companies and bigger for small ones."],
     [/currency|valuta|exchange rate|dollar (affect|matter)|usd/, "Currency",
       "When you own a US stock, your result in kronor also depends on the dollar. If the dollar falls against the krona, your US stocks are worth less in kronor even if the share price stands still."],
-    [/when (should|do) i sell|när (ska|bör) jag sälja|when to sell/, "When to sell",
+    [/\b(pros?|professionals?|proffs|proffsen|experts?|fund managers?|funds|institutions?|big investors|investors|traders|banks|hedge funds?|förvaltare|fonder)\b.*\b(sell|sälj)|\b(sell|sälj)\w*\b.*\b(pros?|professionals?|proffs|experts?|fund managers?|institutions?|investors|traders)\b/, "When professionals sell",
+      "There's no secret signal, but pros usually sell for a handful of reasons: 1) The price has reached what they think the company is worth (their target). 2) The reason they bought no longer holds, like weaker profits, lost customers or a bad report. 3) They found something they like more. 4) The holding has grown too big a part of the fund, so they trim it to keep risk in check. 5) Risk rules, like selling if it drops a set amount. 6) Their own customers take money out, so the fund has to sell. Even pros can't reliably time the top, and many funds end up doing worse than a plain index fund over time. In this app you can see some of what pros do: bank ratings turning to sell, insider sales, and short selling."],
+    [/when (should|do|am|will|would|can|must) i (be supposed to |have to |need to |want to |ever )?sell|when (is|'s) (it )?(the right time|a good time|time) to sell|när (ska|bör|borde|måste) jag sälja|when to sell|should i (ever )?sell|time to sell/, "When to sell",
       "There's no one right answer. Common reasons people sell: they need the money, the reason they bought no longer holds, or one stock has grown into too big a part of their savings. Selling just because it dropped often locks in the loss."],
     [/can i lose|lose (all|everything|money)|förlora (allt|pengar)|what if it goes to zero/, "Can you lose money?",
       "Yes. A single company can drop a lot, and in rare cases go bankrupt and become worth nothing. A broad fund almost never goes to zero, but it can drop 30–50 % in a crash and take years to recover. Only invest money you won't need soon."],
@@ -630,6 +632,45 @@
     [/what (is|are) (an )?insiders?|insider mean|what does insider/, "Insiders",
       "Insiders are people who run or control a company (CEO, board, big owners). They must report every trade in their own company's shares to Finansinspektionen. If several insiders buy, some see it as a sign they believe in the company."]
   ];
+
+  // When no exact wording matched: pick the topic whose key words show up in the question
+  var CONCEPTS = [
+    [["sell", "sälj", "selling", "sold"], ["pro", "professional", "proffs", "expert", "fund", "institution", "investor", "trader", "bank", "förvaltare"], "When professionals sell"],
+    [["sell", "sälj", "selling"], [], "When to sell"],
+    [["dividend", "utdeln"], [], "Dividends"],
+    [["price", "prize", "pris", "kurs", "expensive", "cheap", "dyr", "billig"], [], "Does the share price matter?"],
+    [["fee", "courtage", "avgift", "commission", "cost"], [], "Fees (courtage)"],
+    [["tax", "skatt", "isk"], [], "ISK and tax"],
+    [["etf"], [], "ETFs"], [["index"], [], "Index"],
+    [["lose", "loss", "förlor", "zero", "bankrupt", "konkurs"], [], "Can you lose money?"],
+    [["risk", "diversif", "spread", "sprid"], [], "Risk and spreading it"],
+    [["start", "begin", "börja", "beginner", "nybörjare"], [], "Getting started"],
+    [["compound", "ränta på ränta"], [], "Compound growth"],
+    [["report", "earning", "rapport", "kvartal"], [], "Reports"],
+    [["insider"], [], "Insiders"],
+    [["target", "riktkurs"], [], "Price targets"],
+    [["rating", "outperform", "overweight", "underweight"], [], "What the ratings mean"],
+    [["currency", "valuta", "dollar", "exchange"], [], "Currency"],
+    [["broker", "mäklare", "avanza", "nordnet", "account", "konto"], [], "Where to buy"],
+    [["long", "länge", "years", "hold"], ["how", "hur", "should", "keep", "behåll"], "How long to keep it"],
+    [["share", "stock", "aktie"], ["what", "mean", "vad", "betyder", "is a", "are"], "Shares, in plain words"],
+    [["bull", "bear", "tjur", "björn"], [], "Bull and bear"]
+  ];
+  function conceptAnswer(ql) {
+    var words = ql.split(/[^a-zåäöé&]+/).filter(Boolean), best = null, bestScore = 0;
+    var hasStem = function (stems) { return stems.filter(function (st) { return st.indexOf(" ") > 0 ? ql.indexOf(st) >= 0 : words.some(function (w) { return w.indexOf(st) === 0; }); }).length; };
+    CONCEPTS.forEach(function (c) {
+      var need = hasStem(c[0]); if (!need) return;
+      var also = hasStem(c[1]); if (c[1].length && !also) return;
+      var sc = need * 2 + also;
+      if (sc > bestScore) { bestScore = sc; best = c[2]; }
+    });
+    if (!best) return null;
+    var hit = BASICS.filter(function (b) { return b[1] === best; })[0];
+    if (hit) return '<div class="ag-title">' + esc(hit[1]) + "</div><p>" + esc(hit[2]) + "</p>";
+    var t = TOPICS.filter(function (x) { return x[1] && /dividend/.test(String(x[0])) && best === "Dividends"; })[0];
+    return t ? t[1](ql) : null;
+  }
   function basicsAnswer(q) {
     var hit = BASICS.filter(function (b) { return b[0].test(q); })[0];
     return hit ? '<div class="ag-title">' + esc(hit[1]) + "</div><p>" + esc(hit[2]) + "</p>" : null;
@@ -675,6 +716,7 @@
     var stock = stocks[0] || null;
     if (has(ql, /\b(marker|markers|markör|markörer|markera)\b|\bmark (it|this|that|the|when|today|on)\b|\bput a mark/)) { memo.stocks = []; return markerAnswer(ql, raw, ctx); }
     var basic = basicsAnswer(ql);
+    if (basic && stock && /When (professionals sell|to sell)/.test(basic)) return { html: basic + '<hr class="ag-hr">' + decision(q, ctx, stock) };
     if (basic && (!stock || has(ql, /^(what|vad|does|is a|how do|can i|when should|why do)/))) return { html: basic, examples: ["Does the share price matter?", "What is an ISK?", "How do I get started?"] };
     if (has(ql, /insider|insyn|ledning|bought shares|köpt aktier|vd köp|ceo (buy|bought|sold)/)) return { html: insidersAnswer(ql, ctx, stock) };
     if (has(ql, /short|blank/)) return { html: (has(ql, /what (is|does|are)|mean|betyder|vad är|explain|förklara/) ? '<div class="ag-title">Short selling</div><p>Short selling means a fund borrows shares, sells them, and hopes to buy them back cheaper later. A high number (above about 2 % of the shares) means several big investors expect the price to fall. They are often wrong too, and when they buy back the price can jump.</p><hr class="ag-hr">' : "") + shortsAnswer(ql, ctx, stock) };
@@ -697,6 +739,7 @@
     if (stock) return { html: decision(q, ctx, stock) };
     if (has(ql, /portfolio|portfölj|profit|vinst|my stocks|my stuff|my money|mina aktier|my holdings|how am i|how is my|how are my|am i doing|risk|spread|diversif|sprid|innehav|hur går det för mig/)) return { html: portfolioAnswer(ql, ctx) };
     if (has(ql, /compare|jämför|\bvs\b|versus/) || (follow && !memo.stocks.length)) return { html: '<p class="meta">Sure, which ones? Name 2 or 3 stocks, like "Volvo or Atlas Copco?"</p>', examples: ["Volvo or Atlas Copco?", "What do the banks like right now?"] };
+    if (!stock) { var ca = conceptAnswer(ql); if (ca) return { html: ca, examples: ["When should I sell?", "What makes a good buy?", "Does the share price matter?"] }; }
     var near = nearest(q, ctx);
     if (near.length) return {
       html: '<p class="meta">Hmm, not 100 % sure which one you mean. ' + near.map(function (c) { return "<b>" + esc(short(c.name)) + "</b>"; }).join(" or ") + "?</p>",
