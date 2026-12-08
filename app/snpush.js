@@ -54,7 +54,7 @@
         return same ? s : s.unsubscribe().then(fresh, fresh);
       });
     }).then(function (sub) {
-      return encrypt({ v: 1, id: info.id, sub: sub.toJSON(), names: info.names || [], tickers: info.tickers || [], ts: Date.now() }).then(post).then(function () { return sub.endpoint; });
+      return encrypt({ v: 1, id: info.id, sub: sub.toJSON(), names: info.names || [], tickers: info.tickers || [], test: !!info.test, ts: Date.now() }).then(post).then(function () { return sub.endpoint; });
     });
   }
 

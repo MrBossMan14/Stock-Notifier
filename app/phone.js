@@ -352,7 +352,7 @@
     if (notifyOn()) {
       if (!inSettings) return "";
       return '<section class="card"><div class="head"><div><h2>Notifications</h2><div class="sub">On. News about your stocks (with whether it is likely good or bad), big moves of 3 % or more, newly Highly recommended stocks and the Friday update, even when the app is closed.</div></div><button class="sw on" data-act="notify-off" aria-label="Turn off"></button></div>' +
-        '<button class="btn block" data-act="notify-test">Send a test notification</button></section>';
+        '<button class="btn block" data-act="notify-test">Send a test (arrives with the app closed)</button></section>';
     }
     if (!inSettings && D.notifyHidden) return "";
     var blocked = notifySupported() && Notification.permission === "denied";
@@ -886,10 +886,12 @@
       else if (act === "notify-off") disableNotifications();
       else if (act === "notify-hide") { D.notifyHidden = true; save(); render(); }
       else if (act === "notify-test") {
-        navigator.serviceWorker.ready.then(function (reg) {
-          var u = updatesList()[0];
-          return reg.showNotification(u ? u.title || "Weekly update" : "Stock Notifier", { body: u ? "This is how the Friday note looks. Tap to open the update." : "Test notification", icon: "icons/icon-192.png", badge: "icons/favicon.png", tag: "test", data: { url: "./#updates" } });
-        }).catch(function () { toast("Could not show a notification"); });
+        // Ask the news job to push a test note: close the app now, and it arrives within about 5 minutes.
+        if (window.SNPush && SNPush.supported()) {
+          var ti = pushInfo(); ti.test = true;
+          SNPush.register(ti).then(function (ep) { D.pushEp = ep || ""; D.pushAt = Date.now(); save(); toast("Test sent. Close the app: it arrives within about 5 minutes"); })
+            .catch(function () { toast("Could not reach the notification service. Try again"); });
+        } else toast("This phone can't get notifications when the app is closed");
       }
       else if (act === "sign-in") {
         SNSync.signIn().catch(function (err) { toast(err && err.code === "auth/popup-closed-by-user" ? "Sign-in cancelled" : "Could not sign in: " + (err && (err.code || err.message) || "")); });

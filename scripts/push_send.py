@@ -159,6 +159,8 @@ def main():
             continue  # already have this one, or a newer one
         if (d.get("sub") or {}).get("endpoint") != (note.get("sub") or {}).get("endpoint") and not d.get("new"):
             d["hello"] = True  # new push address: say hello again so the owner sees it works
+        if note.get("test"):
+            d["test"] = True
         d.update(sub=note.get("sub"), names=note.get("names") or [], tickers=note.get("tickers") or [], ts=note.get("ts", 0))
         devices[did] = d
         print("push: phone signed up or updated")
@@ -193,6 +195,8 @@ def main():
             d["high"] = [x["name"] for x in live.get("highly", [])]
             msgs.append({"title": "Stock Notifier is connected \U0001F389", "body": "You'll get news about your stocks, big moves, newly Highly recommended stocks and the Friday update here, even when the app is closed.", "tag": "hello", "url": APP})
         else:
+            if d.pop("test", False):
+                msgs.append({"title": "Test from Stock Notifier \u2705", "body": "This came from the news job, so notes reach this phone even when the app is closed.", "tag": "test", "url": APP})
             if d.pop("hello", False):
                 msgs.append({"title": "Stock Notifier is connected \U0001F389", "body": "Notifications now reach this phone even when the app is closed.", "tag": "hello", "url": APP})
             fresh = [(n, mine(n, d.get("names", []))) for n in news if n["id"] not in d["sent"]]
