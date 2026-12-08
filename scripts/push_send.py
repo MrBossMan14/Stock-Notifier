@@ -234,9 +234,20 @@ def main():
         webpush(subscription_info=d["sub"], data=json.dumps(msg), vapid_private_key=vapid,
                 vapid_claims={"sub": "https://mrbossman14.github.io"}, ttl=6 * 3600, timeout=15)
 
+    # A one-time note (feed/one-time-note.json), e.g. to check that notifications work. Sent once per phone.
+    once = None
+    try:
+        once = json.load(open(os.path.join(main_dir, "feed", "one-time-note.json"), encoding="utf-8"))
+    except Exception:
+        pass
+
     sent_total = 0
     for did, d in list(devices.items()):
         msgs = []
+        if once and once.get("id") and once["id"] not in d.get("once", []):
+            d["once"] = [once["id"]] + d.get("once", [])[:20]
+            msgs.append({"title": once.get("title", "Stock Notifier"), "body": once.get("body", ""), "tag": "once-" + once["id"], "url": APP + once.get("hash", "")})
+            print("push: one-time note", once["id"], "queued for a phone")
         if d.pop("new", False):
             # First contact: don't flood with old news; say hello so the owner sees it works.
             d["sent"] = [n["id"] for n in news]
