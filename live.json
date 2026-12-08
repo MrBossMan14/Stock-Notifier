@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-08T15:30:47Z",
+"updated": "2026-12-08T15:32:05Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -7,13 +7,13 @@
 "realtid": "ok 10 from https://www.realtid.se/feed/",
 "affarsvarlden": "HTTPError: HTTP Error 404: Not Found (https://www.affarsvarlden.se/rss)",
 "borsvarlden": "HTTPError: HTTP Error 404: Not Found (https://borsvarlden.com/feed.xml)",
-"gnews-ratings": "ok 10 from https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-target": "ok 9 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-ratings": "ok 9 from https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-target": "HTTPError: HTTP Error 429: Too Many Requests (https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv)",
 "gnews-upgrade": "ok 10 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-cover": "ok 9 from https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-market": "ok 30 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-market": "ok 31 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
-"yahoo": "ok 19"
+"yahoo": "ok 18"
 },
 "news": [
 {
@@ -152,6 +152,24 @@
 "effect": 0,
 "effects": {
 "Meta": 0
+}
+},
+{
+"id": "1de1e3da1fd9",
+"title": "Microsoft Stock Jumps After the US Open: A 5-Point Proposal from Brad Smith Says Why",
+"url": "https://beincrypto.com/why-microsoft-stock-jumped-brad-smith/?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-08T15:08:16Z",
+"seen": "2026-12-08T15:32:05Z",
+"companies": [
+"Microsoft"
+],
+"kind": "news",
+"cause": "Share move",
+"effect": 1,
+"effects": {
+"Microsoft": 1
 }
 },
 {
@@ -1544,6 +1562,20 @@
 "Citigroup": 0,
 "Citigroup Pref II": 0
 }
+},
+{
+"id": "7f0e6b6d1fd2",
+"title": "Surdegarna som fonderna kan dumpa till nyår",
+"url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQVUU2bDRCUi1wOE5HWDRmc1d5ZU1URURkeWNoVkVLMFlMZU5iaDBEV2NMUE9aRjFVSkk5T3VVOFN3dU9mT1RNSU03ZHlwZ0NiRzNZR0VIcFl2V0d5ZUZQM0tKMENOY2stb1FFd3RqR3ZoLUVOUk1lMGpIbHkxMkNLYk9ucG9Sd1k?oc=5",
+"source": "Affärsvärlden",
+"sourceId": "gnews-market",
+"time": "2026-12-08T13:56:51Z",
+"seen": "2026-12-08T15:32:05Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {}
 },
 {
 "id": "655b0389e806",
