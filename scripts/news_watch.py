@@ -30,23 +30,30 @@ def gnews(q):
 
 # id, display name, candidate URLs (the first that answers with items is used)
 SOURCES = [
-    ("placera", "Placera", ["https://www.placera.se/rss/telegram", "https://www.placera.se/rss", "https://www.placera.se/telegram/rss", "https://www.placera.se/rss.xml", "https://www.placera.se/feed"]),
+    ("placera-telegram", "Placera (Finwire)", ["https://www.placera.se/telegram/rss.xml", "https://www.placera.se/rss/telegram.xml"]),
+    ("placera", "Placera", ["https://www.placera.se/artiklar/rss.xml"]),
     ("realtid", "Realtid (Finwire)", ["https://www.realtid.se/telegram/feed/", "https://www.realtid.se/feed/"]),
     ("affarsvarlden", "Affärsvärlden", ["https://www.affarsvarlden.se/rss.xml", "https://www.affarsvarlden.se/rss"]),
-    ("borsvarlden", "Börsvärlden", ["https://borsvarlden.com/feed", "https://borsvarlden.com/rss.xml", "https://borsvarlden.com/feed/"]),
+    ("borsvarlden", "Börsvärlden", ["https://borsvarlden.com/rss", "https://borsvarlden.com/artiklar/rss.xml", "https://borsvarlden.com/feed.xml"]),
     ("gnews-ratings", "Google News", [gnews('riktkurs (höjer OR sänker OR inleder OR upprepar) when:2d')]),
     ("gnews-target", "Google News", [gnews('"riktkursen för" when:2d')]),
     ("gnews-upgrade", "Google News", [gnews('("höjer" OR "sänker") ("till köp" OR "till sälj" OR "till behåll" OR "till neutral") when:2d')]),
     ("gnews-cover", "Google News", [gnews('"inleder bevakning" when:3d')]),
-    ("gnews-placera", "Google News", [gnews('site:placera.se when:1d')]),
     ("gnews-market", "Google News", [gnews('Stockholmsbörsen OR OMXS30 when:1d')]),
 ]
 YAHOO = "https://feeds.finance.yahoo.com/rss/2.0/headline?s={}&region=US&lang=en-US"
 
 
+import http.cookiejar
+
+OPENER = urllib.request.build_opener(urllib.request.HTTPCookieProcessor(http.cookiejar.CookieJar()))
+
+
 def fetch(url, timeout=20):
+    if "news.google.com" in url:
+        time.sleep(1.5)  # be gentle: Google answers 429 to quick bursts
     req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept": "application/rss+xml, application/xml, text/xml, */*"})
-    with urllib.request.urlopen(req, timeout=timeout) as r:
+    with OPENER.open(req, timeout=timeout) as r:
         return r.read(3_000_000)
 
 
@@ -121,7 +128,22 @@ def short(n):
     return re.sub(r"\s+(A|B|C|D|SDB)$", "", n or "")
 
 
-FIRMS = {"SHB": "Handelsbanken", "SEB Equities": "SEB", "Citi Investment Research": "Citigroup"}
+FIRMS = {"SHB": "Handelsbanken", "SEB Equities": "SEB", "Citi Investment Research": "Citigroup", "Citi": "Citigroup",
+         "JPMorgan": "JP Morgan", "J.P. Morgan": "JP Morgan", "BofA": "Bank of America", "Pareto": "Pareto Securities",
+         "Carnegie": "DNB Carnegie", "BNP Paribas Exane": "BNP Paribas", "Exane BNP Paribas": "BNP Paribas", "Exane": "BNP Paribas",
+         "ABG": "ABG Sundal Collier", "Kepler": "Kepler Cheuvreux", "Danske": "Danske Bank", "Deutsche": "Deutsche Bank",
+         "Goldman": "Goldman Sachs", "Morgan Stanley Research": "Morgan Stanley"}
+# Banks and brokers whose ratings are tracked. A headline from anyone else stays a plain headline.
+KNOWN_FIRMS = set(FIRMS.values()) | {
+    "ABG Sundal Collier", "Arctic", "Bank of America", "Barclays", "Berenberg", "Bernstein", "BMO", "BNP Paribas", "Baird",
+    "Citigroup", "Danske Bank", "Deutsche Bank", "DNB Carnegie", "DNB", "Erste Group", "Evli", "Fearnley", "Goldman Sachs",
+    "Handelsbanken", "HSBC", "Inderes", "Jefferies", "JP Morgan", "Jyske Bank", "Kepler Cheuvreux", "Morgan Stanley", "Nordea",
+    "Oddo", "Oddo BHF", "OP Corporate Bank", "Pareto Securities", "RBC", "Redeye", "SB1 Markets", "SEB", "Santander", "Stifel",
+    "Swedbank", "UBS", "TD Cowen", "Mizuho", "Wells Fargo", "Bryan Garnier", "Mediobanca", "William Blair", "Raymond James",
+    "Daiwa", "Piper Sandler", "Needham", "KBW", "Macquarie", "ING", "Societe Generale", "Investec", "Peel Hunt", "Canaccord",
+    "Erik Penser", "Penser", "Kempen", "Equita", "Clarksons", "Nykredit", "Sydbank", "Edison", "Analysguiden", "Carlsquare",
+    "Nordnet", "Avanza", "Aktiespararna", "Affärsvärlden", "Dagens Industri", "EFN", "Placera", "Evercore", "Wolfe Research",
+    "Loop Capital", "Truist", "Citizens JMP", "Oppenheimer", "Cantor Fitzgerald", "Bernstein SocGen", "Kepler Cheuvreux"}
 
 
 def money(m):
@@ -165,6 +187,9 @@ def parse_rating(title):
         return None
     firm, verb, rest = m.group("firm").strip(), m.group(2), m.group("rest")
     if len(firm) > 40 or firm.lower().startswith(("bolaget", "banken", "styrelsen")):
+        return None
+    firm = FIRMS.get(firm, firm)
+    if firm not in KNOWN_FIRMS:
         return None
     out = {"firm": firm}
     tm = re.search(r"riktkurs(?:en)?\s+(?:till\s+)?" + MONEY + r"(\s*\([^)]*\))?", rest)

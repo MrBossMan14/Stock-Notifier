@@ -1,0 +1,73 @@
+// Stock Notifier live news: headlines and analyst ratings checked every 5 minutes by the
+// "Live news" job on GitHub (no AI; see scripts/news_watch.py). Shared by the phone and PC apps.
+(function (root) {
+  "use strict";
+
+  var URL = "https://raw.githubusercontent.com/MrBossMan14/Stock-Notifier/live/live.json";
+
+  function load() {
+    return fetch(URL + "?t=" + Date.now(), { cache: "no-store" }).then(function (r) {
+      if (!r.ok) throw new Error("HTTP " + r.status);
+      return r.json();
+    });
+  }
+  function norm(n) { return String(n || "").toLowerCase().replace(/&/g, "").replace(/\s+(a|b|c|d|sdb)$/, "").replace(/[^a-z0-9åäöéü]/g, ""); }
+  function same(a, b) { a = norm(a); b = norm(b); return a.length >= 3 && b.length >= 3 && (a === b || a.indexOf(b) === 0 || b.indexOf(a) === 0); }
+  function cap(s) { return s ? s.charAt(0).toUpperCase() + s.slice(1) : s; }
+
+  // The weekly analyst list with the newer live ratings added. A firm's newest rating replaces its older one.
+  function merge(analysts, live) {
+    var out = { updated: analysts && analysts.updated, covers: analysts && analysts.covers, about: analysts && analysts.about, stocks: [] };
+    ((analysts && analysts.stocks) || []).forEach(function (s) { out.stocks.push({ name: s.name, symbol: s.symbol, views: (s.views || []).slice() }); });
+    ((live && live.ratings) || []).forEach(function (r) {
+      var s = out.stocks.filter(function (x) { return (r.symbol && x.symbol === r.symbol) || same(x.name, r.name); })[0];
+      if (!s) { s = { name: r.name, symbol: r.symbol || "", views: [] }; out.stocks.push(s); }
+      var older = s.views.filter(function (v) { return v.firm.toLowerCase() === r.firm.toLowerCase(); })[0];
+      if (older && String(older.date) >= String(r.date)) return;
+      if (older) s.views.splice(s.views.indexOf(older), 1);
+      s.views.unshift({ firm: r.firm, rating: cap(r.kind) + (r.rating === "upgrade" ? " (upgrade)" : r.rating === "downgrade" ? " (downgrade)" : r.rating === "new coverage" ? " (new coverage)" : ""),
+        kind: r.kind, date: r.date, target: r.target || "", source: r.source, url: r.url, summary: r.summary, live: true });
+    });
+    return out;
+  }
+
+  // Does this headline mention something the user owns or follows?
+  function mine(item, names) {
+    return (item.companies || []).some(function (c) { return names.some(function (n) { return same(c, n); }); });
+  }
+
+  function ago(iso) {
+    var m = Math.round((Date.now() - Date.parse(iso)) / 60000);
+    if (isNaN(m)) return "";
+    if (m < 1) return "just now";
+    if (m < 60) return m + " min ago";
+    if (m < 24 * 60) return Math.round(m / 60) + " h ago";
+    return new Date(Date.parse(iso)).toLocaleDateString("en-GB", { day: "numeric", month: "short" });
+  }
+  function esc(s) { return String(s == null ? "" : s).replace(/[&<>"']/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]; }); }
+
+  // One row per headline: the clear one-sentence summary when there is one, else the headline itself.
+  function rowsHtml(items, names) {
+    return items.map(function (n) {
+      var own = names && mine(n, names);
+      return '<div class="live-row' + (own ? " own" : "") + (n.kind === "rating" ? " rating" : "") + '">' +
+        '<div class="live-text">' + esc(n.summary || n.title) + "</div>" +
+        '<div class="live-meta">' + (own ? '<span class="live-tag">Yours</span>' : "") + esc(ago(n.time)) + " · " +
+        '<a href="' + esc(n.url) + '" target="_blank" rel="noopener">' + esc(n.source) + "</a></div></div>";
+    }).join("");
+  }
+
+  // Owned stocks that moved a lot today (from the shared price list). holdings: [{name, ticker}]
+  function bigMoves(prices, holdings, limit) {
+    var out = [], q = (prices && prices.quotes) || {};
+    (holdings || []).forEach(function (h) {
+      var x = h.ticker && q[h.ticker];
+      if (!x || !x.prevClose) return;
+      var pct = (Number(x.price) / Number(x.prevClose) - 1) * 100;
+      if (Math.abs(pct) >= (limit || 3)) out.push({ name: h.name, pct: pct, price: Number(x.price), currency: x.currency || "SEK", day: String(x.time || "").slice(0, 10) });
+    });
+    return out;
+  }
+
+  root.SNLive = { url: URL, load: load, merge: merge, mine: mine, rowsHtml: rowsHtml, bigMoves: bigMoves, ago: ago, same: same };
+})(window);
