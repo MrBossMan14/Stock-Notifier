@@ -123,8 +123,9 @@ def quote(symbol):
 
 def series(symbol, rng, interval):
     """Closes from Yahoo's chart data as two lists: unix minutes and prices (gaps skipped)."""
-    url = ("https://query1.finance.yahoo.com/v8/finance/chart/" + urllib.parse.quote(symbol) +
-           "?range=" + rng + "&interval=" + interval)
+    # "max" with daily steps: ask by dates, since range=max quietly switches to one point per quarter
+    query = ("?period1=0&period2=" + str(int(time.time())) if rng == "max" else "?range=" + rng) + "&interval=" + interval
+    url = "https://query1.finance.yahoo.com/v8/finance/chart/" + urllib.parse.quote(symbol) + query
     result = get_json(url)["chart"]["result"][0]
     ts = result.get("timestamp") or []
     closes = ((result.get("indicators") or {}).get("quote") or [{}])[0].get("close") or []
@@ -158,7 +159,7 @@ def write_charts(symbols, old_charts):
     now = datetime.now(timezone.utc)
     day = now.strftime("%Y-%m-%d")
     old_daily = old_charts.get("daily") or {}
-    refresh_daily = old_charts.get("dailyDay") != day or now.hour >= 21 or not old_daily or old_charts.get("dailyRange") != "max"
+    refresh_daily = old_charts.get("dailyDay") != day or now.hour >= 21 or not old_daily or old_charts.get("dailyRange") != "max-daily"
     intraday, daily = {}, {}
     all_syms = [s for s in symbols.values() if not s.startswith("^")] + list(FX.values())
     for sym in all_syms:
@@ -187,7 +188,7 @@ def write_charts(symbols, old_charts):
     out = {
         "updated": now.strftime("%Y-%m-%dT%H:%M:%SZ"),
         "dailyDay": day if refresh_daily else old_charts.get("dailyDay", day),
-        "dailyRange": "max" if refresh_daily else old_charts.get("dailyRange", ""),
+        "dailyRange": "max-daily" if refresh_daily else old_charts.get("dailyRange", ""),
         "note": "Closing prices from Yahoo Finance (unix minutes, price). Approximate.",
         "fxSymbols": FX,
         "intraday": intraday,
