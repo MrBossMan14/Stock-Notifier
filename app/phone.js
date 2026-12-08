@@ -744,7 +744,16 @@
   var agentLog = [];
   function agentCtx() {
     return { holdings: D.holdings, value: value, profit: function (h) { return h.paid > 0 ? value(h) - h.paid : null; }, live: live,
-      analysts: mergedAnalysts(), prices: prices, charts: charts, goal: D.moneyGoal, total: total() };
+      analysts: mergedAnalysts(), prices: prices, charts: charts, goal: D.moneyGoal, total: total(), markers: D.markers || [] };
+  }
+  // The Agent can put markers on the portfolio graph for you
+  function agentAct(a) {
+    if (!a) return;
+    D.markers = D.markers || [];
+    if (a.type === "marker-add") D.markers.push({ d: a.d, label: a.label });
+    else if (a.type === "marker-remove") D.markers = D.markers.filter(function (m) { return !(m.d === a.d && m.label === a.label); });
+    else if (a.type === "markers-clear") D.markers = [];
+    save();
   }
   function viewAgent() {
     var ex = (window.SNAgent ? SNAgent.examples : []).map(function (x) { return '<button class="chip" data-ask="' + esc(x) + '">' + esc(x) + "</button>"; }).join("");
@@ -757,6 +766,7 @@
   function ask(q) {
     if (!window.SNAgent || !q) return;
     var r = SNAgent.answer(q, agentCtx());
+    agentAct(r.action);
     agentLog.push({ q: q, html: r.html, examples: r.examples });
     if (agentLog.length > 12) agentLog.shift();
     render();
