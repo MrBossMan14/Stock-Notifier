@@ -17,7 +17,9 @@ import time
 import urllib.parse
 import urllib.request
 import xml.etree.ElementTree as ET
-from datetime import datetime, timezone
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from datetime import datetime, timedelta, timezone
 
 KEEP_DAYS = 3
 RATING_DAYS = 14
@@ -592,7 +594,56 @@ def main():
         if h["name"] not in now_names and not any(d["name"] == h["name"] for d in dropped):
             dropped.insert(0, {"name": h["name"], "date": now.strftime("%Y-%m-%d"), "time": now.strftime("%Y-%m-%dT%H:%M:%SZ"),
                                "why": why_dropped(main_dir, rating_list, now, h["name"])})
+    # Finansinspektionen: insider trades and short selling (read at most every 15 minutes)
+    insiders, shorts, short_changes, fi_at = old.get("insiders", []), old.get("shorts", {}), old.get("shortChanges", []), old.get("fiAt", "")
+    if not fi_at or (now - datetime.fromisoformat(fi_at.replace("Z", "+00:00"))).total_seconds() >= 14 * 60:
+        import fi_registers as fi
+        try:
+            got = fi.insider_trades(fetch)
+            known_ids = {x["id"] for x in insiders}
+            for x in got:
+                nm = fi.short_name(x["company"])
+                x["name"] = find_name(nm, idx) or nm
+                if x["id"] not in known_ids:
+                    insiders.insert(0, x)
+            cut = (now - timedelta(days=14)).strftime("%Y-%m-%d")
+            insiders = sorted([x for x in insiders if x.get("published", "") >= cut], key=lambda x: (x.get("published", ""), x.get("date", "")), reverse=True)[:600]
+            status["fi-insiders"] = f"ok {len(got)}"
+        except Exception as e:
+            status["fi-insiders"] = f"{type(e).__name__}: {str(e)[:80]}"
+        try:
+            raw = fi.short_positions(fetch)
+            new_shorts = {}
+            for issuer, (pct, day) in raw.items():
+                nm = fi.short_name(issuer)
+                nm = find_name(nm, idx) or nm
+                o = shorts.get(nm) or {}
+                e = {"pct": pct, "date": day, "issuer": issuer}
+                if o and abs(o.get("pct", pct) - pct) >= 0.005:
+                    e["prev"], e["changed"] = o["pct"], now.strftime("%Y-%m-%d")
+                    short_changes.insert(0, {"id": hashlib.sha1((nm + day + str(pct)).encode()).hexdigest()[:12], "name": nm, "from": o["pct"], "to": pct,
+                                             "date": day, "seen": now.strftime("%Y-%m-%dT%H:%M:%SZ")})
+                elif o:
+                    e.update({k: o[k] for k in ("prev", "changed") if k in o})
+                new_shorts[nm] = e
+            if new_shorts:
+                shorts = new_shorts
+            short_changes = [c for c in short_changes if c["seen"] >= (now - timedelta(days=7)).strftime("%Y-%m-%dT%H:%M:%SZ")][:300]
+            status["fi-shorts"] = f"ok {len(raw)}"
+        except Exception as e:
+            status["fi-shorts"] = f"{type(e).__name__}: {str(e)[:80]}"
+        fi_at = now.strftime("%Y-%m-%dT%H:%M:%SZ")
+    counts = {}
+    for st in analyst_views(main_dir, rating_list, now).values():
+        c = {"buy": 0, "hold": 0, "sell": 0}
+        for v in st["recent"]:
+            if v[1] in c:
+                c[v[1]] += 1
+        if sum(c.values()):
+            counts[st["name"]] = c
+
     body = {"news": news_list, "ratings": rating_list, "highly": highly, "dropped": dropped,
+            "insiders": insiders, "shorts": shorts, "shortChanges": short_changes, "analystCounts": counts, "fiAt": fi_at,
             "checked": now.strftime("%Y-%m-%dT%H:00:00Z")}
     if json.dumps(body, sort_keys=True) == json.dumps({k: old.get(k) for k in body}, sort_keys=True):
         print("no change", status)
