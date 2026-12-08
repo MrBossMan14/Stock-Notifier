@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-08T15:32:05Z",
+"updated": "2026-12-08T15:36:57Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -8,14 +8,46 @@
 "affarsvarlden": "HTTPError: HTTP Error 404: Not Found (https://www.affarsvarlden.se/rss)",
 "borsvarlden": "HTTPError: HTTP Error 404: Not Found (https://borsvarlden.com/feed.xml)",
 "gnews-ratings": "ok 9 from https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-target": "HTTPError: HTTP Error 429: Too Many Requests (https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv)",
+"gnews-target": "ok 9 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-upgrade": "ok 10 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-cover": "ok 9 from https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-market": "ok 31 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-cover": "ok 10 from https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-market": "HTTPError: HTTP Error 429: Too Many Requests (https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv)",
 "placera-wire": "ok 50 from page",
-"yahoo": "ok 18"
+"yahoo": "ok 17"
 },
 "news": [
+{
+"id": "17aad6f696e4",
+"title": "Närstående till vice ordförande i Protector Forsikring köper aktier för 70 miljoner norska kronor",
+"url": "https://www.placera.se/telegram/protector-forsikring-narstaende-till-vice-ordforande-i-protector-forsikring-koper-aktier-for-70-miljoner-norska-kronor-20261208",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-08T15:35:59Z",
+"seen": "2026-12-08T15:36:57Z",
+"companies": [
+"Protector Forsikring"
+],
+"kind": "news",
+"cause": "Deal or takeover",
+"effect": 0,
+"effects": {
+"Protector Forsikring": 0
+}
+},
+{
+"id": "8e672109ca83",
+"title": "Wall Street handlas svagt uppåt inledningsvis, Thor faller efter delår",
+"url": "https://www.placera.se/telegram/wall-street-handlas-svagt-uppat-inledningsvis-thor-faller-efter-delar-20261208",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-08T15:32:39Z",
+"seen": "2026-12-08T15:36:57Z",
+"companies": [],
+"kind": "news",
+"cause": "Quarterly report",
+"effect": -1,
+"effects": {}
+},
 {
 "id": "3873b91d944f",
 "title": "3 things Meta needs to get right to stay ahead of Big Tech",
@@ -4290,7 +4322,12 @@
 "JP Morgan",
 "BNP Paribas"
 ],
-"since": "2026-12-04"
+"since": "2026-12-04",
+"expires": "2026-12-17",
+"price": 412.4,
+"currency": "SEK",
+"avgTarget": 455.0,
+"upside": 10.3
 },
 {
 "name": "AstraZeneca",
@@ -4299,7 +4336,10 @@
 "Bank of America",
 "JP Morgan"
 ],
-"since": "2026-12-03"
+"since": "2026-12-03",
+"expires": "2026-12-15",
+"price": 1958.5,
+"currency": "SEK"
 },
 {
 "name": "Atlas Copco A",
@@ -4308,7 +4348,12 @@
 "Bank of America",
 "BNP Paribas"
 ],
-"since": "2026-12-04"
+"since": "2026-12-04",
+"expires": "2026-12-16",
+"price": 192.2,
+"currency": "SEK",
+"avgTarget": 240.0,
+"upside": 24.9
 },
 {
 "name": "Clas Ohlson B",
@@ -4318,7 +4363,12 @@
 "SB1 Markets",
 "Handelsbanken"
 ],
-"since": "2026-12-04"
+"since": "2026-12-04",
+"expires": "2026-12-18",
+"price": 545.5,
+"currency": "SEK",
+"avgTarget": 565.0,
+"upside": 3.6
 },
 {
 "name": "Epiroc A",
@@ -4327,7 +4377,12 @@
 "JP Morgan",
 "BNP Paribas"
 ],
-"since": "2026-12-04"
+"since": "2026-12-04",
+"expires": "2026-12-17",
+"price": 243.0,
+"currency": "SEK",
+"avgTarget": 290.0,
+"upside": 19.3
 },
 {
 "name": "Spotify",
@@ -4337,7 +4392,12 @@
 "DNB Carnegie",
 "Stifel"
 ],
-"since": "2026-12-03"
+"since": "2026-12-03",
+"expires": "2026-12-17",
+"price": 643.77,
+"currency": "USD",
+"avgTarget": 740.0,
+"upside": 14.9
 },
 {
 "name": "Volvo B",
@@ -4346,7 +4406,14 @@
 "EFN",
 "BNP Paribas"
 ],
-"since": "2026-12-04"
+"since": "2026-12-04",
+"expires": "2026-12-17",
+"price": 344.2,
+"currency": "SEK",
+"avgTarget": 407.0,
+"upside": 18.2
 }
-]
+],
+"dropped": [],
+"checked": "2026-12-08T15:00:00Z"
 }
