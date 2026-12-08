@@ -3,7 +3,7 @@
 (function () {
   "use strict";
 
-  var CHARTS = "../feed/charts.json";
+  var CHARTS = "../feed/charts.json", ANALYSTS = "../feed/analysts.json";
   var FEED = "../feed/latest.json", HISTORY = "../feed/history/", PRICES = "../feed/prices.json", SITE = "../feed/";
   var KEY = "stock-notifier-phone";
   var CATS = [
@@ -21,6 +21,7 @@
   // ------------------------------------------------------------ state
 
   var D = load();
+  var analysts = null, stockFilter = "all", stockQuery = "", openStock = "";
   var latest = null, prices = null, charts = null, tab = "home", installEvent = null;
   var PERIODS = [["today", "Today"], ["week", "Week"], ["month", "Month"], ["year", "Year"], ["overall", "Overall"]];
 
@@ -281,7 +282,7 @@
       : '<div class="goal-row"><div><div class="goal-now num">' + approx(t) + '</div><div class="meta">of ' + kr(goal) + '</div></div><div><div class="goal-pct num">' + (live ? "≈ " : "") + Math.floor(pct) + ' %</div><div class="meta" style="text-align:right">' + (live ? "≈ " : "") + kr(goal - t) + " to go</div></div></div>";
     return '<section class="card' + (reached ? " won" : "") + '" id="goal"><div class="head"><div><h2>Money goal</h2><div class="sub">' + (live ? "Approximate, from current prices" : "From the values you entered") + "</div></div>" +
       (big ? "" : '<button class="link" data-tab-go="settings">' + (reached ? "New goal" : "Change") + "</button>") + "</div>" + body +
-      '<div class="goal-bar"><span style="width:' + pct.toFixed(1) + '%"></span></div>' + (big ? picks + own + '<button class="btn block" style="margin-top:12px" data-act="preview-party">Preview celebration</button>' : "") + "</section>";
+      '<div class="goal-bar"><span style="width:' + pct.toFixed(1) + '%"></span></div>' + (big ? picks + own : "") + "</section>";
   }
 
   // ------------------------------------------------------------ notifications
@@ -434,8 +435,54 @@
       '<div class="btn-row"><a class="btn" href="../" target="_blank" rel="noopener">Website</a><button class="btn danger" data-act="reset">Clear my data</button></div></section>';
   }
 
+  // ------------------------------------------------------------ Stocks: what analysts said in the last 2 weeks
+
+  var STOCK_FILTERS = [["all", "All"], ["high", "Highly recommended"], ["rec", "Recommended"], ["not", "Not recommended"]];
+  function stockItems() {
+    if (!window.SNStocks) return [];
+    var q = normName(stockQuery);
+    return SNStocks.list(analysts, prices).filter(function (it) {
+      if (stockFilter === "high" && it.label !== "high") return false;
+      if (stockFilter === "rec" && it.label !== "rec") return false;
+      if (stockFilter === "not" && it.label !== "not" && it.label !== "mixed") return false;
+      return !q || normName(it.name).indexOf(q) >= 0 || it.symbol.toLowerCase().indexOf(q) >= 0;
+    });
+  }
+  function stockRow(it) {
+    var L = SNStocks.labels[it.label], own = D.holdings.some(function (h) { return (it.symbol && h.ticker === it.symbol) || normName(h.name) === normName(it.name); });
+    var price = it.price != null ? "\u2248 " + it.price.toLocaleString("sv-SE", { maximumFractionDigits: 2 }) + " " + (it.currency === "SEK" ? "kr" : it.currency) : "";
+    var day = it.dayPct != null ? ' <span class="' + (it.dayPct >= 0 ? "pos" : "neg") + '">' + signPct(it.dayPct) + "</span>" : "";
+    var open = openStock === (it.symbol || it.name);
+    var html = '<button class="hold stock-row" data-stock="' + esc(it.symbol || it.name) + '">' + logo(it.name, it.symbol, 30) +
+      '<div class="grow"><div class="nm">' + esc(it.name) + (own ? ' <span class="own">You own</span>' : "") + '</div><div class="meta num">' + (price || esc(it.type)) + day + "</div></div>" +
+      (L.text ? '<span class="pill ' + L.cls + '">' + L.text + "</span>" : '<span class="meta">' + (it.views.length ? "Hold" : "") + "</span>") + "</button>";
+    if (open) {
+      html += '<div class="views-box">' + (it.views.length ? it.views.map(function (v) {
+        return '<div class="view"><span class="vk ' + v.kind + '"></span><div><b>' + esc(v.firm) + "</b>: " + esc(v.rating) + (v.target ? ", target " + esc(v.target) : "") +
+          '<div class="meta">' + esc(SNStocks.fmtDate(v.date)) + (v.url ? ' \u00b7 <a href="' + esc(v.url) + '" target="_blank" rel="noopener">' + esc(v.source) + "</a>" : "") + "</div></div></div>";
+      }).join("") : '<div class="meta">No analyst ratings reported in the last 2 weeks.</div>') +
+        (own ? "" : '<button class="btn block" style="margin-top:8px" data-add-stock="' + esc(it.symbol || it.name) + '">+ Add to my portfolio</button>') + "</div>";
+    }
+    return html;
+  }
+  function stockListHtml() {
+    var items = stockItems();
+    return items.length ? items.map(stockRow).join("") : '<div class="empty">No stocks match.</div>';
+  }
+  function viewStocks() {
+    if (!analysts || !prices) return '<h1>Stocks</h1><section class="card"><div class="empty">Loading...</div></section>';
+    var chips = '<div class="chips" style="margin:0 0 8px">' + STOCK_FILTERS.map(function (f) {
+      return '<button class="chip' + (stockFilter === f[0] ? " on" : "") + '" data-sfilter="' + f[0] + '">' + f[1] + "</button>";
+    }).join("") + "</div>";
+    return '<h1>Stocks</h1><p class="lead">What banks and analysts said in the last 2 weeks (' + esc(analysts.covers || "") + ").</p>" +
+      '<section class="card info"><b>How to read the labels.</b> <span class="pill rec">Highly recommended</span> 2 or more firms say buy. <span class="pill rec1">Recommended</span> 1 firm says buy. ' +
+      '<span class="pill down">Not recommended</span> a firm says sell and none say buy. These are the firms\' opinions, not advice from Stock Notifier. Tap a stock to see who said what.</section>' +
+      '<input class="input" id="stock-search" placeholder="Search stocks" value="' + esc(stockQuery) + '" style="margin-bottom:8px" autocomplete="off">' + chips +
+      '<section class="card" id="stock-list">' + stockListHtml() + "</section>";
+  }
+
   function render() {
-    var v = tab === "updates" ? viewUpdates() : tab === "portfolio" ? viewPortfolio() : tab === "settings" ? viewSettings() : viewHome();
+    var v = tab === "updates" ? viewUpdates() : tab === "stocks" ? viewStocks() : tab === "portfolio" ? viewPortfolio() : tab === "settings" ? viewSettings() : viewHome();
     $("main").innerHTML = v;
     drawChart();
     [].forEach.call(document.querySelectorAll(".tabs button"), function (b) { b.classList.toggle("on", b.getAttribute("data-tab") === tab); });
@@ -446,8 +493,8 @@
 
   // ------------------------------------------------------------ add / edit sheet
 
-  function openSheet(i) {
-    var h = i >= 0 ? D.holdings[i] : { name: "", type: "Swedish stock", value: 0 };
+  function openSheet(i, preset) {
+    var h = i >= 0 ? D.holdings[i] : preset ? { name: preset.name, ticker: preset.ticker, type: preset.type, value: 0 } : { name: "", type: "Swedish stock", value: 0 };
     var draft = { name: h.name, ticker: h.ticker || "", type: h.type || "Swedish stock" };
     var wrap = $("sheet-wrap");
     wrap.innerHTML = '<div class="backdrop" data-act="close"></div><div class="sheet"><div class="grab"></div>' +
@@ -498,7 +545,7 @@
         toast(nh.ticker ? "Saved. Live ≈ value from " + nh.ticker : "Saved");
       }
     };
-    if (i < 0) setTimeout(function () { name.focus(); }, 280);
+    if (i < 0) setTimeout(function () { (preset ? $("h-value") : name).focus(); }, 280);
   }
   function closeSheet() { $("sheet-wrap").innerHTML = ""; }
 
@@ -599,7 +646,8 @@
       }).catch(function () { });
     }).catch(function () { if (userAsked) toast("Offline: showing what was saved"); });
     var p3 = getJson(CHARTS).then(function (c) { charts = c; }).catch(function () { });
-    return Promise.all([p1, p2, p3]).then(function () {
+    var p4 = getJson(ANALYSTS).then(function (a) { analysts = a; }).catch(function () { });
+    return Promise.all([p1, p2, p3, p4]).then(function () {
       var changed = false;
       D.holdings.forEach(function (h) { var b = h.ticker + "|" + h.shares; link(h); if (b !== h.ticker + "|" + h.shares) changed = true; });
       save(); btn.classList.remove("spin");
@@ -613,6 +661,16 @@
   // ------------------------------------------------------------ events
 
   document.addEventListener("click", function (e) {
+    var sr = e.target.closest("[data-stock]");
+    if (sr && !e.target.closest("a")) { var k = sr.getAttribute("data-stock"); openStock = openStock === k ? "" : k; $("stock-list").innerHTML = stockListHtml(); return; }
+    var sf = e.target.closest("[data-sfilter]");
+    if (sf) { stockFilter = sf.getAttribute("data-sfilter"); render(); return; }
+    var as = e.target.closest("[data-add-stock]");
+    if (as) {
+      var key = as.getAttribute("data-add-stock"), it = SNStocks.list(analysts, prices).filter(function (x) { return (x.symbol || x.name) === key; })[0];
+      if (it) openSheet(-1, { name: it.name, ticker: it.symbol, type: it.type || "Swedish stock" });
+      return;
+    }
     var pb = e.target.closest("[data-period]");
     if (pb && !pb.closest("#sheet-wrap")) { D.period = pb.getAttribute("data-period"); save(); render(); return; }
     var t = e.target.closest("[data-tab],[data-tab-go],[data-goal],[data-topic],[data-edit],[data-act]");
@@ -626,7 +684,6 @@
       var act = t.getAttribute("data-act");
       if (act === "add") openSheet(-1);
       else if (act === "goal-save") setGoal(Number(String($("goal-in").value).replace(/[^\d]/g, "")));
-      else if (act === "preview-party") party(D.moneyGoal || 50000);
       else if (act === "hide-install") { D.installHidden = true; save(); render(); }
       else if (act === "install" && installEvent) { installEvent.prompt(); installEvent = null; render(); }
       else if (act === "export") {
@@ -661,6 +718,9 @@
     }
   });
   $("refresh").addEventListener("click", function () { refresh(true); });
+  document.addEventListener("input", function (e) {
+    if (e.target.id === "stock-search") { stockQuery = e.target.value; $("stock-list").innerHTML = stockListHtml(); }
+  });
   document.addEventListener("change", function (e) {
     if (e.target.id === "name-in") { D.userName = e.target.value.trim(); save(); toast("Name saved"); }
   });
