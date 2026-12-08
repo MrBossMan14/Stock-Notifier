@@ -17,6 +17,7 @@ import os
 import re
 import sys
 import time
+import urllib.parse
 import urllib.request
 
 from cryptography.hazmat.primitives import hashes, serialization
@@ -121,6 +122,7 @@ def main():
     except Exception as e:
         print("push: mailbox not reachable:", e)
         lines = []
+    print("push: mailbox since", since, "-", len(lines), "note(s)")
     for line in lines:
         try:
             ev = json.loads(line)
@@ -142,13 +144,19 @@ def main():
         if not note or not note.get("id"):
             continue
         did = str(note["id"])[:40]
+        offs = state.setdefault("off", {})
         if note.get("off"):
-            devices.pop(did, None)
-            print("push: phone signed off")
+            if note.get("ts", 0) > offs.get(did, 0):
+                offs[did] = note.get("ts", 0)
+                if devices.get(did, {}).get("ts", 0) < note.get("ts", 0):
+                    devices.pop(did, None)
+                    print("push: phone signed off")
             continue
+        if note.get("ts", 0) <= offs.get(did, 0):
+            continue  # an older sign-up than the latest sign-off
         d = devices.get(did) or {"sent": [], "moves": [], "weekly": "", "new": True}
-        if d.get("ts", 0) > note.get("ts", 0):
-            continue
+        if d.get("ts", 0) >= note.get("ts", 0):
+            continue  # already have this one, or a newer one
         if (d.get("sub") or {}).get("endpoint") != (note.get("sub") or {}).get("endpoint") and not d.get("new"):
             d["hello"] = True  # new push address: say hello again so the owner sees it works
         d.update(sub=note.get("sub"), names=note.get("names") or [], tickers=note.get("tickers") or [], ts=note.get("ts", 0))
@@ -171,8 +179,9 @@ def main():
     vapid = Vapid.from_pem(sec["vapid"].encode())
 
     def push(d, msg):
+        # Apple's push service refuses a contact it can't use, so give the website address.
         webpush(subscription_info=d["sub"], data=json.dumps(msg), vapid_private_key=vapid,
-                vapid_claims={"sub": sec.get("contact", "mailto:mr-agent@stock-notifier.invalid")}, ttl=6 * 3600, timeout=15)
+                vapid_claims={"sub": "https://mrbossman14.github.io/Stock-Notifier/"}, ttl=6 * 3600, timeout=15)
 
     sent_total = 0
     for did, d in list(devices.items()):
@@ -223,7 +232,9 @@ def main():
                 sent_total += 1
             except WebPushException as e:
                 code = getattr(e.response, "status_code", 0)
-                print("push: send failed", code)
+                host = urllib.parse.urlparse(d["sub"].get("endpoint", "")).netloc
+                body = (getattr(e.response, "text", "") or "")[:160].replace("\n", " ")
+                print("push: send failed", code, host, body)
                 if code in (404, 410):
                     devices.pop(did, None)  # the phone turned notifications off or removed the app
                     break
