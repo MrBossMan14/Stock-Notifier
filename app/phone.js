@@ -487,7 +487,8 @@
     var r = SNChart.build({ holdings: D.holdings, quotes: prices.quotes, fx: prices.fx, charts: charts, period: D.period });
     if (!r.hasData) return '<section class="card">' + seg + '<div class="empty">The graph needs at least one stock or fund with a live price.</div></section>';
     var up = r.change >= 0;
-    var head = '<div class="g-head"><div class="meta">' + esc(r.label) + '</div><div class="g-change num ' + (up ? "pos" : "neg") + '">\u2248 ' + (up ? "+" : "\u2212") + kr(Math.abs(r.change)) +
+    var longP = D.period === "5y" || D.period === "10y";
+    var head = '<div class="g-head"><div class="meta">' + esc(r.label) + (longP ? " \u00b7 price change, not your profit" : "") + '</div><div class="g-change num ' + (up ? "pos" : "neg") + '">\u2248 ' + (up ? "+" : "\u2212") + kr(Math.abs(r.change)) +
       (r.pct !== null ? ' <span class="g-pct">(' + signPct(r.pct) + ")</span>" : "") + '</div><div class="meta num">' + approx(r.end) + " now</div></div>";
     var rows = r.rows.slice().sort(function (a, b) { return b.change - a.change; }).map(function (x) {
       var h = D.holdings[x.i], cup = x.change >= 0;
@@ -495,8 +496,8 @@
         (D.period === "overall" ? (x.paid ? " \u00b7 paid " + kr(x.start) : " \u00b7 add what you paid") : "") + "</div></div>" +
         '<div class="right">' + (x.tracked ? '<div class="nm num ' + (cup ? "pos" : "neg") + '">' + (cup ? "+" : "\u2212") + kr(Math.abs(x.change)) + "</div>" + (x.pct !== null ? '<div class="meta num ' + (cup ? "pos" : "neg") + '">' + signPct(x.pct) + "</div>" : "") : '<div class="meta">no price</div>') + "</div></button>";
     }).join("");
-    var foot = D.period === "overall"
-      ? '<p class="disc">Overall compares today\'s value with what you paid. Tap a holding to add what you paid and when you bought it; without that, Overall shows the past year.</p>'
+    var foot = longP
+      ? '<p class="disc">This shows how the prices moved, as if you had owned today\'s shares the whole time. It is not your profit: see Your profits above.</p>'
       : '<p class="disc">\u2248 Approximate, using the number of shares you have today for the whole period.</p>';
     return '<section class="card">' + seg + head + '<div id="chart" class="chart"></div>' + rows + foot + "</section>";
   }
@@ -505,6 +506,25 @@
     if (!el || !charts || !prices) return;
     var r = SNChart.build({ holdings: D.holdings, quotes: prices.quotes, fx: prices.fx, charts: charts, period: D.period });
     SNChart.draw(el, r, { height: 160 });
+  }
+
+  // Your real profit per holding: the profit typed from Avanza is stored as "what you paid" (value now minus
+  // profit), so afterwards the profit follows the price by itself.
+  function profitOf(h) { return h.paid > 0 ? value(h) - h.paid : null; }
+  function profitsCard() {
+    var owned = D.holdings.map(function (h, i) { return { h: h, i: i }; }).filter(function (x) { return x.h.type !== "Cash"; });
+    if (!owned.length) return "";
+    var tot = 0, totPaid = 0, have = 0;
+    var rows = owned.map(function (x) {
+      var h = x.h, p = profitOf(h);
+      if (p !== null) { tot += p; totPaid += h.paid; have++; }
+      return '<button class="hold" data-edit="' + x.i + '" data-focus="profit">' + logo(h.name, h.ticker, 28) + '<div class="grow"><div class="nm">' + esc(h.name) + '</div><div class="meta num">' + approx(value(h)) + "</div></div>" +
+        '<div class="right">' + (p === null ? '<div class="meta" style="color:var(--blue-ink);font-weight:600">+ Add profit</div>'
+          : '<div class="nm num ' + (p >= 0 ? "pos" : "neg") + '">' + (p >= 0 ? "+" : "\u2212") + kr(Math.abs(p)) + '</div><div class="meta num ' + (p >= 0 ? "pos" : "neg") + '">' + signPct(p / h.paid * 100) + "</div>") + "</div></button>";
+    }).join("");
+    var head = have ? '<div class="g-head"><div class="meta">Your profit' + (have < owned.length ? " (" + have + " of " + owned.length + ")" : "") + '</div><div class="g-change num ' + (tot >= 0 ? "pos" : "neg") + '">\u2248 ' + (tot >= 0 ? "+" : "\u2212") + kr(Math.abs(tot)) +
+      ' <span class="g-pct">(' + signPct(tot / totPaid * 100) + ")</span></div></div>" : "";
+    return '<section class="card"><div class="head"><div><h2>Your profits</h2><div class="sub">Tap a holding and type the profit Avanza shows (minus for a loss). After that it follows the price by itself.</div></div></div>' + head + rows + "</section>";
   }
 
   function viewPortfolio() {
@@ -517,7 +537,7 @@
     }).join("");
     var when = prices && prices.updated ? new Date(prices.updated).toLocaleString("sv-SE", { day: "numeric", month: "short", hour: "2-digit", minute: "2-digit" }) : "";
     return '<h1>Portfolio</h1><p class="lead">' + (D.holdings.length ? approx(total()) + " in " + D.holdings.length + (D.holdings.length === 1 ? " holding" : " holdings") : "Add the stocks and funds you own.") + "</p>" +
-      growthCard() + '<section class="card"><div class="head"><div><h2>Holdings</h2></div></div>' + (rows || '<div class="empty">Nothing here yet.</div>') +
+      profitsCard() + growthCard() + '<section class="card"><div class="head"><div><h2>Holdings</h2></div></div>' + (rows || '<div class="empty">Nothing here yet.</div>') +
       '<button class="btn primary block" style="margin-top:12px" data-act="add">+ Add a holding</button></section>' +
       '<p class="disc">≈ = approximate. Prices can be about 15 minutes behind, and funds update once a day' + (when ? ". Price list from " + esc(when) : "") +
       ". Your holdings are saved only on this phone.</p>";
@@ -672,9 +692,8 @@
       '<div class="hint" id="h-pick">' + (draft.ticker ? esc(draft.ticker) + " · " + esc(draft.type) : "") + "</div>" +
       '<label class="f" for="h-value">What it is worth now (kr)</label><input class="input num" id="h-value" inputmode="numeric" placeholder="e.g. 10 000" value="' + (h.value ? Math.round(h.value) : "") + '">' +
       '<label class="f" for="h-shares">Number of shares (optional)</label><input class="input num" id="h-shares" inputmode="decimal" placeholder="' + (h.shares && h.sharesEstimated ? "≈ " + String(Math.round(h.shares * 100) / 100).replace(".", ",") + " (worked out for you)" : "Worked out for you from the value") + '" value="' + (h.shares && !h.sharesEstimated ? String(h.shares).replace(".", ",") : "") + '">' +
-      '<div style="display:flex;gap:10px"><div style="flex:1"><label class="f" for="h-paid">Paid in total (kr)</label><input class="input num" id="h-paid" inputmode="numeric" placeholder="optional" value="' + (h.paid ? Math.round(h.paid) : "") + '"></div>' +
-      '<div style="flex:1"><label class="f" for="h-bought">Bought</label><input class="input" id="h-bought" type="month" value="' + esc(h.bought || "") + '"></div></div>' +
-      '<div class="hint">For the Overall graph: how much you paid and when. Optional.</div>' +
+      '<label class="f" for="h-profit">Your profit now (kr), as Avanza shows it</label><input class="input num" id="h-profit" inputmode="text" placeholder="e.g. 2 500 or \u22121 200 (optional)" value="' + (i >= 0 && h.paid > 0 ? String(Math.round(value(h) - h.paid)).replace("-", "\u2212") : "") + '">' +
+      '<div class="hint">For Your profits. After you type it, it follows the price by itself.</div>' +
       '<label class="f" for="h-type">Type</label><select class="input" id="h-type">' + TYPES.map(function (t) { return "<option" + (t === draft.type ? " selected" : "") + ">" + t + "</option>"; }).join("") + "</select>" +
       '<div class="btn-row">' + (i >= 0 ? '<button class="btn danger" data-act="delete">Remove</button>' : '<button class="btn" data-act="close">Cancel</button>') + '<button class="btn primary" data-act="save-holding">Save</button></div></div>';
     var name = $("h-name"), ac = $("ac");
@@ -705,10 +724,11 @@
         var val = Number(String($("h-value").value).replace(/[^\d,.]/g, "").replace(",", ".")) || 0;
         var sh = Number(String($("h-shares").value).replace(/\s/g, "").replace(",", ".")) || 0;
         var type = $("h-type").value;
-        var paid = Number(String($("h-paid").value).replace(/[^\d]/g, "")) || 0, bought = $("h-bought").value || "";
-        var nh = { name: n, type: type, value: val, paid: paid, bought: bought, ticker: n === h.name && !draft.ticker ? h.ticker || "" : draft.ticker, shares: sh, sharesEstimated: false };
+        var praw = String($("h-profit").value).replace(/\u2212/g, "-").replace(/[^\d,.-]/g, "").replace(",", ".");
+        var nh = { name: n, type: type, value: val, paid: 0, bought: h.bought || "", ticker: n === h.name && !draft.ticker ? h.ticker || "" : draft.ticker, shares: sh, sharesEstimated: false };
         if (type === "Cash") { nh.ticker = ""; nh.shares = 0; }
         link(nh);
+        if (praw !== "" && praw !== "-" && type !== "Cash") nh.paid = Math.max(1, Math.round(value(nh) - (Number(praw) || 0)));
         if (i >= 0) D.holdings[i] = nh; else D.holdings.push(nh);
         save(); closeSheet(); render(); checkGoal();
         toast(nh.ticker ? "Saved. Live ≈ value from " + nh.ticker : "Saved");
@@ -918,7 +938,10 @@
     else if (t.hasAttribute("data-tab-go")) go(t.getAttribute("data-tab-go"));
     else if (t.hasAttribute("data-goal")) setGoal(Number(t.getAttribute("data-goal")));
     else if (t.hasAttribute("data-topic")) { var k = t.getAttribute("data-topic"); D.topics[k] = D.topics[k] === false; save(); render(); }
-    else if (t.hasAttribute("data-edit")) openSheet(Number(t.getAttribute("data-edit")));
+    else if (t.hasAttribute("data-edit")) {
+      openSheet(Number(t.getAttribute("data-edit")));
+      if (t.getAttribute("data-focus") === "profit") setTimeout(function () { var f = $("h-profit"); if (f) { f.scrollIntoView({ block: "center" }); f.focus(); } }, 300);
+    }
     else {
       var act = t.getAttribute("data-act");
       if (act === "add") openSheet(-1);
