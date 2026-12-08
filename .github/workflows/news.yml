@@ -39,16 +39,21 @@ jobs:
           for round in 1 2 3 4 5 6 7; do
             git -C main pull --quiet --ff-only origin main || true
             python main/scripts/news_watch.py main live/live.json || echo "news check failed"
-            if [ -n "$PUSH_SECRETS" ]; then python main/scripts/push_send.py main live || echo "push failed"; fi
-            (
+            # Save the news first, so a phone that opens a note finds the news in the app.
+            save() (
               cd live
               git add live.json
               [ -f push-state.enc ] && git add push-state.enc
               if ! git diff --cached --quiet; then
-                git commit --quiet -m "Live news $(date -u +%Y-%m-%dT%H:%MZ)"
+                git commit --quiet -m "$1 $(date -u +%Y-%m-%dT%H:%MZ)"
                 git pull --quiet --rebase origin live || true
                 git push --quiet origin HEAD:live || echo "save failed"
               fi
             )
+            save "Live news"
+            if [ -n "$PUSH_SECRETS" ]; then
+              LIVE_SHA=$(git -C live rev-parse HEAD) python main/scripts/push_send.py main live || echo "push failed"
+              save "Push state"
+            fi
             if [ "$round" -lt 7 ]; then sleep 270; fi
           done

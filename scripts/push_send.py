@@ -229,7 +229,12 @@ def main():
     from py_vapid import Vapid
     vapid = Vapid.from_pem(sec["vapid"].encode())
 
+    live_sha = os.environ.get("LIVE_SHA", "").strip()
+
     def push(d, msg):
+        # The saved version of the news the note is about, so the app shows exactly that (no 5-minute cache delay).
+        if live_sha and msg.get("url"):
+            msg = dict(msg, url=msg["url"] + ("&" if "#" in msg["url"] else "#") + "v=" + live_sha[:12])
         # Apple's push service refuses a contact it can't use, so give the website address.
         webpush(subscription_info=d["sub"], data=json.dumps(msg), vapid_private_key=vapid,
                 vapid_claims={"sub": "https://mrbossman14.github.io"}, ttl=6 * 3600, timeout=15)

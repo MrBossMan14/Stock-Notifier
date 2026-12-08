@@ -421,9 +421,12 @@
       (show.length > limit ? '<div class="meta" style="margin-top:6px">' + (show.length - limit) + " more in the last 3 days</div>" : "") +
       '<p class="disc">Headlines from Placera, Finwire, Affärsvärlden, Google News and Yahoo Finance. Analyst ratings are their opinions, not advice.</p></section>';
   }
+  // A tapped notification can say which saved version of the news it was about ("#stock=Volvo&v=abc123")
+  var liveVersion = (/[#&]v=([0-9a-f]{7,40})/.exec(location.hash) || [])[1] || "";
   function refreshLive() {
     if (!window.SNLive) return Promise.resolve();
-    return SNLive.load().then(function (l) {
+    var ver = liveVersion; liveVersion = "";
+    return SNLive.load(ver).then(function (l) {
       live = l;
       try { localStorage.setItem(KEY + "-live", JSON.stringify(l)); } catch (e) { }
       notifyLive();
@@ -457,7 +460,12 @@
     var highs = firstHigh ? [] : (live.highly || []).filter(function (x) { return D.highSeen.indexOf(x.name) < 0; });
     D.highSeen = highNow; save();
     if (!notifyOn() || (!fresh.length && !moves.length && !highs.length)) return;
-    navigator.serviceWorker.ready.then(function (reg) {
+    var serverSends = window.SNPush && SNPush.supported && SNPush.supported() ? SNPush.endpoint().catch(function () { return ""; }) : Promise.resolve("");
+    serverSends.then(function (ep) {
+      if (ep) return; // the news job already sent these to this phone, even while the app was closed
+      return navigator.serviceWorker.ready;
+    }).then(function (reg) {
+      if (!reg) return;
       fresh.slice(0, 3).forEach(function (n) {
         var comp = ((n.companies || []).filter(function (c) { return names.some(function (x) { return SNLive.same(c, x); }); })[0] || (n.companies && n.companies[0]) || "Stock news").replace(/\s+(A|B|C|D|SDB)$/, "");
         var e = SNLive.effectFor(n, names), cause = n.cause && n.cause !== "News" && n.kind !== "rating" ? n.cause + ": " : "";
@@ -991,7 +999,8 @@
     }).catch(function () { if (userAsked) toast("Offline: showing what was saved"); });
     var p3 = getJson(CHARTS).then(function (c) { charts = c; }).catch(function () { });
     var p4 = getJson(ANALYSTS).then(function (a) { analysts = a; }).catch(function () { });
-    var p5 = window.SNLive ? SNLive.load().then(function (l) { live = l; try { localStorage.setItem(KEY + "-live", JSON.stringify(l)); } catch (e) { } }).catch(function () { }) : null;
+    var ver = liveVersion; liveVersion = "";
+    var p5 = window.SNLive ? SNLive.load(ver).then(function (l) { live = l; try { localStorage.setItem(KEY + "-live", JSON.stringify(l)); } catch (e) { } }).catch(function () { }) : null;
     return Promise.all([p1, p2, p3, p4, p5]).then(function () {
       var changed = false;
       D.holdings.forEach(function (h) { var b = h.ticker + "|" + h.shares; link(h); if (b !== h.ticker + "|" + h.shares) changed = true; });
@@ -1147,7 +1156,10 @@
   if (openFromHash(location.hash)) { try { history.replaceState(null, "", location.pathname); } catch (e) { } }
   if ("serviceWorker" in navigator) navigator.serviceWorker.addEventListener("message", function (e) {
     if (!e.data || e.data.type !== "open") return;
-    if (openFromHash(e.data.tab)) { render(); window.scrollTo(0, 0); } else go(e.data.tab || "updates");
+    var t = String(e.data.tab || ""), v = (/(?:^|&)v=([0-9a-f]{7,40})/.exec(t) || [])[1];
+    t = t.replace(/&?v=[0-9a-f]{7,40}/, "");
+    if (v) { liveVersion = v; refreshLive(); }
+    if (openFromHash(t)) { render(); window.scrollTo(0, 0); } else go(t || "updates");
   });
   if (window.SNSync) {
     account = SNSync.init({ config: window.SN_FIREBASE, app: "phone", getData: syncData, applyData: applySync,

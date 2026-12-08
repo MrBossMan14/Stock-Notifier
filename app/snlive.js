@@ -5,10 +5,16 @@
 
   var URL = "https://raw.githubusercontent.com/MrBossMan14/Stock-Notifier/live/live.json";
 
-  function load() {
-    return fetch(URL + "?t=" + Date.now(), { cache: "no-store" }).then(function (r) {
-      if (!r.ok) throw new Error("HTTP " + r.status);
-      return r.json();
+  // version: the saved version a notification was about (its commit). That copy is never stale, while the
+  // newest one can be up to 5 minutes old in GitHub's cache. Falls back to the newest if anything fails.
+  function load(version) {
+    var get = function (u) { return fetch(u, { cache: "no-store" }).then(function (r) { if (!r.ok) throw new Error("HTTP " + r.status); return r.json(); }); };
+    var newest = function () { return get(URL + "?t=" + Date.now()); };
+    if (!/^[0-9a-f]{7,40}$/.test(version || "")) return newest();
+    return Promise.all([get(URL.replace("/live/", "/" + version + "/")).catch(function () { return null; }), newest().catch(function () { return null; })]).then(function (r) {
+      var a = r[0], b = r[1];
+      if (!a && !b) throw new Error("live news unavailable");
+      return !a ? b : !b ? a : String(b.checked || "") > String(a.checked || "") ? b : a;
     });
   }
   function norm(n) { return String(n || "").toLowerCase().replace(/&/g, "").replace(/\s+(a|b|c|d|sdb)$/, "").replace(/[^a-z0-9åäöéü]/g, ""); }
