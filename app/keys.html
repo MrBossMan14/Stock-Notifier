@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Stock Notifier · make push keys</title>
+<meta name="robots" content="noindex">
+<style>
+  body { font: 15px/1.5 system-ui, "Segoe UI", sans-serif; background: #f4f6fb; color: #161827; margin: 0; padding: 32px 16px; }
+  main { max-width: 620px; margin: 0 auto; background: #fff; border-radius: 16px; padding: 28px; box-shadow: 0 1px 3px #0001; }
+  h1 { font-size: 22px; margin: 0 0 6px; }
+  p, li { color: #3b3f52; }
+  button { font: inherit; font-weight: 600; border: 0; border-radius: 10px; padding: 11px 18px; cursor: pointer; background: #1d3cf2; color: #fff; }
+  button.soft { background: #e4e9fe; color: #2443f0; }
+  button:disabled { opacity: .45; cursor: default; }
+  .step { border-top: 1px solid #eceef4; padding-top: 16px; margin-top: 16px; }
+  .ok { color: #1f7a43; font-weight: 600; margin-left: 10px; }
+  code, textarea { font: 12px/1.4 ui-monospace, Consolas, monospace; }
+  textarea { width: 100%; height: 90px; border: 1px solid #e2e5ee; border-radius: 8px; padding: 8px; box-sizing: border-box; background: #fafbff; }
+  .muted { color: #858a9c; font-size: 13px; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Make the keys for phone notifications</h1>
+  <p>This page makes new keys <b>inside your own browser</b>. Nothing is sent anywhere. The secret part goes on your clipboard, and you paste it into your private GitHub setting. Nobody else sees it, not even Claude.</p>
+
+  <div class="step">
+    <b>1.</b> <button id="make">Make keys</button><span id="made" class="ok"></span>
+  </div>
+  <div class="step">
+    <b>2.</b> <button id="copy" class="soft" disabled>Copy the secret part</button><span id="copied" class="ok"></span>
+    <p class="muted">Then go to the GitHub tab, click in the <b>Secret</b> box, press <b>Ctrl+V</b> and click <b>Add secret</b>. The name is already filled in: PUSH_SECRETS.</p>
+  </div>
+  <div class="step">
+    <b>3.</b> The public part (safe to share, Claude puts it in the app):
+    <textarea id="public" readonly placeholder="Appears after step 1"></textarea>
+  </div>
+  <p class="muted">If you close or reload this page before pasting, just start again from step 1.</p>
+</main>
+<script>
+(function () {
+  "use strict";
+  var secretText = "";
+  function b64(buf) { var u = new Uint8Array(buf), s = ""; for (var i = 0; i < u.length; i++) s += String.fromCharCode(u[i]); return btoa(s); }
+  function b64u(buf) { return b64(buf).replace(/\+/g, "-").replace(/\//g, "_").replace(/=+$/, ""); }
+  function pem(der, label) { return "-----BEGIN " + label + "-----\n" + b64(der).match(/.{1,64}/g).join("\n") + "\n-----END " + label + "-----\n"; }
+  function rand(n) { return crypto.getRandomValues(new Uint8Array(n)); }
+
+  document.getElementById("make").onclick = function () {
+    var btn = this; btn.disabled = true;
+    var ecP = crypto.subtle.generateKey({ name: "ECDSA", namedCurve: "P-256" }, true, ["sign", "verify"]);
+    var rsaP = crypto.subtle.generateKey({ name: "RSA-OAEP", modulusLength: 2048, publicExponent: new Uint8Array([1, 0, 1]), hash: "SHA-256" }, true, ["encrypt", "decrypt"]);
+    Promise.all([ecP, rsaP]).then(function (k) {
+      return Promise.all([
+        crypto.subtle.exportKey("pkcs8", k[0].privateKey), crypto.subtle.exportKey("raw", k[0].publicKey),
+        crypto.subtle.exportKey("pkcs8", k[1].privateKey), crypto.subtle.exportKey("spki", k[1].publicKey)
+      ]);
+    }).then(function (x) {
+      var topic = "sn-mailbox-" + Array.prototype.map.call(rand(8), function (b) { return ("0" + b.toString(16)).slice(-2); }).join("");
+      secretText = JSON.stringify({ vapid: pem(x[0], "PRIVATE KEY"), rsa: pem(x[2], "PRIVATE KEY"), state: b64u(rand(32)), contact: "mailto:mr-agent@stock-notifier.invalid" });
+      document.getElementById("public").value = JSON.stringify({ vapid: b64u(x[1]), rsa: b64(x[3]), mailbox: "https://ntfy.sh/" + topic });
+      document.getElementById("made").textContent = "✓ Keys made";
+      document.getElementById("copy").disabled = false;
+    }).catch(function (e) { btn.disabled = false; document.getElementById("made").textContent = "Could not make keys: " + e.message; });
+  };
+  document.getElementById("copy").onclick = function () {
+    navigator.clipboard.writeText(secretText).then(function () {
+      document.getElementById("copied").textContent = "✓ Copied. Now paste it in GitHub";
+    }).catch(function () { document.getElementById("copied").textContent = "Could not copy. Try again"; });
+  };
+})();
+</script>
+</body>
+</html>
