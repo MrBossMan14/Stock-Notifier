@@ -96,9 +96,9 @@ def parse_feed(raw):
 
 
 # ---------- analyst headlines ----------
-BUY = r"köp|buy|outperform|övervikt|overweight|öka|accumulate|add|strong buy|sector outperform"
+BUY = r"positiv|köp|buy|outperform|övervikt|overweight|öka|accumulate|add|strong buy|sector outperform"
 HOLD = r"behåll|neutral|jämvikt|hold|market perform|marketperform|sector perform|equal ?weight|in line|peer perform"
-SELL = r"sälj|sell|underperform|undervikt|underweight|minska|reduce|sector underperform"
+SELL = r"negativ|sälj|sell|underperform|undervikt|underweight|minska|reduce|sector underperform"
 CUR = [("danska kronor", "DKK"), ("norska kronor", "NOK"), ("kronor", "kr"), ("kr", "kr"), ("euro", "EUR"), ("dollar", "USD"),
        ("pund", "GBP"), ("pence", "GBp"), ("schweizerfranc", "CHF"), ("franc", "CHF"), ("yen", "JPY")]
 MONEY = r"(\d[\d\s ]*(?:[,.]\d+)?)\s*(danska kronor|norska kronor|kronor|kr|euro|dollar|pund|pence|schweizerfranc|franc|yen)"
@@ -116,7 +116,7 @@ def kind_of(r):
 
 
 SHOW = {"köp": "buy", "behåll": "hold", "sälj": "sell", "jämvikt": "equal weight", "övervikt": "overweight", "undervikt": "underweight",
-        "öka": "accumulate", "minska": "reduce"}
+        "öka": "accumulate", "minska": "reduce", "positiv": "positive", "negativ": "negative"}
 
 
 def word(k, orig=""):
@@ -176,7 +176,7 @@ def clean_title(t, publisher=""):
     return t.strip()
 
 
-VERB = r"(höjer|sänker|inleder|återupptar|upprepar|startar)"
+VERB = r"(höjer|sänker|inleder|återupptar|upprepar|startar|behåller)"
 
 
 def parse_rating(title):
@@ -220,6 +220,12 @@ def parse_rating(title):
             return None
         out.update(company=r.group("c"), action="initiate", kind=k, word=r.group("r"), target=money(tm) if tm else "")
         return out
+    if verb == "behåller":
+        r = re.match(r"(?P<r>[\wåäö]+?)(?:t|a)?\s+(?:råd|rekommendation(?:en)?)\s+(?:för|på|om)\s+(?P<c>[^,.]+?)(?:\s+efter\b.*|\s*[,.]|$)", rest)
+        if r and kind_of(r.group("r")):
+            out.update(company=r.group("c"), action="reiterate", kind=kind_of(r.group("r")), word=r.group("r"), target=money(tm) if tm else "")
+            return out
+        return None
     if verb == "upprepar":
         r = re.match(r"(?P<r>[\wåäö ]+?)\s+(?:för|på)\s+(?P<c>.+?)(?:\s*[,-]|$)", rest)
         if r and kind_of(r.group("r")):
@@ -332,23 +338,25 @@ def price_info(name, stocks, target):
 
 
 def placera_telegram(page):
-    """Finwire wire headlines from placera.se/telegram (the page has no RSS feed)."""
+    """Finwire wire headlines from placera.se/telegram (the page has no RSS feed).
+    Exact times and company tags come from the data embedded in the page."""
+    data = page.replace('\\"', '"')
+    meta = {}
+    for m in re.finditer(r'"tags":\[(.*?)\],"image".{0,600}?"publishedAt":"([^"]+)".{0,300}?"slug":"([a-z0-9\-]+-\d{8})"', data, re.S):
+        meta[m.group(3)] = (parse_time(m.group(2)), re.findall(r'"title":"([^"]+)"', m.group(1)))
     out, seen = [], set()
-    for m in re.finditer(r'href="(/telegram/[a-z0-9\-]+-(\d{8}))"[^>]*>(.*?)</a>', page, re.S):
-        url, day, inner = m.group(1), m.group(2), m.group(3)
-        if url in seen:
+    for m in re.finditer(r'href="/telegram/([a-z0-9\-]+-(\d{8}))"[^>]*>(.*?)</a>', page, re.S):
+        slug, inner = m.group(1), m.group(3)
+        if slug in seen:
             continue
-        texts = [html.unescape(x).strip() for x in re.findall(r">([^<>]{12,300})<", ">" + inner + "<")]
-        title = max(texts, key=len) if texts else ""
+        h = re.search(r"<h\d[^>]*>(.*?)</h\d>", inner, re.S)
+        title = html.unescape(re.sub(r"<[^>]+>", "", h.group(1))).strip() if h else ""
         if not title:
             continue
-        seen.add(url)
-        when = datetime.strptime(day, "%Y%m%d").replace(tzinfo=timezone.utc)
-        tm = re.search(r"(\d{1,2}):(\d{2})", inner)
-        if tm:
-            # Swedish time on the page; winter UTC+1
-            when = when.replace(hour=int(tm.group(1)), minute=int(tm.group(2))) - __import__("datetime").timedelta(hours=1)
-        out.append({"title": title, "url": "https://www.placera.se" + url, "time": when, "publisher": "", "source": "Placera (Finwire)", "sourceId": "placera-wire"})
+        seen.add(slug)
+        when, tags = meta.get(slug, (None, []))
+        out.append({"title": title, "url": "https://www.placera.se/telegram/" + slug, "time": when, "publisher": "",
+                    "source": "Placera (Finwire)", "sourceId": "placera-wire", "tags": tags})
     return out
 
 
@@ -379,8 +387,6 @@ def main():
                 status[sid] = f"{type(e).__name__}: {str(e)[:80]} ({u})"
     try:
         page = fetch("https://www.placera.se/telegram").decode("utf-8", "replace")
-        if os.environ.get("NEWS_DEBUG"):
-            open(os.path.join(os.path.dirname(out_path), "debug-placera.html"), "w", encoding="utf-8").write(page[:400000])
         got = placera_telegram(page)
         raw_items += got
         status["placera-wire"] = f"ok {len(got)} from page"
@@ -401,6 +407,8 @@ def main():
     ratings = {r["id"]: r for r in old.get("ratings", [])}
     for it in raw_items:
         when = it["time"] or now
+        if when > now:
+            when = now
         if (now - when).total_seconds() > KEEP_DAYS * 86400 or when > now.replace(year=now.year + 1):
             continue
         title = clean_title(it["title"], it.get("publisher", ""))
@@ -408,6 +416,10 @@ def main():
         entry = news.get(nid) or {"id": nid, "title": title, "url": it["url"], "source": it["source"], "sourceId": it["sourceId"],
                                   "time": when.strftime("%Y-%m-%dT%H:%M:%SZ"), "seen": now.strftime("%Y-%m-%dT%H:%M:%SZ")}
         entry["companies"] = mentions(title, idx, US_NAMES if it["sourceId"] == "yahoo" else None)
+        for tg in it.get("tags") or []:
+            n = find_name(tg, idx)
+            if n and n not in entry["companies"]:
+                entry["companies"].append(n)
         r = parse_rating(title)
         if it["sourceId"] == "yahoo" and not entry["companies"]:
             continue
