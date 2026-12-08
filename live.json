@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-08T21:18:23Z",
+"updated": "2026-12-08T21:23:49Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -13,9 +13,29 @@
 "gnews-cover": "HTTPError: HTTP Error 503: Service Unavailable (https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv)",
 "gnews-market": "HTTPError: HTTP Error 503: Service Unavailable (https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv)",
 "placera-wire": "ok 50 from page",
-"yahoo": "ok 20"
+"yahoo": "ok 20",
+"fi-insiders": "ok 50",
+"fi-shorts": "ok 331"
 },
 "news": [
+{
+"id": "d25a59a8e68e",
+"title": "Why Tesla Stock Could Drop to $300 Now That a SpaceX Deal Is Dead",
+"url": "https://finance.yahoo.com/m/4019a448-3752-308e-b976-c98802e94664/why-tesla-stock-could-drop-to.html?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-08T21:10:00Z",
+"seen": "2026-12-08T21:23:49Z",
+"companies": [
+"Tesla"
+],
+"kind": "news",
+"cause": "Share move",
+"effect": -1,
+"effects": {
+"Tesla": -1
+}
+},
 {
 "id": "722847594881",
 "title": "Tesla-SpaceX Merger Talks Collapse – Dan Ives Still Expects a Deal at Some Point",
@@ -50,6 +70,64 @@
 "effect": 0,
 "effects": {
 "Microsoft": 0
+}
+},
+{
+"id": "797504c26a56",
+"title": "MUNTER STÄNGNING PÅ WALL STREET, S&P 500 +0,5%",
+"url": "https://www.placera.se/telegram/new-york-munter-stangning-pa-wall-street-s-p-500-0-5-20261208",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-08T21:06:40Z",
+"seen": "2026-12-08T21:23:49Z",
+"companies": [
+"Uber Technologies",
+"Broadcom",
+"Microsoft",
+"JP Morgan Chase \\u0026 Co",
+"Alphabet",
+"AMD",
+"Amazon",
+"AT\\u0026T",
+"Wells Fargo \\u0026 Co L Pref",
+"Citigroup",
+"Alphabet Pref B",
+"J P Morgan Chase \\u0026 Co MM Pref",
+"Wells Fargo",
+"Tesla",
+"Citigroup Pref II",
+"AT\\u0026T C Pref",
+"Salesforce",
+"Nvidia",
+"Alphabet Pref A",
+"Apple",
+"SpaceX"
+],
+"kind": "news",
+"cause": "News",
+"effect": -1,
+"effects": {
+"Uber Technologies": -1,
+"Broadcom": -1,
+"Microsoft": -1,
+"JP Morgan Chase \\u0026 Co": -1,
+"Alphabet": -1,
+"AMD": -1,
+"Amazon": -1,
+"AT\\u0026T": -1,
+"Wells Fargo \\u0026 Co L Pref": -1,
+"Citigroup": -1,
+"Alphabet Pref B": -1,
+"J P Morgan Chase \\u0026 Co MM Pref": -1,
+"Wells Fargo": -1,
+"Tesla": -1,
+"Citigroup Pref II": -1,
+"AT\\u0026T C Pref": -1,
+"Salesforce": -1,
+"Nvidia": -1,
+"Alphabet Pref A": -1,
+"Apple": -1,
+"SpaceX": -1
 }
 },
 {
@@ -144,6 +222,24 @@
 "effect": 1,
 "effects": {
 "Nvidia": 1
+}
+},
+{
+"id": "3cfe2da47104",
+"title": "The Tesla-SpaceX Merger Is Delayed, Not Dead. What It Means for Both Stocks.",
+"url": "https://finance.yahoo.com/m/650d98de-fcd2-3f6e-8f1d-83dccd226d0c/the-tesla-spacex-merger-is.html?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-08T20:53:00Z",
+"seen": "2026-12-08T21:23:49Z",
+"companies": [
+"Tesla"
+],
+"kind": "news",
+"cause": "Deal or takeover",
+"effect": -1,
+"effects": {
+"Tesla": -1
 }
 },
 {
@@ -6680,24 +6776,6 @@
 "effects": {
 "Volvo B": 1
 }
-},
-{
-"id": "558a7fcd233c",
-"title": "Sänkt riktkurs för Nordnet – här är dagens rekar",
-"url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5Sc1dGMmg4VURuQV96anduZk5XdjFDa1czY2Q3bDlhbXJPT1llU29CQm1kSW5YUFFyNHRwdmVYSUhKMkFraGZ5UkZHUVpNbTNxNkh3OXFtSFY3RmFsX2otcU1SQVNFcHBfMVBCLUhyYTZTRFNnd0xYdlZR?oc=5",
-"source": "DI",
-"sourceId": "gnews-ratings",
-"time": "2026-12-07T06:43:00Z",
-"seen": "2026-12-08T13:44:17Z",
-"companies": [
-"Nordnet"
-],
-"kind": "news",
-"cause": "Analyst view",
-"effect": -1,
-"effects": {
-"Nordnet": -1
-}
 }
 ],
 "ratings": [
@@ -9897,6 +9975,6 @@
 "sell": 1
 }
 },
-"fiAt": "2026-12-08T21:07:13Z",
+"fiAt": "2026-12-08T21:23:49Z",
 "checked": "2026-12-08T21:00:00Z"
 }
