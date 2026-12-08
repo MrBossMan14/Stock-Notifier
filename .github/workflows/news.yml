@@ -50,5 +50,5 @@ jobs:
                 git push --quiet origin HEAD:live || echo "save failed"
               fi
             )
-            [ "$round" -lt 7 ] && sleep 270
+            if [ "$round" -lt 7 ]; then sleep 270; fi
           done
