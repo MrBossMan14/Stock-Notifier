@@ -37,6 +37,7 @@
     d.seen = d.seen || "";
     d.installHidden = !!d.installHidden;
     d.period = d.period || "today";
+    d.budget = d.budget || { amount: 0, method: "equal", picks: [] };
     return d;
   }
   var applying = false;
@@ -462,7 +463,8 @@
         return '<div class="view"><span class="vk ' + v.kind + '"></span><div><b>' + esc(v.firm) + "</b>: " + esc(v.rating) + (v.target ? ", target " + esc(v.target) : "") +
           '<div class="meta">' + esc(SNStocks.fmtDate(v.date)) + (v.url ? ' \u00b7 <a href="' + esc(v.url) + '" target="_blank" rel="noopener">' + esc(v.source) + "</a>" : "") + "</div></div></div>";
       }).join("") : '<div class="meta">No analyst ratings reported in the last 2 weeks.</div>') +
-        (own ? "" : '<button class="btn block" style="margin-top:8px" data-add-stock="' + esc(it.symbol || it.name) + '">+ Add to my portfolio</button>') + "</div>";
+        '<div class="btn-row">' + (it.symbol && prices.quotes[it.symbol] ? '<button class="btn" data-badd="' + esc(it.symbol) + '">' + (inBudget(it.symbol) ? "\u2713 In budget" : "+ Add to budget") + "</button>" : "") +
+        (own ? "" : '<button class="btn" data-add-stock="' + esc(it.symbol || it.name) + '">+ Add to portfolio</button>') + "</div></div>";
     }
     return html;
   }
@@ -488,13 +490,53 @@
     var items = stockItems();
     return items.length ? items.map(stockRow).join("") : '<div class="empty">No stocks match.</div>';
   }
+  // ------------------------------------------------------------ budget planner (you pick; the app does the maths)
+
+  function inBudget(sym) { return D.budget.picks.some(function (p) { return p.symbol === sym; }); }
+  function budgetPlan() {
+    var owned = {};
+    D.holdings.forEach(function (h) { if (h.ticker) owned[h.ticker] = (owned[h.ticker] || 0) + value(h); });
+    return SNBudget.plan(D.budget, { quotes: prices.quotes, fx: prices.fx, charts: charts, stocks: SNStocks.list(analysts, prices), portfolioTotal: total(), owned: owned });
+  }
+  function budgetCard() {
+    var B = D.budget;
+    var head = '<div class="head"><div><h2>Budget planner</h2><div class="sub">You pick the stocks and a rule; the app splits the money and counts the shares.</div></div></div>' +
+      '<div style="display:flex;gap:8px;align-items:center"><input class="input num" id="budget-in" inputmode="numeric" placeholder="Budget, e.g. 20 000" value="' + (B.amount || "") + '"><span class="meta">kr</span></div>';
+    if (!B.picks.length) return '<section class="card">' + head + '<div class="meta" style="margin-top:8px">Tap a stock below and choose <b>+ Add to budget</b>.</div></section>';
+    if (!charts || !prices) return '<section class="card">' + head + '<div class="empty">Loading...</div></section>';
+    var P = budgetPlan();
+    var chips = '<div class="chips" style="margin-top:10px">' + Object.keys(SNBudget.methods).map(function (k) {
+      return '<button class="chip' + (P.method === k ? " on" : "") + '" data-bmethod="' + k + '">' + SNBudget.methods[k].name + "</button>";
+    }).join("") + '</div><div class="meta" style="margin-top:4px">' + esc(P.how) + (P.note ? " " + esc(P.note) : "") + "</div>";
+    var longSum = 0, shortSum = 0;
+    var rows = P.picks.map(function (p, i) {
+      if (p.horizon === "short") shortSum += p.cost; else longSum += p.cost;
+      var L = SNStocks.labels[p.label] || {};
+      var facts = [L.text ? '<span class="pill ' + L.cls + '">' + L.text + "</span>" : "",
+        p.y1 != null ? "1 yr " + signPct(p.y1) : "", p.y5 != null ? "5 yrs " + signPct(p.y5) : "",
+        p.swing != null ? "Swing: " + SNBudget.swingWord(p.swing) + " (" + Math.round(p.swing) + " %)" : ""].filter(Boolean).join(" \u00b7 ");
+      var warn = p.tooExpensive ? "One share costs " + SNChart.fmtPrice(p.priceSek, "SEK") + ", more than this amount." :
+        p.tooBig ? "Would be " + Math.round(p.ofAll) + " % of your savings. Your plan says max about 5 % per stock." : "";
+      return '<div class="b-row">' + logo(p.name, p.symbol, 28) + '<div class="grow"><div class="nm">' + esc(p.name) +
+        ' <button class="hz ' + p.horizon + '" data-bhz="' + i + '">' + (p.horizon === "short" ? "Short-term" : "Long-term") + "</button></div>" +
+        '<div class="meta">' + facts + "</div>" + (warn ? '<div class="b-warn">' + esc(warn) + "</div>" : "") + "</div>" +
+        '<div class="right">' + (P.method === "own" ? '<input class="input num b-own" data-bown="' + i + '" inputmode="numeric" value="' + (p.own || "") + '" placeholder="kr">' : '<div class="nm num">' + kr(p.cost) + "</div>") +
+        '<div class="meta num">' + p.shares + (p.shares === 1 ? " share" : " shares") + "</div>" +
+        '<button class="link" style="font-size:12px" data-bremove="' + i + '">Remove</button></div></div>';
+    }).join("");
+    var sum = '<div class="b-sum"><div><span class="meta">Spent</span><b class="num"> \u2248 ' + kr(P.spent) + '</b></div><div><span class="meta">Left over</span><b class="num ' + (P.left < 0 ? "neg" : "") + '"> \u2248 ' + kr(P.left) + "</b></div></div>" +
+      '<div class="meta">Long-term \u2248 ' + kr(longSum) + " \u00b7 Short-term \u2248 " + kr(shortSum) + (P.over ? ' \u00b7 <span class="neg">Your amounts add up to more than the budget</span>' : "") + "</div>";
+    return '<section class="card">' + head + chips + '<div style="margin-top:8px">' + rows + "</div>" + sum +
+      '<p class="disc">This is maths on the rule you picked, not advice: the app does not know your situation, and analysts never say how much to put in. Whole shares at today\'s \u2248 prices; fees not included.</p></section>';
+  }
+
   function viewStocks() {
     if (!analysts || !prices) return '<h1>Stocks</h1><section class="card"><div class="empty">Loading...</div></section>';
     var chips = '<div class="chips" style="margin:0 0 8px">' + STOCK_FILTERS.map(function (f) {
       return '<button class="chip' + (stockFilter === f[0] ? " on" : "") + '" data-sfilter="' + f[0] + '">' + f[1] + "</button>";
     }).join("") + "</div>";
     return '<h1>Stocks</h1><p class="lead">What banks and analysts said in the last 2 weeks (' + esc(analysts.covers || "") + ").</p>" +
-      '<section class="card info"><b>How to read the labels.</b> <span class="pill rec">Highly recommended</span> 2 or more firms say buy. <span class="pill rec1">Recommended</span> 1 firm says buy. ' +
+      budgetCard() + '<section class="card info"><b>How to read the labels.</b> <span class="pill rec">Highly recommended</span> 2 or more firms say buy. <span class="pill rec1">Recommended</span> 1 firm says buy. ' +
       '<span class="pill down">Not recommended</span> a firm says sell and none say buy. These are the firms\' opinions, not advice from Stock Notifier. Tap a stock to see who said what.</section>' +
       '<input class="input" id="stock-search" placeholder="Search stocks" value="' + esc(stockQuery) + '" style="margin-bottom:8px" autocomplete="off">' + chips +
       '<section class="card" id="stock-list">' + stockListHtml() + "</section>";
@@ -683,6 +725,19 @@
   document.addEventListener("click", function (e) {
     var sr = e.target.closest("[data-stock]");
     if (sr && !e.target.closest("a")) { var k = sr.getAttribute("data-stock"); openStock = openStock === k ? "" : k; refreshStockList(); return; }
+    var bb = e.target.closest("[data-badd],[data-bmethod],[data-bhz],[data-bremove]");
+    if (bb) {
+      var B = D.budget;
+      if (bb.hasAttribute("data-badd")) {
+        var sym = bb.getAttribute("data-badd"), at = -1;
+        B.picks.forEach(function (p, i) { if (p.symbol === sym) at = i; });
+        if (at >= 0) B.picks.splice(at, 1);
+        else { var si = SNStocks.list(analysts, prices).filter(function (x) { return x.symbol === sym; })[0]; B.picks.push({ symbol: sym, name: si ? si.name : sym, horizon: "long", own: 0 }); toast("Added to your budget plan"); }
+      } else if (bb.hasAttribute("data-bmethod")) B.method = bb.getAttribute("data-bmethod");
+      else if (bb.hasAttribute("data-bhz")) { var pk = B.picks[+bb.getAttribute("data-bhz")]; pk.horizon = pk.horizon === "short" ? "long" : "short"; }
+      else if (bb.hasAttribute("data-bremove")) B.picks.splice(+bb.getAttribute("data-bremove"), 1);
+      save(); var y = window.scrollY; render(); window.scrollTo(0, y); return;
+    }
     var spb = e.target.closest("[data-speriod]");
     if (spb) { stockPeriod = spb.getAttribute("data-speriod"); refreshStockList(); return; }
     var sf = e.target.closest("[data-sfilter]");
@@ -745,6 +800,11 @@
   });
   document.addEventListener("change", function (e) {
     if (e.target.id === "name-in") { D.userName = e.target.value.trim(); save(); toast("Name saved"); }
+    if (e.target.id === "budget-in" || e.target.hasAttribute("data-bown")) {
+      if (e.target.id === "budget-in") D.budget.amount = Number(String(e.target.value).replace(/[^\d]/g, "")) || 0;
+      else D.budget.picks[+e.target.getAttribute("data-bown")].own = Number(String(e.target.value).replace(/[^\d]/g, "")) || 0;
+      save(); var y2 = window.scrollY; render(); window.scrollTo(0, y2);
+    }
   });
   document.addEventListener("visibilitychange", function () { if (!document.hidden) refresh(false); });
   window.addEventListener("beforeinstallprompt", function (e) { e.preventDefault(); installEvent = e; if (tab === "home") render(); });
