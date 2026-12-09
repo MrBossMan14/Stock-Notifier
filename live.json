@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-09T21:59:54Z",
+"updated": "2026-12-09T22:04:49Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -9,13 +9,33 @@
 "borsvarlden": "HTTPError: HTTP Error 404: Not Found (https://borsvarlden.com/feed.xml)",
 "gnews-ratings": "ok 9 from https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-target": "ok 10 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-upgrade": "ok 9 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-upgrade": "ok 8 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-cover": "ok 11 from https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-market": "ok 26 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
-"yahoo": "ok 20"
+"yahoo": "ok 20",
+"fi-insiders": "ok 50",
+"fi-shorts": "ok 330"
 },
 "news": [
+{
+"id": "288148bb2194",
+"title": "Nvidia files delayed 10-Q revealing 'multiple securities lawsuits' related to CEO Jensen Huang and Megaspeed",
+"url": "https://finance.yahoo.com/technology/article/nvidia-files-delayed-10-q-revealing-multiple-securities-lawsuits-related-to-ceo-jensen-huang-and-megaspeed-215706620.html?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-09T21:57:06Z",
+"seen": "2026-12-09T22:04:49Z",
+"companies": [
+"Nvidia"
+],
+"kind": "news",
+"cause": "Management change",
+"effect": -1,
+"effects": {
+"Nvidia": -1
+}
+},
 {
 "id": "8ea44a10a4e2",
 "title": "Google's new quantum research looks very bad for bitcoin. Here's why.",
@@ -35,6 +55,24 @@
 }
 },
 {
+"id": "47fb2d9d313c",
+"title": "INLEDER ÅTERKÖPSPROGRAM OM HÖGST 250 MLN KR",
+"url": "https://www.placera.se/telegram/stillfront-inleder-aterkopsprogram-om-hogst-250-mln-kr-20261209",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-09T21:46:37Z",
+"seen": "2026-12-09T22:04:49Z",
+"companies": [
+"Stillfront"
+],
+"kind": "news",
+"cause": "Dividend or buyback",
+"effect": 0,
+"effects": {
+"Stillfront": 0
+}
+},
+{
 "id": "2fe5455635a7",
 "title": "Tesla Stock (TSLA) May Have Become Too Expensive Even for Elon Musk",
 "url": "https://finance.yahoo.com/markets/stocks/articles/tesla-stock-tsla-may-become-214100762.html?.tsrc=rss",
@@ -50,6 +88,24 @@
 "effect": 0,
 "effects": {
 "Tesla": 0
+}
+},
+{
+"id": "c1792cf3f432",
+"title": "Stock Market Today: Nasdaq Reverses Higher As U.S. Shutdown Looms; Nvidia 10-Q On Watch",
+"url": "https://finance.yahoo.com/m/a2a43f41-6242-376e-8a19-f71f91ed563c/stock-market-today%3A-nasdaq.html?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-09T21:40:46Z",
+"seen": "2026-12-09T22:04:49Z",
+"companies": [
+"Nvidia"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Nvidia": 0
 }
 },
 {
@@ -6810,85 +6866,6 @@
 "effects": {
 "Boliden": -1
 }
-},
-{
-"id": "3a1209ef03a8",
-"title": "STIGER I ÖPPNINGEN, TELE2 I TOPP, OMXS30 +0,2%",
-"url": "https://www.placera.se/telegram/borsen-stiger-i-oppningen-tele2-i-topp-omxs30-0-2-20261209",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-09T08:54:38Z",
-"seen": "2026-12-09T09:32:50Z",
-"companies": [
-"Tele2 B",
-"Broadcom",
-"Boliden",
-"SSAB B",
-"Munters",
-"Lundin Gold",
-"Securitas B",
-"Devyser Diagnostics",
-"Paradox Interactive",
-"Inwido",
-"Nvidia",
-"EQT",
-"Storytel B",
-"Lyko",
-"Atrium Ljungberg B"
-],
-"kind": "news",
-"cause": "Share move",
-"effect": 1,
-"effects": {
-"Tele2 B": 1,
-"Broadcom": 1,
-"Boliden": 1,
-"SSAB B": 1,
-"Munters": 1,
-"Lundin Gold": 1,
-"Securitas B": 1,
-"Devyser Diagnostics": 1,
-"Paradox Interactive": 1,
-"Inwido": 1,
-"Nvidia": 1,
-"EQT": 1,
-"Storytel B": 1,
-"Lyko": 1,
-"Atrium Ljungberg B": 1
-}
-},
-{
-"id": "c141493310a6",
-"title": "Northern Star föll tungt efter att Gold Fields dragit tillbaka miljardbud",
-"url": "https://www.placera.se/telegram/northern-star-foll-tungt-efter-att-gold-fields-dragit-tillbaka-miljardbud-20261209",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-09T08:52:42Z",
-"seen": "2026-12-09T09:32:50Z",
-"companies": [],
-"kind": "news",
-"cause": "Share move",
-"effect": -1,
-"effects": {}
-},
-{
-"id": "65a49f3095f7",
-"title": "JP Morgan inleder bevakning på EQT med undervikt och riktkurs 284 kronor",
-"url": "https://www.placera.se/telegram/eqt-jp-morgan-inleder-bevakning-pa-eqt-med-undervikt-och-riktkurs-284-kronor-20261209",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-09T08:52:30Z",
-"seen": "2026-12-09T09:32:50Z",
-"companies": [
-"EQT"
-],
-"summary": "JP Morgan started covering EQT with underweight, target 284 kr. The share is at 303 kr, 6% above the target.",
-"kind": "rating",
-"cause": "Analyst rating",
-"effect": -1,
-"effects": {
-"EQT": -1
-}
 }
 ],
 "ratings": [
@@ -9603,11 +9580,6 @@
 "issuer": "Xvivo Perfusion Aktiebolag",
 "prev": 8.83,
 "changed": "2026-12-09"
-},
-"C-rad": {
-"pct": 0.1,
-"date": "2026-12-09",
-"issuer": "C-Rad AB"
 },
 "Electrolux B": {
 "pct": 9.1,
@@ -13441,6 +13413,6 @@
 "sell": 0
 }
 },
-"fiAt": "2026-12-09T21:49:51Z",
-"checked": "2026-12-09T21:00:00Z"
+"fiAt": "2026-12-09T22:04:49Z",
+"checked": "2026-12-09T22:00:00Z"
 }
