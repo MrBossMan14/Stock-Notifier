@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-09T20:10:45Z",
+"updated": "2026-12-09T20:20:33Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -11,9 +11,11 @@
 "gnews-target": "ok 10 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-upgrade": "ok 9 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-cover": "ok 11 from https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-market": "ok 26 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-market": "ok 25 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
-"yahoo": "ok 19"
+"yahoo": "ok 19",
+"fi-insiders": "ok 50",
+"fi-shorts": "ok 331"
 },
 "news": [
 {
@@ -136,6 +138,24 @@
 "effect": 0,
 "effects": {
 "Alphabet": 0
+}
+},
+{
+"id": "104da8696026",
+"title": "Samsung to Buy Modexus, SpaceX-Tesla Merger Nixed",
+"url": "https://finance.yahoo.com/video/samsung-buy-modexus-spacex-tesla-192633631.html?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-09T19:26:33Z",
+"seen": "2026-12-09T20:20:33Z",
+"companies": [
+"Tesla"
+],
+"kind": "news",
+"cause": "Deal or takeover",
+"effect": 0,
+"effects": {
+"Tesla": 0
 }
 },
 {
@@ -1589,6 +1609,20 @@
 "effects": {
 "Spotify": 1
 }
+},
+{
+"id": "4252ffacc8e8",
+"title": "Ljusgrön öppning på Stockholmsbörsen",
+"url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBfTGJNWFNXU3RaWmQwU2g4elpjLXF3alI4Zk9xX09UN1lrdkVrdDJVZmVpb2NDWUJ1eElkOVBqWGEyTkZxSy1nN1NaSWVWU3dKVnVCRmpJYkRUdFFjZV85TE1fN3E?oc=5",
+"source": "EFN",
+"sourceId": "gnews-market",
+"time": "2026-12-09T15:22:48Z",
+"seen": "2026-12-09T20:20:33Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {}
 },
 {
 "id": "c29b12f3eeb1",
@@ -6825,38 +6859,6 @@
 "effects": {
 "Storytel B": -1
 }
-},
-{
-"id": "c72132707d52",
-"title": "Public services fastighetsbolag lånar – bankskulden fyrdubblad",
-"url": "https://www.realtid.se/fastigheter/public-services-fastighetsbolag-lanar-bankskulden-fyrdubblad/",
-"source": "Realtid (Finwire)",
-"sourceId": "realtid",
-"time": "2026-12-09T08:23:06Z",
-"seen": "2026-12-09T09:32:50Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {}
-},
-{
-"id": "76857e67e747",
-"title": "SB1 inleder bevakning av Skistar med neutral - rekordresultat väntas men begränsad uppsida",
-"url": "https://www.placera.se/telegram/skistar-sb1-inleder-bevakning-av-skistar-med-neutral-rekordresultat-vantas-men-begransad-uppsida-20261209",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-09T08:22:59Z",
-"seen": "2026-12-09T09:32:50Z",
-"companies": [
-"Skistar B"
-],
-"kind": "news",
-"cause": "Analyst view",
-"effect": 0,
-"effects": {
-"Skistar B": 0
-}
 }
 ],
 "ratings": [
@@ -9444,6 +9446,25 @@
 }
 ],
 "shorts": {
+"Terranet": {
+"pct": 0.42,
+"date": "2026-11-11",
+"issuer": "Terranet Holding AB",
+"prev": 0.58,
+"changed": "2026-12-09"
+},
+"Xvivo Perfusion": {
+"pct": 8.93,
+"date": "2026-12-08",
+"issuer": "Xvivo Perfusion Aktiebolag",
+"prev": 8.83,
+"changed": "2026-12-09"
+},
+"C-rad": {
+"pct": 0.1,
+"date": "2026-12-09",
+"issuer": "C-Rad AB"
+},
 "Electrolux B": {
 "pct": 9.1,
 "date": "2026-12-08",
@@ -10072,13 +10093,6 @@
 "date": "2026-12-07",
 "issuer": "Immunovia AB (publ)"
 },
-"Xvivo Perfusion": {
-"pct": 8.83,
-"date": "2026-12-07",
-"issuer": "Xvivo Perfusion Aktiebolag",
-"prev": 8.93,
-"changed": "2026-12-09"
-},
 "Tobii": {
 "pct": 4.13,
 "date": "2026-12-07",
@@ -10273,13 +10287,6 @@
 "pct": 3.77,
 "date": "2026-12-07",
 "issuer": "Minesto AB"
-},
-"Terranet": {
-"pct": 0.58,
-"date": "2026-12-07",
-"issuer": "Terranet Holding AB",
-"prev": 0.42,
-"changed": "2026-12-09"
 },
 "Industrivarden C": {
 "pct": 2.09,
@@ -11268,6 +11275,22 @@
 }
 },
 "shortChanges": [
+{
+"id": "2b50deec1346",
+"name": "Xvivo Perfusion",
+"from": 8.83,
+"to": 8.93,
+"date": "2026-12-08",
+"seen": "2026-12-09T20:20:33Z"
+},
+{
+"id": "5aac0ae16541",
+"name": "Terranet",
+"from": 0.58,
+"to": 0.42,
+"date": "2026-11-11",
+"seen": "2026-12-09T20:20:33Z"
+},
 {
 "id": "ab416c04bd01",
 "name": "Terranet",
@@ -13270,6 +13293,6 @@
 "sell": 0
 }
 },
-"fiAt": "2026-12-09T20:05:37Z",
+"fiAt": "2026-12-09T20:20:33Z",
 "checked": "2026-12-09T20:00:00Z"
 }
