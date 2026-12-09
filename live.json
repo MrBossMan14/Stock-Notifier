@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-09T12:00:35Z",
+"updated": "2026-12-09T12:05:26Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -11,11 +11,79 @@
 "gnews-target": "ok 9 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-upgrade": "ok 9 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-cover": "ok 10 from https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-market": "ok 27 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-market": "ok 26 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
-"yahoo": "ok 20"
+"yahoo": "ok 20",
+"fi-insiders": "TimeoutError: The read operation timed out",
+"fi-shorts": "ok 331"
 },
 "news": [
+{
+"id": "98894bfd49bd",
+"title": "Munters stärkt av sektornyhet, OMXS30-index oförändrat",
+"url": "https://www.placera.se/telegram/munters-starkt-av-sektornyhet-omxs30-index-oforandrat-20261209",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-09T12:01:53Z",
+"seen": "2026-12-09T12:05:26Z",
+"companies": [
+"Munters"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Munters": 0
+}
+},
+{
+"id": "438db7610894",
+"title": "Lannebo Mixfond Offensiv ökade 2,1 procent i november - tog in Sagax i portföljen",
+"url": "https://www.placera.se/telegram/lannebo-mixfond-offensiv-lannebo-mixfond-offensiv-okade-2-1-procent-i-november-tog-in-sagax-i-portfoljen-20261209",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-09T12:01:00Z",
+"seen": "2026-12-09T12:05:26Z",
+"companies": [
+"Sagax B",
+"Lannebo Mixfond Offensiv"
+],
+"kind": "news",
+"cause": "News",
+"effect": 1,
+"effects": {
+"Sagax B": 0,
+"Lannebo Mixfond Offensiv": 1
+}
+},
+{
+"id": "29914726e568",
+"title": "Amerikanska bolåneansökningar sjönk 0,8 procent under förra veckan",
+"url": "https://www.placera.se/telegram/amerikanska-bolaneansokningar-sjonk-0-8-procent-under-forra-veckan-20261209",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-09T12:00:31Z",
+"seen": "2026-12-09T12:05:26Z",
+"companies": [],
+"kind": "news",
+"cause": "Share move",
+"effect": -1,
+"effects": {}
+},
+{
+"id": "dc5e6b33a7d6",
+"title": "Konsumentpriserna i Mexiko ökade mindre än väntat i årstakt i november",
+"url": "https://www.placera.se/telegram/konsumentpriserna-i-mexiko-okade-mindre-an-vantat-i-arstakt-i-november-20261209",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-09T12:00:27Z",
+"seen": "2026-12-09T12:05:26Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": 1,
+"effects": {}
+},
 {
 "id": "a5921dce9e09",
 "title": "Ukraina bedömer försvarsbehovet till 150 miljarder euro 2027",
@@ -43,6 +111,42 @@
 "cause": "News",
 "effect": 0,
 "effects": {}
+},
+{
+"id": "b07b384f69a1",
+"title": "Nvidia Has Given Up Nearly All of Its Gains Since Jensen Huang Came Back as CEO. Is This the Buying Opportunity of a Lifetime?",
+"url": "https://www.fool.com/investing/2026/12/09/nvidia-has-given-up-nearly-all-of-its-gains-since-jensen-huang-came-back-as-ceo-is-this-the-buying-opportunity-of-a-lifetime/?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-09T11:50:02Z",
+"seen": "2026-12-09T12:05:26Z",
+"companies": [
+"Nvidia"
+],
+"kind": "news",
+"cause": "Management change",
+"effect": 1,
+"effects": {
+"Nvidia": 1
+}
+},
+{
+"id": "454c04db24d8",
+"title": "Warren Buffett Wanted 90% of His Wife's Inheritance in an S&P 500 Index Fund. Is Berkshire Hathaway Stock Still Worth Owning?",
+"url": "https://www.fool.com/investing/2026/12/09/warren-buffett-wanted-90-of-his-wifes-inheritance-in-an-sp-500-index-fund-is-berkshire-hathaway-stock-still-worth-owning/?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-09T11:50:02Z",
+"seen": "2026-12-09T12:05:26Z",
+"companies": [
+"Berkshire Hathaway B"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Berkshire Hathaway B": 0
+}
 },
 {
 "id": "619dc29f5bc3",
@@ -354,6 +458,24 @@
 "Alphabet": 1,
 "Alphabet Pref B": 1,
 "Alphabet Pref A": 1
+}
+},
+{
+"id": "68110131205f",
+"title": "Axios Co-Founder: “97% of the Country Right Now Doesn’t Pay a Penny for AI.” That’s Microsoft’s Real Problem",
+"url": "https://www.tikr.com/blog/axios-co-founder-97-of-the-country-right-now-doesnt-pay-a-penny-for-ai-thats-microsofts-real-problem?ref=yahoofinance&tlnk=yf-261209-jrmv9prc&.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-09T11:20:24Z",
+"seen": "2026-12-09T12:05:26Z",
+"companies": [
+"Microsoft"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Microsoft": 0
 }
 },
 {
@@ -6797,134 +6919,6 @@
 "effects": {
 "Nvidia": 0
 }
-},
-{
-"id": "dc1b442cd740",
-"title": "Tesla-SpaceX merger collapse catches investors off guard, UBS says",
-"url": "https://www.proactiveinvestors.com/companies/news/1103184/tesla-spacex-merger-collapse-catches-investors-off-guard-ubs-says-1103184.html?.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-08T20:15:00Z",
-"seen": "2026-12-08T20:50:20Z",
-"companies": [
-"Tesla"
-],
-"kind": "news",
-"cause": "Deal or takeover",
-"effect": 0,
-"effects": {
-"Tesla": 0
-}
-},
-{
-"id": "15e8caff38d1",
-"title": "Google Is “Not Monetizing Those Searches” Like Web Searches, Warns M.G. Siegler. That’s a Problem for Alphabet",
-"url": "https://www.tikr.com/blog/google-is-not-monetizing-those-searches-like-web-searches-warns-m-g-siegler-thats-a-problem-for-alphabet?ref=yahoofinance&tlnk=yf-261208-pv29h7c3&.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-08T20:13:35Z",
-"seen": "2026-12-08T20:50:20Z",
-"companies": [
-"Alphabet"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Alphabet": 0
-}
-},
-{
-"id": "d346797f298d",
-"title": "Nu ska Volvo Cars in på Stockholmsbörsen",
-"url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOaGlmWGZpOFl4SjRzbTlPeWpuSEVkcVVlV3lKWEtzQXlESVR2VUVnWmd2TUtMNkJxZUphSWt1MzNVOVkzOXRmbUNtWWxMblEydHlqeEJ6OHdaRXRaUEIxZ2ZEZDNDbFMyU0NiVG9RZ1NLMjVXM0RDRFNOeXo0akJzMXptS3Nva2FRRHFpUGVQUjdVeHc?oc=5",
-"source": "TV4 Nyheterna",
-"sourceId": "gnews-market",
-"time": "2026-12-08T20:11:36Z",
-"seen": "2026-12-08T21:44:27Z",
-"companies": [
-"Volvo A"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Volvo A": 0
-}
-},
-{
-"id": "7820d8850ec4",
-"title": "Amazon Stock Climbs as Same-Day Grocery Delivery Expands to 3,000 U.S. Cities",
-"url": "https://finance.yahoo.com/markets/stocks/articles/amazon-stock-climbs-same-day-201010837.html?.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-08T20:10:10Z",
-"seen": "2026-12-08T20:50:20Z",
-"companies": [
-"Amazon"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Amazon": 0
-}
-},
-{
-"id": "aeaa9a2f9397",
-"title": "FORTSATT MYNDIGHETSGRANSKNING",
-"url": "https://www.placera.se/telegram/citigroup-fortsatt-myndighetsgranskning-aktien-sjunker-20261208",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-08T20:10:02Z",
-"seen": "2026-12-08T20:26:59Z",
-"companies": [
-"Citigroup",
-"Citigroup Pref II"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Citigroup": 0,
-"Citigroup Pref II": 0
-}
-},
-{
-"id": "e704ec962f5b",
-"title": "Interesting fact: Nvidia took Enron’s place on the S&P 500",
-"url": "https://finance.yahoo.com/markets/stocks/articles/interesting-fact-nvidia-took-enron-200846660.html?.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-08T20:08:46Z",
-"seen": "2026-12-08T20:50:20Z",
-"companies": [
-"Nvidia"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Nvidia": 0
-}
-},
-{
-"id": "156f143e4bfb",
-"title": "Tesla Merger Talks With SpaceX Ending May Shift Investor Focus to Automaking, UBS Says",
-"url": "https://finance.yahoo.com/markets/stocks/articles/tesla-merger-talks-spacex-ending-200441160.html?.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-08T20:04:41Z",
-"seen": "2026-12-08T20:17:21Z",
-"companies": [
-"Tesla"
-],
-"kind": "news",
-"cause": "Deal or takeover",
-"effect": 0,
-"effects": {
-"Tesla": 0
-}
 }
 ],
 "ratings": [
@@ -8617,6 +8611,20 @@
 }
 ],
 "shorts": {
+"Nibe Industrier": {
+"pct": 6.08,
+"date": "2026-12-08",
+"issuer": "NIBE Industrier AB",
+"prev": 5.99,
+"changed": "2026-12-09"
+},
+"Saab B": {
+"pct": 1.91,
+"date": "2026-12-08",
+"issuer": "SAAB Aktiebolag",
+"prev": 1.8,
+"changed": "2026-12-09"
+},
 "Hanza": {
 "pct": 1.3,
 "date": "2026-12-08",
@@ -8631,13 +8639,6 @@
 "prev": 10.13,
 "changed": "2026-12-09"
 },
-"Beijer Ref B": {
-"pct": 7.78,
-"date": "2026-12-08",
-"issuer": "Beijer Ref AB (publ)",
-"prev": 7.89,
-"changed": "2026-12-09"
-},
 "Munters": {
 "pct": 7.78,
 "date": "2026-12-08",
@@ -8650,41 +8651,6 @@
 "date": "2026-12-07",
 "issuer": "Oncopeptides AB",
 "prev": 2.12,
-"changed": "2026-12-09"
-},
-"Castellum": {
-"pct": 7.24,
-"date": "2026-12-08",
-"issuer": "Castellum Aktiebolag",
-"prev": 7.15,
-"changed": "2026-12-09"
-},
-"Cantargia": {
-"pct": 1.74,
-"date": "2026-12-08",
-"issuer": "CANTARGIA AB",
-"prev": 1.61,
-"changed": "2026-12-09"
-},
-"SCA B": {
-"pct": 8.17,
-"date": "2026-12-08",
-"issuer": "Svenska Cellulosa Aktiebolaget SCA",
-"prev": 8.16,
-"changed": "2026-12-09"
-},
-"SKF B": {
-"pct": 7.73,
-"date": "2026-12-08",
-"issuer": "Aktiebolaget SKF",
-"prev": 7.68,
-"changed": "2026-12-09"
-},
-"Elekta B": {
-"pct": 15.16,
-"date": "2026-12-08",
-"issuer": "Elekta AB (publ)",
-"prev": 15.07,
 "changed": "2026-12-09"
 },
 "Swedish Orphan Biovitrum": {
@@ -8736,6 +8702,13 @@
 "prev": 2.95,
 "changed": "2026-12-09"
 },
+"Storskogen": {
+"pct": 1.95,
+"date": "2026-12-08",
+"issuer": "Storskogen Group AB (publ)",
+"prev": 1.85,
+"changed": "2026-12-09"
+},
 "Hemnet": {
 "pct": 12.99,
 "date": "2026-12-08",
@@ -8771,11 +8744,32 @@
 "prev": 14.07,
 "changed": "2026-12-09"
 },
+"SCA B": {
+"pct": 8.17,
+"date": "2026-12-08",
+"issuer": "Svenska Cellulosa Aktiebolaget SCA",
+"prev": 8.16,
+"changed": "2026-12-09"
+},
+"Elekta B": {
+"pct": 15.07,
+"date": "2026-12-08",
+"issuer": "Elekta AB (publ)",
+"prev": 15.16,
+"changed": "2026-12-09"
+},
 "Ericsson B": {
 "pct": 2.63,
 "date": "2026-12-07",
 "issuer": "Telefonaktiebolaget LM Ericsson",
 "prev": 2.73,
+"changed": "2026-12-09"
+},
+"Essity B": {
+"pct": 4.26,
+"date": "2026-12-08",
+"issuer": "Essity Aktiebolag (publ)",
+"prev": 4.2,
 "changed": "2026-12-09"
 },
 "Jm": {
@@ -8855,6 +8849,41 @@
 "prev": 2.15,
 "changed": "2026-12-09"
 },
+"Mips": {
+"pct": 9.73,
+"date": "2026-12-08",
+"issuer": "Mips AB",
+"prev": 9.72,
+"changed": "2026-12-09"
+},
+"SKF B": {
+"pct": 7.68,
+"date": "2026-12-07",
+"issuer": "Aktiebolaget SKF",
+"prev": 7.73,
+"changed": "2026-12-09"
+},
+"Mycronic": {
+"pct": 0.84,
+"date": "2026-12-08",
+"issuer": "Mycronic AB (publ)",
+"prev": 0.75,
+"changed": "2026-12-09"
+},
+"Trelleborg B": {
+"pct": 1.09,
+"date": "2026-12-08",
+"issuer": "Trelleborg AB",
+"prev": 1.03,
+"changed": "2026-12-09"
+},
+"Klaria Pharma": {
+"pct": 0.96,
+"date": "2026-10-16",
+"issuer": "Klaria Pharma Holding AB (publ)",
+"prev": 1.44,
+"changed": "2026-12-09"
+},
 "Studsvik": {
 "pct": 3.4,
 "date": "2026-12-08",
@@ -8881,6 +8910,13 @@
 "date": "2026-12-08",
 "issuer": "Rusta AB (publ)",
 "prev": 1.05,
+"changed": "2026-12-09"
+},
+"Volvo Car B": {
+"pct": 4.23,
+"date": "2026-12-08",
+"issuer": "Volvo Car AB",
+"prev": 4.13,
 "changed": "2026-12-09"
 },
 "Xspray Pharma": {
@@ -8932,13 +8968,6 @@
 "prev": 0.3,
 "changed": "2026-12-08"
 },
-"Mips": {
-"pct": 9.72,
-"date": "2026-12-07",
-"issuer": "Mips AB",
-"prev": 9.73,
-"changed": "2026-12-09"
-},
 "Lime Technologies": {
 "pct": 0.99,
 "date": "2026-11-26",
@@ -8948,13 +8977,6 @@
 "pct": 0.43,
 "date": "2026-12-08",
 "issuer": "Gapwaves AB"
-},
-"Klaria Pharma": {
-"pct": 1.44,
-"date": "2026-10-16",
-"issuer": "Klaria Pharma Holding AB (publ)",
-"prev": 0.96,
-"changed": "2026-12-09"
 },
 "White Pearl Technology": {
 "pct": 0.51,
@@ -9126,13 +9148,6 @@
 "date": "2026-12-07",
 "issuer": "Hacksaw AB"
 },
-"Volvo Car B": {
-"pct": 4.13,
-"date": "2026-12-08",
-"issuer": "Volvo Car AB",
-"prev": 4.23,
-"changed": "2026-12-09"
-},
 "Rvrc": {
 "pct": 2.67,
 "date": "2026-12-07",
@@ -9168,13 +9183,6 @@
 "date": "2026-12-07",
 "issuer": "Wihlborgs Fastigheter AB"
 },
-"Essity B": {
-"pct": 4.2,
-"date": "2026-12-07",
-"issuer": "Essity Aktiebolag (publ)",
-"prev": 4.26,
-"changed": "2026-12-09"
-},
 "Modern Times Mtg": {
 "pct": 3.08,
 "date": "2026-12-07",
@@ -9199,6 +9207,13 @@
 "pct": 0.68,
 "date": "2026-12-07",
 "issuer": "Arjo AB (publ)"
+},
+"Castellum": {
+"pct": 7.15,
+"date": "2026-12-07",
+"issuer": "Castellum Aktiebolag",
+"prev": 7.24,
+"changed": "2026-12-09"
 },
 "Bonesupport": {
 "pct": 3.35,
@@ -9285,6 +9300,13 @@
 "date": "2026-12-04",
 "issuer": "Guldbrev Holding AB (publ)"
 },
+"Beijer Ref B": {
+"pct": 7.89,
+"date": "2026-12-07",
+"issuer": "Beijer Ref AB (publ)",
+"prev": 7.78,
+"changed": "2026-12-09"
+},
 "Orexo": {
 "pct": 0.94,
 "date": "2026-12-04",
@@ -9334,11 +9356,6 @@
 "pct": 0.6,
 "date": "2026-12-04",
 "issuer": "Enea Aktiebolag"
-},
-"Nibe Industrier": {
-"pct": 5.99,
-"date": "2026-12-04",
-"issuer": "NIBE Industrier AB"
 },
 "Cheffelo": {
 "pct": 0.77,
@@ -9530,11 +9547,6 @@
 "date": "2026-12-03",
 "issuer": "Gruvaktiebolaget Viscaria"
 },
-"Saab B": {
-"pct": 1.8,
-"date": "2026-12-03",
-"issuer": "SAAB Aktiebolag"
-},
 "Handelsbanken A": {
 "pct": 3.41,
 "date": "2026-12-02",
@@ -9715,6 +9727,13 @@
 "date": "2026-11-25",
 "issuer": "AAC Clyde Space AB"
 },
+"Cantargia": {
+"pct": 1.61,
+"date": "2026-12-01",
+"issuer": "CANTARGIA AB",
+"prev": 1.74,
+"changed": "2026-12-09"
+},
 "Bico": {
 "pct": 0.71,
 "date": "2026-12-01",
@@ -9785,13 +9804,6 @@
 "date": "2026-11-13",
 "issuer": "IRLAB Therapeutics AB"
 },
-"Trelleborg B": {
-"pct": 1.03,
-"date": "2026-11-30",
-"issuer": "Trelleborg AB",
-"prev": 1.09,
-"changed": "2026-12-09"
-},
 "Ratos B": {
 "pct": 0.3,
 "date": "2026-06-02",
@@ -9801,13 +9813,6 @@
 "pct": 1.48,
 "date": "2026-11-26",
 "issuer": "BioArctic AB"
-},
-"Storskogen": {
-"pct": 1.85,
-"date": "2026-11-30",
-"issuer": "Storskogen Group AB (publ)",
-"prev": 1.95,
-"changed": "2026-12-09"
 },
 "Senzime ( .)": {
 "pct": 0.2,
@@ -9903,13 +9908,6 @@
 "pct": 0.62,
 "date": "2026-08-28",
 "issuer": "Synsam AB (publ)"
-},
-"Mycronic": {
-"pct": 0.75,
-"date": "2026-11-23",
-"issuer": "Mycronic AB (publ)",
-"prev": 0.84,
-"changed": "2026-12-09"
 },
 "Zinzino": {
 "pct": 1.37,
@@ -10378,6 +10376,118 @@
 }
 },
 "shortChanges": [
+{
+"id": "2609bf01d0d3",
+"name": "Cantargia",
+"from": 1.74,
+"to": 1.61,
+"date": "2026-12-01",
+"seen": "2026-12-09T12:05:26Z"
+},
+{
+"id": "d3f7a64af692",
+"name": "Beijer Ref B",
+"from": 7.78,
+"to": 7.89,
+"date": "2026-12-07",
+"seen": "2026-12-09T12:05:26Z"
+},
+{
+"id": "3154f6683d5a",
+"name": "Castellum",
+"from": 7.24,
+"to": 7.15,
+"date": "2026-12-07",
+"seen": "2026-12-09T12:05:26Z"
+},
+{
+"id": "532f068971ca",
+"name": "Volvo Car B",
+"from": 4.13,
+"to": 4.23,
+"date": "2026-12-08",
+"seen": "2026-12-09T12:05:26Z"
+},
+{
+"id": "7034cb1f3425",
+"name": "Klaria Pharma",
+"from": 1.44,
+"to": 0.96,
+"date": "2026-10-16",
+"seen": "2026-12-09T12:05:26Z"
+},
+{
+"id": "8ab83c143a8a",
+"name": "Trelleborg B",
+"from": 1.03,
+"to": 1.09,
+"date": "2026-12-08",
+"seen": "2026-12-09T12:05:26Z"
+},
+{
+"id": "aabc7c8d95bb",
+"name": "Mycronic",
+"from": 0.75,
+"to": 0.84,
+"date": "2026-12-08",
+"seen": "2026-12-09T12:05:26Z"
+},
+{
+"id": "43bd2808cfd9",
+"name": "SKF B",
+"from": 7.73,
+"to": 7.68,
+"date": "2026-12-07",
+"seen": "2026-12-09T12:05:26Z"
+},
+{
+"id": "2acb84c6785a",
+"name": "Mips",
+"from": 9.72,
+"to": 9.73,
+"date": "2026-12-08",
+"seen": "2026-12-09T12:05:26Z"
+},
+{
+"id": "c157382f682f",
+"name": "Essity B",
+"from": 4.2,
+"to": 4.26,
+"date": "2026-12-08",
+"seen": "2026-12-09T12:05:26Z"
+},
+{
+"id": "15cef710b4ce",
+"name": "Elekta B",
+"from": 15.16,
+"to": 15.07,
+"date": "2026-12-08",
+"seen": "2026-12-09T12:05:26Z"
+},
+{
+"id": "2d7944e436bb",
+"name": "Storskogen",
+"from": 1.85,
+"to": 1.95,
+"date": "2026-12-08",
+"seen": "2026-12-09T12:05:26Z"
+},
+{
+"id": "a87a8aa7373a",
+"name": "Saab B",
+"from": 1.8,
+"to": 1.91,
+"date": "2026-12-08",
+"seen": "2026-12-09T12:05:26Z"
+},
+{
+"id": "74c3132c76b7",
+"name": "Nibe Industrier",
+"from": 5.99,
+"to": 6.08,
+"date": "2026-12-08",
+"seen": "2026-12-09T12:05:26Z"
+},
 {
 "id": "853a15c33460",
 "name": "Mycronic",
@@ -11452,6 +11562,6 @@
 "sell": 0
 }
 },
-"fiAt": "2026-12-09T11:50:24Z",
+"fiAt": "2026-12-09T12:05:26Z",
 "checked": "2026-12-09T12:00:00Z"
 }
