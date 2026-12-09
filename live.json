@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-09T11:34:43Z",
+"updated": "2026-12-09T11:40:40Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -13,11 +13,41 @@
 "gnews-cover": "ok 10 from https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-market": "ok 26 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
-"yahoo": "ok 17",
-"fi-insiders": "TimeoutError: The read operation timed out",
-"fi-shorts": "ok 331"
+"yahoo": "ok 18"
 },
 "news": [
+{
+"id": "b678378c182c",
+"title": "Tiktok får böter i Australien – första ingripandet under nya sociala medier-lagen",
+"url": "https://www.placera.se/telegram/tiktok-far-boter-i-australien-forsta-ingripandet-under-nya-sociala-medier-lagen-20261209",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-09T11:37:18Z",
+"seen": "2026-12-09T11:40:40Z",
+"companies": [],
+"kind": "news",
+"cause": "Legal or probe",
+"effect": -1,
+"effects": {}
+},
+{
+"id": "683d24952ab5",
+"title": "Spotify Cuts Workforce by 5% to Simplify Organizational Structure, Operations",
+"url": "https://finance.yahoo.com/media-advertising/articles/spotify-cuts-workforce-5-simplify-113431520.html?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-09T11:34:31Z",
+"seen": "2026-12-09T11:40:40Z",
+"companies": [
+"Spotify"
+],
+"kind": "news",
+"cause": "News",
+"effect": -1,
+"effects": {
+"Spotify": -1
+}
+},
 {
 "id": "a6edbb810775",
 "title": "ECB:s Nagel: Inflationen kan nå sin topp under första kvartalet 2027",
@@ -82,6 +112,24 @@
 "effect": 1,
 "effects": {
 "Lannebo Europa Småbolag A SEK": 1
+}
+},
+{
+"id": "5566e9fe257b",
+"title": "Nvidia Stock Slips as DOJ Expands $2.5 Billion Chip Diversion Case",
+"url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-stock-slips-doj-expands-112930425.html?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-09T11:29:30Z",
+"seen": "2026-12-09T11:40:40Z",
+"companies": [
+"Nvidia"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Nvidia": 0
 }
 },
 {
@@ -349,6 +397,24 @@
 }
 },
 {
+"id": "c441c73e05d6",
+"title": "Spotify Cuts 5% of Workforce as Part of Restructuring and Proposes Further Job Reductions in 2027",
+"url": "https://investorshub.advfn.com/market-news/article/41517/spotify-cuts-5-of-workforce-as-part-of-restructuring-and-proposes-further-job-reductions-in-2027?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-09T11:05:44Z",
+"seen": "2026-12-09T11:40:40Z",
+"companies": [
+"Spotify"
+],
+"kind": "news",
+"cause": "Cost cuts",
+"effect": -1,
+"effects": {
+"Spotify": -1
+}
+},
+{
 "id": "5aa939e03265",
 "title": "Detaljhandelsförsäljningen i Sydafrika ökade mindre än väntat i årstakt i oktober",
 "url": "https://www.placera.se/telegram/detaljhandelsforsaljningen-i-sydafrika-okade-mindre-an-vantat-i-arstakt-i-oktober-20261209",
@@ -371,13 +437,17 @@
 "time": "2026-12-09T11:04:15Z",
 "seen": "2026-12-09T11:34:43Z",
 "companies": [
-"Alphabet"
+"Alphabet",
+"Alphabet Pref B",
+"Alphabet Pref A"
 ],
 "kind": "news",
 "cause": "News",
 "effect": 0,
 "effects": {
-"Alphabet": 0
+"Alphabet": 0,
+"Alphabet Pref B": 0,
+"Alphabet Pref A": 0
 }
 },
 {
@@ -533,13 +603,15 @@
 "time": "2026-12-09T10:54:00Z",
 "seen": "2026-12-09T11:34:43Z",
 "companies": [
-"Apple"
+"Apple",
+"Spotify"
 ],
 "kind": "news",
 "cause": "News",
 "effect": 0,
 "effects": {
-"Apple": 0
+"Apple": 0,
+"Spotify": 0
 }
 },
 {
@@ -795,11 +867,15 @@
 "sourceId": "placera-wire",
 "time": "2026-12-09T10:29:59Z",
 "seen": "2026-12-09T11:34:43Z",
-"companies": [],
+"companies": [
+"Idun Industrier"
+],
 "kind": "news",
 "cause": "News",
 "effect": 0,
-"effects": {}
+"effects": {
+"Idun Industrier": 0
+}
 },
 {
 "id": "799abd0bba02",
@@ -891,11 +967,15 @@
 "sourceId": "placera-wire",
 "time": "2026-12-09T10:13:51Z",
 "seen": "2026-12-09T11:34:43Z",
-"companies": [],
+"companies": [
+"Devyser Diagnostics"
+],
 "kind": "news",
 "cause": "News",
 "effect": 0,
-"effects": {}
+"effects": {
+"Devyser Diagnostics": 0
+}
 },
 {
 "id": "9d362e950d3d",
@@ -1039,11 +1119,15 @@
 "sourceId": "placera-wire",
 "time": "2026-12-09T10:03:43Z",
 "seen": "2026-12-09T11:34:43Z",
-"companies": [],
+"companies": [
+"SEB A"
+],
 "kind": "news",
 "cause": "Management change",
 "effect": 0,
-"effects": {}
+"effects": {
+"SEB A": 0
+}
 },
 {
 "id": "f2d4aed28c46",
@@ -1067,11 +1151,15 @@
 "sourceId": "placera-wire",
 "time": "2026-12-09T10:01:49Z",
 "seen": "2026-12-09T11:34:43Z",
-"companies": [],
+"companies": [
+"SEB A"
+],
 "kind": "news",
 "cause": "Management change",
 "effect": 0,
-"effects": {}
+"effects": {
+"SEB A": 0
+}
 },
 {
 "id": "d979e2f818d9",
@@ -1113,11 +1201,15 @@
 "sourceId": "placera-wire",
 "time": "2026-12-09T09:58:14Z",
 "seen": "2026-12-09T10:02:32Z",
-"companies": [],
+"companies": [
+"BioInvent"
+],
 "kind": "news",
 "cause": "News",
 "effect": 0,
-"effects": {}
+"effects": {
+"BioInvent": 0
+}
 },
 {
 "id": "5b4387c6c385",
@@ -6838,74 +6930,6 @@
 "effect": 0,
 "effects": {
 "Nvidia": 0
-}
-},
-{
-"id": "fabc079b0a92",
-"title": "OLJAN UPP NÅGOT, BLANDADE METALLER",
-"url": "https://www.placera.se/telegram/ravaror-oljan-upp-nagot-blandade-metaller-tabell-20261208",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-08T19:36:02Z",
-"seen": "2026-12-08T19:57:40Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {}
-},
-{
-"id": "0203e4ba1d1c",
-"title": "Amazon Stocks Edge Higher as TD Cowen Names It Top 2027 Mega-Cap Internet Pick",
-"url": "https://finance.yahoo.com/markets/stocks/articles/amazon-stocks-edge-higher-td-192821247.html?.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-08T19:28:21Z",
-"seen": "2026-12-08T19:57:40Z",
-"companies": [
-"Amazon"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Amazon": 0
-}
-},
-{
-"id": "d44fa810761b",
-"title": "The SpaceX-Tesla Merger Is Off for Now, but Here's Why I Still Think It'll Happen",
-"url": "https://www.fool.com/investing/2026/12/08/the-spacex-tesla-merger-is-off-for-now-but-here-s-why-i-still-think-it-ll-happen/?.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-08T19:25:02Z",
-"seen": "2026-12-08T19:57:40Z",
-"companies": [
-"Tesla"
-],
-"kind": "news",
-"cause": "Deal or takeover",
-"effect": 0,
-"effects": {
-"Tesla": 0
-}
-},
-{
-"id": "cb02e958494b",
-"title": "Amazon.com vs. Walmart: What Revenue Trends Tell Investors About These Retail Giants",
-"url": "https://www.fool.com/coverage/charts/2026/12/08/amazon-com-vs-walmart-what-revenue-trends-tell-investors-about-these-retail-giants/?.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-08T19:24:15Z",
-"seen": "2026-12-08T19:57:40Z",
-"companies": [
-"Amazon"
-],
-"kind": "news",
-"cause": "Quarterly report",
-"effect": 0,
-"effects": {
-"Amazon": 0
 }
 }
 ],
