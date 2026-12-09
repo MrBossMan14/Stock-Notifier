@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-09T17:31:18Z",
+"updated": "2026-12-09T17:36:14Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -8,14 +8,70 @@
 "affarsvarlden": "HTTPError: HTTP Error 404: Not Found (https://www.affarsvarlden.se/rss)",
 "borsvarlden": "HTTPError: HTTP Error 404: Not Found (https://borsvarlden.com/feed.xml)",
 "gnews-ratings": "ok 9 from https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-target": "HTTPError: HTTP Error 429: Too Many Requests (https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv)",
+"gnews-target": "ok 10 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-upgrade": "ok 9 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-cover": "ok 11 from https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-market": "HTTPError: HTTP Error 429: Too Many Requests (https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv)",
+"gnews-market": "ok 25 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
-"yahoo": "ok 19"
+"yahoo": "ok 19",
+"fi-insiders": "ok 50",
+"fi-shorts": "ok 330"
 },
 "news": [
+{
+"id": "a2257ecd9d4d",
+"title": "Meta Gets Unwelcome Legal Verdict From European Court",
+"url": "https://finance.yahoo.com/media-advertising/articles/meta-gets-unwelcome-legal-verdict-172203569.html?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-09T17:22:03Z",
+"seen": "2026-12-09T17:36:14Z",
+"companies": [
+"Meta"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Meta": 0
+}
+},
+{
+"id": "51620f8c513f",
+"title": "Veteran Economist Drops Surprising Verdict on Nvidia Stock",
+"url": "https://finance.yahoo.com/markets/stocks/articles/veteran-economist-drops-surprising-verdict-171820466.html?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-09T17:18:20Z",
+"seen": "2026-12-09T17:36:14Z",
+"companies": [
+"Nvidia"
+],
+"kind": "news",
+"cause": "Share move",
+"effect": -1,
+"effects": {
+"Nvidia": -1
+}
+},
+{
+"id": "2b151cfd31c2",
+"title": "Google's Quantum Computing Bet Just Took a Commercial Turn",
+"url": "https://finance.yahoo.com/technology/ai/articles/googles-quantum-computing-bet-just-171718709.html?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-09T17:17:18Z",
+"seen": "2026-12-09T17:36:14Z",
+"companies": [
+"Alphabet"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Alphabet": 0
+}
+},
 {
 "id": "7ceee656336a",
 "title": "Google Quantum Computing Push Advances With MIT Deal. IBM On Deck.",
@@ -50,6 +106,24 @@
 "effect": 0,
 "effects": {
 "Amazon": 0
+}
+},
+{
+"id": "ffbe44b498db",
+"title": "Microsoft President Issues Stark AI Warning for 2027",
+"url": "https://finance.yahoo.com/technology/ai/articles/microsoft-president-issues-stark-ai-170649381.html?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-09T17:06:49Z",
+"seen": "2026-12-09T17:36:14Z",
+"companies": [
+"Microsoft"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Microsoft": 0
 }
 },
 {
@@ -6778,75 +6852,6 @@
 "effects": {
 "Alfa Laval": 1
 }
-},
-{
-"id": "d433217d8cb3",
-"title": "HUSHÅLLENS KONSUMTION +0,6% V 45-48 JMF V 41-44 (NY)",
-"url": "https://www.placera.se/telegram/scb-hushallens-konsumtion-0-6-v-45-48-jmf-v-41-44-ny-20261209",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-09T07:05:11Z",
-"seen": "2026-12-09T07:23:44Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {}
-},
-{
-"id": "20c00ec7f54e",
-"title": "Danske Bank höjer riktkursen för Lundbeck till 85 danska kronor (80), upprepar köp",
-"url": "https://www.placera.se/telegram/lundbeck-danske-bank-hojer-riktkursen-for-lundbeck-till-85-danska-kronor-80-upprepar-kop-bn-20261209",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-09T07:04:08Z",
-"seen": "2026-12-09T07:08:12Z",
-"companies": [
-"Danske Bank",
-"Lundbeck B",
-"Lundbeck A"
-],
-"summary": "Danske Bank raised its Lundbeck target to 85 DKK from 80 DKK and still says buy.",
-"kind": "rating"
-},
-{
-"id": "3bfef958fc17",
-"title": "Danske Bank sänker riktkursen för Aker BP till 300 norska kronor (350), upprepar sälj",
-"url": "https://www.placera.se/telegram/aker-bp-danske-bank-sanker-riktkursen-for-aker-bp-till-300-norska-kronor-350-upprepar-salj-bn-20261209",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-09T07:03:47Z",
-"seen": "2026-12-09T07:08:12Z",
-"companies": [
-"Danske Bank",
-"Aker BP"
-],
-"summary": "Danske Bank lowered its Aker BP target to 300 NOK from 350 NOK and still says sell. The share is at 317 NOK, 5% above the target.",
-"kind": "rating",
-"cause": "Analyst rating",
-"effect": -1,
-"effects": {
-"Danske Bank": -1,
-"Aker BP": -1
-}
-},
-{
-"id": "8cb9b7e56339",
-"title": "Tieto Caretech vinner kontrakt för vårdinformationssystem i 32 norska kommuner",
-"url": "https://www.placera.se/telegram/tieto-tieto-caretech-vinner-kontrakt-for-vardinformationssystem-i-32-norska-kommuner-20261209",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-09T07:03:23Z",
-"seen": "2026-12-09T07:08:12Z",
-"companies": [
-"Tieto Evry"
-],
-"kind": "news",
-"cause": "New order",
-"effect": 1,
-"effects": {
-"Tieto Evry": 1
-}
 }
 ],
 "ratings": [
@@ -13204,6 +13209,6 @@
 "sell": 0
 }
 },
-"fiAt": "2026-12-09T17:20:47Z",
+"fiAt": "2026-12-09T17:36:14Z",
 "checked": "2026-12-09T17:00:00Z"
 }
