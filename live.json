@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-09T05:45:20Z",
+"updated": "2026-12-09T05:50:14Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -13,9 +13,96 @@
 "gnews-cover": "ok 9 from https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-market": "ok 31 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
-"yahoo": "ok 20"
+"yahoo": "ok 20",
+"fi-insiders": "ok 50",
+"fi-shorts": "ok 331"
 },
 "news": [
+{
+"id": "af1963cfc76e",
+"title": "Räntesmäll i USA – kan göra svenska bolån dyrare",
+"url": "https://www.realtid.se/tt-nyhet/rantesmall-i-usa-kan-gora-svenska-bolan-dyrare/",
+"source": "Realtid (Finwire)",
+"sourceId": "realtid",
+"time": "2026-12-09T05:49:19Z",
+"seen": "2026-12-09T05:50:14Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {}
+},
+{
+"id": "4ff7f00c5166",
+"title": "ABG Sundal Collier sänker riktkursen för Paradox till 142 kronor (155), upprepar behåll",
+"url": "https://www.placera.se/telegram/paradox-interactive-abg-sundal-collier-sanker-riktkursen-for-paradox-till-142-kronor-155-upprepar-behall-bn-20261209",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-09T05:48:53Z",
+"seen": "2026-12-09T05:50:14Z",
+"companies": [
+"Paradox",
+"Paradox Interactive"
+],
+"summary": "ABG Sundal Collier lowered its Paradox target to 142 kr from 155 kr and still says hold.",
+"kind": "rating",
+"cause": "Analyst rating",
+"effect": -1,
+"effects": {
+"Paradox": -1,
+"Paradox Interactive": -1
+}
+},
+{
+"id": "be4487573303",
+"title": "Rio Tinto investerar 2,9 miljarder dollar i koppargruva – ingår silveravtal värt 2,75 miljarder dollar",
+"url": "https://www.placera.se/telegram/rio-tinto-rio-tinto-investerar-2-9-miljarder-dollar-i-koppargruva-ingar-silveravtal-vart-2-75-miljarder-dollar-20261209",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-09T05:48:21Z",
+"seen": "2026-12-09T05:50:14Z",
+"companies": [
+"Rio Tinto plc"
+],
+"kind": "news",
+"cause": "New order",
+"effect": 1,
+"effects": {
+"Rio Tinto plc": 1
+}
+},
+{
+"id": "780ff42d4825",
+"title": "SEB höjer riktkursen för Integrated Wind Solutions till 77 norska kronor (68), upprepar köp",
+"url": "https://www.placera.se/telegram/integrated-wind-solutions-seb-hojer-riktkursen-for-integrated-wind-solutions-till-77-norska-kronor-68-upprepar-kop-20261209",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-09T05:45:57Z",
+"seen": "2026-12-09T05:50:14Z",
+"companies": [
+"Integrated Wind Solutions"
+],
+"summary": "SEB raised its Integrated Wind Solutions target to 77 NOK from 68 NOK and still says buy.",
+"kind": "rating"
+},
+{
+"id": "cba6b76ec5a3",
+"title": "Försvarsbolaget Renk bekräftar mål för 2030 - siktar på över 4 miljarder euro i omsättning 2035",
+"url": "https://www.placera.se/telegram/renk-forsvarsbolaget-renk-bekraftar-mal-for-2030-siktar-pa-over-4-miljarder-euro-i-omsattning-2035-20261209",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-09T05:45:20Z",
+"seen": "2026-12-09T05:50:14Z",
+"companies": [
+"RENK GROUP AG"
+],
+"kind": "news",
+"cause": "Quarterly report",
+"effect": 0,
+"effects": {
+"RENK GROUP AG": 0
+}
+},
 {
 "id": "f90db7c08aa7",
 "title": "Swedavia etablerar Asienkontor i Singapore",
@@ -171,6 +258,24 @@
 }
 },
 {
+"id": "7d5ea6f29b96",
+"title": "JP MORGAN INLEDER MED UNDERVIKT",
+"url": "https://www.placera.se/telegram/eqt-jp-morgan-inleder-med-undervikt-20261209",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-09T05:34:50Z",
+"seen": "2026-12-09T05:50:14Z",
+"companies": [
+"EQT"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"EQT": 0
+}
+},
+{
 "id": "794c4fa3f332",
 "title": "Jefferies inleder bevakning på Lagercrantz med behåll och riktkurs 266 kronor",
 "url": "https://www.placera.se/telegram/lagercrantz-group-jefferies-inleder-bevakning-pa-lagercrantz-med-behall-och-riktkurs-266-kronor-20261209",
@@ -228,6 +333,24 @@
 }
 },
 {
+"id": "9ca66ad2cf63",
+"title": "JEFFERIES INLEDER MED KÖP",
+"url": "https://www.placera.se/telegram/oem-jefferies-inleder-med-kop-20261209",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-09T05:33:31Z",
+"seen": "2026-12-09T05:50:14Z",
+"companies": [
+"Addtech B"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Addtech B": 0
+}
+},
+{
 "id": "e0da4d8189d3",
 "title": "JP Morgan sänker Lumo Kodit till undervikt (neutral), riktkurs 8,50 euro",
 "url": "https://www.placera.se/telegram/lumo-kodit-jp-morgan-sanker-lumo-kodit-till-undervikt-neutral-riktkurs-8-50-euro-20261209",
@@ -268,6 +391,20 @@
 "sourceId": "placera-wire",
 "time": "2026-12-09T05:30:15Z",
 "seen": "2026-12-09T05:35:18Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {}
+},
+{
+"id": "5e2fb3f02a12",
+"title": "PM RÄNTOR/VALUTOR KL 6.30",
+"url": "https://www.placera.se/telegram/pm-rantor-valutor-kl-6-30-20261209",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-09T05:30:03Z",
+"seen": "2026-12-09T05:50:14Z",
 "companies": [],
 "kind": "news",
 "cause": "News",
@@ -721,6 +858,26 @@
 "effect": 1,
 "effects": {
 "Saab B": 1
+}
+},
+{
+"id": "da84da035951",
+"title": "265 bostäder blir 40 – Skanska och Peab hoppar av",
+"url": "https://www.realtid.se/fastigheter/265-bostader-blir-40-skanska-och-peab-hoppar-av/",
+"source": "Realtid (Finwire)",
+"sourceId": "realtid",
+"time": "2026-12-09T05:00:00Z",
+"seen": "2026-12-09T05:50:14Z",
+"companies": [
+"Peab B",
+"Skanska B"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Peab B": 0,
+"Skanska B": 0
 }
 },
 {
@@ -6885,115 +7042,6 @@
 "seen": "2026-12-08T13:44:17Z",
 "companies": [],
 "kind": "news"
-},
-{
-"id": "42d8ab4e312b",
-"title": "Ikeasfärens Nalka köper 38 procent av norska NFM Group",
-"url": "https://www.placera.se/telegram/ikeasfarens-nalka-koper-38-procent-av-norska-nfm-group-20261208",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-08T12:32:24Z",
-"seen": "2026-12-08T13:44:17Z",
-"companies": [],
-"kind": "news"
-},
-{
-"id": "d1ad6679a234",
-"title": "Minst 14 självmord bland amerikansk hangarfartygspersonal sedan Irankrigets början",
-"url": "https://www.placera.se/telegram/minst-14-sjalvmord-bland-amerikansk-hangarfartygspersonal-sedan-irankrigets-borjan-cnbc-20261208",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-08T12:31:14Z",
-"seen": "2026-12-08T13:44:17Z",
-"companies": [],
-"kind": "news"
-},
-{
-"id": "003c7ed48f52",
-"title": "Gentoo Medias huvudägare Juroszek ökar sitt aktieinnehav",
-"url": "https://www.placera.se/telegram/gentoo-media-gentoo-medias-huvudagare-juroszek-okar-sitt-aktieinnehav-20261208",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-08T12:29:01Z",
-"seen": "2026-12-08T13:44:17Z",
-"companies": [],
-"kind": "news"
-},
-{
-"id": "5d3eaf1fdf47",
-"title": "BofA pekar ut fyra fordonsfavoriter inför 2027 – sänker Renault och höjer Porsche",
-"url": "https://www.placera.se/telegram/renault-bofa-pekar-ut-fyra-fordonsfavoriter-infor-2027-sanker-renault-och-hojer-porsche-20261208",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-08T12:26:33Z",
-"seen": "2026-12-08T13:44:17Z",
-"companies": [
-"Autoliv SDB"
-],
-"kind": "news"
-},
-{
-"id": "351a79fc7e22",
-"title": "Abbvies Rinvoq visar bibehållen effekt efter fem år vid psoriasisartrit",
-"url": "https://www.placera.se/telegram/abbvie-abbvies-rinvoq-visar-bibehallen-effekt-efter-fem-ar-vid-psoriasisartrit-20261208",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-08T12:25:27Z",
-"seen": "2026-12-08T13:44:17Z",
-"companies": [],
-"kind": "news"
-},
-{
-"id": "7b02136f7259",
-"title": "VARNINGSFLAGGOR KRING OMVÄNT FÖRVÄRV CORVENIA",
-"url": "https://www.placera.se/telegram/beyond-frames-varningsflaggor-kring-omvant-forvarv-corvenia-efn-20261208",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-08T12:23:31Z",
-"seen": "2026-12-08T13:44:17Z",
-"companies": [],
-"kind": "news"
-},
-{
-"id": "a8971136cb62",
-"title": "Fler sjukdomsfall vid SSAB:s stålverksbygge – ytterligare område stängs",
-"url": "https://www.placera.se/telegram/ssab-fler-sjukdomsfall-vid-ssab-s-stalverksbygge-ytterligare-omrade-stangs-sr-20261208",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-08T12:19:04Z",
-"seen": "2026-12-08T13:44:17Z",
-"companies": [
-"SSAB A"
-],
-"kind": "news"
-},
-{
-"id": "cfec39d07382",
-"title": "Stockholmsbörsen mot längsta plussviten på ett år",
-"url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE14Z1NLa0U3SVZyUTJoa2wtSm1KVXBNUVVYaFdzcmJsaFJUTFUxOUZvZjVZdW96TktFZjFzM0xaYy1hU2hFLWVFUVVlOXVBd1FMWW1lc09EMURmaDNNaFhQVG9xclNIWFM4NWN3eg?oc=5",
-"source": "EFN",
-"sourceId": "gnews-market",
-"time": "2026-12-08T12:15:46Z",
-"seen": "2026-12-09T05:45:20Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {}
-},
-{
-"id": "fe3a6f0362f8",
-"title": "ABG: Orättvis rabatt i serieförvärvaren",
-"url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE44S2gydFI4RElpRWFCaTZTR0tGZkNHQkpvWlg4RFI4V1NUYWZOWWl6dzAwMjdtRmxNRlVkQzJXSmlEaVBwOGkzSDI5Y054WmxrVTFTSjd3ZTZyWmxRd0Jid19aTQ?oc=5",
-"source": "EFN",
-"sourceId": "gnews-cover",
-"time": "2026-12-08T12:14:56Z",
-"seen": "2026-12-08T13:44:17Z",
-"companies": [],
-"kind": "news",
-"cause": "Deal or takeover",
-"effect": 0,
-"effects": {}
 }
 ],
 "ratings": [
@@ -7116,6 +7164,21 @@
 "summary": "Jefferies started covering Lifco with hold, target 306 kr. The share is at 293 kr, 4% below the target.",
 "source": "Placera (Finwire)",
 "url": "https://www.placera.se/telegram/lifco-jefferies-inleder-bevakning-pa-lifco-med-behall-och-riktkurs-306-kronor-20261209"
+},
+{
+"id": "5ddc0c08149c",
+"name": "Paradox",
+"symbol": "",
+"known": false,
+"firm": "ABG Sundal Collier",
+"kind": "hold",
+"action": "target_down",
+"rating": "repeats",
+"target": "142 kr",
+"date": "2026-12-09",
+"summary": "ABG Sundal Collier lowered its Paradox target to 142 kr from 155 kr and still says hold.",
+"source": "Placera (Finwire)",
+"url": "https://www.placera.se/telegram/paradox-interactive-abg-sundal-collier-sanker-riktkursen-for-paradox-till-142-kronor-155-upprepar-behall-bn-20261209"
 },
 {
 "id": "a70ab402417c",
@@ -10624,6 +10687,11 @@
 "hold": 1,
 "sell": 0
 },
+"Paradox": {
+"buy": 0,
+"hold": 1,
+"sell": 0
+},
 "SKF Vertevo": {
 "buy": 1,
 "hold": 1,
@@ -10650,6 +10718,6 @@
 "sell": 0
 }
 },
-"fiAt": "2026-12-09T05:35:18Z",
+"fiAt": "2026-12-09T05:50:14Z",
 "checked": "2026-12-09T05:00:00Z"
 }
