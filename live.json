@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-09T11:50:24Z",
+"updated": "2026-12-09T11:55:40Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -8,16 +8,28 @@
 "affarsvarlden": "HTTPError: HTTP Error 404: Not Found (https://www.affarsvarlden.se/rss)",
 "borsvarlden": "HTTPError: HTTP Error 404: Not Found (https://borsvarlden.com/feed.xml)",
 "gnews-ratings": "ok 7 from https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-target": "ok 10 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-target": "ok 9 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-upgrade": "ok 9 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-cover": "ok 10 from https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-cover": "HTTPError: HTTP Error 429: Too Many Requests (https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv)",
 "gnews-market": "ok 26 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
-"yahoo": "ok 19",
-"fi-insiders": "TimeoutError: The read operation timed out",
-"fi-shorts": "ok 331"
+"yahoo": "ok 19"
 },
 "news": [
+{
+"id": "a5921dce9e09",
+"title": "Ukraina bedömer försvarsbehovet till 150 miljarder euro 2027",
+"url": "https://www.placera.se/telegram/ukraina-bedomer-forsvarsbehovet-till-150-miljarder-euro-2027-20261209",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-09T11:54:39Z",
+"seen": "2026-12-09T11:55:40Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {}
+},
 {
 "id": "adecc34ff665",
 "title": "Dagens aktierekommendationer i översikt",
@@ -71,6 +83,24 @@
 }
 },
 {
+"id": "8dcbf80b1100",
+"title": "GODKÄNNER AKTIEÅTERKÖP OM 500 MLN EURO",
+"url": "https://www.placera.se/telegram/bmw-godkanner-aktieaterkop-om-500-mln-euro-20261209",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-09T11:40:21Z",
+"seen": "2026-12-09T11:55:40Z",
+"companies": [
+"BMW"
+],
+"kind": "news",
+"cause": "Dividend or buyback",
+"effect": 1,
+"effects": {
+"BMW": 1
+}
+},
+{
 "id": "b678378c182c",
 "title": "Tiktok får böter i Australien – första ingripandet under nya sociala medier-lagen",
 "url": "https://www.placera.se/telegram/tiktok-far-boter-i-australien-forsta-ingripandet-under-nya-sociala-medier-lagen-20261209",
@@ -110,15 +140,11 @@
 "sourceId": "placera-wire",
 "time": "2026-12-09T11:34:29Z",
 "seen": "2026-12-09T11:50:24Z",
-"companies": [
-"SSAB B"
-],
+"companies": [],
 "kind": "news",
 "cause": "News",
 "effect": 0,
-"effects": {
-"SSAB B": 0
-}
+"effects": {}
 },
 {
 "id": "a6edbb810775",
@@ -358,11 +384,9 @@
 "seen": "2026-12-09T11:34:43Z",
 "companies": [
 "Boliden",
-"SSAB B",
 "Munters",
 "SKF B",
 "Lundin Gold",
-"Securitas B",
 "Tele2 B",
 "Devyser Diagnostics",
 "Paradox Interactive",
@@ -379,11 +403,9 @@
 "effect": 1,
 "effects": {
 "Boliden": 1,
-"SSAB B": 1,
 "Munters": 1,
 "SKF B": 1,
 "Lundin Gold": 1,
-"Securitas B": 1,
 "Tele2 B": 1,
 "Devyser Diagnostics": 1,
 "Paradox Interactive": 1,
@@ -527,17 +549,13 @@
 "time": "2026-12-09T11:04:15Z",
 "seen": "2026-12-09T11:34:43Z",
 "companies": [
-"Alphabet",
-"Alphabet Pref B",
-"Alphabet Pref A"
+"Alphabet"
 ],
 "kind": "news",
 "cause": "News",
 "effect": 0,
 "effects": {
-"Alphabet": 0,
-"Alphabet Pref B": 0,
-"Alphabet Pref A": 0
+"Alphabet": 0
 }
 },
 {
@@ -693,15 +711,13 @@
 "time": "2026-12-09T10:54:00Z",
 "seen": "2026-12-09T11:34:43Z",
 "companies": [
-"Apple",
-"Spotify"
+"Apple"
 ],
 "kind": "news",
 "cause": "News",
 "effect": 0,
 "effects": {
-"Apple": 0,
-"Spotify": 0
+"Apple": 0
 }
 },
 {
@@ -957,15 +973,11 @@
 "sourceId": "placera-wire",
 "time": "2026-12-09T10:29:59Z",
 "seen": "2026-12-09T11:34:43Z",
-"companies": [
-"Idun Industrier"
-],
+"companies": [],
 "kind": "news",
 "cause": "News",
 "effect": 0,
-"effects": {
-"Idun Industrier": 0
-}
+"effects": {}
 },
 {
 "id": "799abd0bba02",
@@ -1057,15 +1069,11 @@
 "sourceId": "placera-wire",
 "time": "2026-12-09T10:13:51Z",
 "seen": "2026-12-09T11:34:43Z",
-"companies": [
-"Devyser Diagnostics"
-],
+"companies": [],
 "kind": "news",
 "cause": "News",
 "effect": 0,
-"effects": {
-"Devyser Diagnostics": 0
-}
+"effects": {}
 },
 {
 "id": "9d362e950d3d",
@@ -6899,38 +6907,6 @@
 "effects": {
 "Nvidia": 0
 }
-},
-{
-"id": "45ab10eebecb",
-"title": "Why Tesla was so hard to value in the SpaceX merger talks",
-"url": "https://finance.yahoo.com/technology/article/why-tesla-was-so-hard-to-value-in-the-spacex-merger-talks-195819140.html?.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-08T19:58:19Z",
-"seen": "2026-12-08T20:07:32Z",
-"companies": [
-"Tesla"
-],
-"kind": "news",
-"cause": "Deal or takeover",
-"effect": 0,
-"effects": {
-"Tesla": 0
-}
-},
-{
-"id": "7c539faba8d6",
-"title": "VITA HUSETS KOMMUNIKATIONSCHEF STEVEN CHEUNG AVGÅR",
-"url": "https://www.placera.se/telegram/usa-vita-husets-kommunikationschef-steven-cheung-avgar-20261208",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-08T19:57:36Z",
-"seen": "2026-12-08T20:17:21Z",
-"companies": [],
-"kind": "news",
-"cause": "Management change",
-"effect": -1,
-"effects": {}
 }
 ],
 "ratings": [
