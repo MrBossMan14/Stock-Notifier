@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-09T17:26:24Z",
+"updated": "2026-12-09T17:31:18Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -8,10 +8,10 @@
 "affarsvarlden": "HTTPError: HTTP Error 404: Not Found (https://www.affarsvarlden.se/rss)",
 "borsvarlden": "HTTPError: HTTP Error 404: Not Found (https://borsvarlden.com/feed.xml)",
 "gnews-ratings": "ok 9 from https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-target": "ok 10 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-target": "HTTPError: HTTP Error 429: Too Many Requests (https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv)",
 "gnews-upgrade": "ok 9 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-cover": "ok 11 from https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-market": "ok 26 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-market": "HTTPError: HTTP Error 429: Too Many Requests (https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv)",
 "placera-wire": "ok 50 from page",
 "yahoo": "ok 19"
 },
@@ -50,6 +50,24 @@
 "effect": 0,
 "effects": {
 "Amazon": 0
+}
+},
+{
+"id": "c27a7cbf3a29",
+"title": "If Meta Sells New Shares, What Happens To Your Meta Stock?",
+"url": "https://www.trefis.com/stock/meta/articles/632501/if-meta-sells-new-shares-what-happens-to-your-meta-stock/2026-12-09?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-09T17:04:48Z",
+"seen": "2026-12-09T17:31:18Z",
+"companies": [
+"Meta"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Meta": 0
 }
 },
 {
@@ -6253,6 +6271,20 @@
 "kind": "rating"
 },
 {
+"id": "b11a6fe3efec",
+"title": "BNP Paribas höjer Elisa till neutral (underperform), riktkurs 32 euro",
+"url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1MQVNqX0JwMHdqZHRpdWcxbkZoUFdsd3BHSTlPUDVqN2lyLXZxcVpIbi12UVo1RTMwQUhLa2dZLU1ZT3pDaWhDYngwTEtVMjk0U0UyanpnZkJtTXdualJv?oc=5",
+"source": "Aktiellt",
+"sourceId": "gnews-upgrade",
+"time": "2026-12-09T07:40:03Z",
+"seen": "2026-12-09T17:31:18Z",
+"companies": [
+"Elisa"
+],
+"summary": "BNP Paribas upgraded Elisa to neutral (from underperform), target 32 EUR.",
+"kind": "rating"
+},
+{
 "id": "4a792440a16c",
 "title": "Teknisk analys: Köp lågpriskedjan – sälj skogsjätten",
 "url": "https://www.placera.se/analys/teknisk-analys-kop-lagpriskedjan-salj-skogsjatten-2026-12-09",
@@ -6815,35 +6847,6 @@
 "effects": {
 "Tieto Evry": 1
 }
-},
-{
-"id": "22a7ac401fb4",
-"title": "HUSHÅLLENS KONSUMTION +0,6% V 45-48 JMF V 41-44",
-"url": "https://www.placera.se/telegram/scb-hushallens-konsumtion-0-6-v-45-48-jmf-v-41-44-20261209",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-09T07:03:18Z",
-"seen": "2026-12-09T07:18:49Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {}
-},
-{
-"id": "fbd1d284d815",
-"title": "Danske Bank sänker riktkursen för Kitron till 103 norska kronor (105), upprepar köp",
-"url": "https://www.placera.se/telegram/kitron-danske-bank-sanker-riktkursen-for-kitron-till-103-norska-kronor-105-upprepar-kop-bn-20261209",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-09T07:03:15Z",
-"seen": "2026-12-09T07:08:12Z",
-"companies": [
-"Danske Bank",
-"Kitron"
-],
-"summary": "Danske Bank lowered its Kitron target to 103 NOK from 105 NOK but still says buy.",
-"kind": "rating"
 }
 ],
 "ratings": [
