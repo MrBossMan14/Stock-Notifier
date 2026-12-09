@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-09T11:55:40Z",
+"updated": "2026-12-09T12:00:35Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -10,10 +10,10 @@
 "gnews-ratings": "ok 7 from https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-target": "ok 9 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-upgrade": "ok 9 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-cover": "HTTPError: HTTP Error 429: Too Many Requests (https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv)",
-"gnews-market": "ok 26 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-cover": "ok 10 from https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-market": "ok 27 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
-"yahoo": "ok 19"
+"yahoo": "ok 20"
 },
 "news": [
 {
@@ -61,6 +61,20 @@
 "effects": {
 "SSAB B": 1
 }
+},
+{
+"id": "37de268f90c1",
+"title": "OMXS30-indexet på rött – breda indexet förlängde sviten",
+"url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9pTThKWFR4UjhZMVpTWlZudU1FQXlsWHl5RV9VeS1veEZDbzA2UGN1enl1NU1TRTJ6RHFYM2gzTEMycUFkMkpXUWRsY1FCM3pOTWpPSGE3VXdHaTNvTlNHTzBPQnFySHJLZTZTTERsdXJBM2xlLWtF?oc=5",
+"source": "EFN",
+"sourceId": "gnews-market",
+"time": "2026-12-09T11:45:35Z",
+"seen": "2026-12-09T12:00:35Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {}
 },
 {
 "id": "8bc83979a65e",
@@ -115,6 +129,24 @@
 "effects": {}
 },
 {
+"id": "8f8a839059ce",
+"title": "Meta Up 6%, Chipmakers Down 4%. AI Spending Slowing?",
+"url": "https://www.trefis.com/stock/meta/articles/632283/meta-up-6-chipmakers-down-4-ai-spending-slowing/2026-12-09?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-09T11:34:48Z",
+"seen": "2026-12-09T12:00:35Z",
+"companies": [
+"Meta"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Meta": 0
+}
+},
+{
 "id": "683d24952ab5",
 "title": "Spotify Cuts Workforce by 5% to Simplify Organizational Structure, Operations",
 "url": "https://finance.yahoo.com/media-advertising/articles/spotify-cuts-workforce-5-simplify-113431520.html?.tsrc=rss",
@@ -140,11 +172,15 @@
 "sourceId": "placera-wire",
 "time": "2026-12-09T11:34:29Z",
 "seen": "2026-12-09T11:50:24Z",
-"companies": [],
+"companies": [
+"SSAB B"
+],
 "kind": "news",
 "cause": "News",
 "effect": 0,
-"effects": {}
+"effects": {
+"SSAB B": 0
+}
 },
 {
 "id": "a6edbb810775",
@@ -384,9 +420,11 @@
 "seen": "2026-12-09T11:34:43Z",
 "companies": [
 "Boliden",
+"SSAB B",
 "Munters",
 "SKF B",
 "Lundin Gold",
+"Securitas B",
 "Tele2 B",
 "Devyser Diagnostics",
 "Paradox Interactive",
@@ -403,9 +441,11 @@
 "effect": 1,
 "effects": {
 "Boliden": 1,
+"SSAB B": 1,
 "Munters": 1,
 "SKF B": 1,
 "Lundin Gold": 1,
+"Securitas B": 1,
 "Tele2 B": 1,
 "Devyser Diagnostics": 1,
 "Paradox Interactive": 1,
@@ -549,13 +589,17 @@
 "time": "2026-12-09T11:04:15Z",
 "seen": "2026-12-09T11:34:43Z",
 "companies": [
-"Alphabet"
+"Alphabet",
+"Alphabet Pref B",
+"Alphabet Pref A"
 ],
 "kind": "news",
 "cause": "News",
 "effect": 0,
 "effects": {
-"Alphabet": 0
+"Alphabet": 0,
+"Alphabet Pref B": 0,
+"Alphabet Pref A": 0
 }
 },
 {
@@ -711,13 +755,15 @@
 "time": "2026-12-09T10:54:00Z",
 "seen": "2026-12-09T11:34:43Z",
 "companies": [
-"Apple"
+"Apple",
+"Spotify"
 ],
 "kind": "news",
 "cause": "News",
 "effect": 0,
 "effects": {
-"Apple": 0
+"Apple": 0,
+"Spotify": 0
 }
 },
 {
@@ -973,11 +1019,15 @@
 "sourceId": "placera-wire",
 "time": "2026-12-09T10:29:59Z",
 "seen": "2026-12-09T11:34:43Z",
-"companies": [],
+"companies": [
+"Idun Industrier"
+],
 "kind": "news",
 "cause": "News",
 "effect": 0,
-"effects": {}
+"effects": {
+"Idun Industrier": 0
+}
 },
 {
 "id": "799abd0bba02",
@@ -1069,11 +1119,15 @@
 "sourceId": "placera-wire",
 "time": "2026-12-09T10:13:51Z",
 "seen": "2026-12-09T11:34:43Z",
-"companies": [],
+"companies": [
+"Devyser Diagnostics"
+],
 "kind": "news",
 "cause": "News",
 "effect": 0,
-"effects": {}
+"effects": {
+"Devyser Diagnostics": 0
+}
 },
 {
 "id": "9d362e950d3d",
@@ -6871,42 +6925,6 @@
 "effects": {
 "Tesla": 0
 }
-},
-{
-"id": "4b7140e65a31",
-"title": "Don't Know What To Do About Nvidia? Buy This High-Upside, Low-Risk AI Stock Instead",
-"url": "https://www.fool.com/investing/2026/12/08/don-t-know-what-to-do-about-nvidia-buy-this-high-upside-low-risk-ai-stock-instead/?.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-08T20:03:02Z",
-"seen": "2026-12-08T20:17:21Z",
-"companies": [
-"Nvidia"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Nvidia": 0
-}
-},
-{
-"id": "a79f5b4b8b6f",
-"title": "Smuggling of Nvidia Chips by Megaspeed Puts U.S. Export Controls Under New Pressure, Expert Says",
-"url": "https://www.ibtimes.com/us-adds-chinese-executive-nvidia-server-diversion-case-3810651?.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-08T19:58:52Z",
-"seen": "2026-12-08T20:07:32Z",
-"companies": [
-"Nvidia"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Nvidia": 0
-}
 }
 ],
 "ratings": [
@@ -11435,5 +11453,5 @@
 }
 },
 "fiAt": "2026-12-09T11:50:24Z",
-"checked": "2026-12-09T11:00:00Z"
+"checked": "2026-12-09T12:00:00Z"
 }
