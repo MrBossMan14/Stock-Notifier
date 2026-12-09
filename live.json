@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-09T09:42:52Z",
+"updated": "2026-12-09T09:47:40Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -7,15 +7,83 @@
 "realtid": "ok 10 from https://www.realtid.se/feed/",
 "affarsvarlden": "HTTPError: HTTP Error 404: Not Found (https://www.affarsvarlden.se/rss)",
 "borsvarlden": "HTTPError: HTTP Error 404: Not Found (https://borsvarlden.com/feed.xml)",
-"gnews-ratings": "ok 7 from https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-target": "ok 10 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-ratings": "ok 6 from https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-target": "ok 9 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-upgrade": "ok 9 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-cover": "ok 10 from https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-market": "ok 24 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
-"yahoo": "ok 19"
+"yahoo": "ok 19",
+"fi-insiders": "TimeoutError: The read operation timed out",
+"fi-shorts": "ok 331"
 },
 "news": [
+{
+"id": "15af77cd91f4",
+"title": "Svolder återigen utan publik blankare",
+"url": "https://www.placera.se/telegram/svolder-svolder-aterigen-utan-publik-blankare-20261209",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-09T09:45:32Z",
+"seen": "2026-12-09T09:47:40Z",
+"companies": [
+"Svolder A",
+"Svolder B"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Svolder A": 0,
+"Svolder B": 0
+}
+},
+{
+"id": "3d900030cfc8",
+"title": "Nätkasinooperatören Stake uppges stoppa nyregistreringar i USA",
+"url": "https://www.placera.se/telegram/natkasinooperatoren-stake-uppges-stoppa-nyregistreringar-i-usa-bn-20261209",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-09T09:44:46Z",
+"seen": "2026-12-09T09:47:40Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {}
+},
+{
+"id": "92c65c791fc8",
+"title": "USA och Kanada uppges närma sig kompromiss om biltullar – Politico",
+"url": "https://www.placera.se/telegram/usa-och-kanada-uppges-narma-sig-kompromiss-om-biltullar-politico-20261209",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-09T09:44:26Z",
+"seen": "2026-12-09T09:47:40Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {}
+},
+{
+"id": "66472098c224",
+"title": "Källor: Saudiarabien nära att slå samman Electronic Arts och Savvy Games",
+"url": "https://www.placera.se/telegram/kallor-saudiarabien-nara-att-sla-samman-electronic-arts-och-savvy-games-ft-20261209",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-09T09:42:42Z",
+"seen": "2026-12-09T09:47:40Z",
+"companies": [
+"Electronic Arts"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Electronic Arts": 0
+}
+},
 {
 "id": "1fa5b1f07eab",
 "title": "PriorNilsson Fastighet ökade 9,71 procent i november - vinsthemtagningar och omallokering",
@@ -224,6 +292,32 @@
 "effect": 1,
 "effects": {
 "PriorNilsson Sverige Aktiv A": 1
+}
+},
+{
+"id": "4c9c293b9a71",
+"title": "OEM ÄR JEFFERIES TOPPVAL BLAND SERIEFÖRVÄRVARNA",
+"url": "https://www.placera.se/telegram/bors-oem-ar-jefferies-toppval-bland-serieforvarvarna-20261209",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-09T09:30:32Z",
+"seen": "2026-12-09T09:47:40Z",
+"companies": [
+"Addtech B",
+"OEM International",
+"Indutrade",
+"Lagercrantz B",
+"Lifco B"
+],
+"kind": "news",
+"cause": "Deal or takeover",
+"effect": 0,
+"effects": {
+"Addtech B": 0,
+"OEM International": 0,
+"Indutrade": 0,
+"Lagercrantz B": 0,
+"Lifco B": 0
 }
 },
 {
@@ -6944,98 +7038,6 @@
 "effects": {
 "Nvidia": -1
 }
-},
-{
-"id": "a30b3426d0b8",
-"title": "Bezos’ Blue Origin Is Now Worth Over $140 Billion, and Amazon and Nvidia Just Bought In",
-"url": "https://247wallst.com/investing/2026/12/08/bezos-blue-origin-is-now-worth-over-140-billion-and-amazon-and-nvidia-just-bought-in/?.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-08T16:27:14Z",
-"seen": "2026-12-08T16:58:29Z",
-"companies": [
-"Nvidia",
-"Amazon"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Nvidia": 0,
-"Amazon": 0
-}
-},
-{
-"id": "26011bbcaa5e",
-"title": "A Trump Admin Stake in Nvidia Would Cost Far More Than Intel’s. But There Is a Cheaper Route",
-"url": "https://www.tikr.com/blog/a-trump-admin-stake-in-nvidia-would-cost-far-more-than-intels-but-there-is-a-cheaper-route?ref=yahoofinance&tlnk=yf-261208-63p344xp&.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-08T16:23:45Z",
-"seen": "2026-12-08T16:58:29Z",
-"companies": [
-"Nvidia"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Nvidia": 0
-}
-},
-{
-"id": "53b22a400be3",
-"title": "Sergey Brin’s Alphabet Stake Has Lost $83 Billion Since May. Alphabet’s Proxy Counts Only About Half of It",
-"url": "https://www.tikr.com/blog/sergey-brins-alphabet-stake-has-lost-83-billion-since-may-alphabets-proxy-counts-only-about-half-of-it?ref=yahoofinance&tlnk=yf-261208-jvqv9p67&.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-08T16:23:40Z",
-"seen": "2026-12-08T16:58:29Z",
-"companies": [
-"Alphabet"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Alphabet": 0
-}
-},
-{
-"id": "527ea79a6921",
-"title": "Amazon tecknar flerårigt avtal med streamingprofilen Kai Cenat",
-"url": "https://www.placera.se/telegram/amazon-com-amazon-tecknar-flerarigt-avtal-med-streamingprofilen-kai-cenat-20261208",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-08T16:20:55Z",
-"seen": "2026-12-08T16:23:12Z",
-"companies": [
-"Amazon"
-],
-"kind": "news",
-"cause": "New order",
-"effect": 1,
-"effects": {
-"Amazon": 1
-}
-},
-{
-"id": "85c2abe69192",
-"title": "USA åtalar kinesisk Megaspeed-chef för avledning av Nvidias AI-chip till Kina",
-"url": "https://www.placera.se/telegram/nvidia-usa-atalar-kinesisk-megaspeed-chef-for-avledning-av-nvidias-ai-chip-till-kina-ap-20261208",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-08T16:19:41Z",
-"seen": "2026-12-08T16:23:12Z",
-"companies": [
-"Nvidia"
-],
-"kind": "news",
-"cause": "Legal or probe",
-"effect": -1,
-"effects": {
-"Nvidia": -1
-}
 }
 ],
 "ratings": [
@@ -8728,18 +8730,39 @@
 }
 ],
 "shorts": {
-"Svolder": {
-"pct": 2.14,
-"date": "2026-12-08",
-"issuer": "Svolder Aktiebolag",
-"prev": 2.15,
-"changed": "2026-12-09"
-},
 "Skf Vertevo": {
 "pct": 4.95,
 "date": "2026-12-08",
 "issuer": "SKF Vertevo AB",
 "prev": 5.15,
+"changed": "2026-12-09"
+},
+"Mips": {
+"pct": 9.73,
+"date": "2026-12-08",
+"issuer": "Mips AB",
+"prev": 9.72,
+"changed": "2026-12-09"
+},
+"SKF B": {
+"pct": 7.68,
+"date": "2026-12-07",
+"issuer": "Aktiebolaget SKF",
+"prev": 7.78,
+"changed": "2026-12-09"
+},
+"Trelleborg B": {
+"pct": 1.09,
+"date": "2026-12-08",
+"issuer": "Trelleborg AB",
+"prev": 1.03,
+"changed": "2026-12-09"
+},
+"Klaria Pharma": {
+"pct": 0.96,
+"date": "2026-10-16",
+"issuer": "Klaria Pharma Holding AB (publ)",
+"prev": 1.44,
 "changed": "2026-12-09"
 },
 "Studsvik": {
@@ -8763,11 +8786,25 @@
 "prev": 7.56,
 "changed": "2026-12-09"
 },
+"Rusta": {
+"pct": 0.82,
+"date": "2026-12-08",
+"issuer": "Rusta AB (publ)",
+"prev": 1.05,
+"changed": "2026-12-09"
+},
 "Elekta B": {
 "pct": 14.99,
 "date": "2026-12-08",
 "issuer": "Elekta AB (publ)",
 "prev": 15.01,
+"changed": "2026-12-09"
+},
+"Volvo Car B": {
+"pct": 4.23,
+"date": "2026-12-08",
+"issuer": "Volvo Car AB",
+"prev": 4.13,
 "changed": "2026-12-09"
 },
 "Xspray Pharma": {
@@ -8847,13 +8884,6 @@
 "prev": 0.3,
 "changed": "2026-12-08"
 },
-"Mips": {
-"pct": 9.72,
-"date": "2026-12-07",
-"issuer": "Mips AB",
-"prev": 9.82,
-"changed": "2026-12-08"
-},
 "Swedish Orphan Biovitrum": {
 "pct": 1.55,
 "date": "2026-12-07",
@@ -8868,11 +8898,6 @@
 "pct": 0.43,
 "date": "2026-12-08",
 "issuer": "Gapwaves AB"
-},
-"Klaria Pharma": {
-"pct": 1.44,
-"date": "2026-10-16",
-"issuer": "Klaria Pharma Holding AB (publ)"
 },
 "White Pearl Technology": {
 "pct": 0.51,
@@ -9074,13 +9099,6 @@
 "date": "2026-12-07",
 "issuer": "Hacksaw AB"
 },
-"Volvo Car B": {
-"pct": 4.13,
-"date": "2026-12-08",
-"issuer": "Volvo Car AB",
-"prev": 4.23,
-"changed": "2026-12-09"
-},
 "Rvrc": {
 "pct": 2.67,
 "date": "2026-12-07",
@@ -9140,11 +9158,6 @@
 "pct": 3.08,
 "date": "2026-12-07",
 "issuer": "Modern Times Group MTG AB"
-},
-"SKF B": {
-"pct": 7.78,
-"date": "2026-12-07",
-"issuer": "Aktiebolaget SKF"
 },
 "Viaplay B": {
 "pct": 0.21,
@@ -9420,6 +9433,13 @@
 "pct": 0.92,
 "date": "2026-12-04",
 "issuer": "AcuCort AB"
+},
+"Svolder": {
+"pct": 2.15,
+"date": "2026-12-04",
+"issuer": "Svolder Aktiebolag",
+"prev": 2.14,
+"changed": "2026-12-09"
 },
 "Swedbank A": {
 "pct": 1.19,
@@ -9791,11 +9811,6 @@
 "date": "2026-10-19",
 "issuer": "Telia Company AB"
 },
-"Rusta": {
-"pct": 1.05,
-"date": "2026-11-30",
-"issuer": "Rusta AB (publ)"
-},
 "Skanska B": {
 "pct": 1.72,
 "date": "2026-11-30",
@@ -9815,11 +9830,6 @@
 "pct": 0.24,
 "date": "2026-11-13",
 "issuer": "IRLAB Therapeutics AB"
-},
-"Trelleborg B": {
-"pct": 1.03,
-"date": "2026-11-30",
-"issuer": "Trelleborg AB"
 },
 "Ratos B": {
 "pct": 0.3,
@@ -10424,6 +10434,62 @@
 },
 "shortChanges": [
 {
+"id": "aed7ddb213ab",
+"name": "Svolder",
+"from": 2.14,
+"to": 2.15,
+"date": "2026-12-04",
+"seen": "2026-12-09T09:47:40Z"
+},
+{
+"id": "532f068971ca",
+"name": "Volvo Car B",
+"from": 4.13,
+"to": 4.23,
+"date": "2026-12-08",
+"seen": "2026-12-09T09:47:40Z"
+},
+{
+"id": "9e753b9b026a",
+"name": "Rusta",
+"from": 1.05,
+"to": 0.82,
+"date": "2026-12-08",
+"seen": "2026-12-09T09:47:40Z"
+},
+{
+"id": "7034cb1f3425",
+"name": "Klaria Pharma",
+"from": 1.44,
+"to": 0.96,
+"date": "2026-10-16",
+"seen": "2026-12-09T09:47:40Z"
+},
+{
+"id": "8ab83c143a8a",
+"name": "Trelleborg B",
+"from": 1.03,
+"to": 1.09,
+"date": "2026-12-08",
+"seen": "2026-12-09T09:47:40Z"
+},
+{
+"id": "43bd2808cfd9",
+"name": "SKF B",
+"from": 7.78,
+"to": 7.68,
+"date": "2026-12-07",
+"seen": "2026-12-09T09:47:40Z"
+},
+{
+"id": "2acb84c6785a",
+"name": "Mips",
+"from": 9.72,
+"to": 9.73,
+"date": "2026-12-08",
+"seen": "2026-12-09T09:47:40Z"
+},
+{
 "id": "65424b8f714d",
 "name": "Volvo Car B",
 "from": 4.23,
@@ -10985,6 +11051,6 @@
 "sell": 0
 }
 },
-"fiAt": "2026-12-09T09:32:50Z",
+"fiAt": "2026-12-09T09:47:40Z",
 "checked": "2026-12-09T09:00:00Z"
 }
