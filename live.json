@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-09T13:52:03Z",
+"updated": "2026-12-09T13:58:52Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -7,17 +7,47 @@
 "realtid": "ok 10 from https://www.realtid.se/feed/",
 "affarsvarlden": "HTTPError: HTTP Error 404: Not Found (https://www.affarsvarlden.se/rss)",
 "borsvarlden": "HTTPError: HTTP Error 404: Not Found (https://borsvarlden.com/feed.xml)",
-"gnews-ratings": "HTTPError: HTTP Error 503: Service Unavailable (https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv)",
-"gnews-target": "HTTPError: HTTP Error 503: Service Unavailable (https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv)",
-"gnews-upgrade": "HTTPError: HTTP Error 503: Service Unavailable (https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv)",
-"gnews-cover": "HTTPError: HTTP Error 503: Service Unavailable (https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv)",
-"gnews-market": "HTTPError: HTTP Error 503: Service Unavailable (https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv)",
+"gnews-ratings": "ok 6 from https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-target": "ok 10 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-upgrade": "ok 9 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-cover": "ok 9 from https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-market": "ok 25 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
-"yahoo": "ok 18",
-"fi-insiders": "TimeoutError: The read operation timed out",
-"fi-shorts": "ok 331"
+"yahoo": "ok 19"
 },
 "news": [
+{
+"id": "e07050829eb3",
+"title": "Megaspeed förnekar koppling till Shuwei Shao – inleder intern utredning",
+"url": "https://www.placera.se/telegram/nvidia-megaspeed-fornekar-koppling-till-shuwei-shao-inleder-intern-utredning-20261209",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-09T13:56:22Z",
+"seen": "2026-12-09T13:58:52Z",
+"companies": [
+"Nvidia"
+],
+"kind": "news",
+"cause": "Legal or probe",
+"effect": -1,
+"effects": {
+"Nvidia": -1
+}
+},
+{
+"id": "8c70ff64611d",
+"title": "Tre fullträffar bakom Investors börslyft",
+"url": "https://www.placera.se/kommentar/tre-fulltraffar-bakom-halva-investors-borslyft-2026-12-09",
+"source": "Placera",
+"sourceId": "placera",
+"time": "2026-12-09T13:54:07Z",
+"seen": "2026-12-09T13:58:52Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {}
+},
 {
 "id": "c12df60573f6",
 "title": "ING räknar med en sista räntehöjning från ECB nästa vecka",
@@ -45,6 +75,24 @@
 "cause": "News",
 "effect": 0,
 "effects": {}
+},
+{
+"id": "8e0e7839777d",
+"title": "Nvidia’s Stumble Created an AI Leadership Void—Anthropic Just Raised $107 Billion to Fill It",
+"url": "https://247wallst.com/investing/2026/12/09/nvidias-stumble-created-an-ai-leadership-void-anthropic-just-raised-107-billion-to-fill-it/?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-09T13:45:21Z",
+"seen": "2026-12-09T13:58:52Z",
+"companies": [
+"Nvidia"
+],
+"kind": "news",
+"cause": "News",
+"effect": 1,
+"effects": {
+"Nvidia": 1
+}
 },
 {
 "id": "ce6f6f7c3242",
@@ -194,15 +242,11 @@
 "sourceId": "placera-wire",
 "time": "2026-12-09T13:25:34Z",
 "seen": "2026-12-09T13:32:23Z",
-"companies": [
-"Orexo"
-],
+"companies": [],
 "kind": "news",
 "cause": "Deal or takeover",
 "effect": 0,
-"effects": {
-"Orexo": 0
-}
+"effects": {}
 },
 {
 "id": "39f29663e756",
@@ -367,15 +411,11 @@
 "sourceId": "placera-wire",
 "time": "2026-12-09T13:14:37Z",
 "seen": "2026-12-09T13:32:23Z",
-"companies": [
-"SSAB B"
-],
+"companies": [],
 "kind": "news",
 "cause": "News",
 "effect": 0,
-"effects": {
-"SSAB B": 0
-}
+"effects": {}
 },
 {
 "id": "09cb6dee3dde",
@@ -509,15 +549,11 @@
 "sourceId": "placera-wire",
 "time": "2026-12-09T13:09:08Z",
 "seen": "2026-12-09T13:25:58Z",
-"companies": [
-"Alzinova"
-],
+"companies": [],
 "kind": "news",
 "cause": "News",
 "effect": 0,
-"effects": {
-"Alzinova": 0
-}
+"effects": {}
 },
 {
 "id": "be30f43ef6d0",
@@ -609,15 +645,11 @@
 "sourceId": "placera-wire",
 "time": "2026-12-09T13:03:10Z",
 "seen": "2026-12-09T13:18:23Z",
-"companies": [
-"Nokian Renkaat"
-],
+"companies": [],
 "kind": "news",
 "cause": "Outlook",
 "effect": 1,
-"effects": {
-"Nokian Renkaat": 1
-}
+"effects": {}
 },
 {
 "id": "e68fc9f87029",
@@ -915,15 +947,11 @@
 "sourceId": "placera-wire",
 "time": "2026-12-09T12:37:07Z",
 "seen": "2026-12-09T13:18:23Z",
-"companies": [
-"Sanofi"
-],
+"companies": [],
 "kind": "news",
 "cause": "News",
 "effect": 0,
-"effects": {
-"Sanofi": 0
-}
+"effects": {}
 },
 {
 "id": "f0da1558c462",
@@ -983,15 +1011,11 @@
 "sourceId": "placera-wire",
 "time": "2026-12-09T12:22:17Z",
 "seen": "2026-12-09T13:18:23Z",
-"companies": [
-"Campbell Soup"
-],
+"companies": [],
 "kind": "news",
 "cause": "Quarterly report",
 "effect": 1,
-"effects": {
-"Campbell Soup": 1
-}
+"effects": {}
 },
 {
 "id": "df420c8db78e",
@@ -1036,6 +1060,20 @@
 }
 },
 {
+"id": "64ccbbcabb52",
+"title": "Stockholmsbörsen kring nollan – fastighetsaktie lyfter",
+"url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQZmtGNkZDQURoLTRlcmh6THhFWm1MNVlGd0NtRV9TME1ZVHU3LXFYSndyRTNZZWZ1QnJJS2pfand4YUFKSkU1cGxWejdkNnhHSkxiZHZhaW1hcE5GTkJNX05WNHRmLWdIdnZzaUlrMHR4XzVvNl90T0pXUHZHUHZfNzdB?oc=5",
+"source": "DI",
+"sourceId": "gnews-market",
+"time": "2026-12-09T12:20:39Z",
+"seen": "2026-12-09T13:58:52Z",
+"companies": [],
+"kind": "news",
+"cause": "Share move",
+"effect": 1,
+"effects": {}
+},
+{
 "id": "fe96d1d66b8b",
 "title": "Mestadels uppåt bland basmetaller - kopparpriset plus 0,9 procent",
 "url": "https://www.placera.se/telegram/mestadels-uppat-bland-basmetaller-kopparpriset-plus-0-9-procent-20261209",
@@ -1048,6 +1086,26 @@
 "cause": "News",
 "effect": 0,
 "effects": {}
+},
+{
+"id": "1916f1e25bf7",
+"title": "Atrium Ljungberg stiger – Inwido och SSAB faller",
+"url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOdURGVHlrQVc0VUE4ZWs2MFBQV1RIYm1NTS1xS0c0cWZ5aDAta3pGd2diS2lfUUpoOXpJSUdNT19LQ0JSU2pKam1LNW1sYldQR0ZsNjM4V1l5QUxWY3ZSZDNCMl9uYVhQWmxJZHlIOU5HMFEwaDkwdkhuVGdGVFB6Q3FlRGxIU0lmRUNn?oc=5",
+"source": "Affärsvärlden",
+"sourceId": "gnews-market",
+"time": "2026-12-09T12:18:13Z",
+"seen": "2026-12-09T13:58:52Z",
+"companies": [
+"SSAB B",
+"Atrium Ljungberg B"
+],
+"kind": "news",
+"cause": "Share move",
+"effect": 0,
+"effects": {
+"SSAB B": -1,
+"Atrium Ljungberg B": 1
+}
 },
 {
 "id": "27c81cdcd209",
@@ -3405,6 +3463,20 @@
 "effects": {
 "Tele2 B": 0
 }
+},
+{
+"id": "f0b5991bf55b",
+"title": "AMF miljardköper – går in tungt i verkstadsjätten",
+"url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9LUlAtVmJqdEprTTFoQjJxODgyTU9CcmZ4Z1owcmhVMDFic0NheElOb25oRy1VMmlzOUZvTHAtOHZBRlQxeVZZbkRfWmN1YVdXa1MxQU1PRXZQc2JRSnAwWGVEcXNvRFVQcTNNc09sYw?oc=5",
+"source": "EFN",
+"sourceId": "gnews-market",
+"time": "2026-12-09T09:07:48Z",
+"seen": "2026-12-09T13:58:52Z",
+"companies": [],
+"kind": "news",
+"cause": "Deal or takeover",
+"effect": 0,
+"effects": {}
 },
 {
 "id": "e70ee077584f",
@@ -6512,6 +6584,26 @@
 "effects": {}
 },
 {
+"id": "164ed5e4cf1d",
+"title": "Börsen idag: Rusta rusade 17 procent på rapporten – Boliden föll på 2027-prognosen",
+"url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9RclBzY1FXUlRQVXAyUUtUcFQ1WEIwaFlKSjZJajgzY21QOFEzci1YWEZORHl2RWx4bDJLZWotMmo2bWdZOFVZMEJpZjkzanVwdnMzX3JsRmhTYWI5?oc=5",
+"source": "Finanstid",
+"sourceId": "gnews-target",
+"time": "2026-12-09T05:14:06Z",
+"seen": "2026-12-09T13:58:52Z",
+"companies": [
+"Boliden",
+"Rusta"
+],
+"kind": "news",
+"cause": "Quarterly report",
+"effect": 0,
+"effects": {
+"Boliden": -1,
+"Rusta": 1
+}
+},
+{
 "id": "04414c42be93",
 "title": "Inwido inför nya finansiella mål",
 "url": "https://www.placera.se/telegram/inwido-inwido-infor-nya-finansiella-mal-20261209",
@@ -6743,116 +6835,6 @@
 "kind": "news",
 "cause": "News",
 "effect": 1,
-"effects": {}
-},
-{
-"id": "da84da035951",
-"title": "265 bostäder blir 40 – Skanska och Peab hoppar av",
-"url": "https://www.realtid.se/fastigheter/265-bostader-blir-40-skanska-och-peab-hoppar-av/",
-"source": "Realtid (Finwire)",
-"sourceId": "realtid",
-"time": "2026-12-09T05:00:00Z",
-"seen": "2026-12-09T05:50:14Z",
-"companies": [
-"Peab B",
-"Skanska B"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Peab B": 0,
-"Skanska B": 0
-}
-},
-{
-"id": "6e4f1e1fa536",
-"title": "Zacks Value Investor Highlights: Berkshire Hathaway, and Apple",
-"url": "https://finance.yahoo.com/markets/stocks/articles/zacks-value-investor-highlights-berkshire-045400578.html?.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-09T04:54:00Z",
-"seen": "2026-12-09T07:08:12Z",
-"companies": [
-"Apple",
-"Berkshire Hathaway B"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Apple": 0,
-"Berkshire Hathaway B": 0
-}
-},
-{
-"id": "59324e220015",
-"title": "TRUMPS ASSISTENT MEJLADE FED OM RÄNTESÄNKNING",
-"url": "https://www.placera.se/telegram/usa-trumps-assistent-mejlade-fed-om-rantesankning-20261209",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-09T04:44:47Z",
-"seen": "2026-12-09T05:20:21Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": -1,
-"effects": {}
-},
-{
-"id": "b9bd14115980",
-"title": "PPI 5,3% I NOVEMBER JMF NOVEMBER 2025",
-"url": "https://www.placera.se/telegram/kina-ppi-5-3-i-november-jmf-november-2025-20261209",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-09T04:36:33Z",
-"seen": "2026-12-09T05:20:21Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {}
-},
-{
-"id": "8788f51ca92f",
-"title": "KPI +0,6% I NOVEMBER JMF NOVEMBER 2025",
-"url": "https://www.placera.se/telegram/kina-kpi-0-6-i-november-jmf-november-2025-20261209",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-09T04:36:00Z",
-"seen": "2026-12-09T05:20:21Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {}
-},
-{
-"id": "e7c905f0bb55",
-"title": "RBNZ HÖJER RÄNTAN TILL 3,00%",
-"url": "https://www.placera.se/telegram/nya-zeeland-rbnz-hojer-rantan-till-3-00-20261209",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-09T04:35:14Z",
-"seen": "2026-12-09T05:20:21Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": 1,
-"effects": {}
-},
-{
-"id": "df0ab1eefc09",
-"title": "VITA HUSETS KOMMUNIKATIONSCHEF STEVEN CHEUNG AVGÅR (OMS)",
-"url": "https://www.placera.se/telegram/usa-vita-husets-kommunikationschef-steven-cheung-avgar-oms-20261209",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-09T04:34:07Z",
-"seen": "2026-12-09T05:20:21Z",
-"companies": [],
-"kind": "news",
-"cause": "Management change",
-"effect": -1,
 "effects": {}
 }
 ],
@@ -7213,7 +7195,7 @@
 "rating": "repeats",
 "target": "1 300 DKK",
 "date": "2026-12-08",
-"summary": "SEB raised its Pandora target to 1 300 DKK from 1 100 DKK and still says buy. The share is at 926 DKK, 40% below the target.",
+"summary": "SEB raised its Pandora target to 1 300 DKK from 1 100 DKK and still says buy. The share is at 925 DKK, 40% below the target.",
 "source": "Aktiellt",
 "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1SX3M3QXJ5RTA2Y3B4SW5FaVNYMURoNnowelh1OHVEMXIzUXpwT2c2a1VqRXc0YVBQMVFoaU5DMVRuZzdzT0N6cVEzdVl2RFV3SGM2ZmZESGNGeWpwZTg0?oc=5"
 },
