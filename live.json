@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-09T19:07:18Z",
+"updated": "2026-12-09T20:05:37Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -7,17 +7,255 @@
 "realtid": "ok 10 from https://www.realtid.se/feed/",
 "affarsvarlden": "HTTPError: HTTP Error 404: Not Found (https://www.affarsvarlden.se/rss)",
 "borsvarlden": "HTTPError: HTTP Error 404: Not Found (https://borsvarlden.com/feed.xml)",
-"gnews-ratings": "ok 9 from https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-ratings": "ok 10 from https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-target": "ok 10 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-upgrade": "ok 9 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-cover": "ok 11 from https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-market": "ok 26 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-cover": "HTTPError: HTTP Error 429: Too Many Requests (https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv)",
+"gnews-market": "HTTPError: HTTP Error 429: Too Many Requests (https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv)",
 "placera-wire": "ok 50 from page",
-"yahoo": "ok 17",
+"yahoo": "ok 19",
 "fi-insiders": "ok 50",
 "fi-shorts": "ok 330"
 },
 "news": [
+{
+"id": "970c2a9a98e8",
+"title": "Prediction: This Will Be Alphabet's Stock Price by the End of 2027",
+"url": "https://www.fool.com/investing/2026/12/09/prediction-this-will-be-alphabet-s-stock-price-by-the-end-of-2027/?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-09T19:56:02Z",
+"seen": "2026-12-09T20:05:37Z",
+"companies": [
+"Alphabet"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Alphabet": 0
+}
+},
+{
+"id": "d3964a68a8a1",
+"title": "A 60-Year-Old Who Bought 1,000 Tesla Shares at $335 Just Watched It Fall 3% Despite Germany Signaling EU Approval for Musk’s Self-Driving Tech. Here’s What’s Left of His $30,000 Gain",
+"url": "https://247wallst.com/investing/2026/12/09/a-60-year-old-who-bought-1000-tesla-shares-at-335-just-watched-it-fall-3-despite-germany-signaling-eu-approval-for-musks-self-driving-tech-heres-whats-left-of-his-30000-gain/?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-09T19:52:46Z",
+"seen": "2026-12-09T20:05:37Z",
+"companies": [
+"Tesla"
+],
+"kind": "news",
+"cause": "Approval or launch",
+"effect": 1,
+"effects": {
+"Tesla": 1
+}
+},
+{
+"id": "dacceeda6fc2",
+"title": "Musk’s Own SpaceX Lockup Ends “In June Next Year.” Tesla’s $2.9 Billion SpaceX Stake Gets Out First",
+"url": "https://www.tikr.com/blog/musks-own-spacex-lockup-ends-in-june-next-year-teslas-2-9-billion-spacex-stake-gets-out-first?ref=yahoofinance&tlnk=yf-261209-42v24jmg&.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-09T19:46:24Z",
+"seen": "2026-12-09T20:05:37Z",
+"companies": [
+"Tesla"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Tesla": 0
+}
+},
+{
+"id": "1aa0aea0ad97",
+"title": "LÄGRE OLJEPRIS, ÄDELMETALLER NÅGOT NED",
+"url": "https://www.placera.se/telegram/ravaror-lagre-oljepris-adelmetaller-nagot-ned-tabell-20261209",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-09T19:35:59Z",
+"seen": "2026-12-09T20:05:37Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {}
+},
+{
+"id": "b83a0cb83cd9",
+"title": "CNBC’s Jim Cramer Just Issued a Blistering Rebuke of Nvidia CEO Jensen Huang",
+"url": "https://www.fool.com/investing/2026/12/09/cnbc-s-jim-cramer-just-issued-a-blistering-rebuke-of-nvidia-ceo-jensen-huang/?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-09T19:33:17Z",
+"seen": "2026-12-09T20:05:37Z",
+"companies": [
+"Nvidia"
+],
+"kind": "news",
+"cause": "Management change",
+"effect": 0,
+"effects": {
+"Nvidia": 0
+}
+},
+{
+"id": "4e7cdc66b85a",
+"title": "Google Confirms Strategy To Reinvent Search Ad Experience For AI Era",
+"url": "https://www.mediapost.com/publications/article/419984/google-sets-out-to-reinvent-search-ad-experience.html?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-09T19:30:02Z",
+"seen": "2026-12-09T20:05:37Z",
+"companies": [
+"Alphabet"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Alphabet": 0
+}
+},
+{
+"id": "98a9c678ae1d",
+"title": "Nvidia, AMD or Broadcom: The One AI Chip Stock I’d Own Through 2027",
+"url": "https://www.tikr.com/blog/nvidia-amd-or-broadcom-the-one-ai-chip-stock-id-own-through-2027?ref=yahoofinance&tlnk=yf-261209-f55cm822&.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-09T19:23:58Z",
+"seen": "2026-12-09T20:05:37Z",
+"companies": [
+"Nvidia"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Nvidia": 0
+}
+},
+{
+"id": "7fdb3dd4cd1f",
+"title": "Microsoft, Alphabet or Amazon: The One Cloud Stock I’d Own Through 2027",
+"url": "https://www.tikr.com/blog/microsoft-alphabet-or-amazon-the-one-cloud-stock-id-own-through-2027?ref=yahoofinance&tlnk=yf-261209-mq5qchq6&.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-09T19:23:08Z",
+"seen": "2026-12-09T20:05:37Z",
+"companies": [
+"Microsoft",
+"Amazon",
+"Alphabet"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Microsoft": 0,
+"Amazon": 0,
+"Alphabet": 0
+}
+},
+{
+"id": "fd5bf8077230",
+"title": "WALL STREET TAPPAR EFTER RÄNTEHÖJNING",
+"url": "https://www.placera.se/telegram/bors-wall-street-tappar-efter-rantehojning-20261209",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-09T19:23:00Z",
+"seen": "2026-12-09T20:05:37Z",
+"companies": [],
+"kind": "news",
+"cause": "Share move",
+"effect": 0,
+"effects": {}
+},
+{
+"id": "e8be33d6d01a",
+"title": "Tokyo Electron Stocks Slide 8.03% as Nvidia Filing Doubts Hit Asian Chip Equipment Names",
+"url": "https://finance.yahoo.com/markets/stocks/articles/tokyo-electron-stocks-slide-8-192228302.html?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-09T19:22:28Z",
+"seen": "2026-12-09T20:05:37Z",
+"companies": [
+"Nvidia"
+],
+"kind": "news",
+"cause": "Share move",
+"effect": -1,
+"effects": {
+"Nvidia": -1
+}
+},
+{
+"id": "75021d9f0fbf",
+"title": "Not Tesla. Not Alphabet. This Is the Robotaxi Stock I'd Buy for 2030.",
+"url": "https://www.fool.com/investing/2026/12/09/not-tesla-not-alphabet-this-is-the-robotaxi-stock-id-buy-for-2030/?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-09T19:20:02Z",
+"seen": "2026-12-09T20:05:37Z",
+"companies": [
+"Alphabet",
+"Tesla"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Alphabet": 0,
+"Tesla": 0
+}
+},
+{
+"id": "399653c61d39",
+"title": "USA-RÄNTOR OCH DOLLAR UPP EFTER FED-BESKED",
+"url": "https://www.placera.se/telegram/rantor-valutor-usa-rantor-och-dollar-upp-efter-fed-besked-20261209",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-09T19:16:04Z",
+"seen": "2026-12-09T20:05:37Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {}
+},
+{
+"id": "d9b96f9107b7",
+"title": "LEDAMÖTERS PROGNOSER INDIKERAR TVÅ HÖJNINGAR 2027",
+"url": "https://www.placera.se/telegram/fed-ledamoters-prognoser-indikerar-tva-hojningar-2027-20261209",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-09T19:10:41Z",
+"seen": "2026-12-09T20:05:37Z",
+"companies": [],
+"kind": "news",
+"cause": "Outlook",
+"effect": 1,
+"effects": {}
+},
+{
+"id": "b003816aea15",
+"title": "Federal Reserve - medianprognoserna för styrräntan höjs jämfört med september-bedömningen",
+"url": "https://www.placera.se/telegram/federal-reserve-medianprognoserna-for-styrrantan-hojs-jamfort-med-september-bedomningen-tabell-20261209",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-09T19:09:41Z",
+"seen": "2026-12-09T20:05:37Z",
+"companies": [],
+"kind": "news",
+"cause": "Outlook",
+"effect": 1,
+"effects": {}
+},
 {
 "id": "e4a2b07d4bb8",
 "title": "Federal Reserve höjer målintervallet för styrräntan med 0,25 procentenheter (uppdatering)",
@@ -26,6 +264,34 @@
 "sourceId": "placera-wire",
 "time": "2026-12-09T19:05:51Z",
 "seen": "2026-12-09T19:07:18Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": 1,
+"effects": {}
+},
+{
+"id": "4a24f507fd33",
+"title": "HÖJER STYRRÄNTAN 25 PKT TILL 4,00-4,25% (NY)",
+"url": "https://www.placera.se/telegram/fed-hojer-styrrantan-25-pkt-till-4-00-4-25-ny-20261209",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-09T19:05:17Z",
+"seen": "2026-12-09T20:05:37Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": 1,
+"effects": {}
+},
+{
+"id": "ac04fa49ed8c",
+"title": "HÖJER STYRRÄNTAN 25 PKT TILL 4,00-4,25%",
+"url": "https://www.placera.se/telegram/fed-hojer-styrrantan-25-pkt-till-4-00-4-25-20261209",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-09T19:01:38Z",
+"seen": "2026-12-09T20:05:37Z",
 "companies": [],
 "kind": "news",
 "cause": "News",
@@ -6237,6 +6503,24 @@
 "effects": {}
 },
 {
+"id": "f68cfdda6212",
+"title": "SSAB pausar hela bygget i Luleå efter sjukdomsfallen",
+"url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOWTRpQVp5ZlRpdnBKQm5pcy1UZlFibFh3ZXYzUnJaVko2SzVFeTBnQ2EzV1ZqNXl0Z2F1UVdWSm9vZEdwTXpnOTZfTzIwREVReUhxN0RHc2JqTlQ3c1hlRjNrcy1BTnhERGlpV0p5R0k0R1NrUjJSNUo1X0l4eHJhZ251dXNzWnEyUnk2bDM5SER3dEFCTFYtWGphUXJOeVpF?oc=5",
+"source": "Börskollen",
+"sourceId": "gnews-target",
+"time": "2026-12-09T08:45:00Z",
+"seen": "2026-12-09T20:05:37Z",
+"companies": [
+"SSAB B"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"SSAB B": 0
+}
+},
+{
 "id": "780085442032",
 "title": "Husbyggaren Berkeley rapporterar i linje med vinstvarningen",
 "url": "https://www.placera.se/telegram/husbyggaren-berkeley-rapporterar-i-linje-med-vinstvarningen-20261209",
@@ -6570,282 +6854,6 @@
 "kind": "news",
 "cause": "News",
 "effect": 1,
-"effects": {}
-},
-{
-"id": "b7d3c2fa7958",
-"title": "PriorNilsson Småbolag ökade 3,01 procent i november - fyra nya innehav",
-"url": "https://www.placera.se/telegram/priornilsson-smabolag-a-priornilsson-smabolag-okade-3-01-procent-i-november-fyra-nya-innehav-20261209",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-09T08:20:01Z",
-"seen": "2026-12-09T09:32:50Z",
-"companies": [
-"PriorNilsson Evolve A"
-],
-"kind": "news",
-"cause": "News",
-"effect": 1,
-"effects": {
-"PriorNilsson Evolve A": 1
-}
-},
-{
-"id": "57fc79ae7152",
-"title": "Vinci tecknar 35-årigt koncessionsavtal för franskt motorvägsprojekt värt 1,3 miljarder euro",
-"url": "https://www.placera.se/telegram/vinci-vinci-tecknar-35-arigt-koncessionsavtal-for-franskt-motorvagsprojekt-vart-1-3-miljarder-euro-20261209",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-09T08:18:17Z",
-"seen": "2026-12-09T09:32:50Z",
-"companies": [
-"Vinci"
-],
-"kind": "news",
-"cause": "New order",
-"effect": 1,
-"effects": {
-"Vinci": 1
-}
-},
-{
-"id": "4252ffacc8e8",
-"title": "Ljusgrön öppning på Stockholmsbörsen",
-"url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBfTGJNWFNXU3RaWmQwU2g4elpjLXF3alI4Zk9xX09UN1lrdkVrdDJVZmVpb2NDWUJ1eElkOVBqWGEyTkZxSy1nN1NaSWVWU3dKVnVCRmpJYkRUdFFjZV85TE1fN3E?oc=5",
-"source": "EFN",
-"sourceId": "gnews-market",
-"time": "2026-12-09T08:17:48Z",
-"seen": "2026-12-09T09:32:50Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {}
-},
-{
-"id": "12481b12c0b6",
-"title": "Nvidia Fears Overshadow the FOMC: Market Analysis",
-"url": "https://finance.yahoo.com/video/nvidia-fears-overshadow-fomc-market-081624026.html?.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-09T08:16:24Z",
-"seen": "2026-12-09T09:32:50Z",
-"companies": [
-"Nvidia"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Nvidia": 0
-}
-},
-{
-"id": "2cdf00e6e978",
-"title": "Vestas säljer minoritetspost i CIP till Ares Management och ingår strategiskt partnerskap",
-"url": "https://www.placera.se/telegram/vestas-wind-systems-vestas-saljer-minoritetspost-i-cip-till-ares-management-och-ingar-strategiskt-partnerskap-20261209",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-09T08:15:53Z",
-"seen": "2026-12-09T09:32:50Z",
-"companies": [
-"Vestas",
-"Ares Management A"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Vestas": 0,
-"Ares Management A": 0
-}
-},
-{
-"id": "caf23b29f73d",
-"title": "Nexans köper Viakable för 4,4 miljarder dollar – planerar stor företrädesemission",
-"url": "https://www.placera.se/telegram/nexans-nexans-koper-viakable-for-4-4-miljarder-dollar-planerar-stor-foretradesemission-20261209",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-09T08:14:50Z",
-"seen": "2026-12-09T09:32:50Z",
-"companies": [
-"Nexans SA"
-],
-"kind": "news",
-"cause": "Deal or takeover",
-"effect": 0,
-"effects": {
-"Nexans SA": 0
-}
-},
-{
-"id": "eb3a2fd60361",
-"title": "Stockholmsbörsen nedåt inför Feds räntebesked",
-"url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5IMTBvRTVqaEd6eVZnRUZRdkRHZURaci1iVWM4d2s0WTVjSkpUTU5fRERNYzE3UnRqb3FWSDllVGtUZUpHOGVuNHRZUmpPd2VfWnBjNEhKc2dXUWIwT2hMMk02Uk1TbUpXM1JveFZxZFpkN3NjZ1lYX0pB?oc=5",
-"source": "Omni – Alla nyheter. Alla perspektiv.",
-"sourceId": "gnews-market",
-"time": "2026-12-09T08:14:40Z",
-"seen": "2026-12-09T15:14:35Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {}
-},
-{
-"id": "175846771683",
-"title": "Stockholmsbörsen uppåt inför Feds räntebesked",
-"url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxONlZYSERHaU11d2I5WWtpTHhTT2d3ZHpQUk5HQl9vQXAxbFpFMXRNQlZ1blRQTXdvcEVjbU1WTVMtUVhmdjRLclpNblBFZVRIbGZYS1VRYXZOQzkzeGV6TXFKUFBDeFVtVEF6b2NRRmxraUlrN2xueEFhOFpENGtGSlR6QQ?oc=5",
-"source": "Omni – Alla nyheter. Alla perspektiv.",
-"sourceId": "gnews-market",
-"time": "2026-12-09T08:12:59Z",
-"seen": "2026-12-09T09:32:50Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {}
-},
-{
-"id": "ec382c561bf4",
-"title": "Stockholmsbörsen vände till plus – Rusta föll tillbaka",
-"url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5IMTBvRTVqaEd6eVZnRUZRdkRHZURaci1iVWM4d2s0WTVjSkpUTU5fRERNYzE3UnRqb3FWSDllVGtUZUpHOGVuNHRZUmpPd2VfWnBjNEhKc2dXUWIwT2hMMk02Uk1TbUpXM1JveFZxZFpkN3NjZ1lYX0pB?oc=5",
-"source": "Omni – Alla nyheter. Alla perspektiv.",
-"sourceId": "gnews-market",
-"time": "2026-12-09T08:12:59Z",
-"seen": "2026-12-09T18:37:30Z",
-"companies": [
-"Rusta"
-],
-"kind": "news",
-"cause": "Share move",
-"effect": -1,
-"effects": {
-"Rusta": -1
-}
-},
-{
-"id": "740cbde46ff1",
-"title": "Kapade riktkurser för Boliden: ”En tydlig besvikelse”",
-"url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9OU1BMLXNfUlptNnRjOGR5TDN5ZmJRT1NILVBhMEg4ZndXdVZOM0Fab2R0UFVyc1BWZnU5ZkxrWlFpNVNSUEhuWGRmcTl0bWRGQkZQUHh3eTBRZk9sdjJqelIydjYyZG9Ra1dCX0E2MEdqWjg?oc=5",
-"source": "EFN",
-"sourceId": "gnews-ratings",
-"time": "2026-12-09T08:07:48Z",
-"seen": "2026-12-09T11:34:43Z",
-"companies": [
-"Boliden"
-],
-"kind": "news",
-"cause": "Analyst view",
-"effect": 0,
-"effects": {
-"Boliden": 0
-}
-},
-{
-"id": "d4713caf1b48",
-"title": "Nokia and SK Telecom collaborate on RAN Digital Twin using NVIDIA technology to advance AI-native networks",
-"url": "https://finance.yahoo.com/technology/ai/articles/nokia-sk-telecom-collaborate-ran-080000942.html?.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-09T08:00:00Z",
-"seen": "2026-12-09T09:32:50Z",
-"companies": [
-"Nvidia"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Nvidia": 0
-}
-},
-{
-"id": "cd70dc74175a",
-"title": "Europa är världens semesterfavorit – guldläge för svensk turism",
-"url": "https://www.realtid.se/perfectweekend/europa-ar-varldens-semesterfavorit-guldlage-for-svensk-turism/",
-"source": "Realtid (Finwire)",
-"sourceId": "realtid",
-"time": "2026-12-09T07:57:40Z",
-"seen": "2026-12-09T09:32:50Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {}
-},
-{
-"id": "86dc4c050a63",
-"title": "Saudiarabiens plan för EA kan förändra svenska Dice",
-"url": "https://www.realtid.se/bors-finans/saudiarabiens-plan-for-ea-kan-forandra-svenska-dice/",
-"source": "Realtid (Finwire)",
-"sourceId": "realtid",
-"time": "2026-12-09T07:55:55Z",
-"seen": "2026-12-09T09:32:50Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {}
-},
-{
-"id": "ffbaef72c7b7",
-"title": "Spotify säger upp 400 anställda",
-"url": "https://www.placera.se/nyheter/spotify-sager-upp-400-anstallda-2026-12-09",
-"source": "Placera",
-"sourceId": "placera",
-"time": "2026-12-09T07:55:26Z",
-"seen": "2026-12-09T09:32:50Z",
-"companies": [
-"Spotify"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Spotify": 0
-}
-},
-{
-"id": "2c1cef22012a",
-"title": "BNP Paribas sänker Verizon till underperform (neutral), riktkurs 40 dollar",
-"url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9IQmZBZ0dLZnQtbHBHbGhmQS11THlJelNJamZ4TnI3XzlSb05udnhVUFAwcVE0cjZJRG9jNDBmaWZZT2dRaFZlLVJaM244bUhuai03aGpla0xyUFl5NFRV?oc=5",
-"source": "Aktiellt",
-"sourceId": "gnews-ratings",
-"time": "2026-12-09T07:40:03Z",
-"seen": "2026-12-09T17:15:53Z",
-"companies": [
-"Verizon"
-],
-"summary": "BNP Paribas cut Verizon to underperform (from neutral), target 40 USD.",
-"kind": "rating"
-},
-{
-"id": "b11a6fe3efec",
-"title": "BNP Paribas höjer Elisa till neutral (underperform), riktkurs 32 euro",
-"url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1MQVNqX0JwMHdqZHRpdWcxbkZoUFdsd3BHSTlPUDVqN2lyLXZxcVpIbi12UVo1RTMwQUhLa2dZLU1ZT3pDaWhDYngwTEtVMjk0U0UyanpnZkJtTXdualJv?oc=5",
-"source": "Aktiellt",
-"sourceId": "gnews-upgrade",
-"time": "2026-12-09T07:40:03Z",
-"seen": "2026-12-09T17:31:18Z",
-"companies": [
-"Elisa"
-],
-"summary": "BNP Paribas upgraded Elisa to neutral (from underperform), target 32 EUR.",
-"kind": "rating"
-},
-{
-"id": "4a792440a16c",
-"title": "Teknisk analys: Köp lågpriskedjan – sälj skogsjätten",
-"url": "https://www.placera.se/analys/teknisk-analys-kop-lagpriskedjan-salj-skogsjatten-2026-12-09",
-"source": "Placera",
-"sourceId": "placera",
-"time": "2026-12-09T07:39:43Z",
-"seen": "2026-12-09T09:32:50Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": 0,
 "effects": {}
 }
 ],
@@ -7372,6 +7380,26 @@
 ],
 "dropped": [],
 "insiders": [
+{
+"id": "A004E4381",
+"published": "2026-12-09",
+"company": "Yubico AB",
+"person": "Patrik Tigerschiöld",
+"role": "chair",
+"related": true,
+"kind": "Avyttring",
+"action": "sold",
+"instrument": "Yubico AB",
+"type": "Aktie",
+"date": "2026-12-09",
+"volume": 4000.0,
+"price": 236.8,
+"currency": "SEK",
+"amount": 947200,
+"status": "",
+"url": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Rapportsammanst%C3%A4llning/Index/A004E438-1?s%C3%B6kfunktion=Insyn",
+"name": "Yubico"
+},
 {
 "id": "A004E4341",
 "published": "2026-12-09",
@@ -13240,6 +13268,6 @@
 "sell": 0
 }
 },
-"fiAt": "2026-12-09T19:07:18Z",
-"checked": "2026-12-09T19:00:00Z"
+"fiAt": "2026-12-09T20:05:37Z",
+"checked": "2026-12-09T20:00:00Z"
 }
