@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-09T11:45:32Z",
+"updated": "2026-12-09T11:50:24Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -13,9 +13,43 @@
 "gnews-cover": "ok 10 from https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-market": "ok 26 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
-"yahoo": "ok 18"
+"yahoo": "ok 19",
+"fi-insiders": "TimeoutError: The read operation timed out",
+"fi-shorts": "ok 331"
 },
 "news": [
+{
+"id": "adecc34ff665",
+"title": "Dagens aktierekommendationer i översikt",
+"url": "https://www.placera.se/telegram/dagens-aktierekommendationer-i-oversikt-20261209",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-09T11:50:03Z",
+"seen": "2026-12-09T11:50:24Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {}
+},
+{
+"id": "619dc29f5bc3",
+"title": "JP Morgan ser ökade kostnadsrisker för SSAB efter nytt byggstopp",
+"url": "https://www.placera.se/telegram/ssab-jp-morgan-ser-okade-kostnadsrisker-for-ssab-efter-nytt-byggstopp-20261209",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-09T11:45:42Z",
+"seen": "2026-12-09T11:50:24Z",
+"companies": [
+"SSAB B"
+],
+"kind": "news",
+"cause": "News",
+"effect": 1,
+"effects": {
+"SSAB B": 1
+}
+},
 {
 "id": "8bc83979a65e",
 "title": "Lannebo Mixfond ökade 1,7 procent i november - tog in Sagax i portföljen",
@@ -69,6 +103,24 @@
 }
 },
 {
+"id": "40d6b3813fff",
+"title": "NCC:S ARBETE STOPPADES EFTER LIKNANDE SYMTOM SOM I VÅRAS",
+"url": "https://www.placera.se/telegram/ssab-ncc-s-arbete-stoppades-efter-liknande-symtom-som-i-varas-pc-20261209",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-09T11:34:29Z",
+"seen": "2026-12-09T11:50:24Z",
+"companies": [
+"SSAB B"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"SSAB B": 0
+}
+},
+{
 "id": "a6edbb810775",
 "title": "ECB:s Nagel: Inflationen kan nå sin topp under första kvartalet 2027",
 "url": "https://www.placera.se/telegram/ecb-s-nagel-inflationen-kan-na-sin-topp-under-forsta-kvartalet-2027-20261209",
@@ -95,6 +147,24 @@
 "cause": "News",
 "effect": 1,
 "effects": {}
+},
+{
+"id": "d55a4efc39ec",
+"title": "OMSTÄLLNINGSARBETE HAR EJ LEVERERAT SOM FÖRVÄNTAT",
+"url": "https://www.placera.se/telegram/securitas-omstallningsarbete-har-ej-levererat-som-forvantat-bofa-20261209",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-09T11:32:36Z",
+"seen": "2026-12-09T11:50:24Z",
+"companies": [
+"Securitas B"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Securitas B": 0
+}
 },
 {
 "id": "5a24eee1236e",
@@ -6861,78 +6931,6 @@
 "cause": "Management change",
 "effect": -1,
 "effects": {}
-},
-{
-"id": "71dc75334f68",
-"title": "Huang's Return to Nvidia Keeps Sparking Controversy. A Shareholder Sued the Board Over Breached Fiduciary Duty.",
-"url": "https://www.ibtimes.com/nvidia-shareholder-lawsuit-jensen-huang-megaspeed-3810644?.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-08T19:45:10Z",
-"seen": "2026-12-08T19:57:40Z",
-"companies": [
-"Nvidia"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Nvidia": 0
-}
-},
-{
-"id": "52f8ac225057",
-"title": "Stocks Gain as Tesla Continues Slide",
-"url": "https://www.wsj.com/finance/stocks/nasdaq-futures-rise-as-ai-trade-steadies-9c00a546?.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-08T19:43:00Z",
-"seen": "2026-12-08T19:57:40Z",
-"companies": [
-"Tesla"
-],
-"kind": "news",
-"cause": "Share move",
-"effect": 0,
-"effects": {
-"Tesla": 0
-}
-},
-{
-"id": "3796f19b6895",
-"title": "Prediction: This Is What Nvidia Stock Will Do Over the Next 5 Years Based on Its $390 Billion in Supply Commitments",
-"url": "https://www.fool.com/investing/2026/12/08/prediction-this-is-what-nvidia-stock-will-do-over-the-next-5-years-based-on-its-usd390-billion-in-supply-commitments/?.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-08T19:41:01Z",
-"seen": "2026-12-08T19:57:40Z",
-"companies": [
-"Nvidia"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Nvidia": 0
-}
-},
-{
-"id": "a0ee7daff195",
-"title": "BYD vs. Tesla: Which EV Automaker Giant Stock Is a Better Buy for 2027?",
-"url": "https://www.fool.com/coverage/better-buy/2026/12/08/byd-vs-tesla-which-ev-automaker-giant-stock-is-a-better-buy-for-2027/?.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-08T19:39:23Z",
-"seen": "2026-12-08T19:57:40Z",
-"companies": [
-"Tesla"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Tesla": 0
-}
 }
 ],
 "ratings": [
@@ -8625,11 +8623,74 @@
 }
 ],
 "shorts": {
+"Hanza": {
+"pct": 1.3,
+"date": "2026-12-08",
+"issuer": "HANZA AB",
+"prev": 1.22,
+"changed": "2026-12-09"
+},
+"Intrum": {
+"pct": 10.0,
+"date": "2026-12-08",
+"issuer": "Intrum AB",
+"prev": 10.13,
+"changed": "2026-12-09"
+},
+"Beijer Ref B": {
+"pct": 7.78,
+"date": "2026-12-08",
+"issuer": "Beijer Ref AB (publ)",
+"prev": 7.89,
+"changed": "2026-12-09"
+},
+"Munters": {
+"pct": 7.78,
+"date": "2026-12-08",
+"issuer": "Munters Group AB",
+"prev": 7.67,
+"changed": "2026-12-09"
+},
 "Oncopeptides": {
 "pct": 1.94,
 "date": "2026-12-07",
 "issuer": "Oncopeptides AB",
 "prev": 2.12,
+"changed": "2026-12-09"
+},
+"Castellum": {
+"pct": 7.24,
+"date": "2026-12-08",
+"issuer": "Castellum Aktiebolag",
+"prev": 7.15,
+"changed": "2026-12-09"
+},
+"Cantargia": {
+"pct": 1.74,
+"date": "2026-12-08",
+"issuer": "CANTARGIA AB",
+"prev": 1.61,
+"changed": "2026-12-09"
+},
+"SCA B": {
+"pct": 8.17,
+"date": "2026-12-08",
+"issuer": "Svenska Cellulosa Aktiebolaget SCA",
+"prev": 8.16,
+"changed": "2026-12-09"
+},
+"SKF B": {
+"pct": 7.73,
+"date": "2026-12-08",
+"issuer": "Aktiebolaget SKF",
+"prev": 7.68,
+"changed": "2026-12-09"
+},
+"Elekta B": {
+"pct": 15.16,
+"date": "2026-12-08",
+"issuer": "Elekta AB (publ)",
+"prev": 15.07,
 "changed": "2026-12-09"
 },
 "Swedish Orphan Biovitrum": {
@@ -8681,13 +8742,6 @@
 "prev": 2.95,
 "changed": "2026-12-09"
 },
-"Storskogen": {
-"pct": 1.95,
-"date": "2026-12-08",
-"issuer": "Storskogen Group AB (publ)",
-"prev": 1.85,
-"changed": "2026-12-09"
-},
 "Hemnet": {
 "pct": 12.99,
 "date": "2026-12-08",
@@ -8723,32 +8777,11 @@
 "prev": 14.07,
 "changed": "2026-12-09"
 },
-"SCA B": {
-"pct": 8.17,
-"date": "2026-12-08",
-"issuer": "Svenska Cellulosa Aktiebolaget SCA",
-"prev": 8.16,
-"changed": "2026-12-09"
-},
-"Elekta B": {
-"pct": 15.07,
-"date": "2026-12-08",
-"issuer": "Elekta AB (publ)",
-"prev": 14.99,
-"changed": "2026-12-09"
-},
 "Ericsson B": {
 "pct": 2.63,
 "date": "2026-12-07",
 "issuer": "Telefonaktiebolaget LM Ericsson",
 "prev": 2.73,
-"changed": "2026-12-09"
-},
-"Essity B": {
-"pct": 4.26,
-"date": "2026-12-08",
-"issuer": "Essity Aktiebolag (publ)",
-"prev": 4.2,
 "changed": "2026-12-09"
 },
 "Jm": {
@@ -8828,41 +8861,6 @@
 "prev": 2.15,
 "changed": "2026-12-09"
 },
-"Mips": {
-"pct": 9.73,
-"date": "2026-12-08",
-"issuer": "Mips AB",
-"prev": 9.72,
-"changed": "2026-12-09"
-},
-"SKF B": {
-"pct": 7.68,
-"date": "2026-12-07",
-"issuer": "Aktiebolaget SKF",
-"prev": 7.78,
-"changed": "2026-12-09"
-},
-"Mycronic": {
-"pct": 0.84,
-"date": "2026-12-08",
-"issuer": "Mycronic AB (publ)",
-"prev": 0.75,
-"changed": "2026-12-09"
-},
-"Trelleborg B": {
-"pct": 1.09,
-"date": "2026-12-08",
-"issuer": "Trelleborg AB",
-"prev": 1.03,
-"changed": "2026-12-09"
-},
-"Klaria Pharma": {
-"pct": 0.96,
-"date": "2026-10-16",
-"issuer": "Klaria Pharma Holding AB (publ)",
-"prev": 1.44,
-"changed": "2026-12-09"
-},
 "Studsvik": {
 "pct": 3.4,
 "date": "2026-12-08",
@@ -8891,13 +8889,6 @@
 "prev": 1.05,
 "changed": "2026-12-09"
 },
-"Volvo Car B": {
-"pct": 4.23,
-"date": "2026-12-08",
-"issuer": "Volvo Car AB",
-"prev": 4.13,
-"changed": "2026-12-09"
-},
 "Xspray Pharma": {
 "pct": 1.01,
 "date": "2026-12-09",
@@ -8910,13 +8901,6 @@
 "date": "2026-12-08",
 "issuer": "H & M Hennes & Mauritz AB",
 "prev": 4.65,
-"changed": "2026-12-09"
-},
-"Intrum": {
-"pct": 10.13,
-"date": "2026-12-08",
-"issuer": "Intrum AB",
-"prev": 10.15,
 "changed": "2026-12-09"
 },
 "EQT": {
@@ -8954,6 +8938,13 @@
 "prev": 0.3,
 "changed": "2026-12-08"
 },
+"Mips": {
+"pct": 9.72,
+"date": "2026-12-07",
+"issuer": "Mips AB",
+"prev": 9.73,
+"changed": "2026-12-09"
+},
 "Lime Technologies": {
 "pct": 0.99,
 "date": "2026-11-26",
@@ -8963,6 +8954,13 @@
 "pct": 0.43,
 "date": "2026-12-08",
 "issuer": "Gapwaves AB"
+},
+"Klaria Pharma": {
+"pct": 1.44,
+"date": "2026-10-16",
+"issuer": "Klaria Pharma Holding AB (publ)",
+"prev": 0.96,
+"changed": "2026-12-09"
 },
 "White Pearl Technology": {
 "pct": 0.51,
@@ -9074,11 +9072,6 @@
 "date": "2026-11-19",
 "issuer": "HMS Networks AB"
 },
-"Munters": {
-"pct": 7.67,
-"date": "2026-12-07",
-"issuer": "Munters Group AB"
-},
 "Fabege": {
 "pct": 1.59,
 "date": "2026-12-02",
@@ -9139,6 +9132,13 @@
 "date": "2026-12-07",
 "issuer": "Hacksaw AB"
 },
+"Volvo Car B": {
+"pct": 4.13,
+"date": "2026-12-08",
+"issuer": "Volvo Car AB",
+"prev": 4.23,
+"changed": "2026-12-09"
+},
 "Rvrc": {
 "pct": 2.67,
 "date": "2026-12-07",
@@ -9174,6 +9174,13 @@
 "date": "2026-12-07",
 "issuer": "Wihlborgs Fastigheter AB"
 },
+"Essity B": {
+"pct": 4.2,
+"date": "2026-12-07",
+"issuer": "Essity Aktiebolag (publ)",
+"prev": 4.26,
+"changed": "2026-12-09"
+},
 "Modern Times Mtg": {
 "pct": 3.08,
 "date": "2026-12-07",
@@ -9198,11 +9205,6 @@
 "pct": 0.68,
 "date": "2026-12-07",
 "issuer": "Arjo AB (publ)"
-},
-"Castellum": {
-"pct": 7.15,
-"date": "2026-12-07",
-"issuer": "Castellum Aktiebolag"
 },
 "Bonesupport": {
 "pct": 3.35,
@@ -9288,11 +9290,6 @@
 "pct": 0.8,
 "date": "2026-12-04",
 "issuer": "Guldbrev Holding AB (publ)"
-},
-"Beijer Ref B": {
-"pct": 7.89,
-"date": "2026-12-07",
-"issuer": "Beijer Ref AB (publ)"
 },
 "Orexo": {
 "pct": 0.94,
@@ -9724,11 +9721,6 @@
 "date": "2026-11-25",
 "issuer": "AAC Clyde Space AB"
 },
-"Cantargia": {
-"pct": 1.61,
-"date": "2026-12-01",
-"issuer": "CANTARGIA AB"
-},
 "Bico": {
 "pct": 0.71,
 "date": "2026-12-01",
@@ -9799,6 +9791,13 @@
 "date": "2026-11-13",
 "issuer": "IRLAB Therapeutics AB"
 },
+"Trelleborg B": {
+"pct": 1.03,
+"date": "2026-11-30",
+"issuer": "Trelleborg AB",
+"prev": 1.09,
+"changed": "2026-12-09"
+},
 "Ratos B": {
 "pct": 0.3,
 "date": "2026-06-02",
@@ -9808,6 +9807,13 @@
 "pct": 1.48,
 "date": "2026-11-26",
 "issuer": "BioArctic AB"
+},
+"Storskogen": {
+"pct": 1.85,
+"date": "2026-11-30",
+"issuer": "Storskogen Group AB (publ)",
+"prev": 1.95,
+"changed": "2026-12-09"
 },
 "Senzime ( .)": {
 "pct": 0.2,
@@ -9904,6 +9910,13 @@
 "date": "2026-08-28",
 "issuer": "Synsam AB (publ)"
 },
+"Mycronic": {
+"pct": 0.75,
+"date": "2026-11-23",
+"issuer": "Mycronic AB (publ)",
+"prev": 0.84,
+"changed": "2026-12-09"
+},
 "Zinzino": {
 "pct": 1.37,
 "date": "2026-11-20",
@@ -9968,11 +9981,6 @@
 "pct": 0.41,
 "date": "2026-11-17",
 "issuer": "Mendus AB (publ)"
-},
-"Hanza": {
-"pct": 1.22,
-"date": "2026-11-16",
-"issuer": "HANZA AB"
 },
 "Vef": {
 "pct": 0.4,
@@ -10376,6 +10384,126 @@
 }
 },
 "shortChanges": [
+{
+"id": "853a15c33460",
+"name": "Mycronic",
+"from": 0.84,
+"to": 0.75,
+"date": "2026-11-23",
+"seen": "2026-12-09T11:50:24Z"
+},
+{
+"id": "0c798140f8b3",
+"name": "Storskogen",
+"from": 1.95,
+"to": 1.85,
+"date": "2026-11-30",
+"seen": "2026-12-09T11:50:24Z"
+},
+{
+"id": "75e3489bc537",
+"name": "Trelleborg B",
+"from": 1.09,
+"to": 1.03,
+"date": "2026-11-30",
+"seen": "2026-12-09T11:50:24Z"
+},
+{
+"id": "64394f6eb43c",
+"name": "Essity B",
+"from": 4.26,
+"to": 4.2,
+"date": "2026-12-07",
+"seen": "2026-12-09T11:50:24Z"
+},
+{
+"id": "65424b8f714d",
+"name": "Volvo Car B",
+"from": 4.23,
+"to": 4.13,
+"date": "2026-12-08",
+"seen": "2026-12-09T11:50:24Z"
+},
+{
+"id": "620e6d02bb41",
+"name": "Klaria Pharma",
+"from": 0.96,
+"to": 1.44,
+"date": "2026-10-16",
+"seen": "2026-12-09T11:50:24Z"
+},
+{
+"id": "f96c4221b930",
+"name": "Mips",
+"from": 9.73,
+"to": 9.72,
+"date": "2026-12-07",
+"seen": "2026-12-09T11:50:24Z"
+},
+{
+"id": "7553923fc8d8",
+"name": "Elekta B",
+"from": 15.07,
+"to": 15.16,
+"date": "2026-12-08",
+"seen": "2026-12-09T11:50:24Z"
+},
+{
+"id": "859560b93426",
+"name": "SKF B",
+"from": 7.68,
+"to": 7.73,
+"date": "2026-12-08",
+"seen": "2026-12-09T11:50:24Z"
+},
+{
+"id": "3de638428b4b",
+"name": "Cantargia",
+"from": 1.61,
+"to": 1.74,
+"date": "2026-12-08",
+"seen": "2026-12-09T11:50:24Z"
+},
+{
+"id": "e98c01b09531",
+"name": "Castellum",
+"from": 7.15,
+"to": 7.24,
+"date": "2026-12-08",
+"seen": "2026-12-09T11:50:24Z"
+},
+{
+"id": "e34436438e67",
+"name": "Munters",
+"from": 7.67,
+"to": 7.78,
+"date": "2026-12-08",
+"seen": "2026-12-09T11:50:24Z"
+},
+{
+"id": "b08ea8d6fbb4",
+"name": "Beijer Ref B",
+"from": 7.89,
+"to": 7.78,
+"date": "2026-12-08",
+"seen": "2026-12-09T11:50:24Z"
+},
+{
+"id": "74962f68f124",
+"name": "Intrum",
+"from": 10.13,
+"to": 10.0,
+"date": "2026-12-08",
+"seen": "2026-12-09T11:50:24Z"
+},
+{
+"id": "6d69aee6cabe",
+"name": "Hanza",
+"from": 1.22,
+"to": 1.3,
+"date": "2026-12-08",
+"seen": "2026-12-09T11:50:24Z"
+},
 {
 "id": "532f068971ca",
 "name": "Volvo Car B",
@@ -11330,6 +11458,6 @@
 "sell": 0
 }
 },
-"fiAt": "2026-12-09T11:34:43Z",
+"fiAt": "2026-12-09T11:50:24Z",
 "checked": "2026-12-09T11:00:00Z"
 }
