@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-09T17:15:53Z",
+"updated": "2026-12-09T17:20:47Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -8,12 +8,14 @@
 "affarsvarlden": "HTTPError: HTTP Error 404: Not Found (https://www.affarsvarlden.se/rss)",
 "borsvarlden": "HTTPError: HTTP Error 404: Not Found (https://borsvarlden.com/feed.xml)",
 "gnews-ratings": "ok 9 from https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-target": "HTTPError: HTTP Error 429: Too Many Requests (https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv)",
+"gnews-target": "ok 10 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-upgrade": "ok 9 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-cover": "HTTPError: HTTP Error 429: Too Many Requests (https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv)",
-"gnews-market": "HTTPError: HTTP Error 429: Too Many Requests (https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv)",
+"gnews-market": "empty https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
-"yahoo": "ok 19"
+"yahoo": "ok 20",
+"fi-insiders": "ok 50",
+"fi-shorts": "ok 330"
 },
 "news": [
 {
@@ -83,6 +85,24 @@
 "cause": "News",
 "effect": 0,
 "effects": {}
+},
+{
+"id": "3cc7ee6b37e1",
+"title": "Jensen Huang’s Net Worth: Where It Stands After Dramatic Exit and Return to Nvidia",
+"url": "https://moneylion.com/trending/money/jensen-huang-net-worth-dramatic-exit-nvidia-return?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-09T17:00:45Z",
+"seen": "2026-12-09T17:20:47Z",
+"companies": [
+"Nvidia"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Nvidia": 0
+}
 },
 {
 "id": "b63ad93aec29",
@@ -1522,15 +1542,11 @@
 "sourceId": "placera-wire",
 "time": "2026-12-09T14:13:35Z",
 "seen": "2026-12-09T15:14:35Z",
-"companies": [
-"Devyser Diagnostics"
-],
+"companies": [],
 "kind": "news",
 "cause": "News",
 "effect": 0,
-"effects": {
-"Devyser Diagnostics": 0
-}
+"effects": {}
 },
 {
 "id": "d1c223f8eca0",
@@ -1574,19 +1590,13 @@
 "time": "2026-12-09T14:01:08Z",
 "seen": "2026-12-09T15:14:35Z",
 "companies": [
-"Broadcom",
-"Micron Technology",
-"GameStop",
-"Nvidia"
+"Micron Technology"
 ],
 "kind": "news",
 "cause": "News",
 "effect": 0,
 "effects": {
-"Broadcom": 0,
-"Micron Technology": 0,
-"GameStop": 0,
-"Nvidia": 0
+"Micron Technology": 0
 }
 },
 {
@@ -6817,20 +6827,6 @@
 ],
 "summary": "BNP Paribas upgraded Elisa to neutral (from underperform), target 32 EUR.",
 "kind": "rating"
-},
-{
-"id": "9d62556cc89a",
-"title": "Överskott i Danmarks bytesbalans på 43,5 miljarder danska kronor i oktober",
-"url": "https://www.placera.se/telegram/overskott-i-danmarks-bytesbalans-pa-43-5-miljarder-danska-kronor-i-oktober-20261209",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-09T07:00:33Z",
-"seen": "2026-12-09T07:08:12Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {}
 }
 ],
 "ratings": [
@@ -7357,6 +7353,26 @@
 "dropped": [],
 "insiders": [
 {
+"id": "A004E4341",
+"published": "2026-12-09",
+"company": "IMHO Intermedia House AB",
+"person": "Lars Joachim Rambe",
+"role": "CEO",
+"related": false,
+"kind": "Förvärv",
+"action": "bought",
+"instrument": "Hoi Publishing B",
+"type": "Aktie",
+"date": "2026-12-09",
+"volume": 200000.0,
+"price": 0.028,
+"currency": "SEK",
+"amount": 5600,
+"status": "",
+"url": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Rapportsammanst%C3%A4llning/Index/A004E434-1?s%C3%B6kfunktion=Insyn",
+"name": "Imho Intermedia House"
+},
+{
 "id": "A004E4221",
 "published": "2026-12-09",
 "company": "Image Systems AB",
@@ -7574,6 +7590,86 @@
 "amount": 628600,
 "status": "Historik",
 "url": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Rapportsammanst%C3%A4llning/Index/A004E424-2?s%C3%B6kfunktion=Insyn",
+"name": "Nolato B"
+},
+{
+"id": "A004E4341",
+"published": "2026-12-09",
+"company": "IMHO Intermedia House AB",
+"person": "Lars Joachim Rambe",
+"role": "CEO",
+"related": false,
+"kind": "Förvärv",
+"action": "bought",
+"instrument": "Hoi Publishing B",
+"type": "Aktie",
+"date": "2026-12-08",
+"volume": 150000.0,
+"price": 0.032,
+"currency": "SEK",
+"amount": 4800,
+"status": "",
+"url": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Rapportsammanst%C3%A4llning/Index/A004E434-1?s%C3%B6kfunktion=Insyn",
+"name": "Imho Intermedia House"
+},
+{
+"id": "A004E4351",
+"published": "2026-12-09",
+"company": "ProfilGruppen AB",
+"person": "Per-Ola Holmström",
+"role": "board member",
+"related": false,
+"kind": "Förvärv",
+"action": "bought",
+"instrument": "ProfilGruppen AB ser. B",
+"type": "Aktie",
+"date": "2026-12-08",
+"volume": 250.0,
+"price": 111.5,
+"currency": "SEK",
+"amount": 27875,
+"status": "",
+"url": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Rapportsammanst%C3%A4llning/Index/A004E435-1?s%C3%B6kfunktion=Insyn",
+"name": "Profilgruppen"
+},
+{
+"id": "A004E4361",
+"published": "2026-12-09",
+"company": "Trelleborg AB",
+"person": "Juergen Bosch",
+"role": "insider",
+"related": false,
+"kind": "Förvärv",
+"action": "bought",
+"instrument": "Trelleborg AB ser. B",
+"type": "Aktie",
+"date": "2026-12-08",
+"volume": 25.0,
+"price": 478.2,
+"currency": "SEK",
+"amount": 11955,
+"status": "",
+"url": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Rapportsammanst%C3%A4llning/Index/A004E436-1?s%C3%B6kfunktion=Insyn",
+"name": "Trelleborg B"
+},
+{
+"id": "A004E4371",
+"published": "2026-12-09",
+"company": "NOLATO AKTIEBOLAG",
+"person": "Per-Ola Holmström",
+"role": "deputy CEO",
+"related": false,
+"kind": "Tilldelning",
+"action": "was given",
+"instrument": "Nolato AB teckningsoption",
+"type": "Teckningsoption",
+"date": "2026-12-08",
+"volume": 140000.0,
+"price": 4.49,
+"currency": "SEK",
+"amount": 628600,
+"status": "",
+"url": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Rapportsammanst%C3%A4llning/Index/A004E437-1?s%C3%B6kfunktion=Insyn",
 "name": "Nolato B"
 },
 {
@@ -7897,6 +7993,26 @@
 "name": "Gentoo Media"
 },
 {
+"id": "A004E4341",
+"published": "2026-12-09",
+"company": "IMHO Intermedia House AB",
+"person": "Lars Joachim Rambe",
+"role": "CEO",
+"related": false,
+"kind": "Avyttring",
+"action": "sold",
+"instrument": "Hoi Publishing B",
+"type": "Aktie",
+"date": "2026-12-07",
+"volume": 400000.0,
+"price": 0.044,
+"currency": "SEK",
+"amount": 17600,
+"status": "",
+"url": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Rapportsammanst%C3%A4llning/Index/A004E434-1?s%C3%B6kfunktion=Insyn",
+"name": "Imho Intermedia House"
+},
+{
 "id": "A004E4181",
 "published": "2026-12-09",
 "company": "Micropos Medical AB (publ)",
@@ -8097,6 +8213,26 @@
 "name": "Lundin Mining Corporation"
 },
 {
+"id": "A004E4341",
+"published": "2026-12-09",
+"company": "IMHO Intermedia House AB",
+"person": "Lars Joachim Rambe",
+"role": "CEO",
+"related": false,
+"kind": "Avyttring",
+"action": "sold",
+"instrument": "Hoi Publishing B",
+"type": "Aktie",
+"date": "2026-12-04",
+"volume": 900000.0,
+"price": 0.044,
+"currency": "SEK",
+"amount": 39600,
+"status": "",
+"url": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Rapportsammanst%C3%A4llning/Index/A004E434-1?s%C3%B6kfunktion=Insyn",
+"name": "Imho Intermedia House"
+},
+{
 "id": "A004E4221",
 "published": "2026-12-09",
 "company": "Image Systems AB",
@@ -8115,6 +8251,26 @@
 "status": "",
 "url": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Rapportsammanst%C3%A4llning/Index/A004E422-1?s%C3%B6kfunktion=Insyn",
 "name": "Image Systems"
+},
+{
+"id": "A004E4341",
+"published": "2026-12-09",
+"company": "IMHO Intermedia House AB",
+"person": "Lars Joachim Rambe",
+"role": "CEO",
+"related": false,
+"kind": "Avyttring",
+"action": "sold",
+"instrument": "Hoi Publishing B",
+"type": "Aktie",
+"date": "2026-12-03",
+"volume": 570000.0,
+"price": 0.03,
+"currency": "SEK",
+"amount": 17100,
+"status": "",
+"url": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Rapportsammanst%C3%A4llning/Index/A004E434-1?s%C3%B6kfunktion=Insyn",
+"name": "Imho Intermedia House"
 },
 {
 "id": "A004E4231",
@@ -13028,6 +13184,6 @@
 "sell": 0
 }
 },
-"fiAt": "2026-12-09T17:05:22Z",
+"fiAt": "2026-12-09T17:20:47Z",
 "checked": "2026-12-09T17:00:00Z"
 }
