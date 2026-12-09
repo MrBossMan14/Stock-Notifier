@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-09T09:57:42Z",
+"updated": "2026-12-09T10:02:32Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -11,11 +11,45 @@
 "gnews-target": "ok 9 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-upgrade": "ok 9 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-cover": "ok 10 from https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-market": "ok 25 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-market": "ok 23 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
-"yahoo": "ok 20"
+"yahoo": "ok 20",
+"fi-insiders": "TimeoutError: The read operation timed out",
+"fi-shorts": "ok 331"
 },
 "news": [
+{
+"id": "d979e2f818d9",
+"title": "Konsumentpriserna i Grekland ökade i årstakt i november",
+"url": "https://www.placera.se/telegram/konsumentpriserna-i-grekland-okade-i-arstakt-i-november-20261209",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-09T09:59:50Z",
+"seen": "2026-12-09T10:02:32Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": 1,
+"effects": {}
+},
+{
+"id": "8da1537ca291",
+"title": "Quartys är ny publik blankare i Bioinvent",
+"url": "https://www.placera.se/telegram/bioinvent-international-quartys-ar-ny-publik-blankare-i-bioinvent-20261209",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-09T09:58:14Z",
+"seen": "2026-12-09T10:02:32Z",
+"companies": [
+"BioInvent"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"BioInvent": 0
+}
+},
 {
 "id": "8e0979b9776f",
 "title": "Storbritannien markerar mot Iran efter nytt spioneriåtal",
@@ -6932,44 +6966,6 @@
 "Microsoft": 0,
 "Amazon": 0
 }
-},
-{
-"id": "c3665c3461b9",
-"title": "Stockholmsbörsen stängde oregelbundet, Boliden sjönk medan Rusta rusade",
-"url": "https://www.placera.se/telegram/stockholmsborsen-stangde-oregelbundet-boliden-sjonk-medan-rusta-rusade-20261208",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-08T16:37:56Z",
-"seen": "2026-12-08T16:58:29Z",
-"companies": [
-"Boliden",
-"Rusta"
-],
-"kind": "news",
-"cause": "Share move",
-"effect": -1,
-"effects": {
-"Boliden": -1,
-"Rusta": -1
-}
-},
-{
-"id": "a117d4c8cc82",
-"title": "Storägaren Christen Sveaas har exponering mot 15,5 procent av aktierna i Intrum",
-"url": "https://www.placera.se/telegram/intrum-storagaren-christen-sveaas-har-exponering-mot-15-5-procent-av-aktierna-i-intrum-20261208",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-08T16:37:10Z",
-"seen": "2026-12-08T16:58:29Z",
-"companies": [
-"Intrum"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Intrum": 0
-}
 }
 ],
 "ratings": [
@@ -8662,39 +8658,74 @@
 }
 ],
 "shorts": {
+"Jm": {
+"pct": 11.19,
+"date": "2026-12-08",
+"issuer": "JM AB",
+"prev": 11.2,
+"changed": "2026-12-09"
+},
+"Wallenstam B": {
+"pct": 3.63,
+"date": "2026-12-08",
+"issuer": "Wallenstam AB",
+"prev": 3.7,
+"changed": "2026-12-09"
+},
+"Platzer Fastigheter": {
+"pct": 0.82,
+"date": "2026-12-08",
+"issuer": "Platzer Fastigheter Holding AB (publ)",
+"prev": 0.83,
+"changed": "2026-12-09"
+},
+"Mildef": {
+"pct": 4.17,
+"date": "2026-12-08",
+"issuer": "MilDef Group AB",
+"prev": 4.06,
+"changed": "2026-12-09"
+},
 "Skf Vertevo": {
-"pct": 4.95,
+"pct": 4.44,
 "date": "2026-12-08",
 "issuer": "SKF Vertevo AB",
-"prev": 5.15,
+"prev": 4.95,
 "changed": "2026-12-09"
 },
-"Mips": {
-"pct": 9.73,
+"Storytel B": {
+"pct": 2.54,
 "date": "2026-12-08",
-"issuer": "Mips AB",
-"prev": 9.72,
+"issuer": "Storytel AB (publ)",
+"prev": 2.51,
 "changed": "2026-12-09"
 },
-"SKF B": {
-"pct": 7.68,
-"date": "2026-12-07",
-"issuer": "Aktiebolaget SKF",
-"prev": 7.78,
-"changed": "2026-12-09"
-},
-"Trelleborg B": {
-"pct": 1.09,
+"Bioinvent International": {
+"pct": 1.52,
 "date": "2026-12-08",
-"issuer": "Trelleborg AB",
-"prev": 1.03,
+"issuer": "BioInvent International Aktiebolag",
+"prev": 1.46,
 "changed": "2026-12-09"
 },
-"Klaria Pharma": {
-"pct": 0.96,
-"date": "2026-10-16",
-"issuer": "Klaria Pharma Holding AB (publ)",
-"prev": 1.44,
+"Indutrade": {
+"pct": 1.79,
+"date": "2026-12-08",
+"issuer": "Indutrade Aktiebolag",
+"prev": 1.69,
+"changed": "2026-12-09"
+},
+"Addtech B": {
+"pct": 2.21,
+"date": "2026-12-02",
+"issuer": "Addtech AB",
+"prev": 2.31,
+"changed": "2026-12-09"
+},
+"Svolder": {
+"pct": 2.14,
+"date": "2026-12-08",
+"issuer": "Svolder Aktiebolag",
+"prev": 2.15,
 "changed": "2026-12-09"
 },
 "Studsvik": {
@@ -8718,25 +8749,11 @@
 "prev": 7.56,
 "changed": "2026-12-09"
 },
-"Rusta": {
-"pct": 0.82,
-"date": "2026-12-08",
-"issuer": "Rusta AB (publ)",
-"prev": 1.05,
-"changed": "2026-12-09"
-},
 "Elekta B": {
 "pct": 14.99,
 "date": "2026-12-08",
 "issuer": "Elekta AB (publ)",
 "prev": 15.01,
-"changed": "2026-12-09"
-},
-"Volvo Car B": {
-"pct": 4.23,
-"date": "2026-12-08",
-"issuer": "Volvo Car AB",
-"prev": 4.13,
 "changed": "2026-12-09"
 },
 "Xspray Pharma": {
@@ -8816,6 +8833,13 @@
 "prev": 0.3,
 "changed": "2026-12-08"
 },
+"Mips": {
+"pct": 9.72,
+"date": "2026-12-07",
+"issuer": "Mips AB",
+"prev": 9.73,
+"changed": "2026-12-09"
+},
 "Swedish Orphan Biovitrum": {
 "pct": 1.55,
 "date": "2026-12-07",
@@ -8830,6 +8854,13 @@
 "pct": 0.43,
 "date": "2026-12-08",
 "issuer": "Gapwaves AB"
+},
+"Klaria Pharma": {
+"pct": 1.44,
+"date": "2026-10-16",
+"issuer": "Klaria Pharma Holding AB (publ)",
+"prev": 0.96,
+"changed": "2026-12-09"
 },
 "White Pearl Technology": {
 "pct": 0.51,
@@ -8851,11 +8882,6 @@
 "date": "2026-12-07",
 "issuer": "Cereno Scientific AB"
 },
-"Mildef": {
-"pct": 4.06,
-"date": "2026-12-07",
-"issuer": "MilDef Group AB"
-},
 "Immunovia": {
 "pct": 3.03,
 "date": "2026-12-07",
@@ -8865,11 +8891,6 @@
 "pct": 8.83,
 "date": "2026-12-07",
 "issuer": "Xvivo Perfusion Aktiebolag"
-},
-"Bioinvent International": {
-"pct": 1.46,
-"date": "2026-12-07",
-"issuer": "BioInvent International Aktiebolag"
 },
 "Tobii": {
 "pct": 4.13,
@@ -9031,6 +9052,13 @@
 "date": "2026-12-07",
 "issuer": "Hacksaw AB"
 },
+"Volvo Car B": {
+"pct": 4.13,
+"date": "2026-12-08",
+"issuer": "Volvo Car AB",
+"prev": 4.23,
+"changed": "2026-12-09"
+},
 "Rvrc": {
 "pct": 2.67,
 "date": "2026-12-07",
@@ -9090,6 +9118,13 @@
 "pct": 3.08,
 "date": "2026-12-07",
 "issuer": "Modern Times Group MTG AB"
+},
+"SKF B": {
+"pct": 7.78,
+"date": "2026-12-07",
+"issuer": "Aktiebolaget SKF",
+"prev": 7.68,
+"changed": "2026-12-09"
 },
 "Viaplay B": {
 "pct": 0.21,
@@ -9296,11 +9331,6 @@
 "date": "2026-12-04",
 "issuer": "Corem Property Group AB"
 },
-"Jm": {
-"pct": 11.2,
-"date": "2026-12-04",
-"issuer": "JM AB"
-},
 "Skistar B": {
 "pct": 0.63,
 "date": "2026-12-04",
@@ -9311,30 +9341,15 @@
 "date": "2026-11-24",
 "issuer": "Proact IT Group AB"
 },
-"Storytel B": {
-"pct": 2.51,
-"date": "2026-12-04",
-"issuer": "Storytel AB (publ)"
-},
 "Saniona": {
 "pct": 0.34,
 "date": "2026-11-24",
 "issuer": "Saniona AB"
 },
-"Wallenstam B": {
-"pct": 3.7,
-"date": "2026-12-04",
-"issuer": "Wallenstam AB"
-},
 "Karnov": {
 "pct": 2.35,
 "date": "2026-12-03",
 "issuer": "Karnov Group AB (publ)"
-},
-"Indutrade": {
-"pct": 1.69,
-"date": "2026-12-04",
-"issuer": "Indutrade Aktiebolag"
 },
 "Epiroc B": {
 "pct": 1.58,
@@ -9365,13 +9380,6 @@
 "pct": 0.92,
 "date": "2026-12-04",
 "issuer": "AcuCort AB"
-},
-"Svolder": {
-"pct": 2.15,
-"date": "2026-12-04",
-"issuer": "Svolder Aktiebolag",
-"prev": 2.14,
-"changed": "2026-12-09"
 },
 "Swedbank A": {
 "pct": 1.19,
@@ -9437,11 +9445,6 @@
 "pct": 0.29,
 "date": "2026-11-06",
 "issuer": "Creades AB (publ)"
-},
-"Addtech B": {
-"pct": 2.31,
-"date": "2026-12-02",
-"issuer": "Addtech AB"
 },
 "Silex Microsystems": {
 "pct": 0.21,
@@ -9743,6 +9746,13 @@
 "date": "2026-10-19",
 "issuer": "Telia Company AB"
 },
+"Rusta": {
+"pct": 1.05,
+"date": "2026-11-30",
+"issuer": "Rusta AB (publ)",
+"prev": 0.82,
+"changed": "2026-12-09"
+},
 "Skanska B": {
 "pct": 1.72,
 "date": "2026-11-30",
@@ -9762,6 +9772,13 @@
 "pct": 0.24,
 "date": "2026-11-13",
 "issuer": "IRLAB Therapeutics AB"
+},
+"Trelleborg B": {
+"pct": 1.03,
+"date": "2026-11-30",
+"issuer": "Trelleborg AB",
+"prev": 1.09,
+"changed": "2026-12-09"
 },
 "Ratos B": {
 "pct": 0.3,
@@ -10007,11 +10024,6 @@
 "pct": 1.48,
 "date": "2026-11-04",
 "issuer": "Knowit Aktiebolag (publ)"
-},
-"Platzer Fastigheter": {
-"pct": 0.83,
-"date": "2026-10-08",
-"issuer": "Platzer Fastigheter Holding AB (publ)"
 },
 "Bilia A": {
 "pct": 0.19,
@@ -10365,6 +10377,134 @@
 }
 },
 "shortChanges": [
+{
+"id": "75e3489bc537",
+"name": "Trelleborg B",
+"from": 1.09,
+"to": 1.03,
+"date": "2026-11-30",
+"seen": "2026-12-09T10:02:32Z"
+},
+{
+"id": "93ce5cb9d6a2",
+"name": "Rusta",
+"from": 0.82,
+"to": 1.05,
+"date": "2026-11-30",
+"seen": "2026-12-09T10:02:32Z"
+},
+{
+"id": "4ec2699b6c9d",
+"name": "SKF B",
+"from": 7.68,
+"to": 7.78,
+"date": "2026-12-07",
+"seen": "2026-12-09T10:02:32Z"
+},
+{
+"id": "65424b8f714d",
+"name": "Volvo Car B",
+"from": 4.23,
+"to": 4.13,
+"date": "2026-12-08",
+"seen": "2026-12-09T10:02:32Z"
+},
+{
+"id": "620e6d02bb41",
+"name": "Klaria Pharma",
+"from": 0.96,
+"to": 1.44,
+"date": "2026-10-16",
+"seen": "2026-12-09T10:02:32Z"
+},
+{
+"id": "f96c4221b930",
+"name": "Mips",
+"from": 9.73,
+"to": 9.72,
+"date": "2026-12-07",
+"seen": "2026-12-09T10:02:32Z"
+},
+{
+"id": "b4e136b8f165",
+"name": "Svolder",
+"from": 2.15,
+"to": 2.14,
+"date": "2026-12-08",
+"seen": "2026-12-09T10:02:32Z"
+},
+{
+"id": "d7c61a93b8b5",
+"name": "Addtech B",
+"from": 2.31,
+"to": 2.21,
+"date": "2026-12-02",
+"seen": "2026-12-09T10:02:32Z"
+},
+{
+"id": "465ed6a3799f",
+"name": "Indutrade",
+"from": 1.69,
+"to": 1.79,
+"date": "2026-12-08",
+"seen": "2026-12-09T10:02:32Z"
+},
+{
+"id": "a45d055b3d73",
+"name": "Bioinvent International",
+"from": 1.46,
+"to": 1.52,
+"date": "2026-12-08",
+"seen": "2026-12-09T10:02:32Z"
+},
+{
+"id": "43807410718a",
+"name": "Storytel B",
+"from": 2.51,
+"to": 2.54,
+"date": "2026-12-08",
+"seen": "2026-12-09T10:02:32Z"
+},
+{
+"id": "42c584dd59a9",
+"name": "Skf Vertevo",
+"from": 4.95,
+"to": 4.44,
+"date": "2026-12-08",
+"seen": "2026-12-09T10:02:32Z"
+},
+{
+"id": "9c022790e6e2",
+"name": "Mildef",
+"from": 4.06,
+"to": 4.17,
+"date": "2026-12-08",
+"seen": "2026-12-09T10:02:32Z"
+},
+{
+"id": "23179fb9a864",
+"name": "Platzer Fastigheter",
+"from": 0.83,
+"to": 0.82,
+"date": "2026-12-08",
+"seen": "2026-12-09T10:02:32Z"
+},
+{
+"id": "f759ebad2467",
+"name": "Wallenstam B",
+"from": 3.7,
+"to": 3.63,
+"date": "2026-12-08",
+"seen": "2026-12-09T10:02:32Z"
+},
+{
+"id": "f5c74bc20db0",
+"name": "Jm",
+"from": 11.2,
+"to": 11.19,
+"date": "2026-12-08",
+"seen": "2026-12-09T10:02:32Z"
+},
 {
 "id": "aed7ddb213ab",
 "name": "Svolder",
@@ -10983,6 +11123,6 @@
 "sell": 0
 }
 },
-"fiAt": "2026-12-09T09:47:40Z",
-"checked": "2026-12-09T09:00:00Z"
+"fiAt": "2026-12-09T10:02:32Z",
+"checked": "2026-12-09T10:00:00Z"
 }
