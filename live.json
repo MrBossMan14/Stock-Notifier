@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-09T12:05:26Z",
+"updated": "2026-12-09T13:18:23Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -7,17 +7,788 @@
 "realtid": "ok 10 from https://www.realtid.se/feed/",
 "affarsvarlden": "HTTPError: HTTP Error 404: Not Found (https://www.affarsvarlden.se/rss)",
 "borsvarlden": "HTTPError: HTTP Error 404: Not Found (https://borsvarlden.com/feed.xml)",
-"gnews-ratings": "ok 7 from https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-target": "ok 9 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-upgrade": "ok 9 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-cover": "ok 10 from https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-market": "ok 26 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-ratings": "HTTPError: HTTP Error 503: Service Unavailable (https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv)",
+"gnews-target": "HTTPError: HTTP Error 503: Service Unavailable (https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv)",
+"gnews-upgrade": "HTTPError: HTTP Error 503: Service Unavailable (https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv)",
+"gnews-cover": "HTTPError: HTTP Error 503: Service Unavailable (https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv)",
+"gnews-market": "HTTPError: HTTP Error 503: Service Unavailable (https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv)",
 "placera-wire": "ok 50 from page",
 "yahoo": "ok 20",
 "fi-insiders": "TimeoutError: The read operation timed out",
 "fi-shorts": "ok 331"
 },
 "news": [
+{
+"id": "58d57a14a370",
+"title": "SSAB stoppar åter bygget i Luleå – ser över projektets tidplan",
+"url": "https://www.placera.se/telegram/ssab-ssab-stoppar-ater-bygget-i-lulea-ser-over-projektets-tidplan-20261209",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-09T13:16:23Z",
+"seen": "2026-12-09T13:18:23Z",
+"companies": [
+"SSAB B"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"SSAB B": 0
+}
+},
+{
+"id": "eac5125a6ca7",
+"title": "DNB Carnegie höjer riktkursen för Indutrade till 270 kronor (260), upprepar behåll",
+"url": "https://www.placera.se/telegram/indutrade-dnb-carnegie-hojer-riktkursen-for-indutrade-till-270-kronor-260-upprepar-behall-20261209",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-09T13:14:48Z",
+"seen": "2026-12-09T13:18:23Z",
+"companies": [
+"Indutrade"
+],
+"summary": "DNB Carnegie raised its Indutrade target to 270 kr from 260 kr and still says hold. The share is at 270 kr.",
+"kind": "rating",
+"cause": "Analyst rating",
+"effect": 1,
+"effects": {
+"Indutrade": 1
+}
+},
+{
+"id": "09cb6dee3dde",
+"title": "Baltic Dry Index steg med 0,63 procent på onsdagen",
+"url": "https://www.placera.se/telegram/baltic-dry-index-steg-med-0-63-procent-pa-onsdagen-20261209",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-09T13:13:56Z",
+"seen": "2026-12-09T13:18:23Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {}
+},
+{
+"id": "b9a9cc31523a",
+"title": "BNP Paribas inleder bevakning av Spacex med säljrekommendation",
+"url": "https://www.placera.se/telegram/spacex-bnp-paribas-inleder-bevakning-av-spacex-med-saljrekommendation-20261209",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-09T13:12:52Z",
+"seen": "2026-12-09T13:18:23Z",
+"companies": [
+"SpaceX"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"SpaceX": 0
+}
+},
+{
+"id": "e49ba333c7a3",
+"title": "Lannebo Norden ökade 2,3 procent i november - tog in ABB i portföljen",
+"url": "https://www.placera.se/telegram/lannebo-norden-a-lannebo-norden-okade-2-3-procent-i-november-tog-in-abb-i-portfoljen-20261209",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-09T13:11:00Z",
+"seen": "2026-12-09T13:18:23Z",
+"companies": [
+"Lannebo Norden Hållbar SEK"
+],
+"kind": "news",
+"cause": "News",
+"effect": 1,
+"effects": {
+"Lannebo Norden Hållbar SEK": 1
+}
+},
+{
+"id": "24eb5910f977",
+"title": "Jensen Huang Is Nvidia’s Biggest Weakness and Greatest Strength, Deepwater Analysts Say",
+"url": "https://www.benzinga.com/markets/prediction-markets/26/12/63988251/jensen-huang-nvidia-leadership-risk?utm_source=yahooFinance&utm_campaign=partner_feed&utm_medium=referral&.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-09T13:10:39Z",
+"seen": "2026-12-09T13:18:23Z",
+"companies": [
+"Nvidia"
+],
+"kind": "news",
+"cause": "Analyst view",
+"effect": -1,
+"effects": {
+"Nvidia": -1
+}
+},
+{
+"id": "e8e7918faab6",
+"title": "Alzinova och Fujirebio överens om huvudvillkor för potentiellt licensavtal",
+"url": "https://www.placera.se/telegram/alzinova-alzinova-och-fujirebio-overens-om-huvudvillkor-for-potentiellt-licensavtal-20261209",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-09T13:09:30Z",
+"seen": "2026-12-09T13:18:23Z",
+"companies": [
+"Alzinova"
+],
+"kind": "news",
+"cause": "New order",
+"effect": 1,
+"effects": {
+"Alzinova": 1
+}
+},
+{
+"id": "be30f43ef6d0",
+"title": "Zenicor får rätt i upphandling i Region Skåne",
+"url": "https://www.placera.se/telegram/zenicor-medical-systems-zenicor-far-ratt-i-upphandling-i-region-skane-20261209",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-09T13:06:52Z",
+"seen": "2026-12-09T13:18:23Z",
+"companies": [
+"Zenicor Medical Systems"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Zenicor Medical Systems": 0
+}
+},
+{
+"id": "8a6cbea795a8",
+"title": "NVIDIA Could Be the Deal of the Decade. Here’s Why",
+"url": "https://247wallst.com/investing/2026/12/09/nvidia-could-be-the-deal-of-the-decade-heres-why/?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-09T13:03:37Z",
+"seen": "2026-12-09T13:18:23Z",
+"companies": [
+"Nvidia"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Nvidia": 0
+}
+},
+{
+"id": "b13bee0be32d",
+"title": "Strategen: Fed höjer trots Trumps krav på sänkning",
+"url": "https://www.placera.se/nyheter/strategen-fed-hojer-trots-trumps-krav-pa-sankning-2026-12-09",
+"source": "Placera",
+"sourceId": "placera",
+"time": "2026-12-09T13:03:36Z",
+"seen": "2026-12-09T13:18:23Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {}
+},
+{
+"id": "d696e43dbe28",
+"title": "Nokian Tyres gör omvänd vinstvarning – höjer marginalprognosen för 2026",
+"url": "https://www.placera.se/telegram/nokian-tyres-nokian-tyres-gor-omvand-vinstvarning-hojer-marginalprognosen-for-2026-20261209",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-09T13:03:24Z",
+"seen": "2026-12-09T13:18:23Z",
+"companies": [
+"Nokian Renkaat"
+],
+"kind": "news",
+"cause": "Profit warning",
+"effect": -1,
+"effects": {
+"Nokian Renkaat": -1
+}
+},
+{
+"id": "b96b4c1d12ad",
+"title": "HÖJER MARGINALPROGNOS FÖR 2026",
+"url": "https://www.placera.se/telegram/nokian-renkaat-hojer-marginalprognos-for-2026-20261209",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-09T13:03:10Z",
+"seen": "2026-12-09T13:18:23Z",
+"companies": [
+"Nokian Renkaat"
+],
+"kind": "news",
+"cause": "Outlook",
+"effect": 1,
+"effects": {
+"Nokian Renkaat": 1
+}
+},
+{
+"id": "e68fc9f87029",
+"title": "Berkshire Hathaway Held These Consumer Dividend Stocks. Here’s What Each One Pays",
+"url": "https://247wallst.com/investing/2026/12/09/berkshire-hathaway-held-these-consumer-dividend-stocks-heres-what-each-one-pays/?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-09T13:00:49Z",
+"seen": "2026-12-09T13:18:23Z",
+"companies": [
+"Berkshire Hathaway B"
+],
+"kind": "news",
+"cause": "Dividend or buyback",
+"effect": 0,
+"effects": {
+"Berkshire Hathaway B": 0
+}
+},
+{
+"id": "c427f6751aa8",
+"title": "Nvidia stock poised to snap 5-day losing streak as investors await financial 10-Q report",
+"url": "https://finance.yahoo.com/markets/article/nvidia-stock-poised-to-snap-5-day-losing-streak-as-investors-await-financial-10-q-report-130215904.html?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-09T13:00:48Z",
+"seen": "2026-12-09T13:18:23Z",
+"companies": [
+"Nvidia"
+],
+"kind": "news",
+"cause": "News",
+"effect": -1,
+"effects": {
+"Nvidia": -1
+}
+},
+{
+"id": "be8a18310969",
+"title": "VÄNTAS HÖJA 17/12, OCH IGEN NÄSTA KVARTAL - RTRS-ENKÄT",
+"url": "https://www.placera.se/telegram/ecb-vantas-hoja-17-12-och-igen-nasta-kvartal-rtrs-enkat-20261209",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-09T13:00:08Z",
+"seen": "2026-12-09T13:18:23Z",
+"companies": [],
+"kind": "news",
+"cause": "Quarterly report",
+"effect": 1,
+"effects": {}
+},
+{
+"id": "e64db77cbd3e",
+"title": "Intellistake's NanoAi Names Former Microsoft Senior Director and Novell VP of Engineering as Chief Technology Officer",
+"url": "https://finance.yahoo.com/technology/ai/articles/intellistakes-nanoai-names-former-microsoft-130000719.html?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-09T13:00:00Z",
+"seen": "2026-12-09T13:18:23Z",
+"companies": [
+"Microsoft"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Microsoft": 0
+}
+},
+{
+"id": "df1b84362934",
+"title": "STÄNGER NED OFFENTLIG VERKSAMHET TILL FÖLJD AV ENERGIBRIST",
+"url": "https://www.placera.se/telegram/iran-stanger-ned-offentlig-verksamhet-till-foljd-av-energibrist-20261209",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-09T12:59:43Z",
+"seen": "2026-12-09T13:18:23Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": -1,
+"effects": {}
+},
+{
+"id": "05bfbf958a9f",
+"title": "HARIBO STÄMMER TILLBAKA GÄLLANDE JULESKUM",
+"url": "https://www.placera.se/telegram/cloetta-haribo-stammer-tillbaka-gallande-juleskum-svt-20261209",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-09T12:57:15Z",
+"seen": "2026-12-09T13:18:23Z",
+"companies": [
+"Cloetta B"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Cloetta B": 0
+}
+},
+{
+"id": "72e313d83443",
+"title": "Källa: Trumpadministrationen rekryterar AI-ingenjörer för stärkt cybersäkerhet",
+"url": "https://www.placera.se/telegram/kalla-trumpadministrationen-rekryterar-ai-ingenjorer-for-starkt-cybersakerhet-axios-20261209",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-09T12:55:35Z",
+"seen": "2026-12-09T13:18:23Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {}
+},
+{
+"id": "d7843f1b5794",
+"title": "US Equity Futures Fall Pre-Bell as Traders Await Fed Rate Decision, Nvidia's Delayed Quarterly Report",
+"url": "https://finance.yahoo.com/markets/stocks/articles/us-equity-futures-fall-pre-125526306.html?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-09T12:55:26Z",
+"seen": "2026-12-09T13:18:23Z",
+"companies": [
+"Nvidia"
+],
+"kind": "news",
+"cause": "Quarterly report",
+"effect": -1,
+"effects": {
+"Nvidia": -1
+}
+},
+{
+"id": "be2c264645e8",
+"title": "$10,000 In Amazon Became $4.9 Million. Could You Hold?",
+"url": "https://www.trefis.com/stock/amzn/articles/631210/10-000-in-amazon-became-4-9-million-could-you-hold/2026-12-09?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-09T12:55:05Z",
+"seen": "2026-12-09T13:18:23Z",
+"companies": [
+"Amazon"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Amazon": 0
+}
+},
+{
+"id": "ddee7f0067c7",
+"title": "Google lands MIT as its first on-site quantum computing customer",
+"url": "https://finance.yahoo.com/technology/article/google-lands-mit-as-its-first-on-site-quantum-computing-customer-125504447.html?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-09T12:55:04Z",
+"seen": "2026-12-09T13:18:23Z",
+"companies": [
+"Alphabet"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Alphabet": 0
+}
+},
+{
+"id": "14f172dad2c4",
+"title": "Lannebo Sverige ökade 2,1 procent i november - starka rapporter från Bioarctic och Elekta",
+"url": "https://www.placera.se/telegram/lannebo-sverige-a-sek-lannebo-sverige-okade-2-1-procent-i-november-starka-rapporter-fran-bioarctic-och-elekta-20261209",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-09T12:51:00Z",
+"seen": "2026-12-09T13:18:23Z",
+"companies": [
+"Elekta B",
+"Lannebo Sverige"
+],
+"kind": "news",
+"cause": "Quarterly report",
+"effect": 1,
+"effects": {
+"Elekta B": 0,
+"Lannebo Sverige": 1
+}
+},
+{
+"id": "984c49f9d6b8",
+"title": "Microsoft's new workplace reality: Give 1,000% or take a buyout",
+"url": "https://finance.yahoo.com/markets/article/microsofts-new-workplace-reality-give-1000-or-take-a-buyout-124944770.html?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-09T12:49:44Z",
+"seen": "2026-12-09T13:18:23Z",
+"companies": [
+"Microsoft"
+],
+"kind": "news",
+"cause": "Deal or takeover",
+"effect": 0,
+"effects": {
+"Microsoft": 0
+}
+},
+{
+"id": "53018c1e9745",
+"title": "MEDDELAR STRATEGI EFTER FÖRVÄRV, EPS VÄNTAS MINSKA 2027",
+"url": "https://www.placera.se/telegram/sanofi-meddelar-strategi-efter-forvarv-eps-vantas-minska-2027-20261209",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-09T12:45:34Z",
+"seen": "2026-12-09T13:18:23Z",
+"companies": [
+"Sanofi"
+],
+"kind": "news",
+"cause": "Deal or takeover",
+"effect": 0,
+"effects": {
+"Sanofi": 0
+}
+},
+{
+"id": "99ee4896f16a",
+"title": "Klarna ingår samarbete med Bestsecret på 16 europeiska marknader",
+"url": "https://www.placera.se/telegram/klarna-klarna-ingar-samarbete-med-bestsecret-pa-16-europeiska-marknader-20261209",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-09T12:45:02Z",
+"seen": "2026-12-09T13:18:23Z",
+"companies": [
+"Klarna Group"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Klarna Group": 0
+}
+},
+{
+"id": "7bd4c14e99e9",
+"title": "Apollo utser John Zito till vd för kapitalförvaltningsverksamheten",
+"url": "https://www.placera.se/telegram/apollo-utser-john-zito-till-vd-for-kapitalforvaltningsverksamheten-20261209",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-09T12:43:04Z",
+"seen": "2026-12-09T13:18:23Z",
+"companies": [],
+"kind": "news",
+"cause": "Management change",
+"effect": 0,
+"effects": {}
+},
+{
+"id": "748fc2a531e3",
+"title": "FBI varnar för AI-drivna cyberattacker – intrång på under tre timmar",
+"url": "https://www.placera.se/telegram/fbi-varnar-for-ai-drivna-cyberattacker-intrang-pa-under-tre-timmar-20261209",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-09T12:41:21Z",
+"seen": "2026-12-09T13:18:23Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": -1,
+"effects": {}
+},
+{
+"id": "02a705c1661f",
+"title": "JM säljer utvecklingsmark i Haninge för 35 miljoner kronor",
+"url": "https://www.placera.se/telegram/jm-jm-saljer-utvecklingsmark-i-haninge-for-35-miljoner-kronor-20261209",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-09T12:38:33Z",
+"seen": "2026-12-09T13:18:23Z",
+"companies": [
+"JM"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"JM": 0
+}
+},
+{
+"id": "3d729acc19c3",
+"title": "Sanofi presenterar ny strategi – räknar med lägre vinst per aktie 2027",
+"url": "https://www.placera.se/telegram/sanofi-sanofi-presenterar-ny-strategi-raknar-med-lagre-vinst-per-aktie-2027-20261209",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-09T12:37:07Z",
+"seen": "2026-12-09T13:18:23Z",
+"companies": [
+"Sanofi"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Sanofi": 0
+}
+},
+{
+"id": "f0da1558c462",
+"title": "EU föreslås införa sanktioner mot rysk rekrytering av utländska soldater",
+"url": "https://www.placera.se/telegram/eu-foreslas-infora-sanktioner-mot-rysk-rekrytering-av-utlandska-soldater-20261209",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-09T12:34:05Z",
+"seen": "2026-12-09T13:18:23Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {}
+},
+{
+"id": "2301a4e12e20",
+"title": "BMW fortsätter med aktieåterköp för 500 miljoner euro",
+"url": "https://www.placera.se/telegram/bmw-fortsatter-med-aktieaterkop-for-500-miljoner-euro-20261209",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-09T12:32:19Z",
+"seen": "2026-12-09T13:18:23Z",
+"companies": [
+"BMW"
+],
+"kind": "news",
+"cause": "Dividend or buyback",
+"effect": 0,
+"effects": {
+"BMW": 0
+}
+},
+{
+"id": "904ba3e823cd",
+"title": "The Campbell’s Companys omsättning och resultat bättre än väntat (uppdatering)",
+"url": "https://www.placera.se/telegram/campbell-soup-the-campbell-s-companys-omsattning-och-resultat-battre-an-vantat-uppdatering-20261209",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-09T12:28:03Z",
+"seen": "2026-12-09T13:18:23Z",
+"companies": [
+"Campbell Soup"
+],
+"kind": "news",
+"cause": "Quarterly report",
+"effect": 1,
+"effects": {
+"Campbell Soup": 1
+}
+},
+{
+"id": "ca9a53375314",
+"title": "The Campbell’s Companys omsättning och resultat bättre än väntat",
+"url": "https://www.placera.se/telegram/campbell-soup-the-campbell-s-companys-omsattning-och-resultat-battre-an-vantat-20261209",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-09T12:22:17Z",
+"seen": "2026-12-09T13:18:23Z",
+"companies": [
+"Campbell Soup"
+],
+"kind": "news",
+"cause": "Quarterly report",
+"effect": 1,
+"effects": {
+"Campbell Soup": 1
+}
+},
+{
+"id": "df420c8db78e",
+"title": "Lannebo Småbolag Select ökade 2,9 procent i november - god rapport från Sectra",
+"url": "https://www.placera.se/telegram/lannebo-smabolag-select-d-lannebo-smabolag-select-okade-2-9-procent-i-november-god-rapport-fran-sectra-20261209",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-09T12:21:01Z",
+"seen": "2026-12-09T13:18:23Z",
+"companies": [
+"Sectra B",
+"Lannebo Småbolag Select"
+],
+"kind": "news",
+"cause": "Quarterly report",
+"effect": 1,
+"effects": {
+"Sectra B": 0,
+"Lannebo Småbolag Select": 1
+}
+},
+{
+"id": "aedec8988622",
+"title": "Lannebo Småbolag ökade 3,2 procent i november - bra rapporter från Sectra och Nibe",
+"url": "https://www.placera.se/telegram/lannebo-smabolag-a-lannebo-smabolag-okade-3-2-procent-i-november-bra-rapporter-fran-sectra-och-nibe-20261209",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-09T12:21:00Z",
+"seen": "2026-12-09T13:18:23Z",
+"companies": [
+"Nibe B",
+"Sectra B",
+"Lannebo Småbolag"
+],
+"kind": "news",
+"cause": "Quarterly report",
+"effect": 1,
+"effects": {
+"Nibe B": 0,
+"Sectra B": 0,
+"Lannebo Småbolag": 1
+}
+},
+{
+"id": "fe96d1d66b8b",
+"title": "Mestadels uppåt bland basmetaller - kopparpriset plus 0,9 procent",
+"url": "https://www.placera.se/telegram/mestadels-uppat-bland-basmetaller-kopparpriset-plus-0-9-procent-20261209",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-09T12:19:14Z",
+"seen": "2026-12-09T13:18:23Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {}
+},
+{
+"id": "27c81cdcd209",
+"title": "Apple siktar på att lansera robotenhet under 2027",
+"url": "https://www.placera.se/telegram/apple-apple-siktar-pa-att-lansera-robotenhet-under-2027-bn-20261209",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-09T12:17:04Z",
+"seen": "2026-12-09T13:18:23Z",
+"companies": [
+"Apple"
+],
+"kind": "news",
+"cause": "Approval or launch",
+"effect": 1,
+"effects": {
+"Apple": 1
+}
+},
+{
+"id": "d2a68d3bd340",
+"title": "Börsuppgången dämpas – SSAB backar",
+"url": "https://www.placera.se/nyheter/borsuppgangen-dampas-ssab-backar-2026-12-09",
+"source": "Placera",
+"sourceId": "placera",
+"time": "2026-12-09T12:16:57Z",
+"seen": "2026-12-09T13:18:23Z",
+"companies": [
+"SSAB B"
+],
+"kind": "news",
+"cause": "Share move",
+"effect": 0,
+"effects": {
+"SSAB B": -1
+}
+},
+{
+"id": "abad0ef139de",
+"title": "Millennium International Management ny publik blankare i Munters",
+"url": "https://www.placera.se/telegram/munters-millennium-international-management-ny-publik-blankare-i-munters-20261209",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-09T12:13:37Z",
+"seen": "2026-12-09T13:18:23Z",
+"companies": [
+"Munters"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Munters": 0
+}
+},
+{
+"id": "b44585bd8749",
+"title": "AMERIKANSK KUND BACKAR EFTER RAPPORT",
+"url": "https://www.placera.se/telegram/mycronic-amerikansk-kund-backar-efter-rapport-20261209",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-09T12:12:51Z",
+"seen": "2026-12-09T13:18:23Z",
+"companies": [
+"Mycronic"
+],
+"kind": "news",
+"cause": "Quarterly report",
+"effect": -1,
+"effects": {
+"Mycronic": -1
+}
+},
+{
+"id": "aa7a7dd2193d",
+"title": "VÄL POSITIONERADE FÖR ATT FÅ TILLBAKA INFLATIONEN TILL MÅLET",
+"url": "https://www.placera.se/telegram/ecb-val-positionerade-for-att-fa-tillbaka-inflationen-till-malet-lagarde-20261209",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-09T12:12:09Z",
+"seen": "2026-12-09T13:18:23Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {}
+},
+{
+"id": "963ceaddfff7",
+"title": "Svenska vattenmagasinen sjönk under förra veckan",
+"url": "https://www.placera.se/telegram/svenska-vattenmagasinen-sjonk-under-forra-veckan-20261209",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-09T12:11:53Z",
+"seen": "2026-12-09T13:18:23Z",
+"companies": [],
+"kind": "news",
+"cause": "Share move",
+"effect": -1,
+"effects": {}
+},
+{
+"id": "b2c3935d4894",
+"title": "BofA sänker Securitas till underperform – ser begränsad marginalpotential",
+"url": "https://www.placera.se/telegram/securitas-bofa-sanker-securitas-till-underperform-ser-begransad-marginalpotential-20261209",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-09T12:11:00Z",
+"seen": "2026-12-09T13:18:23Z",
+"companies": [
+"Securitas B"
+],
+"kind": "news",
+"cause": "News",
+"effect": -1,
+"effects": {
+"Securitas B": -1
+}
+},
+{
+"id": "4076aff62f93",
+"title": "KAN BEHÖVA UTÖKA BALANSRÄKNINGEN TROTS AMBITIONER ATT MINSKA DEN",
+"url": "https://www.placera.se/telegram/fed-kan-behova-utoka-balansrakningen-trots-ambitioner-att-minska-den-20261209",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-09T12:09:54Z",
+"seen": "2026-12-09T13:18:23Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {}
+},
 {
 "id": "98894bfd49bd",
 "title": "Munters stärkt av sektornyhet, OMXS30-index oförändrat",
@@ -83,6 +854,24 @@
 "cause": "News",
 "effect": 1,
 "effects": {}
+},
+{
+"id": "ba78572020a4",
+"title": "RÖR-RES 4 KV TYNGS 40-45 MLN EUR PGA PERSONALMINSKNING",
+"url": "https://www.placera.se/telegram/spotify-ror-res-4-kv-tyngs-40-45-mln-eur-pga-personalminskning-20261209",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-09T11:59:49Z",
+"seen": "2026-12-09T13:18:23Z",
+"companies": [
+"Spotify"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Spotify": 0
+}
 },
 {
 "id": "a5921dce9e09",
@@ -6055,870 +6844,6 @@
 "effects": {
 "Nvidia": 0
 }
-},
-{
-"id": "5be428e824e7",
-"title": "Amazon Tried to Stop SpaceX's 1 Million AI Satellites. The FCC Said Yes Anyway.",
-"url": "https://www.fool.com/investing/2026/12/08/amazon-tried-to-stop-spacexs-1-million-ai-satellites-the-fcc-said-yes-anyway/?.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-09T00:25:02Z",
-"seen": "2026-12-09T00:59:22Z",
-"companies": [
-"Amazon"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Amazon": 0
-}
-},
-{
-"id": "ac002e05df6b",
-"title": "Here’s Why You Should Buy Tesla (TSLA) Heading into 2027",
-"url": "https://finance.yahoo.com/technology/ai/articles/why-buy-tesla-tsla-heading-002054328.html?.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-09T00:20:54Z",
-"seen": "2026-12-09T00:59:22Z",
-"companies": [
-"Tesla"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Tesla": 0
-}
-},
-{
-"id": "4ed06a74e035",
-"title": "Anthony Pompliano Challenges Nvidia and Microsoft Investors Who See No Value in Bitcoin",
-"url": "https://247wallst.com/investing/2026/12/08/anthony-pompliano-challenges-nvidia-and-microsoft-investors-who-see-no-value-in-bitcoin/?.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-09T00:07:38Z",
-"seen": "2026-12-09T00:59:22Z",
-"companies": [
-"Microsoft",
-"Nvidia"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Microsoft": 0,
-"Nvidia": 0
-}
-},
-{
-"id": "f0b5991bf55b",
-"title": "AMF miljardköper – går in tungt i verkstadsjätten",
-"url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9LUlAtVmJqdEprTTFoQjJxODgyTU9CcmZ4Z1owcmhVMDFic0NheElOb25oRy1VMmlzOUZvTHAtOHZBRlQxeVZZbkRfWmN1YVdXa1MxQU1PRXZQc2JRSnAwWGVEcXNvRFVQcTNNc09sYw?oc=5",
-"source": "EFN",
-"sourceId": "gnews-market",
-"time": "2026-12-09T00:02:45Z",
-"seen": "2026-12-09T09:42:52Z",
-"companies": [],
-"kind": "news",
-"cause": "Deal or takeover",
-"effect": 0,
-"effects": {}
-},
-{
-"id": "7da13e4e7f94",
-"title": "Elon Musk’s Tesla-SpaceX mega-merger was never going to add up",
-"url": "https://finance.yahoo.com/markets/stocks/articles/elon-musk-tesla-spacex-mega-235444239.html?.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-08T23:54:44Z",
-"seen": "2026-12-09T00:59:22Z",
-"companies": [
-"Tesla"
-],
-"kind": "news",
-"cause": "Deal or takeover",
-"effect": 0,
-"effects": {
-"Tesla": 0
-}
-},
-{
-"id": "90b135701e27",
-"title": "1 Metric That Makes Nvidia a Screaming Buy for 2027",
-"url": "https://www.fool.com/investing/2026/12/08/1-metric-that-makes-nvidia-a-screaming-buy-for-2027/?.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-08T23:20:02Z",
-"seen": "2026-12-08T23:40:14Z",
-"companies": [
-"Nvidia"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Nvidia": 0
-}
-},
-{
-"id": "94dbb9683705",
-"title": "Apple (AAPL), What Is Behind The Fresh Attention On This Stock?",
-"url": "https://finance.yahoo.com/markets/stocks/articles/apple-aapl-behind-fresh-attention-231923640.html?.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-08T23:19:23Z",
-"seen": "2026-12-08T23:50:11Z",
-"companies": [
-"Apple"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Apple": 0
-}
-},
-{
-"id": "9bd63461e5a9",
-"title": "Rusta rusar på ljusgrön börs – Boliden faller",
-"url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBhWThKTGRlckVqX0Z4Zk9neV9sNm1RT2IwRDFtazJWblN3QTd5aGZKeHNPM2tUakkzX2N5OWxjeVJ5NDMzUEdrLUR3M1h0UW1xUkZ0a1NDa214YnZrMm9wam9ibmVVVUtiR3c?oc=5",
-"source": "EFN",
-"sourceId": "gnews-market",
-"time": "2026-12-08T23:14:38Z",
-"seen": "2026-12-09T05:45:20Z",
-"companies": [
-"Boliden",
-"Rusta"
-],
-"kind": "news",
-"cause": "Share move",
-"effect": 0,
-"effects": {
-"Boliden": -1,
-"Rusta": 1
-}
-},
-{
-"id": "bcd3866fe0a2",
-"title": "'It's Literally War': Senator Kevin Cramer Says Jensen Huang Is 'Too Cozy' With China, Questions Nvidia CEO's Chip Export Stance",
-"url": "https://finance.yahoo.com/technology/ai/articles/literally-war-senator-kevin-cramer-230006333.html?.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-08T23:00:06Z",
-"seen": "2026-12-09T00:15:27Z",
-"companies": [
-"Nvidia"
-],
-"kind": "news",
-"cause": "Management change",
-"effect": 0,
-"effects": {
-"Nvidia": 0
-}
-},
-{
-"id": "20486b85870a",
-"title": "Why Shares in SpaceX Popped Higher Today (Hint: It's Tesla Related)",
-"url": "https://www.fool.com/investing/2026/12/08/why-shares-in-spacex-popped-higher-today-hint-it-s-tesla-related/?.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-08T22:51:45Z",
-"seen": "2026-12-08T23:04:58Z",
-"companies": [
-"Tesla"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Tesla": 0
-}
-},
-{
-"id": "062569eb17c4",
-"title": "Tesla’s China Business Was “at the Epicenter” of the SpaceX Deal’s Collapse, per William Blair. Gary Black Disagrees",
-"url": "https://www.tikr.com/blog/teslas-china-business-was-at-the-epicenter-of-the-spacex-deals-collapse-per-william-blair-gary-black-disagrees?ref=yahoofinance&tlnk=yf-261208-vmffc5g5&.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-08T22:35:28Z",
-"seen": "2026-12-08T23:04:58Z",
-"companies": [
-"Tesla"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Tesla": 0
-}
-},
-{
-"id": "6d672d95161e",
-"title": "Satya Nadella Says “AI Safety Can’t Wait.” Microsoft Can Afford Rules That Slow OpenAI and Anthropic",
-"url": "https://www.tikr.com/blog/satya-nadella-says-ai-safety-cant-wait-microsoft-can-afford-rules-that-slow-openai-and-anthropic?ref=yahoofinance&tlnk=yf-261208-vpmmj5rx&.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-08T22:35:26Z",
-"seen": "2026-12-08T23:04:58Z",
-"companies": [
-"Microsoft"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Microsoft": 0
-}
-},
-{
-"id": "dce9f228ad3c",
-"title": "Anthony Scaramucci Once Called Microsoft's $300 Billion Market Cap 'Ridiculous,' Now Says He 'Knows a Thing or Two About Getting Markets Wrong'",
-"url": "https://finance.yahoo.com/markets/stocks/articles/anthony-scaramucci-once-called-microsofts-223006984.html?.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-08T22:30:06Z",
-"seen": "2026-12-08T23:40:14Z",
-"companies": [
-"Microsoft"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Microsoft": 0
-}
-},
-{
-"id": "a5a979eb47c8",
-"title": "Big Tech needs to distribute responsibility of AI safety: Microsoft president",
-"url": "https://finance.yahoo.com/video/big-tech-needs-distribute-responsibility-223000193.html?.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-08T22:30:00Z",
-"seen": "2026-12-08T22:40:05Z",
-"companies": [
-"Microsoft"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Microsoft": 0
-}
-},
-{
-"id": "cec6d9e4929c",
-"title": "China Chip-Smuggling Indictments Weigh On Nvidia Stock",
-"url": "https://finance.yahoo.com/m/d4e50bad-a9a1-3017-ba57-0ce446ef5b59/china-chip-smuggling.html?.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-08T22:17:35Z",
-"seen": "2026-12-08T22:29:31Z",
-"companies": [
-"Nvidia"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Nvidia": 0
-}
-},
-{
-"id": "07df4e8f3d4e",
-"title": "Stock Market Today, Dec. 8: Nasdaq Rebounds as Microsoft Surges 4% and AI Stocks Find Their Footing",
-"url": "https://www.fool.com/coverage/stock-market-today/2026/12/08/stock-market-today-dec-8-nasdaq-rebounds-as-microsoft-surges-4-and-ai-stocks-find-their-footing/?.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-08T22:11:03Z",
-"seen": "2026-12-08T22:34:23Z",
-"companies": [
-"Microsoft"
-],
-"kind": "news",
-"cause": "Share move",
-"effect": 1,
-"effects": {
-"Microsoft": 1
-}
-},
-{
-"id": "84cedaf74e71",
-"title": "Tesla-SpaceX Merger Fallout An Arithmetic Problem, Sequoia’s Maguire Says",
-"url": "https://stocktwits.com/news-articles/markets/equity/tesla-space-x-merger-fallout-an-arithmetic-problem-sequoia-s-maguire-says/cN5KcpeR9Hy?.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-08T22:11:01Z",
-"seen": "2026-12-08T22:29:31Z",
-"companies": [
-"Tesla"
-],
-"kind": "news",
-"cause": "Deal or takeover",
-"effect": 0,
-"effects": {
-"Tesla": 0
-}
-},
-{
-"id": "a845479238a7",
-"title": "Microsoft (MSFT) Urges Congress To Pass A Bipartisan AI Safety Law",
-"url": "https://finance.yahoo.com/technology/ai/articles/microsoft-msft-urges-congress-pass-220827046.html?.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-08T22:08:27Z",
-"seen": "2026-12-08T22:39:14Z",
-"companies": [
-"Microsoft"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Microsoft": 0
-}
-},
-{
-"id": "499624740cab",
-"title": "Update: US Equity Indexes Rise as Tech Shares Jump Ahead of Nvidia's Quarterly Filing Deadline",
-"url": "https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-rise-tech-220543141.html?.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-08T22:05:43Z",
-"seen": "2026-12-08T22:19:35Z",
-"companies": [
-"Nvidia"
-],
-"kind": "news",
-"cause": "Quarterly report",
-"effect": 1,
-"effects": {
-"Nvidia": 1
-}
-},
-{
-"id": "794f4b78c7e4",
-"title": "Nvidia Stock Price Forecast — What Top Analysts Expect After 21% Slide in NVDA Shares",
-"url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-stock-price-forecast-top-215240354.html?.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-08T21:52:40Z",
-"seen": "2026-12-08T22:09:51Z",
-"companies": [
-"Nvidia"
-],
-"kind": "news",
-"cause": "Analyst view",
-"effect": -1,
-"effects": {
-"Nvidia": 0
-}
-},
-{
-"id": "e06affbc2051",
-"title": "How Meta's Muse Ember 1.1 compares to Anthropic's Haiku & OpenAI's GPT-6",
-"url": "https://finance.yahoo.com/video/how-metas-muse-ember-11-compares-to-anthropics-haiku--openais-gpt-6-215051870.html?.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-08T21:50:51Z",
-"seen": "2026-12-08T21:59:11Z",
-"companies": [
-"Meta"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Meta": 0
-}
-},
-{
-"id": "cb46d359423a",
-"title": "Tesla Is Selling a $29,990 Robotaxi With a $299 Monthly Fee. Here's the Math That Matters for Shareholders.",
-"url": "https://www.fool.com/investing/2026/12/08/tesla-is-selling-a-29990-robotaxi-with-a-299-monthly-fee-heres-the-math-that-matters-for-shareholders/?.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-08T21:50:01Z",
-"seen": "2026-12-08T21:59:11Z",
-"companies": [
-"Tesla"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Tesla": 0
-}
-},
-{
-"id": "87e120ec4961",
-"title": "Chance of an AI accident 'is growing,' Microsoft president explains",
-"url": "https://finance.yahoo.com/video/chance-of-an-ai-accident-is-growing-microsoft-president-explains-214550924.html?.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-08T21:45:50Z",
-"seen": "2026-12-08T21:54:09Z",
-"companies": [
-"Microsoft"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Microsoft": 0
-}
-},
-{
-"id": "d74fb21b3baf",
-"title": "USA-RÅOLJELAGER STEG FÖRRA VECKAN – API",
-"url": "https://www.placera.se/telegram/olja-usa-raoljelager-steg-forra-veckan-api-20261208",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-08T21:43:53Z",
-"seen": "2026-12-08T21:59:11Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {}
-},
-{
-"id": "664882bcd6e0",
-"title": "SpaceX’s 180-Day Lockup Ends: $102 Billion of Stock Can Trade Tomorrow, Days After Tesla Merger Talks Died",
-"url": "https://www.tikr.com/blog/spacexs-180-day-lockup-ends-102-billion-of-stock-can-trade-tomorrow-days-after-tesla-merger-talks-died?ref=yahoofinance&tlnk=yf-261208-q72qh6gm&.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-08T21:35:35Z",
-"seen": "2026-12-08T22:08:53Z",
-"companies": [
-"Tesla"
-],
-"kind": "news",
-"cause": "Deal or takeover",
-"effect": 0,
-"effects": {
-"Tesla": 0
-}
-},
-{
-"id": "5212980fd862",
-"title": "US Equity Markets End Higher Amid Gains in Technology Stocks Ahead of Nvidia's Quarterly Result Deadline",
-"url": "https://finance.yahoo.com/markets/stocks/articles/us-equity-markets-end-higher-213300100.html?.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-08T21:33:00Z",
-"seen": "2026-12-08T21:39:23Z",
-"companies": [
-"Nvidia"
-],
-"kind": "news",
-"cause": "Quarterly report",
-"effect": 1,
-"effects": {
-"Nvidia": 1
-}
-},
-{
-"id": "f24d45d7fa9d",
-"title": "TECKNAR AVTAL MED USA:S MARINKÅR VÄRT 292 MLN USD (NY)",
-"url": "https://www.placera.se/telegram/saab-tecknar-avtal-med-usa-s-marinkar-vart-292-mln-usd-ny-20261208",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-08T21:23:49Z",
-"seen": "2026-12-08T21:39:23Z",
-"companies": [
-"Saab B"
-],
-"kind": "news",
-"cause": "New order",
-"effect": 1,
-"effects": {
-"Saab B": 1
-}
-},
-{
-"id": "67bd6e1d1df0",
-"title": "Dow Jones Futures: Stocks Bounce But Watch These Levels With Fed Rate Hike, Nvidia 10-Q Ahead",
-"url": "https://finance.yahoo.com/m/07fba4a0-6912-3eae-ac22-c1448333b503/dow-jones-futures%3A-stocks.html?.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-08T21:20:23Z",
-"seen": "2026-12-08T21:39:23Z",
-"companies": [
-"Nvidia"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Nvidia": 0
-}
-},
-{
-"id": "fc7605c38e9a",
-"title": "RÄNTEHÖJNINGARNA RÄCKER FÖR ATT DÄMPA INFLATIONEN",
-"url": "https://www.placera.se/telegram/ecb-rantehojningarna-racker-for-att-dampa-inflationen-vujcic-20261208",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-08T21:19:35Z",
-"seen": "2026-12-08T21:39:23Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": 1,
-"effects": {}
-},
-{
-"id": "15f596625cfc",
-"title": "Amazon.com (AMZN), What Is Behind The Fresh Attention?",
-"url": "https://finance.yahoo.com/markets/stocks/articles/amazon-com-amzn-behind-fresh-211144023.html?.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-08T21:11:44Z",
-"seen": "2026-12-08T21:39:23Z",
-"companies": [
-"Amazon"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Amazon": 0
-}
-},
-{
-"id": "d25a59a8e68e",
-"title": "Why Tesla Stock Could Drop to $300 Now That a SpaceX Deal Is Dead",
-"url": "https://finance.yahoo.com/m/4019a448-3752-308e-b976-c98802e94664/why-tesla-stock-could-drop-to.html?.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-08T21:10:00Z",
-"seen": "2026-12-08T21:23:49Z",
-"companies": [
-"Tesla"
-],
-"kind": "news",
-"cause": "Share move",
-"effect": -1,
-"effects": {
-"Tesla": -1
-}
-},
-{
-"id": "722847594881",
-"title": "Tesla-SpaceX Merger Talks Collapse – Dan Ives Still Expects a Deal at Some Point",
-"url": "https://finance.yahoo.com/markets/stocks/articles/tesla-spacex-merger-talks-collapse-210820615.html?.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-08T21:08:20Z",
-"seen": "2026-12-08T21:18:23Z",
-"companies": [
-"Tesla"
-],
-"kind": "news",
-"cause": "Deal or takeover",
-"effect": 0,
-"effects": {
-"Tesla": 0
-}
-},
-{
-"id": "e2388328c10f",
-"title": "Microsoft Pays Its Next Dividend on Dec. 10. Here's What $10,000 in the Stock Pays a Year.",
-"url": "https://www.fool.com/investing/2026/12/08/microsoft-pays-its-next-dividend-on-dec-10-here-s-what-usd10-000-in-the-stock-pays-a-year/?.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-08T21:07:02Z",
-"seen": "2026-12-08T21:18:23Z",
-"companies": [
-"Microsoft"
-],
-"kind": "news",
-"cause": "Dividend or buyback",
-"effect": 0,
-"effects": {
-"Microsoft": 0
-}
-},
-{
-"id": "797504c26a56",
-"title": "MUNTER STÄNGNING PÅ WALL STREET, S&P 500 +0,5%",
-"url": "https://www.placera.se/telegram/new-york-munter-stangning-pa-wall-street-s-p-500-0-5-20261208",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-08T21:06:40Z",
-"seen": "2026-12-08T21:23:49Z",
-"companies": [
-"Uber Technologies",
-"Broadcom",
-"Microsoft",
-"JP Morgan Chase \\u0026 Co",
-"Alphabet",
-"AMD",
-"Amazon",
-"AT\\u0026T",
-"Wells Fargo \\u0026 Co L Pref",
-"Citigroup",
-"Alphabet Pref B",
-"J P Morgan Chase \\u0026 Co MM Pref",
-"Wells Fargo",
-"Tesla",
-"Citigroup Pref II",
-"AT\\u0026T C Pref",
-"Salesforce",
-"Nvidia",
-"Alphabet Pref A",
-"Apple",
-"SpaceX"
-],
-"kind": "news",
-"cause": "News",
-"effect": -1,
-"effects": {
-"Uber Technologies": -1,
-"Broadcom": -1,
-"Microsoft": -1,
-"JP Morgan Chase \\u0026 Co": -1,
-"Alphabet": -1,
-"AMD": -1,
-"Amazon": -1,
-"AT\\u0026T": -1,
-"Wells Fargo \\u0026 Co L Pref": -1,
-"Citigroup": -1,
-"Alphabet Pref B": -1,
-"J P Morgan Chase \\u0026 Co MM Pref": -1,
-"Wells Fargo": -1,
-"Tesla": -1,
-"Citigroup Pref II": -1,
-"AT\\u0026T C Pref": -1,
-"Salesforce": -1,
-"Nvidia": -1,
-"Alphabet Pref A": -1,
-"Apple": -1,
-"SpaceX": -1
-}
-},
-{
-"id": "17c19c1939c1",
-"title": "“Do You Really Need an iPhone Anymore?” Asks M.G. Siegler. Apple Is Weighing an App Store for AI Agents",
-"url": "https://www.tikr.com/blog/do-you-really-need-an-iphone-anymore-asks-m-g-siegler-apple-is-weighing-an-app-store-for-ai-agents?ref=yahoofinance&tlnk=yf-261208-mqm64mvg&.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-08T21:05:37Z",
-"seen": "2026-12-08T21:39:23Z",
-"companies": [
-"Apple"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Apple": 0
-}
-},
-{
-"id": "fe7dbfb7bcd1",
-"title": "Intellicheck Appoints Former Google Privacy and Data Protection Executive Rob Leathern to Board of Directors",
-"url": "https://finance.yahoo.com/technology/ai/articles/intellicheck-appoints-former-google-privacy-210500996.html?.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-08T21:05:00Z",
-"seen": "2026-12-08T21:18:23Z",
-"companies": [
-"Alphabet"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Alphabet": 0
-}
-},
-{
-"id": "680003ab96e2",
-"title": "Optical Character Recognition (OCR) Market Forecast to Grow from $16.8 Billion (2025) to $56.8 Billion by 2032, Profiling ABBYY, Adobe, Google, IBM, Microsoft & Other Key Players",
-"url": "https://finance.yahoo.com/technology/ai/articles/optical-character-recognition-ocr-market-210100468.html?.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-08T21:01:00Z",
-"seen": "2026-12-08T21:12:55Z",
-"companies": [
-"Microsoft",
-"Alphabet"
-],
-"kind": "news",
-"cause": "Outlook",
-"effect": 0,
-"effects": {
-"Microsoft": 0,
-"Alphabet": 0
-}
-},
-{
-"id": "680680fff5c1",
-"title": "Microsoft's Expanding AI Ecosystem to Drive Long-Term Growth, Tigress Says",
-"url": "https://finance.yahoo.com/technology/ai/articles/microsoft-apos-expanding-ai-ecosystem-210054028.html?.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-08T21:00:54Z",
-"seen": "2026-12-08T21:12:55Z",
-"companies": [
-"Microsoft"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Microsoft": 0
-}
-},
-{
-"id": "8db965a64289",
-"title": "Machine Translation Market Forecast to Grow from $1.1 Billion (2025) to $2.5 Billion by 2032, Profiling Google, Microsoft, AWS, DeepL & Other Key Players",
-"url": "https://finance.yahoo.com/technology/ai/articles/machine-translation-market-forecast-grow-210000642.html?.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-08T21:00:00Z",
-"seen": "2026-12-08T21:12:55Z",
-"companies": [
-"Microsoft",
-"Alphabet"
-],
-"kind": "news",
-"cause": "Outlook",
-"effect": 0,
-"effects": {
-"Microsoft": 0,
-"Alphabet": 0
-}
-},
-{
-"id": "336ddaad0ec1",
-"title": "Update: US Equity Indexes Rise as Technology Gains Ahead of Nvidia's Quarterly Filing Deadline",
-"url": "https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-rise-technology-205332548.html?.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-08T20:53:32Z",
-"seen": "2026-12-08T21:12:55Z",
-"companies": [
-"Nvidia"
-],
-"kind": "news",
-"cause": "Quarterly report",
-"effect": 1,
-"effects": {
-"Nvidia": 1
-}
-},
-{
-"id": "3cfe2da47104",
-"title": "The Tesla-SpaceX Merger Is Delayed, Not Dead. What It Means for Both Stocks.",
-"url": "https://finance.yahoo.com/m/650d98de-fcd2-3f6e-8f1d-83dccd226d0c/the-tesla-spacex-merger-is.html?.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-08T20:53:00Z",
-"seen": "2026-12-08T21:23:49Z",
-"companies": [
-"Tesla"
-],
-"kind": "news",
-"cause": "Deal or takeover",
-"effect": -1,
-"effects": {
-"Tesla": -1
-}
-},
-{
-"id": "1615baaf15e7",
-"title": "Market Chatter: Apple Pushing to Introduce Robotic HomeView Next Year",
-"url": "https://finance.yahoo.com/technology/articles/market-chatter-apple-pushing-introduce-205143637.html?.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-08T20:51:43Z",
-"seen": "2026-12-08T21:01:39Z",
-"companies": [
-"Apple"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Apple": 0
-}
-},
-{
-"id": "b471dccf44ae",
-"title": "US Justice Department Charges 3 Individuals Over Alleged Scheme to Illegally Ship Nvidia Tech to China",
-"url": "https://finance.yahoo.com/technology/articles/us-justice-department-charges-3-202248535.html?.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-08T20:22:48Z",
-"seen": "2026-12-08T20:50:20Z",
-"companies": [
-"Nvidia"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Nvidia": 0
-}
-},
-{
-"id": "c6701f9c07f5",
-"title": "Josh Brown Calls Nvidia “a Perfect Tax Loss Harvest Candidate.” That Selling Ends December 31",
-"url": "https://www.tikr.com/blog/josh-brown-calls-nvidia-a-perfect-tax-loss-harvest-candidate-that-selling-ends-december-31?ref=yahoofinance&tlnk=yf-261208-pf8wr76x&.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-08T20:20:34Z",
-"seen": "2026-12-08T20:50:20Z",
-"companies": [
-"Nvidia"
-],
-"kind": "news",
-"cause": "News",
-"effect": -1,
-"effects": {
-"Nvidia": -1
-}
-},
-{
-"id": "dafdbb1670ed",
-"title": "Scott Galloway Says Investors Paid “80 Times Revenue” for SpaceX. Gary Black Calls It Cheaper Than Tesla. Who’s Right?",
-"url": "https://www.tikr.com/blog/scott-galloway-says-investors-paid-80-times-revenue-for-spacex-gary-black-calls-it-cheaper-than-tesla-whos-right?ref=yahoofinance&tlnk=yf-261208-5m7x6rgc&.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-08T20:20:00Z",
-"seen": "2026-12-08T20:50:20Z",
-"companies": [
-"Tesla"
-],
-"kind": "news",
-"cause": "Quarterly report",
-"effect": 0,
-"effects": {
-"Tesla": 0
-}
-},
-{
-"id": "b22e5187939e",
-"title": "Nvidia Wavers As CEO Huang Heads For 'Classified' Testimony. Is Nvidia Stock A Buy Now?",
-"url": "https://finance.yahoo.com/m/1109dea0-286f-35fd-b009-cdcb93c73549/nvidia-wavers-as-ceo-huang.html?.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-08T20:16:05Z",
-"seen": "2026-12-08T20:26:59Z",
-"companies": [
-"Nvidia"
-],
-"kind": "news",
-"cause": "Management change",
-"effect": 0,
-"effects": {
-"Nvidia": 0
-}
 }
 ],
 "ratings": [
@@ -7193,6 +7118,21 @@
 "url": "https://www.placera.se/telegram/eqt-jp-morgan-inleder-bevakning-pa-eqt-med-undervikt-och-riktkurs-284-kronor-20261209"
 },
 {
+"id": "656c5f3a4084",
+"name": "Indutrade",
+"symbol": "INDT.ST",
+"known": true,
+"firm": "DNB Carnegie",
+"kind": "hold",
+"action": "target_up",
+"rating": "repeats",
+"target": "270 kr",
+"date": "2026-12-09",
+"summary": "DNB Carnegie raised its Indutrade target to 270 kr from 260 kr and still says hold. The share is at 270 kr.",
+"source": "Placera (Finwire)",
+"url": "https://www.placera.se/telegram/indutrade-dnb-carnegie-hojer-riktkursen-for-indutrade-till-270-kronor-260-upprepar-behall-20261209"
+},
+{
 "id": "a70ab402417c",
 "name": "SKF Vertevo",
 "symbol": "",
@@ -7308,7 +7248,7 @@
 ],
 "since": "2026-12-04",
 "expires": "2026-12-17",
-"price": 410.3,
+"price": 410.1,
 "currency": "SEK",
 "avgTarget": 455.0,
 "upside": 10.9
@@ -7322,7 +7262,7 @@
 ],
 "since": "2026-12-03",
 "expires": "2026-12-15",
-"price": 1964.5,
+"price": 1959.5,
 "currency": "SEK"
 },
 {
@@ -7349,10 +7289,10 @@
 ],
 "since": "2026-12-09",
 "expires": "2026-12-23",
-"price": 470.1,
+"price": 468.2,
 "currency": "SEK",
 "avgTarget": 562.33,
-"upside": 19.6
+"upside": 20.1
 },
 {
 "name": "Clas Ohlson B",
@@ -7364,10 +7304,10 @@
 ],
 "since": "2026-12-04",
 "expires": "2026-12-18",
-"price": 547.5,
+"price": 546.0,
 "currency": "SEK",
 "avgTarget": 565.0,
-"upside": 3.2
+"upside": 3.5
 },
 {
 "name": "Epiroc A",
@@ -7378,10 +7318,10 @@
 ],
 "since": "2026-12-04",
 "expires": "2026-12-17",
-"price": 242.9,
+"price": 241.5,
 "currency": "SEK",
 "avgTarget": 290.0,
-"upside": 19.4
+"upside": 20.1
 },
 {
 "name": "Nordnet",
@@ -7392,10 +7332,10 @@
 ],
 "since": "2026-12-09",
 "expires": "2026-12-21",
-"price": 352.4,
+"price": 352.6,
 "currency": "SEK",
 "avgTarget": 406.0,
-"upside": 15.2
+"upside": 15.1
 },
 {
 "name": "Spotify",
@@ -7421,10 +7361,10 @@
 ],
 "since": "2026-12-04",
 "expires": "2026-12-17",
-"price": 346.2,
+"price": 345.2,
 "currency": "SEK",
 "avgTarget": 407.0,
-"upside": 17.6
+"upside": 17.9
 }
 ],
 "dropped": [],
@@ -8611,6 +8551,144 @@
 }
 ],
 "shorts": {
+"Oncopeptides": {
+"pct": 1.93,
+"date": "2026-12-08",
+"issuer": "Oncopeptides AB",
+"prev": 1.94,
+"changed": "2026-12-09"
+},
+"SBB B": {
+"pct": 14.3,
+"date": "2026-12-08",
+"issuer": "Samhällsbyggnadsbolaget i Norden AB",
+"prev": 14.17,
+"changed": "2026-12-09"
+},
+"AAK": {
+"pct": 7.41,
+"date": "2026-12-08",
+"issuer": "AAK AB (publ)",
+"prev": 7.37,
+"changed": "2026-12-09"
+},
+"Smart Eye": {
+"pct": 4.16,
+"date": "2026-12-08",
+"issuer": "Smart Eye Aktiebolag (publ)",
+"prev": 4.14,
+"changed": "2026-12-09"
+},
+"Cantargia": {
+"pct": 1.83,
+"date": "2026-12-08",
+"issuer": "CANTARGIA AB",
+"prev": 1.61,
+"changed": "2026-12-09"
+},
+"Balder B": {
+"pct": 3.47,
+"date": "2026-12-08",
+"issuer": "Fastighets AB Balder",
+"prev": 3.37,
+"changed": "2026-12-09"
+},
+"SCA B": {
+"pct": 8.09,
+"date": "2026-12-08",
+"issuer": "Svenska Cellulosa Aktiebolaget SCA",
+"prev": 8.17,
+"changed": "2026-12-09"
+},
+"Svolder": {
+"pct": 2.13,
+"date": "2026-12-08",
+"issuer": "Svolder Aktiebolag",
+"prev": 2.14,
+"changed": "2026-12-09"
+},
+"Getinge B": {
+"pct": 2.55,
+"date": "2026-12-08",
+"issuer": "Getinge AB (publ)",
+"prev": 2.58,
+"changed": "2026-12-09"
+},
+"Jm": {
+"pct": 11.18,
+"date": "2026-12-08",
+"issuer": "JM AB",
+"prev": 11.19,
+"changed": "2026-12-09"
+},
+"Nolato B": {
+"pct": 0.53,
+"date": "2026-12-08",
+"issuer": "Nolato Aktiebolag",
+"prev": 0.29,
+"changed": "2026-12-09"
+},
+"Maha Energy": {
+"pct": 2.21,
+"date": "2026-12-08",
+"issuer": "MAHA ENERGY AB",
+"prev": 2.2,
+"changed": "2026-12-09"
+},
+"Skf Vertevo": {
+"pct": 4.27,
+"date": "2026-12-08",
+"issuer": "SKF Vertevo AB",
+"prev": 4.44,
+"changed": "2026-12-09"
+},
+"Grangex": {
+"pct": 0.69,
+"date": "2026-12-08",
+"issuer": "GRANGEX AB (publ)"
+},
+"Rusta": {
+"pct": 0.62,
+"date": "2026-12-08",
+"issuer": "Rusta AB (publ)",
+"prev": 0.82,
+"changed": "2026-12-09"
+},
+"Synact Pharma": {
+"pct": 1.29,
+"date": "2026-12-08",
+"issuer": "SynAct Pharma AB",
+"prev": 1.32,
+"changed": "2026-12-09"
+},
+"Truecaller B": {
+"pct": 7.76,
+"date": "2026-12-08",
+"issuer": "Truecaller AB",
+"prev": 7.81,
+"changed": "2026-12-09"
+},
+"Vicore Pharma": {
+"pct": 6.35,
+"date": "2026-12-08",
+"issuer": "Vicore Pharma Holding AB",
+"prev": 6.45,
+"changed": "2026-12-09"
+},
+"Cynca Nordic": {
+"pct": 3.12,
+"date": "2026-12-08",
+"issuer": "Cynca Nordic AB (publ)",
+"prev": 3.13,
+"changed": "2026-12-09"
+},
+"Securitas B": {
+"pct": 4.75,
+"date": "2026-12-08",
+"issuer": "Securitas AB",
+"prev": 4.89,
+"changed": "2026-12-09"
+},
 "Nibe Industrier": {
 "pct": 6.08,
 "date": "2026-12-08",
@@ -8623,6 +8701,13 @@
 "date": "2026-12-08",
 "issuer": "SAAB Aktiebolag",
 "prev": 1.8,
+"changed": "2026-12-09"
+},
+"Electrolux B": {
+"pct": 9.21,
+"date": "2026-12-08",
+"issuer": "Aktiebolaget Electrolux",
+"prev": 9.19,
 "changed": "2026-12-09"
 },
 "Hanza": {
@@ -8639,6 +8724,13 @@
 "prev": 10.13,
 "changed": "2026-12-09"
 },
+"Beijer Ref B": {
+"pct": 7.78,
+"date": "2026-12-08",
+"issuer": "Beijer Ref AB (publ)",
+"prev": 7.89,
+"changed": "2026-12-09"
+},
 "Munters": {
 "pct": 7.78,
 "date": "2026-12-08",
@@ -8646,11 +8738,25 @@
 "prev": 7.67,
 "changed": "2026-12-09"
 },
-"Oncopeptides": {
-"pct": 1.94,
-"date": "2026-12-07",
-"issuer": "Oncopeptides AB",
-"prev": 2.12,
+"Castellum": {
+"pct": 7.24,
+"date": "2026-12-08",
+"issuer": "Castellum Aktiebolag",
+"prev": 7.15,
+"changed": "2026-12-09"
+},
+"SKF B": {
+"pct": 7.73,
+"date": "2026-12-08",
+"issuer": "Aktiebolaget SKF",
+"prev": 7.68,
+"changed": "2026-12-09"
+},
+"Elekta B": {
+"pct": 15.16,
+"date": "2026-12-08",
+"issuer": "Elekta AB (publ)",
+"prev": 15.07,
 "changed": "2026-12-09"
 },
 "Swedish Orphan Biovitrum": {
@@ -8686,13 +8792,6 @@
 "date": "2026-12-08",
 "issuer": "Boliden AB",
 "prev": 3.32,
-"changed": "2026-12-09"
-},
-"Smart Eye": {
-"pct": 4.14,
-"date": "2026-12-08",
-"issuer": "Smart Eye Aktiebolag (publ)",
-"prev": 4.13,
 "changed": "2026-12-09"
 },
 "Apotea": {
@@ -8737,27 +8836,6 @@
 "prev": 4.64,
 "changed": "2026-12-09"
 },
-"SBB B": {
-"pct": 14.17,
-"date": "2026-12-08",
-"issuer": "Samhällsbyggnadsbolaget i Norden AB",
-"prev": 14.07,
-"changed": "2026-12-09"
-},
-"SCA B": {
-"pct": 8.17,
-"date": "2026-12-08",
-"issuer": "Svenska Cellulosa Aktiebolaget SCA",
-"prev": 8.16,
-"changed": "2026-12-09"
-},
-"Elekta B": {
-"pct": 15.07,
-"date": "2026-12-08",
-"issuer": "Elekta AB (publ)",
-"prev": 15.16,
-"changed": "2026-12-09"
-},
 "Ericsson B": {
 "pct": 2.63,
 "date": "2026-12-07",
@@ -8770,13 +8848,6 @@
 "date": "2026-12-08",
 "issuer": "Essity Aktiebolag (publ)",
 "prev": 4.2,
-"changed": "2026-12-09"
-},
-"Jm": {
-"pct": 11.19,
-"date": "2026-12-08",
-"issuer": "JM AB",
-"prev": 11.2,
 "changed": "2026-12-09"
 },
 "Wallenstam B": {
@@ -8798,13 +8869,6 @@
 "date": "2026-12-08",
 "issuer": "MilDef Group AB",
 "prev": 4.06,
-"changed": "2026-12-09"
-},
-"Skf Vertevo": {
-"pct": 4.44,
-"date": "2026-12-08",
-"issuer": "SKF Vertevo AB",
-"prev": 4.95,
 "changed": "2026-12-09"
 },
 "Embracer B": {
@@ -8842,25 +8906,11 @@
 "prev": 2.31,
 "changed": "2026-12-09"
 },
-"Svolder": {
-"pct": 2.14,
-"date": "2026-12-08",
-"issuer": "Svolder Aktiebolag",
-"prev": 2.15,
-"changed": "2026-12-09"
-},
 "Mips": {
 "pct": 9.73,
 "date": "2026-12-08",
 "issuer": "Mips AB",
 "prev": 9.72,
-"changed": "2026-12-09"
-},
-"SKF B": {
-"pct": 7.68,
-"date": "2026-12-07",
-"issuer": "Aktiebolaget SKF",
-"prev": 7.73,
 "changed": "2026-12-09"
 },
 "Mycronic": {
@@ -8896,20 +8946,6 @@
 "date": "2026-12-08",
 "issuer": "Husqvarna AB",
 "prev": 4.62,
-"changed": "2026-12-09"
-},
-"AAK": {
-"pct": 7.37,
-"date": "2026-12-01",
-"issuer": "AAK AB (publ)",
-"prev": 7.56,
-"changed": "2026-12-09"
-},
-"Rusta": {
-"pct": 0.82,
-"date": "2026-12-08",
-"issuer": "Rusta AB (publ)",
-"prev": 1.05,
 "changed": "2026-12-09"
 },
 "Volvo Car B": {
@@ -9023,11 +9059,6 @@
 "date": "2026-11-24",
 "issuer": "Better Collective A/S"
 },
-"Grangex": {
-"pct": 0.69,
-"date": "2026-12-07",
-"issuer": "GRANGEX AB (publ)"
-},
 "Ossdsign": {
 "pct": 0.69,
 "date": "2026-12-07",
@@ -9048,11 +9079,6 @@
 "date": "2026-12-07",
 "issuer": "Lagercrantz Group Aktiebolag"
 },
-"Truecaller B": {
-"pct": 7.81,
-"date": "2026-12-07",
-"issuer": "Truecaller AB"
-},
 "Sivers Semiconductors": {
 "pct": 8.77,
 "date": "2026-12-07",
@@ -9067,11 +9093,6 @@
 "pct": 0.39,
 "date": "2026-12-07",
 "issuer": "BioGaia AB"
-},
-"Cynca Nordic": {
-"pct": 3.13,
-"date": "2026-12-08",
-"issuer": "Cynca Nordic AB (publ)"
 },
 "SEB A": {
 "pct": 1.2,
@@ -9092,11 +9113,6 @@
 "pct": 1.59,
 "date": "2026-12-02",
 "issuer": "Fabege AB"
-},
-"Balder B": {
-"pct": 3.37,
-"date": "2026-12-04",
-"issuer": "Fastighets AB Balder"
 },
 "Catena": {
 "pct": 3.41,
@@ -9158,11 +9174,6 @@
 "date": "2026-12-07",
 "issuer": "Cibus Real Estate AB (publ)"
 },
-"Electrolux B": {
-"pct": 9.19,
-"date": "2026-12-07",
-"issuer": "Aktiebolaget Electrolux"
-},
 "Hexagon B": {
 "pct": 2.15,
 "date": "2026-12-07",
@@ -9208,13 +9219,6 @@
 "date": "2026-12-07",
 "issuer": "Arjo AB (publ)"
 },
-"Castellum": {
-"pct": 7.15,
-"date": "2026-12-07",
-"issuer": "Castellum Aktiebolag",
-"prev": 7.24,
-"changed": "2026-12-09"
-},
 "Bonesupport": {
 "pct": 3.35,
 "date": "2026-12-07",
@@ -9249,11 +9253,6 @@
 "pct": 7.88,
 "date": "2026-12-03",
 "issuer": "New Wave Group AB"
-},
-"Vicore Pharma": {
-"pct": 6.45,
-"date": "2026-12-07",
-"issuer": "Vicore Pharma Holding AB"
 },
 "Ctt Systems": {
 "pct": 0.1,
@@ -9299,13 +9298,6 @@
 "pct": 0.8,
 "date": "2026-12-04",
 "issuer": "Guldbrev Holding AB (publ)"
-},
-"Beijer Ref B": {
-"pct": 7.89,
-"date": "2026-12-07",
-"issuer": "Beijer Ref AB (publ)",
-"prev": 7.78,
-"changed": "2026-12-09"
 },
 "Orexo": {
 "pct": 0.94,
@@ -9367,11 +9359,6 @@
 "date": "2026-11-13",
 "issuer": "Fasadgruppen Group AB (publ)"
 },
-"Maha Energy": {
-"pct": 2.2,
-"date": "2026-12-04",
-"issuer": "MAHA ENERGY AB"
-},
 "Corem Property": {
 "pct": 4.7,
 "date": "2026-12-04",
@@ -9416,11 +9403,6 @@
 "pct": 4.0,
 "date": "2026-12-03",
 "issuer": "Evolution AB (publ)"
-},
-"Securitas B": {
-"pct": 4.89,
-"date": "2026-12-04",
-"issuer": "Securitas AB"
 },
 "Acucort": {
 "pct": 0.92,
@@ -9727,13 +9709,6 @@
 "date": "2026-11-25",
 "issuer": "AAC Clyde Space AB"
 },
-"Cantargia": {
-"pct": 1.61,
-"date": "2026-12-01",
-"issuer": "CANTARGIA AB",
-"prev": 1.74,
-"changed": "2026-12-09"
-},
 "Bico": {
 "pct": 0.71,
 "date": "2026-12-01",
@@ -9768,11 +9743,6 @@
 "pct": 0.27,
 "date": "2026-11-30",
 "issuer": "Unibap Space Solutions AB (publ)"
-},
-"Getinge B": {
-"pct": 2.58,
-"date": "2026-11-30",
-"issuer": "Getinge AB (publ)"
 },
 "Bure Equity": {
 "pct": 0.62,
@@ -9823,11 +9793,6 @@
 "pct": 4.02,
 "date": "2026-11-20",
 "issuer": "Instalco AB"
-},
-"Synact Pharma": {
-"pct": 1.32,
-"date": "2026-11-27",
-"issuer": "SynAct Pharma AB"
 },
 "Enity": {
 "pct": 1.72,
@@ -9943,11 +9908,6 @@
 "pct": 0.21,
 "date": "2026-10-26",
 "issuer": "HEXPOL AB"
-},
-"Nolato B": {
-"pct": 0.29,
-"date": "2026-11-19",
-"issuer": "Nolato Aktiebolag"
 },
 "K-fast": {
 "pct": 0.4,
@@ -10376,6 +10336,198 @@
 }
 },
 "shortChanges": [
+{
+"id": "7553923fc8d8",
+"name": "Elekta B",
+"from": 15.07,
+"to": 15.16,
+"date": "2026-12-08",
+"seen": "2026-12-09T13:18:23Z"
+},
+{
+"id": "859560b93426",
+"name": "SKF B",
+"from": 7.68,
+"to": 7.73,
+"date": "2026-12-08",
+"seen": "2026-12-09T13:18:23Z"
+},
+{
+"id": "e98c01b09531",
+"name": "Castellum",
+"from": 7.15,
+"to": 7.24,
+"date": "2026-12-08",
+"seen": "2026-12-09T13:18:23Z"
+},
+{
+"id": "b08ea8d6fbb4",
+"name": "Beijer Ref B",
+"from": 7.89,
+"to": 7.78,
+"date": "2026-12-08",
+"seen": "2026-12-09T13:18:23Z"
+},
+{
+"id": "81d89bfe7ae2",
+"name": "Electrolux B",
+"from": 9.19,
+"to": 9.21,
+"date": "2026-12-08",
+"seen": "2026-12-09T13:18:23Z"
+},
+{
+"id": "ecc85935f3b6",
+"name": "Securitas B",
+"from": 4.89,
+"to": 4.75,
+"date": "2026-12-08",
+"seen": "2026-12-09T13:18:23Z"
+},
+{
+"id": "0406e061c1d4",
+"name": "Cynca Nordic",
+"from": 3.13,
+"to": 3.12,
+"date": "2026-12-08",
+"seen": "2026-12-09T13:18:23Z"
+},
+{
+"id": "53df6aee2a19",
+"name": "Vicore Pharma",
+"from": 6.45,
+"to": 6.35,
+"date": "2026-12-08",
+"seen": "2026-12-09T13:18:23Z"
+},
+{
+"id": "bbd6bb62b71d",
+"name": "Truecaller B",
+"from": 7.81,
+"to": 7.76,
+"date": "2026-12-08",
+"seen": "2026-12-09T13:18:23Z"
+},
+{
+"id": "b4ebd1d5b89b",
+"name": "Synact Pharma",
+"from": 1.32,
+"to": 1.29,
+"date": "2026-12-08",
+"seen": "2026-12-09T13:18:23Z"
+},
+{
+"id": "41fb6e2005ea",
+"name": "Rusta",
+"from": 0.82,
+"to": 0.62,
+"date": "2026-12-08",
+"seen": "2026-12-09T13:18:23Z"
+},
+{
+"id": "b463c95cc4d0",
+"name": "Skf Vertevo",
+"from": 4.44,
+"to": 4.27,
+"date": "2026-12-08",
+"seen": "2026-12-09T13:18:23Z"
+},
+{
+"id": "725a3cc9b462",
+"name": "Maha Energy",
+"from": 2.2,
+"to": 2.21,
+"date": "2026-12-08",
+"seen": "2026-12-09T13:18:23Z"
+},
+{
+"id": "87854ec4ccbd",
+"name": "Nolato B",
+"from": 0.29,
+"to": 0.53,
+"date": "2026-12-08",
+"seen": "2026-12-09T13:18:23Z"
+},
+{
+"id": "ef0dc0dba72e",
+"name": "Jm",
+"from": 11.19,
+"to": 11.18,
+"date": "2026-12-08",
+"seen": "2026-12-09T13:18:23Z"
+},
+{
+"id": "999b0cd73e74",
+"name": "Getinge B",
+"from": 2.58,
+"to": 2.55,
+"date": "2026-12-08",
+"seen": "2026-12-09T13:18:23Z"
+},
+{
+"id": "cf31361908b6",
+"name": "Svolder",
+"from": 2.14,
+"to": 2.13,
+"date": "2026-12-08",
+"seen": "2026-12-09T13:18:23Z"
+},
+{
+"id": "b1c097446069",
+"name": "SCA B",
+"from": 8.17,
+"to": 8.09,
+"date": "2026-12-08",
+"seen": "2026-12-09T13:18:23Z"
+},
+{
+"id": "70a3476872c7",
+"name": "Balder B",
+"from": 3.37,
+"to": 3.47,
+"date": "2026-12-08",
+"seen": "2026-12-09T13:18:23Z"
+},
+{
+"id": "2af71d740081",
+"name": "Cantargia",
+"from": 1.61,
+"to": 1.83,
+"date": "2026-12-08",
+"seen": "2026-12-09T13:18:23Z"
+},
+{
+"id": "cd69da9c983d",
+"name": "Smart Eye",
+"from": 4.14,
+"to": 4.16,
+"date": "2026-12-08",
+"seen": "2026-12-09T13:18:23Z"
+},
+{
+"id": "51096ec2ec1e",
+"name": "AAK",
+"from": 7.37,
+"to": 7.41,
+"date": "2026-12-08",
+"seen": "2026-12-09T13:18:23Z"
+},
+{
+"id": "c8bb910e7ef9",
+"name": "SBB B",
+"from": 14.17,
+"to": 14.3,
+"date": "2026-12-08",
+"seen": "2026-12-09T13:18:23Z"
+},
+{
+"id": "edcfa2a5ef10",
+"name": "Oncopeptides",
+"from": 1.94,
+"to": 1.93,
+"date": "2026-12-08",
+"seen": "2026-12-09T13:18:23Z"
+},
 {
 "id": "2609bf01d0d3",
 "name": "Cantargia",
@@ -11238,7 +11390,7 @@
 },
 "Indutrade": {
 "buy": 0,
-"hold": 2,
+"hold": 3,
 "sell": 0
 },
 "Hexagon B": {
@@ -11562,6 +11714,6 @@
 "sell": 0
 }
 },
-"fiAt": "2026-12-09T12:05:26Z",
-"checked": "2026-12-09T12:00:00Z"
+"fiAt": "2026-12-09T13:18:23Z",
+"checked": "2026-12-09T13:00:00Z"
 }
