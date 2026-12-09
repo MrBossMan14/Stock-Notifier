@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-09T13:58:52Z",
+"updated": "2026-12-09T15:14:35Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -7,15 +7,802 @@
 "realtid": "ok 10 from https://www.realtid.se/feed/",
 "affarsvarlden": "HTTPError: HTTP Error 404: Not Found (https://www.affarsvarlden.se/rss)",
 "borsvarlden": "HTTPError: HTTP Error 404: Not Found (https://borsvarlden.com/feed.xml)",
-"gnews-ratings": "ok 6 from https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-ratings": "ok 7 from https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-target": "ok 10 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-upgrade": "ok 9 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-cover": "ok 9 from https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-market": "ok 25 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-cover": "ok 11 from https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-market": "ok 26 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
-"yahoo": "ok 19"
+"yahoo": "ok 19",
+"fi-insiders": "TimeoutError: The read operation timed out",
+"fi-shorts": "ok 331"
 },
 "news": [
+{
+"id": "56f1afadc652",
+"title": "SpaceX-aktier öppnar lägre när BNP Paribas inleder bevakning och ser 20% nedgång",
+"url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOdDZwNTNNaFFHTTdxY0tfSlJTakRRbW5Zdkh6TFZNZ0ItQ015UVd0c0ZwUGVKQjZ2dFI0X0ViRXVoajREdkJYbmtXWVVqNDVYT0VTbGprMjdGU1VKYmtYTWJvZFV3WmJkTUl0SDdab0U0NkI5Y2p4alB3SFJLczVieEU4NVptam5ReXpjcjh3QjM2WEFPTUtuZy1rai0xZFFMRkxvOXlqeUdJUVlm?oc=5",
+"source": "Invezz",
+"sourceId": "gnews-cover",
+"time": "2026-12-09T15:11:55Z",
+"seen": "2026-12-09T15:14:35Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": -1,
+"effects": {}
+},
+{
+"id": "df4bbcafe91a",
+"title": "Merck slutför förvärvet av Rapid Micro Biosystems",
+"url": "https://www.placera.se/telegram/merck-co-merck-slutfor-forvarvet-av-rapid-micro-biosystems-20261209",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-09T15:11:55Z",
+"seen": "2026-12-09T15:14:35Z",
+"companies": [
+"Merck \\u0026 Co"
+],
+"kind": "news",
+"cause": "Deal or takeover",
+"effect": 0,
+"effects": {
+"Merck \\u0026 Co": 0
+}
+},
+{
+"id": "677218cfe73d",
+"title": "Svagt stigande kurser på Wall Street inför Fed-besked, S&P 500-index ökar 0,3 procent",
+"url": "https://www.placera.se/telegram/svagt-stigande-kurser-pa-wall-street-infor-fed-besked-s-p-500-index-okar-0-3-procent-20261209",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-09T15:10:13Z",
+"seen": "2026-12-09T15:14:35Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {}
+},
+{
+"id": "640f8b3c3f29",
+"title": "Spotify cuts 400 jobs as AI music and piracy concerns mount",
+"url": "https://finance.yahoo.com/video/spotify-cuts-400-jobs-as-ai-music-and-piracy-concerns-mount-150853057.html?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-09T15:08:53Z",
+"seen": "2026-12-09T15:14:35Z",
+"companies": [
+"Spotify"
+],
+"kind": "news",
+"cause": "News",
+"effect": -1,
+"effects": {
+"Spotify": -1
+}
+},
+{
+"id": "a0f6deae3211",
+"title": "CFO: Sanofi ökar FoU-investeringarna med knappt en miljard dollar 2027",
+"url": "https://www.placera.se/telegram/sanofi-cfo-sanofi-okar-fou-investeringarna-med-knappt-en-miljard-dollar-2027-20261209",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-09T15:08:50Z",
+"seen": "2026-12-09T15:14:35Z",
+"companies": [
+"Sanofi"
+],
+"kind": "news",
+"cause": "News",
+"effect": 1,
+"effects": {
+"Sanofi": 1
+}
+},
+{
+"id": "49d2ad83fdca",
+"title": "Investors brace for market whipsaw and breaking down comparisons of Nvidia and Enron",
+"url": "https://finance.yahoo.com/video/investors-brace-for-market-whipsaw-and-breaking-down-comparisons-of-nvidia-and-enron-150828100.html?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-09T15:08:28Z",
+"seen": "2026-12-09T15:14:35Z",
+"companies": [
+"Nvidia"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Nvidia": 0
+}
+},
+{
+"id": "48c7fd7d885d",
+"title": "Riksdagen godkänner regeringens budget för 2027",
+"url": "https://www.placera.se/telegram/riksdagen-godkanner-regeringens-budget-for-2027-20261209",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-09T15:07:58Z",
+"seen": "2026-12-09T15:14:35Z",
+"companies": [],
+"kind": "news",
+"cause": "Approval or launch",
+"effect": 1,
+"effects": {}
+},
+{
+"id": "15e5712ad013",
+"title": "L3Harris får kontrakt värt 96 miljoner dollar från USA:s marinkår",
+"url": "https://www.placera.se/telegram/l3harris-technologies-l3harris-far-kontrakt-vart-96-miljoner-dollar-fran-usa-s-marinkar-20261209",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-09T15:06:21Z",
+"seen": "2026-12-09T15:14:35Z",
+"companies": [
+"L3Harris Technologies"
+],
+"kind": "news",
+"cause": "New order",
+"effect": 1,
+"effects": {
+"L3Harris Technologies": 1
+}
+},
+{
+"id": "5b6dab8a815b",
+"title": "Here’s How Much Nvidia Stock Will Be Worth by the End of 2027, According to Wall Street Analysts",
+"url": "https://www.fool.com/investing/2026/12/09/heres-how-much-nvidia-stock-will-be-worth-by-the-end-of-2027-according-to-wall-street-analysts/?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-09T15:05:01Z",
+"seen": "2026-12-09T15:14:35Z",
+"companies": [
+"Nvidia"
+],
+"kind": "news",
+"cause": "Analyst view",
+"effect": 0,
+"effects": {
+"Nvidia": 0
+}
+},
+{
+"id": "644cfd24008e",
+"title": "Aktieplattformen förlänger öppettiderna – svenskar kan börja handla kl 03",
+"url": "https://www.realtid.se/bors-finans/aktieplattformen-forlanger-oppettiderna-svenskar-kan-borja-handla-kl-03/",
+"source": "Realtid (Finwire)",
+"sourceId": "realtid",
+"time": "2026-12-09T15:04:00Z",
+"seen": "2026-12-09T15:14:35Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {}
+},
+{
+"id": "b3cf69d0f3e5",
+"title": "SB1 upprepar köp för Atlas Copco med riktkurs 220 kronor – ser estimatuppsida",
+"url": "https://www.placera.se/telegram/atlas-copco-sb1-upprepar-kop-for-atlas-copco-med-riktkurs-220-kronor-ser-estimatuppsida-20261209",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-09T15:03:54Z",
+"seen": "2026-12-09T15:14:35Z",
+"companies": [
+"Atlas Copco A"
+],
+"kind": "news",
+"cause": "Analyst view",
+"effect": 0,
+"effects": {
+"Atlas Copco A": 0
+}
+},
+{
+"id": "63870a35df56",
+"title": "Amazon Stock at $300, $350 or $400: What Would Your Investment Be Worth?",
+"url": "https://247wallst.com/investing/2026/12/09/amazon-stock-at-300-350-or-400-what-would-your-investment-be-worth/?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-09T15:03:02Z",
+"seen": "2026-12-09T15:14:35Z",
+"companies": [
+"Amazon"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Amazon": 0
+}
+},
+{
+"id": "9362be9950a0",
+"title": "Amerikanska grossistlagren reviderades upp till 1,0 procent i oktober, från preliminära 0,9",
+"url": "https://www.placera.se/telegram/amerikanska-grossistlagren-reviderades-upp-till-1-0-procent-i-oktober-fran-preliminara-0-9-20261209",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-09T15:00:47Z",
+"seen": "2026-12-09T15:14:35Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {}
+},
+{
+"id": "bf3251f511be",
+"title": "Grossistförsäljningen i USA ökade mer än väntat i månadstakt i oktober",
+"url": "https://www.placera.se/telegram/grossistforsaljningen-i-usa-okade-mer-an-vantat-i-manadstakt-i-oktober-20261209",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-09T15:00:38Z",
+"seen": "2026-12-09T15:14:35Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": 1,
+"effects": {}
+},
+{
+"id": "59e63ac62a31",
+"title": "Försäljningen av befintliga hus i USA sjönk mer än väntat i månadstakt i november",
+"url": "https://www.placera.se/telegram/forsaljningen-av-befintliga-hus-i-usa-sjonk-mer-an-vantat-i-manadstakt-i-november-20261209",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-09T15:00:32Z",
+"seen": "2026-12-09T15:14:35Z",
+"companies": [],
+"kind": "news",
+"cause": "Share move",
+"effect": -1,
+"effects": {}
+},
+{
+"id": "0a6b7f56d0b5",
+"title": "AI Engineering Market Forecast to Grow from $18.9 Billion (2025) to $140.1 Billion by 2032, Profiling Amazon Web Services, IBM, NVIDIA, Intel, Accenture & 5 Other Key Players",
+"url": "https://finance.yahoo.com/technology/ai/articles/ai-engineering-market-forecast-grow-150000005.html?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-09T15:00:00Z",
+"seen": "2026-12-09T15:14:35Z",
+"companies": [
+"Nvidia",
+"Amazon"
+],
+"kind": "news",
+"cause": "Outlook",
+"effect": 0,
+"effects": {
+"Nvidia": 0,
+"Amazon": 0
+}
+},
+{
+"id": "17e76bb53bc5",
+"title": "Supermetrics Connects with Google Cloud's Gemini agent",
+"url": "https://finance.yahoo.com/technology/ai/articles/supermetrics-connects-google-clouds-gemini-150000990.html?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-09T15:00:00Z",
+"seen": "2026-12-09T15:14:35Z",
+"companies": [
+"Alphabet"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Alphabet": 0
+}
+},
+{
+"id": "e4b2b231fd0e",
+"title": "FÅR ORDER OM 9,3 MLN KR",
+"url": "https://www.placera.se/telegram/medclair-far-order-om-9-3-mln-kr-20261209",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-09T14:52:09Z",
+"seen": "2026-12-09T15:14:35Z",
+"companies": [
+"Spintso International"
+],
+"kind": "news",
+"cause": "New order",
+"effect": 1,
+"effects": {
+"Spintso International": 1
+}
+},
+{
+"id": "42fbcf8a9231",
+"title": "Apple pushes back against a massive $2 billion regulatory blow",
+"url": "https://finance.yahoo.com/technology/articles/apple-pushes-back-against-massive-144957149.html?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-09T14:49:57Z",
+"seen": "2026-12-09T15:14:35Z",
+"companies": [
+"Apple"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Apple": 0
+}
+},
+{
+"id": "d387fd94b715",
+"title": "HÖJER STYRRÄNTAN TILL 2,75% (NY)",
+"url": "https://www.placera.se/telegram/boc-hojer-styrrantan-till-2-75-ny-20261209",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-09T14:49:19Z",
+"seen": "2026-12-09T15:14:35Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": 1,
+"effects": {}
+},
+{
+"id": "2853315e9382",
+"title": "Spotify cuts 5% of workforce amid broad restructuring",
+"url": "https://finance.yahoo.com/markets/stocks/article/spotify-announces-5-of-workforce-layoffs-144917614.html?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-09T14:49:17Z",
+"seen": "2026-12-09T15:14:35Z",
+"companies": [
+"Spotify"
+],
+"kind": "news",
+"cause": "Cost cuts",
+"effect": -1,
+"effects": {
+"Spotify": -1
+}
+},
+{
+"id": "1e59085cea73",
+"title": "Amazon ups bet on creators with multiyear Kai Cenat content, ads deal",
+"url": "https://www.marketingdive.com/news/amazon-ups-bet-on-creators-with-multiyear-kai-cenat-content-ads-deal/876798/?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-09T14:49:00Z",
+"seen": "2026-12-09T15:14:35Z",
+"companies": [
+"Amazon"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Amazon": 0
+}
+},
+{
+"id": "c76258dedbfa",
+"title": "Morgan Stanley-fond investerar i Bezos rymdbolag Blue Origin",
+"url": "https://www.placera.se/telegram/morgan-stanley-morgan-stanley-fond-investerar-i-bezos-rymdbolag-blue-origin-20261209",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-09T14:48:58Z",
+"seen": "2026-12-09T15:14:35Z",
+"companies": [
+"Morgan Stanley Pref",
+"Morgan Stanley"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Morgan Stanley Pref": 0,
+"Morgan Stanley": 0
+}
+},
+{
+"id": "f721d4c4aca1",
+"title": "Fed decision nears, Nvidia delay keeps Wall Street waiting, Anthropic pauses encryption work",
+"url": "https://finance.yahoo.com/video/fed-decision-nears-nvidia-delay-keeps-wall-street-waiting-anthropic-pauses-encryption-work-144637659.html?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-09T14:46:37Z",
+"seen": "2026-12-09T15:14:35Z",
+"companies": [
+"Nvidia"
+],
+"kind": "news",
+"cause": "News",
+"effect": -1,
+"effects": {
+"Nvidia": -1
+}
+},
+{
+"id": "480e0bedaa9b",
+"title": "Kanada höjer styrräntan som väntat till 2,75 procent",
+"url": "https://www.placera.se/telegram/kanada-hojer-styrrantan-som-vantat-till-2-75-procent-20261209",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-09T14:45:37Z",
+"seen": "2026-12-09T15:14:35Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": 1,
+"effects": {}
+},
+{
+"id": "a4df69906379",
+"title": "HÖJER STYRRÄNTAN TILL 2,75%",
+"url": "https://www.placera.se/telegram/boc-hojer-styrrantan-till-2-75-20261209",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-09T14:45:32Z",
+"seen": "2026-12-09T15:14:35Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": 1,
+"effects": {}
+},
+{
+"id": "1852e38db9a2",
+"title": "Burnham vill stärka banden till EU – avvisar ny brexitdebatt",
+"url": "https://www.placera.se/telegram/burnham-vill-starka-banden-till-eu-avvisar-ny-brexitdebatt-20261209",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-09T14:45:03Z",
+"seen": "2026-12-09T15:14:35Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {}
+},
+{
+"id": "b4cbc9c72433",
+"title": "Stock Market Today: Dow Ticks Up Ahead Of Fed Decision, Warsh Comments; Nvidia Report Due (Live Coverage)",
+"url": "https://finance.yahoo.com/m/a2a43f41-6242-376e-8a19-f71f91ed563c/stock-market-today%3A-dow-ticks.html?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-09T14:44:37Z",
+"seen": "2026-12-09T15:14:35Z",
+"companies": [
+"Nvidia"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Nvidia": 0
+}
+},
+{
+"id": "2a5d61c3a762",
+"title": "DE FLESTA ANALYTIKER HÖJT RIKTKURS EFTER RAPPORTEN",
+"url": "https://www.placera.se/telegram/rusta-de-flesta-analytiker-hojt-riktkurs-efter-rapporten-20261209",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-09T14:43:49Z",
+"seen": "2026-12-09T15:14:35Z",
+"companies": [
+"Rusta"
+],
+"kind": "news",
+"cause": "Analyst view",
+"effect": 1,
+"effects": {
+"Rusta": 1
+}
+},
+{
+"id": "f20c62a7f70d",
+"title": "Acadian Asset Management ny publik blankare i Note",
+"url": "https://www.placera.se/telegram/note-acadian-asset-management-ny-publik-blankare-i-note-20261209",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-09T14:35:35Z",
+"seen": "2026-12-09T15:14:35Z",
+"companies": [
+"Note"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Note": 0
+}
+},
+{
+"id": "ede571ddde1e",
+"title": "Selins bankaktier rusar – fastigheterna tynger",
+"url": "https://www.placera.se/nyheter/selins-bankaktier-rusar-fastigheterna-tynger-2026-12-09",
+"source": "Placera",
+"sourceId": "placera",
+"time": "2026-12-09T14:31:35Z",
+"seen": "2026-12-09T15:14:35Z",
+"companies": [],
+"kind": "news",
+"cause": "Share move",
+"effect": 1,
+"effects": {}
+},
+{
+"id": "9f677b0a853c",
+"title": "Flygbolaget tar bort ekonomiklass – bara 26 passagerare får plats",
+"url": "https://www.realtid.se/perfectweekend/flygbolaget-tar-bort-ekonomiklass-bara-26-passagerare-far-plats/",
+"source": "Realtid (Finwire)",
+"sourceId": "realtid",
+"time": "2026-12-09T14:31:00Z",
+"seen": "2026-12-09T15:14:35Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {}
+},
+{
+"id": "88802a8a56c5",
+"title": "ASML varnar för konsekvenser av skärpta amerikanska exportrestriktioner",
+"url": "https://www.placera.se/telegram/asml-holding-asml-varnar-for-konsekvenser-av-skarpta-amerikanska-exportrestriktioner-20261209",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-09T14:27:52Z",
+"seen": "2026-12-09T15:14:35Z",
+"companies": [
+"ASML",
+"ASML Holding",
+"ASML HOLDING"
+],
+"kind": "news",
+"cause": "News",
+"effect": -1,
+"effects": {
+"ASML": -1,
+"ASML Holding": -1,
+"ASML HOLDING": -1
+}
+},
+{
+"id": "8bcfe9435082",
+"title": "Sensys Gatsos styrelseordförande köper aktier för 0,2 miljoner kronor",
+"url": "https://www.placera.se/telegram/sensys-gatso-group-sensys-gatsos-styrelseordforande-koper-aktier-for-0-2-miljoner-kronor-20261209",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-09T14:23:19Z",
+"seen": "2026-12-09T15:14:35Z",
+"companies": [
+"Sensys Gatso Group"
+],
+"kind": "news",
+"cause": "Deal or takeover",
+"effect": 0,
+"effects": {
+"Sensys Gatso Group": 0
+}
+},
+{
+"id": "ca5482faa126",
+"title": "Invoicery Group ökade omsättningen med 4,1 procent i november",
+"url": "https://www.placera.se/telegram/frilans-invoicery-group-okade-omsattningen-med-4-1-procent-i-november-20261209",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-09T14:20:06Z",
+"seen": "2026-12-09T15:14:35Z",
+"companies": [
+"Invoicery (Frilans)"
+],
+"kind": "news",
+"cause": "Quarterly report",
+"effect": 1,
+"effects": {
+"Invoicery (Frilans)": 1
+}
+},
+{
+"id": "6f41fc1f7b25",
+"title": "LG Energy Solution återupptar produktionen vid samtliga fabriker efter cyberattack",
+"url": "https://www.placera.se/telegram/lg-energy-solution-aterupptar-produktionen-vid-samtliga-fabriker-efter-cyberattack-20261209",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-09T14:19:54Z",
+"seen": "2026-12-09T15:14:35Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {}
+},
+{
+"id": "c3e0087829e6",
+"title": "Ikea köper ett av Stockholms största köpcentrum – för tre miljarder",
+"url": "https://www.realtid.se/fastigheter/ikea-koper-ett-av-stockholms-storsta-kopcentrum-for-tre-miljarder/",
+"source": "Realtid (Finwire)",
+"sourceId": "realtid",
+"time": "2026-12-09T14:19:12Z",
+"seen": "2026-12-09T15:14:35Z",
+"companies": [],
+"kind": "news",
+"cause": "Deal or takeover",
+"effect": 0,
+"effects": {}
+},
+{
+"id": "fb5901f8efe5",
+"title": "Googles datacenterbygge i Horndal stoppat efter dynamitfynd",
+"url": "https://www.placera.se/telegram/alphabet-googles-datacenterbygge-i-horndal-stoppat-efter-dynamitfynd-20261209",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-09T14:18:48Z",
+"seen": "2026-12-09T15:14:35Z",
+"companies": [
+"Alphabet Pref B",
+"Alphabet",
+"Alphabet Pref A"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Alphabet Pref B": 0,
+"Alphabet": 0,
+"Alphabet Pref A": 0
+}
+},
+{
+"id": "83a7b51aa411",
+"title": "Creades har sålt av allt i Apotea och Klarna – söker nya investeringar",
+"url": "https://www.placera.se/telegram/creades-creades-har-salt-av-allt-i-apotea-och-klarna-soker-nya-investeringar-efn-20261209",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-09T14:16:44Z",
+"seen": "2026-12-09T15:14:35Z",
+"companies": [
+"Creades"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Creades": 0
+}
+},
+{
+"id": "7e45d5fc4751",
+"title": "Affärsvärlden behåller sitt köpråd på Devyser",
+"url": "https://www.placera.se/telegram/devyser-diagnostics-affarsvarlden-behaller-sitt-koprad-pa-devyser-20261209",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-09T14:13:35Z",
+"seen": "2026-12-09T15:14:35Z",
+"companies": [
+"Devyser Diagnostics"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Devyser Diagnostics": 0
+}
+},
+{
+"id": "d1c223f8eca0",
+"title": "Affärsvärlden sänker rådet för Vitec till neutral",
+"url": "https://www.placera.se/telegram/vitec-software-group-affarsvarlden-sanker-radet-for-vitec-till-neutral-20261209",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-09T14:05:01Z",
+"seen": "2026-12-09T15:14:35Z",
+"companies": [
+"rådet för Vitec",
+"Vitec B"
+],
+"summary": "Affärsvärlden cut rådet för Vitec to neutral.",
+"kind": "rating"
+},
+{
+"id": "65f494f8a5b6",
+"title": "Haki Safetys försörjningskedjechef lämnar – koncernledningen krymper",
+"url": "https://www.placera.se/telegram/haki-safety-haki-safetys-forsorjningskedjechef-lamnar-koncernledningen-krymper-20261209",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-09T14:03:16Z",
+"seen": "2026-12-09T15:14:35Z",
+"companies": [
+"HAKI Safety"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"HAKI Safety": 0
+}
+},
+{
+"id": "d9f0bbec56b5",
+"title": "LÄGRE ÖPPNING VÄNTAS INFÖR FED-BESKEDET",
+"url": "https://www.placera.se/telegram/new-york-lagre-oppning-vantas-infor-fed-beskedet-20261209",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-09T14:01:08Z",
+"seen": "2026-12-09T15:14:35Z",
+"companies": [
+"Broadcom",
+"Micron Technology",
+"GameStop",
+"Nvidia"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Broadcom": 0,
+"Micron Technology": 0,
+"GameStop": 0,
+"Nvidia": 0
+}
+},
+{
+"id": "88090c8507ec",
+"title": "Kalender torsdag 10 december",
+"url": "https://www.placera.se/telegram/kalender-torsdag-10-december-20261209",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-09T14:01:00Z",
+"seen": "2026-12-09T15:14:35Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {}
+},
+{
+"id": "08d89da81cab",
+"title": "Rusning efter privata passagerarplan – lyxinredarna hinner inte med",
+"url": "https://www.realtid.se/bors-finans/rusning-efter-privata-passagerarplan-lyxinredarna-hinner-inte-med/",
+"source": "Realtid (Finwire)",
+"sourceId": "realtid",
+"time": "2026-12-09T14:00:52Z",
+"seen": "2026-12-09T15:14:35Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {}
+},
+{
+"id": "1f03771bcf48",
+"title": "Eisenkot når koalitionsavtal med ultraortodoxt parti i Israel",
+"url": "https://www.placera.se/telegram/eisenkot-nar-koalitionsavtal-med-ultraortodoxt-parti-i-israel-20261209",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-09T13:59:56Z",
+"seen": "2026-12-09T15:14:35Z",
+"companies": [],
+"kind": "news",
+"cause": "New order",
+"effect": 1,
+"effects": {}
+},
+{
+"id": "0e81f04f8e65",
+"title": "Iran och Irak i samtal om regionalt säkerhetssamarbete",
+"url": "https://www.placera.se/telegram/iran-och-irak-i-samtal-om-regionalt-sakerhetssamarbete-20261209",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-09T13:59:12Z",
+"seen": "2026-12-09T15:14:35Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {}
+},
 {
 "id": "e07050829eb3",
 "title": "Megaspeed förnekar koppling till Shuwei Shao – inleder intern utredning",
@@ -49,6 +836,34 @@
 "effects": {}
 },
 {
+"id": "bbbb7bf08ffa",
+"title": "PM I FOKUS TORSDAG 10 DECEMBER",
+"url": "https://www.placera.se/telegram/pm-i-fokus-torsdag-10-december-20261209",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-09T13:52:14Z",
+"seen": "2026-12-09T15:14:35Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {}
+},
+{
+"id": "6fff57ceceba",
+"title": "PM I FOKUS 9-17 DECEMBER",
+"url": "https://www.placera.se/telegram/pm-i-fokus-9-17-december-20261209",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-09T13:52:02Z",
+"seen": "2026-12-09T15:14:35Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {}
+},
+{
 "id": "c12df60573f6",
 "title": "ING räknar med en sista räntehöjning från ECB nästa vecka",
 "url": "https://www.placera.se/telegram/ing-raknar-med-en-sista-rantehojning-fran-ecb-nasta-vecka-20261209",
@@ -70,6 +885,20 @@
 "sourceId": "placera-wire",
 "time": "2026-12-09T13:47:17Z",
 "seen": "2026-12-09T13:52:03Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {}
+},
+{
+"id": "01740eff3f16",
+"title": "FÖRBEREDER SIG FÖR UTDRAGEN HANDELSKONFLIKT MED KINA",
+"url": "https://www.placera.se/telegram/eu-forbereder-sig-for-utdragen-handelskonflikt-med-kina-ft-20261209",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-09T13:46:33Z",
+"seen": "2026-12-09T15:14:35Z",
 "companies": [],
 "kind": "news",
 "cause": "News",
@@ -112,6 +941,24 @@
 "effects": {
 "Fresenius Medical Care ADR": -1,
 "Fresenius Medical Care": 0
+}
+},
+{
+"id": "42706d979a3f",
+"title": "AFFÄRSVÄRLDEN SÄNKER RÅD TILL NEUTRAL",
+"url": "https://www.placera.se/telegram/vitec-affarsvarlden-sanker-rad-till-neutral-20261209",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-09T13:44:26Z",
+"seen": "2026-12-09T15:14:35Z",
+"companies": [
+"Vitec B"
+],
+"kind": "news",
+"cause": "News",
+"effect": -1,
+"effects": {
+"Vitec B": -1
 }
 },
 {
@@ -242,11 +1089,15 @@
 "sourceId": "placera-wire",
 "time": "2026-12-09T13:25:34Z",
 "seen": "2026-12-09T13:32:23Z",
-"companies": [],
+"companies": [
+"Orexo"
+],
 "kind": "news",
 "cause": "Deal or takeover",
 "effect": 0,
-"effects": {}
+"effects": {
+"Orexo": 0
+}
 },
 {
 "id": "39f29663e756",
@@ -411,11 +1262,15 @@
 "sourceId": "placera-wire",
 "time": "2026-12-09T13:14:37Z",
 "seen": "2026-12-09T13:32:23Z",
-"companies": [],
+"companies": [
+"SSAB B"
+],
 "kind": "news",
 "cause": "News",
 "effect": 0,
-"effects": {}
+"effects": {
+"SSAB B": 0
+}
 },
 {
 "id": "09cb6dee3dde",
@@ -4282,6 +5137,20 @@
 }
 },
 {
+"id": "eb3a2fd60361",
+"title": "Stockholmsbörsen nedåt inför Feds räntebesked",
+"url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5IMTBvRTVqaEd6eVZnRUZRdkRHZURaci1iVWM4d2s0WTVjSkpUTU5fRERNYzE3UnRqb3FWSDllVGtUZUpHOGVuNHRZUmpPd2VfWnBjNEhKc2dXUWIwT2hMMk02Uk1TbUpXM1JveFZxZFpkN3NjZ1lYX0pB?oc=5",
+"source": "Omni – Alla nyheter. Alla perspektiv.",
+"sourceId": "gnews-market",
+"time": "2026-12-09T08:14:40Z",
+"seen": "2026-12-09T15:14:35Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {}
+},
+{
 "id": "175846771683",
 "title": "Stockholmsbörsen uppåt inför Feds räntebesked",
 "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxONlZYSERHaU11d2I5WWtpTHhTT2d3ZHpQUk5HQl9vQXAxbFpFMXRNQlZ1blRQTXdvcEVjbU1WTVMtUVhmdjRLclpNblBFZVRIbGZYS1VRYXZOQzkzeGV6TXFKUFBDeFVtVEF6b2NRRmxraUlrN2xueEFhOFpENGtGSlR6QQ?oc=5",
@@ -5906,936 +6775,6 @@
 "cause": "News",
 "effect": 0,
 "effects": {}
-},
-{
-"id": "d4db95b43bd5",
-"title": "The Zacks Analyst Blog Highlights Microsoft, McDonald's, Parker-Hannifin and Stratus",
-"url": "https://finance.yahoo.com/markets/stocks/articles/zacks-analyst-blog-highlights-microsoft-055900959.html?.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-09T05:59:00Z",
-"seen": "2026-12-09T07:08:12Z",
-"companies": [
-"Microsoft"
-],
-"kind": "news",
-"cause": "Analyst view",
-"effect": 0,
-"effects": {
-"Microsoft": 0
-}
-},
-{
-"id": "42200c81688b",
-"title": "Cathie Wood’s ARK Invest Loads Up On This Nuclear Energy Stock Even As It Offloads NVDA, META, CRWD, NET, PLTR",
-"url": "https://stocktwits.com/news-articles/markets/equity/cathie-wood-s-ark-invest-loads-up-on-this-nuclear-energy-stock-offloads-technology-shares/cN5jmv6R9vj?.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-09T05:58:55Z",
-"seen": "2026-12-09T07:08:12Z",
-"companies": [
-"Meta"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Meta": 0
-}
-},
-{
-"id": "fac92ee69033",
-"title": "GRRR Stock In Focus: Gorilla Technology Reportedly Seeks $1.7B For Nvidia Chips, India AI Rollout",
-"url": "https://stocktwits.com/news-articles/markets/equity/grrr-stock-gorilla-technology-nvidia-chips-india-ai-rollout-funding/cN5jmqPR9vS?.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-09T05:53:04Z",
-"seen": "2026-12-09T07:08:12Z",
-"companies": [
-"Nvidia"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Nvidia": 0
-}
-},
-{
-"id": "af1963cfc76e",
-"title": "Räntesmäll i USA – kan göra svenska bolån dyrare",
-"url": "https://www.realtid.se/tt-nyhet/rantesmall-i-usa-kan-gora-svenska-bolan-dyrare/",
-"source": "Realtid (Finwire)",
-"sourceId": "realtid",
-"time": "2026-12-09T05:49:19Z",
-"seen": "2026-12-09T05:50:14Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {}
-},
-{
-"id": "4ff7f00c5166",
-"title": "ABG Sundal Collier sänker riktkursen för Paradox till 142 kronor (155), upprepar behåll",
-"url": "https://www.placera.se/telegram/paradox-interactive-abg-sundal-collier-sanker-riktkursen-for-paradox-till-142-kronor-155-upprepar-behall-bn-20261209",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-09T05:48:53Z",
-"seen": "2026-12-09T05:50:14Z",
-"companies": [
-"Paradox",
-"Paradox Interactive"
-],
-"summary": "ABG Sundal Collier lowered its Paradox target to 142 kr from 155 kr and still says hold.",
-"kind": "rating",
-"cause": "Analyst rating",
-"effect": -1,
-"effects": {
-"Paradox": -1,
-"Paradox Interactive": -1
-}
-},
-{
-"id": "be4487573303",
-"title": "Rio Tinto investerar 2,9 miljarder dollar i koppargruva – ingår silveravtal värt 2,75 miljarder dollar",
-"url": "https://www.placera.se/telegram/rio-tinto-rio-tinto-investerar-2-9-miljarder-dollar-i-koppargruva-ingar-silveravtal-vart-2-75-miljarder-dollar-20261209",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-09T05:48:21Z",
-"seen": "2026-12-09T05:50:14Z",
-"companies": [
-"Rio Tinto plc"
-],
-"kind": "news",
-"cause": "New order",
-"effect": 1,
-"effects": {
-"Rio Tinto plc": 1
-}
-},
-{
-"id": "780ff42d4825",
-"title": "SEB höjer riktkursen för Integrated Wind Solutions till 77 norska kronor (68), upprepar köp",
-"url": "https://www.placera.se/telegram/integrated-wind-solutions-seb-hojer-riktkursen-for-integrated-wind-solutions-till-77-norska-kronor-68-upprepar-kop-20261209",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-09T05:45:57Z",
-"seen": "2026-12-09T05:50:14Z",
-"companies": [
-"Integrated Wind Solutions"
-],
-"summary": "SEB raised its Integrated Wind Solutions target to 77 NOK from 68 NOK and still says buy.",
-"kind": "rating"
-},
-{
-"id": "cba6b76ec5a3",
-"title": "Försvarsbolaget Renk bekräftar mål för 2030 - siktar på över 4 miljarder euro i omsättning 2035",
-"url": "https://www.placera.se/telegram/renk-forsvarsbolaget-renk-bekraftar-mal-for-2030-siktar-pa-over-4-miljarder-euro-i-omsattning-2035-20261209",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-09T05:45:20Z",
-"seen": "2026-12-09T05:50:14Z",
-"companies": [
-"RENK GROUP AG"
-],
-"kind": "news",
-"cause": "Quarterly report",
-"effect": 0,
-"effects": {
-"RENK GROUP AG": 0
-}
-},
-{
-"id": "f90db7c08aa7",
-"title": "Swedavia etablerar Asienkontor i Singapore",
-"url": "https://www.placera.se/telegram/swedavia-etablerar-asienkontor-i-singapore-20261209",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-09T05:44:46Z",
-"seen": "2026-12-09T05:45:20Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {}
-},
-{
-"id": "8e1d08c8bf2f",
-"title": "GSK och Oxford bildar forskningsallians - investeringar på över 100 miljoner pund",
-"url": "https://www.placera.se/telegram/gsk-och-oxford-bildar-forskningsallians-investeringar-pa-over-100-miljoner-pund-20261209",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-09T05:44:23Z",
-"seen": "2026-12-09T05:45:20Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {}
-},
-{
-"id": "69aee0a01d79",
-"title": "New York-börsen steg inför räntebesked, S&P 500-index ökade 0,5 procent",
-"url": "https://www.placera.se/telegram/new-york-borsen-steg-infor-rantebesked-s-p-500-index-okade-0-5-procent-20261209",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-09T05:43:39Z",
-"seen": "2026-12-09T05:45:20Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": 1,
-"effects": {}
-},
-{
-"id": "25991bf07900",
-"title": "AMD möblerar om i ledningen inför nästa tillväxtfas",
-"url": "https://www.placera.se/telegram/advanced-micro-devices-amd-moblerar-om-i-ledningen-infor-nasta-tillvaxtfas-20261209",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-09T05:42:42Z",
-"seen": "2026-12-09T05:45:20Z",
-"companies": [
-"AMD"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"AMD": 0
-}
-},
-{
-"id": "8584f8ffa079",
-"title": "Tekna emitterar aktier efter optionslösen",
-"url": "https://www.placera.se/telegram/tekna-holding-tekna-emitterar-aktier-efter-optionslosen-20261209",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-09T05:41:46Z",
-"seen": "2026-12-09T05:45:20Z",
-"companies": [
-"Tekna"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Tekna": 0
-}
-},
-{
-"id": "cdd3ce10cb39",
-"title": "Anthropic skärper säkerhetsåtgärder för att förhindra att AI används för att knäcka kryptering",
-"url": "https://www.placera.se/telegram/anthropic-anthropic-skarper-sakerhetsatgarder-for-att-forhindra-att-ai-anvands-for-att-knacka-kryptering-20261209",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-09T05:38:42Z",
-"seen": "2026-12-09T05:40:25Z",
-"companies": [
-"Anthropic",
-"Anthropic PBC"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Anthropic": 0,
-"Anthropic PBC": 0
-}
-},
-{
-"id": "30f42b2f4f97",
-"title": "Gamestop ökar rörelsevinsten",
-"url": "https://www.placera.se/telegram/gamestop-gamestop-okar-rorelsevinsten-20261209",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-09T05:36:25Z",
-"seen": "2026-12-09T05:40:25Z",
-"companies": [
-"GameStop"
-],
-"kind": "news",
-"cause": "News",
-"effect": 1,
-"effects": {
-"GameStop": 1
-}
-},
-{
-"id": "de0ab1353e01",
-"title": "Jefferies inleder bevakning på OEM International med köp och riktkurs 213 kronor",
-"url": "https://www.placera.se/telegram/oem-international-jefferies-inleder-bevakning-pa-oem-international-med-kop-och-riktkurs-213-kronor-20261209",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-09T05:35:11Z",
-"seen": "2026-12-09T05:40:25Z",
-"companies": [
-"OEM International"
-],
-"summary": "Jefferies started covering OEM International with buy, target 213 kr.",
-"kind": "rating",
-"cause": "Analyst rating",
-"effect": 1,
-"effects": {
-"OEM International": 1
-}
-},
-{
-"id": "5d0de1c3ba87",
-"title": "Jefferies inleder bevakning på Addtech med köp och riktkurs 420 kronor",
-"url": "https://www.placera.se/telegram/addtech-jefferies-inleder-bevakning-pa-addtech-med-kop-och-riktkurs-420-kronor-20261209",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-09T05:34:53Z",
-"seen": "2026-12-09T05:40:25Z",
-"companies": [
-"Addtech B"
-],
-"summary": "Jefferies started covering Addtech with buy, target 420 kr. The share is at 335 kr, 25% below the target.",
-"kind": "rating",
-"cause": "Analyst rating",
-"effect": 1,
-"effects": {
-"Addtech B": 1
-}
-},
-{
-"id": "7d5ea6f29b96",
-"title": "JP MORGAN INLEDER MED UNDERVIKT",
-"url": "https://www.placera.se/telegram/eqt-jp-morgan-inleder-med-undervikt-20261209",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-09T05:34:50Z",
-"seen": "2026-12-09T05:50:14Z",
-"companies": [
-"EQT"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"EQT": 0
-}
-},
-{
-"id": "794c4fa3f332",
-"title": "Jefferies inleder bevakning på Lagercrantz med behåll och riktkurs 266 kronor",
-"url": "https://www.placera.se/telegram/lagercrantz-group-jefferies-inleder-bevakning-pa-lagercrantz-med-behall-och-riktkurs-266-kronor-20261209",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-09T05:34:36Z",
-"seen": "2026-12-09T05:40:25Z",
-"companies": [
-"Lagercrantz B"
-],
-"summary": "Jefferies started covering Lagercrantz with hold, target 266 kr. The share is at 235 kr, 13% below the target.",
-"kind": "rating",
-"cause": "Analyst rating",
-"effect": 0,
-"effects": {
-"Lagercrantz B": 0
-}
-},
-{
-"id": "516c8c68bf4f",
-"title": "Jefferies inleder bevakning på Lifco med behåll och riktkurs 306 kronor",
-"url": "https://www.placera.se/telegram/lifco-jefferies-inleder-bevakning-pa-lifco-med-behall-och-riktkurs-306-kronor-20261209",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-09T05:34:11Z",
-"seen": "2026-12-09T05:40:25Z",
-"companies": [
-"Lifco B"
-],
-"summary": "Jefferies started covering Lifco with hold, target 306 kr. The share is at 293 kr, 4% below the target.",
-"kind": "rating",
-"cause": "Analyst rating",
-"effect": 0,
-"effects": {
-"Lifco B": 0
-}
-},
-{
-"id": "ac8b04bf5823",
-"title": "Jefferies inleder bevakning på Indutrade med behåll och riktkurs 285 kronor",
-"url": "https://www.placera.se/telegram/indutrade-jefferies-inleder-bevakning-pa-indutrade-med-behall-och-riktkurs-285-kronor-20261209",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-09T05:33:52Z",
-"seen": "2026-12-09T05:35:18Z",
-"companies": [
-"Indutrade"
-],
-"summary": "Jefferies started covering Indutrade with hold, target 285 kr. The share is at 271 kr, 5% below the target.",
-"kind": "rating",
-"cause": "Analyst rating",
-"effect": 0,
-"effects": {
-"Indutrade": 0
-}
-},
-{
-"id": "9ca66ad2cf63",
-"title": "JEFFERIES INLEDER MED KÖP",
-"url": "https://www.placera.se/telegram/oem-jefferies-inleder-med-kop-20261209",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-09T05:33:31Z",
-"seen": "2026-12-09T05:50:14Z",
-"companies": [
-"Addtech B"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Addtech B": 0
-}
-},
-{
-"id": "e0da4d8189d3",
-"title": "JP Morgan sänker Lumo Kodit till undervikt (neutral), riktkurs 8,50 euro",
-"url": "https://www.placera.se/telegram/lumo-kodit-jp-morgan-sanker-lumo-kodit-till-undervikt-neutral-riktkurs-8-50-euro-20261209",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-09T05:32:37Z",
-"seen": "2026-12-09T05:35:18Z",
-"companies": [
-"Lumo Kodit",
-"Kojamo"
-],
-"summary": "JP Morgan cut Lumo Kodit to underweight (from neutral), target 8.50 EUR.",
-"kind": "rating"
-},
-{
-"id": "be963290a278",
-"title": "Lululemon Athleticas resultat bättre än väntat - men aktien föll på sänkt prognos",
-"url": "https://www.placera.se/telegram/lululemon-athletica-lululemon-athleticas-resultat-battre-an-vantat-men-aktien-foll-pa-sankt-prognos-20261209",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-09T05:32:10Z",
-"seen": "2026-12-09T05:35:18Z",
-"companies": [
-"Lululemon Athletica"
-],
-"kind": "news",
-"cause": "Quarterly report",
-"effect": -1,
-"effects": {
-"Lululemon Athletica": 1
-}
-},
-{
-"id": "04272d0f5f06",
-"title": "Amerikanska råoljelager (API) steg under förra veckan",
-"url": "https://www.placera.se/telegram/amerikanska-raoljelager-api-steg-under-forra-veckan-20261209",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-09T05:30:15Z",
-"seen": "2026-12-09T05:35:18Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {}
-},
-{
-"id": "5e2fb3f02a12",
-"title": "PM RÄNTOR/VALUTOR KL 6.30",
-"url": "https://www.placera.se/telegram/pm-rantor-valutor-kl-6-30-20261209",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-09T05:30:03Z",
-"seen": "2026-12-09T05:50:14Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {}
-},
-{
-"id": "f7bcffbabfcc",
-"title": "Porsche SE höjer resultatprognosen för 2026",
-"url": "https://www.placera.se/telegram/porsche-automobil-porsche-se-hojer-resultatprognosen-for-2026-20261209",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-09T05:29:32Z",
-"seen": "2026-12-09T05:35:18Z",
-"companies": [
-"Volkswagen",
-"Porsche Automobil Holding"
-],
-"kind": "news",
-"cause": "Quarterly report",
-"effect": 1,
-"effects": {
-"Volkswagen": 1,
-"Porsche Automobil Holding": 1
-}
-},
-{
-"id": "75af53abc9c9",
-"title": "JEFFERIES INLEDER MED BEHÅLL",
-"url": "https://www.placera.se/telegram/indutrade-jefferies-inleder-med-behall-20261209",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-09T05:29:31Z",
-"seen": "2026-12-09T05:45:20Z",
-"companies": [
-"Indutrade"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Indutrade": 0
-}
-},
-{
-"id": "b9eb7f60837f",
-"title": "JP Morgan höjer riktkursen för Nordnet till 417 kronor (407), upprepar övervikt",
-"url": "https://www.placera.se/telegram/nordnet-jp-morgan-hojer-riktkursen-for-nordnet-till-417-kronor-407-upprepar-overvikt-bn-20261209",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-09T05:27:38Z",
-"seen": "2026-12-09T05:30:24Z",
-"companies": [
-"Nordnet"
-],
-"summary": "JP Morgan raised its Nordnet target to 417 kr from 407 kr and still says overweight. The share is at 350 kr, 19% below the target.",
-"kind": "rating",
-"cause": "Analyst rating",
-"effect": 1,
-"effects": {
-"Nordnet": 1
-}
-},
-{
-"id": "2e519ee9fe66",
-"title": "JP Morgan höjer riktkursen för Avanza till 399 kronor (397), upprepar neutral",
-"url": "https://www.placera.se/telegram/avanza-bank-jp-morgan-hojer-riktkursen-for-avanza-till-399-kronor-397-upprepar-neutral-bn-20261209",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-09T05:27:01Z",
-"seen": "2026-12-09T05:30:24Z",
-"companies": [
-"Avanza"
-],
-"summary": "JP Morgan raised its Avanza target to 399 kr from 397 kr and still says neutral. The share is at 381 kr, 5% below the target.",
-"kind": "rating",
-"cause": "Analyst rating",
-"effect": 1,
-"effects": {
-"Avanza": 1
-}
-},
-{
-"id": "a142dba4e9db",
-"title": "Hornbach höjer helårsprognosen efter starkt kvartal",
-"url": "https://www.placera.se/telegram/hornbach-holding-hornbach-hojer-helarsprognosen-efter-starkt-kvartal-20261209",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-09T05:27:00Z",
-"seen": "2026-12-09T05:30:24Z",
-"companies": [
-"Hornbach Holding AG \\u0026 Co KGaA"
-],
-"kind": "news",
-"cause": "Quarterly report",
-"effect": 1,
-"effects": {
-"Hornbach Holding AG \\u0026 Co KGaA": 1
-}
-},
-{
-"id": "5cbb456c1e8d",
-"title": "BNP Paribas höjer riktkursen för H&M till 150 kronor (140), upprepar underperform",
-"url": "https://www.placera.se/telegram/h-m-bnp-paribas-hojer-riktkursen-for-h-m-till-150-kronor-140-upprepar-underperform-bn-20261209",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-09T05:26:18Z",
-"seen": "2026-12-09T05:30:24Z",
-"companies": [
-"H&M B",
-"H\\u0026M"
-],
-"summary": "BNP Paribas raised its H&M target to 150 kr from 140 kr and still says underperform. The share is at 177 kr, 15% above the target.",
-"kind": "rating",
-"cause": "Analyst rating",
-"effect": 1,
-"effects": {
-"H&M B": 1,
-"H\\u0026M": 1
-}
-},
-{
-"id": "7f0a57f04915",
-"title": "GODKÄNNER EXPANSION, GER MÅL FÖR 2027-2029",
-"url": "https://www.placera.se/telegram/lundin-gold-godkanner-expansion-ger-mal-for-2027-2029-20261209",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-09T05:25:37Z",
-"seen": "2026-12-09T05:45:20Z",
-"companies": [
-"Lundin Gold"
-],
-"kind": "news",
-"cause": "Approval or launch",
-"effect": 1,
-"effects": {
-"Lundin Gold": 1
-}
-},
-{
-"id": "81c772d5ff82",
-"title": "Lundin Gold investerar 300 miljoner dollar i expansion - höjer fasta utdelningen",
-"url": "https://www.placera.se/telegram/lundin-gold-lundin-gold-investerar-300-miljoner-dollar-i-expansion-hojer-fasta-utdelningen-20261209",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-09T05:24:43Z",
-"seen": "2026-12-09T05:25:30Z",
-"companies": [
-"Lundin Gold"
-],
-"kind": "news",
-"cause": "Dividend or buyback",
-"effect": 1,
-"effects": {
-"Lundin Gold": 0
-}
-},
-{
-"id": "fe546671586b",
-"title": "Reuters Tankan-index för stora tillverkningsföretag i Japan sjönk i december",
-"url": "https://www.placera.se/telegram/reuters-tankan-index-for-stora-tillverkningsforetag-i-japan-sjonk-i-december-20261209",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-09T05:23:13Z",
-"seen": "2026-12-09T05:25:30Z",
-"companies": [],
-"kind": "news",
-"cause": "Share move",
-"effect": -1,
-"effects": {}
-},
-{
-"id": "cf12225a4e94",
-"title": "Samsung köper kylsystembolag för 14,5 miljarder dollar – största förvärvet hittills",
-"url": "https://www.placera.se/telegram/samsung-koper-kylsystembolag-for-14-5-miljarder-dollar-storsta-forvarvet-hittills-20261209",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-09T05:21:52Z",
-"seen": "2026-12-09T05:25:30Z",
-"companies": [
-"Munters"
-],
-"kind": "news",
-"cause": "Deal or takeover",
-"effect": 0,
-"effects": {
-"Munters": 0
-}
-},
-{
-"id": "ba310f81047c",
-"title": "Volkswagen sänker omsättningsprognosen och justerade rörelsemarginalen för 2026",
-"url": "https://www.placera.se/telegram/volkswagen-sanker-omsattningsprognosen-och-justerade-rorelsemarginalen-for-2026-20261209",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-09T05:17:08Z",
-"seen": "2026-12-09T05:20:21Z",
-"companies": [
-"Volkswagen"
-],
-"kind": "news",
-"cause": "Quarterly report",
-"effect": -1,
-"effects": {
-"Volkswagen": -1
-}
-},
-{
-"id": "606f411135da",
-"title": "EIA sänker oljeprisprognoserna för 2026 och 2027",
-"url": "https://www.placera.se/telegram/eia-sanker-oljeprisprognoserna-for-2026-och-2027-20261209",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-09T05:15:30Z",
-"seen": "2026-12-09T05:20:21Z",
-"companies": [],
-"kind": "news",
-"cause": "Outlook",
-"effect": -1,
-"effects": {}
-},
-{
-"id": "6ef18149975e",
-"title": "Producentpriserna i Kina ökade mer än väntat i årstakt i november",
-"url": "https://www.placera.se/telegram/producentpriserna-i-kina-okade-mer-an-vantat-i-arstakt-i-november-20261209",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-09T05:14:19Z",
-"seen": "2026-12-09T05:20:21Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": 1,
-"effects": {}
-},
-{
-"id": "164ed5e4cf1d",
-"title": "Börsen idag: Rusta rusade 17 procent på rapporten – Boliden föll på 2027-prognosen",
-"url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9RclBzY1FXUlRQVXAyUUtUcFQ1WEIwaFlKSjZJajgzY21QOFEzci1YWEZORHl2RWx4bDJLZWotMmo2bWdZOFVZMEJpZjkzanVwdnMzX3JsRmhTYWI5?oc=5",
-"source": "Finanstid",
-"sourceId": "gnews-target",
-"time": "2026-12-09T05:14:06Z",
-"seen": "2026-12-09T13:58:52Z",
-"companies": [
-"Boliden",
-"Rusta"
-],
-"kind": "news",
-"cause": "Quarterly report",
-"effect": 0,
-"effects": {
-"Boliden": -1,
-"Rusta": 1
-}
-},
-{
-"id": "04414c42be93",
-"title": "Inwido inför nya finansiella mål",
-"url": "https://www.placera.se/telegram/inwido-inwido-infor-nya-finansiella-mal-20261209",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-09T05:13:56Z",
-"seen": "2026-12-09T05:20:21Z",
-"companies": [
-"Inwido"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Inwido": 0
-}
-},
-{
-"id": "56713881ac78",
-"title": "Konsumentpriserna i Kina ökade som väntat i årstakt i november",
-"url": "https://www.placera.se/telegram/konsumentpriserna-i-kina-okade-som-vantat-i-arstakt-i-november-20261209",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-09T05:13:55Z",
-"seen": "2026-12-09T05:20:21Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": 1,
-"effects": {}
-},
-{
-"id": "fd5cb6921cd0",
-"title": "Nya Zeeland höjer styrräntan som väntat till 3,00 procent",
-"url": "https://www.placera.se/telegram/nya-zeeland-hojer-styrrantan-som-vantat-till-3-00-procent-20261209",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-09T05:13:23Z",
-"seen": "2026-12-09T05:20:21Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": 1,
-"effects": {}
-},
-{
-"id": "964a507e8c9c",
-"title": "Sydkoreas BNP reviderades upp till 3,5 procent i årstakt i tredje kvartalet, från 3,4",
-"url": "https://www.placera.se/telegram/sydkoreas-bnp-reviderades-upp-till-3-5-procent-i-arstakt-i-tredje-kvartalet-fran-3-4-20261209",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-09T05:12:39Z",
-"seen": "2026-12-09T05:20:21Z",
-"companies": [],
-"kind": "news",
-"cause": "Quarterly report",
-"effect": 0,
-"effects": {}
-},
-{
-"id": "4867410631ee",
-"title": "S&P 500-indexet steg efter Stockholmsbörsens stängning på tisdagen",
-"url": "https://www.placera.se/telegram/s-p-500-indexet-steg-efter-stockholmsborsens-stangning-pa-tisdagen-20261209",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-09T05:11:18Z",
-"seen": "2026-12-09T05:20:21Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": -1,
-"effects": {}
-},
-{
-"id": "99e0013c012d",
-"title": "Netel handlas i dag på Nasdaq Stockholm med sitt nya namn Netelinfra",
-"url": "https://www.placera.se/telegram/netel-holding-netel-handlas-i-dag-pa-nasdaq-stockholm-med-sitt-nya-namn-netelinfra-20261209",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-09T05:11:01Z",
-"seen": "2026-12-09T05:20:21Z",
-"companies": [
-"Netel"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Netel": 0
-}
-},
-{
-"id": "a66f915aa00c",
-"title": "VILL SE INVESTERINGSÅTAGANDE FRÅN KANADA INFÖR HANDELSAVTAL",
-"url": "https://www.placera.se/telegram/indien-vill-se-investeringsatagande-fran-kanada-infor-handelsavtal-20261209",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-09T05:09:41Z",
-"seen": "2026-12-09T05:25:30Z",
-"companies": [],
-"kind": "news",
-"cause": "New order",
-"effect": 1,
-"effects": {}
-},
-{
-"id": "5e5bed49afbb",
-"title": "UPPDATERAR FINANSIELLA MÅL (OMS)",
-"url": "https://www.placera.se/telegram/inwido-uppdaterar-finansiella-mal-oms-20261209",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-09T05:06:35Z",
-"seen": "2026-12-09T05:25:30Z",
-"companies": [
-"Inwido"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Inwido": 0
-}
-},
-{
-"id": "9d7bccfd7fcd",
-"title": "AKTIEN SJUNKER EFTER FORTSATT MYNDIGHETSGRANSKNING (OMS)",
-"url": "https://www.placera.se/telegram/citigroup-aktien-sjunker-efter-fortsatt-myndighetsgranskning-oms-20261209",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-09T05:06:24Z",
-"seen": "2026-12-09T05:25:30Z",
-"companies": [
-"Citigroup",
-"Citigroup Pref II"
-],
-"kind": "news",
-"cause": "Share move",
-"effect": -1,
-"effects": {
-"Citigroup": -1,
-"Citigroup Pref II": -1
-}
-},
-{
-"id": "835f867bf681",
-"title": "MUNTER STÄNGNING PÅ WALL STREET, S&P 500 +0,5% (OMS)",
-"url": "https://www.placera.se/telegram/new-york-munter-stangning-pa-wall-street-s-p-500-0-5-oms-20261209",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-09T05:06:13Z",
-"seen": "2026-12-09T05:25:30Z",
-"companies": [
-"Uber Technologies",
-"Broadcom",
-"Microsoft",
-"JP Morgan Chase \\u0026 Co",
-"Alphabet",
-"AMD",
-"Amazon",
-"AT\\u0026T",
-"Wells Fargo \\u0026 Co L Pref",
-"Citigroup",
-"Alphabet Pref B",
-"J P Morgan Chase \\u0026 Co MM Pref",
-"Wells Fargo",
-"Tesla",
-"Citigroup Pref II",
-"AT\\u0026T C Pref",
-"Salesforce",
-"Nvidia",
-"Alphabet Pref A",
-"Apple",
-"SpaceX"
-],
-"kind": "news",
-"cause": "News",
-"effect": -1,
-"effects": {
-"Uber Technologies": -1,
-"Broadcom": -1,
-"Microsoft": -1,
-"JP Morgan Chase \\u0026 Co": -1,
-"Alphabet": -1,
-"AMD": -1,
-"Amazon": -1,
-"AT\\u0026T": -1,
-"Wells Fargo \\u0026 Co L Pref": -1,
-"Citigroup": -1,
-"Alphabet Pref B": -1,
-"J P Morgan Chase \\u0026 Co MM Pref": -1,
-"Wells Fargo": -1,
-"Tesla": -1,
-"Citigroup Pref II": -1,
-"AT\\u0026T C Pref": -1,
-"Salesforce": -1,
-"Nvidia": -1,
-"Alphabet Pref A": -1,
-"Apple": -1,
-"SpaceX": -1
-}
-},
-{
-"id": "b01f9ac8dbcc",
-"title": "BEKRÄFTAR AVTAL MED USA:S MARINKÅR VÄRT 292 MLN USD (OMS)",
-"url": "https://www.placera.se/telegram/saab-bekraftar-avtal-med-usa-s-marinkar-vart-292-mln-usd-oms-20261209",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-09T05:06:03Z",
-"seen": "2026-12-09T05:25:30Z",
-"companies": [
-"Saab B"
-],
-"kind": "news",
-"cause": "New order",
-"effect": 1,
-"effects": {
-"Saab B": 1
-}
-},
-{
-"id": "445c28c23d41",
-"title": "Stockholmsbörsen slog dubbla rekord – trots den sena kallduschen",
-"url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNMHNPZWNpLWUtcVU4SWpXRjFSeHpSd2xMX3BMMmhKc1dISHBhaDVqd0ZUSzdGRUdKMHJWcDJvZXJGMFJLRWVKLWZ0STlpZnBCVDhpRml5MXJXbFlWS3BwLTRuZ2xzNHJGVTUtb1E4Y2VBMmN5ZXVjX2VDd2tTVGNmWjczOA?oc=5",
-"source": "EFN",
-"sourceId": "gnews-market",
-"time": "2026-12-09T05:02:47Z",
-"seen": "2026-12-09T09:57:42Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": 1,
-"effects": {}
 }
 ],
 "ratings": [
@@ -7195,7 +7134,7 @@
 "rating": "repeats",
 "target": "1 300 DKK",
 "date": "2026-12-08",
-"summary": "SEB raised its Pandora target to 1 300 DKK from 1 100 DKK and still says buy. The share is at 925 DKK, 40% below the target.",
+"summary": "SEB raised its Pandora target to 1 300 DKK from 1 100 DKK and still says buy. The share is at 915 DKK, 42% below the target.",
 "source": "Aktiellt",
 "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1SX3M3QXJ5RTA2Y3B4SW5FaVNYMURoNnowelh1OHVEMXIzUXpwT2c2a1VqRXc0YVBQMVFoaU5DMVRuZzdzT0N6cVEzdVl2RFV3SGM2ZmZESGNGeWpwZTg0?oc=5"
 },
@@ -7254,7 +7193,7 @@
 ],
 "since": "2026-12-03",
 "expires": "2026-12-15",
-"price": 1959.5,
+"price": 1957.0,
 "currency": "SEK"
 },
 {
@@ -7266,10 +7205,10 @@
 ],
 "since": "2026-12-04",
 "expires": "2026-12-16",
-"price": 190.55,
+"price": 191.25,
 "currency": "SEK",
 "avgTarget": 240.0,
-"upside": 26.0
+"upside": 25.5
 },
 {
 "name": "Boliden",
@@ -7281,10 +7220,10 @@
 ],
 "since": "2026-12-09",
 "expires": "2026-12-23",
-"price": 468.2,
+"price": 470.8,
 "currency": "SEK",
 "avgTarget": 562.33,
-"upside": 20.1
+"upside": 19.4
 },
 {
 "name": "Clas Ohlson B",
@@ -7296,10 +7235,10 @@
 ],
 "since": "2026-12-04",
 "expires": "2026-12-18",
-"price": 546.0,
+"price": 546.5,
 "currency": "SEK",
 "avgTarget": 565.0,
-"upside": 3.5
+"upside": 3.4
 },
 {
 "name": "Epiroc A",
@@ -7310,10 +7249,10 @@
 ],
 "since": "2026-12-04",
 "expires": "2026-12-17",
-"price": 241.5,
+"price": 242.1,
 "currency": "SEK",
 "avgTarget": 290.0,
-"upside": 20.1
+"upside": 19.8
 },
 {
 "name": "Nordnet",
@@ -7324,10 +7263,10 @@
 ],
 "since": "2026-12-09",
 "expires": "2026-12-21",
-"price": 352.6,
+"price": 354.4,
 "currency": "SEK",
 "avgTarget": 406.0,
-"upside": 15.1
+"upside": 14.6
 },
 {
 "name": "Spotify",
@@ -7353,10 +7292,10 @@
 ],
 "since": "2026-12-04",
 "expires": "2026-12-17",
-"price": 345.2,
+"price": 346.8,
 "currency": "SEK",
 "avgTarget": 407.0,
-"upside": 17.9
+"upside": 17.4
 }
 ],
 "dropped": [],
@@ -8543,18 +8482,123 @@
 }
 ],
 "shorts": {
-"Duni": {
-"pct": 1.56,
-"date": "2026-12-08",
-"issuer": "Duni AB",
-"prev": 1.46,
+"Intea Fastigheter": {
+"pct": 0.31,
+"date": "2026-06-10",
+"issuer": "Intea Fastigheter AB (publ)",
+"prev": 0.41,
 "changed": "2026-12-09"
 },
-"Sivers Semiconductors": {
-"pct": 9.12,
+"Klaria Pharma": {
+"pct": 0.48,
+"date": "2026-10-15",
+"issuer": "Klaria Pharma Holding AB (publ)",
+"prev": 0.96,
+"changed": "2026-12-09"
+},
+"Orexo": {
+"pct": 0.86,
 "date": "2026-12-08",
-"issuer": "Sivers Semiconductors AB",
-"prev": 8.77,
+"issuer": "Orexo AB",
+"prev": 0.94,
+"changed": "2026-12-09"
+},
+"Bioinvent International": {
+"pct": 1.69,
+"date": "2026-12-08",
+"issuer": "BioInvent International Aktiebolag",
+"prev": 1.52,
+"changed": "2026-12-09"
+},
+"Skf Vertevo": {
+"pct": 4.37,
+"date": "2026-12-08",
+"issuer": "SKF Vertevo AB",
+"prev": 4.27,
+"changed": "2026-12-09"
+},
+"Storytel B": {
+"pct": 2.53,
+"date": "2026-12-08",
+"issuer": "Storytel AB (publ)",
+"prev": 2.54,
+"changed": "2026-12-09"
+},
+"Nobia": {
+"pct": 6.43,
+"date": "2026-12-08",
+"issuer": "Nobia AB",
+"prev": 6.55,
+"changed": "2026-12-09"
+},
+"Beijer Ref B": {
+"pct": 7.59,
+"date": "2026-12-08",
+"issuer": "Beijer Ref AB (publ)",
+"prev": 7.78,
+"changed": "2026-12-09"
+},
+"Bonesupport": {
+"pct": 3.25,
+"date": "2026-12-08",
+"issuer": "BONESUPPORT HOLDING AB",
+"prev": 3.35,
+"changed": "2026-12-09"
+},
+"Rusta": {
+"pct": 0.52,
+"date": "2026-12-08",
+"issuer": "Rusta AB (publ)",
+"prev": 0.62,
+"changed": "2026-12-09"
+},
+"Engcon B": {
+"pct": 4.83,
+"date": "2026-12-01",
+"issuer": "engcon AB",
+"prev": 5.0,
+"changed": "2026-12-09"
+},
+"Vimian": {
+"pct": 0.69,
+"date": "2026-10-23",
+"issuer": "Vimian Group AB",
+"prev": 0.88,
+"changed": "2026-12-09"
+},
+"Cheffelo": {
+"pct": 0.87,
+"date": "2026-12-08",
+"issuer": "Cheffelo AB (publ)",
+"prev": 0.77,
+"changed": "2026-12-09"
+},
+"Unibap Space Solutions": {
+"pct": 0.16,
+"date": "2026-12-08",
+"issuer": "Unibap Space Solutions AB (publ)",
+"prev": 0.27,
+"changed": "2026-12-09"
+},
+"Studsvik": {
+"pct": 3.31,
+"date": "2026-12-08",
+"issuer": "Studsvik AB",
+"prev": 3.4,
+"changed": "2026-12-09"
+},
+"Lagercrantz B": {
+"pct": 1.51,
+"date": "2026-12-08",
+"issuer": "Lagercrantz Group Aktiebolag",
+"prev": 1.52,
+"changed": "2026-12-09"
+},
+"Ncab": {
+"pct": 0.3,
+"date": "2026-12-08",
+"issuer": "NCAB Group AB (publ)",
+"prev": 0.4,
 "changed": "2026-12-09"
 },
 "Thule": {
@@ -8604,13 +8648,6 @@
 "date": "2026-11-30",
 "issuer": "AB Sagax",
 "prev": 2.57,
-"changed": "2026-12-09"
-},
-"Orexo": {
-"pct": 0.86,
-"date": "2026-12-08",
-"issuer": "Orexo AB",
-"prev": 0.94,
 "changed": "2026-12-09"
 },
 "Oncopeptides": {
@@ -8697,24 +8734,10 @@
 "prev": 2.2,
 "changed": "2026-12-09"
 },
-"Skf Vertevo": {
-"pct": 4.27,
-"date": "2026-12-08",
-"issuer": "SKF Vertevo AB",
-"prev": 4.44,
-"changed": "2026-12-09"
-},
 "Grangex": {
 "pct": 0.69,
 "date": "2026-12-08",
 "issuer": "GRANGEX AB (publ)"
-},
-"Rusta": {
-"pct": 0.62,
-"date": "2026-12-08",
-"issuer": "Rusta AB (publ)",
-"prev": 0.82,
-"changed": "2026-12-09"
 },
 "Synact Pharma": {
 "pct": 1.29,
@@ -8777,13 +8800,6 @@
 "date": "2026-12-08",
 "issuer": "HANZA AB",
 "prev": 1.22,
-"changed": "2026-12-09"
-},
-"Beijer Ref B": {
-"pct": 7.78,
-"date": "2026-12-08",
-"issuer": "Beijer Ref AB (publ)",
-"prev": 7.89,
 "changed": "2026-12-09"
 },
 "Munters": {
@@ -8926,20 +8942,6 @@
 "prev": 4.06,
 "changed": "2026-12-09"
 },
-"Storytel B": {
-"pct": 2.54,
-"date": "2026-12-08",
-"issuer": "Storytel AB (publ)",
-"prev": 2.51,
-"changed": "2026-12-09"
-},
-"Bioinvent International": {
-"pct": 1.52,
-"date": "2026-12-08",
-"issuer": "BioInvent International Aktiebolag",
-"prev": 1.46,
-"changed": "2026-12-09"
-},
 "Indutrade": {
 "pct": 1.79,
 "date": "2026-12-08",
@@ -8973,20 +8975,6 @@
 "date": "2026-12-08",
 "issuer": "Trelleborg AB",
 "prev": 1.03,
-"changed": "2026-12-09"
-},
-"Klaria Pharma": {
-"pct": 0.96,
-"date": "2026-10-16",
-"issuer": "Klaria Pharma Holding AB (publ)",
-"prev": 1.44,
-"changed": "2026-12-09"
-},
-"Studsvik": {
-"pct": 3.4,
-"date": "2026-12-08",
-"issuer": "Studsvik AB",
-"prev": 3.33,
 "changed": "2026-12-09"
 },
 "Husqvarna B": {
@@ -9031,18 +9019,18 @@
 "prev": 0.1,
 "changed": "2026-12-09"
 },
+"Duni": {
+"pct": 1.46,
+"date": "2026-12-08",
+"issuer": "Duni AB",
+"prev": 1.56,
+"changed": "2026-12-09"
+},
 "Sedana Medical": {
 "pct": 1.9,
 "date": "2026-12-08",
 "issuer": "Sedana Medical AB (publ)",
 "prev": 1.8,
-"changed": "2026-12-08"
-},
-"Ncab": {
-"pct": 0.4,
-"date": "2026-12-08",
-"issuer": "NCAB Group AB (publ)",
-"prev": 0.3,
 "changed": "2026-12-08"
 },
 "Lime Technologies": {
@@ -9115,10 +9103,12 @@
 "date": "2026-12-03",
 "issuer": "Alleima AB"
 },
-"Lagercrantz B": {
-"pct": 1.52,
+"Sivers Semiconductors": {
+"pct": 8.77,
 "date": "2026-12-07",
-"issuer": "Lagercrantz Group Aktiebolag"
+"issuer": "Sivers Semiconductors AB",
+"prev": 9.12,
+"changed": "2026-12-09"
 },
 "Hexatronic": {
 "pct": 6.78,
@@ -9255,11 +9245,6 @@
 "date": "2026-12-07",
 "issuer": "Arjo AB (publ)"
 },
-"Bonesupport": {
-"pct": 3.35,
-"date": "2026-12-07",
-"issuer": "BONESUPPORT HOLDING AB"
-},
 "Dynavox": {
 "pct": 7.22,
 "date": "2026-11-27",
@@ -9380,11 +9365,6 @@
 "date": "2026-12-04",
 "issuer": "Enea Aktiebolag"
 },
-"Cheffelo": {
-"pct": 0.77,
-"date": "2026-11-30",
-"issuer": "Cheffelo AB (publ)"
-},
 "Fasadgruppen": {
 "pct": 1.19,
 "date": "2026-11-13",
@@ -9459,11 +9439,6 @@
 "pct": 2.03,
 "date": "2026-12-03",
 "issuer": "Rejlers AB (publ)"
-},
-"Nobia": {
-"pct": 6.55,
-"date": "2026-12-03",
-"issuer": "Nobia AB"
 },
 "Nelly": {
 "pct": 0.57,
@@ -9560,11 +9535,6 @@
 "date": "2026-12-02",
 "issuer": "Asker Healthcare Group AB"
 },
-"Engcon B": {
-"pct": 5.0,
-"date": "2026-12-01",
-"issuer": "engcon AB"
-},
 "Logistea B": {
 "pct": 1.84,
 "date": "2026-12-02",
@@ -9589,11 +9559,6 @@
 "pct": 0.58,
 "date": "2026-12-02",
 "issuer": "KAMBI GROUP PLC"
-},
-"Intea Fastigheter": {
-"pct": 0.41,
-"date": "2026-09-16",
-"issuer": "Intea Fastigheter AB (publ)"
 },
 "Flat Capital": {
 "pct": 0.3,
@@ -9744,16 +9709,6 @@
 "pct": 0.19,
 "date": "2026-11-30",
 "issuer": "Nordrest Holding AB"
-},
-"Vimian": {
-"pct": 0.88,
-"date": "2026-11-19",
-"issuer": "Vimian Group AB"
-},
-"Unibap Space Solutions": {
-"pct": 0.27,
-"date": "2026-11-30",
-"issuer": "Unibap Space Solutions AB (publ)"
 },
 "Bure Equity": {
 "pct": 0.62,
@@ -10342,6 +10297,150 @@
 }
 },
 "shortChanges": [
+{
+"id": "0387227b75e4",
+"name": "Sivers Semiconductors",
+"from": 9.12,
+"to": 8.77,
+"date": "2026-12-07",
+"seen": "2026-12-09T15:14:35Z"
+},
+{
+"id": "5cf6b10b431d",
+"name": "Duni",
+"from": 1.56,
+"to": 1.46,
+"date": "2026-12-08",
+"seen": "2026-12-09T15:14:35Z"
+},
+{
+"id": "9091d4cc3dd1",
+"name": "Ncab",
+"from": 0.4,
+"to": 0.3,
+"date": "2026-12-08",
+"seen": "2026-12-09T15:14:35Z"
+},
+{
+"id": "7f2080ccd041",
+"name": "Lagercrantz B",
+"from": 1.52,
+"to": 1.51,
+"date": "2026-12-08",
+"seen": "2026-12-09T15:14:35Z"
+},
+{
+"id": "55a8062eb321",
+"name": "Studsvik",
+"from": 3.4,
+"to": 3.31,
+"date": "2026-12-08",
+"seen": "2026-12-09T15:14:35Z"
+},
+{
+"id": "1ee93e686862",
+"name": "Unibap Space Solutions",
+"from": 0.27,
+"to": 0.16,
+"date": "2026-12-08",
+"seen": "2026-12-09T15:14:35Z"
+},
+{
+"id": "f560c1824357",
+"name": "Cheffelo",
+"from": 0.77,
+"to": 0.87,
+"date": "2026-12-08",
+"seen": "2026-12-09T15:14:35Z"
+},
+{
+"id": "3f9520a1eea1",
+"name": "Vimian",
+"from": 0.88,
+"to": 0.69,
+"date": "2026-10-23",
+"seen": "2026-12-09T15:14:35Z"
+},
+{
+"id": "4c16fcf4525e",
+"name": "Engcon B",
+"from": 5.0,
+"to": 4.83,
+"date": "2026-12-01",
+"seen": "2026-12-09T15:14:35Z"
+},
+{
+"id": "57deb7c37429",
+"name": "Rusta",
+"from": 0.62,
+"to": 0.52,
+"date": "2026-12-08",
+"seen": "2026-12-09T15:14:35Z"
+},
+{
+"id": "7e00f80de9ce",
+"name": "Bonesupport",
+"from": 3.35,
+"to": 3.25,
+"date": "2026-12-08",
+"seen": "2026-12-09T15:14:35Z"
+},
+{
+"id": "2e5f5c69569a",
+"name": "Beijer Ref B",
+"from": 7.78,
+"to": 7.59,
+"date": "2026-12-08",
+"seen": "2026-12-09T15:14:35Z"
+},
+{
+"id": "0f8a1e707541",
+"name": "Nobia",
+"from": 6.55,
+"to": 6.43,
+"date": "2026-12-08",
+"seen": "2026-12-09T15:14:35Z"
+},
+{
+"id": "7530db824060",
+"name": "Storytel B",
+"from": 2.54,
+"to": 2.53,
+"date": "2026-12-08",
+"seen": "2026-12-09T15:14:35Z"
+},
+{
+"id": "e620427b7fd5",
+"name": "Skf Vertevo",
+"from": 4.27,
+"to": 4.37,
+"date": "2026-12-08",
+"seen": "2026-12-09T15:14:35Z"
+},
+{
+"id": "d08a35993e55",
+"name": "Bioinvent International",
+"from": 1.52,
+"to": 1.69,
+"date": "2026-12-08",
+"seen": "2026-12-09T15:14:35Z"
+},
+{
+"id": "c0eab0f2ffc4",
+"name": "Klaria Pharma",
+"from": 0.96,
+"to": 0.48,
+"date": "2026-10-15",
+"seen": "2026-12-09T15:14:35Z"
+},
+{
+"id": "6fc39f4d15f0",
+"name": "Intea Fastigheter",
+"from": 0.41,
+"to": 0.31,
+"date": "2026-06-10",
+"seen": "2026-12-09T15:14:35Z"
+},
 {
 "id": "98a0a811dcd6",
 "name": "Alfa Laval",
@@ -11800,6 +11899,6 @@
 "sell": 0
 }
 },
-"fiAt": "2026-12-09T13:52:03Z",
-"checked": "2026-12-09T13:00:00Z"
+"fiAt": "2026-12-09T15:14:35Z",
+"checked": "2026-12-09T15:00:00Z"
 }
