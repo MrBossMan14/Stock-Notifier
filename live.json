@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-09T23:24:03Z",
+"updated": "2026-12-09T23:28:56Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -13,9 +13,49 @@
 "gnews-cover": "ok 11 from https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-market": "ok 25 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
-"yahoo": "ok 18"
+"yahoo": "ok 18",
+"fi-insiders": "ok 50",
+"fi-shorts": "ok 331"
 },
 "news": [
+{
+"id": "bf654c57821a",
+"title": "Börsen idag: Munters steg 5,6 procent när Samsung köper konkurrent – SSAB föll när stålverksbygget stoppades",
+"url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5oSjdFQXkwRWFFd1ZNT2FkMEpjZGtRRVJQWE5CYVV4U0JOOEVJNjRMLWdjWWRVMU9VeUZSTFpqU1lybG5JYlpBTk9MdDRUZkIwT0ltQkRlM2FoLURl?oc=5",
+"source": "Finanstid",
+"sourceId": "gnews-target",
+"time": "2026-12-09T23:15:00Z",
+"seen": "2026-12-09T23:28:56Z",
+"companies": [
+"SSAB B",
+"Munters"
+],
+"kind": "news",
+"cause": "Deal or takeover",
+"effect": -1,
+"effects": {
+"SSAB B": -1,
+"Munters": 0
+}
+},
+{
+"id": "9ff520f56d27",
+"title": "Spotify Lays Off 5% Of Workforce, Impacts Advertising Division",
+"url": "https://www.mediapost.com/publications/article/420001/spotify-lays-off-5-of-workforce-impacts-advertis.html?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-09T23:11:10Z",
+"seen": "2026-12-09T23:28:56Z",
+"companies": [
+"Spotify"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Spotify": 0
+}
+},
 {
 "id": "ac12c1ba75ff",
 "title": "Michael Burry's Model Says Nvidia Stock Is Worth $52. Did Nvidia's Delayed Quarterly Report Just Make His Case Stronger?",
@@ -312,15 +352,11 @@
 "sourceId": "placera-wire",
 "time": "2026-12-09T21:46:37Z",
 "seen": "2026-12-09T22:04:49Z",
-"companies": [
-"Stillfront"
-],
+"companies": [],
 "kind": "news",
 "cause": "Dividend or buyback",
 "effect": 0,
-"effects": {
-"Stillfront": 0
-}
+"effects": {}
 },
 {
 "id": "2fe5455635a7",
@@ -493,19 +529,15 @@
 "time": "2026-12-09T21:08:16Z",
 "seen": "2026-12-09T21:34:55Z",
 "companies": [
-"Broadcom",
 "GameStop",
-"Nvidia",
-"AMD"
+"Nvidia"
 ],
 "kind": "news",
 "cause": "News",
 "effect": 0,
 "effects": {
-"Broadcom": 0,
 "GameStop": 0,
-"Nvidia": 0,
-"AMD": 0
+"Nvidia": 0
 }
 },
 {
@@ -1136,21 +1168,11 @@
 "sourceId": "placera-wire",
 "time": "2026-12-09T18:39:42Z",
 "seen": "2026-12-09T18:57:30Z",
-"companies": [
-"Broadcom",
-"GameStop",
-"Nvidia",
-"AMD"
-],
+"companies": [],
 "kind": "news",
 "cause": "News",
 "effect": 0,
-"effects": {
-"Broadcom": 0,
-"GameStop": 0,
-"Nvidia": 0,
-"AMD": 0
-}
+"effects": {}
 },
 {
 "id": "976d0d1efe5f",
@@ -1876,7 +1898,6 @@
 "seen": "2026-12-09T17:05:22Z",
 "companies": [
 "Addtech B",
-"SSAB B",
 "Telia Company",
 "Munters",
 "Lundin Gold",
@@ -1886,7 +1907,6 @@
 "Inwido",
 "Storytel B",
 "Lyko",
-"Swedish Orphan Biovitrum",
 "Atrium Ljungberg B"
 ],
 "kind": "news",
@@ -1894,7 +1914,6 @@
 "effect": 1,
 "effects": {
 "Addtech B": 1,
-"SSAB B": 1,
 "Telia Company": 1,
 "Munters": 1,
 "Lundin Gold": 1,
@@ -1904,7 +1923,6 @@
 "Inwido": 1,
 "Storytel B": 1,
 "Lyko": 1,
-"Swedish Orphan Biovitrum": 1,
 "Atrium Ljungberg B": 1
 }
 },
@@ -2513,19 +2531,13 @@
 "time": "2026-12-09T15:09:29Z",
 "seen": "2026-12-09T15:25:26Z",
 "companies": [
-"Nvidia",
-"Broadcom",
-"GameStop",
-"AMD"
+"Nvidia"
 ],
 "kind": "news",
 "cause": "Share move",
 "effect": 1,
 "effects": {
-"Nvidia": 1,
-"Broadcom": 1,
-"GameStop": 1,
-"AMD": 1
+"Nvidia": 1
 }
 },
 {
@@ -6848,38 +6860,6 @@
 "effects": {
 "Tele2 B": 0
 }
-},
-{
-"id": "430ea6b2eb25",
-"title": "PriorNilsson Idea ökade 2,00 procent i november - fyra nya aktieinnehav",
-"url": "https://www.placera.se/telegram/priornilsson-idea-priornilsson-idea-okade-2-00-procent-i-november-fyra-nya-aktieinnehav-20261209",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-09T09:11:00Z",
-"seen": "2026-12-09T09:32:50Z",
-"companies": [
-"PriorNilsson Idea"
-],
-"kind": "news",
-"cause": "News",
-"effect": 1,
-"effects": {
-"PriorNilsson Idea": 1
-}
-},
-{
-"id": "283aaf7dc0a5",
-"title": "Källor: Japan motsätter sig amerikanska finansieringskrav för kärnkraft och mineralprojekt",
-"url": "https://www.placera.se/telegram/kallor-japan-motsatter-sig-amerikanska-finansieringskrav-for-karnkraft-och-mineralprojekt-ft-20261209",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-09T09:10:01Z",
-"seen": "2026-12-09T09:32:50Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {}
 }
 ],
 "ratings": [
@@ -13512,6 +13492,6 @@
 "sell": 0
 }
 },
-"fiAt": "2026-12-09T23:14:09Z",
+"fiAt": "2026-12-09T23:28:56Z",
 "checked": "2026-12-09T23:00:00Z"
 }
