@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-09T07:18:49Z",
+"updated": "2026-12-09T07:23:44Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -11,11 +11,45 @@
 "gnews-target": "ok 10 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-upgrade": "ok 9 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-cover": "ok 9 from https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-market": "ok 29 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-market": "ok 27 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
-"yahoo": "ok 20"
+"yahoo": "ok 19",
+"fi-insiders": "TimeoutError: The read operation timed out",
+"fi-shorts": "ok 331"
 },
 "news": [
+{
+"id": "8454ad831906",
+"title": "Investerarna köper i bitcoinraset: \"Vi får se om det var en dipp\"",
+"url": "https://www.placera.se/intervju/investerarna-koper-i-bitcoinraset-vi-far-se-om-det-var-en-dipp-2026-12-09",
+"source": "Placera",
+"sourceId": "placera",
+"time": "2026-12-09T07:22:38Z",
+"seen": "2026-12-09T07:23:44Z",
+"companies": [],
+"kind": "news",
+"cause": "Deal or takeover",
+"effect": 0,
+"effects": {}
+},
+{
+"id": "88b669fe4852",
+"title": "Valérie Chapoulaud-Floquet lämnar Diageos styrelse",
+"url": "https://www.placera.se/telegram/diageo-valerie-chapoulaud-floquet-lamnar-diageos-styrelse-20261209",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-09T07:18:28Z",
+"seen": "2026-12-09T07:23:44Z",
+"companies": [
+"Diageo PLC"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Diageo PLC": 0
+}
+},
 {
 "id": "ae788da807fa",
 "title": "Movebybike inleder samarbete med Typhoon Text Technology",
@@ -147,6 +181,24 @@
 }
 },
 {
+"id": "85096959cce8",
+"title": "AVSIKTSAVTAL OM INVESTERING PÅ UPP TILL 9,5 MLN USD FRÅN PREVAIL",
+"url": "https://www.placera.se/telegram/respiratorius-avsiktsavtal-om-investering-pa-upp-till-9-5-mln-usd-fran-prevail-20261209",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-09T07:06:40Z",
+"seen": "2026-12-09T07:23:44Z",
+"companies": [
+"Respiratorius"
+],
+"kind": "news",
+"cause": "New order",
+"effect": 1,
+"effects": {
+"Respiratorius": 1
+}
+},
+{
 "id": "ec8de9b35337",
 "title": "Alfa Laval lanserar ny värmeväxlare för datacenter",
 "url": "https://www.placera.se/telegram/alfa-laval-alfa-laval-lanserar-ny-varmevaxlare-for-datacenter-20261209",
@@ -163,6 +215,20 @@
 "effects": {
 "Alfa Laval": 1
 }
+},
+{
+"id": "d433217d8cb3",
+"title": "HUSHÅLLENS KONSUMTION +0,6% V 45-48 JMF V 41-44 (NY)",
+"url": "https://www.placera.se/telegram/scb-hushallens-konsumtion-0-6-v-45-48-jmf-v-41-44-ny-20261209",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-09T07:05:11Z",
+"seen": "2026-12-09T07:23:44Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {}
 },
 {
 "id": "20c00ec7f54e",
@@ -7008,90 +7074,6 @@
 "effects": {
 "Nvidia": 0
 }
-},
-{
-"id": "87e05d7e756b",
-"title": "Data Center Networking Market Forecast to Grow from $55.64 Billion (2026) to $136.50 Billion by 2032, Profiling Arista Networks, Cisco Systems, NVIDIA & 21 Other Key Players",
-"url": "https://finance.yahoo.com/technology/articles/data-center-networking-market-forecast-140300722.html?.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-08T14:03:00Z",
-"seen": "2026-12-08T14:17:15Z",
-"companies": [
-"Nvidia"
-],
-"kind": "news",
-"cause": "Outlook",
-"effect": 0,
-"effects": {
-"Nvidia": 0
-}
-},
-{
-"id": "542ca0367924",
-"title": "Reco Builds Agent Runtime Security Integration for NVIDIA OpenShell",
-"url": "https://finance.yahoo.com/technology/ai/articles/reco-builds-agent-runtime-security-140300471.html?.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-08T14:03:00Z",
-"seen": "2026-12-08T14:17:15Z",
-"companies": [
-"Nvidia"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Nvidia": 0
-}
-},
-{
-"id": "faeada38a4b2",
-"title": "VÄNTAS ÖPPNA UPPÅT EFTER SENASTE TIDENS NEDGÅNGAR",
-"url": "https://www.placera.se/telegram/new-york-vantas-oppna-uppat-efter-senaste-tidens-nedgangar-20261208",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-08T14:02:34Z",
-"seen": "2026-12-08T14:45:08Z",
-"companies": [
-"SpaceX",
-"AT\\u0026T",
-"Anthropic",
-"Tesla",
-"AT\\u0026T C Pref",
-"Nvidia",
-"Anthropic PBC"
-],
-"kind": "news",
-"cause": "News",
-"effect": -1,
-"effects": {
-"SpaceX": -1,
-"AT\\u0026T": -1,
-"Anthropic": -1,
-"Tesla": -1,
-"AT\\u0026T C Pref": -1,
-"Nvidia": -1,
-"Anthropic PBC": -1
-}
-},
-{
-"id": "be44540141a0",
-"title": "Jensen Huang's Return Sent Nvidia Soaring. Here Are 3 Artificial Intelligence (AI) Stocks That Didn't Bounce and Could Be Next.",
-"url": "https://www.fool.com/investing/2026/12/08/jensen-huangs-return-sent-nvidia-soaring-here-are-3-artificial-intelligence-ai-stocks-that-didnt-bounce-and-could-be-next/?.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-08T14:02:01Z",
-"seen": "2026-12-08T14:17:15Z",
-"companies": [
-"Nvidia"
-],
-"kind": "news",
-"cause": "Share move",
-"effect": 1,
-"effects": {
-"Nvidia": 1
-}
 }
 ],
 "ratings": [
@@ -8734,6 +8716,13 @@
 }
 ],
 "shorts": {
+"Xspray Pharma": {
+"pct": 1.01,
+"date": "2026-12-09",
+"issuer": "Xspray Pharma AB (publ)",
+"prev": 0.98,
+"changed": "2026-12-09"
+},
 "Avanza Bank": {
 "pct": 5.53,
 "date": "2026-12-08",
@@ -9160,11 +9149,6 @@
 "pct": 0.58,
 "date": "2026-09-28",
 "issuer": "SECTRA Aktiebolag"
-},
-"Xspray Pharma": {
-"pct": 0.98,
-"date": "2026-12-08",
-"issuer": "Xspray Pharma AB (publ)"
 },
 "SCA B": {
 "pct": 8.16,
@@ -10414,6 +10398,14 @@
 },
 "shortChanges": [
 {
+"id": "22ddbb1e4281",
+"name": "Xspray Pharma",
+"from": 0.98,
+"to": 1.01,
+"date": "2026-12-09",
+"seen": "2026-12-09T07:23:44Z"
+},
+{
 "id": "a85245e442fa",
 "name": "Avanza Bank",
 "from": 5.56,
@@ -10898,6 +10890,6 @@
 "sell": 0
 }
 },
-"fiAt": "2026-12-09T07:08:12Z",
+"fiAt": "2026-12-09T07:23:44Z",
 "checked": "2026-12-09T07:00:00Z"
 }
