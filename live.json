@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-09T07:23:44Z",
+"updated": "2026-12-09T07:29:09Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -9,15 +9,132 @@
 "borsvarlden": "HTTPError: HTTP Error 404: Not Found (https://borsvarlden.com/feed.xml)",
 "gnews-ratings": "ok 8 from https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-target": "ok 10 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-upgrade": "ok 9 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-upgrade": "HTTPError: HTTP Error 429: Too Many Requests (https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv)",
 "gnews-cover": "ok 9 from https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-market": "ok 27 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-market": "ok 28 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
-"yahoo": "ok 19",
-"fi-insiders": "TimeoutError: The read operation timed out",
-"fi-shorts": "ok 331"
+"yahoo": "ok 19"
 },
 "news": [
+{
+"id": "502ab3a2c15d",
+"title": "Uppgifter: Richemont omprövar deltagande i bud på De Beers - risk för försenad affär",
+"url": "https://www.placera.se/telegram/compagnie-financiere-richemont-uppgifter-richemont-omprovar-deltagande-i-bud-pa-de-beers-risk-for-forsenad-affar-reuters-20261209",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-09T07:27:18Z",
+"seen": "2026-12-09T07:29:09Z",
+"companies": [
+"Anglo American PLC",
+"Compagnie Financiere Richemont Sa"
+],
+"kind": "news",
+"cause": "Deal or takeover",
+"effect": 0,
+"effects": {
+"Anglo American PLC": 0,
+"Compagnie Financiere Richemont Sa": 0
+}
+},
+{
+"id": "a928dc50c588",
+"title": "British American Tobacco förlänger återköpsprogram",
+"url": "https://www.placera.se/telegram/british-american-tobacco-british-american-tobacco-forlanger-aterkopsprogram-20261209",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-09T07:26:15Z",
+"seen": "2026-12-09T07:29:09Z",
+"companies": [
+"British American Tobacco ADR",
+"British American Tobacco PLC"
+],
+"kind": "news",
+"cause": "Dividend or buyback",
+"effect": 0,
+"effects": {
+"British American Tobacco ADR": 0,
+"British American Tobacco PLC": 0
+}
+},
+{
+"id": "59afe696a611",
+"title": "Respiratorius genomför en företrädesemission på 16 miljoner kronor",
+"url": "https://www.placera.se/telegram/respiratorius-respiratorius-genomfor-en-foretradesemission-pa-16-miljoner-kronor-20261209",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-09T07:25:42Z",
+"seen": "2026-12-09T07:29:09Z",
+"companies": [
+"Respiratorius"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Respiratorius": 0
+}
+},
+{
+"id": "1587a8760bf0",
+"title": "Morgan Stanley inleder bevakning på Fedex med jämvikt och riktkurs 110 dollar",
+"url": "https://www.placera.se/telegram/fedex-morgan-stanley-inleder-bevakning-pa-fedex-med-jamvikt-och-riktkurs-110-dollar-20261209",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-09T07:25:01Z",
+"seen": "2026-12-09T07:29:09Z",
+"companies": [
+"FedEx"
+],
+"summary": "Morgan Stanley started covering Fedex with equal weight, target 110 USD.",
+"kind": "rating"
+},
+{
+"id": "0db781cd6077",
+"title": "USA vill skärpa chiprestriktioner mot Kina och förbjuda kinesiska fordon",
+"url": "https://www.placera.se/telegram/nvidia-usa-vill-skarpa-chiprestriktioner-mot-kina-och-forbjuda-kinesiska-fordon-20261209",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-09T07:24:03Z",
+"seen": "2026-12-09T07:29:09Z",
+"companies": [
+"Toyota Motor",
+"Ford Motor",
+"Nvidia",
+"General Motors",
+"AMD"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Toyota Motor": 0,
+"Ford Motor": 0,
+"Nvidia": 0,
+"General Motors": 0,
+"AMD": 0
+}
+},
+{
+"id": "93a50f6165f7",
+"title": "Bank of America sänker Securitas till underperform (neutral), riktkurs 148 kronor (161)",
+"url": "https://www.placera.se/telegram/securitas-bank-of-america-sanker-securitas-till-underperform-neutral-riktkurs-148-kronor-161-20261209",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-09T07:23:27Z",
+"seen": "2026-12-09T07:29:09Z",
+"companies": [
+"Securitas B",
+"Bank of America"
+],
+"summary": "Bank of America cut Securitas to underperform (from neutral), target 148 kr (was 161 kr). The share is at 166 kr, 11% above the target.",
+"kind": "rating",
+"cause": "Analyst rating",
+"effect": -1,
+"effects": {
+"Securitas B": -1,
+"Bank of America": -1
+}
+},
 {
 "id": "8454ad831906",
 "title": "Investerarna köper i bitcoinraset: \"Vi får se om det var en dipp\"",
@@ -129,6 +246,38 @@
 "effects": {}
 },
 {
+"id": "8cf5dbf8a33d",
+"title": "SpaceX Targets 10-Gigawatt AI Expansion, Cites Valuation Gap in Dropped Tesla Deal",
+"url": "https://www.marketbeat.com/instant-alerts/event-spacex-targets-10-gigawatt-ai-expansion-cites-valuation-gap-in-dropped-tesla-deal-2026-12-09/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-09T07:12:12Z",
+"seen": "2026-12-09T07:29:09Z",
+"companies": [
+"Tesla"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Tesla": 0
+}
+},
+{
+"id": "d349dfb4fb0e",
+"title": "TRUMPADMINISTRATIONEN VILL INTE ATT UKRAINA VINNER KRIGET",
+"url": "https://www.placera.se/telegram/ukraina-trumpadministrationen-vill-inte-att-ukraina-vinner-kriget-zelenskyj-20261209",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-09T07:10:53Z",
+"seen": "2026-12-09T07:29:09Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": 1,
+"effects": {}
+},
+{
 "id": "913e881eb40b",
 "title": "HUI höjer försäljningsprognosen för detaljhandeln 2026",
 "url": "https://www.placera.se/telegram/hui-hojer-forsaljningsprognosen-for-detaljhandeln-2026-20261209",
@@ -140,6 +289,20 @@
 "kind": "news",
 "cause": "Outlook",
 "effect": 1,
+"effects": {}
+},
+{
+"id": "68da90bdb9e5",
+"title": "USA OCH KANADA NÄRA KOMPROMISS OM BILTULLAR",
+"url": "https://www.placera.se/telegram/handel-usa-och-kanada-nara-kompromiss-om-biltullar-20261209",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-09T07:10:07Z",
+"seen": "2026-12-09T07:29:09Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": 0,
 "effects": {}
 },
 {
@@ -6932,148 +7095,6 @@
 "cause": "News",
 "effect": 1,
 "effects": {}
-},
-{
-"id": "c3f75715e73c",
-"title": "ING: Ökad risk för tyskt nyval efter AfD:s historiska framgång",
-"url": "https://www.placera.se/telegram/ing-okad-risk-for-tyskt-nyval-efter-afd-s-historiska-framgang-20261208",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-08T14:11:21Z",
-"seen": "2026-12-08T14:17:15Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {}
-},
-{
-"id": "4e602be68810",
-"title": "EU pekar ut 19 nya råvaruprojekt för att minska Kinaberoendet",
-"url": "https://www.placera.se/telegram/eu-pekar-ut-19-nya-ravaruprojekt-for-att-minska-kinaberoendet-20261208",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-08T14:08:47Z",
-"seen": "2026-12-08T14:17:15Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {}
-},
-{
-"id": "0da5ca42e915",
-"title": "USA öppnar för fler alternativa investeringar i pensionssparandet",
-"url": "https://www.placera.se/telegram/usa-oppnar-for-fler-alternativa-investeringar-i-pensionssparandet-20261208",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-08T14:05:49Z",
-"seen": "2026-12-08T14:17:15Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {}
-},
-{
-"id": "279bb5a05bfb",
-"title": "A 65-Year-Old Who Bought 1,000 Tesla Shares at $356 Five Years Ago Watched the SpaceX Merger Collapse Sink It 10% Monday. Here’s What’s Left of His $54,000 Gain",
-"url": "https://247wallst.com/investing/2026/12/08/a-65-year-old-who-bought-1000-tesla-shares-at-356-five-years-ago-watched-the-spacex-merger-collapse-sink-it-10-monday-heres-whats-left-of-his-54000-gain/?.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-08T14:05:49Z",
-"seen": "2026-12-08T14:17:15Z",
-"companies": [
-"Tesla"
-],
-"kind": "news",
-"cause": "Deal or takeover",
-"effect": 0,
-"effects": {
-"Tesla": 0
-}
-},
-{
-"id": "7f0e6b6d1fd2",
-"title": "Surdegarna som fonderna kan dumpa till nyår",
-"url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQVUU2bDRCUi1wOE5HWDRmc1d5ZU1URURkeWNoVkVLMFlMZU5iaDBEV2NMUE9aRjFVSkk5T3VVOFN3dU9mT1RNSU03ZHlwZ0NiRzNZR0VIcFl2V0d5ZUZQM0tKMENOY2stb1FFd3RqR3ZoLUVOUk1lMGpIbHkxMkNLYk9ucG9Sd1k?oc=5",
-"source": "Affärsvärlden",
-"sourceId": "gnews-market",
-"time": "2026-12-08T14:05:38Z",
-"seen": "2026-12-09T07:18:49Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {}
-},
-{
-"id": "deb386e1035d",
-"title": "AI-boomens oväntade vinnare – sektorn som kan gå under radarn",
-"url": "https://www.realtid.se/realtidtv/ai-boomens-ovantade-vinnare-sektorn-som-kan-ga-under-radarn/",
-"source": "Realtid (Finwire)",
-"sourceId": "realtid",
-"time": "2026-12-08T14:05:32Z",
-"seen": "2026-12-08T14:17:15Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {}
-},
-{
-"id": "6ce7569ce867",
-"title": "Briox utser Daniel Heinefeldt till produktchef",
-"url": "https://www.placera.se/telegram/briox-briox-utser-daniel-heinefeldt-till-produktchef-20261208",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-08T14:05:04Z",
-"seen": "2026-12-08T14:17:15Z",
-"companies": [
-"Briox"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Briox": 0
-}
-},
-{
-"id": "c6e4d8d9f6af",
-"title": "KINAS BILTILLVERKARE HÅLLER PÅ BLI STRUKTURELLT HOT",
-"url": "https://www.placera.se/telegram/fordon-kinas-biltillverkare-haller-pa-bli-strukturellt-hot-bofa-20261208",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-08T14:04:25Z",
-"seen": "2026-12-08T14:45:08Z",
-"companies": [
-"Volvo Car B"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Volvo Car B": 0
-}
-},
-{
-"id": "ae6f67c1316b",
-"title": "Forget NVIDIA. 3 Reasons This Storage Giant Could Surprise Wall Street",
-"url": "https://247wallst.com/investing/2026/12/08/forget-nvidia-3-reasons-this-storage-giant-could-surprise-wall-street/?.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-08T14:03:40Z",
-"seen": "2026-12-08T14:17:15Z",
-"companies": [
-"Nvidia"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Nvidia": 0
-}
 }
 ],
 "ratings": [
@@ -7316,6 +7337,21 @@
 "summary": "BNP Paribas lowered its Boliden target to 500 kr from 510 kr and still says neutral. The share is at 474 kr, 5% below the target.",
 "source": "Placera (Finwire)",
 "url": "https://www.placera.se/telegram/boliden-bnp-paribas-sanker-riktkursen-for-boliden-till-500-kronor-510-upprepar-neutral-bn-20261209"
+},
+{
+"id": "f11f30ef3288",
+"name": "Securitas B",
+"symbol": "SECU-B.ST",
+"known": true,
+"firm": "Bank of America",
+"kind": "sell",
+"action": "downgrade",
+"rating": "downgrade",
+"target": "148 kr",
+"date": "2026-12-09",
+"summary": "Bank of America cut Securitas to underperform (from neutral), target 148 kr (was 161 kr). The share is at 166 kr, 11% above the target.",
+"source": "Placera (Finwire)",
+"url": "https://www.placera.se/telegram/securitas-bank-of-america-sanker-securitas-till-underperform-neutral-riktkurs-148-kronor-161-20261209"
 },
 {
 "id": "a70ab402417c",
@@ -10627,7 +10663,7 @@
 "Securitas B": {
 "buy": 0,
 "hold": 1,
-"sell": 0
+"sell": 1
 },
 "Hemnet": {
 "buy": 0,
