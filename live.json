@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-09T17:10:54Z",
+"updated": "2026-12-09T17:15:53Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -7,15 +7,33 @@
 "realtid": "ok 10 from https://www.realtid.se/feed/",
 "affarsvarlden": "HTTPError: HTTP Error 404: Not Found (https://www.affarsvarlden.se/rss)",
 "borsvarlden": "HTTPError: HTTP Error 404: Not Found (https://borsvarlden.com/feed.xml)",
-"gnews-ratings": "empty https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-target": "ok 10 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-ratings": "ok 9 from https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-target": "HTTPError: HTTP Error 429: Too Many Requests (https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv)",
 "gnews-upgrade": "ok 9 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-cover": "ok 11 from https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-market": "ok 26 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-cover": "HTTPError: HTTP Error 429: Too Many Requests (https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv)",
+"gnews-market": "HTTPError: HTTP Error 429: Too Many Requests (https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv)",
 "placera-wire": "ok 50 from page",
 "yahoo": "ok 19"
 },
 "news": [
+{
+"id": "30767cce8347",
+"title": "Top Midday Stories: Nvidia Reportedly on Track to File 10-Q by Wednesday Deadline; Apollo Shuffles Asset Management Leadership",
+"url": "https://finance.yahoo.com/markets/stocks/articles/top-midday-stories-nvidia-reportedly-170342937.html?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-09T17:03:42Z",
+"seen": "2026-12-09T17:15:53Z",
+"companies": [
+"Nvidia"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Nvidia": 0
+}
+},
 {
 "id": "4ecb31a87cbf",
 "title": "Google’s 21-second Bitcoin hack warning comes with a catch",
@@ -6117,6 +6135,20 @@
 }
 },
 {
+"id": "2c1cef22012a",
+"title": "BNP Paribas sänker Verizon till underperform (neutral), riktkurs 40 dollar",
+"url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9IQmZBZ0dLZnQtbHBHbGhmQS11THlJelNJamZ4TnI3XzlSb05udnhVUFAwcVE0cjZJRG9jNDBmaWZZT2dRaFZlLVJaM244bUhuai03aGpla0xyUFl5NFRV?oc=5",
+"source": "Aktiellt",
+"sourceId": "gnews-ratings",
+"time": "2026-12-09T07:40:03Z",
+"seen": "2026-12-09T17:15:53Z",
+"companies": [
+"Verizon"
+],
+"summary": "BNP Paribas cut Verizon to underperform (from neutral), target 40 USD.",
+"kind": "rating"
+},
+{
 "id": "4a792440a16c",
 "title": "Teknisk analys: Köp lågpriskedjan – sälj skogsjätten",
 "url": "https://www.placera.se/analys/teknisk-analys-kop-lagpriskedjan-salj-skogsjatten-2026-12-09",
@@ -6799,34 +6831,6 @@
 "cause": "News",
 "effect": 0,
 "effects": {}
-},
-{
-"id": "5134b277d8fa",
-"title": "Tysklands export minskade 2,1 procent på månadsbasis i oktober - väntat var ökning 0,3 procent",
-"url": "https://www.placera.se/telegram/tysklands-export-minskade-2-1-procent-pa-manadsbasis-i-oktober-vantat-var-okning-0-3-procent-20261209",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-09T07:00:16Z",
-"seen": "2026-12-09T07:08:12Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": -1,
-"effects": {}
-},
-{
-"id": "538a3ffc9b32",
-"title": "Producentpriserna i Norge ökade i årstakt i november",
-"url": "https://www.placera.se/telegram/producentpriserna-i-norge-okade-i-arstakt-i-november-20261209",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-09T07:00:16Z",
-"seen": "2026-12-09T07:08:12Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": 1,
-"effects": {}
 }
 ],
 "ratings": [
@@ -7128,7 +7132,7 @@
 "date": "2026-12-08",
 "summary": "Pareto Securities started covering SKF Vertevo with buy, target 80 kr.",
 "source": "Börsvärlden",
-"url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOelZ1bmktYnc1dDVKc2VtelpBd3NNZmlfLWtkczk4OXMwcXJ0TkhSbVJxMXZtMFhsMU9TeHFrUFJ6cVFUX2xkRHJyN2RNaWs1djFXanZTdUFESzlIU2FrTEdOV2tHYjFZdDJZN094YnQxZ2NYS1NrVmQ3V1pfcm03Vzd5aElOa1MwblQtQU1SYWJNN0tMZjFVQmpRay1DUG5tRzRUblZ3?oc=5"
+"url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNWGxmWXlQanlDTjBHVWxKclAyeUtMbnNTXzJYREpjb3p5LXRTX3AxOEpLUWdxcEZZODUxSE83YjQ0TkljQmV0Q0IydlpzOUZnODZPT3dyNlhJSjNrYzR1QmpDNzNPdnhNdUN4NDdFMTNzRlIwcUx6UmdXd3pSQXNXNWY2a2lvQzJzVG1heFNmS2RMZEhjamR1dkZZWFF3U0xCbVM1dmRuTWlVdms?oc=5"
 },
 {
 "id": "69f9389dc49d",
