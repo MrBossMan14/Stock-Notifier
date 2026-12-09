@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-09T05:30:24Z",
+"updated": "2026-12-09T05:35:18Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -9,13 +9,101 @@
 "borsvarlden": "HTTPError: HTTP Error 404: Not Found (https://borsvarlden.com/feed.xml)",
 "gnews-ratings": "ok 9 from https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-target": "ok 9 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-upgrade": "ok 10 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-upgrade": "ok 9 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-cover": "ok 8 from https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-market": "ok 31 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-market": "ok 32 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
-"yahoo": "ok 20"
+"yahoo": "ok 20",
+"fi-insiders": "ok 50",
+"fi-shorts": "ok 331"
 },
 "news": [
+{
+"id": "ac8b04bf5823",
+"title": "Jefferies inleder bevakning på Indutrade med behåll och riktkurs 285 kronor",
+"url": "https://www.placera.se/telegram/indutrade-jefferies-inleder-bevakning-pa-indutrade-med-behall-och-riktkurs-285-kronor-20261209",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-09T05:33:52Z",
+"seen": "2026-12-09T05:35:18Z",
+"companies": [
+"Indutrade"
+],
+"summary": "Jefferies started covering Indutrade with hold, target 285 kr. The share is at 271 kr, 5% below the target.",
+"kind": "rating",
+"cause": "Analyst rating",
+"effect": 0,
+"effects": {
+"Indutrade": 0
+}
+},
+{
+"id": "e0da4d8189d3",
+"title": "JP Morgan sänker Lumo Kodit till undervikt (neutral), riktkurs 8,50 euro",
+"url": "https://www.placera.se/telegram/lumo-kodit-jp-morgan-sanker-lumo-kodit-till-undervikt-neutral-riktkurs-8-50-euro-20261209",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-09T05:32:37Z",
+"seen": "2026-12-09T05:35:18Z",
+"companies": [
+"Lumo Kodit",
+"Kojamo"
+],
+"summary": "JP Morgan cut Lumo Kodit to underweight (from neutral), target 8.50 EUR.",
+"kind": "rating"
+},
+{
+"id": "be963290a278",
+"title": "Lululemon Athleticas resultat bättre än väntat - men aktien föll på sänkt prognos",
+"url": "https://www.placera.se/telegram/lululemon-athletica-lululemon-athleticas-resultat-battre-an-vantat-men-aktien-foll-pa-sankt-prognos-20261209",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-09T05:32:10Z",
+"seen": "2026-12-09T05:35:18Z",
+"companies": [
+"Lululemon Athletica"
+],
+"kind": "news",
+"cause": "Quarterly report",
+"effect": -1,
+"effects": {
+"Lululemon Athletica": 1
+}
+},
+{
+"id": "04272d0f5f06",
+"title": "Amerikanska råoljelager (API) steg under förra veckan",
+"url": "https://www.placera.se/telegram/amerikanska-raoljelager-api-steg-under-forra-veckan-20261209",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-09T05:30:15Z",
+"seen": "2026-12-09T05:35:18Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {}
+},
+{
+"id": "f7bcffbabfcc",
+"title": "Porsche SE höjer resultatprognosen för 2026",
+"url": "https://www.placera.se/telegram/porsche-automobil-porsche-se-hojer-resultatprognosen-for-2026-20261209",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-09T05:29:32Z",
+"seen": "2026-12-09T05:35:18Z",
+"companies": [
+"Volkswagen",
+"Porsche Automobil Holding"
+],
+"kind": "news",
+"cause": "Quarterly report",
+"effect": 1,
+"effects": {
+"Volkswagen": 1,
+"Porsche Automobil Holding": 1
+}
+},
 {
 "id": "b9eb7f60837f",
 "title": "JP Morgan höjer riktkursen för Nordnet till 417 kronor (407), upprepar övervikt",
@@ -3048,13 +3136,15 @@
 "time": "2026-12-08T16:54:06Z",
 "seen": "2026-12-08T17:17:47Z",
 "companies": [
-"Boliden"
+"Boliden",
+"Rusta"
 ],
 "kind": "news",
-"cause": "News",
-"effect": -1,
+"cause": "Share move",
+"effect": 0,
 "effects": {
-"Boliden": 0
+"Boliden": 1,
+"Rusta": 1
 }
 },
 {
@@ -4784,6 +4874,20 @@
 "effects": {
 "Tesla": 0
 }
+},
+{
+"id": "0d474c579778",
+"title": "Citi varnar för H&M – marginalerna pressas hårdare",
+"url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB6YjRzNG5fN2F1bXE0RmhXbHRwRGxBOTNueHNEbUlVMlZ6dGVYbEtqNjRPS3BiSEZWZGlaOTlnV1NCYjFGMlBjelQ2N3J5ekcwR2w2RXF4VWo1NDNZenpYcHJFcHQ3LTB0TVRGMUlHS1l6Ymc?oc=5",
+"source": "EFN",
+"sourceId": "gnews-market",
+"time": "2026-12-08T14:31:59Z",
+"seen": "2026-12-09T05:35:18Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": -1,
+"effects": {}
 },
 {
 "id": "9de8f48ac7ee",
@@ -6848,94 +6952,6 @@
 "effects": {
 "Rusta": 1
 }
-},
-{
-"id": "088c3bdc1b24",
-"title": "Uppåt på börsen – rapportrally för Rusta medan H&M sjunker",
-"url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNbzlzSzR1eXA5SU1BbDV3NmxZa3lFT0d5SDQ2UlhESERzMDdkX2pWVU9KX29Ja2dYcmR4MVZ5bXBLVVFqLTlFZW95dXl2OUFMVmhQOXdCemdNVTk2WldvZW1sYzJjMTItaEdvVmt4YThadGNiMF85TTNaQ05IbWdvQ3VOQ1hyUUZWVGc?oc=5",
-"source": "DI",
-"sourceId": "gnews-market",
-"time": "2026-12-08T11:13:04Z",
-"seen": "2026-12-08T13:44:17Z",
-"companies": [
-"Rusta"
-],
-"kind": "news",
-"cause": "Quarterly report",
-"effect": -1,
-"effects": {
-"Rusta": -1
-}
-},
-{
-"id": "473e59271349",
-"title": "Jyske Bank: Fyra skäl att köpa Novo",
-"url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFAzdUI2UjA4azN0NnBOLXJUckFGZDFKY0hPN0RGX2pDVi1JNFQ1RnhrbFlCWUdxS1ZUbkRsUXc2UlpaQlNuQjF2a1p0R3hpcDd2b1lRZXNkRzRRT0o3b2ZSZERLR0ZfVnlUbmc?oc=5",
-"source": "DI",
-"sourceId": "gnews-upgrade",
-"time": "2026-12-08T10:59:53Z",
-"seen": "2026-12-08T13:44:17Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {}
-},
-{
-"id": "aced8c74e784",
-"title": "Utkastade från Riche – nu förlorar båda mäklarna i rätten",
-"url": "https://www.realtid.se/juridik/maklarbraket-efter-festen-pa-riche-bada-forlorar-i-ratten/",
-"source": "Realtid (Finwire)",
-"sourceId": "realtid",
-"time": "2026-12-08T10:28:59Z",
-"seen": "2026-12-08T13:44:17Z",
-"companies": [],
-"kind": "news",
-"cause": "Legal or probe",
-"effect": -1,
-"effects": {}
-},
-{
-"id": "8dd4fd640090",
-"title": "Globala direktinvesteringar väntas minska med 16% i år",
-"url": "https://www.placera.se/nyheter/globala-direktinvesteringar-vantas-minska-med-16-i-ar-2026-12-08",
-"source": "Placera",
-"sourceId": "placera",
-"time": "2026-12-08T10:26:19Z",
-"seen": "2026-12-08T13:44:17Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {}
-},
-{
-"id": "596404895d00",
-"title": "Deutsche Bank sänker Ocado Group till behåll (köp), upprepar riktkurs 3,10 pund",
-"url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1VclhUSWtycmVnME5NRktKQ0drX3hpZy1BSWRGMVZVQUJySVlEQjViMVFoRF80bzgyMi1BSTFQa2ZWcHozb1Iyc1RzcHJXUFh5RXV0RTAxSWV2dFNXNS0w?oc=5",
-"source": "Aktiellt",
-"sourceId": "gnews-ratings",
-"time": "2026-12-08T10:18:07Z",
-"seen": "2026-12-09T05:30:24Z",
-"companies": [
-"Ocado Group"
-],
-"summary": "Deutsche Bank cut Ocado Group to hold (from buy), target 3.10 GBP.",
-"kind": "rating"
-},
-{
-"id": "c22e2bda5953",
-"title": "Frågade ChatGPT om aktieaffär – fälls för marknadsmanipulation",
-"url": "https://www.realtid.se/juridik/fragade-chatgpt-om-aktieaffar-falls-for-marknadsmanipulation/",
-"source": "Realtid (Finwire)",
-"sourceId": "realtid",
-"time": "2026-12-08T10:10:01Z",
-"seen": "2026-12-08T13:44:17Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {}
 }
 ],
 "ratings": [
@@ -6983,6 +6999,21 @@
 "summary": "BNP Paribas raised its H&M target to 150 kr from 140 kr and still says underperform. The share is at 177 kr, 15% above the target.",
 "source": "Placera (Finwire)",
 "url": "https://www.placera.se/telegram/h-m-bnp-paribas-hojer-riktkursen-for-h-m-till-150-kronor-140-upprepar-underperform-bn-20261209"
+},
+{
+"id": "edde720734a3",
+"name": "Indutrade",
+"symbol": "INDT.ST",
+"known": true,
+"firm": "Jefferies",
+"kind": "hold",
+"action": "initiate",
+"rating": "new coverage",
+"target": "285 kr",
+"date": "2026-12-09",
+"summary": "Jefferies started covering Indutrade with hold, target 285 kr. The share is at 271 kr, 5% below the target.",
+"source": "Placera (Finwire)",
+"url": "https://www.placera.se/telegram/indutrade-jefferies-inleder-bevakning-pa-indutrade-med-behall-och-riktkurs-285-kronor-20261209"
 },
 {
 "id": "a70ab402417c",
@@ -10213,7 +10244,7 @@
 },
 "Indutrade": {
 "buy": 0,
-"hold": 1,
+"hold": 2,
 "sell": 0
 },
 "Hexagon B": {
@@ -10497,6 +10528,6 @@
 "sell": 0
 }
 },
-"fiAt": "2026-12-09T05:20:21Z",
+"fiAt": "2026-12-09T05:35:18Z",
 "checked": "2026-12-09T05:00:00Z"
 }
