@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-10T10:00:38Z",
+"updated": "2026-12-10T10:05:36Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -7,15 +7,61 @@
 "realtid": "ok 10 from https://www.realtid.se/feed/",
 "affarsvarlden": "HTTPError: HTTP Error 404: Not Found (https://www.affarsvarlden.se/rss)",
 "borsvarlden": "HTTPError: HTTP Error 404: Not Found (https://borsvarlden.com/feed.xml)",
-"gnews-ratings": "ok 12 from https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-target": "ok 9 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-upgrade": "ok 7 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-ratings": "ok 11 from https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-target": "ok 8 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-upgrade": "HTTPError: HTTP Error 429: Too Many Requests (https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv)",
 "gnews-cover": "ok 10 from https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-market": "ok 26 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
 "yahoo": "ok 18"
 },
 "news": [
+{
+"id": "b5bbc0ad5fb7",
+"title": "Mestadels nedåt på basmetallmarknaden - kopparpriset sjunker 1,3 procent",
+"url": "https://www.placera.se/telegram/mestadels-nedat-pa-basmetallmarknaden-kopparpriset-sjunker-1-3-procent-20261210",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-10T10:01:57Z",
+"seen": "2026-12-10T10:05:36Z",
+"companies": [],
+"kind": "news",
+"cause": "Share move",
+"effect": -1,
+"effects": {}
+},
+{
+"id": "7122b8da9b94",
+"title": "Industriproduktionen i Grekland sjönk i årstakt i oktober",
+"url": "https://www.placera.se/telegram/industriproduktionen-i-grekland-sjonk-i-arstakt-i-oktober-20261210",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-10T10:01:11Z",
+"seen": "2026-12-10T10:05:36Z",
+"companies": [],
+"kind": "news",
+"cause": "Share move",
+"effect": -1,
+"effects": {}
+},
+{
+"id": "4c7de0a19a3e",
+"title": "Lannebo Global Growth minskade 1,3 procent i november - minskade exponeringen mot datacenter",
+"url": "https://www.placera.se/telegram/lannebo-global-growth-a-lannebo-global-growth-minskade-1-3-procent-i-november-minskade-exponeringen-mot-datacenter-20261210",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-10T10:01:01Z",
+"seen": "2026-12-10T10:05:36Z",
+"companies": [
+"Öhman Global Growth A"
+],
+"kind": "news",
+"cause": "News",
+"effect": -1,
+"effects": {
+"Öhman Global Growth A": -1
+}
+},
 {
 "id": "d99f7d3d487c",
 "title": "Ellos säkrar ny finansiering och löser in obligationer om 750 miljoner kronor",
@@ -64,6 +110,20 @@
 "kind": "news",
 "cause": "Outlook",
 "effect": 1,
+"effects": {}
+},
+{
+"id": "9e27dcea4dd2",
+"title": "SIDLEDES PRIS PÅ ÄDELMETALLEN UNDER 2027",
+"url": "https://www.placera.se/telegram/guld-sidledes-pris-pa-adelmetallen-under-2027-wgc-20261210",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-10T09:46:28Z",
+"seen": "2026-12-10T10:05:36Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": 0,
 "effects": {}
 },
 {
@@ -6742,74 +6802,6 @@
 "effect": 0,
 "effects": {
 "Nvidia": 0
-}
-},
-{
-"id": "c4a2dae4c667",
-"title": "Tesla Stock Slides Again. The SpaceX Merger Dream Is Dead",
-"url": "https://finance.yahoo.com/markets/stocks/articles/tesla-stock-slides-again-spacex-163425015.html?.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-09T16:34:25Z",
-"seen": "2026-12-09T17:05:22Z",
-"companies": [
-"Tesla"
-],
-"kind": "news",
-"cause": "Deal or takeover",
-"effect": -1,
-"effects": {
-"Tesla": -1
-}
-},
-{
-"id": "b3728066a886",
-"title": "Munter stängning på börsen – EQT föll",
-"url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9QLUJPaGVPQm95QUVCaEtMR0hTSkV4dWN4c29aRkY3WG12Q3l5LVlvRjJFa0Y2R2RISXZGZ0t3TTYxb0kwb2xubXNoWW9wc3NaNXZndmlPV084WXU1ZVZocWNXRzZxR3NJaE5r?oc=5",
-"source": "DI",
-"sourceId": "gnews-market",
-"time": "2026-12-09T16:33:26Z",
-"seen": "2026-12-09T17:05:22Z",
-"companies": [],
-"kind": "news",
-"cause": "Share move",
-"effect": -1,
-"effects": {}
-},
-{
-"id": "33ee4bed701e",
-"title": "Munter stängning på börsen – Vertevo lyfte igen",
-"url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9zUzByOW50X1VXV0JzT1k3NlNKYVFxcnp2Sl9FUWVubGJwOVE5ZHdvb3dQcGxDQ25Rc0RKZjhQMFdEUkJJcXU2Um5oeUp1NjBQRl91OTkwb3ZWVmRReS04ejZWQUxJTmpLc2k1THhYWG1fNEE2VnB4Qw?oc=5",
-"source": "DI",
-"sourceId": "gnews-market",
-"time": "2026-12-09T16:33:26Z",
-"seen": "2026-12-09T18:37:30Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {}
-},
-{
-"id": "69c5a126e8ac",
-"title": "TUI LYFTE, FÖRSVARSAKTIER UPP, STOXX 600 +0,5%",
-"url": "https://www.placera.se/telegram/europaborser-tui-lyfte-forsvarsaktier-upp-stoxx-600-0-5-20261209",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-09T16:32:45Z",
-"seen": "2026-12-09T17:05:22Z",
-"companies": [
-"BNP Paribas",
-"Deutsche Bank",
-"Rheinmetall"
-],
-"kind": "news",
-"cause": "News",
-"effect": 1,
-"effects": {
-"BNP Paribas": 1,
-"Deutsche Bank": 1,
-"Rheinmetall": 1
 }
 }
 ],
