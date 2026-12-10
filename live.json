@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-10T07:46:54Z",
+"updated": "2026-12-10T07:51:47Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -8,14 +8,127 @@
 "affarsvarlden": "HTTPError: HTTP Error 404: Not Found (https://www.affarsvarlden.se/rss)",
 "borsvarlden": "HTTPError: HTTP Error 404: Not Found (https://borsvarlden.com/feed.xml)",
 "gnews-ratings": "ok 11 from https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-target": "ok 8 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-target": "HTTPError: HTTP Error 429: Too Many Requests (https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv)",
 "gnews-upgrade": "ok 9 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-cover": "ok 10 from https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-cover": "ok 9 from https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-market": "ok 26 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
-"yahoo": "ok 17"
+"yahoo": "ok 17",
+"fi-insiders": "TimeoutError: The read operation timed out",
+"fi-shorts": "ok 331"
 },
 "news": [
+{
+"id": "f8597b98a56d",
+"title": "Stockholmsbörsen väntas sjunka inledningsvis, Stillfront säljer tillgångar till Embracer",
+"url": "https://www.placera.se/telegram/stockholmsborsen-vantas-sjunka-inledningsvis-stillfront-saljer-tillgangar-till-embracer-20261210",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-10T07:51:03Z",
+"seen": "2026-12-10T07:51:47Z",
+"companies": [
+"Embracer B",
+"Stillfront"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Embracer B": 0,
+"Stillfront": 0
+}
+},
+{
+"id": "6d1ad2595b70",
+"title": "Morgan Stanley sänker Cummins till jämvikt (övervikt), riktkurs 489 dollar (588)",
+"url": "https://www.placera.se/telegram/cummins-morgan-stanley-sanker-cummins-till-jamvikt-overvikt-riktkurs-489-dollar-588-bn-20261210",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-10T07:49:38Z",
+"seen": "2026-12-10T07:51:47Z",
+"companies": [
+"Cummins"
+],
+"summary": "Morgan Stanley cut Cummins to equal weight (from overweight), target 489 USD (was 588 USD).",
+"kind": "rating"
+},
+{
+"id": "1045266b65bc",
+"title": "HSBC höjer Pfizer till köp (behåll), riktkurs 35 dollar (30)",
+"url": "https://www.placera.se/telegram/pfizer-hsbc-hojer-pfizer-till-kop-behall-riktkurs-35-dollar-30-bn-20261210",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-10T07:48:11Z",
+"seen": "2026-12-10T07:51:47Z",
+"companies": [
+"HSBC",
+"Pfizer"
+],
+"summary": "HSBC upgraded Pfizer to buy (from hold), target 35 USD (was 30 USD). The share is at 28.4 USD, 23% below the target.",
+"kind": "rating",
+"cause": "Analyst rating",
+"effect": 1,
+"effects": {
+"HSBC": 1,
+"Pfizer": 1
+}
+},
+{
+"id": "bea474f32e2d",
+"title": "Tidigare försäljningschef stämmer Supermicro efter varning om Kinaaffär",
+"url": "https://www.placera.se/telegram/super-micro-computer-tidigare-forsaljningschef-stammer-supermicro-efter-varning-om-kinaaffar-20261210",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-10T07:47:17Z",
+"seen": "2026-12-10T07:51:47Z",
+"companies": [
+"Super Micro Computer",
+"Nvidia"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Super Micro Computer": 0,
+"Nvidia": 0
+}
+},
+{
+"id": "0efea9278adb",
+"title": "HSBC höjer Glaxosmithkline till köp (behåll)",
+"url": "https://www.placera.se/telegram/hsbc-hojer-glaxosmithkline-till-kop-behall-bn-20261210",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-10T07:46:49Z",
+"seen": "2026-12-10T07:51:47Z",
+"companies": [
+"Glaxosmithkline",
+"HSBC"
+],
+"summary": "HSBC upgraded Glaxosmithkline to buy (from hold).",
+"kind": "rating"
+},
+{
+"id": "32d58a7e22df",
+"title": "HSBC höjer Novartis till köp (behåll)",
+"url": "https://www.placera.se/telegram/novartis-hsbc-hojer-novartis-till-kop-behall-bn-20261210",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-10T07:46:35Z",
+"seen": "2026-12-10T07:51:47Z",
+"companies": [
+"Novartis",
+"HSBC"
+],
+"summary": "HSBC upgraded Novartis to buy (from hold). The share is at 134 CHF.",
+"kind": "rating",
+"cause": "Analyst rating",
+"effect": 1,
+"effects": {
+"Novartis": 1,
+"HSBC": 1
+}
+},
 {
 "id": "28af6388815b",
 "title": "SEB inleder bevakning av SKF Vertevo med behåll – riktkurs 70 kronor",
@@ -130,6 +243,20 @@
 }
 },
 {
+"id": "97e0738fac18",
+"title": "NYA FINANSIELLA MÅL",
+"url": "https://www.placera.se/telegram/calviks-nya-finansiella-mal-20261210",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-10T07:36:21Z",
+"seen": "2026-12-10T07:51:47Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {}
+},
+{
 "id": "2259ed7c207c",
 "title": "Publik blankare ger upp Note",
 "url": "https://www.placera.se/telegram/note-publik-blankare-ger-upp-note-20261210",
@@ -186,6 +313,24 @@
 }
 },
 {
+"id": "3fccf86e3c0c",
+"title": "ÖVERENSKOMMELSE OM REDUCERAD TILLÄGGSKÖPESKILLING FANS48",
+"url": "https://www.placera.se/telegram/fsport-overenskommelse-om-reducerad-tillaggskopeskilling-fans48-20261210",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-10T07:35:47Z",
+"seen": "2026-12-10T07:51:47Z",
+"companies": [
+"FSport"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"FSport": 0
+}
+},
+{
 "id": "5b361a6d4e33",
 "title": "Hansa Biopharma blir av med publik blankare",
 "url": "https://www.placera.se/telegram/hansa-biopharma-hansa-biopharma-blir-av-med-publik-blankare-20261210",
@@ -238,6 +383,20 @@
 "effects": {
 "K-Fast": 1
 }
+},
+{
+"id": "a4f098977ef8",
+"title": "BEHÖVER 900 MDR USD FÖR FÖRSVAR VID KRIGSSLUT",
+"url": "https://www.placera.se/telegram/ukraina-behover-900-mdr-usd-for-forsvar-vid-krigsslut-ft-20261210",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-10T07:32:17Z",
+"seen": "2026-12-10T07:51:47Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {}
 },
 {
 "id": "82cb762f1169",
@@ -6660,159 +6819,6 @@
 "effects": {
 "SSAB B": 0
 }
-},
-{
-"id": "624aa52a7228",
-"title": "Amazon Expands Same-Day Grocery Delivery Service to Over 3,000 U.S. Cities – Free for Some Shoppers",
-"url": "https://firstformoney.com/amazon-expands-same-day-grocery-delivery-service-to-over-3000-u-s-cities-free-for-some-shoppers/?.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-09T13:21:16Z",
-"seen": "2026-12-09T13:32:23Z",
-"companies": [
-"Amazon"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Amazon": 0
-}
-},
-{
-"id": "6630d8da1125",
-"title": "Amerikanska förhandeln: Strategy stiger mest bland Nasdaq 100-aktierna",
-"url": "https://www.placera.se/telegram/amerikanska-forhandeln-strategy-stiger-mest-bland-nasdaq-100-aktierna-20261209",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-09T13:19:39Z",
-"seen": "2026-12-09T13:25:58Z",
-"companies": [],
-"kind": "news",
-"cause": "Share move",
-"effect": 1,
-"effects": {}
-},
-{
-"id": "2ab24ac17074",
-"title": "Amerikanska förhandeln: Lululemon bland de största förlorarna av S&P 500-aktierna",
-"url": "https://www.placera.se/telegram/amerikanska-forhandeln-lululemon-bland-de-storsta-forlorarna-av-s-p-500-aktierna-20261209",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-09T13:19:21Z",
-"seen": "2026-12-09T13:25:58Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {}
-},
-{
-"id": "58d57a14a370",
-"title": "SSAB stoppar åter bygget i Luleå – ser över projektets tidplan",
-"url": "https://www.placera.se/telegram/ssab-ssab-stoppar-ater-bygget-i-lulea-ser-over-projektets-tidplan-20261209",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-09T13:16:23Z",
-"seen": "2026-12-09T13:18:23Z",
-"companies": [
-"SSAB B"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"SSAB B": 0
-}
-},
-{
-"id": "f04ab3d17809",
-"title": "Quantum Computing Stocks: MIT To Install First Google On-Premise System",
-"url": "https://finance.yahoo.com/m/79c852c7-05ce-3f77-948b-56db08fce258/quantum-computing-stocks%3A-mit.html?.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-09T13:15:48Z",
-"seen": "2026-12-09T13:32:23Z",
-"companies": [
-"Alphabet"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Alphabet": 0
-}
-},
-{
-"id": "eac5125a6ca7",
-"title": "DNB Carnegie höjer riktkursen för Indutrade till 270 kronor (260), upprepar behåll",
-"url": "https://www.placera.se/telegram/indutrade-dnb-carnegie-hojer-riktkursen-for-indutrade-till-270-kronor-260-upprepar-behall-20261209",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-09T13:14:48Z",
-"seen": "2026-12-09T13:18:23Z",
-"companies": [
-"Indutrade"
-],
-"summary": "DNB Carnegie raised its Indutrade target to 270 kr from 260 kr and still says hold. The share is at 270 kr.",
-"kind": "rating",
-"cause": "Analyst rating",
-"effect": 1,
-"effects": {
-"Indutrade": 1
-}
-},
-{
-"id": "026b47219f87",
-"title": "SKA GÖRA ÖVERSYN AV TIDSPLAN FÖR NYA STÅLVERKET I LULEÅ",
-"url": "https://www.placera.se/telegram/ssab-ska-gora-oversyn-av-tidsplan-for-nya-stalverket-i-lulea-20261209",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-09T13:14:37Z",
-"seen": "2026-12-09T13:32:23Z",
-"companies": [
-"SSAB B"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"SSAB B": 0
-}
-},
-{
-"id": "09cb6dee3dde",
-"title": "Baltic Dry Index steg med 0,63 procent på onsdagen",
-"url": "https://www.placera.se/telegram/baltic-dry-index-steg-med-0-63-procent-pa-onsdagen-20261209",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-09T13:13:56Z",
-"seen": "2026-12-09T13:18:23Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {}
-},
-{
-"id": "191287827954",
-"title": "Own Alphabet? Its AI Dollars Beat Amazon's So Far",
-"url": "https://www.trefis.com/stock/amzn/articles/632334/own-alphabet-its-ai-dollars-beat-amazon-s-so-far/2026-12-09?.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-09T13:13:04Z",
-"seen": "2026-12-09T13:32:23Z",
-"companies": [
-"Amazon",
-"Alphabet"
-],
-"kind": "news",
-"cause": "News",
-"effect": 1,
-"effects": {
-"Amazon": 1,
-"Alphabet": 1
-}
 }
 ],
 "ratings": [
@@ -7055,6 +7061,36 @@
 "summary": "SB1 Markets started covering SKF Vertevo with buy, target 90 kr.",
 "source": "Placera (Finwire)",
 "url": "https://www.placera.se/telegram/skf-vertevo-sb1-markets-inleder-bevakning-pa-skf-vertevo-med-kop-och-riktkurs-90-kronor-20261210"
+},
+{
+"id": "16603be2fcf3",
+"name": "Pfizer",
+"symbol": "PFE",
+"known": true,
+"firm": "HSBC",
+"kind": "buy",
+"action": "upgrade",
+"rating": "upgrade",
+"target": "35 USD",
+"date": "2026-12-10",
+"summary": "HSBC upgraded Pfizer to buy (from hold), target 35 USD (was 30 USD). The share is at 28.4 USD, 23% below the target.",
+"source": "Placera (Finwire)",
+"url": "https://www.placera.se/telegram/pfizer-hsbc-hojer-pfizer-till-kop-behall-riktkurs-35-dollar-30-bn-20261210"
+},
+{
+"id": "aaeb9abc5d60",
+"name": "Novartis",
+"symbol": "NOVN.SW",
+"known": true,
+"firm": "HSBC",
+"kind": "buy",
+"action": "upgrade",
+"rating": "upgrade",
+"target": "",
+"date": "2026-12-10",
+"summary": "HSBC upgraded Novartis to buy (from hold). The share is at 134 CHF.",
+"source": "Placera (Finwire)",
+"url": "https://www.placera.se/telegram/novartis-hsbc-hojer-novartis-till-kop-behall-bn-20261210"
 },
 {
 "id": "ebdfe939d45a",
@@ -9891,6 +9927,20 @@
 }
 ],
 "shorts": {
+"Skanska B": {
+"pct": 1.82,
+"date": "2026-12-09",
+"issuer": "Skanska AB",
+"prev": 1.72,
+"changed": "2026-12-10"
+},
+"Vitec Software": {
+"pct": 4.11,
+"date": "2026-12-01",
+"issuer": "Vitec Software Group AB (publ)",
+"prev": 4.22,
+"changed": "2026-12-10"
+},
 "Sinch": {
 "pct": 2.92,
 "date": "2026-12-09",
@@ -11088,11 +11138,6 @@
 "date": "2026-12-01",
 "issuer": "B3 Consulting Group AB (publ)"
 },
-"Vitec Software": {
-"pct": 4.22,
-"date": "2026-12-01",
-"issuer": "Vitec Software Group AB (publ)"
-},
 "Paradox Interactive": {
 "pct": 1.67,
 "date": "2026-12-01",
@@ -11152,11 +11197,6 @@
 "pct": 0.77,
 "date": "2026-10-19",
 "issuer": "Telia Company AB"
-},
-"Skanska B": {
-"pct": 1.72,
-"date": "2026-11-30",
-"issuer": "Skanska AB"
 },
 "Attendo": {
 "pct": 0.39,
@@ -11730,6 +11770,22 @@
 }
 },
 "shortChanges": [
+{
+"id": "8a2408fecc23",
+"name": "Vitec Software",
+"from": 4.22,
+"to": 4.11,
+"date": "2026-12-01",
+"seen": "2026-12-10T07:51:47Z"
+},
+{
+"id": "84c44b4b3e7e",
+"name": "Skanska B",
+"from": 1.72,
+"to": 1.82,
+"date": "2026-12-09",
+"seen": "2026-12-10T07:51:47Z"
+},
 {
 "id": "0fedbe84a971",
 "name": "Note",
@@ -13831,6 +13887,16 @@
 "hold": 1,
 "sell": 0
 },
+"Pfizer": {
+"buy": 1,
+"hold": 0,
+"sell": 0
+},
+"Novartis": {
+"buy": 1,
+"hold": 0,
+"sell": 0
+},
 "Avanza": {
 "buy": 0,
 "hold": 1,
@@ -13897,6 +13963,6 @@
 "sell": 0
 }
 },
-"fiAt": "2026-12-10T07:36:19Z",
+"fiAt": "2026-12-10T07:51:47Z",
 "checked": "2026-12-10T07:00:00Z"
 }
