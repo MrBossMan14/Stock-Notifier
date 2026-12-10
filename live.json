@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-10T01:39:44Z",
+"updated": "2026-12-10T01:49:26Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -9,11 +9,13 @@
 "borsvarlden": "HTTPError: HTTP Error 404: Not Found (https://borsvarlden.com/feed.xml)",
 "gnews-ratings": "ok 10 from https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-target": "ok 10 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-upgrade": "ok 8 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-upgrade": "ok 9 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-cover": "ok 11 from https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-market": "ok 24 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
-"yahoo": "ok 16"
+"yahoo": "ok 16",
+"fi-insiders": "ok 50",
+"fi-shorts": "ok 331"
 },
 "news": [
 {
@@ -32,6 +34,24 @@
 "effect": -1,
 "effects": {
 "Nvidia": -1
+}
+},
+{
+"id": "ed89ab4c988f",
+"title": "BTC, COIN, MSTR, ASST, HOOD Jump: Google Research Says Bitcoin Quantum Threat Requires 13 Machines Yet To Be Developed",
+"url": "https://stocktwits.com/news-articles/markets/cryptocurrency/btc-coin-mstr-asst-hood-jump-google-research-bitcoin-quantum-threat/cN5ZZsIR9DB?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-10T01:26:52Z",
+"seen": "2026-12-10T01:49:26Z",
+"companies": [
+"Alphabet"
+],
+"kind": "news",
+"cause": "Share move",
+"effect": 1,
+"effects": {
+"Alphabet": 1
 }
 },
 {
@@ -104,6 +124,24 @@
 "effect": -1,
 "effects": {
 "Nvidia": -1
+}
+},
+{
+"id": "6c3f418586fc",
+"title": "‘Another Debunked Nvidia Hoax’: Uber Co-Founder Travis Kalanick Pushes Back on Mellanox China Deal Claims, Says US Chip Export Controls Came in 2022",
+"url": "https://finance.yahoo.com/technology/articles/another-debunked-nvidia-hoax-uber-003007748.html?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-10T00:30:07Z",
+"seen": "2026-12-10T01:49:26Z",
+"companies": [
+"Nvidia"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Nvidia": 0
 }
 },
 {
@@ -620,11 +658,15 @@
 "sourceId": "placera-wire",
 "time": "2026-12-09T21:46:37Z",
 "seen": "2026-12-09T22:04:49Z",
-"companies": [],
+"companies": [
+"Stillfront"
+],
 "kind": "news",
 "cause": "Dividend or buyback",
 "effect": 0,
-"effects": {}
+"effects": {
+"Stillfront": 0
+}
 },
 {
 "id": "2fe5455635a7",
@@ -797,15 +839,19 @@
 "time": "2026-12-09T21:08:16Z",
 "seen": "2026-12-09T21:34:55Z",
 "companies": [
+"Broadcom",
 "GameStop",
-"Nvidia"
+"Nvidia",
+"AMD"
 ],
 "kind": "news",
 "cause": "News",
 "effect": 0,
 "effects": {
+"Broadcom": 0,
 "GameStop": 0,
-"Nvidia": 0
+"Nvidia": 0,
+"AMD": 0
 }
 },
 {
@@ -1436,11 +1482,21 @@
 "sourceId": "placera-wire",
 "time": "2026-12-09T18:39:42Z",
 "seen": "2026-12-09T18:57:30Z",
-"companies": [],
+"companies": [
+"Broadcom",
+"GameStop",
+"Nvidia",
+"AMD"
+],
 "kind": "news",
 "cause": "News",
 "effect": 0,
-"effects": {}
+"effects": {
+"Broadcom": 0,
+"GameStop": 0,
+"Nvidia": 0,
+"AMD": 0
+}
 },
 {
 "id": "976d0d1efe5f",
@@ -2166,6 +2222,7 @@
 "seen": "2026-12-09T17:05:22Z",
 "companies": [
 "Addtech B",
+"SSAB B",
 "Telia Company",
 "Munters",
 "Lundin Gold",
@@ -2175,6 +2232,7 @@
 "Inwido",
 "Storytel B",
 "Lyko",
+"Swedish Orphan Biovitrum",
 "Atrium Ljungberg B"
 ],
 "kind": "news",
@@ -2182,6 +2240,7 @@
 "effect": 1,
 "effects": {
 "Addtech B": 1,
+"SSAB B": 1,
 "Telia Company": 1,
 "Munters": 1,
 "Lundin Gold": 1,
@@ -2191,6 +2250,7 @@
 "Inwido": 1,
 "Storytel B": 1,
 "Lyko": 1,
+"Swedish Orphan Biovitrum": 1,
 "Atrium Ljungberg B": 1
 }
 },
@@ -2799,13 +2859,19 @@
 "time": "2026-12-09T15:09:29Z",
 "seen": "2026-12-09T15:25:26Z",
 "companies": [
-"Nvidia"
+"Nvidia",
+"Broadcom",
+"GameStop",
+"AMD"
 ],
 "kind": "news",
 "cause": "Share move",
 "effect": 1,
 "effects": {
-"Nvidia": 1
+"Nvidia": 1,
+"Broadcom": 1,
+"GameStop": 1,
+"AMD": 1
 }
 },
 {
@@ -6838,50 +6904,6 @@
 "effects": {
 "Hewlett Packard Enterprise": 0
 }
-},
-{
-"id": "c2cb2ad01b88",
-"title": "PriorNilsson Sverige Aktiv ökade 1,68 procent i november - fyra nya innehav",
-"url": "https://www.placera.se/telegram/priornilsson-sverige-aktiv-a-priornilsson-sverige-aktiv-okade-1-68-procent-i-november-fyra-nya-innehav-20261209",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-09T09:31:00Z",
-"seen": "2026-12-09T09:32:50Z",
-"companies": [
-"PriorNilsson Sverige Aktiv A"
-],
-"kind": "news",
-"cause": "News",
-"effect": 1,
-"effects": {
-"PriorNilsson Sverige Aktiv A": 1
-}
-},
-{
-"id": "4c9c293b9a71",
-"title": "OEM ÄR JEFFERIES TOPPVAL BLAND SERIEFÖRVÄRVARNA",
-"url": "https://www.placera.se/telegram/bors-oem-ar-jefferies-toppval-bland-serieforvarvarna-20261209",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-09T09:30:32Z",
-"seen": "2026-12-09T09:47:40Z",
-"companies": [
-"Addtech B",
-"OEM International",
-"Indutrade",
-"Lagercrantz B",
-"Lifco B"
-],
-"kind": "news",
-"cause": "Deal or takeover",
-"effect": 0,
-"effects": {
-"Addtech B": 0,
-"OEM International": 0,
-"Indutrade": 0,
-"Lagercrantz B": 0,
-"Lifco B": 0
-}
 }
 ],
 "ratings": [
@@ -7426,6 +7448,26 @@
 "status": "",
 "url": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Rapportsammanst%C3%A4llning/Index/A004E447-1?s%C3%B6kfunktion=Insyn",
 "name": "Logistea B"
+},
+{
+"id": "A004E4481",
+"published": "2026-12-10",
+"company": "Goldsky Resources Corp.",
+"person": "Jeffrey Couch",
+"role": "board member",
+"related": false,
+"kind": "Tilldelning",
+"action": "was given",
+"instrument": "Option entitling shares in the issuer",
+"type": "Option",
+"date": "2026-12-07",
+"volume": 66000.0,
+"price": 2.39,
+"currency": "CAD",
+"amount": 157740,
+"status": "",
+"url": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Rapportsammanst%C3%A4llning/Index/A004E448-1?s%C3%B6kfunktion=Insyn",
+"name": "Goldsky Resources Corp"
 },
 {
 "id": "A004E4471",
@@ -13554,6 +13596,6 @@
 "sell": 0
 }
 },
-"fiAt": "2026-12-10T01:34:37Z",
+"fiAt": "2026-12-10T01:49:26Z",
 "checked": "2026-12-10T01:00:00Z"
 }
