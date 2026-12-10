@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-10T01:34:37Z",
+"updated": "2026-12-10T01:39:44Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -13,11 +13,27 @@
 "gnews-cover": "ok 11 from https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-market": "ok 24 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
-"yahoo": "ok 16",
-"fi-insiders": "ok 50",
-"fi-shorts": "ok 331"
+"yahoo": "ok 16"
 },
 "news": [
+{
+"id": "429fcafb2dcf",
+"title": "Dow Jones Futures Fall; Nvidia Files 10-Q, Broadcom Earnings Strong After Stocks Erase Fed Losses",
+"url": "https://finance.yahoo.com/m/e3fd8bc8-e33d-354f-938b-0eb574867919/dow-jones-futures-fall%3B.html?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-10T01:35:50Z",
+"seen": "2026-12-10T01:39:44Z",
+"companies": [
+"Nvidia"
+],
+"kind": "news",
+"cause": "Quarterly report",
+"effect": -1,
+"effects": {
+"Nvidia": -1
+}
+},
 {
 "id": "1084e45357f6",
 "title": "Tesla Falls 4% as Morgan Stanley Says SpaceX Merger Revival May Need a “$1T Market Cap Gap”",
@@ -604,15 +620,11 @@
 "sourceId": "placera-wire",
 "time": "2026-12-09T21:46:37Z",
 "seen": "2026-12-09T22:04:49Z",
-"companies": [
-"Stillfront"
-],
+"companies": [],
 "kind": "news",
 "cause": "Dividend or buyback",
 "effect": 0,
-"effects": {
-"Stillfront": 0
-}
+"effects": {}
 },
 {
 "id": "2fe5455635a7",
@@ -785,19 +797,15 @@
 "time": "2026-12-09T21:08:16Z",
 "seen": "2026-12-09T21:34:55Z",
 "companies": [
-"Broadcom",
 "GameStop",
-"Nvidia",
-"AMD"
+"Nvidia"
 ],
 "kind": "news",
 "cause": "News",
 "effect": 0,
 "effects": {
-"Broadcom": 0,
 "GameStop": 0,
-"Nvidia": 0,
-"AMD": 0
+"Nvidia": 0
 }
 },
 {
@@ -1428,21 +1436,11 @@
 "sourceId": "placera-wire",
 "time": "2026-12-09T18:39:42Z",
 "seen": "2026-12-09T18:57:30Z",
-"companies": [
-"Broadcom",
-"GameStop",
-"Nvidia",
-"AMD"
-],
+"companies": [],
 "kind": "news",
 "cause": "News",
 "effect": 0,
-"effects": {
-"Broadcom": 0,
-"GameStop": 0,
-"Nvidia": 0,
-"AMD": 0
-}
+"effects": {}
 },
 {
 "id": "976d0d1efe5f",
@@ -2168,7 +2166,6 @@
 "seen": "2026-12-09T17:05:22Z",
 "companies": [
 "Addtech B",
-"SSAB B",
 "Telia Company",
 "Munters",
 "Lundin Gold",
@@ -2178,7 +2175,6 @@
 "Inwido",
 "Storytel B",
 "Lyko",
-"Swedish Orphan Biovitrum",
 "Atrium Ljungberg B"
 ],
 "kind": "news",
@@ -2186,7 +2182,6 @@
 "effect": 1,
 "effects": {
 "Addtech B": 1,
-"SSAB B": 1,
 "Telia Company": 1,
 "Munters": 1,
 "Lundin Gold": 1,
@@ -2196,7 +2191,6 @@
 "Inwido": 1,
 "Storytel B": 1,
 "Lyko": 1,
-"Swedish Orphan Biovitrum": 1,
 "Atrium Ljungberg B": 1
 }
 },
@@ -2805,19 +2799,13 @@
 "time": "2026-12-09T15:09:29Z",
 "seen": "2026-12-09T15:25:26Z",
 "companies": [
-"Nvidia",
-"Broadcom",
-"GameStop",
-"AMD"
+"Nvidia"
 ],
 "kind": "news",
 "cause": "Share move",
 "effect": 1,
 "effects": {
-"Nvidia": 1,
-"Broadcom": 1,
-"GameStop": 1,
-"AMD": 1
+"Nvidia": 1
 }
 },
 {
@@ -6893,24 +6881,6 @@
 "Indutrade": 0,
 "Lagercrantz B": 0,
 "Lifco B": 0
-}
-},
-{
-"id": "33c372159556",
-"title": "Google releases Nano Banana 3 for enterprise creative workflows",
-"url": "https://www.verdict.co.uk/google-nano-banana-3-enterprise/?.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-09T09:26:05Z",
-"seen": "2026-12-09T09:52:52Z",
-"companies": [
-"Alphabet"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Alphabet": 0
 }
 }
 ],
