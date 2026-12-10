@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-10T05:43:32Z",
+"updated": "2026-12-10T05:48:23Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -7,15 +7,68 @@
 "realtid": "ok 10 from https://www.realtid.se/feed/",
 "affarsvarlden": "HTTPError: HTTP Error 404: Not Found (https://www.affarsvarlden.se/rss)",
 "borsvarlden": "HTTPError: HTTP Error 404: Not Found (https://borsvarlden.com/feed.xml)",
-"gnews-ratings": "ok 11 from https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-ratings": "ok 10 from https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-target": "ok 8 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-upgrade": "ok 9 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-cover": "ok 11 from https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-cover": "ok 10 from https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-market": "ok 27 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
-"yahoo": "ok 17"
+"yahoo": "ok 17",
+"fi-insiders": "ok 50",
+"fi-shorts": "ok 331"
 },
 "news": [
+{
+"id": "eabd85554876",
+"title": "Tencent investerar 448 miljoner euro i Ubisoft",
+"url": "https://www.placera.se/telegram/ubisoft-entertainment-tencent-investerar-448-miljoner-euro-i-ubisoft-20261210",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-10T05:46:42Z",
+"seen": "2026-12-10T05:48:23Z",
+"companies": [
+"Ubisoft"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Ubisoft": 0
+}
+},
+{
+"id": "4afebdbfcbb1",
+"title": "DNB Carnegie sänker riktkursen för Boliden till 530 kronor (550), upprepar behåll",
+"url": "https://www.placera.se/telegram/boliden-dnb-carnegie-sanker-riktkursen-for-boliden-till-530-kronor-550-upprepar-behall-20261210",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-10T05:42:30Z",
+"seen": "2026-12-10T05:48:23Z",
+"companies": [
+"Boliden"
+],
+"summary": "DNB Carnegie lowered its Boliden target to 530 kr from 550 kr and still says hold. The share is at 472 kr, 12% below the target.",
+"kind": "rating",
+"cause": "Analyst rating",
+"effect": -1,
+"effects": {
+"Boliden": -1
+}
+},
+{
+"id": "b05e03ff2668",
+"title": "Oregelbunden utveckling på Wall Street efter höjning från Fed",
+"url": "https://www.placera.se/telegram/oregelbunden-utveckling-pa-wall-street-efter-hojning-fran-fed-20261210",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-10T05:42:07Z",
+"seen": "2026-12-10T05:48:23Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": 1,
+"effects": {}
+},
 {
 "id": "2bc2b22f0493",
 "title": "Stillfront säljer nordamerikansk spelportfölj till Embracer - flaggar för nedskrivningar (uppdatering)",
@@ -6873,60 +6926,6 @@
 "effects": {
 "Amazon": 0
 }
-},
-{
-"id": "2eeab412996e",
-"title": "Storebrand Grön Obligation ökade 0,98 procent i november - minskat räntedurationen",
-"url": "https://www.placera.se/telegram/storebrand-gron-obligation-a-sek-h-storebrand-gron-obligation-okade-0-98-procent-i-november-minskat-rantedurationen-20261209",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-09T11:01:01Z",
-"seen": "2026-12-09T11:34:43Z",
-"companies": [
-"Storebrand Grön Obligation A SEK"
-],
-"kind": "news",
-"cause": "News",
-"effect": 1,
-"effects": {
-"Storebrand Grön Obligation A SEK": 1
-}
-},
-{
-"id": "4762a24f45db",
-"title": "Lannebo Sustainable Corporate Bond ökade 0,2 procent i november - tog in Emilshus i portföljen",
-"url": "https://www.placera.se/telegram/lannebo-sustainable-corporate-bond-a-lannebo-sustainable-corporate-bond-okade-0-2-procent-i-november-tog-in-emilshus-i-portfoljen-20261209",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-09T11:01:00Z",
-"seen": "2026-12-09T11:34:43Z",
-"companies": [
-"Lannebo Sustainable Corporate Bond A SEK"
-],
-"kind": "news",
-"cause": "News",
-"effect": 1,
-"effects": {
-"Lannebo Sustainable Corporate Bond A SEK": 1
-}
-},
-{
-"id": "9e8ac692aee5",
-"title": "Storbank sänker Tesla till sälj – ser risk för ytterligare 26 procents fall",
-"url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNRU8taWJTaWRuMFpyTUJWeGVjQXRUYXhNaDRLWjhyYmRaVlBWdDVFX0RWR24zRkM2dDN3b3RDOTF0d1o1S193M2tIOUliOEE3TEdZUmNySXh3OW5RZk05Vlhtck9GUllHVHFCeGJLSV80NV93NFlGNTVkdzdjMC1McDJpQVBFVEZPU0x1cndNTmxNemQtQThReDRwWnpFWDdlRnpkSHd0cWpnMUNMZW53?oc=5",
-"source": "Börskollen",
-"sourceId": "gnews-upgrade",
-"time": "2026-12-09T11:00:00Z",
-"seen": "2026-12-09T11:34:43Z",
-"companies": [
-"Tesla"
-],
-"kind": "news",
-"cause": "Share move",
-"effect": -1,
-"effects": {
-"Tesla": -1
-}
 }
 ],
 "ratings": [
@@ -7109,6 +7108,21 @@
 "summary": "SEB upgraded SKF to buy (from hold), target 330 kr (was 285 kr). The share is at 264 kr, 25% below the target.",
 "source": "Placera (Finwire)",
 "url": "https://www.placera.se/telegram/skf-seb-hojer-skf-till-kop-behall-riktkurs-330-kronor-285-20261210"
+},
+{
+"id": "a5b54ae998e2",
+"name": "Boliden",
+"symbol": "BOL.ST",
+"known": true,
+"firm": "DNB Carnegie",
+"kind": "hold",
+"action": "target_down",
+"rating": "repeats",
+"target": "530 kr",
+"date": "2026-12-10",
+"summary": "DNB Carnegie lowered its Boliden target to 530 kr from 550 kr and still says hold. The share is at 472 kr, 12% below the target.",
+"source": "Placera (Finwire)",
+"url": "https://www.placera.se/telegram/boliden-dnb-carnegie-sanker-riktkursen-for-boliden-till-530-kronor-550-upprepar-behall-20261210"
 },
 {
 "id": "ebdfe939d45a",
@@ -13797,7 +13811,7 @@
 },
 "Boliden": {
 "buy": 3,
-"hold": 2,
+"hold": 3,
 "sell": 0
 },
 "Nibe B": {
@@ -13931,6 +13945,6 @@
 "sell": 0
 }
 },
-"fiAt": "2026-12-10T05:33:34Z",
+"fiAt": "2026-12-10T05:48:23Z",
 "checked": "2026-12-10T05:00:00Z"
 }
