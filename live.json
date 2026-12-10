@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-10T21:14:32Z",
+"updated": "2026-12-10T21:24:18Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -8,12 +8,14 @@
 "affarsvarlden": "HTTPError: HTTP Error 404: Not Found (https://www.affarsvarlden.se/rss)",
 "borsvarlden": "HTTPError: HTTP Error 404: Not Found (https://borsvarlden.com/feed.xml)",
 "gnews-ratings": "ok 10 from https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-target": "ok 9 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-upgrade": "ok 9 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-target": "ok 10 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-upgrade": "ok 10 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-cover": "ok 9 from https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-market": "ok 26 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
-"yahoo": "ok 18"
+"yahoo": "ok 18",
+"fi-insiders": "ok 50",
+"fi-shorts": "ok 332"
 },
 "news": [
 {
@@ -1397,13 +1399,11 @@
 "seen": "2026-12-10T17:00:15Z",
 "companies": [
 "Nokia",
-"Telia Company",
 "Pandora",
 "Ørsted",
 "A.P. Møller-Mærsk B",
 "Telenor",
 "A.P. Møller - Mærsk",
-"Aker BP",
 "Ponsse",
 "Vestas"
 ],
@@ -1412,13 +1412,11 @@
 "effect": -1,
 "effects": {
 "Nokia": -1,
-"Telia Company": -1,
 "Pandora": -1,
 "Ørsted": -1,
 "A.P. Møller-Mærsk B": -1,
 "Telenor": -1,
 "A.P. Møller - Mærsk": -1,
-"Aker BP": -1,
 "Ponsse": -1,
 "Vestas": -1
 }
@@ -1535,15 +1533,11 @@
 "sourceId": "placera-wire",
 "time": "2026-12-10T16:16:39Z",
 "seen": "2026-12-10T17:00:15Z",
-"companies": [
-"Byggmästare Anders J Ahlström Holding B"
-],
+"companies": [],
 "kind": "news",
 "cause": "Management change",
 "effect": 0,
-"effects": {
-"Byggmästare Anders J Ahlström Holding B": 0
-}
+"effects": {}
 },
 {
 "id": "bceda3d2c56e",
@@ -1567,15 +1561,11 @@
 "sourceId": "placera-wire",
 "time": "2026-12-10T16:09:35Z",
 "seen": "2026-12-10T17:00:15Z",
-"companies": [
-"Bufab"
-],
+"companies": [],
 "kind": "news",
 "cause": "Management change",
 "effect": 0,
-"effects": {
-"Bufab": 0
-}
+"effects": {}
 },
 {
 "id": "9f7490b8ab71",
@@ -1585,17 +1575,11 @@
 "sourceId": "placera-wire",
 "time": "2026-12-10T16:08:38Z",
 "seen": "2026-12-10T17:00:15Z",
-"companies": [
-"Midsona A",
-"Midsona"
-],
+"companies": [],
 "kind": "news",
 "cause": "News",
 "effect": 0,
-"effects": {
-"Midsona A": 0,
-"Midsona": 0
-}
+"effects": {}
 },
 {
 "id": "7bdaab98b9a8",
@@ -1641,15 +1625,11 @@
 "sourceId": "placera-wire",
 "time": "2026-12-10T16:04:51Z",
 "seen": "2026-12-10T17:00:15Z",
-"companies": [
-"Paxman"
-],
+"companies": [],
 "kind": "news",
 "cause": "New order",
 "effect": 1,
-"effects": {
-"Paxman": 1
-}
+"effects": {}
 },
 {
 "id": "7c7c3748fbc6",
@@ -1659,17 +1639,11 @@
 "sourceId": "placera-wire",
 "time": "2026-12-10T16:04:22Z",
 "seen": "2026-12-10T17:00:15Z",
-"companies": [
-"Midsona A",
-"Midsona"
-],
+"companies": [],
 "kind": "news",
 "cause": "Deal or takeover",
 "effect": 0,
-"effects": {
-"Midsona A": 0,
-"Midsona": 0
-}
+"effects": {}
 },
 {
 "id": "63a25e843166",
@@ -1679,17 +1653,11 @@
 "sourceId": "placera-wire",
 "time": "2026-12-10T16:03:20Z",
 "seen": "2026-12-10T17:00:15Z",
-"companies": [
-"Midsona A",
-"Midsona"
-],
+"companies": [],
 "kind": "news",
 "cause": "News",
 "effect": 0,
-"effects": {
-"Midsona A": 0,
-"Midsona": 0
-}
+"effects": {}
 },
 {
 "id": "a2d42b7bbc0f",
@@ -10478,6 +10446,13 @@
 }
 ],
 "shorts": {
+"Nelly": {
+"pct": 0.38,
+"date": "2026-12-03",
+"issuer": "Nelly Group AB (publ)",
+"prev": 0.57,
+"changed": "2026-12-10"
+},
 "Beijer Ref B": {
 "pct": 7.58,
 "date": "2026-12-10",
@@ -11646,11 +11621,6 @@
 "date": "2026-12-03",
 "issuer": "Rejlers AB (publ)"
 },
-"Nelly": {
-"pct": 0.57,
-"date": "2026-12-03",
-"issuer": "Nelly Group AB (publ)"
-},
 "Gränges": {
 "pct": 0.4,
 "date": "2026-12-03",
@@ -12398,6 +12368,14 @@
 }
 },
 "shortChanges": [
+{
+"id": "e71c65edc8d7",
+"name": "Nelly",
+"from": 0.57,
+"to": 0.38,
+"date": "2026-12-03",
+"seen": "2026-12-10T21:24:18Z"
+},
 {
 "id": "d2a0554ab350",
 "name": "SCA B",
@@ -14789,14 +14767,6 @@
 "to": 2.14,
 "date": "2026-12-08",
 "seen": "2026-12-09T10:02:32Z"
-},
-{
-"id": "d7c61a93b8b5",
-"name": "Addtech B",
-"from": 2.31,
-"to": 2.21,
-"date": "2026-12-02",
-"seen": "2026-12-09T10:02:32Z"
 }
 ],
 "analystCounts": {
@@ -15196,6 +15166,6 @@
 "sell": 0
 }
 },
-"fiAt": "2026-12-10T21:09:26Z",
+"fiAt": "2026-12-10T21:24:18Z",
 "checked": "2026-12-10T21:00:00Z"
 }
