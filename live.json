@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-10T08:02:09Z",
+"updated": "2026-12-10T08:07:00Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -13,9 +13,61 @@
 "gnews-cover": "ok 10 from https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-market": "ok 26 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
-"yahoo": "ok 17"
+"yahoo": "ok 17",
+"fi-insiders": "TimeoutError: The read operation timed out",
+"fi-shorts": "ok 331"
 },
 "news": [
+{
+"id": "a00e160a3179",
+"title": "Industriproduktionen i Österrike ökade i årstakt i oktober (uppdatering)",
+"url": "https://www.placera.se/telegram/industriproduktionen-i-osterrike-okade-i-arstakt-i-oktober-uppdatering-20261210",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-10T08:01:48Z",
+"seen": "2026-12-10T08:07:00Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": 1,
+"effects": {}
+},
+{
+"id": "01e8dcdc6566",
+"title": "Stockholmsbörsen öppnar ned – Systemair faller på rapport",
+"url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNeU00WE5VNnpCZENaQkhJTUJzZnV1WXlBYWRSSThHZm50UFZScW1kVU1HcFZMblN3MlNkeS02MW1GVTFLWWRHMmRjUzJkOXBQSDM2R2RJd0d1UHVwRzhYREdaMUtlbUJQeTRETC11UzdZWFNsX3d0UmwxVmVNdEdqdjdEVFlHZw?oc=5",
+"source": "DI",
+"sourceId": "gnews-market",
+"time": "2026-12-10T08:01:21Z",
+"seen": "2026-12-10T08:07:00Z",
+"companies": [
+"Systemair"
+],
+"kind": "news",
+"cause": "Quarterly report",
+"effect": -1,
+"effects": {
+"Systemair": -1
+}
+},
+{
+"id": "2c74d0de22a3",
+"title": "Storbritannien varnar för kritisk säkerhetsbrist i Microsofts mjukvara",
+"url": "https://www.placera.se/telegram/microsoft-storbritannien-varnar-for-kritisk-sakerhetsbrist-i-microsofts-mjukvara-20261210",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-10T08:01:10Z",
+"seen": "2026-12-10T08:07:00Z",
+"companies": [
+"Microsoft"
+],
+"kind": "news",
+"cause": "News",
+"effect": -1,
+"effects": {
+"Microsoft": -1
+}
+},
 {
 "id": "b18b02fbbb5a",
 "title": "Lannebo Fastighetsfond ökade 10,4 procent i november",
@@ -261,6 +313,24 @@
 "effects": {
 "HSBC": 1,
 "Pfizer": 1
+}
+},
+{
+"id": "8ee9560f8e39",
+"title": "SEB HÖJER REKOMMENDATION TILL KÖP FRÅN BEHÅLL",
+"url": "https://www.placera.se/telegram/skf-seb-hojer-rekommendation-till-kop-fran-behall-20261210",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-10T07:47:18Z",
+"seen": "2026-12-10T08:07:00Z",
+"companies": [
+"SKF B"
+],
+"kind": "news",
+"cause": "News",
+"effect": 1,
+"effects": {
+"SKF B": 1
 }
 },
 {
@@ -6751,62 +6821,6 @@
 "effects": {
 "Nvidia": -1
 }
-},
-{
-"id": "8c70ff64611d",
-"title": "Tre fullträffar bakom Investors börslyft",
-"url": "https://www.placera.se/kommentar/tre-fulltraffar-bakom-halva-investors-borslyft-2026-12-09",
-"source": "Placera",
-"sourceId": "placera",
-"time": "2026-12-09T13:54:07Z",
-"seen": "2026-12-09T13:58:52Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {}
-},
-{
-"id": "bbbb7bf08ffa",
-"title": "PM I FOKUS TORSDAG 10 DECEMBER",
-"url": "https://www.placera.se/telegram/pm-i-fokus-torsdag-10-december-20261209",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-09T13:52:14Z",
-"seen": "2026-12-09T15:14:35Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {}
-},
-{
-"id": "6fff57ceceba",
-"title": "PM I FOKUS 9-17 DECEMBER",
-"url": "https://www.placera.se/telegram/pm-i-fokus-9-17-december-20261209",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-09T13:52:02Z",
-"seen": "2026-12-09T15:14:35Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {}
-},
-{
-"id": "c12df60573f6",
-"title": "ING räknar med en sista räntehöjning från ECB nästa vecka",
-"url": "https://www.placera.se/telegram/ing-raknar-med-en-sista-rantehojning-fran-ecb-nasta-vecka-20261209",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-09T13:50:23Z",
-"seen": "2026-12-09T13:52:03Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": 1,
-"effects": {}
 }
 ],
 "ratings": [
@@ -9915,6 +9929,13 @@
 }
 ],
 "shorts": {
+"Swedencare": {
+"pct": 1.38,
+"date": "2026-11-05",
+"issuer": "Swedencare AB (publ)",
+"prev": 1.57,
+"changed": "2026-12-10"
+},
 "Skanska B": {
 "pct": 1.82,
 "date": "2026-12-09",
@@ -11411,11 +11432,6 @@
 "date": "2026-11-06",
 "issuer": "Bilia AB"
 },
-"Swedencare": {
-"pct": 1.57,
-"date": "2026-11-05",
-"issuer": "Swedencare AB (publ)"
-},
 "Clavister": {
 "pct": 0.49,
 "date": "2026-10-09",
@@ -11758,6 +11774,14 @@
 }
 },
 "shortChanges": [
+{
+"id": "c957caac40c0",
+"name": "Swedencare",
+"from": 1.57,
+"to": 1.38,
+"date": "2026-11-05",
+"seen": "2026-12-10T08:07:00Z"
+},
 {
 "id": "8a2408fecc23",
 "name": "Vitec Software",
@@ -13951,6 +13975,6 @@
 "sell": 0
 }
 },
-"fiAt": "2026-12-10T07:51:47Z",
+"fiAt": "2026-12-10T08:07:00Z",
 "checked": "2026-12-10T08:00:00Z"
 }
