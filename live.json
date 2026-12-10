@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-10T15:25:59Z",
+"updated": "2026-12-10T15:30:53Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -8,7 +8,7 @@
 "affarsvarlden": "HTTPError: HTTP Error 404: Not Found (https://www.affarsvarlden.se/rss)",
 "borsvarlden": "HTTPError: HTTP Error 404: Not Found (https://borsvarlden.com/feed.xml)",
 "gnews-ratings": "ok 13 from https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-target": "ok 10 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-target": "HTTPError: HTTP Error 429: Too Many Requests (https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv)",
 "gnews-upgrade": "ok 9 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-cover": "ok 9 from https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-market": "ok 33 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
@@ -16,6 +16,42 @@
 "yahoo": "ok 16"
 },
 "news": [
+{
+"id": "bee6875a4d63",
+"title": "USA viktiga bolag klockan 16.09 - Caterpillar faller 6,6 procent",
+"url": "https://www.placera.se/telegram/usa-viktiga-bolag-klockan-16-09-caterpillar-faller-6-6-procent-20261210",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-10T15:26:29Z",
+"seen": "2026-12-10T15:30:53Z",
+"companies": [
+"Caterpillar"
+],
+"kind": "news",
+"cause": "Share move",
+"effect": -1,
+"effects": {
+"Caterpillar": -1
+}
+},
+{
+"id": "ea9b1d251be3",
+"title": "Analyst: Tesla now a bet on 'humanoid robots and autonomy'",
+"url": "https://finance.yahoo.com/video/analyst-tesla-now-a-bet-on-humanoid-robots-and-autonomy-152120274.html?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-10T15:21:20Z",
+"seen": "2026-12-10T15:30:53Z",
+"companies": [
+"Tesla"
+],
+"kind": "news",
+"cause": "Analyst view",
+"effect": 0,
+"effects": {
+"Tesla": 0
+}
+},
 {
 "id": "581b39006d63",
 "title": "Alcur Fonder är inte publik blankare i Rusta (R)",
@@ -42,6 +78,20 @@
 "sourceId": "realtid",
 "time": "2026-12-10T15:16:35Z",
 "seen": "2026-12-10T15:20:49Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {}
+},
+{
+"id": "4d560a0261c5",
+"title": "PM RÄNTOR/VALUTOR KL 16.15",
+"url": "https://www.placera.se/telegram/pm-rantor-valutor-kl-16-15-20261210",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-10T15:15:08Z",
+"seen": "2026-12-10T15:30:53Z",
 "companies": [],
 "kind": "news",
 "cause": "News",
@@ -6589,62 +6639,6 @@
 "effect": 1,
 "effects": {
 "Beijer Alma B": 1
-}
-},
-{
-"id": "1629680a2abe",
-"title": "Adobe i linje med förväntat",
-"url": "https://www.placera.se/telegram/adobe-adobe-i-linje-med-forvantat-20261210",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-10T05:29:13Z",
-"seen": "2026-12-10T05:33:34Z",
-"companies": [
-"Adobe"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Adobe": 0
-}
-},
-{
-"id": "f4a9fb7fcecf",
-"title": "Deutsche Bank möblerar om i ledningen - utser ny Tysklandschef",
-"url": "https://www.placera.se/telegram/deutsche-bank-deutsche-bank-moblerar-om-i-ledningen-utser-ny-tysklandschef-20261210",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-10T05:27:59Z",
-"seen": "2026-12-10T05:33:34Z",
-"companies": [
-"Deutsche Bank"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Deutsche Bank": 0
-}
-},
-{
-"id": "e49f117cd0f9",
-"title": "Zacks Earnings Trends Highlights: Nvidia Micron and Alphabet",
-"url": "https://finance.yahoo.com/markets/stocks/articles/zacks-earnings-trends-highlights-nvidia-052500450.html?.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-10T05:25:00Z",
-"seen": "2026-12-10T07:36:19Z",
-"companies": [
-"Nvidia",
-"Alphabet"
-],
-"kind": "news",
-"cause": "Quarterly report",
-"effect": 0,
-"effects": {
-"Nvidia": 0,
-"Alphabet": 0
 }
 }
 ],
