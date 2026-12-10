@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-10T18:42:24Z",
+"updated": "2026-12-10T18:47:23Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -11,13 +11,29 @@
 "gnews-target": "ok 9 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-upgrade": "ok 10 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-cover": "ok 9 from https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-market": "ok 32 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-market": "ok 30 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
-"yahoo": "ok 19",
-"fi-insiders": "ok 50",
-"fi-shorts": "ok 332"
+"yahoo": "ok 19"
 },
 "news": [
+{
+"id": "0f509640edbb",
+"title": "Amazon is losing the fight against Mamdani-backed delivery worker bill",
+"url": "https://finance.yahoo.com/markets/article/amazon-is-losing-the-fight-against-mamdani-backed-delivery-worker-bill-183825979.html?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-10T18:38:25Z",
+"seen": "2026-12-10T18:47:23Z",
+"companies": [
+"Amazon"
+],
+"kind": "news",
+"cause": "News",
+"effect": -1,
+"effects": {
+"Amazon": -1
+}
+},
 {
 "id": "ba708e1022d2",
 "title": "Elon Musk sends a stark signal to Meta stock investors",
@@ -4404,6 +4420,20 @@
 "effects": {}
 },
 {
+"id": "c8974e0ae1c8",
+"title": "Stockholmsbörsen föll på ny AI-oro i USA",
+"url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPTllVa0xZTWRfSmdLQ0l4VjRBeDlnSzlHSVFfemZKTGJadnQ5VVNPV3dZaGRldUtCTzJPc2xwWTBmVjdpeEJsWWtiQzJ6b2ZvWmN2enZzTnFSSEFzVF9pWjJlbnVScGZkM01lb3o2VFhVQnMyczM2OXB4djIyQ0F5bUZmdjc1M2YzX05Z?oc=5",
+"source": "Västerbotten | Folkbladet",
+"sourceId": "gnews-market",
+"time": "2026-12-10T10:09:36Z",
+"seen": "2026-12-10T18:47:23Z",
+"companies": [],
+"kind": "news",
+"cause": "Share move",
+"effect": -1,
+"effects": {}
+},
+{
 "id": "969d45c3d2da",
 "title": "Carnegie dubblade riktkursen – sedan rasade Hansa",
 "url": "https://www.placera.se/nyheter/carnegie-dubblade-riktkursen-sedan-rasade-hansa-2026-12-10",
@@ -6774,44 +6804,6 @@
 "cause": "News",
 "effect": 0,
 "effects": {}
-},
-{
-"id": "d9a7d59d64af",
-"title": "OMSÄTTNING OCH MARGINAL ÖKADE 2 KV",
-"url": "https://www.placera.se/telegram/sibek-omsattning-och-marginal-okade-2-kv-20261210",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-10T07:31:05Z",
-"seen": "2026-12-10T07:46:54Z",
-"companies": [
-"Sibek"
-],
-"kind": "news",
-"cause": "Quarterly report",
-"effect": 1,
-"effects": {
-"Sibek": 1
-}
-},
-{
-"id": "bb1058d83001",
-"title": "Lannebo Teknik minskade 1,7 procent i november - ökade i Broadcom och Mediatek",
-"url": "https://www.placera.se/telegram/lannebo-teknik-a-sek-lannebo-teknik-minskade-1-7-procent-i-november-okade-i-broadcom-och-mediatek-20261210",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-10T07:31:00Z",
-"seen": "2026-12-10T07:36:19Z",
-"companies": [
-"Broadcom",
-"Lannebo Teknik"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Broadcom": 1,
-"Lannebo Teknik": -1
-}
 }
 ],
 "ratings": [
