@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-10T17:10:08Z",
+"updated": "2026-12-10T17:14:58Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -7,15 +7,35 @@
 "realtid": "ok 10 from https://www.realtid.se/feed/",
 "affarsvarlden": "HTTPError: HTTP Error 404: Not Found (https://www.affarsvarlden.se/rss)",
 "borsvarlden": "HTTPError: HTTP Error 404: Not Found (https://borsvarlden.com/feed.xml)",
-"gnews-ratings": "ok 12 from https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-ratings": "ok 13 from https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-target": "ok 10 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-upgrade": "ok 10 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-cover": "ok 9 from https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-market": "ok 33 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-market": "ok 32 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
-"yahoo": "ok 19"
+"yahoo": "ok 20",
+"fi-insiders": "ok 50",
+"fi-shorts": "HTTPError: HTTP Error 404: Not Found"
 },
 "news": [
+{
+"id": "7f14180f16da",
+"title": "SpaceX Tried to Buy Tesla. If They Try Again, It Should Be the Other Way Around.",
+"url": "https://www.fool.com/investing/2026/12/10/spacex-tried-to-buy-tesla-if-they-try-again-it-should-be-the-other-way-around/?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-10T16:58:29Z",
+"seen": "2026-12-10T17:14:58Z",
+"companies": [
+"Tesla"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Tesla": 0
+}
+},
 {
 "id": "0dbbdfc19f14",
 "title": "Nvidia Is Now Guaranteeing Up to $105 Billion of OpenAI’s Data-Center Leases",
@@ -6779,24 +6799,6 @@
 "effects": {
 "Scibase Holding": 0
 }
-},
-{
-"id": "e0d3c715e976",
-"title": "New York överens om lagförslag som skärper kraven på Amazons leveransverksamhet",
-"url": "https://www.placera.se/telegram/amazon-com-new-york-overens-om-lagforslag-som-skarper-kraven-pa-amazons-leveransverksamhet-20261210",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-10T07:07:52Z",
-"seen": "2026-12-10T07:36:19Z",
-"companies": [
-"Amazon"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Amazon": 0
-}
 }
 ],
 "ratings": [
@@ -7633,6 +7635,26 @@
 ],
 "dropped": [],
 "insiders": [
+{
+"id": "A004E4651",
+"published": "2026-12-10",
+"company": "Freemelt Holding AB (publ)",
+"person": "Cecilia Jinert Johansson",
+"role": "board member",
+"related": false,
+"kind": "Teckning",
+"action": "subscribed for",
+"instrument": "FREEM BTA",
+"type": "BTA (betald tecknad aktie)",
+"date": "2026-12-10",
+"volume": 238804.0,
+"price": 1.0,
+"currency": "SEK",
+"amount": 238804,
+"status": "",
+"url": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Rapportsammanst%C3%A4llning/Index/A004E465-1?s%C3%B6kfunktion=Insyn",
+"name": "Freemelt"
+},
 {
 "id": "A004E4621",
 "published": "2026-12-10",
@@ -15073,6 +15095,6 @@
 "sell": 0
 }
 },
-"fiAt": "2026-12-10T17:00:15Z",
+"fiAt": "2026-12-10T17:14:58Z",
 "checked": "2026-12-10T17:00:00Z"
 }
