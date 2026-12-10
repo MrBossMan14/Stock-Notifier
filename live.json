@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-10T11:43:56Z",
+"updated": "2026-12-10T11:48:49Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -13,9 +13,31 @@
 "gnews-cover": "ok 9 from https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-market": "ok 29 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
-"yahoo": "ok 19"
+"yahoo": "ok 19",
+"fi-insiders": "ok 50",
+"fi-shorts": "ok 331"
 },
 "news": [
+{
+"id": "f032d7161b14",
+"title": "Deutsche Bank ser både möjligheter och hot med AI för medie- och nätbolag",
+"url": "https://www.placera.se/telegram/kinnevik-deutsche-bank-ser-bade-mojligheter-och-hot-med-ai-for-medie-och-natbolag-20261210",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-10T11:43:11Z",
+"seen": "2026-12-10T11:48:49Z",
+"companies": [
+"Hemnet",
+"Kinnevik B"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Hemnet": 0,
+"Kinnevik B": 0
+}
+},
 {
 "id": "72e897a1c756",
 "title": "Systemairs ordförande Patrik Nolåker köper aktier för 0,4 miljoner kronor",
@@ -6713,24 +6735,6 @@
 "cause": "News",
 "effect": 1,
 "effects": {}
-},
-{
-"id": "c18be79131e7",
-"title": "NÄRSTÅENDE SÅLT AKTIER FÖR 0,9 MLN KR",
-"url": "https://www.placera.se/telegram/yubico-narstaende-salt-aktier-for-0-9-mln-kr-20261209",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-09T20:05:02Z",
-"seen": "2026-12-09T20:25:41Z",
-"companies": [
-"Yubico"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Yubico": 0
-}
 }
 ],
 "ratings": [
@@ -7317,7 +7321,7 @@
 "date": "2026-12-08",
 "summary": "Pareto Securities started covering SKF Vertevo with buy, target 80 kr.",
 "source": "Börsvärlden",
-"url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNWGxmWXlQanlDTjBHVWxKclAyeUtMbnNTXzJYREpjb3p5LXRTX3AxOEpLUWdxcEZZODUxSE83YjQ0TkljQmV0Q0IydlpzOUZnODZPT3dyNlhJSjNrYzR1QmpDNzNPdnhNdUN4NDdFMTNzRlIwcUx6UmdXd3pSQXNXNWY2a2lvQzJzVG1heFNmS2RMZEhjamR1dkZZWFF3U0xCbVM1dmRuTWlVdms?oc=5"
+"url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOelZ1bmktYnc1dDVKc2VtelpBd3NNZmlfLWtkczk4OXMwcXJ0TkhSbVJxMXZtMFhsMU9TeHFrUFJ6cVFUX2xkRHJyN2RNaWs1djFXanZTdUFESzlIU2FrTEdOV2tHYjFZdDJZN094YnQxZ2NYS1NrVmQ3V1pfcm03Vzd5aElOa1MwblQtQU1SYWJNN0tMZjFVQmpRay1DUG5tRzRUblZ3?oc=5"
 },
 {
 "id": "69f9389dc49d",
@@ -7552,6 +7556,26 @@
 ],
 "dropped": [],
 "insiders": [
+{
+"id": "A004E4571",
+"published": "2026-12-10",
+"company": "Investor Aktiebolag",
+"person": "Christian Cederholm",
+"role": "CEO",
+"related": false,
+"kind": "Förvärv",
+"action": "bought",
+"instrument": "Investor AB ser. A",
+"type": "Aktie",
+"date": "2026-12-10",
+"volume": 4000.0,
+"price": 399.3,
+"currency": "SEK",
+"amount": 1597200,
+"status": "",
+"url": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Rapportsammanst%C3%A4llning/Index/A004E457-1?s%C3%B6kfunktion=Insyn",
+"name": "Investor B"
+},
 {
 "id": "A004E4551",
 "published": "2026-12-10",
@@ -10054,6 +10078,41 @@
 }
 ],
 "shorts": {
+"Hansa Biopharma": {
+"pct": 4.67,
+"date": "2026-12-09",
+"issuer": "Hansa Biopharma AB",
+"prev": 4.79,
+"changed": "2026-12-10"
+},
+"Orexo": {
+"pct": 0.73,
+"date": "2026-12-04",
+"issuer": "Orexo AB",
+"prev": 0.86,
+"changed": "2026-12-10"
+},
+"Munters": {
+"pct": 7.54,
+"date": "2026-12-09",
+"issuer": "Munters Group AB",
+"prev": 7.59,
+"changed": "2026-12-10"
+},
+"SCA B": {
+"pct": 8.22,
+"date": "2026-12-09",
+"issuer": "Svenska Cellulosa Aktiebolaget SCA",
+"prev": 8.09,
+"changed": "2026-12-10"
+},
+"Catena": {
+"pct": 3.51,
+"date": "2026-12-09",
+"issuer": "Catena AB",
+"prev": 3.41,
+"changed": "2026-12-10"
+},
 "Bioinvent International": {
 "pct": 2.09,
 "date": "2026-12-09",
@@ -10075,11 +10134,11 @@
 "prev": 0.53,
 "changed": "2026-12-10"
 },
-"Powercell Sweden": {
-"pct": 4.76,
+"Yubico": {
+"pct": 2.16,
 "date": "2026-12-09",
-"issuer": "Powercell Sweden AB (publ)",
-"prev": 4.66,
+"issuer": "Yubico AB",
+"prev": 2.05,
 "changed": "2026-12-10"
 },
 "Sveafastigheter": {
@@ -10089,11 +10148,39 @@
 "prev": 2.37,
 "changed": "2026-12-10"
 },
-"Munters": {
-"pct": 7.59,
+"Grangex": {
+"pct": 0.73,
 "date": "2026-12-09",
-"issuer": "Munters Group AB",
-"prev": 7.79,
+"issuer": "GRANGEX AB (publ)",
+"prev": 0.69,
+"changed": "2026-12-10"
+},
+"Rusta": {
+"pct": 0.43,
+"date": "2026-12-09",
+"issuer": "Rusta AB (publ)",
+"prev": 1.63,
+"changed": "2026-12-10"
+},
+"Clavister": {
+"pct": 0.48,
+"date": "2026-12-09",
+"issuer": "Clavister AB",
+"prev": 0.49,
+"changed": "2026-12-10"
+},
+"Embracer B": {
+"pct": 7.35,
+"date": "2026-12-09",
+"issuer": "Embracer Group AB",
+"prev": 7.25,
+"changed": "2026-12-10"
+},
+"Wihlborgs Fastigheter": {
+"pct": 2.29,
+"date": "2026-12-07",
+"issuer": "Wihlborgs Fastigheter AB",
+"prev": 2.48,
 "changed": "2026-12-10"
 },
 "Oncopeptides": {
@@ -10327,13 +10414,6 @@
 "prev": 10.1,
 "changed": "2026-12-10"
 },
-"Rusta": {
-"pct": 1.63,
-"date": "2026-12-09",
-"issuer": "Rusta AB (publ)",
-"prev": 0.52,
-"changed": "2026-12-10"
-},
 "Electrolux B": {
 "pct": 9.2,
 "date": "2026-12-09",
@@ -10411,13 +10491,6 @@
 "prev": 8.75,
 "changed": "2026-12-10"
 },
-"Hansa Biopharma": {
-"pct": 4.79,
-"date": "2026-12-09",
-"issuer": "Hansa Biopharma AB",
-"prev": 4.88,
-"changed": "2026-12-10"
-},
 "Truecaller B": {
 "pct": 8.06,
 "date": "2026-12-09",
@@ -10456,13 +10529,6 @@
 "date": "2026-06-10",
 "issuer": "Intea Fastigheter AB (publ)",
 "prev": 0.41,
-"changed": "2026-12-09"
-},
-"Orexo": {
-"pct": 0.86,
-"date": "2026-12-08",
-"issuer": "Orexo AB",
-"prev": 0.94,
 "changed": "2026-12-09"
 },
 "Skf Vertevo": {
@@ -10626,13 +10692,6 @@
 "prev": 0.91,
 "changed": "2026-12-09"
 },
-"Embracer B": {
-"pct": 7.25,
-"date": "2026-12-08",
-"issuer": "Embracer Group AB",
-"prev": 7.27,
-"changed": "2026-12-09"
-},
 "Vbg": {
 "pct": 0.99,
 "date": "2026-12-08",
@@ -10659,13 +10718,6 @@
 "date": "2026-12-08",
 "issuer": "Fastighets AB Balder",
 "prev": 3.37,
-"changed": "2026-12-09"
-},
-"SCA B": {
-"pct": 8.09,
-"date": "2026-12-08",
-"issuer": "Svenska Cellulosa Aktiebolaget SCA",
-"prev": 8.17,
 "changed": "2026-12-09"
 },
 "Svolder": {
@@ -10695,11 +10747,6 @@
 "issuer": "MAHA ENERGY AB",
 "prev": 2.2,
 "changed": "2026-12-09"
-},
-"Grangex": {
-"pct": 0.69,
-"date": "2026-12-08",
-"issuer": "GRANGEX AB (publ)"
 },
 "Synact Pharma": {
 "pct": 1.29,
@@ -10849,11 +10896,6 @@
 "date": "2026-12-07",
 "issuer": "White Pearl Technology Group AB"
 },
-"Yubico": {
-"pct": 2.05,
-"date": "2026-12-08",
-"issuer": "Yubico AB"
-},
 "Freemelt": {
 "pct": 1.3,
 "date": "2026-12-07",
@@ -10914,11 +10956,6 @@
 "date": "2026-12-02",
 "issuer": "Fabege AB"
 },
-"Catena": {
-"pct": 3.41,
-"date": "2026-12-07",
-"issuer": "Catena AB"
-},
 "Ambea": {
 "pct": 1.2,
 "date": "2026-11-30",
@@ -10963,11 +11000,6 @@
 "pct": 3.16,
 "date": "2026-12-07",
 "issuer": "Dometic Group AB (publ)"
-},
-"Wihlborgs Fastigheter": {
-"pct": 2.48,
-"date": "2026-12-07",
-"issuer": "Wihlborgs Fastigheter AB"
 },
 "Modern Times Mtg": {
 "pct": 3.08,
@@ -11294,6 +11326,13 @@
 "date": "2026-12-02",
 "issuer": "Scandi Standard AB (publ)"
 },
+"Powercell Sweden": {
+"pct": 4.66,
+"date": "2026-12-02",
+"issuer": "Powercell Sweden AB (publ)",
+"prev": 4.76,
+"changed": "2026-12-10"
+},
 "Clas Ohlson B": {
 "pct": 1.45,
 "date": "2026-12-02",
@@ -11588,11 +11627,6 @@
 "pct": 0.19,
 "date": "2026-11-06",
 "issuer": "Bilia AB"
-},
-"Clavister": {
-"pct": 0.49,
-"date": "2026-10-09",
-"issuer": "Clavister AB"
 },
 "Verve Media": {
 "pct": 0.39,
@@ -11931,6 +11965,102 @@
 }
 },
 "shortChanges": [
+{
+"id": "896c3fdb639a",
+"name": "Powercell Sweden",
+"from": 4.76,
+"to": 4.66,
+"date": "2026-12-02",
+"seen": "2026-12-10T11:48:49Z"
+},
+{
+"id": "810fb8762dc1",
+"name": "Wihlborgs Fastigheter",
+"from": 2.48,
+"to": 2.29,
+"date": "2026-12-07",
+"seen": "2026-12-10T11:48:49Z"
+},
+{
+"id": "8cd9ca21fadf",
+"name": "Embracer B",
+"from": 7.25,
+"to": 7.35,
+"date": "2026-12-09",
+"seen": "2026-12-10T11:48:49Z"
+},
+{
+"id": "a187a97408e7",
+"name": "Clavister",
+"from": 0.49,
+"to": 0.48,
+"date": "2026-12-09",
+"seen": "2026-12-10T11:48:49Z"
+},
+{
+"id": "d3a93eaf9ffb",
+"name": "Rusta",
+"from": 1.63,
+"to": 0.43,
+"date": "2026-12-09",
+"seen": "2026-12-10T11:48:49Z"
+},
+{
+"id": "90798fa492b3",
+"name": "Grangex",
+"from": 0.69,
+"to": 0.73,
+"date": "2026-12-09",
+"seen": "2026-12-10T11:48:49Z"
+},
+{
+"id": "d825d7a1d61f",
+"name": "Yubico",
+"from": 2.05,
+"to": 2.16,
+"date": "2026-12-09",
+"seen": "2026-12-10T11:48:49Z"
+},
+{
+"id": "3b41d69090bb",
+"name": "Catena",
+"from": 3.41,
+"to": 3.51,
+"date": "2026-12-09",
+"seen": "2026-12-10T11:48:49Z"
+},
+{
+"id": "4357ec1e0ff9",
+"name": "SCA B",
+"from": 8.09,
+"to": 8.22,
+"date": "2026-12-09",
+"seen": "2026-12-10T11:48:49Z"
+},
+{
+"id": "4b3df61a46ec",
+"name": "Munters",
+"from": 7.59,
+"to": 7.54,
+"date": "2026-12-09",
+"seen": "2026-12-10T11:48:49Z"
+},
+{
+"id": "62f4ee037520",
+"name": "Orexo",
+"from": 0.86,
+"to": 0.73,
+"date": "2026-12-04",
+"seen": "2026-12-10T11:48:49Z"
+},
+{
+"id": "77530319e5e2",
+"name": "Hansa Biopharma",
+"from": 4.79,
+"to": 4.67,
+"date": "2026-12-09",
+"seen": "2026-12-10T11:48:49Z"
+},
 {
 "id": "bcde4b2e0bfa",
 "name": "Nibe Industrier",
@@ -14521,6 +14651,6 @@
 "sell": 0
 }
 },
-"fiAt": "2026-12-10T11:33:03Z",
+"fiAt": "2026-12-10T11:48:49Z",
 "checked": "2026-12-10T11:00:00Z"
 }
