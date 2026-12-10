@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-10T15:45:46Z",
+"updated": "2026-12-10T15:50:40Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -9,13 +9,65 @@
 "borsvarlden": "HTTPError: HTTP Error 404: Not Found (https://borsvarlden.com/feed.xml)",
 "gnews-ratings": "ok 13 from https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-target": "ok 10 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-upgrade": "ok 10 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-upgrade": "ok 9 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-cover": "ok 9 from https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-market": "ok 33 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
-"yahoo": "ok 20"
+"yahoo": "ok 20",
+"fi-insiders": "TimeoutError: The read operation timed out",
+"fi-shorts": "HTTPError: HTTP Error 404: Not Found"
 },
 "news": [
+{
+"id": "690ae7cff981",
+"title": "Fastator säkrar bryggfinansiering på 160 miljoner kronor – avser lösa obligationslån",
+"url": "https://www.placera.se/telegram/fastator-fastator-sakrar-bryggfinansiering-pa-160-miljoner-kronor-avser-losa-obligationslan-20261210",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-10T15:49:26Z",
+"seen": "2026-12-10T15:50:40Z",
+"companies": [
+"Fastator"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Fastator": 0
+}
+},
+{
+"id": "357ababad7fe",
+"title": "Fru till Investors vd köper aktier för nästan 304 000 kronor",
+"url": "https://www.placera.se/telegram/investor-fru-till-investors-vd-koper-aktier-for-nastan-304-000-kronor-20261210",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-10T15:46:46Z",
+"seen": "2026-12-10T15:50:40Z",
+"companies": [
+"Investor B"
+],
+"kind": "news",
+"cause": "Deal or takeover",
+"effect": 0,
+"effects": {
+"Investor B": 0
+}
+},
+{
+"id": "a35305ebeb5f",
+"title": "Sålde bussaktier 48 minuter för tidigt – fälls i HD",
+"url": "https://www.placera.se/nyheter/salde-bussaktier-48-minuter-for-tidigt-falls-i-hd-2026-12-10",
+"source": "Placera",
+"sourceId": "placera",
+"time": "2026-12-10T15:46:34Z",
+"seen": "2026-12-10T15:50:40Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {}
+},
 {
 "id": "e24323c50ec2",
 "title": "Wall Street backar efter inflationssiffror, Nvidia faller tungt medan Broadcom går mot strömmen",
@@ -53,6 +105,20 @@
 "effects": {
 "Carnegie Spin-Off A": 1
 }
+},
+{
+"id": "de7ffe3bfd85",
+"title": "KNAPP MAJORITET SER OFÖRÄNDRAD RÄNTA - RTRS-ENKÄT",
+"url": "https://www.placera.se/telegram/boe-knapp-majoritet-ser-oforandrad-ranta-rtrs-enkat-20261210",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-10T15:34:12Z",
+"seen": "2026-12-10T15:50:40Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {}
 },
 {
 "id": "1b7887a8f4e0",
@@ -1778,6 +1844,20 @@
 "sourceId": "placera-wire",
 "time": "2026-12-10T12:58:30Z",
 "seen": "2026-12-10T13:28:28Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {}
+},
+{
+"id": "9ed1b5202cfa",
+"title": "Telias och Lyses samarbete kan stoppas av norska konkurrensverket",
+"url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQSXFUWjZwbXo0ck42VGtaTE5ZbklsTDRreVNKd0pqMUJnVHdtb0pjZnBSXy1aXzdXd2Q4YWRJMzBnRkxCY0VGZ0R0bkFnU2ZtY000bzk4MVd0MEtqcHlIS0xBOFlmQmxQZHpaOGZyUGQzdTcwYl9XeVdYWUpLaGVPTkNpN0JWSnc?oc=5",
+"source": "EFN",
+"sourceId": "gnews-market",
+"time": "2026-12-10T12:58:14Z",
+"seen": "2026-12-10T15:50:40Z",
 "companies": [],
 "kind": "news",
 "cause": "News",
@@ -6571,84 +6651,6 @@
 "effect": 0,
 "effects": {
 "Arion Bank": 0
-}
-},
-{
-"id": "7e10dc0a877d",
-"title": "Fondsparandet ökade med 8,0 miljarder i november, aktiefonder lockade mest",
-"url": "https://www.placera.se/telegram/fondsparandet-okade-med-8-0-miljarder-i-november-aktiefonder-lockade-mest-fondbolagens-forening-20261210",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-10T05:53:55Z",
-"seen": "2026-12-10T05:58:19Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": 1,
-"effects": {}
-},
-{
-"id": "5a6aab86f527",
-"title": "Nordiska aktier i Nordamerika - Autoliv steg 1,1 procent",
-"url": "https://www.placera.se/telegram/nordiska-aktier-i-nordamerika-autoliv-steg-1-1-procent-20261210",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-10T05:53:37Z",
-"seen": "2026-12-10T05:58:19Z",
-"companies": [
-"Autoliv SDB"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Autoliv SDB": 0
-}
-},
-{
-"id": "10aa3e2e50ba",
-"title": "Julklappshandeln väntas öka med 5 procent - kraftigt ras för Temu och Shein",
-"url": "https://www.placera.se/telegram/julklappshandeln-vantas-oka-med-5-procent-kraftigt-ras-for-temu-och-shein-svensk-handel-20261210",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-10T05:50:40Z",
-"seen": "2026-12-10T05:53:27Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {}
-},
-{
-"id": "6e1133b10a08",
-"title": "Börser i översikt - DAX-index ökade 0,8 procent på onsdagen",
-"url": "https://www.placera.se/telegram/borser-i-oversikt-dax-index-okade-0-8-procent-pa-onsdagen-20261210",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-10T05:50:30Z",
-"seen": "2026-12-10T05:53:27Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": 1,
-"effects": {}
-},
-{
-"id": "ba46fa34eab9",
-"title": "EFN rekommenderar köp av Tele2",
-"url": "https://www.placera.se/telegram/tele2-efn-rekommenderar-kop-av-tele2-20261210",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-10T05:48:38Z",
-"seen": "2026-12-10T05:53:27Z",
-"companies": [
-"Tele2 B"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Tele2 B": 0
 }
 }
 ],
@@ -14786,6 +14788,6 @@
 "sell": 0
 }
 },
-"fiAt": "2026-12-10T15:35:47Z",
+"fiAt": "2026-12-10T15:50:40Z",
 "checked": "2026-12-10T15:00:00Z"
 }
