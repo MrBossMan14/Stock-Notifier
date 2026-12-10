@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-10T00:24:28Z",
+"updated": "2026-12-10T00:29:18Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -9,11 +9,13 @@
 "borsvarlden": "HTTPError: HTTP Error 404: Not Found (https://borsvarlden.com/feed.xml)",
 "gnews-ratings": "ok 9 from https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-target": "ok 10 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-upgrade": "ok 9 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-upgrade": "ok 8 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-cover": "ok 11 from https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-market": "ok 25 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
-"yahoo": "ok 15"
+"yahoo": "ok 15",
+"fi-insiders": "ok 50",
+"fi-shorts": "ok 331"
 },
 "news": [
 {
@@ -71,6 +73,24 @@
 }
 },
 {
+"id": "43d82f383034",
+"title": "Nvidia Still Needs to Solve 4 Legal Issues",
+"url": "https://finance.yahoo.com/m/6ced6eac-793e-3bdf-8e0d-fa343f7ccfcd/nvidia-still-needs-to-solve-4.html?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-09T23:37:00Z",
+"seen": "2026-12-10T00:29:18Z",
+"companies": [
+"Nvidia"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Nvidia": 0
+}
+},
+{
 "id": "c87fceb8a51a",
 "title": "Musk Jealous? He Calls YouTube “the Best Dataset” for AI Training. That’s Alphabet’s Edge as Grok Imagine Gains Traction",
 "url": "https://www.tikr.com/blog/musk-jealous-he-calls-youtube-the-best-dataset-for-ai-training-thats-alphabets-edge-as-grok-imagine-gains-traction?ref=yahoofinance&tlnk=yf-261209-mgcw8c46&.tsrc=rss",
@@ -101,6 +121,24 @@
 ],
 "kind": "news",
 "cause": "News",
+"effect": -1,
+"effects": {
+"Nvidia": -1
+}
+},
+{
+"id": "41d06fe87a9a",
+"title": "Nvidia 10-Q Gives Heads-Up That Huang Investigations Are Just Getting Started",
+"url": "https://finance.yahoo.com/m/e2fd54ab-09d9-343c-8ddc-92ce24fe6058/nvidia-10-q-gives-heads-up.html?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-09T23:34:00Z",
+"seen": "2026-12-10T00:29:18Z",
+"companies": [
+"Nvidia"
+],
+"kind": "news",
+"cause": "Legal or probe",
 "effect": -1,
 "effects": {
 "Nvidia": -1
@@ -458,11 +496,15 @@
 "sourceId": "placera-wire",
 "time": "2026-12-09T21:46:37Z",
 "seen": "2026-12-09T22:04:49Z",
-"companies": [],
+"companies": [
+"Stillfront"
+],
 "kind": "news",
 "cause": "Dividend or buyback",
 "effect": 0,
-"effects": {}
+"effects": {
+"Stillfront": 0
+}
 },
 {
 "id": "2fe5455635a7",
@@ -635,15 +677,19 @@
 "time": "2026-12-09T21:08:16Z",
 "seen": "2026-12-09T21:34:55Z",
 "companies": [
+"Broadcom",
 "GameStop",
-"Nvidia"
+"Nvidia",
+"AMD"
 ],
 "kind": "news",
 "cause": "News",
 "effect": 0,
 "effects": {
+"Broadcom": 0,
 "GameStop": 0,
-"Nvidia": 0
+"Nvidia": 0,
+"AMD": 0
 }
 },
 {
@@ -1274,11 +1320,21 @@
 "sourceId": "placera-wire",
 "time": "2026-12-09T18:39:42Z",
 "seen": "2026-12-09T18:57:30Z",
-"companies": [],
+"companies": [
+"Broadcom",
+"GameStop",
+"Nvidia",
+"AMD"
+],
 "kind": "news",
 "cause": "News",
 "effect": 0,
-"effects": {}
+"effects": {
+"Broadcom": 0,
+"GameStop": 0,
+"Nvidia": 0,
+"AMD": 0
+}
 },
 {
 "id": "976d0d1efe5f",
@@ -2004,6 +2060,7 @@
 "seen": "2026-12-09T17:05:22Z",
 "companies": [
 "Addtech B",
+"SSAB B",
 "Telia Company",
 "Munters",
 "Lundin Gold",
@@ -2013,6 +2070,7 @@
 "Inwido",
 "Storytel B",
 "Lyko",
+"Swedish Orphan Biovitrum",
 "Atrium Ljungberg B"
 ],
 "kind": "news",
@@ -2020,6 +2078,7 @@
 "effect": 1,
 "effects": {
 "Addtech B": 1,
+"SSAB B": 1,
 "Telia Company": 1,
 "Munters": 1,
 "Lundin Gold": 1,
@@ -2029,6 +2088,7 @@
 "Inwido": 1,
 "Storytel B": 1,
 "Lyko": 1,
+"Swedish Orphan Biovitrum": 1,
 "Atrium Ljungberg B": 1
 }
 },
@@ -2637,13 +2697,19 @@
 "time": "2026-12-09T15:09:29Z",
 "seen": "2026-12-09T15:25:26Z",
 "companies": [
-"Nvidia"
+"Nvidia",
+"Broadcom",
+"GameStop",
+"AMD"
 ],
 "kind": "news",
 "cause": "Share move",
 "effect": 1,
 "effects": {
-"Nvidia": 1
+"Nvidia": 1,
+"Broadcom": 1,
+"GameStop": 1,
+"AMD": 1
 }
 },
 {
@@ -6838,38 +6904,6 @@
 "effects": {
 "Volkswagen": 0
 }
-},
-{
-"id": "b5e193c74c03",
-"title": "NOK Stock Eyes Third Straight Annual Gain: Nokia Connects The Dots On AI-Native Networks With Nvidia, SK Telecom",
-"url": "https://stocktwits.com/news-articles/markets/equity/nok-stock-eyes-third-straight-annual-gain-nokia-connects-the-dots-on-ai-native-networks-with-nvidia-sk-telecom/cN5jqBGR9v6?.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-09T09:19:40Z",
-"seen": "2026-12-09T09:32:50Z",
-"companies": [
-"Nvidia"
-],
-"kind": "news",
-"cause": "News",
-"effect": 1,
-"effects": {
-"Nvidia": 1
-}
-},
-{
-"id": "cbbb9236a018",
-"title": "Dragning uppåt på Europabörserna",
-"url": "https://www.placera.se/telegram/dragning-uppat-pa-europaborserna-20261209",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-09T09:16:59Z",
-"seen": "2026-12-09T09:32:50Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {}
 }
 ],
 "ratings": [
@@ -13542,6 +13576,6 @@
 "sell": 0
 }
 },
-"fiAt": "2026-12-10T00:14:37Z",
+"fiAt": "2026-12-10T00:29:18Z",
 "checked": "2026-12-10T00:00:00Z"
 }
