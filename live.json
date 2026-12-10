@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-10T07:51:47Z",
+"updated": "2026-12-10T07:57:16Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -8,16 +8,100 @@
 "affarsvarlden": "HTTPError: HTTP Error 404: Not Found (https://www.affarsvarlden.se/rss)",
 "borsvarlden": "HTTPError: HTTP Error 404: Not Found (https://borsvarlden.com/feed.xml)",
 "gnews-ratings": "ok 11 from https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-target": "HTTPError: HTTP Error 429: Too Many Requests (https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv)",
+"gnews-target": "ok 9 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-upgrade": "ok 9 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-cover": "ok 9 from https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-cover": "ok 10 from https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-market": "ok 26 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
-"yahoo": "ok 17",
-"fi-insiders": "TimeoutError: The read operation timed out",
-"fi-shorts": "ok 331"
+"yahoo": "ok 17"
 },
 "news": [
+{
+"id": "a2d002828c72",
+"title": "Norska konkurrensmyndigheten överväger att stoppa Telias nätsamarbete med Lyse",
+"url": "https://www.placera.se/telegram/telia-company-norska-konkurrensmyndigheten-overvager-att-stoppa-telias-natsamarbete-med-lyse-20261210",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-10T07:55:52Z",
+"seen": "2026-12-10T07:57:16Z",
+"companies": [
+"Telia Company"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Telia Company": 0
+}
+},
+{
+"id": "48a49bc22cfb",
+"title": "Swedbank bedömer att svensk BNP-tillväxt kan ha nått toppen",
+"url": "https://www.placera.se/telegram/swedbank-bedomer-att-svensk-bnp-tillvaxt-kan-ha-natt-toppen-20261210",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-10T07:53:52Z",
+"seen": "2026-12-10T07:57:16Z",
+"companies": [
+"Swedbank A"
+],
+"kind": "news",
+"cause": "News",
+"effect": -1,
+"effects": {
+"Swedbank A": -1
+}
+},
+{
+"id": "6efc8323a0ad",
+"title": "SB1 inleder bevakning av SKF Vertevo med köp och riktkurs 90 kronor",
+"url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOYUlBZGZGaTg4M0RJVFAwdWZVcWFQMGQ3NGprNnI1QjVmNTlsbFhybWtBT2NMS2wzV0VHTFFTbnlWSjh0Xy11VldNalpBbXdlbEhWZWIyMjE3YWxuelV2VkpKdU53RU11eG5JSDBMc2lqRmk1RnZTcDhpcVJlMmxLSHZqaGwwVnNvc2hDYjlDZUFzSzAxeWRZUl9jUzg4NlRZM1E?oc=5",
+"source": "Börsvärlden",
+"sourceId": "gnews-ratings",
+"time": "2026-12-10T07:53:00Z",
+"seen": "2026-12-10T07:57:16Z",
+"companies": [
+"SKF Vertevo",
+"SKF Vertevo A"
+],
+"kind": "news",
+"cause": "Analyst view",
+"effect": 0,
+"effects": {
+"SKF Vertevo": 0,
+"SKF Vertevo A": 0
+}
+},
+{
+"id": "8cd0098b9e01",
+"title": "HSBC höjer Biogen till behåll (minska)",
+"url": "https://www.placera.se/telegram/biogen-hsbc-hojer-biogen-till-behall-minska-bn-20261210",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-10T07:52:47Z",
+"seen": "2026-12-10T07:57:16Z",
+"companies": [
+"HSBC",
+"Biogen"
+],
+"summary": "HSBC upgraded Biogen to hold (from reduce).",
+"kind": "rating"
+},
+{
+"id": "b9cd33c24b2e",
+"title": "JP Morgan sänker UPS till undervikt (neutral), riktkurs 102 dollar (112)",
+"url": "https://www.placera.se/telegram/united-parcel-service-jp-morgan-sanker-ups-till-undervikt-neutral-riktkurs-102-dollar-112-bn-20261210",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-10T07:51:16Z",
+"seen": "2026-12-10T07:57:16Z",
+"companies": [
+"UPS",
+"United Parcel Service"
+],
+"summary": "JP Morgan cut UPS to underweight (from neutral), target 102 USD (was 112 USD).",
+"kind": "rating"
+},
 {
 "id": "f8597b98a56d",
 "title": "Stockholmsbörsen väntas sjunka inledningsvis, Stillfront säljer tillgångar till Embracer",
@@ -203,6 +287,24 @@
 }
 },
 {
+"id": "ca9c0f9e764b",
+"title": "SLUTFÖRT BORRNING HAVERI, SYNLIGT GULD, ANALYS FÖLJER",
+"url": "https://www.placera.se/telegram/mahvie-minerals-slutfort-borrning-haveri-synligt-guld-analys-foljer-20261210",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-10T07:41:17Z",
+"seen": "2026-12-10T07:57:16Z",
+"companies": [
+"Mahvie Minerals"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Mahvie Minerals": 0
+}
+},
+{
 "id": "f9e45a43454a",
 "title": "Lannebo Investment Grade ökade 0,8 procent i november - tog in Arla i portföljen",
 "url": "https://www.placera.se/telegram/lannebo-investment-grade-a-lannebo-investment-grade-okade-0-8-procent-i-november-tog-in-arla-i-portfoljen-20261210",
@@ -219,6 +321,20 @@
 "effects": {
 "Öhman Investment Grade A": 1
 }
+},
+{
+"id": "eecde61912ab",
+"title": "REPRESENTANTHUSET HAR RÖSTAT FÖR UNDVIKA NEDSTÄNGNING AV STATEN",
+"url": "https://www.placera.se/telegram/usa-representanthuset-har-rostat-for-undvika-nedstangning-av-staten-20261210",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-10T07:38:57Z",
+"seen": "2026-12-10T07:57:16Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": -1,
+"effects": {}
 },
 {
 "id": "0a0ad793d45c",
@@ -588,6 +704,24 @@
 "effects": {
 "Obducat PREF B": 1,
 "Obducat": 1
+}
+},
+{
+"id": "18615db81a6d",
+"title": "Bufab höjer lönsamhetsmål",
+"url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1QTTRjLV9ROWlBUEl3V3AxMC1MalNkTzFRR2VUUVR3Xy16RHNFUXRic2t2aUJKdWFiTlhmdm5KVXpua2puS1V3OUkyTFMtUnQwYXc?oc=5",
+"source": "EFN",
+"sourceId": "gnews-target",
+"time": "2026-12-10T07:18:12Z",
+"seen": "2026-12-10T07:57:16Z",
+"companies": [
+"Bufab"
+],
+"kind": "news",
+"cause": "News",
+"effect": 1,
+"effects": {
+"Bufab": 1
 }
 },
 {
@@ -6678,146 +6812,6 @@
 "effect": 0,
 "effects": {
 "Engcon B": 0
-}
-},
-{
-"id": "addab461f385",
-"title": "Styrelseordförande i Orexo köper aktier för drygt 0,3 miljoner kronor (R)",
-"url": "https://www.placera.se/telegram/orexo-styrelseordforande-i-orexo-koper-aktier-for-drygt-0-3-miljoner-kronor-r-20261209",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-09T13:31:49Z",
-"seen": "2026-12-09T13:32:23Z",
-"companies": [
-"Orexo"
-],
-"kind": "news",
-"cause": "Deal or takeover",
-"effect": 0,
-"effects": {
-"Orexo": 0
-}
-},
-{
-"id": "9dbaa0fd6912",
-"title": "Google Signs First Commercial Quantum Computing Deal With MIT, Installation To Begin In 2027",
-"url": "https://stocktwits.com/news-articles/markets/equity/google-signs-first-commercial-quantum-computing-deal-with-mit-installation-to-begin-in-2027/cN5jDyLR9wK?.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-09T13:30:10Z",
-"seen": "2026-12-09T13:45:37Z",
-"companies": [
-"Alphabet"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Alphabet": 0
-}
-},
-{
-"id": "32252c000896",
-"title": "Leaked texts between Bill Gates and Elon Musk show Gates holds a $500M short position against Tesla — Musk confirms it",
-"url": "https://finance.yahoo.com/markets/stocks/articles/leaked-texts-between-bill-gates-133000433.html?.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-09T13:30:00Z",
-"seen": "2026-12-09T13:32:23Z",
-"companies": [
-"Tesla"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Tesla": 0
-}
-},
-{
-"id": "53314f5627ce",
-"title": "FI får besked först i februari om storbankernas brister",
-"url": "https://www.realtid.se/bors-finans/bank-fintech/fi-far-besked-forst-i-februari-om-storbankernas-brister/",
-"source": "Realtid (Finwire)",
-"sourceId": "realtid",
-"time": "2026-12-09T13:29:38Z",
-"seen": "2026-12-09T13:39:06Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {}
-},
-{
-"id": "d2ce7d2784ae",
-"title": "Styrelseordförande i Orexo köper aktier för nära 0,4 miljoner kronor",
-"url": "https://www.placera.se/telegram/orexo-styrelseordforande-i-orexo-koper-aktier-for-nara-0-4-miljoner-kronor-20261209",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-09T13:25:34Z",
-"seen": "2026-12-09T13:32:23Z",
-"companies": [
-"Orexo"
-],
-"kind": "news",
-"cause": "Deal or takeover",
-"effect": 0,
-"effects": {
-"Orexo": 0
-}
-},
-{
-"id": "39f29663e756",
-"title": "Roche förvärvar Progentos Therapeutics",
-"url": "https://www.placera.se/telegram/roche-forvarvar-progentos-therapeutics-20261209",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-09T13:23:31Z",
-"seen": "2026-12-09T13:25:58Z",
-"companies": [
-"Roche"
-],
-"kind": "news",
-"cause": "Deal or takeover",
-"effect": 0,
-"effects": {
-"Roche": 0
-}
-},
-{
-"id": "aadf32ed99b1",
-"title": "Update: Spotify to Cut 400 Jobs Amid Organizational Overhaul",
-"url": "https://finance.yahoo.com/media-advertising/articles/spotify-cut-400-jobs-amid-132303673.html?.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-09T13:23:03Z",
-"seen": "2026-12-09T13:32:23Z",
-"companies": [
-"Spotify"
-],
-"kind": "news",
-"cause": "News",
-"effect": -1,
-"effects": {
-"Spotify": -1
-}
-},
-{
-"id": "2461685abec5",
-"title": "SKA GÖRA ÖVERSYN AV TIDSPLAN FÖR NYA STÅLVERKET I LULEÅ (NY)",
-"url": "https://www.placera.se/telegram/ssab-ska-gora-oversyn-av-tidsplan-for-nya-stalverket-i-lulea-ny-20261209",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-09T13:22:53Z",
-"seen": "2026-12-09T13:39:06Z",
-"companies": [
-"SSAB B"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"SSAB B": 0
 }
 }
 ],
