@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-10T21:09:26Z",
+"updated": "2026-12-10T21:14:32Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -11,11 +11,9 @@
 "gnews-target": "ok 9 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-upgrade": "ok 9 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-cover": "ok 9 from https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-market": "ok 25 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-market": "ok 26 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
-"yahoo": "ok 18",
-"fi-insiders": "ok 50",
-"fi-shorts": "HTTPError: HTTP Error 404: Not Found"
+"yahoo": "ok 18"
 },
 "news": [
 {
@@ -6523,6 +6521,27 @@
 }
 },
 {
+"id": "1045266b65bc",
+"title": "HSBC höjer Pfizer till köp (behåll), riktkurs 35 dollar (30)",
+"url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE0wQzR0RXNFanF0RkJxSVB3WGpTYjYzRVBjWUpISHRCMHFPUktNWjNUZlJiUE5ROGhKQ2lDZ0dwdk01M3NzbUpxbkoxZWF5Z3hMQm5xdVpCU25SZ2dMZDBr?oc=5",
+"source": "Aktiellt",
+"sourceId": "gnews-upgrade",
+"time": "2026-12-10T08:15:01Z",
+"seen": "2026-12-10T21:14:32Z",
+"companies": [
+"HSBC",
+"Pfizer"
+],
+"summary": "HSBC upgraded Pfizer to buy (from hold), target 35 USD (was 30 USD). The share is at 28.4 USD, 23% below the target.",
+"kind": "rating",
+"cause": "Analyst rating",
+"effect": 1,
+"effects": {
+"HSBC": 1,
+"Pfizer": 1
+}
+},
+{
 "id": "77b5a647724c",
 "title": "Ljusröd börsöppning i Stockholm efter Fed-höjning",
 "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9VSHpDVjF2amZNMkhrMVZiLXJMMmtaUS1xUTZacGpKTkxtTGFOMUhzdWJhWWZ2bHRIQ1gwTWg5aVdzQ1BJVkJOSTZaamgzenFuM0FtTlhEZEtqTVFSU3NuTzJTWkFZeUZvdGVEOXdQbXVvUQ?oc=5",
@@ -6801,20 +6820,6 @@
 "cause": "News",
 "effect": 0,
 "effects": {}
-},
-{
-"id": "029887bee1ba",
-"title": "Brasilien lämnar styrräntan som väntat oförändrad vid 13,75 procent",
-"url": "https://www.placera.se/telegram/brasilien-lamnar-styrrantan-som-vantat-oforandrad-vid-13-75-procent-20261210",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-10T07:57:32Z",
-"seen": "2026-12-10T08:02:09Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {}
 }
 ],
 "ratings": [
@@ -7070,8 +7075,8 @@
 "target": "35 USD",
 "date": "2026-12-10",
 "summary": "HSBC upgraded Pfizer to buy (from hold), target 35 USD (was 30 USD). The share is at 28.4 USD, 23% below the target.",
-"source": "Placera (Finwire)",
-"url": "https://www.placera.se/telegram/pfizer-hsbc-hojer-pfizer-till-kop-behall-riktkurs-35-dollar-30-bn-20261210"
+"source": "Aktiellt",
+"url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE0wQzR0RXNFanF0RkJxSVB3WGpTYjYzRVBjWUpISHRCMHFPUktNWjNUZlJiUE5ROGhKQ2lDZ0dwdk01M3NzbUpxbkoxZWF5Z3hMQm5xdVpCU25SZ2dMZDBr?oc=5"
 },
 {
 "id": "aaeb9abc5d60",
@@ -7416,7 +7421,7 @@
 "date": "2026-12-08",
 "summary": "Pareto Securities started covering SKF Vertevo with buy, target 80 kr.",
 "source": "Börsvärlden",
-"url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOelZ1bmktYnc1dDVKc2VtelpBd3NNZmlfLWtkczk4OXMwcXJ0TkhSbVJxMXZtMFhsMU9TeHFrUFJ6cVFUX2xkRHJyN2RNaWs1djFXanZTdUFESzlIU2FrTEdOV2tHYjFZdDJZN094YnQxZ2NYS1NrVmQ3V1pfcm03Vzd5aElOa1MwblQtQU1SYWJNN0tMZjFVQmpRay1DUG5tRzRUblZ3?oc=5"
+"url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNWGxmWXlQanlDTjBHVWxKclAyeUtMbnNTXzJYREpjb3p5LXRTX3AxOEpLUWdxcEZZODUxSE83YjQ0TkljQmV0Q0IydlpzOUZnODZPT3dyNlhJSjNrYzR1QmpDNzNPdnhNdUN4NDdFMTNzRlIwcUx6UmdXd3pSQXNXNWY2a2lvQzJzVG1heFNmS2RMZEhjamR1dkZZWFF3U0xCbVM1dmRuTWlVdms?oc=5"
 },
 {
 "id": "69f9389dc49d",
