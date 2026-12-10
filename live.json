@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-10T15:30:53Z",
+"updated": "2026-12-10T15:35:47Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -7,15 +7,31 @@
 "realtid": "ok 10 from https://www.realtid.se/feed/",
 "affarsvarlden": "HTTPError: HTTP Error 404: Not Found (https://www.affarsvarlden.se/rss)",
 "borsvarlden": "HTTPError: HTTP Error 404: Not Found (https://borsvarlden.com/feed.xml)",
-"gnews-ratings": "ok 13 from https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-target": "HTTPError: HTTP Error 429: Too Many Requests (https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv)",
+"gnews-ratings": "HTTPError: HTTP Error 429: Too Many Requests (https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv)",
+"gnews-target": "ok 10 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-upgrade": "ok 9 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-cover": "ok 9 from https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-market": "ok 33 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-market": "ok 34 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
-"yahoo": "ok 16"
+"yahoo": "ok 16",
+"fi-insiders": "ok 50",
+"fi-shorts": "ok 332"
 },
 "news": [
+{
+"id": "f68c69c17c7d",
+"title": "Amerikanska naturgaslager sjönk med 23 miljarder kubikfot i förra veckan, konsensus -28,50",
+"url": "https://www.placera.se/telegram/amerikanska-naturgaslager-sjonk-med-23-miljarder-kubikfot-i-forra-veckan-konsensus-28-50-20261210",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-10T15:30:22Z",
+"seen": "2026-12-10T15:35:47Z",
+"companies": [],
+"kind": "news",
+"cause": "Share move",
+"effect": -1,
+"effects": {}
+},
 {
 "id": "bee6875a4d63",
 "title": "USA viktiga bolag klockan 16.09 - Caterpillar faller 6,6 procent",
@@ -32,6 +48,42 @@
 "effect": -1,
 "effects": {
 "Caterpillar": -1
+}
+},
+{
+"id": "23ab6e0c6972",
+"title": "Nvidia CEO Jensen Huang Forfeited Up to $189 Million in Stock Awards and Takes $1 Salary on Affair Woes",
+"url": "https://www.ibtimes.com/nvidia-jensen-huang-one-dollar-salary-2028-3810735?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-10T15:24:52Z",
+"seen": "2026-12-10T15:35:47Z",
+"companies": [
+"Nvidia"
+],
+"kind": "news",
+"cause": "Management change",
+"effect": 0,
+"effects": {
+"Nvidia": 0
+}
+},
+{
+"id": "b7d4a54fcebe",
+"title": "Broadcom Rises 5% on 100% Growth Guide as Citi Says “Google Demand Is Increasing”",
+"url": "https://www.tikr.com/blog/broadcom-rises-5-on-100-growth-guide-as-citi-says-google-demand-is-increasing?ref=yahoofinance&tlnk=yf-261210-79757p7w&.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-10T15:22:37Z",
+"seen": "2026-12-10T15:35:47Z",
+"companies": [
+"Alphabet"
+],
+"kind": "news",
+"cause": "News",
+"effect": 1,
+"effects": {
+"Alphabet": 1
 }
 },
 {
@@ -68,6 +120,26 @@
 "effect": 0,
 "effects": {
 "Rusta": 0
+}
+},
+{
+"id": "dcb32b6ea1e5",
+"title": "Cognitive Analytics - Global Strategic Business Report 2026-2032: AWS, Google, IBM, Microsoft, and Oracle Reshape Enterprise Decisions",
+"url": "https://finance.yahoo.com/technology/ai/articles/cognitive-analytics-global-strategic-business-151800002.html?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-10T15:18:00Z",
+"seen": "2026-12-10T15:35:47Z",
+"companies": [
+"Microsoft",
+"Alphabet"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Microsoft": 0,
+"Alphabet": 0
 }
 },
 {
@@ -6575,71 +6647,6 @@
 "Stillfront": 0,
 "Embracer Group B": 0
 }
-},
-{
-"id": "d9dce6f7744e",
-"title": "Vail Resorts ökar ebitda-förlusten - upprepar helårsutsikter",
-"url": "https://www.placera.se/telegram/vail-resorts-okar-ebitda-forlusten-upprepar-helarsutsikter-20261210",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-10T05:36:11Z",
-"seen": "2026-12-10T05:38:40Z",
-"companies": [],
-"kind": "news",
-"cause": "Outlook",
-"effect": 0,
-"effects": {}
-},
-{
-"id": "61101c6b3985",
-"title": "Coca-Cola utser Rob Gehring till vice vd",
-"url": "https://www.placera.se/telegram/coca-cola-coca-cola-utser-rob-gehring-till-vice-vd-20261210",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-10T05:34:09Z",
-"seen": "2026-12-10T05:38:40Z",
-"companies": [
-"Coca-Cola"
-],
-"kind": "news",
-"cause": "Management change",
-"effect": 0,
-"effects": {
-"Coca-Cola": 0
-}
-},
-{
-"id": "2247516ceebe",
-"title": "Industriproduktionen i Nederländerna ökade i årstakt i oktober",
-"url": "https://www.placera.se/telegram/industriproduktionen-i-nederlanderna-okade-i-arstakt-i-oktober-20261210",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-10T05:30:11Z",
-"seen": "2026-12-10T05:33:34Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": 1,
-"effects": {}
-},
-{
-"id": "7d7aa3e1ab04",
-"title": "SEB höjer riktkursen för Beijer Alma till 380 kronor (352), upprepar köp",
-"url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA0YVBjb3JVbXNVWEhTdW1QWTNyMGw2OHdnNlhPTkM1THRBZktXcDYwbzctTU5zRWdmWU92bzBBRlU5b2dIWDR0a2dIMFJnLXhleEYxYnFNdk5EdE41T1Q0?oc=5",
-"source": "Aktiellt",
-"sourceId": "gnews-target",
-"time": "2026-12-10T05:29:53Z",
-"seen": "2026-12-10T05:33:34Z",
-"companies": [
-"Beijer Alma B"
-],
-"summary": "SEB raised its Beijer Alma target to 380 kr from 352 kr and still says buy. The share is at 332 kr, 14% below the target.",
-"kind": "rating",
-"cause": "Analyst rating",
-"effect": 1,
-"effects": {
-"Beijer Alma B": 1
-}
 }
 ],
 "ratings": [
@@ -7477,6 +7484,26 @@
 "dropped": [],
 "insiders": [
 {
+"id": "A004E4591",
+"published": "2026-12-10",
+"company": "Investor Aktiebolag",
+"person": "Christian Cederholm",
+"role": "CEO",
+"related": true,
+"kind": "Förvärv",
+"action": "bought",
+"instrument": "Investor AB ser. A",
+"type": "Aktie",
+"date": "2026-12-10",
+"volume": 750.0,
+"price": 404.9,
+"currency": "SEK",
+"amount": 303675,
+"status": "",
+"url": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Rapportsammanst%C3%A4llning/Index/A004E459-1?s%C3%B6kfunktion=Insyn",
+"name": "Investor B"
+},
+{
 "id": "A004E4581",
 "published": "2026-12-10",
 "company": "Investor Aktiebolag",
@@ -7735,6 +7762,26 @@
 "status": "",
 "url": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Rapportsammanst%C3%A4llning/Index/A004E447-1?s%C3%B6kfunktion=Insyn",
 "name": "Logistea B"
+},
+{
+"id": "A004E4601",
+"published": "2026-12-10",
+"company": "Goldsky Resource Corp.",
+"person": "Karl-Petter Torvaldsson",
+"role": "board member",
+"related": false,
+"kind": "Tilldelning",
+"action": "was given",
+"instrument": "Options entitling to sheres in issuer",
+"type": "Option",
+"date": "2026-12-07",
+"volume": 9000.0,
+"price": 2.39,
+"currency": "CAD",
+"amount": 21510,
+"status": "",
+"url": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Rapportsammanst%C3%A4llning/Index/A004E460-1?s%C3%B6kfunktion=Insyn",
+"name": "Goldsky Resource Corp"
 },
 {
 "id": "A004E4481",
@@ -10018,11 +10065,25 @@
 }
 ],
 "shorts": {
+"Seatwirl": {
+"pct": 0.3,
+"date": "2026-12-10",
+"issuer": "SeaTwirl AB (publ)",
+"prev": 0.21,
+"changed": "2026-12-10"
+},
 "Sivers Semiconductors": {
 "pct": 8.87,
 "date": "2026-12-09",
 "issuer": "Sivers Semiconductors AB",
 "prev": 9.09,
+"changed": "2026-12-10"
+},
+"Elekta B": {
+"pct": 15.2,
+"date": "2026-12-09",
+"issuer": "Elekta AB (publ)",
+"prev": 15.07,
 "changed": "2026-12-10"
 },
 "AAK": {
@@ -10427,13 +10488,6 @@
 "date": "2026-12-09",
 "issuer": "Essity Aktiebolag (publ)",
 "prev": 4.26,
-"changed": "2026-12-10"
-},
-"Elekta B": {
-"pct": 15.07,
-"date": "2026-12-09",
-"issuer": "Elekta AB (publ)",
-"prev": 15.16,
 "changed": "2026-12-10"
 },
 "Tele2 B": {
@@ -11324,11 +11378,6 @@
 "date": "2026-12-02",
 "issuer": "AFRY AB"
 },
-"Seatwirl": {
-"pct": 0.21,
-"date": "2026-12-02",
-"issuer": "SeaTwirl AB (publ)"
-},
 "G5 Entertainment": {
 "pct": 0.68,
 "date": "2026-12-01",
@@ -11936,6 +11985,22 @@
 }
 },
 "shortChanges": [
+{
+"id": "9032af1b96c8",
+"name": "Elekta B",
+"from": 15.07,
+"to": 15.2,
+"date": "2026-12-09",
+"seen": "2026-12-10T15:35:47Z"
+},
+{
+"id": "382249a7689c",
+"name": "Seatwirl",
+"from": 0.21,
+"to": 0.3,
+"date": "2026-12-10",
+"seen": "2026-12-10T15:35:47Z"
+},
 {
 "id": "c2df898c1552",
 "name": "Sivers Semiconductors",
@@ -14319,22 +14384,6 @@
 "to": 2.54,
 "date": "2026-12-08",
 "seen": "2026-12-09T10:02:32Z"
-},
-{
-"id": "42c584dd59a9",
-"name": "Skf Vertevo",
-"from": 4.95,
-"to": 4.44,
-"date": "2026-12-08",
-"seen": "2026-12-09T10:02:32Z"
-},
-{
-"id": "9c022790e6e2",
-"name": "Mildef",
-"from": 4.06,
-"to": 4.17,
-"date": "2026-12-08",
-"seen": "2026-12-09T10:02:32Z"
 }
 ],
 "analystCounts": {
@@ -14734,6 +14783,6 @@
 "sell": 0
 }
 },
-"fiAt": "2026-12-10T15:20:49Z",
+"fiAt": "2026-12-10T15:35:47Z",
 "checked": "2026-12-10T15:00:00Z"
 }
