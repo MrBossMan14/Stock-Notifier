@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-10T03:43:10Z",
+"updated": "2026-12-10T03:48:04Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -9,13 +9,33 @@
 "borsvarlden": "HTTPError: HTTP Error 404: Not Found (https://borsvarlden.com/feed.xml)",
 "gnews-ratings": "ok 10 from https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-target": "ok 10 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-upgrade": "HTTPError: HTTP Error 429: Too Many Requests (https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv)",
+"gnews-upgrade": "ok 8 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-cover": "ok 11 from https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-market": "ok 26 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
-"yahoo": "ok 16"
+"yahoo": "ok 16",
+"fi-insiders": "ok 50",
+"fi-shorts": "ok 331"
 },
 "news": [
+{
+"id": "55bb212c4b7e",
+"title": "Here's What $5,000 Invested in Nvidia Could Be Worth by the End of 2027",
+"url": "https://www.fool.com/investing/2026/12/09/here-s-what-usd5-000-invested-in-nvidia-could-be-worth-by-the-end-of-2027/?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-10T03:36:01Z",
+"seen": "2026-12-10T03:48:04Z",
+"companies": [
+"Nvidia"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Nvidia": 0
+}
+},
 {
 "id": "baf1bcd454a0",
 "title": "Is Space Exploration Technologies (SPCX) Undervalued After Tesla Halted Merger Talks?",
@@ -6878,30 +6898,6 @@
 "cause": "News",
 "effect": 0,
 "effects": {}
-},
-{
-"id": "d735680c5246",
-"title": "Di:s småbolagsportfölj tar in Wesports och Addnode, säljer Apotea och Asker",
-"url": "https://www.placera.se/telegram/ws-wesports-group-di-s-smabolagsportfolj-tar-in-wesports-och-addnode-saljer-apotea-och-asker-20261209",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-09T09:32:17Z",
-"seen": "2026-12-09T09:38:03Z",
-"companies": [
-"WeSports Group",
-"Apotea",
-"Asker Healthcare",
-"Addnode Group"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"WeSports Group": 0,
-"Apotea": 0,
-"Asker Healthcare": 0,
-"Addnode Group": 0
-}
 }
 ],
 "ratings": [
@@ -9729,6 +9725,13 @@
 }
 ],
 "shorts": {
+"Raysearch Laboratories": {
+"pct": 8.64,
+"date": "2026-12-09",
+"issuer": "RaySearch Laboratories AB (publ)",
+"prev": 8.75,
+"changed": "2026-12-10"
+},
 "Munters": {
 "pct": 7.79,
 "date": "2026-12-09",
@@ -10497,11 +10500,6 @@
 "pct": 2.15,
 "date": "2026-12-07",
 "issuer": "Hexagon Aktiebolag"
-},
-"Raysearch Laboratories": {
-"pct": 8.75,
-"date": "2026-12-07",
-"issuer": "RaySearch Laboratories AB (publ)"
 },
 "Dometic": {
 "pct": 3.16,
@@ -11560,6 +11558,14 @@
 }
 },
 "shortChanges": [
+{
+"id": "5f683e241b63",
+"name": "Raysearch Laboratories",
+"from": 8.75,
+"to": 8.64,
+"date": "2026-12-09",
+"seen": "2026-12-10T03:48:04Z"
+},
 {
 "id": "54a5ca5cfb85",
 "name": "Sedana Medical",
@@ -13618,6 +13624,6 @@
 "sell": 0
 }
 },
-"fiAt": "2026-12-10T03:33:07Z",
+"fiAt": "2026-12-10T03:48:04Z",
 "checked": "2026-12-10T03:00:00Z"
 }
