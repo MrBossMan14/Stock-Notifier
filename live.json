@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-10T17:24:50Z",
+"updated": "2026-12-10T17:29:43Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -13,7 +13,9 @@
 "gnews-cover": "ok 9 from https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-market": "ok 34 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
-"yahoo": "ok 20"
+"yahoo": "ok 20",
+"fi-insiders": "ok 50",
+"fi-shorts": "HTTPError: HTTP Error 404: Not Found"
 },
 "news": [
 {
@@ -47,6 +49,42 @@
 "cause": "News",
 "effect": 0,
 "effects": {}
+},
+{
+"id": "5acab907d2a3",
+"title": "Tesla’s FSD Has a “Good Chance” at EU Approval Within Days, Says Germany’s Transport Minister. Time to Buy?",
+"url": "https://www.tikr.com/blog/teslas-fsd-has-a-good-chance-at-eu-approval-within-days-says-germanys-transport-minister-time-to-buy?ref=yahoofinance&tlnk=yf-261210-hf39mc49&.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-10T17:12:11Z",
+"seen": "2026-12-10T17:29:43Z",
+"companies": [
+"Tesla"
+],
+"kind": "news",
+"cause": "Approval or launch",
+"effect": 1,
+"effects": {
+"Tesla": 1
+}
+},
+{
+"id": "276ae15a9c7f",
+"title": "Musk Credits Meta With “Niagara Falls Levels of Free Cash Flow.” Can It Fund Its AI Build Without Debt?",
+"url": "https://www.tikr.com/blog/musk-credits-meta-with-niagara-falls-levels-of-free-cash-flow-can-it-fund-its-ai-build-without-debt?ref=yahoofinance&tlnk=yf-261210-qpqf8rcm&.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-10T17:06:20Z",
+"seen": "2026-12-10T17:29:43Z",
+"companies": [
+"Meta"
+],
+"kind": "news",
+"cause": "Share move",
+"effect": -1,
+"effects": {
+"Meta": -1
+}
 },
 {
 "id": "7f14180f16da",
@@ -403,7 +441,6 @@
 "seen": "2026-12-10T17:00:15Z",
 "companies": [
 "Nokia",
-"Telia Company",
 "Pandora",
 "Ørsted",
 "A.P. Møller-Mærsk B",
@@ -418,7 +455,6 @@
 "effect": -1,
 "effects": {
 "Nokia": -1,
-"Telia Company": -1,
 "Pandora": -1,
 "Ørsted": -1,
 "A.P. Møller-Mærsk B": -1,
@@ -541,15 +577,11 @@
 "sourceId": "placera-wire",
 "time": "2026-12-10T16:16:39Z",
 "seen": "2026-12-10T17:00:15Z",
-"companies": [
-"Byggmästare Anders J Ahlström Holding B"
-],
+"companies": [],
 "kind": "news",
 "cause": "Management change",
 "effect": 0,
-"effects": {
-"Byggmästare Anders J Ahlström Holding B": 0
-}
+"effects": {}
 },
 {
 "id": "bceda3d2c56e",
@@ -573,15 +605,11 @@
 "sourceId": "placera-wire",
 "time": "2026-12-10T16:09:35Z",
 "seen": "2026-12-10T17:00:15Z",
-"companies": [
-"Bufab"
-],
+"companies": [],
 "kind": "news",
 "cause": "Management change",
 "effect": 0,
-"effects": {
-"Bufab": 0
-}
+"effects": {}
 },
 {
 "id": "9f7490b8ab71",
@@ -591,17 +619,11 @@
 "sourceId": "placera-wire",
 "time": "2026-12-10T16:08:38Z",
 "seen": "2026-12-10T17:00:15Z",
-"companies": [
-"Midsona A",
-"Midsona"
-],
+"companies": [],
 "kind": "news",
 "cause": "News",
 "effect": 0,
-"effects": {
-"Midsona A": 0,
-"Midsona": 0
-}
+"effects": {}
 },
 {
 "id": "7bdaab98b9a8",
@@ -647,15 +669,11 @@
 "sourceId": "placera-wire",
 "time": "2026-12-10T16:04:51Z",
 "seen": "2026-12-10T17:00:15Z",
-"companies": [
-"Paxman"
-],
+"companies": [],
 "kind": "news",
 "cause": "New order",
 "effect": 1,
-"effects": {
-"Paxman": 1
-}
+"effects": {}
 },
 {
 "id": "7c7c3748fbc6",
@@ -665,17 +683,11 @@
 "sourceId": "placera-wire",
 "time": "2026-12-10T16:04:22Z",
 "seen": "2026-12-10T17:00:15Z",
-"companies": [
-"Midsona A",
-"Midsona"
-],
+"companies": [],
 "kind": "news",
 "cause": "Deal or takeover",
 "effect": 0,
-"effects": {
-"Midsona A": 0,
-"Midsona": 0
-}
+"effects": {}
 },
 {
 "id": "63a25e843166",
@@ -685,17 +697,11 @@
 "sourceId": "placera-wire",
 "time": "2026-12-10T16:03:20Z",
 "seen": "2026-12-10T17:00:15Z",
-"companies": [
-"Midsona A",
-"Midsona"
-],
+"companies": [],
 "kind": "news",
 "cause": "News",
 "effect": 0,
-"effects": {
-"Midsona A": 0,
-"Midsona": 0
-}
+"effects": {}
 },
 {
 "id": "a2d42b7bbc0f",
@@ -902,6 +908,20 @@
 "companies": [],
 "kind": "news",
 "cause": "Share move",
+"effect": -1,
+"effects": {}
+},
+{
+"id": "f5a8de0a3170",
+"title": "Börsnedgångarna tilltar i Stockholm och New York",
+"url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE4xcDFndmt2VVpPNkFtbGRvZTBCakRTYUR6cHpXc0NpVVZLZXYzWWxBTFNDejdzcmZMNGwtTV9CRUg5Wm1MTHduMW1XUlZMalhRcnR2QlhMZG9kOGNLSWVGRy1BanBZNEVFR2hrX0E2NXBiWkFKMllESzExMlQ?oc=5",
+"source": "DI",
+"sourceId": "gnews-market",
+"time": "2026-12-10T15:29:29Z",
+"seen": "2026-12-10T17:29:43Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
 "effect": -1,
 "effects": {}
 },
@@ -6745,52 +6765,6 @@
 "cause": "News",
 "effect": 0,
 "effects": {}
-},
-{
-"id": "d6a35d35f991",
-"title": "Vart sjätte tyskt hushåll använder smarta energisystem",
-"url": "https://www.placera.se/telegram/vart-sjatte-tyskt-hushall-anvander-smarta-energisystem-20261210",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-10T07:10:42Z",
-"seen": "2026-12-10T07:36:19Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {}
-},
-{
-"id": "aa032132f4e4",
-"title": "HÖJER MARGINALMÅL TILL ÖVER 17% SENAST 2030 (TID 14%) (NY)",
-"url": "https://www.placera.se/telegram/bufab-hojer-marginalmal-till-over-17-senast-2030-tid-14-ny-20261210",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-10T07:10:33Z",
-"seen": "2026-12-10T07:36:19Z",
-"companies": [
-"Bufab"
-],
-"kind": "news",
-"cause": "News",
-"effect": 1,
-"effects": {
-"Bufab": 1
-}
-},
-{
-"id": "df37a740ec8f",
-"title": "Underskott i Litauens handelsbalans på 0,51 miljarder euro i oktober",
-"url": "https://www.placera.se/telegram/underskott-i-litauens-handelsbalans-pa-0-51-miljarder-euro-i-oktober-20261210",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-10T07:10:24Z",
-"seen": "2026-12-10T07:36:19Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {}
 }
 ],
 "ratings": [
@@ -6805,7 +6779,7 @@
 "rating": "repeats",
 "target": "380 kr",
 "date": "2026-12-10",
-"summary": "SEB raised its Beijer Alma target to 380 kr from 352 kr and still says buy. The share is at 332 kr, 14% below the target.",
+"summary": "SEB raised its Beijer Alma target to 380 kr from 352 kr and still says buy. The share is at 329 kr, 16% below the target.",
 "source": "Aktiellt",
 "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA0YVBjb3JVbXNVWEhTdW1QWTNyMGw2OHdnNlhPTkM1THRBZktXcDYwbzctTU5zRWdmWU92bzBBRlU5b2dIWDR0a2dIMFJnLXhleEYxYnFNdk5EdE41T1Q0?oc=5"
 },
@@ -15087,6 +15061,6 @@
 "sell": 0
 }
 },
-"fiAt": "2026-12-10T17:14:58Z",
+"fiAt": "2026-12-10T17:29:43Z",
 "checked": "2026-12-10T17:00:00Z"
 }
