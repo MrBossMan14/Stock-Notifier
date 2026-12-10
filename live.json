@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-10T10:05:36Z",
+"updated": "2026-12-10T10:10:33Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -7,15 +7,53 @@
 "realtid": "ok 10 from https://www.realtid.se/feed/",
 "affarsvarlden": "HTTPError: HTTP Error 404: Not Found (https://www.affarsvarlden.se/rss)",
 "borsvarlden": "HTTPError: HTTP Error 404: Not Found (https://borsvarlden.com/feed.xml)",
-"gnews-ratings": "ok 11 from https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-ratings": "ok 12 from https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-target": "ok 8 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-upgrade": "HTTPError: HTTP Error 429: Too Many Requests (https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv)",
+"gnews-upgrade": "ok 7 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-cover": "ok 10 from https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-market": "ok 26 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
-"yahoo": "ok 18"
+"yahoo": "ok 18",
+"fi-insiders": "ok 50",
+"fi-shorts": "ok 331"
 },
 "news": [
+{
+"id": "a5c837ad2223",
+"title": "Lannebo Hälsa och Ny Teknik ökade 3,7 procent i november - Camurus, Sectra och Egetis Therapeutics bidrog mest",
+"url": "https://www.placera.se/telegram/lannebo-halsa-och-ny-teknik-a-lannebo-halsa-och-ny-teknik-okade-3-7-procent-i-november-camurus-sectra-och-egetis-therapeutics-bidrog-mest-20261210",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-10T10:10:01Z",
+"seen": "2026-12-10T10:10:33Z",
+"companies": [
+"Camurus",
+"Sectra B",
+"Öhman Hälsa och Ny Teknik A"
+],
+"kind": "news",
+"cause": "News",
+"effect": 1,
+"effects": {
+"Camurus": 0,
+"Sectra B": 0,
+"Öhman Hälsa och Ny Teknik A": 1
+}
+},
+{
+"id": "969d45c3d2da",
+"title": "Carnegie dubblade riktkursen – sedan rasade Hansa",
+"url": "https://www.placera.se/nyheter/carnegie-dubblade-riktkursen-sedan-rasade-hansa-2026-12-10",
+"source": "Placera",
+"sourceId": "placera",
+"time": "2026-12-10T10:08:57Z",
+"seen": "2026-12-10T10:10:33Z",
+"companies": [],
+"kind": "news",
+"cause": "Analyst view",
+"effect": -1,
+"effects": {}
+},
 {
 "id": "b5bbc0ad5fb7",
 "title": "Mestadels nedåt på basmetallmarknaden - kopparpriset sjunker 1,3 procent",
@@ -28,6 +66,20 @@
 "kind": "news",
 "cause": "Share move",
 "effect": -1,
+"effects": {}
+},
+{
+"id": "b39fe4594332",
+"title": "Spararna lämnar Nordamerikafonder – företagsobligationer lockar",
+"url": "https://www.realtid.se/spara-placera/spararna-lamnar-nordamerikafonder-foretagsobligationer-lockar/",
+"source": "Realtid (Finwire)",
+"sourceId": "realtid",
+"time": "2026-12-10T10:01:50Z",
+"seen": "2026-12-10T10:10:33Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": 0,
 "effects": {}
 },
 {
@@ -111,6 +163,24 @@
 "cause": "Outlook",
 "effect": 1,
 "effects": {}
+},
+{
+"id": "7de3c903d536",
+"title": "MILENA SOHLÉN UTSEDD TILL NY VD",
+"url": "https://www.placera.se/telegram/ngs-milena-sohlen-utsedd-till-ny-vd-20261210",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-10T09:51:21Z",
+"seen": "2026-12-10T10:10:33Z",
+"companies": [
+"NGS Group"
+],
+"kind": "news",
+"cause": "Management change",
+"effect": 0,
+"effects": {
+"NGS Group": 0
+}
 },
 {
 "id": "9e27dcea4dd2",
@@ -792,6 +862,20 @@
 "sourceId": "realtid",
 "time": "2026-12-10T09:06:11Z",
 "seen": "2026-12-10T09:55:26Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": -1,
+"effects": {}
+},
+{
+"id": "8c8811d5c77a",
+"title": "Ska sänka ditt elpris med 20 procent – Bredbands-Jonas är tillbaka",
+"url": "https://www.realtid.se/fastigheter/bredbands-jonas-ar-tillbaka-vill-sanka-ditt-elpris-med-20-procent/",
+"source": "Realtid (Finwire)",
+"sourceId": "realtid",
+"time": "2026-12-10T09:06:11Z",
+"seen": "2026-12-10T10:10:33Z",
 "companies": [],
 "kind": "news",
 "cause": "News",
@@ -6693,116 +6777,6 @@
 "cause": "News",
 "effect": 0,
 "effects": {}
-},
-{
-"id": "ca0d813eb2ff",
-"title": "Stockholmsbörsen återhämtade sig till plus",
-"url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPbGJzbThRZ0JKMG1EMkRqQ3l4aWR5NjlqUjd6REEyLTRDUWpFUm5ZUExzTC1vWUlQM3pPZXNXODBJSV9lRGN4Y2RPT3QydTlOOURIZ1BTdzBzeWN4VS15VzVvZDlVSWV6ZTBMR1BmdTNTaExxVldMWkNxNU5UemlQRlJsdWxMTWI3a1NieElHRQ?oc=5",
-"source": "Ålandstidningen",
-"sourceId": "gnews-market",
-"time": "2026-12-09T16:38:38Z",
-"seen": "2026-12-09T20:10:45Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": 1,
-"effects": {}
-},
-{
-"id": "82a30d18620f",
-"title": "Google Quantum Computing Push Advances With MIT Deal. Why It Matters.",
-"url": "https://finance.yahoo.com/m/79c852c7-05ce-3f77-948b-56db08fce258/google-quantum-computing-push.html?.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-09T16:38:06Z",
-"seen": "2026-12-09T17:05:22Z",
-"companies": [
-"Alphabet"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Alphabet": 0
-}
-},
-{
-"id": "61c54c2fe0aa",
-"title": "Noba Bank emitterar seniora obligationer i svenska och norska kronor",
-"url": "https://www.placera.se/telegram/noba-bank-noba-bank-emitterar-seniora-obligationer-i-svenska-och-norska-kronor-20261209",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-09T16:37:20Z",
-"seen": "2026-12-09T17:05:22Z",
-"companies": [
-"NOBA"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"NOBA": 0
-}
-},
-{
-"id": "9f595f99c83c",
-"title": "UPPGÅNG TOG FART PÅ EFTERMIDDAGEN, OMXS30 +0,3%",
-"url": "https://www.placera.se/telegram/borsen-uppgang-tog-fart-pa-eftermiddagen-omxs30-0-3-20261209",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-09T16:35:25Z",
-"seen": "2026-12-09T17:05:22Z",
-"companies": [
-"Addtech B",
-"SSAB B",
-"Telia Company",
-"Munters",
-"Lundin Gold",
-"Securitas B",
-"Tele2 B",
-"Devyser Diagnostics",
-"Inwido",
-"Storytel B",
-"Lyko",
-"Swedish Orphan Biovitrum",
-"Atrium Ljungberg B"
-],
-"kind": "news",
-"cause": "News",
-"effect": 1,
-"effects": {
-"Addtech B": 1,
-"SSAB B": 1,
-"Telia Company": 1,
-"Munters": 1,
-"Lundin Gold": 1,
-"Securitas B": 1,
-"Tele2 B": 1,
-"Devyser Diagnostics": 1,
-"Inwido": 1,
-"Storytel B": 1,
-"Lyko": 1,
-"Swedish Orphan Biovitrum": 1,
-"Atrium Ljungberg B": 1
-}
-},
-{
-"id": "20c3cc4f04c7",
-"title": "Is Nvidia a Millionaire-Maker Stock After Its 43% Pullback?",
-"url": "https://www.fool.com/investing/2026/12/09/is-nvidia-a-millionaire-maker-stock-after-its-43-pullback/?.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-09T16:35:02Z",
-"seen": "2026-12-09T17:05:22Z",
-"companies": [
-"Nvidia"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Nvidia": 0
-}
 }
 ],
 "ratings": [
@@ -7624,6 +7598,66 @@
 ],
 "dropped": [],
 "insiders": [
+{
+"id": "A004E4531",
+"published": "2026-12-10",
+"company": "Absolent Air Care Group AB",
+"person": "Rene Joppi",
+"role": "insider",
+"related": false,
+"kind": "Förvärv",
+"action": "bought",
+"instrument": "Absolent Air Care Group AB",
+"type": "Aktie",
+"date": "2026-12-10",
+"volume": 1500.0,
+"price": 181.0,
+"currency": "SEK",
+"amount": 271500,
+"status": "",
+"url": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Rapportsammanst%C3%A4llning/Index/A004E453-1?s%C3%B6kfunktion=Insyn",
+"name": "Absolent Air Care"
+},
+{
+"id": "A004E4541",
+"published": "2026-12-10",
+"company": "Skanska AB",
+"person": "Åsa Söderström Winberg",
+"role": "board member",
+"related": true,
+"kind": "Förvärv",
+"action": "bought",
+"instrument": "Skanska AB ser. B",
+"type": "Aktie",
+"date": "2026-12-10",
+"volume": 2000.0,
+"price": 323.05,
+"currency": "SEK",
+"amount": 646100,
+"status": "",
+"url": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Rapportsammanst%C3%A4llning/Index/A004E454-1?s%C3%B6kfunktion=Insyn",
+"name": "Skanska B"
+},
+{
+"id": "A004E4541",
+"published": "2026-12-10",
+"company": "Skanska AB",
+"person": "Åsa Söderström Winberg",
+"role": "board member",
+"related": true,
+"kind": "Avyttring",
+"action": "sold",
+"instrument": "Skanska AB ser. B",
+"type": "Aktie",
+"date": "2026-12-10",
+"volume": 2000.0,
+"price": 324.7,
+"currency": "SEK",
+"amount": 649400,
+"status": "",
+"url": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Rapportsammanst%C3%A4llning/Index/A004E454-1?s%C3%B6kfunktion=Insyn",
+"name": "Skanska B"
+},
 {
 "id": "A004E4511",
 "published": "2026-12-10",
@@ -10026,11 +10060,11 @@
 }
 ],
 "shorts": {
-"Boliden": {
-"pct": 3.69,
+"AAK": {
+"pct": 7.62,
 "date": "2026-12-09",
-"issuer": "Boliden AB",
-"prev": 3.52,
+"issuer": "AAK AB (publ)",
+"prev": 7.51,
 "changed": "2026-12-10"
 },
 "EQT": {
@@ -10047,18 +10081,18 @@
 "prev": 0.93,
 "changed": "2026-12-10"
 },
-"Husqvarna B": {
-"pct": 4.41,
-"date": "2026-12-09",
-"issuer": "Husqvarna AB",
-"prev": 4.5,
+"Indutrade": {
+"pct": 1.69,
+"date": "2026-12-04",
+"issuer": "Indutrade Aktiebolag",
+"prev": 1.79,
 "changed": "2026-12-10"
 },
-"Lifco B": {
-"pct": 3.72,
+"Sivers Semiconductors": {
+"pct": 9.16,
 "date": "2026-12-09",
-"issuer": "Lifco AB (publ)",
-"prev": 3.77,
+"issuer": "Sivers Semiconductors AB",
+"prev": 9.22,
 "changed": "2026-12-10"
 },
 "New Wave": {
@@ -10066,6 +10100,13 @@
 "date": "2026-12-09",
 "issuer": "New Wave Group AB",
 "prev": 7.88,
+"changed": "2026-12-10"
+},
+"Boliden": {
+"pct": 3.59,
+"date": "2026-12-09",
+"issuer": "Boliden AB",
+"prev": 3.69,
 "changed": "2026-12-10"
 },
 "Rvrc": {
@@ -10103,18 +10144,18 @@
 "prev": 0.1,
 "changed": "2026-12-10"
 },
+"Lifco B": {
+"pct": 3.73,
+"date": "2026-12-09",
+"issuer": "Lifco AB (publ)",
+"prev": 3.72,
+"changed": "2026-12-10"
+},
 "Xspray Pharma": {
 "pct": 1.32,
 "date": "2026-12-10",
 "issuer": "Xspray Pharma AB (publ)",
 "prev": 1.01,
-"changed": "2026-12-10"
-},
-"AAK": {
-"pct": 7.51,
-"date": "2026-12-09",
-"issuer": "AAK AB (publ)",
-"prev": 7.41,
 "changed": "2026-12-10"
 },
 "Intrum": {
@@ -10192,13 +10233,6 @@
 "date": "2026-12-09",
 "issuer": "Hexagon Aktiebolag",
 "prev": 2.15,
-"changed": "2026-12-10"
-},
-"Sivers Semiconductors": {
-"pct": 9.22,
-"date": "2026-12-09",
-"issuer": "Sivers Semiconductors AB",
-"prev": 9.12,
 "changed": "2026-12-10"
 },
 "Note": {
@@ -10701,13 +10735,6 @@
 "prev": 4.06,
 "changed": "2026-12-09"
 },
-"Indutrade": {
-"pct": 1.79,
-"date": "2026-12-08",
-"issuer": "Indutrade Aktiebolag",
-"prev": 1.69,
-"changed": "2026-12-09"
-},
 "Addtech B": {
 "pct": 2.21,
 "date": "2026-12-02",
@@ -10735,6 +10762,13 @@
 "issuer": "Trelleborg AB",
 "prev": 1.03,
 "changed": "2026-12-09"
+},
+"Husqvarna B": {
+"pct": 4.5,
+"date": "2026-12-08",
+"issuer": "Husqvarna AB",
+"prev": 4.41,
+"changed": "2026-12-10"
 },
 "Volvo Car B": {
 "pct": 4.23,
@@ -11885,6 +11919,54 @@
 }
 },
 "shortChanges": [
+{
+"id": "a60d97ff1b7b",
+"name": "Husqvarna B",
+"from": 4.41,
+"to": 4.5,
+"date": "2026-12-08",
+"seen": "2026-12-10T10:10:33Z"
+},
+{
+"id": "fbb86bd6d92c",
+"name": "Lifco B",
+"from": 3.72,
+"to": 3.73,
+"date": "2026-12-09",
+"seen": "2026-12-10T10:10:33Z"
+},
+{
+"id": "59acaaa069da",
+"name": "Boliden",
+"from": 3.69,
+"to": 3.59,
+"date": "2026-12-09",
+"seen": "2026-12-10T10:10:33Z"
+},
+{
+"id": "bef6a875ed71",
+"name": "Sivers Semiconductors",
+"from": 9.22,
+"to": 9.16,
+"date": "2026-12-09",
+"seen": "2026-12-10T10:10:33Z"
+},
+{
+"id": "edbeeaf576ae",
+"name": "Indutrade",
+"from": 1.79,
+"to": 1.69,
+"date": "2026-12-04",
+"seen": "2026-12-10T10:10:33Z"
+},
+{
+"id": "5397e537c50d",
+"name": "AAK",
+"from": 7.51,
+"to": 7.62,
+"date": "2026-12-09",
+"seen": "2026-12-10T10:10:33Z"
+},
 {
 "id": "a119937544a0",
 "name": "Electrolux B",
@@ -14219,6 +14301,6 @@
 "sell": 0
 }
 },
-"fiAt": "2026-12-10T09:55:26Z",
+"fiAt": "2026-12-10T10:10:33Z",
 "checked": "2026-12-10T10:00:00Z"
 }
