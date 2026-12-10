@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-10T23:09:28Z",
+"updated": "2026-12-10T23:14:19Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -8,12 +8,14 @@
 "affarsvarlden": "HTTPError: HTTP Error 404: Not Found (https://www.affarsvarlden.se/rss)",
 "borsvarlden": "HTTPError: HTTP Error 404: Not Found (https://borsvarlden.com/feed.xml)",
 "gnews-ratings": "ok 10 from https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-target": "ok 8 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-target": "ok 10 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-upgrade": "ok 9 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-cover": "ok 9 from https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-market": "ok 26 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
-"yahoo": "ok 17"
+"yahoo": "ok 17",
+"fi-insiders": "ok 50",
+"fi-shorts": "ok 332"
 },
 "news": [
 {
@@ -654,15 +656,11 @@
 "sourceId": "placera-wire",
 "time": "2026-12-10T19:30:33Z",
 "seen": "2026-12-10T19:59:08Z",
-"companies": [
-"Nvidia"
-],
+"companies": [],
 "kind": "news",
 "cause": "News",
 "effect": 0,
-"effects": {
-"Nvidia": 0
-}
+"effects": {}
 },
 {
 "id": "56dfe329417f",
@@ -880,25 +878,11 @@
 "sourceId": "placera-wire",
 "time": "2026-12-10T18:33:14Z",
 "seen": "2026-12-10T18:52:15Z",
-"companies": [
-"Broadcom",
-"Caterpillar",
-"Anthropic",
-"Adobe",
-"Ciena",
-"Anthropic PBC"
-],
+"companies": [],
 "kind": "news",
 "cause": "News",
 "effect": -1,
-"effects": {
-"Broadcom": -1,
-"Caterpillar": -1,
-"Anthropic": -1,
-"Adobe": -1,
-"Ciena": -1,
-"Anthropic PBC": -1
-}
+"effects": {}
 },
 {
 "id": "ba708e1022d2",
@@ -1309,6 +1293,20 @@
 }
 },
 {
+"id": "f1f44451c969",
+"title": "Analytikernas val: Fem färska köptips inför 2027",
+"url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQYkQ3bHhpS0xGQ0VRbTd6Nkp2T2pSNVU4OHFsVWhVRkxMM0NDWkRaaFk1Rkl4Z2kyVzVIRVlzanlLb0toRHRQVXJjN0FpdllCOGJNYXdUUWhySlNDcFJLWTZNNjI3MUs4MHZHTTNGTjZkTWxlaGNEU2VUWVVHNDFBUGdwV29SQXpDRDhVcA?oc=5",
+"source": "Börskollen",
+"sourceId": "gnews-market",
+"time": "2026-12-10T17:00:00Z",
+"seen": "2026-12-10T23:14:19Z",
+"companies": [],
+"kind": "news",
+"cause": "Analyst view",
+"effect": 0,
+"effects": {}
+},
+{
 "id": "7f14180f16da",
 "title": "SpaceX Tried to Buy Tesla. If They Try Again, It Should Be the Other Way Around.",
 "url": "https://www.fool.com/investing/2026/12/10/spacex-tried-to-buy-tesla-if-they-try-again-it-should-be-the-other-way-around/?.tsrc=rss",
@@ -1677,13 +1675,11 @@
 "seen": "2026-12-10T17:00:15Z",
 "companies": [
 "Nokia",
-"Telia Company",
 "Pandora",
 "Ørsted",
 "A.P. Møller-Mærsk B",
 "Telenor",
 "A.P. Møller - Mærsk",
-"Aker BP",
 "Ponsse",
 "Vestas"
 ],
@@ -1692,13 +1688,11 @@
 "effect": -1,
 "effects": {
 "Nokia": -1,
-"Telia Company": -1,
 "Pandora": -1,
 "Ørsted": -1,
 "A.P. Møller-Mærsk B": -1,
 "Telenor": -1,
 "A.P. Møller - Mærsk": -1,
-"Aker BP": -1,
 "Ponsse": -1,
 "Vestas": -1
 }
@@ -1815,15 +1809,11 @@
 "sourceId": "placera-wire",
 "time": "2026-12-10T16:16:39Z",
 "seen": "2026-12-10T17:00:15Z",
-"companies": [
-"Byggmästare Anders J Ahlström Holding B"
-],
+"companies": [],
 "kind": "news",
 "cause": "Management change",
 "effect": 0,
-"effects": {
-"Byggmästare Anders J Ahlström Holding B": 0
-}
+"effects": {}
 },
 {
 "id": "bceda3d2c56e",
@@ -1847,15 +1837,11 @@
 "sourceId": "placera-wire",
 "time": "2026-12-10T16:09:35Z",
 "seen": "2026-12-10T17:00:15Z",
-"companies": [
-"Bufab"
-],
+"companies": [],
 "kind": "news",
 "cause": "Management change",
 "effect": 0,
-"effects": {
-"Bufab": 0
-}
+"effects": {}
 },
 {
 "id": "9f7490b8ab71",
@@ -1865,17 +1851,11 @@
 "sourceId": "placera-wire",
 "time": "2026-12-10T16:08:38Z",
 "seen": "2026-12-10T17:00:15Z",
-"companies": [
-"Midsona A",
-"Midsona"
-],
+"companies": [],
 "kind": "news",
 "cause": "News",
 "effect": 0,
-"effects": {
-"Midsona A": 0,
-"Midsona": 0
-}
+"effects": {}
 },
 {
 "id": "7bdaab98b9a8",
@@ -1921,15 +1901,11 @@
 "sourceId": "placera-wire",
 "time": "2026-12-10T16:04:51Z",
 "seen": "2026-12-10T17:00:15Z",
-"companies": [
-"Paxman"
-],
+"companies": [],
 "kind": "news",
 "cause": "New order",
 "effect": 1,
-"effects": {
-"Paxman": 1
-}
+"effects": {}
 },
 {
 "id": "7c7c3748fbc6",
@@ -1939,17 +1915,11 @@
 "sourceId": "placera-wire",
 "time": "2026-12-10T16:04:22Z",
 "seen": "2026-12-10T17:00:15Z",
-"companies": [
-"Midsona A",
-"Midsona"
-],
+"companies": [],
 "kind": "news",
 "cause": "Deal or takeover",
 "effect": 0,
-"effects": {
-"Midsona A": 0,
-"Midsona": 0
-}
+"effects": {}
 },
 {
 "id": "63a25e843166",
@@ -1959,17 +1929,11 @@
 "sourceId": "placera-wire",
 "time": "2026-12-10T16:03:20Z",
 "seen": "2026-12-10T17:00:15Z",
-"companies": [
-"Midsona A",
-"Midsona"
-],
+"companies": [],
 "kind": "news",
 "cause": "News",
 "effect": 0,
-"effects": {
-"Midsona A": 0,
-"Midsona": 0
-}
+"effects": {}
 },
 {
 "id": "a2d42b7bbc0f",
@@ -4160,6 +4124,20 @@
 "Carlsberg B": 0,
 "Diageo PLC": 0
 }
+},
+{
+"id": "77b5a647724c",
+"title": "Ljusröd börsöppning i Stockholm efter Fed-höjning",
+"url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9VSHpDVjF2amZNMkhrMVZiLXJMMmtaUS1xUTZacGpKTkxtTGFOMUhzdWJhWWZ2bHRIQ1gwTWg5aVdzQ1BJVkJOSTZaamgzenFuM0FtTlhEZEtqTVFSU3NuTzJTWkFZeUZvdGVEOXdQbXVvUQ?oc=5",
+"source": "EFN",
+"sourceId": "gnews-market",
+"time": "2026-12-10T12:13:14Z",
+"seen": "2026-12-10T23:14:19Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": 1,
+"effects": {}
 },
 {
 "id": "ce8f5725f19b",
@@ -6809,45 +6787,6 @@
 "cause": "Share move",
 "effect": -1,
 "effects": {}
-},
-{
-"id": "3a9987d95651",
-"title": "Swedbank: Svensk BNP-tillväxt kan ha nått toppen",
-"url": "https://www.placera.se/nyheter/swedbank-svensk-bnp-tillvaxt-kan-ha-natt-toppen-2026-12-10",
-"source": "Placera",
-"sourceId": "placera",
-"time": "2026-12-10T08:15:48Z",
-"seen": "2026-12-10T09:55:26Z",
-"companies": [
-"Swedbank A"
-],
-"kind": "news",
-"cause": "News",
-"effect": -1,
-"effects": {
-"Swedbank A": -1
-}
-},
-{
-"id": "1045266b65bc",
-"title": "HSBC höjer Pfizer till köp (behåll), riktkurs 35 dollar (30)",
-"url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE0wQzR0RXNFanF0RkJxSVB3WGpTYjYzRVBjWUpISHRCMHFPUktNWjNUZlJiUE5ROGhKQ2lDZ0dwdk01M3NzbUpxbkoxZWF5Z3hMQm5xdVpCU25SZ2dMZDBr?oc=5",
-"source": "Aktiellt",
-"sourceId": "gnews-upgrade",
-"time": "2026-12-10T08:15:01Z",
-"seen": "2026-12-10T21:14:32Z",
-"companies": [
-"HSBC",
-"Pfizer"
-],
-"summary": "HSBC upgraded Pfizer to buy (from hold), target 35 USD (was 30 USD). The share is at 28.1 USD, 25% below the target.",
-"kind": "rating",
-"cause": "Analyst rating",
-"effect": 1,
-"effects": {
-"HSBC": 1,
-"Pfizer": 1
-}
 }
 ],
 "ratings": [
@@ -10533,11 +10472,11 @@
 "prev": 1.84,
 "changed": "2026-12-10"
 },
-"Nelly": {
-"pct": 0.38,
-"date": "2026-12-03",
-"issuer": "Nelly Group AB (publ)",
-"prev": 0.57,
+"Tobii": {
+"pct": 3.85,
+"date": "2026-12-09",
+"issuer": "Tobii AB",
+"prev": 4.04,
 "changed": "2026-12-10"
 },
 "Beijer Ref B": {
@@ -10928,13 +10867,6 @@
 "date": "2026-12-09",
 "issuer": "CANTARGIA AB",
 "prev": 1.83,
-"changed": "2026-12-10"
-},
-"Tobii": {
-"pct": 4.04,
-"date": "2026-12-09",
-"issuer": "Tobii AB",
-"prev": 3.85,
 "changed": "2026-12-10"
 },
 "Bonava": {
@@ -11708,6 +11640,13 @@
 "date": "2026-12-03",
 "issuer": "Rejlers AB (publ)"
 },
+"Nelly": {
+"pct": 0.57,
+"date": "2026-12-03",
+"issuer": "Nelly Group AB (publ)",
+"prev": 0.38,
+"changed": "2026-12-10"
+},
 "Gränges": {
 "pct": 0.4,
 "date": "2026-12-03",
@@ -12450,6 +12389,22 @@
 }
 },
 "shortChanges": [
+{
+"id": "1ad2ffff8856",
+"name": "Nelly",
+"from": 0.38,
+"to": 0.57,
+"date": "2026-12-03",
+"seen": "2026-12-10T23:14:19Z"
+},
+{
+"id": "d4bed57c2d15",
+"name": "Tobii",
+"from": 4.04,
+"to": 3.85,
+"date": "2026-12-09",
+"seen": "2026-12-10T23:14:19Z"
+},
 {
 "id": "c328454aa9f8",
 "name": "Tobii",
@@ -14833,22 +14788,6 @@
 "to": 1.94,
 "date": "2026-12-07",
 "seen": "2026-12-09T11:34:43Z"
-},
-{
-"id": "75e3489bc537",
-"name": "Trelleborg B",
-"from": 1.09,
-"to": 1.03,
-"date": "2026-11-30",
-"seen": "2026-12-09T10:02:32Z"
-},
-{
-"id": "93ce5cb9d6a2",
-"name": "Rusta",
-"from": 0.82,
-"to": 1.05,
-"date": "2026-11-30",
-"seen": "2026-12-09T10:02:32Z"
 }
 ],
 "analystCounts": {
@@ -15248,6 +15187,6 @@
 "sell": 0
 }
 },
-"fiAt": "2026-12-10T22:59:38Z",
+"fiAt": "2026-12-10T23:14:19Z",
 "checked": "2026-12-10T23:00:00Z"
 }
