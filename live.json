@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-10T03:33:07Z",
+"updated": "2026-12-10T03:43:10Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -9,13 +9,11 @@
 "borsvarlden": "HTTPError: HTTP Error 404: Not Found (https://borsvarlden.com/feed.xml)",
 "gnews-ratings": "ok 10 from https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-target": "ok 10 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-upgrade": "ok 8 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-upgrade": "HTTPError: HTTP Error 429: Too Many Requests (https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv)",
 "gnews-cover": "ok 11 from https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-market": "ok 26 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
-"yahoo": "ok 16",
-"fi-insiders": "ok 50",
-"fi-shorts": "ok 331"
+"yahoo": "ok 16"
 },
 "news": [
 {
@@ -1893,6 +1891,24 @@
 "cause": "Quarterly report",
 "effect": 1,
 "effects": {}
+},
+{
+"id": "413947f05fd1",
+"title": "Analytikerna sänker Boliden efter miljardsmäll",
+"url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNS2J6VW0yZTFzcEtISHl6eFFUd3g1bU1BdTgxeWw2RkdNNXhLOFdhR19lZ1hIbWkwV3YxQWdGN2s2T1NSUUZYRFpLQzdjRWtnV3dlTUNPVFR0SzJDNFpzZjM4dnBRYmozbzFucDA1NzF6eDNJeUYyS25qTzBMTlRCb2UtWWszSG1JdWVB?oc=5",
+"source": "Affärsvärlden",
+"sourceId": "gnews-ratings",
+"time": "2026-12-09T17:25:46Z",
+"seen": "2026-12-10T03:43:10Z",
+"companies": [
+"Boliden"
+],
+"kind": "news",
+"cause": "Analyst view",
+"effect": -1,
+"effects": {
+"Boliden": -1
+}
 },
 {
 "id": "a2257ecd9d4d",
@@ -6885,24 +6901,6 @@
 "Apotea": 0,
 "Asker Healthcare": 0,
 "Addnode Group": 0
-}
-},
-{
-"id": "b8c9d5617ad2",
-"title": "Nvidia 10-Q filing deadline; Fed decision ahead - what’s moving markets",
-"url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-10-q-filing-deadline-093155871.html?.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-09T09:31:55Z",
-"seen": "2026-12-09T09:38:03Z",
-"companies": [
-"Nvidia"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Nvidia": 0
 }
 }
 ],
