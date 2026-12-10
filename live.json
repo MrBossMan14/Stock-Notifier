@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-10T13:38:28Z",
+"updated": "2026-12-10T13:43:20Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -13,9 +13,25 @@
 "gnews-cover": "ok 9 from https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-market": "ok 28 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
-"yahoo": "ok 19"
+"yahoo": "ok 19",
+"fi-insiders": "TimeoutError: The read operation timed out",
+"fi-shorts": "HTTPError: HTTP Error 404: Not Found"
 },
 "news": [
+{
+"id": "68fd7d0e6bfa",
+"title": "Julhandeln mot rekord – svenskarna ratar Temu och Shein",
+"url": "https://www.placera.se/nyheter/julhandeln-mot-rekord-svenskarna-ratar-temu-och-shein-2026-12-10",
+"source": "Placera",
+"sourceId": "placera",
+"time": "2026-12-10T13:38:51Z",
+"seen": "2026-12-10T13:43:20Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": 1,
+"effects": {}
+},
 {
 "id": "10b1a314f954",
 "title": "Amerikanska 10-årsräntan steg något initialt efter publiceringen av USA-KPI",
@@ -88,6 +104,24 @@
 "Elekta B": 0,
 "Fresenius Medical Care": 0,
 "Philips": 0
+}
+},
+{
+"id": "77c0fa1e70d8",
+"title": "Stock Market Today: The Fed, Inflation, NVIDIA, and Jensen Huang Set to Make For a Volatile Morning",
+"url": "https://247wallst.com/?p=1729135&.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-10T13:24:27Z",
+"seen": "2026-12-10T13:43:20Z",
+"companies": [
+"Nvidia"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Nvidia": 0
 }
 },
 {
@@ -2051,6 +2085,20 @@
 "effects": {
 "Nvidia": -1
 }
+},
+{
+"id": "37de268f90c1",
+"title": "OMXS30-indexet på rött – breda indexet förlängde sviten",
+"url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9pTThKWFR4UjhZMVpTWlZudU1FQXlsWHl5RV9VeS1veEZDbzA2UGN1enl1NU1TRTJ6RHFYM2gzTEMycUFkMkpXUWRsY1FCM3pOTWpPSGE3VXdHaTNvTlNHTzBPQnFySHJLZTZTTERsdXJBM2xlLWtF?oc=5",
+"source": "EFN",
+"sourceId": "gnews-market",
+"time": "2026-12-10T09:56:04Z",
+"seen": "2026-12-10T13:43:20Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {}
 },
 {
 "id": "8dd551679e78",
@@ -6652,60 +6700,6 @@
 "effect": -1,
 "effects": {
 "Nvidia": -1
-}
-},
-{
-"id": "6c3f418586fc",
-"title": "‘Another Debunked Nvidia Hoax’: Uber Co-Founder Travis Kalanick Pushes Back on Mellanox China Deal Claims, Says US Chip Export Controls Came in 2022",
-"url": "https://finance.yahoo.com/technology/articles/another-debunked-nvidia-hoax-uber-003007748.html?.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-10T00:30:07Z",
-"seen": "2026-12-10T01:49:26Z",
-"companies": [
-"Nvidia"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Nvidia": 0
-}
-},
-{
-"id": "5a04c7a939b3",
-"title": "Here's What $5,000 in SpaceX and $5,000 in Tesla Could Be Worth by 2035",
-"url": "https://www.fool.com/investing/2026/12/09/heres-what-5000-in-spacex-and-5000-in-tesla-could-be-worth-by-2035/?.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-10T00:25:01Z",
-"seen": "2026-12-10T01:34:37Z",
-"companies": [
-"Tesla"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Tesla": 0
-}
-},
-{
-"id": "dc37381b188e",
-"title": "Nvidia boss Jensen Huang agrees to $1 salary, forfeits $189 million in stock",
-"url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-boss-jensen-huang-agrees-001448351.html?.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-10T00:14:48Z",
-"seen": "2026-12-10T01:34:37Z",
-"companies": [
-"Nvidia"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Nvidia": 0
 }
 }
 ],
@@ -14714,6 +14708,6 @@
 "sell": 0
 }
 },
-"fiAt": "2026-12-10T13:28:28Z",
+"fiAt": "2026-12-10T13:43:20Z",
 "checked": "2026-12-10T13:00:00Z"
 }
