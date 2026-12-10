@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-10T11:58:51Z",
+"updated": "2026-12-10T12:03:43Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -13,9 +13,25 @@
 "gnews-cover": "ok 9 from https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-market": "ok 30 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
-"yahoo": "ok 19"
+"yahoo": "ok 19",
+"fi-insiders": "TimeoutError: The read operation timed out",
+"fi-shorts": "ok 331"
 },
 "news": [
+{
+"id": "9a505bd647d8",
+"title": "Turkiet lämnar styrräntan som väntat oförändrad vid 36,00 procent",
+"url": "https://www.placera.se/telegram/turkiet-lamnar-styrrantan-som-vantat-oforandrad-vid-36-00-procent-20261210",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-10T12:02:27Z",
+"seen": "2026-12-10T12:03:43Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {}
+},
 {
 "id": "21eeced741c3",
 "title": "Citadel Securities är inte längre publik blankare i Smart Eye",
@@ -64,6 +80,34 @@
 "kind": "news",
 "cause": "Share move",
 "effect": -1,
+"effects": {}
+},
+{
+"id": "180cb53c33ba",
+"title": "OLJEPRISER NÅGOT UPP, ÄDELMETALLER NED",
+"url": "https://www.placera.se/telegram/ravaror-oljepriser-nagot-upp-adelmetaller-ned-tabell-20261210",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-10T11:47:19Z",
+"seen": "2026-12-10T12:03:43Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {}
+},
+{
+"id": "92963670de16",
+"title": "FORTSATT FOKUS PÅ DEN INHEMSKA EFTERFRÅGAN",
+"url": "https://www.placera.se/telegram/kina-fortsatt-fokus-pa-den-inhemska-efterfragan-20261210",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-10T11:47:12Z",
+"seen": "2026-12-10T12:03:43Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": 0,
 "effects": {}
 },
 {
@@ -383,15 +427,11 @@
 "sourceId": "placera-wire",
 "time": "2026-12-10T11:03:13Z",
 "seen": "2026-12-10T11:33:03Z",
-"companies": [
-"Asker Healthcare"
-],
+"companies": [],
 "kind": "news",
 "cause": "Quarterly report",
 "effect": 0,
-"effects": {
-"Asker Healthcare": 0
-}
+"effects": {}
 },
 {
 "id": "6f7303e2cf32",
@@ -676,15 +716,11 @@
 "sourceId": "placera-wire",
 "time": "2026-12-10T10:50:43Z",
 "seen": "2026-12-10T11:33:03Z",
-"companies": [
-"Investor B"
-],
+"companies": [],
 "kind": "news",
 "cause": "Management change",
 "effect": 0,
-"effects": {
-"Investor B": 0
-}
+"effects": {}
 },
 {
 "id": "2f21df048557",
@@ -938,15 +974,11 @@
 "sourceId": "placera-wire",
 "time": "2026-12-10T10:19:24Z",
 "seen": "2026-12-10T11:33:03Z",
-"companies": [
-"Systemair"
-],
+"companies": [],
 "kind": "news",
 "cause": "Quarterly report",
 "effect": 0,
-"effects": {
-"Systemair": 0
-}
+"effects": {}
 },
 {
 "id": "ba8ce23fe2f6",
@@ -6695,60 +6727,6 @@
 "effects": {
 "Nvidia": 0
 }
-},
-{
-"id": "8a0c2162dc3f",
-"title": "Cathie Wood makes a surprising shift from Nvidia to AMD",
-"url": "https://finance.yahoo.com/technology/articles/cathie-wood-makes-surprising-shift-204239804.html?.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-09T20:42:39Z",
-"seen": "2026-12-09T21:34:55Z",
-"companies": [
-"Nvidia"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Nvidia": 0
-}
-},
-{
-"id": "25bb6c6d2a97",
-"title": "Lisa Su Makes Bold Move in AMD's Battle With Nvidia",
-"url": "https://finance.yahoo.com/technology/articles/lisa-su-makes-bold-move-204221706.html?.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-09T20:42:21Z",
-"seen": "2026-12-09T21:34:55Z",
-"companies": [
-"Nvidia"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Nvidia": 0
-}
-},
-{
-"id": "5e1255fcacd5",
-"title": "Google makes a bold move in the quantum computing race",
-"url": "https://finance.yahoo.com/technology/ai/articles/google-makes-bold-move-quantum-204206028.html?.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-09T20:42:06Z",
-"seen": "2026-12-09T21:34:55Z",
-"companies": [
-"Alphabet"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Alphabet": 0
-}
 }
 ],
 "ratings": [
@@ -10148,11 +10126,11 @@
 "prev": 0.53,
 "changed": "2026-12-10"
 },
-"Yubico": {
-"pct": 2.16,
+"Powercell Sweden": {
+"pct": 4.76,
 "date": "2026-12-09",
-"issuer": "Yubico AB",
-"prev": 2.05,
+"issuer": "Powercell Sweden AB (publ)",
+"prev": 4.66,
 "changed": "2026-12-10"
 },
 "Sveafastigheter": {
@@ -10160,41 +10138,6 @@
 "date": "2026-12-09",
 "issuer": "Sveafastigheter AB (publ)",
 "prev": 2.37,
-"changed": "2026-12-10"
-},
-"Grangex": {
-"pct": 0.73,
-"date": "2026-12-09",
-"issuer": "GRANGEX AB (publ)",
-"prev": 0.69,
-"changed": "2026-12-10"
-},
-"Rusta": {
-"pct": 0.43,
-"date": "2026-12-09",
-"issuer": "Rusta AB (publ)",
-"prev": 1.63,
-"changed": "2026-12-10"
-},
-"Clavister": {
-"pct": 0.48,
-"date": "2026-12-09",
-"issuer": "Clavister AB",
-"prev": 0.49,
-"changed": "2026-12-10"
-},
-"Embracer B": {
-"pct": 7.35,
-"date": "2026-12-09",
-"issuer": "Embracer Group AB",
-"prev": 7.25,
-"changed": "2026-12-10"
-},
-"Wihlborgs Fastigheter": {
-"pct": 2.29,
-"date": "2026-12-07",
-"issuer": "Wihlborgs Fastigheter AB",
-"prev": 2.48,
 "changed": "2026-12-10"
 },
 "Oncopeptides": {
@@ -10426,6 +10369,13 @@
 "date": "2026-12-08",
 "issuer": "Intrum AB",
 "prev": 10.1,
+"changed": "2026-12-10"
+},
+"Rusta": {
+"pct": 1.63,
+"date": "2026-12-09",
+"issuer": "Rusta AB (publ)",
+"prev": 0.43,
 "changed": "2026-12-10"
 },
 "Electrolux B": {
@@ -10706,6 +10656,13 @@
 "prev": 0.91,
 "changed": "2026-12-09"
 },
+"Embracer B": {
+"pct": 7.25,
+"date": "2026-12-08",
+"issuer": "Embracer Group AB",
+"prev": 7.35,
+"changed": "2026-12-10"
+},
 "Vbg": {
 "pct": 0.99,
 "date": "2026-12-08",
@@ -10761,6 +10718,13 @@
 "issuer": "MAHA ENERGY AB",
 "prev": 2.2,
 "changed": "2026-12-09"
+},
+"Grangex": {
+"pct": 0.69,
+"date": "2026-12-08",
+"issuer": "GRANGEX AB (publ)",
+"prev": 0.73,
+"changed": "2026-12-10"
 },
 "Synact Pharma": {
 "pct": 1.29,
@@ -10910,6 +10874,13 @@
 "date": "2026-12-07",
 "issuer": "White Pearl Technology Group AB"
 },
+"Yubico": {
+"pct": 2.05,
+"date": "2026-12-08",
+"issuer": "Yubico AB",
+"prev": 2.16,
+"changed": "2026-12-10"
+},
 "Freemelt": {
 "pct": 1.3,
 "date": "2026-12-07",
@@ -11014,6 +10985,13 @@
 "pct": 3.16,
 "date": "2026-12-07",
 "issuer": "Dometic Group AB (publ)"
+},
+"Wihlborgs Fastigheter": {
+"pct": 2.48,
+"date": "2026-12-07",
+"issuer": "Wihlborgs Fastigheter AB",
+"prev": 2.29,
+"changed": "2026-12-10"
 },
 "Modern Times Mtg": {
 "pct": 3.08,
@@ -11340,13 +11318,6 @@
 "date": "2026-12-02",
 "issuer": "Scandi Standard AB (publ)"
 },
-"Powercell Sweden": {
-"pct": 4.66,
-"date": "2026-12-02",
-"issuer": "Powercell Sweden AB (publ)",
-"prev": 4.76,
-"changed": "2026-12-10"
-},
 "Clas Ohlson B": {
 "pct": 1.45,
 "date": "2026-12-02",
@@ -11641,6 +11612,13 @@
 "pct": 0.19,
 "date": "2026-11-06",
 "issuer": "Bilia AB"
+},
+"Clavister": {
+"pct": 0.49,
+"date": "2026-10-09",
+"issuer": "Clavister AB",
+"prev": 0.48,
+"changed": "2026-12-10"
 },
 "Verve Media": {
 "pct": 0.39,
@@ -11979,6 +11957,62 @@
 }
 },
 "shortChanges": [
+{
+"id": "5a2e82ce952f",
+"name": "Clavister",
+"from": 0.48,
+"to": 0.49,
+"date": "2026-10-09",
+"seen": "2026-12-10T12:03:43Z"
+},
+{
+"id": "8f9e8275750f",
+"name": "Wihlborgs Fastigheter",
+"from": 2.29,
+"to": 2.48,
+"date": "2026-12-07",
+"seen": "2026-12-10T12:03:43Z"
+},
+{
+"id": "108e58701ceb",
+"name": "Yubico",
+"from": 2.16,
+"to": 2.05,
+"date": "2026-12-08",
+"seen": "2026-12-10T12:03:43Z"
+},
+{
+"id": "20608b7b7f07",
+"name": "Grangex",
+"from": 0.73,
+"to": 0.69,
+"date": "2026-12-08",
+"seen": "2026-12-10T12:03:43Z"
+},
+{
+"id": "04ea75ae470f",
+"name": "Embracer B",
+"from": 7.35,
+"to": 7.25,
+"date": "2026-12-08",
+"seen": "2026-12-10T12:03:43Z"
+},
+{
+"id": "e92fa9c4d539",
+"name": "Rusta",
+"from": 0.43,
+"to": 1.63,
+"date": "2026-12-09",
+"seen": "2026-12-10T12:03:43Z"
+},
+{
+"id": "9062c67e249b",
+"name": "Powercell Sweden",
+"from": 4.66,
+"to": 4.76,
+"date": "2026-12-09",
+"seen": "2026-12-10T12:03:43Z"
+},
 {
 "id": "896c3fdb639a",
 "name": "Powercell Sweden",
@@ -14665,6 +14699,6 @@
 "sell": 0
 }
 },
-"fiAt": "2026-12-10T11:48:49Z",
-"checked": "2026-12-10T11:00:00Z"
+"fiAt": "2026-12-10T12:03:43Z",
+"checked": "2026-12-10T12:00:00Z"
 }
