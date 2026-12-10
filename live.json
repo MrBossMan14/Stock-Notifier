@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-10T00:04:58Z",
+"updated": "2026-12-10T00:14:37Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -13,7 +13,9 @@
 "gnews-cover": "ok 11 from https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-market": "ok 25 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
-"yahoo": "ok 15"
+"yahoo": "ok 15",
+"fi-insiders": "ok 50",
+"fi-shorts": "ok 331"
 },
 "news": [
 {
@@ -32,6 +34,24 @@
 "effect": -1,
 "effects": {
 "Nvidia": -1
+}
+},
+{
+"id": "c87fceb8a51a",
+"title": "Musk Jealous? He Calls YouTube “the Best Dataset” for AI Training. That’s Alphabet’s Edge as Grok Imagine Gains Traction",
+"url": "https://www.tikr.com/blog/musk-jealous-he-calls-youtube-the-best-dataset-for-ai-training-thats-alphabets-edge-as-grok-imagine-gains-traction?ref=yahoofinance&tlnk=yf-261209-mgcw8c46&.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-09T23:35:23Z",
+"seen": "2026-12-10T00:14:37Z",
+"companies": [
+"Alphabet"
+],
+"kind": "news",
+"cause": "News",
+"effect": 1,
+"effects": {
+"Alphabet": 1
 }
 },
 {
@@ -404,11 +424,15 @@
 "sourceId": "placera-wire",
 "time": "2026-12-09T21:46:37Z",
 "seen": "2026-12-09T22:04:49Z",
-"companies": [],
+"companies": [
+"Stillfront"
+],
 "kind": "news",
 "cause": "Dividend or buyback",
 "effect": 0,
-"effects": {}
+"effects": {
+"Stillfront": 0
+}
 },
 {
 "id": "2fe5455635a7",
@@ -581,15 +605,19 @@
 "time": "2026-12-09T21:08:16Z",
 "seen": "2026-12-09T21:34:55Z",
 "companies": [
+"Broadcom",
 "GameStop",
-"Nvidia"
+"Nvidia",
+"AMD"
 ],
 "kind": "news",
 "cause": "News",
 "effect": 0,
 "effects": {
+"Broadcom": 0,
 "GameStop": 0,
-"Nvidia": 0
+"Nvidia": 0,
+"AMD": 0
 }
 },
 {
@@ -1220,11 +1248,21 @@
 "sourceId": "placera-wire",
 "time": "2026-12-09T18:39:42Z",
 "seen": "2026-12-09T18:57:30Z",
-"companies": [],
+"companies": [
+"Broadcom",
+"GameStop",
+"Nvidia",
+"AMD"
+],
 "kind": "news",
 "cause": "News",
 "effect": 0,
-"effects": {}
+"effects": {
+"Broadcom": 0,
+"GameStop": 0,
+"Nvidia": 0,
+"AMD": 0
+}
 },
 {
 "id": "976d0d1efe5f",
@@ -1950,6 +1988,7 @@
 "seen": "2026-12-09T17:05:22Z",
 "companies": [
 "Addtech B",
+"SSAB B",
 "Telia Company",
 "Munters",
 "Lundin Gold",
@@ -1959,6 +1998,7 @@
 "Inwido",
 "Storytel B",
 "Lyko",
+"Swedish Orphan Biovitrum",
 "Atrium Ljungberg B"
 ],
 "kind": "news",
@@ -1966,6 +2006,7 @@
 "effect": 1,
 "effects": {
 "Addtech B": 1,
+"SSAB B": 1,
 "Telia Company": 1,
 "Munters": 1,
 "Lundin Gold": 1,
@@ -1975,6 +2016,7 @@
 "Inwido": 1,
 "Storytel B": 1,
 "Lyko": 1,
+"Swedish Orphan Biovitrum": 1,
 "Atrium Ljungberg B": 1
 }
 },
@@ -2583,13 +2625,19 @@
 "time": "2026-12-09T15:09:29Z",
 "seen": "2026-12-09T15:25:26Z",
 "companies": [
-"Nvidia"
+"Nvidia",
+"Broadcom",
+"GameStop",
+"AMD"
 ],
 "kind": "news",
 "cause": "Share move",
 "effect": 1,
 "effects": {
-"Nvidia": 1
+"Nvidia": 1,
+"Broadcom": 1,
+"GameStop": 1,
+"AMD": 1
 }
 },
 {
@@ -6852,20 +6900,6 @@
 "effects": {
 "SSAB B": 0
 }
-},
-{
-"id": "9469e86d8c81",
-"title": "Indien vill ha kanadensiska investeringar på minst 100 miljarder dollar i handelsavtal",
-"url": "https://www.placera.se/telegram/indien-vill-ha-kanadensiska-investeringar-pa-minst-100-miljarder-dollar-i-handelsavtal-20261209",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-09T09:16:09Z",
-"seen": "2026-12-09T09:32:50Z",
-"companies": [],
-"kind": "news",
-"cause": "New order",
-"effect": 1,
-"effects": {}
 }
 ],
 "ratings": [
@@ -13538,6 +13572,6 @@
 "sell": 0
 }
 },
-"fiAt": "2026-12-09T23:59:56Z",
+"fiAt": "2026-12-10T00:14:37Z",
 "checked": "2026-12-10T00:00:00Z"
 }
