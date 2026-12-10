@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-10T21:24:18Z",
+"updated": "2026-12-10T21:29:24Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -9,15 +9,63 @@
 "borsvarlden": "HTTPError: HTTP Error 404: Not Found (https://borsvarlden.com/feed.xml)",
 "gnews-ratings": "ok 10 from https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-target": "ok 10 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-upgrade": "ok 10 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-upgrade": "ok 9 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-cover": "ok 9 from https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-market": "ok 26 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-market": "ok 27 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
-"yahoo": "ok 18",
-"fi-insiders": "ok 50",
-"fi-shorts": "ok 332"
+"yahoo": "ok 17"
 },
 "news": [
+{
+"id": "0c53943c0c27",
+"title": "BRANTA FALL PÅ USA-BÖRSERNA, S&P 500 -2,9%",
+"url": "https://www.placera.se/telegram/new-york-branta-fall-pa-usa-borserna-s-p-500-2-9-20261210",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-10T21:11:06Z",
+"seen": "2026-12-10T21:29:24Z",
+"companies": [
+"Broadcom",
+"Caterpillar",
+"Anthropic",
+"Adobe",
+"Ciena",
+"Nvidia",
+"AMD",
+"Anthropic PBC"
+],
+"kind": "news",
+"cause": "Share move",
+"effect": -1,
+"effects": {
+"Broadcom": -1,
+"Caterpillar": -1,
+"Anthropic": -1,
+"Adobe": -1,
+"Ciena": -1,
+"Nvidia": -1,
+"AMD": -1,
+"Anthropic PBC": -1
+}
+},
+{
+"id": "235d36985ea3",
+"title": "Nvidia Shares Fall as Jensen Huang Faces Fresh Scrutiny Over AI Chip Smuggling to China",
+"url": "https://decrypt.co/384983/nvidia-shares-fall-jensen-huang-scrutiny-ai-chip-china?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-10T21:07:22Z",
+"seen": "2026-12-10T21:29:24Z",
+"companies": [
+"Nvidia"
+],
+"kind": "news",
+"cause": "Share move",
+"effect": -1,
+"effects": {
+"Nvidia": -1
+}
+},
 {
 "id": "a4ddd4b7edbf",
 "title": "Commerce Enables BigCommerce Merchants to Integrate UCP Across Google Search, Including AI Mode and the Gemini App",
@@ -52,6 +100,24 @@
 "effect": -1,
 "effects": {
 "Nvidia": -1
+}
+},
+{
+"id": "695b77e67d02",
+"title": "Nvidia Stock Is a Hair From Key $125 Floor as Huang Unveils New Export Policy",
+"url": "https://finance.yahoo.com/m/9a09b129-f4ba-3028-8341-20cabe6244bb/nvidia-stock-is-a-hair-from.html?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-10T20:40:00Z",
+"seen": "2026-12-10T21:29:24Z",
+"companies": [
+"Nvidia"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Nvidia": 0
 }
 },
 {
@@ -1399,11 +1465,13 @@
 "seen": "2026-12-10T17:00:15Z",
 "companies": [
 "Nokia",
+"Telia Company",
 "Pandora",
 "Ørsted",
 "A.P. Møller-Mærsk B",
 "Telenor",
 "A.P. Møller - Mærsk",
+"Aker BP",
 "Ponsse",
 "Vestas"
 ],
@@ -1412,11 +1480,13 @@
 "effect": -1,
 "effects": {
 "Nokia": -1,
+"Telia Company": -1,
 "Pandora": -1,
 "Ørsted": -1,
 "A.P. Møller-Mærsk B": -1,
 "Telenor": -1,
 "A.P. Møller - Mærsk": -1,
+"Aker BP": -1,
 "Ponsse": -1,
 "Vestas": -1
 }
@@ -1533,11 +1603,15 @@
 "sourceId": "placera-wire",
 "time": "2026-12-10T16:16:39Z",
 "seen": "2026-12-10T17:00:15Z",
-"companies": [],
+"companies": [
+"Byggmästare Anders J Ahlström Holding B"
+],
 "kind": "news",
 "cause": "Management change",
 "effect": 0,
-"effects": {}
+"effects": {
+"Byggmästare Anders J Ahlström Holding B": 0
+}
 },
 {
 "id": "bceda3d2c56e",
@@ -1561,11 +1635,15 @@
 "sourceId": "placera-wire",
 "time": "2026-12-10T16:09:35Z",
 "seen": "2026-12-10T17:00:15Z",
-"companies": [],
+"companies": [
+"Bufab"
+],
 "kind": "news",
 "cause": "Management change",
 "effect": 0,
-"effects": {}
+"effects": {
+"Bufab": 0
+}
 },
 {
 "id": "9f7490b8ab71",
@@ -1575,11 +1653,17 @@
 "sourceId": "placera-wire",
 "time": "2026-12-10T16:08:38Z",
 "seen": "2026-12-10T17:00:15Z",
-"companies": [],
+"companies": [
+"Midsona A",
+"Midsona"
+],
 "kind": "news",
 "cause": "News",
 "effect": 0,
-"effects": {}
+"effects": {
+"Midsona A": 0,
+"Midsona": 0
+}
 },
 {
 "id": "7bdaab98b9a8",
@@ -1625,11 +1709,15 @@
 "sourceId": "placera-wire",
 "time": "2026-12-10T16:04:51Z",
 "seen": "2026-12-10T17:00:15Z",
-"companies": [],
+"companies": [
+"Paxman"
+],
 "kind": "news",
 "cause": "New order",
 "effect": 1,
-"effects": {}
+"effects": {
+"Paxman": 1
+}
 },
 {
 "id": "7c7c3748fbc6",
@@ -1639,11 +1727,17 @@
 "sourceId": "placera-wire",
 "time": "2026-12-10T16:04:22Z",
 "seen": "2026-12-10T17:00:15Z",
-"companies": [],
+"companies": [
+"Midsona A",
+"Midsona"
+],
 "kind": "news",
 "cause": "Deal or takeover",
 "effect": 0,
-"effects": {}
+"effects": {
+"Midsona A": 0,
+"Midsona": 0
+}
 },
 {
 "id": "63a25e843166",
@@ -1653,11 +1747,17 @@
 "sourceId": "placera-wire",
 "time": "2026-12-10T16:03:20Z",
 "seen": "2026-12-10T17:00:15Z",
-"companies": [],
+"companies": [
+"Midsona A",
+"Midsona"
+],
 "kind": "news",
 "cause": "News",
 "effect": 0,
-"effects": {}
+"effects": {
+"Midsona A": 0,
+"Midsona": 0
+}
 },
 {
 "id": "a2d42b7bbc0f",
@@ -6741,52 +6841,6 @@
 "kind": "news",
 "cause": "News",
 "effect": 1,
-"effects": {}
-},
-{
-"id": "bcef56f8b1c0",
-"title": "Konsumentpriserna i Tjeckien oreviderade på 2,4 procent i årstakt i november",
-"url": "https://www.placera.se/telegram/konsumentpriserna-i-tjeckien-oreviderade-pa-2-4-procent-i-arstakt-i-november-20261210",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-10T08:00:13Z",
-"seen": "2026-12-10T08:02:09Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {}
-},
-{
-"id": "91f8c8c73105",
-"title": "William Oneil återupptar bevakning på Saab med rekommendationen köp",
-"url": "https://www.placera.se/telegram/saab-william-oneil-aterupptar-bevakning-pa-saab-med-rekommendationen-kop-bn-20261210",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-10T08:00:00Z",
-"seen": "2026-12-10T08:02:09Z",
-"companies": [
-"Saab B"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Saab B": 0
-}
-},
-{
-"id": "9300dec17bd0",
-"title": "Fem investerarfamiljer startar nytt investmentbolag i Göteborg – fokus på regional tech",
-"url": "https://www.placera.se/telegram/fem-investerarfamiljer-startar-nytt-investmentbolag-i-goteborg-fokus-pa-regional-tech-20261210",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-10T07:57:54Z",
-"seen": "2026-12-10T08:02:09Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": 0,
 "effects": {}
 }
 ],
