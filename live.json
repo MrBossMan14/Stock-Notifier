@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-11T09:33:07Z",
+"updated": "2026-12-11T09:37:58Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -7,15 +7,67 @@
 "realtid": "ok 10 from https://www.realtid.se/feed/",
 "affarsvarlden": "HTTPError: HTTP Error 404: Not Found (https://www.affarsvarlden.se/rss)",
 "borsvarlden": "HTTPError: HTTP Error 404: Not Found (https://borsvarlden.com/feed.xml)",
-"gnews-ratings": "ok 10 from https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-target": "ok 7 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-ratings": "HTTPError: HTTP Error 429: Too Many Requests (https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv)",
+"gnews-target": "ok 6 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-upgrade": "ok 10 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-cover": "ok 10 from https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-market": "ok 37 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
-"yahoo": "ok 19"
+"yahoo": "ok 19",
+"fi-insiders": "ok 50",
+"fi-shorts": "ok 332"
 },
 "news": [
+{
+"id": "a70fd951965f",
+"title": "Accenture etablerar cybersäkerhetscenter i Singapore",
+"url": "https://www.placera.se/telegram/accenture-accenture-etablerar-cybersakerhetscenter-i-singapore-20261211",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-11T09:33:07Z",
+"seen": "2026-12-11T09:37:58Z",
+"companies": [
+"Accenture"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Accenture": 0
+}
+},
+{
+"id": "90d8c836abdd",
+"title": "Iceye öppnar för Leonardo som delägare i samband med Avio-förvärv",
+"url": "https://www.placera.se/telegram/leonardo-iceye-oppnar-for-leonardo-som-delagare-i-samband-med-avio-forvarv-20261211",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-11T09:32:41Z",
+"seen": "2026-12-11T09:37:58Z",
+"companies": [
+"Leonardo"
+],
+"kind": "news",
+"cause": "Deal or takeover",
+"effect": 0,
+"effects": {
+"Leonardo": 0
+}
+},
+{
+"id": "2f2255bf172e",
+"title": "En aktie har hittills i dag noterat nytt 52-veckorshögsta på Stockholmsbörsen",
+"url": "https://www.placera.se/telegram/en-aktie-har-hittills-i-dag-noterat-nytt-52-veckorshogsta-pa-stockholmsborsen-20261211",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-11T09:32:10Z",
+"seen": "2026-12-11T09:37:58Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {}
+},
 {
 "id": "ffd4fa9a4db7",
 "title": "13 aktier har hittills i dag noterat nytt 52-veckorslägsta på Stockholmsbörsen",
@@ -4539,6 +4591,20 @@
 }
 },
 {
+"id": "7d97d7bd288b",
+"title": "Börsen deppar – SKF Vertevo mot strömmen",
+"url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNbm4zZDdfVE9XQ0lZU0NpUF9uQW9EdnVsNmJOWE9GQ0VFM0llUGFmUm9tQ1VzWTd1YTJUYVBGTk55X0xiOEFwbHdMTjVuYUFVaEtXSWplNTlvNWRnaEJydDVYVE5CNHZNR1BkUG5uUzRKa2FyckNnSjRuNnNpNVJrT21QZGpSaE95TUw3cFRMTnZYZU0wS3lNSWJtQQ?oc=5",
+"source": "Privata Affärer",
+"sourceId": "gnews-market",
+"time": "2026-12-10T23:17:00Z",
+"seen": "2026-12-11T09:37:58Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {}
+},
+{
 "id": "324a8337c7e3",
 "title": "Rivian's $50 monthly bet sends a strong message to Tesla",
 "url": "https://www.thestreet.com/automotive/rivians-50-monthly-bet-sends-a-strong-message-to-tesla?.tsrc=rss",
@@ -4780,6 +4846,20 @@
 "kind": "news",
 "cause": "Share move",
 "effect": -1,
+"effects": {}
+},
+{
+"id": "5e1f6f28485c",
+"title": "Experterna om kryptografi-larmen: Allvarligt men inte panikläge",
+"url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQUHJ5bGY0bHpVUVY4b2FxUzhlRGpiVUZRX2ZSV2Vxd0U0SXcyTUtKSWhoYkdwNS00ckw2NlROZnlFZDFLNWdZdGZkWXlTMV9pY0E3anpBMUdvS1l3SkFjUlIzUVlSZHlJeU1faXQwQ19RbTJGOVh1RERja19UYWJBem9rSQ?oc=5",
+"source": "EFN",
+"sourceId": "gnews-market",
+"time": "2026-12-10T21:33:24Z",
+"seen": "2026-12-11T09:37:58Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": 0,
 "effects": {}
 },
 {
@@ -6750,94 +6830,6 @@
 "effects": {
 "Fastator": 0
 }
-},
-{
-"id": "357ababad7fe",
-"title": "Fru till Investors vd köper aktier för nästan 304 000 kronor",
-"url": "https://www.placera.se/telegram/investor-fru-till-investors-vd-koper-aktier-for-nastan-304-000-kronor-20261210",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-10T15:46:46Z",
-"seen": "2026-12-10T15:50:40Z",
-"companies": [
-"Investor B"
-],
-"kind": "news",
-"cause": "Deal or takeover",
-"effect": 0,
-"effects": {
-"Investor B": 0
-}
-},
-{
-"id": "a35305ebeb5f",
-"title": "Sålde bussaktier 48 minuter för tidigt – fälls i HD",
-"url": "https://www.placera.se/nyheter/salde-bussaktier-48-minuter-for-tidigt-falls-i-hd-2026-12-10",
-"source": "Placera",
-"sourceId": "placera",
-"time": "2026-12-10T15:46:34Z",
-"seen": "2026-12-10T15:50:40Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {}
-},
-{
-"id": "e24323c50ec2",
-"title": "Wall Street backar efter inflationssiffror, Nvidia faller tungt medan Broadcom går mot strömmen",
-"url": "https://www.placera.se/telegram/wall-street-backar-efter-inflationssiffror-nvidia-faller-tungt-medan-broadcom-gar-mot-strommen-20261210",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-10T15:43:10Z",
-"seen": "2026-12-10T15:45:46Z",
-"companies": [
-"Nvidia",
-"Broadcom"
-],
-"kind": "news",
-"cause": "Share move",
-"effect": -1,
-"effects": {
-"Nvidia": -1,
-"Broadcom": -1
-}
-},
-{
-"id": "6b5869b53496",
-"title": "Carnegie Spin-Off ökade 2,21 procent i november - lyfter Valmet",
-"url": "https://www.placera.se/telegram/carnegie-spin-off-a-carnegie-spin-off-okade-2-21-procent-i-november-lyfter-valmet-20261210",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-10T15:41:00Z",
-"seen": "2026-12-10T15:45:46Z",
-"companies": [
-"Carnegie Spin-Off A"
-],
-"kind": "news",
-"cause": "Share move",
-"effect": 1,
-"effects": {
-"Carnegie Spin-Off A": 1
-}
-},
-{
-"id": "c37d3b7fe083",
-"title": "PUBLICERAR STRATEGI FÖR 2027 OCH FRAMÅT",
-"url": "https://www.placera.se/telegram/valuno-publicerar-strategi-for-2027-och-framat-20261210",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-10T15:37:37Z",
-"seen": "2026-12-10T17:00:15Z",
-"companies": [
-"Valuno Group"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Valuno Group": 0
-}
 }
 ],
 "ratings": [
@@ -7788,6 +7780,146 @@
 ],
 "insiders": [
 {
+"id": "A004E4691",
+"published": "2026-12-11",
+"company": "Systemair Aktiebolag",
+"person": "Patrik Nolåker",
+"role": "chair",
+"related": false,
+"kind": "Förvärv",
+"action": "bought",
+"instrument": "Systemair AB",
+"type": "Aktie",
+"date": "2026-12-11",
+"volume": 5000.0,
+"price": 79.0,
+"currency": "SEK",
+"amount": 395000,
+"status": "",
+"url": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Rapportsammanst%C3%A4llning/Index/A004E469-1?s%C3%B6kfunktion=Insyn",
+"name": "Systemair"
+},
+{
+"id": "A004E4701",
+"published": "2026-12-11",
+"company": "Investor Aktiebolag",
+"person": "Jacob Lund",
+"role": "insider",
+"related": false,
+"kind": "Förvärv",
+"action": "bought",
+"instrument": "Investor AB ser. A",
+"type": "Aktie",
+"date": "2026-12-11",
+"volume": 1000.0,
+"price": 396.86,
+"currency": "SEK",
+"amount": 396860,
+"status": "",
+"url": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Rapportsammanst%C3%A4llning/Index/A004E470-1?s%C3%B6kfunktion=Insyn",
+"name": "Investor B"
+},
+{
+"id": "A004E4711",
+"published": "2026-12-11",
+"company": "Micropos Medical AB (publ)",
+"person": "Richard Birger Forsberg",
+"role": "CEO",
+"related": false,
+"kind": "Förvärv",
+"action": "bought",
+"instrument": "Micropos Medical / SE0002834507",
+"type": "Aktie",
+"date": "2026-12-10",
+"volume": 5000.0,
+"price": 1.62,
+"currency": "SEK",
+"amount": 8100,
+"status": "",
+"url": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Rapportsammanst%C3%A4llning/Index/A004E471-1?s%C3%B6kfunktion=Insyn",
+"name": "Micropos Medical"
+},
+{
+"id": "A004E4711",
+"published": "2026-12-11",
+"company": "Micropos Medical AB (publ)",
+"person": "Richard Birger Forsberg",
+"role": "CEO",
+"related": false,
+"kind": "Förvärv",
+"action": "bought",
+"instrument": "Micropos Medical / SE0002834507",
+"type": "Aktie",
+"date": "2026-12-10",
+"volume": 8000.0,
+"price": 1.6,
+"currency": "SEK",
+"amount": 12800,
+"status": "",
+"url": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Rapportsammanst%C3%A4llning/Index/A004E471-1?s%C3%B6kfunktion=Insyn",
+"name": "Micropos Medical"
+},
+{
+"id": "A004E4731",
+"published": "2026-12-11",
+"company": "Precio Fishbone AB",
+"person": "John Andersson Löfström",
+"role": "board member",
+"related": false,
+"kind": "Förvärv",
+"action": "bought",
+"instrument": "Precio Fishbone AB ser. B",
+"type": "Aktie",
+"date": "2026-12-10",
+"volume": 48.0,
+"price": 15.9,
+"currency": "SEK",
+"amount": 763,
+"status": "",
+"url": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Rapportsammanst%C3%A4llning/Index/A004E473-1?s%C3%B6kfunktion=Insyn",
+"name": "Precio Fishbone"
+},
+{
+"id": "A004E4711",
+"published": "2026-12-11",
+"company": "Micropos Medical AB (publ)",
+"person": "Richard Birger Forsberg",
+"role": "CEO",
+"related": false,
+"kind": "Förvärv",
+"action": "bought",
+"instrument": "Micropos Medical / SE0002834507",
+"type": "Aktie",
+"date": "2026-12-09",
+"volume": 8000.0,
+"price": 1.48,
+"currency": "SEK",
+"amount": 11840,
+"status": "",
+"url": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Rapportsammanst%C3%A4llning/Index/A004E471-1?s%C3%B6kfunktion=Insyn",
+"name": "Micropos Medical"
+},
+{
+"id": "A004E4711",
+"published": "2026-12-11",
+"company": "Micropos Medical AB (publ)",
+"person": "Richard Birger Forsberg",
+"role": "CEO",
+"related": false,
+"kind": "Förvärv",
+"action": "bought",
+"instrument": "Micropos Medical / SE0002834507",
+"type": "Aktie",
+"date": "2026-12-09",
+"volume": 12702.0,
+"price": 1.5,
+"currency": "SEK",
+"amount": 19053,
+"status": "",
+"url": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Rapportsammanst%C3%A4llning/Index/A004E471-1?s%C3%B6kfunktion=Insyn",
+"name": "Micropos Medical"
+},
+{
 "id": "A004E4681",
 "published": "2026-12-11",
 "company": "ADDvise Group AB (publ)",
@@ -7806,6 +7938,26 @@
 "status": "",
 "url": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Rapportsammanst%C3%A4llning/Index/A004E468-1?s%C3%B6kfunktion=Insyn",
 "name": "Addvise"
+},
+{
+"id": "A004E4721",
+"published": "2026-12-11",
+"company": "Precio Fishbone",
+"person": "John Andersson Löfström",
+"role": "board member",
+"related": false,
+"kind": "Förvärv",
+"action": "bought",
+"instrument": "Precio Fishbone AB ser. B",
+"type": "Aktie",
+"date": "2026-12-08",
+"volume": 3156.0,
+"price": 15.83,
+"currency": "SEK",
+"amount": 49959,
+"status": "",
+"url": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Rapportsammanst%C3%A4llning/Index/A004E472-1?s%C3%B6kfunktion=Insyn",
+"name": "Precio Fishbone"
 },
 {
 "id": "A004E4671",
@@ -10649,18 +10801,46 @@
 }
 ],
 "shorts": {
+"Creades": {
+"pct": 0.39,
+"date": "2026-12-10",
+"issuer": "Creades AB (publ)",
+"prev": 0.29,
+"changed": "2026-12-11"
+},
+"Ericsson B": {
+"pct": 2.73,
+"date": "2026-12-10",
+"issuer": "Telefonaktiebolaget LM Ericsson",
+"prev": 2.63,
+"changed": "2026-12-11"
+},
+"Balder B": {
+"pct": 3.67,
+"date": "2026-12-10",
+"issuer": "Fastighets AB Balder",
+"prev": 3.47,
+"changed": "2026-12-11"
+},
+"Svolder": {
+"pct": 2.14,
+"date": "2026-12-10",
+"issuer": "Svolder Aktiebolag",
+"prev": 2.13,
+"changed": "2026-12-11"
+},
+"Better Collective A/s": {
+"pct": 2.86,
+"date": "2026-12-10",
+"issuer": "Better Collective A/S",
+"prev": 2.75,
+"changed": "2026-12-11"
+},
 "Sinch": {
 "pct": 3.02,
 "date": "2026-12-10",
 "issuer": "Sinch AB (publ)",
 "prev": 2.92,
-"changed": "2026-12-11"
-},
-"Hexatronic": {
-"pct": 6.91,
-"date": "2026-12-10",
-"issuer": "Hexatronic Group AB",
-"prev": 6.78,
 "changed": "2026-12-11"
 },
 "Truecaller B": {
@@ -10962,13 +11142,6 @@
 "date": "2026-12-09",
 "issuer": "Minesto AB",
 "prev": 3.77,
-"changed": "2026-12-10"
-},
-"Better Collective A/s": {
-"pct": 2.75,
-"date": "2026-11-24",
-"issuer": "Better Collective A/S",
-"prev": 2.94,
 "changed": "2026-12-10"
 },
 "Elon": {
@@ -11492,20 +11665,6 @@
 "prev": 2.57,
 "changed": "2026-12-09"
 },
-"Balder B": {
-"pct": 3.47,
-"date": "2026-12-08",
-"issuer": "Fastighets AB Balder",
-"prev": 3.37,
-"changed": "2026-12-09"
-},
-"Svolder": {
-"pct": 2.13,
-"date": "2026-12-08",
-"issuer": "Svolder Aktiebolag",
-"prev": 2.14,
-"changed": "2026-12-09"
-},
 "Jm": {
 "pct": 11.18,
 "date": "2026-12-08",
@@ -11567,13 +11726,6 @@
 "date": "2026-12-08",
 "issuer": "ASSA ABLOY AB",
 "prev": 0.8,
-"changed": "2026-12-09"
-},
-"Ericsson B": {
-"pct": 2.63,
-"date": "2026-12-07",
-"issuer": "Telefonaktiebolaget LM Ericsson",
-"prev": 2.73,
 "changed": "2026-12-09"
 },
 "Platzer Fastigheter": {
@@ -11652,6 +11804,13 @@
 "pct": 2.22,
 "date": "2026-12-07",
 "issuer": "Plejd AB"
+},
+"Hexatronic": {
+"pct": 6.78,
+"date": "2026-12-07",
+"issuer": "Hexatronic Group AB",
+"prev": 6.91,
+"changed": "2026-12-11"
 },
 "Biogaia": {
 "pct": 0.39,
@@ -11877,11 +12036,6 @@
 "pct": 2.06,
 "date": "2026-12-03",
 "issuer": "Nordnet AB (publ)"
-},
-"Creades": {
-"pct": 0.29,
-"date": "2026-11-06",
-"issuer": "Creades AB (publ)"
 },
 "Silex Microsystems": {
 "pct": 0.21,
@@ -12585,6 +12739,54 @@
 }
 },
 "shortChanges": [
+{
+"id": "ca1e1dc22a95",
+"name": "Hexatronic",
+"from": 6.91,
+"to": 6.78,
+"date": "2026-12-07",
+"seen": "2026-12-11T09:37:58Z"
+},
+{
+"id": "f59ef99d60e9",
+"name": "Better Collective A/s",
+"from": 2.75,
+"to": 2.86,
+"date": "2026-12-10",
+"seen": "2026-12-11T09:37:58Z"
+},
+{
+"id": "a95ab18586a1",
+"name": "Svolder",
+"from": 2.13,
+"to": 2.14,
+"date": "2026-12-10",
+"seen": "2026-12-11T09:37:58Z"
+},
+{
+"id": "e8c62b6c76e8",
+"name": "Balder B",
+"from": 3.47,
+"to": 3.67,
+"date": "2026-12-10",
+"seen": "2026-12-11T09:37:58Z"
+},
+{
+"id": "8563d9b65a6b",
+"name": "Ericsson B",
+"from": 2.63,
+"to": 2.73,
+"date": "2026-12-10",
+"seen": "2026-12-11T09:37:58Z"
+},
+{
+"id": "45cab3e9b2f5",
+"name": "Creades",
+"from": 0.29,
+"to": 0.39,
+"date": "2026-12-10",
+"seen": "2026-12-11T09:37:58Z"
+},
 {
 "id": "407eab7f140c",
 "name": "Skanska B",
@@ -14936,54 +15138,6 @@
 "to": 9.72,
 "date": "2026-12-07",
 "seen": "2026-12-09T11:50:24Z"
-},
-{
-"id": "7553923fc8d8",
-"name": "Elekta B",
-"from": 15.07,
-"to": 15.16,
-"date": "2026-12-08",
-"seen": "2026-12-09T11:50:24Z"
-},
-{
-"id": "859560b93426",
-"name": "SKF B",
-"from": 7.68,
-"to": 7.73,
-"date": "2026-12-08",
-"seen": "2026-12-09T11:50:24Z"
-},
-{
-"id": "3de638428b4b",
-"name": "Cantargia",
-"from": 1.61,
-"to": 1.74,
-"date": "2026-12-08",
-"seen": "2026-12-09T11:50:24Z"
-},
-{
-"id": "e98c01b09531",
-"name": "Castellum",
-"from": 7.15,
-"to": 7.24,
-"date": "2026-12-08",
-"seen": "2026-12-09T11:50:24Z"
-},
-{
-"id": "e34436438e67",
-"name": "Munters",
-"from": 7.67,
-"to": 7.78,
-"date": "2026-12-08",
-"seen": "2026-12-09T11:50:24Z"
-},
-{
-"id": "b08ea8d6fbb4",
-"name": "Beijer Ref B",
-"from": 7.89,
-"to": 7.78,
-"date": "2026-12-08",
-"seen": "2026-12-09T11:50:24Z"
 }
 ],
 "analystCounts": {
@@ -15403,6 +15557,6 @@
 "sell": 0
 }
 },
-"fiAt": "2026-12-11T09:23:01Z",
+"fiAt": "2026-12-11T09:37:58Z",
 "checked": "2026-12-11T09:00:00Z"
 }
