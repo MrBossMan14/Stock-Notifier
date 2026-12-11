@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-11T09:47:49Z",
+"updated": "2026-12-11T09:52:39Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -11,11 +11,45 @@
 "gnews-target": "ok 7 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-upgrade": "ok 10 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-cover": "ok 10 from https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-market": "ok 34 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-market": "ok 33 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
-"yahoo": "ok 19"
+"yahoo": "ok 19",
+"fi-insiders": "ok 50",
+"fi-shorts": "ok 332"
 },
 "news": [
+{
+"id": "9c151b83390e",
+"title": "BDO ökar den globala omsättningen med 10 procent till 12 miljarder dollar",
+"url": "https://www.placera.se/telegram/bdo-okar-den-globala-omsattningen-med-10-procent-till-12-miljarder-dollar-20261211",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-11T09:49:04Z",
+"seen": "2026-12-11T09:52:39Z",
+"companies": [],
+"kind": "news",
+"cause": "Quarterly report",
+"effect": 1,
+"effects": {}
+},
+{
+"id": "2c73dcee9ebf",
+"title": "Acconeer får order värd 3,5 miljoner kronor",
+"url": "https://www.placera.se/telegram/acconeer-acconeer-far-order-vard-3-5-miljoner-kronor-20261211",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-11T09:47:51Z",
+"seen": "2026-12-11T09:52:39Z",
+"companies": [
+"Acconeer"
+],
+"kind": "news",
+"cause": "New order",
+"effect": 1,
+"effects": {
+"Acconeer": 1
+}
+},
 {
 "id": "e6adec7fa933",
 "title": "Transtema utser Jonas Rigner till ordinarie vd",
@@ -4815,6 +4849,26 @@
 "effects": {}
 },
 {
+"id": "8ed20cf2b935",
+"title": "Börsen deppar – Telia och Tele2 mot strömmen",
+"url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNVEZBN2hqQ0MySGI4WnN2amFSbF8zaVZqeEhoWWtzN3BZaGc5OEloSnRqVEs1TGs5dkpqc2RKUjBoTmdlWXRCdzVDM05STDN3cXY1TGhsNURhM18yQ3RvZU1fTlNZUlBJUnRTbkpiU1lyS0lVNlVzUzZqWUVlbzNRT3huNndRdTBIUUVUc2tmb0FSMEhaRkZpWGxjTmNscmlK?oc=5",
+"source": "Privata Affärer",
+"sourceId": "gnews-market",
+"time": "2026-12-10T23:17:00Z",
+"seen": "2026-12-11T09:52:39Z",
+"companies": [
+"Tele2 B",
+"Telia"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Tele2 B": 0,
+"Telia": 0
+}
+},
+{
 "id": "324a8337c7e3",
 "title": "Rivian's $50 monthly bet sends a strong message to Tesla",
 "url": "https://www.thestreet.com/automotive/rivians-50-monthly-bet-sends-a-strong-message-to-tesla?.tsrc=rss",
@@ -6758,60 +6812,6 @@
 "Nvidia": 0,
 "Alphabet": 0
 }
-},
-{
-"id": "a1047979205d",
-"title": "VICE VD OCH FINANSCHEF LÄMNAR BOLAGET",
-"url": "https://www.placera.se/telegram/byggmastare-ahlstrom-vice-vd-och-finanschef-lamnar-bolaget-20261210",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-10T16:18:45Z",
-"seen": "2026-12-10T17:00:15Z",
-"companies": [
-"Byggmästare Anders J Ahlström Holding B"
-],
-"kind": "news",
-"cause": "Management change",
-"effect": 0,
-"effects": {
-"Byggmästare Anders J Ahlström Holding B": 0
-}
-},
-{
-"id": "33fda1508443",
-"title": "An Analyst Cuts Tesla’s “Price Target to $375.” Here’s What His 2030 EBITDA Math Needs",
-"url": "https://www.tikr.com/blog/an-analyst-cuts-teslas-price-target-to-375-heres-what-his-2030-ebitda-math-needs?ref=yahoofinance&tlnk=yf-261210-p527h7c2&.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-10T16:18:05Z",
-"seen": "2026-12-10T17:00:15Z",
-"companies": [
-"Tesla"
-],
-"kind": "news",
-"cause": "Analyst view",
-"effect": -1,
-"effects": {
-"Tesla": -1
-}
-},
-{
-"id": "f68f1a87174c",
-"title": "Byggmästarens finanschef och vice vd lämnar",
-"url": "https://www.placera.se/telegram/byggmastare-anders-j-ahlstrom-holding-byggmastarens-finanschef-och-vice-vd-lamnar-20261210",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-10T16:16:39Z",
-"seen": "2026-12-10T17:00:15Z",
-"companies": [
-"Byggmästare Anders J Ahlström Holding B"
-],
-"kind": "news",
-"cause": "Management change",
-"effect": 0,
-"effects": {
-"Byggmästare Anders J Ahlström Holding B": 0
-}
 }
 ],
 "ratings": [
@@ -7860,6 +7860,26 @@
 "status": "",
 "url": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Rapportsammanst%C3%A4llning/Index/A004E473-1?s%C3%B6kfunktion=Insyn",
 "name": "Precio Fishbone"
+},
+{
+"id": "A004E4741",
+"published": "2026-12-11",
+"company": "Mendus AB",
+"person": "Sijmen de Vries",
+"role": "board member",
+"related": false,
+"kind": "Förvärv",
+"action": "bought",
+"instrument": "Mendus AB shares",
+"type": "Aktie",
+"date": "2026-12-09",
+"volume": 15685.0,
+"price": 6.6703,
+"currency": "SEK",
+"amount": 104624,
+"status": "",
+"url": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Rapportsammanst%C3%A4llning/Index/A004E474-1?s%C3%B6kfunktion=Insyn",
+"name": "Mendus"
 },
 {
 "id": "A004E4711",
@@ -10783,6 +10803,41 @@
 }
 ],
 "shorts": {
+"Hemnet": {
+"pct": 13.29,
+"date": "2026-12-10",
+"issuer": "Hemnet Group AB (publ)",
+"prev": 13.11,
+"changed": "2026-12-11"
+},
+"Handelsbanken A": {
+"pct": 3.39,
+"date": "2026-12-10",
+"issuer": "Svenska Handelsbanken AB",
+"prev": 3.4,
+"changed": "2026-12-11"
+},
+"Stillfront": {
+"pct": 2.66,
+"date": "2026-12-10",
+"issuer": "Stillfront Group AB (publ)",
+"prev": 2.77,
+"changed": "2026-12-11"
+},
+"Swedish Logistic Property": {
+"pct": 0.77,
+"date": "2026-12-03",
+"issuer": "Swedish Logistic Property AB",
+"prev": 0.94,
+"changed": "2026-12-11"
+},
+"Dynavox": {
+"pct": 6.94,
+"date": "2026-12-10",
+"issuer": "Dynavox Group AB",
+"prev": 6.95,
+"changed": "2026-12-11"
+},
 "Creades": {
 "pct": 0.39,
 "date": "2026-12-10",
@@ -10811,13 +10866,6 @@
 "prev": 2.13,
 "changed": "2026-12-11"
 },
-"Better Collective A/s": {
-"pct": 2.86,
-"date": "2026-12-10",
-"issuer": "Better Collective A/S",
-"prev": 2.75,
-"changed": "2026-12-11"
-},
 "Sinch": {
 "pct": 3.02,
 "date": "2026-12-10",
@@ -10844,13 +10892,6 @@
 "date": "2026-12-10",
 "issuer": "SAAB Aktiebolag",
 "prev": 1.91,
-"changed": "2026-12-11"
-},
-"Wallenstam B": {
-"pct": 3.73,
-"date": "2026-12-10",
-"issuer": "Wallenstam AB",
-"prev": 3.63,
 "changed": "2026-12-11"
 },
 "Verisure": {
@@ -10893,13 +10934,6 @@
 "date": "2026-12-10",
 "issuer": "Epiroc Aktiebolag",
 "prev": 1.68,
-"changed": "2026-12-11"
-},
-"Dynavox": {
-"pct": 6.95,
-"date": "2026-12-10",
-"issuer": "Dynavox Group AB",
-"prev": 7.05,
 "changed": "2026-12-11"
 },
 "Rusta": {
@@ -11126,6 +11160,13 @@
 "prev": 3.77,
 "changed": "2026-12-10"
 },
+"Better Collective A/s": {
+"pct": 2.75,
+"date": "2026-11-24",
+"issuer": "Better Collective A/S",
+"prev": 2.86,
+"changed": "2026-12-11"
+},
 "Elon": {
 "pct": 0.12,
 "date": "2026-12-09",
@@ -11346,13 +11387,6 @@
 "date": "2026-12-09",
 "issuer": "Bonava AB (publ)",
 "prev": 2.18,
-"changed": "2026-12-10"
-},
-"Handelsbanken A": {
-"pct": 3.4,
-"date": "2026-12-09",
-"issuer": "Svenska Handelsbanken AB",
-"prev": 3.41,
 "changed": "2026-12-10"
 },
 "SBB B": {
@@ -11605,13 +11639,6 @@
 "prev": 0.4,
 "changed": "2026-12-09"
 },
-"Hemnet": {
-"pct": 13.11,
-"date": "2026-12-08",
-"issuer": "Hemnet Group AB (publ)",
-"prev": 12.99,
-"changed": "2026-12-09"
-},
 "Cynca Nordic": {
 "pct": 2.93,
 "date": "2026-12-08",
@@ -11709,6 +11736,13 @@
 "issuer": "ASSA ABLOY AB",
 "prev": 0.8,
 "changed": "2026-12-09"
+},
+"Wallenstam B": {
+"pct": 3.63,
+"date": "2026-12-08",
+"issuer": "Wallenstam AB",
+"prev": 3.73,
+"changed": "2026-12-11"
 },
 "Platzer Fastigheter": {
 "pct": 0.82,
@@ -12024,20 +12058,10 @@
 "date": "2026-11-16",
 "issuer": "Silex Microsystems AB"
 },
-"Swedish Logistic Property": {
-"pct": 0.94,
-"date": "2026-12-03",
-"issuer": "Swedish Logistic Property AB"
-},
 "Autoliv SDB": {
 "pct": 0.69,
 "date": "2026-12-03",
 "issuer": "AUTOLIV, INC."
-},
-"Stillfront": {
-"pct": 2.77,
-"date": "2026-12-03",
-"issuer": "Stillfront Group AB (publ)"
 },
 "Fagerhult": {
 "pct": 0.73,
@@ -12721,6 +12745,62 @@
 }
 },
 "shortChanges": [
+{
+"id": "f759ebad2467",
+"name": "Wallenstam B",
+"from": 3.73,
+"to": 3.63,
+"date": "2026-12-08",
+"seen": "2026-12-11T09:52:39Z"
+},
+{
+"id": "547cc2897d56",
+"name": "Better Collective A/s",
+"from": 2.86,
+"to": 2.75,
+"date": "2026-11-24",
+"seen": "2026-12-11T09:52:39Z"
+},
+{
+"id": "a9ef0319f250",
+"name": "Dynavox",
+"from": 6.95,
+"to": 6.94,
+"date": "2026-12-10",
+"seen": "2026-12-11T09:52:39Z"
+},
+{
+"id": "127665958857",
+"name": "Swedish Logistic Property",
+"from": 0.94,
+"to": 0.77,
+"date": "2026-12-03",
+"seen": "2026-12-11T09:52:39Z"
+},
+{
+"id": "3cb3ab754343",
+"name": "Stillfront",
+"from": 2.77,
+"to": 2.66,
+"date": "2026-12-10",
+"seen": "2026-12-11T09:52:39Z"
+},
+{
+"id": "3a2e730bafa5",
+"name": "Handelsbanken A",
+"from": 3.4,
+"to": 3.39,
+"date": "2026-12-10",
+"seen": "2026-12-11T09:52:39Z"
+},
+{
+"id": "b11597793666",
+"name": "Hemnet",
+"from": 13.11,
+"to": 13.29,
+"date": "2026-12-10",
+"seen": "2026-12-11T09:52:39Z"
+},
 {
 "id": "ca1e1dc22a95",
 "name": "Hexatronic",
@@ -15064,62 +15144,6 @@
 "to": 6.08,
 "date": "2026-12-08",
 "seen": "2026-12-09T12:05:26Z"
-},
-{
-"id": "853a15c33460",
-"name": "Mycronic",
-"from": 0.84,
-"to": 0.75,
-"date": "2026-11-23",
-"seen": "2026-12-09T11:50:24Z"
-},
-{
-"id": "0c798140f8b3",
-"name": "Storskogen",
-"from": 1.95,
-"to": 1.85,
-"date": "2026-11-30",
-"seen": "2026-12-09T11:50:24Z"
-},
-{
-"id": "75e3489bc537",
-"name": "Trelleborg B",
-"from": 1.09,
-"to": 1.03,
-"date": "2026-11-30",
-"seen": "2026-12-09T11:50:24Z"
-},
-{
-"id": "64394f6eb43c",
-"name": "Essity B",
-"from": 4.26,
-"to": 4.2,
-"date": "2026-12-07",
-"seen": "2026-12-09T11:50:24Z"
-},
-{
-"id": "65424b8f714d",
-"name": "Volvo Car B",
-"from": 4.23,
-"to": 4.13,
-"date": "2026-12-08",
-"seen": "2026-12-09T11:50:24Z"
-},
-{
-"id": "620e6d02bb41",
-"name": "Klaria Pharma",
-"from": 0.96,
-"to": 1.44,
-"date": "2026-10-16",
-"seen": "2026-12-09T11:50:24Z"
-},
-{
-"id": "f96c4221b930",
-"name": "Mips",
-"from": 9.73,
-"to": 9.72,
-"date": "2026-12-07",
-"seen": "2026-12-09T11:50:24Z"
 }
 ],
 "analystCounts": {
@@ -15539,6 +15563,6 @@
 "sell": 0
 }
 },
-"fiAt": "2026-12-11T09:37:58Z",
+"fiAt": "2026-12-11T09:52:39Z",
 "checked": "2026-12-11T09:00:00Z"
 }
