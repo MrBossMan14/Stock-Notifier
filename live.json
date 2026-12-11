@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-11T11:21:05Z",
+"updated": "2026-12-11T11:27:12Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -8,16 +8,34 @@
 "affarsvarlden": "HTTPError: HTTP Error 404: Not Found (https://www.affarsvarlden.se/rss)",
 "borsvarlden": "HTTPError: HTTP Error 404: Not Found (https://borsvarlden.com/feed.xml)",
 "gnews-ratings": "ok 9 from https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-target": "ok 6 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-target": "ok 8 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-upgrade": "ok 12 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-cover": "ok 10 from https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-market": "ok 37 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
-"yahoo": "ok 18",
-"fi-insiders": "ok 50",
-"fi-shorts": "ok 332"
+"yahoo": "ok 20"
 },
 "news": [
+{
+"id": "ec08bca2e6cf",
+"title": "Siemens ingår avtal om att minska innehavet i Siemens Healthineers",
+"url": "https://www.placera.se/telegram/siemens-siemens-ingar-avtal-om-att-minska-innehavet-i-siemens-healthineers-20261211",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-11T11:21:42Z",
+"seen": "2026-12-11T11:27:12Z",
+"companies": [
+"Siemens",
+"Siemens Healthineers"
+],
+"kind": "news",
+"cause": "New order",
+"effect": 1,
+"effects": {
+"Siemens": 1,
+"Siemens Healthineers": 1
+}
+},
 {
 "id": "6959539816be",
 "title": "Airbus uppgraderade attackhelikopter Tiger Mk III har genomfört sin första flygning",
@@ -34,6 +52,24 @@
 "effect": 0,
 "effects": {
 "Airbus": 0
+}
+},
+{
+"id": "cc95e2223743",
+"title": "Dow Jones Futures Rise, Oil Prices Dive After Market Sells Off, Nvidia Nears Lows",
+"url": "https://finance.yahoo.com/m/b19d4e2a-856c-39e3-ac8d-3888c07a4a0b/dow-jones-futures-rise%2C-oil.html?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-11T11:14:50Z",
+"seen": "2026-12-11T11:27:12Z",
+"companies": [
+"Nvidia"
+],
+"kind": "news",
+"cause": "News",
+"effect": 1,
+"effects": {
+"Nvidia": 1
 }
 },
 {
@@ -191,6 +227,42 @@
 "effects": {
 "Uber": -1,
 "Uber Technologies": -1
+}
+},
+{
+"id": "85b8e91bbdd1",
+"title": "Wall Street was shocked by the implosion of the SpaceX-Tesla merger — but securities lawyers weren’t",
+"url": "https://nypost.com/2026/12/11/business/wall-street-shocked-spacex-tesla-merger-implosion-but-securities-lawyers-werent/?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-11T11:00:00Z",
+"seen": "2026-12-11T11:27:12Z",
+"companies": [
+"Tesla"
+],
+"kind": "news",
+"cause": "Deal or takeover",
+"effect": 0,
+"effects": {
+"Tesla": 0
+}
+},
+{
+"id": "a2859419a8e9",
+"title": "Here’s why Wall Street is slowly coming to terms with ‘life after Jensen’ at Nvidia",
+"url": "https://nypost.com/2026/12/11/business/why-wall-street-is-coming-to-terms-with-life-after-jensen-huang-at-nvidia/?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-11T11:00:00Z",
+"seen": "2026-12-11T11:27:12Z",
+"companies": [
+"Nvidia"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Nvidia": 0
 }
 },
 {
@@ -4242,6 +4314,20 @@
 "kind": "rating"
 },
 {
+"id": "2420a879426a",
+"title": "AI-oro och räntehot pressar börser världen över",
+"url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOaWVGRnFRU2wwMWxpb1ZnbjFGRDVtMzdER2ZVVnAzNFZ2UzRWZGo0WmZZQWszV3c3Vkl5RnBoOEVNbnFKZFhvNjlMdnBVRk9aQng4T1I0OGF4aUR6WnRDMUlnc1VLbFZIZnVfcTJLLVVTWE5nN2J5aS1zc3RwUmtQQ0pSTlpmMHdkSjlQZQ?oc=5",
+"source": "Börskollen",
+"sourceId": "gnews-upgrade",
+"time": "2026-12-11T06:41:00Z",
+"seen": "2026-12-11T11:27:12Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": -1,
+"effects": {}
+},
+{
 "id": "172995bd2f45",
 "title": "NORDEA HÖJER RIKTKURSEN TILL 155 KR (150)",
 "url": "https://www.placera.se/telegram/castellum-nordea-hojer-riktkursen-till-155-kr-150-20261211",
@@ -6683,88 +6769,6 @@
 "effect": 0,
 "effects": {
 "Tesla": 0
-}
-},
-{
-"id": "27a11a3bc69a",
-"title": "ÄDELMETALLER PRESSAS, SMÅ OLJERÖRELSER",
-"url": "https://www.placera.se/telegram/ravaror-adelmetaller-pressas-sma-oljerorelser-tabell-20261210",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-10T19:38:53Z",
-"seen": "2026-12-10T19:59:08Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {}
-},
-{
-"id": "b4d26e35d2d5",
-"title": "Nvidia Takes New Steps to Keep Chips Out of China",
-"url": "https://finance.yahoo.com/video/nvidia-takes-steps-keep-chips-193620383.html?.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-10T19:36:20Z",
-"seen": "2026-12-10T20:09:07Z",
-"companies": [
-"Nvidia"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Nvidia": 0
-}
-},
-{
-"id": "02ece740ae7a",
-"title": "Tesla Stocks Climb 3.15% as StoneX Reiterates Buy After SpaceX Merger Collapse",
-"url": "https://finance.yahoo.com/markets/stocks/articles/tesla-stocks-climb-3-15-193453641.html?.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-10T19:34:53Z",
-"seen": "2026-12-10T19:59:08Z",
-"companies": [
-"Tesla"
-],
-"kind": "news",
-"cause": "Deal or takeover",
-"effect": 0,
-"effects": {
-"Tesla": 0
-}
-},
-{
-"id": "94724f05d1d1",
-"title": "Larmet: Uranmarknaden står inför ett långvarigt underskott",
-"url": "https://www.realtid.se/bors-finans/larmet-uranmarknaden-star-infor-ett-langvarigt-underskott/",
-"source": "Realtid (Finwire)",
-"sourceId": "realtid",
-"time": "2026-12-10T19:31:00Z",
-"seen": "2026-12-10T19:59:08Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {}
-},
-{
-"id": "2fcd51853f12",
-"title": "SKA SKÄRPA KONTROLLEN ÖVER EGNA CHIP",
-"url": "https://www.placera.se/telegram/nvidia-ska-skarpa-kontrollen-over-egna-chip-20261210",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-10T19:30:33Z",
-"seen": "2026-12-10T19:59:08Z",
-"companies": [
-"Nvidia"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Nvidia": 0
 }
 }
 ],
