@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-11T18:07:43Z",
+"updated": "2026-12-11T18:12:38Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -8,14 +8,34 @@
 "affarsvarlden": "HTTPError: HTTP Error 404: Not Found (https://www.affarsvarlden.se/rss)",
 "borsvarlden": "HTTPError: HTTP Error 404: Not Found (https://borsvarlden.com/feed.xml)",
 "gnews-ratings": "ok 7 from https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-target": "ok 7 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-target": "ok 8 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-upgrade": "ok 10 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-cover": "ok 9 from https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-market": "ok 30 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-cover": "ok 10 from https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-market": "ok 31 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
-"yahoo": "ok 19"
+"yahoo": "ok 19",
+"fi-insiders": "ok 50",
+"fi-shorts": "ok 332"
 },
 "news": [
+{
+"id": "03096558bde3",
+"title": "Clear Ads Releases Guide to Amazon's Unbranded Reserve Share of Voice Option",
+"url": "https://finance.yahoo.com/media-advertising/articles/clear-ads-releases-guide-amazons-180500387.html?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-11T18:05:00Z",
+"seen": "2026-12-11T18:12:38Z",
+"companies": [
+"Amazon"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Amazon": 0
+}
+},
 {
 "id": "18f2be22a4bf",
 "title": "EU:s nya sanktionsslägga mot Ryssland – riktar sig mot banker och idrottare",
@@ -29,6 +49,24 @@
 "cause": "News",
 "effect": 0,
 "effects": {}
+},
+{
+"id": "cc2f6c9d9bf4",
+"title": "Why Alphabet Stock Dropped on Friday",
+"url": "https://www.fool.com/investing/2026/12/11/why-alphabet-stock-dropped-on-friday/?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-11T17:59:59Z",
+"seen": "2026-12-11T18:12:38Z",
+"companies": [
+"Alphabet"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Alphabet": 0
+}
 },
 {
 "id": "923b1ab49469",
@@ -255,6 +293,20 @@
 "effects": {
 "Freemelt Holding": 0
 }
+},
+{
+"id": "afc9edfab9c3",
+"title": "Global AI- och ränteoro fällde Stockholmsbörsen",
+"url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQbk9nV0hWd1M3MDBnZHdnajR2aTdoeVk2UFZEczB3cWFOU0RBVEpKakUyRDVMemN3RHA3TUpfNFowTm9MNndya2QwUVA4aVpMNnNQTFBqeEVxcnlUekNhQ3JWeHJWaUJzejh2Qm1udW9iNTJKZ3FicjY1UDZBMDE5M0pIUlUyY2ZRdHRvMkNqRFVCaUhRZDc4?oc=5",
+"source": "Göteborgs-Posten",
+"sourceId": "gnews-market",
+"time": "2026-12-11T16:46:18Z",
+"seen": "2026-12-11T18:12:38Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {}
 },
 {
 "id": "d9da63b36788",
@@ -6893,52 +6945,6 @@
 "cause": "News",
 "effect": -1,
 "effects": {}
-},
-{
-"id": "177f83a222b0",
-"title": "SEB lockas av Intea",
-"url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBHYTV2UXZtT2lRN0FGZHNfcDFIcmd3ekhhVmdmMHZQOVdzRWhDaTBZejhJQnBBeUpKVEFuQUI3VGVGNW8tUFNoRXZscUlic2ZaYVdsTlRnSHkyUmhrc200QklGUmpGWUcyVnYwVmJNQkJfcFdBU3RVcFVkUQ?oc=5",
-"source": "Fastighetsnytt",
-"sourceId": "gnews-ratings",
-"time": "2026-12-11T07:35:58Z",
-"seen": "2026-12-11T11:05:18Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {}
-},
-{
-"id": "38e6e0f492a1",
-"title": "Parks and Resorts utser Mattias Banker till ny vd",
-"url": "https://www.placera.se/telegram/parks-and-resorts-utser-mattias-banker-till-ny-vd-20261211",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-11T07:35:31Z",
-"seen": "2026-12-11T07:36:41Z",
-"companies": [],
-"kind": "news",
-"cause": "Management change",
-"effect": 0,
-"effects": {}
-},
-{
-"id": "003a1895dd8d",
-"title": "Axfood rekryterar Carl Östring som ny chefsjurist",
-"url": "https://www.placera.se/telegram/axfood-axfood-rekryterar-carl-ostring-som-ny-chefsjurist-20261211",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-11T07:34:26Z",
-"seen": "2026-12-11T07:36:41Z",
-"companies": [
-"Axfood"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Axfood": 0
-}
 }
 ],
 "ratings": [
@@ -16421,6 +16427,6 @@
 "sell": 0
 }
 },
-"fiAt": "2026-12-11T17:57:40Z",
+"fiAt": "2026-12-11T18:12:38Z",
 "checked": "2026-12-11T18:00:00Z"
 }
