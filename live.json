@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-11T15:07:41Z",
+"updated": "2026-12-11T15:12:36Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -13,7 +13,9 @@
 "gnews-cover": "ok 10 from https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-market": "ok 31 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
-"yahoo": "ok 20"
+"yahoo": "ok 20",
+"fi-insiders": "ok 50",
+"fi-shorts": "ok 332"
 },
 "news": [
 {
@@ -32,6 +34,26 @@
 "effect": 0,
 "effects": {
 "G5 Entertainment": 0
+}
+},
+{
+"id": "9a44f178df53",
+"title": "SpaceX Faces Fresh Competition as Ex-Google CEO Eric Schmidt Lands Massive Amazon Rocket Deal",
+"url": "https://www.benzinga.com/markets/prediction-markets/26/12/64074235/eric-schmidt-amazon-spacex-rocket-deal?utm_source=yahooFinance&utm_campaign=partner_feed&utm_medium=referral&.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-11T15:01:51Z",
+"seen": "2026-12-11T15:12:36Z",
+"companies": [
+"Amazon",
+"Alphabet"
+],
+"kind": "news",
+"cause": "Management change",
+"effect": 0,
+"effects": {
+"Amazon": 0,
+"Alphabet": 0
 }
 },
 {
@@ -83,6 +105,24 @@
 "cause": "News",
 "effect": 0,
 "effects": {}
+},
+{
+"id": "7c9e93bcb686",
+"title": "AI in Oncology Market to Witness 26.9% CAGR and Reach $23.7 Billion by 2032 - Benchmark NVIDIA, GE HealthCare, Siemens Healthineers, ConcertAI and Other Key Players",
+"url": "https://finance.yahoo.com/healthcare/articles/ai-oncology-market-witness-26-145700388.html?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-11T14:57:00Z",
+"seen": "2026-12-11T15:12:36Z",
+"companies": [
+"Nvidia"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Nvidia": 0
+}
 },
 {
 "id": "9fb1e56a71ed",
@@ -282,11 +322,15 @@
 "sourceId": "placera-wire",
 "time": "2026-12-11T14:40:53Z",
 "seen": "2026-12-11T14:57:35Z",
-"companies": [],
+"companies": [
+"Svea Mining"
+],
 "kind": "news",
 "cause": "News",
 "effect": 0,
-"effects": {}
+"effects": {
+"Svea Mining": 0
+}
 },
 {
 "id": "961373532537",
@@ -418,11 +462,15 @@
 "sourceId": "placera-wire",
 "time": "2026-12-11T14:32:31Z",
 "seen": "2026-12-11T14:42:07Z",
-"companies": [],
+"companies": [
+"Svea Mining"
+],
 "kind": "news",
 "cause": "News",
 "effect": 0,
-"effects": {}
+"effects": {
+"Svea Mining": 0
+}
 },
 {
 "id": "e445726f148b",
@@ -450,11 +498,15 @@
 "sourceId": "placera-wire",
 "time": "2026-12-11T14:28:49Z",
 "seen": "2026-12-11T14:47:44Z",
-"companies": [],
+"companies": [
+"Svea Mining"
+],
 "kind": "news",
 "cause": "News",
 "effect": 0,
-"effects": {}
+"effects": {
+"Svea Mining": 0
+}
 },
 {
 "id": "c81a003da03b",
@@ -773,13 +825,15 @@
 "time": "2026-12-11T13:52:23Z",
 "seen": "2026-12-11T14:42:07Z",
 "companies": [
-"Volvo A"
+"Volvo A",
+"Volvo Car B"
 ],
 "kind": "news",
 "cause": "News",
 "effect": 0,
 "effects": {
-"Volvo A": 0
+"Volvo A": 0,
+"Volvo Car B": 0
 }
 },
 {
@@ -942,11 +996,15 @@
 "sourceId": "placera-wire",
 "time": "2026-12-11T13:32:20Z",
 "seen": "2026-12-11T14:42:07Z",
-"companies": [],
+"companies": [
+"Volvo Car B"
+],
 "kind": "news",
 "cause": "Management change",
 "effect": 0,
-"effects": {}
+"effects": {
+"Volvo Car B": 0
+}
 },
 {
 "id": "48888518cec4",
@@ -1222,11 +1280,15 @@
 "sourceId": "placera-wire",
 "time": "2026-12-11T13:09:25Z",
 "seen": "2026-12-11T13:26:08Z",
-"companies": [],
+"companies": [
+"Beijer Ref B"
+],
 "kind": "news",
 "cause": "Analyst view",
 "effect": 1,
-"effects": {}
+"effects": {
+"Beijer Ref B": 1
+}
 },
 {
 "id": "2cb025437621",
@@ -6752,38 +6814,6 @@
 "cause": "News",
 "effect": 0,
 "effects": {}
-},
-{
-"id": "22b3456a0ea7",
-"title": "Stockholmsbörsen mot tungt tapp: ”Stökig period framför oss”",
-"url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1IS01HTkFiNWJ1eV9nUnVQNnB1WXc5ODRra0p3R1Y5U2Qyek42MHFTT0tJZE5NVmNqenlkZlJEaTd0RXF4dEMwRXlILXZRSUtHMDlaODVRZ1NfNFc3VXZzMF91MjFlV1Y4WXNMME15dW1UeVpEN1lMcWtVVTY?oc=5",
-"source": "EFN",
-"sourceId": "gnews-market",
-"time": "2026-12-11T06:48:33Z",
-"seen": "2026-12-11T07:26:52Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {}
-},
-{
-"id": "e3c14ef5b3eb",
-"title": "Stellantis uppges backa från försäljning av fabrik i Kanada",
-"url": "https://www.placera.se/telegram/stellantis-stellantis-uppges-backa-fran-forsaljning-av-fabrik-i-kanada-globe-and-mail-20261211",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-11T06:48:25Z",
-"seen": "2026-12-11T07:06:50Z",
-"companies": [
-"Stellantis"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Stellantis": 0
-}
 }
 ],
 "ratings": [
@@ -15906,6 +15936,6 @@
 "sell": 0
 }
 },
-"fiAt": "2026-12-11T14:57:35Z",
+"fiAt": "2026-12-11T15:12:36Z",
 "checked": "2026-12-11T15:00:00Z"
 }
