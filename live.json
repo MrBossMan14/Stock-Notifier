@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-11T01:45:05Z",
+"updated": "2026-12-11T01:59:51Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -11,11 +11,11 @@
 "gnews-target": "ok 10 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-upgrade": "ok 9 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-cover": "ok 9 from https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-market": "ok 29 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-market": "ok 30 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
-"yahoo": "ok 19",
+"yahoo": "ok 18",
 "fi-insiders": "ok 50",
-"fi-shorts": "HTTPError: HTTP Error 404: Not Found"
+"fi-shorts": "ok 332"
 },
 "news": [
 {
@@ -10538,12 +10538,26 @@
 "prev": 4.14,
 "changed": "2026-12-10"
 },
+"Note": {
+"pct": 4.61,
+"date": "2026-12-10",
+"issuer": "NOTE AB (publ)",
+"prev": 4.62,
+"changed": "2026-12-11"
+},
 "Alvotech": {
 "pct": 1.95,
 "date": "2026-12-10",
 "issuer": "ALVOTECH",
 "prev": 1.84,
 "changed": "2026-12-10"
+},
+"Nelly": {
+"pct": 0.38,
+"date": "2026-12-03",
+"issuer": "Nelly Group AB (publ)",
+"prev": 0.57,
+"changed": "2026-12-11"
 },
 "Tobii": {
 "pct": 3.85,
@@ -10800,13 +10814,6 @@
 "date": "2026-12-09",
 "issuer": "Epiroc Aktiebolag",
 "prev": 1.58,
-"changed": "2026-12-10"
-},
-"Note": {
-"pct": 4.62,
-"date": "2026-12-09",
-"issuer": "NOTE AB (publ)",
-"prev": 4.52,
 "changed": "2026-12-10"
 },
 "Instalco": {
@@ -11706,13 +11713,6 @@
 "date": "2026-12-03",
 "issuer": "Rejlers AB (publ)"
 },
-"Nelly": {
-"pct": 0.57,
-"date": "2026-12-03",
-"issuer": "Nelly Group AB (publ)",
-"prev": 0.38,
-"changed": "2026-12-10"
-},
 "Gränges": {
 "pct": 0.4,
 "date": "2026-12-03",
@@ -12455,6 +12455,22 @@
 }
 },
 "shortChanges": [
+{
+"id": "e71c65edc8d7",
+"name": "Nelly",
+"from": 0.57,
+"to": 0.38,
+"date": "2026-12-03",
+"seen": "2026-12-11T01:59:51Z"
+},
+{
+"id": "fed183fc4081",
+"name": "Note",
+"from": 4.62,
+"to": 4.61,
+"date": "2026-12-10",
+"seen": "2026-12-11T01:59:51Z"
+},
 {
 "id": "40ba51cfe460",
 "name": "Smart Eye",
@@ -14838,22 +14854,6 @@
 "to": 0.3,
 "date": "2026-12-08",
 "seen": "2026-12-09T11:34:43Z"
-},
-{
-"id": "0ea1c1bb5331",
-"name": "Meko",
-"from": 1.91,
-"to": 2.01,
-"date": "2026-12-08",
-"seen": "2026-12-09T11:34:43Z"
-},
-{
-"id": "245ad9bf948f",
-"name": "Swedish Orphan Biovitrum",
-"from": 1.55,
-"to": 1.65,
-"date": "2026-12-08",
-"seen": "2026-12-09T11:34:43Z"
 }
 ],
 "analystCounts": {
@@ -15253,6 +15253,6 @@
 "sell": 0
 }
 },
-"fiAt": "2026-12-11T01:45:05Z",
+"fiAt": "2026-12-11T01:59:51Z",
 "checked": "2026-12-11T01:00:00Z"
 }
