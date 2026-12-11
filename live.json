@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-11T00:04:45Z",
+"updated": "2026-12-11T00:14:25Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -11,9 +11,11 @@
 "gnews-target": "ok 9 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-upgrade": "ok 9 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-cover": "ok 9 from https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-market": "ok 27 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-market": "ok 28 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
-"yahoo": "ok 18"
+"yahoo": "ok 18",
+"fi-insiders": "ok 50",
+"fi-shorts": "HTTPError: HTTP Error 404: Not Found"
 },
 "news": [
 {
@@ -708,11 +710,15 @@
 "sourceId": "placera-wire",
 "time": "2026-12-10T19:30:33Z",
 "seen": "2026-12-10T19:59:08Z",
-"companies": [],
+"companies": [
+"Nvidia"
+],
 "kind": "news",
 "cause": "News",
 "effect": 0,
-"effects": {}
+"effects": {
+"Nvidia": 0
+}
 },
 {
 "id": "56dfe329417f",
@@ -930,11 +936,25 @@
 "sourceId": "placera-wire",
 "time": "2026-12-10T18:33:14Z",
 "seen": "2026-12-10T18:52:15Z",
-"companies": [],
+"companies": [
+"Broadcom",
+"Caterpillar",
+"Anthropic",
+"Adobe",
+"Ciena",
+"Anthropic PBC"
+],
 "kind": "news",
 "cause": "News",
 "effect": -1,
-"effects": {}
+"effects": {
+"Broadcom": -1,
+"Caterpillar": -1,
+"Anthropic": -1,
+"Adobe": -1,
+"Ciena": -1,
+"Anthropic PBC": -1
+}
 },
 {
 "id": "ba708e1022d2",
@@ -1727,11 +1747,13 @@
 "seen": "2026-12-10T17:00:15Z",
 "companies": [
 "Nokia",
+"Telia Company",
 "Pandora",
 "Ørsted",
 "A.P. Møller-Mærsk B",
 "Telenor",
 "A.P. Møller - Mærsk",
+"Aker BP",
 "Ponsse",
 "Vestas"
 ],
@@ -1740,11 +1762,13 @@
 "effect": -1,
 "effects": {
 "Nokia": -1,
+"Telia Company": -1,
 "Pandora": -1,
 "Ørsted": -1,
 "A.P. Møller-Mærsk B": -1,
 "Telenor": -1,
 "A.P. Møller - Mærsk": -1,
+"Aker BP": -1,
 "Ponsse": -1,
 "Vestas": -1
 }
@@ -1861,11 +1885,15 @@
 "sourceId": "placera-wire",
 "time": "2026-12-10T16:16:39Z",
 "seen": "2026-12-10T17:00:15Z",
-"companies": [],
+"companies": [
+"Byggmästare Anders J Ahlström Holding B"
+],
 "kind": "news",
 "cause": "Management change",
 "effect": 0,
-"effects": {}
+"effects": {
+"Byggmästare Anders J Ahlström Holding B": 0
+}
 },
 {
 "id": "bceda3d2c56e",
@@ -1889,11 +1917,15 @@
 "sourceId": "placera-wire",
 "time": "2026-12-10T16:09:35Z",
 "seen": "2026-12-10T17:00:15Z",
-"companies": [],
+"companies": [
+"Bufab"
+],
 "kind": "news",
 "cause": "Management change",
 "effect": 0,
-"effects": {}
+"effects": {
+"Bufab": 0
+}
 },
 {
 "id": "9f7490b8ab71",
@@ -1903,11 +1935,17 @@
 "sourceId": "placera-wire",
 "time": "2026-12-10T16:08:38Z",
 "seen": "2026-12-10T17:00:15Z",
-"companies": [],
+"companies": [
+"Midsona A",
+"Midsona"
+],
 "kind": "news",
 "cause": "News",
 "effect": 0,
-"effects": {}
+"effects": {
+"Midsona A": 0,
+"Midsona": 0
+}
 },
 {
 "id": "7bdaab98b9a8",
@@ -1953,11 +1991,15 @@
 "sourceId": "placera-wire",
 "time": "2026-12-10T16:04:51Z",
 "seen": "2026-12-10T17:00:15Z",
-"companies": [],
+"companies": [
+"Paxman"
+],
 "kind": "news",
 "cause": "New order",
 "effect": 1,
-"effects": {}
+"effects": {
+"Paxman": 1
+}
 },
 {
 "id": "7c7c3748fbc6",
@@ -1967,11 +2009,17 @@
 "sourceId": "placera-wire",
 "time": "2026-12-10T16:04:22Z",
 "seen": "2026-12-10T17:00:15Z",
-"companies": [],
+"companies": [
+"Midsona A",
+"Midsona"
+],
 "kind": "news",
 "cause": "Deal or takeover",
 "effect": 0,
-"effects": {}
+"effects": {
+"Midsona A": 0,
+"Midsona": 0
+}
 },
 {
 "id": "63a25e843166",
@@ -1981,11 +2029,17 @@
 "sourceId": "placera-wire",
 "time": "2026-12-10T16:03:20Z",
 "seen": "2026-12-10T17:00:15Z",
-"companies": [],
+"companies": [
+"Midsona A",
+"Midsona"
+],
 "kind": "news",
 "cause": "News",
 "effect": 0,
-"effects": {}
+"effects": {
+"Midsona A": 0,
+"Midsona": 0
+}
 },
 {
 "id": "a2d42b7bbc0f",
@@ -7398,7 +7452,7 @@
 "date": "2026-12-08",
 "summary": "Pareto Securities started covering SKF Vertevo with buy, target 80 kr.",
 "source": "Börsvärlden",
-"url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNWGxmWXlQanlDTjBHVWxKclAyeUtMbnNTXzJYREpjb3p5LXRTX3AxOEpLUWdxcEZZODUxSE83YjQ0TkljQmV0Q0IydlpzOUZnODZPT3dyNlhJSjNrYzR1QmpDNzNPdnhNdUN4NDdFMTNzRlIwcUx6UmdXd3pSQXNXNWY2a2lvQzJzVG1heFNmS2RMZEhjamR1dkZZWFF3U0xCbVM1dmRuTWlVdms?oc=5"
+"url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOelZ1bmktYnc1dDVKc2VtelpBd3NNZmlfLWtkczk4OXMwcXJ0TkhSbVJxMXZtMFhsMU9TeHFrUFJ6cVFUX2xkRHJyN2RNaWs1djFXanZTdUFESzlIU2FrTEdOV2tHYjFZdDJZN094YnQxZ2NYS1NrVmQ3V1pfcm03Vzd5aElOa1MwblQtQU1SYWJNN0tMZjFVQmpRay1DUG5tRzRUblZ3?oc=5"
 },
 {
 "id": "69f9389dc49d",
@@ -15197,6 +15251,6 @@
 "sell": 0
 }
 },
-"fiAt": "2026-12-10T23:59:42Z",
+"fiAt": "2026-12-11T00:14:25Z",
 "checked": "2026-12-11T00:00:00Z"
 }
