@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-11T07:11:57Z",
+"updated": "2026-12-11T07:16:51Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -7,15 +7,29 @@
 "realtid": "ok 10 from https://www.realtid.se/feed/",
 "affarsvarlden": "HTTPError: HTTP Error 404: Not Found (https://www.affarsvarlden.se/rss)",
 "borsvarlden": "HTTPError: HTTP Error 404: Not Found (https://borsvarlden.com/feed.xml)",
-"gnews-ratings": "ok 7 from https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-ratings": "HTTPError: HTTP Error 429: Too Many Requests (https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv)",
 "gnews-target": "ok 8 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-upgrade": "ok 9 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-cover": "ok 9 from https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-market": "ok 33 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-cover": "HTTPError: HTTP Error 429: Too Many Requests (https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv)",
+"gnews-market": "HTTPError: HTTP Error 429: Too Many Requests (https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv)",
 "placera-wire": "ok 50 from page",
 "yahoo": "ok 20"
 },
 "news": [
+{
+"id": "cadabf9d9ced",
+"title": "Brentoljan har backat 3,5 procent efter Stockholmsbörsens stängning på torsdagen",
+"url": "https://www.placera.se/telegram/brentoljan-har-backat-3-5-procent-efter-stockholmsborsens-stangning-pa-torsdagen-20261211",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-11T07:12:39Z",
+"seen": "2026-12-11T07:16:51Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": -1,
+"effects": {}
+},
 {
 "id": "bb37c17f8549",
 "title": "Carnegie Fastighetsfond Norden ökade 10,09 procent i november - stark månad för fastigheter",
@@ -273,6 +287,48 @@
 }
 },
 {
+"id": "3d5af04a2ef7",
+"title": "BNP OFÖRÄNDRAD I OKTOBER JMF SEPTEMBER",
+"url": "https://www.placera.se/telegram/storbrit-bnp-oforandrad-i-oktober-jmf-september-20261211",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-11T07:01:30Z",
+"seen": "2026-12-11T07:16:51Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {}
+},
+{
+"id": "5a6e7c807321",
+"title": "INDUSTRIPRODUKTION STEG 0,3% I OKTOBER JMF SEPTEMBER",
+"url": "https://www.placera.se/telegram/storbrit-industriproduktion-steg-0-3-i-oktober-jmf-september-20261211",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-11T07:01:21Z",
+"seen": "2026-12-11T07:16:51Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {}
+},
+{
+"id": "a82f78e13678",
+"title": "KPIF +1,9% I NOVEMBER JMF NOVEMBER 2025",
+"url": "https://www.placera.se/telegram/scb-kpif-1-9-i-november-jmf-november-2025-20261211",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-11T07:01:14Z",
+"seen": "2026-12-11T07:16:51Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {}
+},
+{
 "id": "79c55267c949",
 "title": "Underskottet i Storbritanniens handelsbalans större än väntat i oktober",
 "url": "https://www.placera.se/telegram/underskottet-i-storbritanniens-handelsbalans-storre-an-vantat-i-oktober-20261211",
@@ -415,6 +471,24 @@
 "cause": "News",
 "effect": -1,
 "effects": {}
+},
+{
+"id": "08a1899720da",
+"title": "WALL STREET ORO TRIGGADE TUNGA TEKNIKTAPP",
+"url": "https://www.placera.se/telegram/asien-wall-street-oro-triggade-tunga-tekniktapp-20261211",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-11T06:57:06Z",
+"seen": "2026-12-11T07:16:51Z",
+"companies": [
+"TSMC"
+],
+"kind": "news",
+"cause": "News",
+"effect": -1,
+"effects": {
+"TSMC": -1
+}
 },
 {
 "id": "3c8b5286147a",
@@ -974,11 +1048,17 @@
 "sourceId": "gnews-market",
 "time": "2026-12-11T06:29:04Z",
 "seen": "2026-12-11T07:06:50Z",
-"companies": [],
+"companies": [
+"SKF Vertevo",
+"SKF Vertevo A"
+],
 "kind": "news",
 "cause": "News",
 "effect": 0,
-"effects": {}
+"effects": {
+"SKF Vertevo": 0,
+"SKF Vertevo A": 0
+}
 },
 {
 "id": "965449c51af3",
@@ -6793,84 +6873,6 @@
 "companies": [],
 "kind": "news",
 "cause": "Deal or takeover",
-"effect": 0,
-"effects": {}
-},
-{
-"id": "21eeced741c3",
-"title": "Citadel Securities är inte längre publik blankare i Smart Eye",
-"url": "https://www.placera.se/telegram/smart-eye-citadel-securities-ar-inte-langre-publik-blankare-i-smart-eye-20261210",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-10T11:56:43Z",
-"seen": "2026-12-10T11:58:51Z",
-"companies": [
-"Smart Eye"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Smart Eye": 0
-}
-},
-{
-"id": "50260e59034b",
-"title": "Sjöstrand Coffee ökade omsättningen med 2 procent i november",
-"url": "https://www.placera.se/telegram/sjostrand-coffee-sjostrand-coffee-okade-omsattningen-med-2-procent-i-november-20261210",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-10T11:53:50Z",
-"seen": "2026-12-10T11:58:51Z",
-"companies": [
-"Sjöstrand Coffee B"
-],
-"kind": "news",
-"cause": "Quarterly report",
-"effect": 1,
-"effects": {
-"Sjöstrand Coffee B": 1
-}
-},
-{
-"id": "072c6169569f",
-"title": "Stockholmsbörsen backar i linje med omvärlden, OMXS30-index tappar 0,8 procent",
-"url": "https://www.placera.se/telegram/stockholmsborsen-backar-i-linje-med-omvarlden-omxs30-index-tappar-0-8-procent-20261210",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-10T11:48:26Z",
-"seen": "2026-12-10T11:53:57Z",
-"companies": [],
-"kind": "news",
-"cause": "Share move",
-"effect": -1,
-"effects": {}
-},
-{
-"id": "180cb53c33ba",
-"title": "OLJEPRISER NÅGOT UPP, ÄDELMETALLER NED",
-"url": "https://www.placera.se/telegram/ravaror-oljepriser-nagot-upp-adelmetaller-ned-tabell-20261210",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-10T11:47:19Z",
-"seen": "2026-12-10T12:03:43Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {}
-},
-{
-"id": "92963670de16",
-"title": "FORTSATT FOKUS PÅ DEN INHEMSKA EFTERFRÅGAN",
-"url": "https://www.placera.se/telegram/kina-fortsatt-fokus-pa-den-inhemska-efterfragan-20261210",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-10T11:47:12Z",
-"seen": "2026-12-10T12:03:43Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
 "effect": 0,
 "effects": {}
 }
