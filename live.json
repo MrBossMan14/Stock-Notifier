@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-10T23:14:19Z",
+"updated": "2026-12-10T23:59:42Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -8,16 +8,70 @@
 "affarsvarlden": "HTTPError: HTTP Error 404: Not Found (https://www.affarsvarlden.se/rss)",
 "borsvarlden": "HTTPError: HTTP Error 404: Not Found (https://borsvarlden.com/feed.xml)",
 "gnews-ratings": "ok 10 from https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-target": "ok 10 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-target": "ok 9 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-upgrade": "ok 9 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-cover": "ok 9 from https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-market": "ok 26 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-market": "ok 27 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
-"yahoo": "ok 17",
+"yahoo": "ok 18",
 "fi-insiders": "ok 50",
 "fi-shorts": "ok 332"
 },
 "news": [
+{
+"id": "ad67d28b44e5",
+"title": "Can Elon Musk Still Earn His $1 Trillion Tesla Payday? Here's What Prediction Markets Say",
+"url": "https://www.benzinga.com/markets/prediction-markets/26/12/64063555/musk-tesla-payday-spacex-merger?utm_source=yahooFinance&utm_campaign=partner_feed&utm_medium=referral&.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-10T23:30:09Z",
+"seen": "2026-12-10T23:59:42Z",
+"companies": [
+"Tesla"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Tesla": 0
+}
+},
+{
+"id": "a63bc66d2bbd",
+"title": "The Road Ahead for CEO Jensen Huang Will Likely Be a \"Roller-Coaster Ride.\" Here's What a $7,000 Investment in Nvidia Stock Could Be Worth in 1 Year, According to Wall Street.",
+"url": "https://www.fool.com/investing/2026/12/10/the-road-ahead-for-ceo-jensen-huang-will-likely-be-a-roller-coaster-ride-here-s-what-a-usd7-000-investment-in-nvidia-stock-could-be-worth-in-1-year-according-to-wall-street/?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-10T23:20:01Z",
+"seen": "2026-12-10T23:59:42Z",
+"companies": [
+"Nvidia"
+],
+"kind": "news",
+"cause": "Management change",
+"effect": 0,
+"effects": {
+"Nvidia": 0
+}
+},
+{
+"id": "324a8337c7e3",
+"title": "Rivian's $50 monthly bet sends a strong message to Tesla",
+"url": "https://www.thestreet.com/automotive/rivians-50-monthly-bet-sends-a-strong-message-to-tesla?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-10T23:07:00Z",
+"seen": "2026-12-10T23:59:42Z",
+"companies": [
+"Tesla"
+],
+"kind": "news",
+"cause": "News",
+"effect": 1,
+"effects": {
+"Tesla": 1
+}
+},
 {
 "id": "5954f2428074",
 "title": "Recession Chances for 2027 Are “Now 30%,” Double Normal, per Diane Swonk. An AI Unwind Would Hit Nvidia First",
@@ -656,11 +710,15 @@
 "sourceId": "placera-wire",
 "time": "2026-12-10T19:30:33Z",
 "seen": "2026-12-10T19:59:08Z",
-"companies": [],
+"companies": [
+"Nvidia"
+],
 "kind": "news",
 "cause": "News",
 "effect": 0,
-"effects": {}
+"effects": {
+"Nvidia": 0
+}
 },
 {
 "id": "56dfe329417f",
@@ -878,11 +936,25 @@
 "sourceId": "placera-wire",
 "time": "2026-12-10T18:33:14Z",
 "seen": "2026-12-10T18:52:15Z",
-"companies": [],
+"companies": [
+"Broadcom",
+"Caterpillar",
+"Anthropic",
+"Adobe",
+"Ciena",
+"Anthropic PBC"
+],
 "kind": "news",
 "cause": "News",
 "effect": -1,
-"effects": {}
+"effects": {
+"Broadcom": -1,
+"Caterpillar": -1,
+"Anthropic": -1,
+"Adobe": -1,
+"Ciena": -1,
+"Anthropic PBC": -1
+}
 },
 {
 "id": "ba708e1022d2",
@@ -1675,11 +1747,13 @@
 "seen": "2026-12-10T17:00:15Z",
 "companies": [
 "Nokia",
+"Telia Company",
 "Pandora",
 "Ørsted",
 "A.P. Møller-Mærsk B",
 "Telenor",
 "A.P. Møller - Mærsk",
+"Aker BP",
 "Ponsse",
 "Vestas"
 ],
@@ -1688,11 +1762,13 @@
 "effect": -1,
 "effects": {
 "Nokia": -1,
+"Telia Company": -1,
 "Pandora": -1,
 "Ørsted": -1,
 "A.P. Møller-Mærsk B": -1,
 "Telenor": -1,
 "A.P. Møller - Mærsk": -1,
+"Aker BP": -1,
 "Ponsse": -1,
 "Vestas": -1
 }
@@ -1809,11 +1885,15 @@
 "sourceId": "placera-wire",
 "time": "2026-12-10T16:16:39Z",
 "seen": "2026-12-10T17:00:15Z",
-"companies": [],
+"companies": [
+"Byggmästare Anders J Ahlström Holding B"
+],
 "kind": "news",
 "cause": "Management change",
 "effect": 0,
-"effects": {}
+"effects": {
+"Byggmästare Anders J Ahlström Holding B": 0
+}
 },
 {
 "id": "bceda3d2c56e",
@@ -1837,11 +1917,15 @@
 "sourceId": "placera-wire",
 "time": "2026-12-10T16:09:35Z",
 "seen": "2026-12-10T17:00:15Z",
-"companies": [],
+"companies": [
+"Bufab"
+],
 "kind": "news",
 "cause": "Management change",
 "effect": 0,
-"effects": {}
+"effects": {
+"Bufab": 0
+}
 },
 {
 "id": "9f7490b8ab71",
@@ -1851,11 +1935,17 @@
 "sourceId": "placera-wire",
 "time": "2026-12-10T16:08:38Z",
 "seen": "2026-12-10T17:00:15Z",
-"companies": [],
+"companies": [
+"Midsona A",
+"Midsona"
+],
 "kind": "news",
 "cause": "News",
 "effect": 0,
-"effects": {}
+"effects": {
+"Midsona A": 0,
+"Midsona": 0
+}
 },
 {
 "id": "7bdaab98b9a8",
@@ -1901,11 +1991,15 @@
 "sourceId": "placera-wire",
 "time": "2026-12-10T16:04:51Z",
 "seen": "2026-12-10T17:00:15Z",
-"companies": [],
+"companies": [
+"Paxman"
+],
 "kind": "news",
 "cause": "New order",
 "effect": 1,
-"effects": {}
+"effects": {
+"Paxman": 1
+}
 },
 {
 "id": "7c7c3748fbc6",
@@ -1915,11 +2009,17 @@
 "sourceId": "placera-wire",
 "time": "2026-12-10T16:04:22Z",
 "seen": "2026-12-10T17:00:15Z",
-"companies": [],
+"companies": [
+"Midsona A",
+"Midsona"
+],
 "kind": "news",
 "cause": "Deal or takeover",
 "effect": 0,
-"effects": {}
+"effects": {
+"Midsona A": 0,
+"Midsona": 0
+}
 },
 {
 "id": "63a25e843166",
@@ -1929,11 +2029,17 @@
 "sourceId": "placera-wire",
 "time": "2026-12-10T16:03:20Z",
 "seen": "2026-12-10T17:00:15Z",
-"companies": [],
+"companies": [
+"Midsona A",
+"Midsona"
+],
 "kind": "news",
 "cause": "News",
 "effect": 0,
-"effects": {}
+"effects": {
+"Midsona A": 0,
+"Midsona": 0
+}
 },
 {
 "id": "a2d42b7bbc0f",
@@ -6745,48 +6851,6 @@
 "cause": "News",
 "effect": 0,
 "effects": {}
-},
-{
-"id": "92d9adc4bf32",
-"title": "Stockholmsbörsen backar efter Feds räntebesked",
-"url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNY2IwMVZuTThSamdPU0FfSmY3bWVidnY0TFl3QzQzVTloNVZqUm9qbUQ4RzdsMDhacGlnRmZoWmVIMTU2dzFZQXdWN0ZWVDlLWDdSY1ZaeUVtb2JheW1BRldJSDByLVV2WEdiSDd0cWtqcHUtWXk4NzI2REd4aEVwQWd1Tnc?oc=5",
-"source": "Omni – Alla nyheter. Alla perspektiv.",
-"sourceId": "gnews-market",
-"time": "2026-12-10T08:26:13Z",
-"seen": "2026-12-10T09:55:26Z",
-"companies": [],
-"kind": "news",
-"cause": "Share move",
-"effect": -1,
-"effects": {}
-},
-{
-"id": "f85affd8f760",
-"title": "Stockholmsbörsen fortsätter ned efter Feds räntebesked",
-"url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNY2IwMVZuTThSamdPU0FfSmY3bWVidnY0TFl3QzQzVTloNVZqUm9qbUQ4RzdsMDhacGlnRmZoWmVIMTU2dzFZQXdWN0ZWVDlLWDdSY1ZaeUVtb2JheW1BRldJSDByLVV2WEdiSDd0cWtqcHUtWXk4NzI2REd4aEVwQWd1Tnc?oc=5",
-"source": "Omni – Alla nyheter. Alla perspektiv.",
-"sourceId": "gnews-market",
-"time": "2026-12-10T08:26:13Z",
-"seen": "2026-12-10T15:20:49Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {}
-},
-{
-"id": "2839df79df9c",
-"title": "Börsen föll – oro för räntor och AI-investeringar",
-"url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPLUQ3cFRwVWR5V3FxOFI5czhaRi1jWmxJMk5NLXFLVEx1Wm5JNjhrUDJfbU1IdzFiOGxfOWNqU0xTNmhWeE4tZDJXZ2kwS043Y2JTZkFjNEpEQVVhVlo5YVlIdk50ZlE1dzlpWHR1NnNuRFJjZ3FrZllEaDZ0Q3lEdVZ6YlhxNXZsdU9FcGhB?oc=5",
-"source": "Omni – Alla nyheter. Alla perspektiv.",
-"sourceId": "gnews-market",
-"time": "2026-12-10T08:26:13Z",
-"seen": "2026-12-10T17:00:15Z",
-"companies": [],
-"kind": "news",
-"cause": "Share move",
-"effect": -1,
-"effects": {}
 }
 ],
 "ratings": [
@@ -10465,6 +10529,13 @@
 }
 ],
 "shorts": {
+"Smart Eye": {
+"pct": 3.95,
+"date": "2026-12-09",
+"issuer": "Smart Eye Aktiebolag (publ)",
+"prev": 4.14,
+"changed": "2026-12-10"
+},
 "Alvotech": {
 "pct": 1.95,
 "date": "2026-12-10",
@@ -10874,13 +10945,6 @@
 "date": "2026-12-09",
 "issuer": "Bonava AB (publ)",
 "prev": 2.18,
-"changed": "2026-12-10"
-},
-"Smart Eye": {
-"pct": 4.14,
-"date": "2026-12-09",
-"issuer": "Smart Eye Aktiebolag (publ)",
-"prev": 4.16,
 "changed": "2026-12-10"
 },
 "Handelsbanken A": {
@@ -12389,6 +12453,14 @@
 }
 },
 "shortChanges": [
+{
+"id": "40ba51cfe460",
+"name": "Smart Eye",
+"from": 4.14,
+"to": 3.95,
+"date": "2026-12-09",
+"seen": "2026-12-10T23:59:42Z"
+},
 {
 "id": "1ad2ffff8856",
 "name": "Nelly",
@@ -14780,14 +14852,6 @@
 "to": 1.65,
 "date": "2026-12-08",
 "seen": "2026-12-09T11:34:43Z"
-},
-{
-"id": "1ddaddc76e49",
-"name": "Oncopeptides",
-"from": 2.12,
-"to": 1.94,
-"date": "2026-12-07",
-"seen": "2026-12-09T11:34:43Z"
 }
 ],
 "analystCounts": {
@@ -15187,6 +15251,6 @@
 "sell": 0
 }
 },
-"fiAt": "2026-12-10T23:14:19Z",
+"fiAt": "2026-12-10T23:59:42Z",
 "checked": "2026-12-10T23:00:00Z"
 }
