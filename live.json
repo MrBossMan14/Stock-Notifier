@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-11T13:21:16Z",
+"updated": "2026-12-11T13:26:08Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -8,14 +8,34 @@
 "affarsvarlden": "HTTPError: HTTP Error 404: Not Found (https://www.affarsvarlden.se/rss)",
 "borsvarlden": "HTTPError: HTTP Error 404: Not Found (https://borsvarlden.com/feed.xml)",
 "gnews-ratings": "ok 8 from https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-target": "ok 7 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-target": "ok 6 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-upgrade": "ok 10 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-cover": "ok 10 from https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-market": "ok 34 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-cover": "ok 9 from https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-market": "ok 33 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
-"yahoo": "ok 18"
+"yahoo": "ok 18",
+"fi-insiders": "TimeoutError: The read operation timed out",
+"fi-shorts": "ok 332"
 },
 "news": [
+{
+"id": "f899775884c9",
+"title": "Uppgifter: Volvo Cars kallar till krismöte",
+"url": "https://www.placera.se/nyheter/uppgifter-volvo-cars-kallar-till-krismote-2026-12-11",
+"source": "Placera",
+"sourceId": "placera",
+"time": "2026-12-11T13:23:47Z",
+"seen": "2026-12-11T13:26:08Z",
+"companies": [
+"Volvo A"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Volvo A": 0
+}
+},
 {
 "id": "bce8561328f8",
 "title": "Frankrikes premiärminister överlever två misstroendeomröstningar",
@@ -131,6 +151,24 @@
 }
 },
 {
+"id": "ecdf24db1835",
+"title": "CITI INVESTMENT RESEARCH HÖJER RIKTKURSEN TILL 168 KR (155)",
+"url": "https://www.placera.se/telegram/beijer-ref-citi-investment-research-hojer-riktkursen-till-168-kr-155-20261211",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-11T13:09:25Z",
+"seen": "2026-12-11T13:26:08Z",
+"companies": [
+"Beijer Ref B"
+],
+"kind": "news",
+"cause": "Analyst view",
+"effect": 1,
+"effects": {
+"Beijer Ref B": 1
+}
+},
+{
 "id": "2cb025437621",
 "title": "Experterna tror på börslyft trots AI-oron",
 "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1WNWttWXRMcnpZNDQ3aFltRGhRQVp4TWUxWVQ1dzJtelQ3UnJudlR3Y054cm9pU01XdHk2OVlWLW1VWmNzb0FOY3MzWjJKZVZKR1B5NEFma1dnMUFBUmszQVU1OEpCdUl3SDRudEVCcDdKZ205?oc=5",
@@ -192,6 +230,24 @@
 "effect": 0,
 "effects": {
 "Nvidia": 0
+}
+},
+{
+"id": "28b7d2ab87d4",
+"title": "What's Happening With Alphabet Stock's One-Third Drop?",
+"url": "https://www.trefis.com/stock/goog/articles/634197/what-s-happening-with-alphabet-stock-s-one-third-drop/2026-12-11?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-11T13:02:24Z",
+"seen": "2026-12-11T13:26:08Z",
+"companies": [
+"Alphabet"
+],
+"kind": "news",
+"cause": "Share move",
+"effect": -1,
+"effects": {
+"Alphabet": -1
 }
 },
 {
@@ -1622,6 +1678,20 @@
 "Imperial Brands Plc": 0,
 "Altria Group": 0
 }
+},
+{
+"id": "cd0fa2a7d65e",
+"title": "Strategen om börsfallet: ”En ursköljning”",
+"url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1VbzJ1UlYyQUhfX3JycnF0ZllkWFRtYkgxVkFITkhQLS1iNWYybm41Zk5KQ0RvRDFGSU8ydjhKMXpoaHZqeW4xZGhXelBsZ3pEOEhIakJnYmJ1N1I5b1dMcEdnOA?oc=5",
+"source": "EFN",
+"sourceId": "gnews-market",
+"time": "2026-12-11T11:03:45Z",
+"seen": "2026-12-11T13:26:08Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {}
 },
 {
 "id": "45c927ce6be3",
@@ -6697,77 +6767,6 @@
 "effects": {
 "Bahnhof": 0
 }
-},
-{
-"id": "92256f718cd4",
-"title": "FÅTT ORDER PÅ 20 MLN KR FRÅN BEFINTLIG FÖRSVARSKUND (OMS)",
-"url": "https://www.placera.se/telegram/clavister-fatt-order-pa-20-mln-kr-fran-befintlig-forsvarskund-oms-20261211",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-11T05:02:22Z",
-"seen": "2026-12-11T05:21:38Z",
-"companies": [
-"Clavister Holding"
-],
-"kind": "news",
-"cause": "New order",
-"effect": 1,
-"effects": {
-"Clavister Holding": 1
-}
-},
-{
-"id": "879fab5f469c",
-"title": "STYRELSELEDAMOT SÅLT RESTERANDE INNEHAV (OMS)",
-"url": "https://www.placera.se/telegram/eniro-styrelseledamot-salt-resterande-innehav-oms-20261211",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-11T05:01:53Z",
-"seen": "2026-12-11T05:16:45Z",
-"companies": [
-"Eniro Group"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Eniro Group": 0
-}
-},
-{
-"id": "0d0f192f0690",
-"title": "S&P 500-indexet backade rejält efter Stockholmsbörsens stängning på torsdagen",
-"url": "https://www.placera.se/telegram/s-p-500-indexet-backade-rejalt-efter-stockholmsborsens-stangning-pa-torsdagen-20261211",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-11T05:01:37Z",
-"seen": "2026-12-11T05:11:38Z",
-"companies": [],
-"kind": "news",
-"cause": "Share move",
-"effect": -1,
-"effects": {}
-},
-{
-"id": "9695e260845e",
-"title": "SEB inleder bevakning på Intea med köp och riktkurs 82 kronor",
-"url": "https://www.placera.se/telegram/intea-fastigheter-seb-inleder-bevakning-pa-intea-med-kop-och-riktkurs-82-kronor-20261211",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-11T05:01:31Z",
-"seen": "2026-12-11T05:11:38Z",
-"companies": [
-"Intea D",
-"Intea"
-],
-"summary": "SEB started covering Intea with buy, target 82 kr.",
-"kind": "rating",
-"cause": "Analyst rating",
-"effect": 1,
-"effects": {
-"Intea D": 1,
-"Intea": 1
-}
 }
 ],
 "ratings": [
@@ -11037,11 +11036,18 @@
 }
 ],
 "shorts": {
-"Cellavision": {
-"pct": 0.55,
+"Sivers Semiconductors": {
+"pct": 8.82,
 "date": "2026-12-10",
-"issuer": "CellaVision AB",
-"prev": 0.65,
+"issuer": "Sivers Semiconductors AB",
+"prev": 8.93,
+"changed": "2026-12-11"
+},
+"Mips": {
+"pct": 9.54,
+"date": "2026-12-10",
+"issuer": "Mips AB",
+"prev": 9.53,
 "changed": "2026-12-11"
 },
 "Maha Energy": {
@@ -11093,13 +11099,6 @@
 "prev": 4.34,
 "changed": "2026-12-11"
 },
-"Sivers Semiconductors": {
-"pct": 8.93,
-"date": "2026-12-10",
-"issuer": "Sivers Semiconductors AB",
-"prev": 8.83,
-"changed": "2026-12-11"
-},
 "Raysearch Laboratories": {
 "pct": 8.55,
 "date": "2026-12-10",
@@ -11128,6 +11127,13 @@
 "prev": 0.2,
 "changed": "2026-12-11"
 },
+"Camurus": {
+"pct": 3.31,
+"date": "2026-12-10",
+"issuer": "Camurus AB",
+"prev": 3.4,
+"changed": "2026-12-11"
+},
 "Boliden": {
 "pct": 3.88,
 "date": "2026-12-10",
@@ -11140,6 +11146,13 @@
 "date": "2026-12-10",
 "issuer": "Apotea AB (publ)",
 "prev": 2.7,
+"changed": "2026-12-11"
+},
+"Hansa Biopharma": {
+"pct": 4.91,
+"date": "2026-12-10",
+"issuer": "Hansa Biopharma AB",
+"prev": 4.81,
 "changed": "2026-12-11"
 },
 "Cereno Scientific": {
@@ -11161,27 +11174,6 @@
 "date": "2026-12-10",
 "issuer": "Elekta AB (publ)",
 "prev": 15.2,
-"changed": "2026-12-11"
-},
-"Yubico": {
-"pct": 2.27,
-"date": "2026-12-10",
-"issuer": "Yubico AB",
-"prev": 2.16,
-"changed": "2026-12-11"
-},
-"Billerud": {
-"pct": 1.58,
-"date": "2026-12-03",
-"issuer": "Billerud Aktiebolag (publ)",
-"prev": 1.7,
-"changed": "2026-12-11"
-},
-"Electrolux B": {
-"pct": 9.22,
-"date": "2026-12-10",
-"issuer": "Aktiebolaget Electrolux",
-"prev": 9.3,
 "changed": "2026-12-11"
 },
 "Bioinvent International": {
@@ -11254,67 +11246,11 @@
 "prev": 1.69,
 "changed": "2026-12-11"
 },
-"Scandic Hotels": {
-"pct": 2.64,
-"date": "2026-12-10",
-"issuer": "Scandic Hotels Group AB",
-"prev": 2.54,
-"changed": "2026-12-11"
-},
-"Nolato B": {
-"pct": 0.81,
-"date": "2026-12-10",
-"issuer": "Nolato Aktiebolag",
-"prev": 0.76,
-"changed": "2026-12-11"
-},
-"Swedish Logistic Property": {
-"pct": 0.87,
-"date": "2026-12-10",
-"issuer": "Swedish Logistic Property AB",
-"prev": 0.77,
-"changed": "2026-12-11"
-},
-"Storytel B": {
-"pct": 2.64,
-"date": "2026-12-10",
-"issuer": "Storytel AB (publ)",
-"prev": 2.53,
-"changed": "2026-12-11"
-},
-"Betsson B": {
-"pct": 2.27,
-"date": "2026-12-09",
-"issuer": "Betsson AB",
-"prev": 2.37,
-"changed": "2026-12-11"
-},
-"Embracer B": {
-"pct": 7.45,
-"date": "2026-12-10",
-"issuer": "Embracer Group AB",
-"prev": 7.35,
-"changed": "2026-12-11"
-},
 "Beijer Ref B": {
 "pct": 7.55,
 "date": "2026-12-10",
 "issuer": "Beijer Ref AB (publ)",
 "prev": 7.68,
-"changed": "2026-12-11"
-},
-"Mips": {
-"pct": 9.53,
-"date": "2026-12-10",
-"issuer": "Mips AB",
-"prev": 9.64,
-"changed": "2026-12-11"
-},
-"Cantargia": {
-"pct": 1.81,
-"date": "2026-12-10",
-"issuer": "CANTARGIA AB",
-"prev": 1.79,
 "changed": "2026-12-11"
 },
 "Bonava": {
@@ -11366,6 +11302,13 @@
 "prev": 2.37,
 "changed": "2026-12-11"
 },
+"Cellavision": {
+"pct": 0.65,
+"date": "2026-12-10",
+"issuer": "CellaVision AB",
+"prev": 0.55,
+"changed": "2026-12-11"
+},
 "Hemnet": {
 "pct": 13.29,
 "date": "2026-12-10",
@@ -11378,6 +11321,13 @@
 "date": "2026-12-10",
 "issuer": "Svenska Handelsbanken AB",
 "prev": 3.4,
+"changed": "2026-12-11"
+},
+"Swedish Logistic Property": {
+"pct": 0.77,
+"date": "2026-12-03",
+"issuer": "Swedish Logistic Property AB",
+"prev": 0.87,
 "changed": "2026-12-11"
 },
 "Dynavox": {
@@ -11534,6 +11484,13 @@
 "prev": 6.07,
 "changed": "2026-12-11"
 },
+"Scandic Hotels": {
+"pct": 2.54,
+"date": "2026-11-30",
+"issuer": "Scandic Hotels Group AB",
+"prev": 2.64,
+"changed": "2026-12-11"
+},
 "Berner Industrier": {
 "pct": 0.2,
 "date": "2026-12-10",
@@ -11597,6 +11554,13 @@
 "prev": 0.53,
 "changed": "2026-12-10"
 },
+"Betsson B": {
+"pct": 2.37,
+"date": "2026-12-09",
+"issuer": "Betsson AB",
+"prev": 2.27,
+"changed": "2026-12-11"
+},
 "Hexpol B": {
 "pct": 0.11,
 "date": "2026-10-26",
@@ -11629,13 +11593,6 @@
 "pct": 0.12,
 "date": "2026-12-09",
 "issuer": "Elon AB (publ)"
-},
-"Hansa Biopharma": {
-"pct": 4.81,
-"date": "2026-12-09",
-"issuer": "Hansa Biopharma AB",
-"prev": 4.91,
-"changed": "2026-12-11"
 },
 "Sveafastigheter": {
 "pct": 2.13,
@@ -11671,6 +11628,13 @@
 "issuer": "Stendörren Fastigheter AB",
 "prev": 0.1,
 "changed": "2026-12-10"
+},
+"Electrolux B": {
+"pct": 9.3,
+"date": "2026-12-09",
+"issuer": "Aktiebolaget Electrolux",
+"prev": 9.22,
+"changed": "2026-12-11"
 },
 "Avanza Bank": {
 "pct": 5.4,
@@ -11721,6 +11685,13 @@
 "prev": 7.02,
 "changed": "2026-12-10"
 },
+"Nolato B": {
+"pct": 0.76,
+"date": "2026-12-09",
+"issuer": "Nolato Aktiebolag",
+"prev": 0.81,
+"changed": "2026-12-11"
+},
 "Powercell Sweden": {
 "pct": 4.76,
 "date": "2026-12-09",
@@ -11728,12 +11699,26 @@
 "prev": 4.66,
 "changed": "2026-12-10"
 },
+"Yubico": {
+"pct": 2.16,
+"date": "2026-12-09",
+"issuer": "Yubico AB",
+"prev": 2.27,
+"changed": "2026-12-11"
+},
 "Clavister": {
 "pct": 0.48,
 "date": "2026-12-09",
 "issuer": "Clavister AB",
 "prev": 0.49,
 "changed": "2026-12-10"
+},
+"Embracer B": {
+"pct": 7.35,
+"date": "2026-12-09",
+"issuer": "Embracer Group AB",
+"prev": 7.45,
+"changed": "2026-12-11"
 },
 "Oncopeptides": {
 "pct": 1.94,
@@ -11748,6 +11733,13 @@
 "issuer": "Bravida Holding AB",
 "prev": 2.29,
 "changed": "2026-12-10"
+},
+"Cantargia": {
+"pct": 1.79,
+"date": "2026-12-09",
+"issuer": "CANTARGIA AB",
+"prev": 1.81,
+"changed": "2026-12-11"
 },
 "SBB B": {
 "pct": 13.85,
@@ -11797,13 +11789,6 @@
 "issuer": "Knowit Aktiebolag (publ)",
 "prev": 1.48,
 "changed": "2026-12-10"
-},
-"Camurus": {
-"pct": 3.4,
-"date": "2026-12-09",
-"issuer": "Camurus AB",
-"prev": 3.31,
-"changed": "2026-12-11"
 },
 "H&M B": {
 "pct": 4.56,
@@ -11886,6 +11871,13 @@
 "issuer": "Intea Fastigheter AB (publ)",
 "prev": 0.41,
 "changed": "2026-12-09"
+},
+"Storytel B": {
+"pct": 2.53,
+"date": "2026-12-08",
+"issuer": "Storytel AB (publ)",
+"prev": 2.64,
+"changed": "2026-12-11"
 },
 "Nobia": {
 "pct": 6.43,
@@ -12217,6 +12209,13 @@
 "pct": 0.9,
 "date": "2026-11-30",
 "issuer": "Boozt AB"
+},
+"Billerud": {
+"pct": 1.7,
+"date": "2026-12-03",
+"issuer": "Billerud Aktiebolag (publ)",
+"prev": 1.58,
+"changed": "2026-12-11"
 },
 "Ppi Public Property Invest": {
 "pct": 0.69,
@@ -12995,6 +12994,126 @@
 }
 },
 "shortChanges": [
+{
+"id": "8116cab98b38",
+"name": "Billerud",
+"from": 1.58,
+"to": 1.7,
+"date": "2026-12-03",
+"seen": "2026-12-11T13:26:08Z"
+},
+{
+"id": "7530db824060",
+"name": "Storytel B",
+"from": 2.64,
+"to": 2.53,
+"date": "2026-12-08",
+"seen": "2026-12-11T13:26:08Z"
+},
+{
+"id": "cca99983c78f",
+"name": "Cantargia",
+"from": 1.81,
+"to": 1.79,
+"date": "2026-12-09",
+"seen": "2026-12-11T13:26:08Z"
+},
+{
+"id": "8cd9ca21fadf",
+"name": "Embracer B",
+"from": 7.45,
+"to": 7.35,
+"date": "2026-12-09",
+"seen": "2026-12-11T13:26:08Z"
+},
+{
+"id": "d825d7a1d61f",
+"name": "Yubico",
+"from": 2.27,
+"to": 2.16,
+"date": "2026-12-09",
+"seen": "2026-12-11T13:26:08Z"
+},
+{
+"id": "5276ca205b61",
+"name": "Nolato B",
+"from": 0.81,
+"to": 0.76,
+"date": "2026-12-09",
+"seen": "2026-12-11T13:26:08Z"
+},
+{
+"id": "feb2c398c234",
+"name": "Electrolux B",
+"from": 9.22,
+"to": 9.3,
+"date": "2026-12-09",
+"seen": "2026-12-11T13:26:08Z"
+},
+{
+"id": "d87fd3a2998b",
+"name": "Betsson B",
+"from": 2.27,
+"to": 2.37,
+"date": "2026-12-09",
+"seen": "2026-12-11T13:26:08Z"
+},
+{
+"id": "a0d8c0645ca2",
+"name": "Scandic Hotels",
+"from": 2.64,
+"to": 2.54,
+"date": "2026-11-30",
+"seen": "2026-12-11T13:26:08Z"
+},
+{
+"id": "127665958857",
+"name": "Swedish Logistic Property",
+"from": 0.87,
+"to": 0.77,
+"date": "2026-12-03",
+"seen": "2026-12-11T13:26:08Z"
+},
+{
+"id": "54404a55b64e",
+"name": "Cellavision",
+"from": 0.55,
+"to": 0.65,
+"date": "2026-12-10",
+"seen": "2026-12-11T13:26:08Z"
+},
+{
+"id": "e7fe3053257e",
+"name": "Hansa Biopharma",
+"from": 4.81,
+"to": 4.91,
+"date": "2026-12-10",
+"seen": "2026-12-11T13:26:08Z"
+},
+{
+"id": "9e16fa246b88",
+"name": "Camurus",
+"from": 3.4,
+"to": 3.31,
+"date": "2026-12-10",
+"seen": "2026-12-11T13:26:08Z"
+},
+{
+"id": "35e76a9dbfa6",
+"name": "Mips",
+"from": 9.53,
+"to": 9.54,
+"date": "2026-12-10",
+"seen": "2026-12-11T13:26:08Z"
+},
+{
+"id": "be2915a00e52",
+"name": "Sivers Semiconductors",
+"from": 8.93,
+"to": 8.82,
+"date": "2026-12-10",
+"seen": "2026-12-11T13:26:08Z"
+},
 {
 "id": "8cd38029ae35",
 "name": "Camurus",
@@ -15274,126 +15393,6 @@
 "to": 1.2,
 "date": "2026-12-08",
 "seen": "2026-12-09T15:45:19Z"
-},
-{
-"id": "2c68906196a2",
-"name": "Boliden",
-"from": 3.4,
-"to": 3.52,
-"date": "2026-12-08",
-"seen": "2026-12-09T15:45:19Z"
-},
-{
-"id": "2e5f5c69569a",
-"name": "Beijer Ref B",
-"from": 7.78,
-"to": 7.59,
-"date": "2026-12-08",
-"seen": "2026-12-09T15:45:19Z"
-},
-{
-"id": "0f8a1e707541",
-"name": "Nobia",
-"from": 6.55,
-"to": 6.43,
-"date": "2026-12-08",
-"seen": "2026-12-09T15:45:19Z"
-},
-{
-"id": "7530db824060",
-"name": "Storytel B",
-"from": 2.54,
-"to": 2.53,
-"date": "2026-12-08",
-"seen": "2026-12-09T15:45:19Z"
-},
-{
-"id": "e620427b7fd5",
-"name": "Skf Vertevo",
-"from": 4.27,
-"to": 4.37,
-"date": "2026-12-08",
-"seen": "2026-12-09T15:45:19Z"
-},
-{
-"id": "d08a35993e55",
-"name": "Bioinvent International",
-"from": 1.52,
-"to": 1.69,
-"date": "2026-12-08",
-"seen": "2026-12-09T15:45:19Z"
-},
-{
-"id": "b320b3e0c70f",
-"name": "Electrolux B",
-"from": 9.21,
-"to": 9.1,
-"date": "2026-12-08",
-"seen": "2026-12-09T15:45:19Z"
-},
-{
-"id": "01979c5c0732",
-"name": "Nobia",
-"from": 6.43,
-"to": 6.55,
-"date": "2026-12-03",
-"seen": "2026-12-09T15:30:19Z"
-},
-{
-"id": "8a735560fa3f",
-"name": "Bonesupport",
-"from": 3.25,
-"to": 3.35,
-"date": "2026-12-07",
-"seen": "2026-12-09T15:30:19Z"
-},
-{
-"id": "a45d055b3d73",
-"name": "Bioinvent International",
-"from": 1.69,
-"to": 1.52,
-"date": "2026-12-08",
-"seen": "2026-12-09T15:30:19Z"
-},
-{
-"id": "43807410718a",
-"name": "Storytel B",
-"from": 2.53,
-"to": 2.54,
-"date": "2026-12-08",
-"seen": "2026-12-09T15:30:19Z"
-},
-{
-"id": "b08ea8d6fbb4",
-"name": "Beijer Ref B",
-"from": 7.59,
-"to": 7.78,
-"date": "2026-12-08",
-"seen": "2026-12-09T15:30:19Z"
-},
-{
-"id": "b463c95cc4d0",
-"name": "Skf Vertevo",
-"from": 4.37,
-"to": 4.27,
-"date": "2026-12-08",
-"seen": "2026-12-09T15:30:19Z"
-},
-{
-"id": "10f7ee2d232c",
-"name": "Cynca Nordic",
-"from": 3.12,
-"to": 2.93,
-"date": "2026-12-08",
-"seen": "2026-12-09T15:30:19Z"
-},
-{
-"id": "9180ca17ef7e",
-"name": "Sivers Semiconductors",
-"from": 8.77,
-"to": 9.12,
-"date": "2026-12-08",
-"seen": "2026-12-09T15:30:19Z"
 }
 ],
 "analystCounts": {
@@ -15828,6 +15827,6 @@
 "sell": 0
 }
 },
-"fiAt": "2026-12-11T13:10:16Z",
+"fiAt": "2026-12-11T13:26:08Z",
 "checked": "2026-12-11T13:00:00Z"
 }
