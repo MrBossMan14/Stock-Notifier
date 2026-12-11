@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-11T14:52:39Z",
+"updated": "2026-12-11T14:57:35Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -8,14 +8,52 @@
 "affarsvarlden": "HTTPError: HTTP Error 404: Not Found (https://www.affarsvarlden.se/rss)",
 "borsvarlden": "HTTPError: HTTP Error 404: Not Found (https://borsvarlden.com/feed.xml)",
 "gnews-ratings": "ok 8 from https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-target": "ok 7 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-target": "ok 9 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-upgrade": "ok 10 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-cover": "ok 10 from https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-market": "ok 32 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
-"yahoo": "ok 20"
+"yahoo": "ok 20",
+"fi-insiders": "ok 50",
+"fi-shorts": "ok 332"
 },
 "news": [
+{
+"id": "9fb1e56a71ed",
+"title": "Thyssenkrupp Nucera får kontrakt för vätgasprojekt i Spanien",
+"url": "https://www.placera.se/telegram/thyssenkrupp-nucera-thyssenkrupp-nucera-far-kontrakt-for-vatgasprojekt-i-spanien-20261211",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-11T14:56:47Z",
+"seen": "2026-12-11T14:57:35Z",
+"companies": [
+"THYSSENKRUPP NUCERA O.N."
+],
+"kind": "news",
+"cause": "New order",
+"effect": 1,
+"effects": {
+"THYSSENKRUPP NUCERA O.N.": 1
+}
+},
+{
+"id": "b073f87dcb2b",
+"title": "TGS blir av med en publik blankare",
+"url": "https://www.placera.se/telegram/tgs-tgs-blir-av-med-en-publik-blankare-20261211",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-11T14:56:36Z",
+"seen": "2026-12-11T14:57:35Z",
+"companies": [
+"TGS-Nopec"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"TGS-Nopec": 0
+}
+},
 {
 "id": "e5a8a1a57682",
 "title": "Energiministern öppnar för sänkt elskatt",
@@ -46,6 +84,24 @@
 "effect": -1,
 "effects": {
 "Sandoz Group AG": -1
+}
+},
+{
+"id": "87a8bb6b51c6",
+"title": "AI-Based Medical Imaging Algorithm Validation Test Platforms Market Forecast to Grow from $130 Million (2026) to $220 Million by 2030, Profiling Microsoft, Aidoc, CARPL.ai, Enlitic & 9 Other Key Players",
+"url": "https://finance.yahoo.com/healthcare/articles/ai-based-medical-imaging-algorithm-144400080.html?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-11T14:44:00Z",
+"seen": "2026-12-11T14:57:35Z",
+"companies": [
+"Microsoft"
+],
+"kind": "news",
+"cause": "Outlook",
+"effect": 0,
+"effects": {
+"Microsoft": 0
 }
 },
 {
@@ -85,6 +141,24 @@
 }
 },
 {
+"id": "96ea39b187fa",
+"title": "HANDELSSTOPPAD PÅ SPOTLIGHT (NY)",
+"url": "https://www.placera.se/telegram/svea-mining-handelsstoppad-pa-spotlight-ny-20261211",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-11T14:40:53Z",
+"seen": "2026-12-11T14:57:35Z",
+"companies": [
+"Svea Mining"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Svea Mining": 0
+}
+},
+{
 "id": "961373532537",
 "title": "Erik Selin ny storägare i G5 Entertainment",
 "url": "https://www.placera.se/nyheter/erik-selin-ny-storagare-i-g5-entertainment-2026-12-11",
@@ -114,6 +188,26 @@
 "effect": 0,
 "effects": {
 "Nvidia": 0
+}
+},
+{
+"id": "3db3e362f859",
+"title": "FHIR Integration Services Market Forecast to Grow from $1.85 Billion (2026) to $3.91 Billion by 2030, Profiling Microsoft, Google, Epic Systems, InterSystems & 20 Other Key Players",
+"url": "https://finance.yahoo.com/healthcare/articles/fhir-integration-services-market-forecast-143800098.html?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-11T14:38:00Z",
+"seen": "2026-12-11T14:57:35Z",
+"companies": [
+"Microsoft",
+"Alphabet"
+],
+"kind": "news",
+"cause": "Outlook",
+"effect": 0,
+"effects": {
+"Microsoft": 0,
+"Alphabet": 0
 }
 },
 {
@@ -350,6 +444,24 @@
 "sourceId": "yahoo",
 "time": "2026-12-11T14:15:57Z",
 "seen": "2026-12-11T14:42:07Z",
+"companies": [
+"Nvidia"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Nvidia": 0
+}
+},
+{
+"id": "f288a2dc65a7",
+"title": "Nvidia stock slips as chip sector attempts to stabilize",
+"url": "https://finance.yahoo.com/markets/article/nvidia-stock-slips-as-chip-sector-attempts-to-stabalize-144106651.html?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-11T14:15:57Z",
+"seen": "2026-12-11T14:57:35Z",
 "companies": [
 "Nvidia"
 ],
@@ -6684,96 +6796,6 @@
 ],
 "summary": "Jefferies upgraded Rio Tinto to buy (from hold), target 77 GBP.",
 "kind": "rating"
-},
-{
-"id": "2420a879426a",
-"title": "AI-oro och räntehot pressar börser världen över",
-"url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOaWVGRnFRU2wwMWxpb1ZnbjFGRDVtMzdER2ZVVnAzNFZ2UzRWZGo0WmZZQWszV3c3Vkl5RnBoOEVNbnFKZFhvNjlMdnBVRk9aQng4T1I0OGF4aUR6WnRDMUlnc1VLbFZIZnVfcTJLLVVTWE5nN2J5aS1zc3RwUmtQQ0pSTlpmMHdkSjlQZQ?oc=5",
-"source": "Börskollen",
-"sourceId": "gnews-upgrade",
-"time": "2026-12-11T06:41:00Z",
-"seen": "2026-12-11T11:27:12Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": -1,
-"effects": {}
-},
-{
-"id": "172995bd2f45",
-"title": "NORDEA HÖJER RIKTKURSEN TILL 155 KR (150)",
-"url": "https://www.placera.se/telegram/castellum-nordea-hojer-riktkursen-till-155-kr-150-20261211",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-11T06:40:42Z",
-"seen": "2026-12-11T07:06:50Z",
-"companies": [
-"Nordea",
-"Castellum"
-],
-"kind": "news",
-"cause": "Analyst view",
-"effect": 1,
-"effects": {
-"Nordea": 1,
-"Castellum": 1
-}
-},
-{
-"id": "726ecb8fa57b",
-"title": "Coop utser Jan Richter till vd för sitt lågprisbolag",
-"url": "https://www.placera.se/telegram/coop-utser-jan-richter-till-vd-for-sitt-lagprisbolag-20261211",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-11T06:40:03Z",
-"seen": "2026-12-11T07:06:50Z",
-"companies": [],
-"kind": "news",
-"cause": "Management change",
-"effect": 0,
-"effects": {}
-},
-{
-"id": "db9e62f5492c",
-"title": "ABG Sundal Collier sänker riktkursen för Höegh Autoliners till 194 norska kronor (205), upprepar köp",
-"url": "https://www.placera.se/telegram/hoegh-autoliners-abg-sundal-collier-sanker-riktkursen-for-hoegh-autoliners-till-194-norska-kronor-205-upprepar-kop-bn-20261211",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-11T06:39:38Z",
-"seen": "2026-12-11T07:06:50Z",
-"companies": [
-"Höegh Autoliners"
-],
-"summary": "ABG Sundal Collier lowered its Höegh Autoliners target to 194 NOK from 205 NOK but still says buy.",
-"kind": "rating"
-},
-{
-"id": "229592645cac",
-"title": "SKATTELÄTTNADER SKA FRÄMJA FÖRETAGSFÖRVÄRV – FT",
-"url": "https://www.placera.se/telegram/japan-skattelattnader-ska-framja-foretagsforvarv-ft-20261211",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-11T06:39:33Z",
-"seen": "2026-12-11T07:06:50Z",
-"companies": [],
-"kind": "news",
-"cause": "Deal or takeover",
-"effect": 0,
-"effects": {}
-},
-{
-"id": "861dd0e6b7c7",
-"title": "VON DER LEYEN STÄLLER INTE UPP FÖR OMVAL 2029",
-"url": "https://www.placera.se/telegram/eu-von-der-leyen-staller-inte-upp-for-omval-2029-20261211",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-11T06:38:34Z",
-"seen": "2026-12-11T07:06:50Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {}
 }
 ],
 "ratings": [
@@ -6998,7 +7020,7 @@
 "rating": "repeats",
 "target": "380 kr",
 "date": "2026-12-10",
-"summary": "SEB raised its Beijer Alma target to 380 kr from 352 kr and still says buy. The share is at 328 kr, 16% below the target.",
+"summary": "SEB raised its Beijer Alma target to 380 kr from 352 kr and still says buy. The share is at 324 kr, 17% below the target.",
 "source": "Aktiellt",
 "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA0YVBjb3JVbXNVWEhTdW1QWTNyMGw2OHdnNlhPTkM1THRBZktXcDYwbzctTU5zRWdmWU92bzBBRlU5b2dIWDR0a2dIMFJnLXhleEYxYnFNdk5EdE41T1Q0?oc=5"
 },
@@ -7922,6 +7944,26 @@
 "name": "Investor B"
 },
 {
+"id": "A004E4851",
+"published": "2026-12-11",
+"company": "Freemelt Holding AB (publ)",
+"person": "Mikael Wahlsten",
+"role": "board member",
+"related": false,
+"kind": "Förvärv",
+"action": "bought",
+"instrument": "FREEM BTA",
+"type": "BTA (betald tecknad aktie)",
+"date": "2026-12-10",
+"volume": 119000.0,
+"price": 1.0,
+"currency": "SEK",
+"amount": 119000,
+"status": "",
+"url": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Rapportsammanst%C3%A4llning/Index/A004E485-1?s%C3%B6kfunktion=Insyn",
+"name": "Freemelt"
+},
+{
 "id": "A004E4831",
 "published": "2026-12-11",
 "company": "Acuvi AB",
@@ -8220,6 +8262,26 @@
 "status": "",
 "url": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Rapportsammanst%C3%A4llning/Index/A004E472-1?s%C3%B6kfunktion=Insyn",
 "name": "Precio Fishbone"
+},
+{
+"id": "A004E4841",
+"published": "2026-12-11",
+"company": "Goldsky Resources Corp",
+"person": "Neil MacRae",
+"role": "senior executive",
+"related": false,
+"kind": "Tilldelning",
+"action": "was given",
+"instrument": "Option entitling shares in the issuer",
+"type": "Option",
+"date": "2026-12-07",
+"volume": 124000.0,
+"price": 2.39,
+"currency": "CAD",
+"amount": 296360,
+"status": "",
+"url": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Rapportsammanst%C3%A4llning/Index/A004E484-1?s%C3%B6kfunktion=Insyn",
+"name": "Goldsky Resources Corp"
 },
 {
 "id": "A004E4671",
@@ -11063,6 +11125,13 @@
 }
 ],
 "shorts": {
+"Addnode": {
+"pct": 2.77,
+"date": "2026-12-10",
+"issuer": "Addnode Group Aktiebolag (publ)",
+"prev": 2.67,
+"changed": "2026-12-11"
+},
 "Minesto": {
 "pct": 4.19,
 "date": "2026-12-10",
@@ -12234,11 +12303,6 @@
 "date": "2026-12-03",
 "issuer": "Aktiebolaget Industrivärden"
 },
-"Addnode": {
-"pct": 2.67,
-"date": "2026-11-30",
-"issuer": "Addnode Group Aktiebolag (publ)"
-},
 "Boozt": {
 "pct": 0.9,
 "date": "2026-11-30",
@@ -13021,6 +13085,14 @@
 }
 },
 "shortChanges": [
+{
+"id": "f58a547ced57",
+"name": "Addnode",
+"from": 2.67,
+"to": 2.77,
+"date": "2026-12-10",
+"seen": "2026-12-11T14:57:35Z"
+},
 {
 "id": "d2803ff01b8a",
 "name": "Cantargia",
@@ -15412,14 +15484,6 @@
 "to": 4.63,
 "date": "2026-12-08",
 "seen": "2026-12-09T17:05:22Z"
-},
-{
-"id": "7e00f80de9ce",
-"name": "Bonesupport",
-"from": 3.35,
-"to": 3.25,
-"date": "2026-12-08",
-"seen": "2026-12-09T17:05:22Z"
 }
 ],
 "analystCounts": {
@@ -15854,6 +15918,6 @@
 "sell": 0
 }
 },
-"fiAt": "2026-12-11T14:42:07Z",
+"fiAt": "2026-12-11T14:57:35Z",
 "checked": "2026-12-11T14:00:00Z"
 }
