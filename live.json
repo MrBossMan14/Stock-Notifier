@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-11T22:03:07Z",
+"updated": "2026-12-11T22:12:50Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -9,13 +9,33 @@
 "borsvarlden": "HTTPError: HTTP Error 404: Not Found (https://borsvarlden.com/feed.xml)",
 "gnews-ratings": "ok 7 from https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-target": "ok 8 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-upgrade": "ok 10 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-upgrade": "ok 9 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-cover": "ok 10 from https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-market": "ok 28 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
-"yahoo": "ok 19"
+"yahoo": "ok 19",
+"fi-insiders": "ok 50",
+"fi-shorts": "ok 413"
 },
 "news": [
+{
+"id": "52c44fe2e944",
+"title": "Dow Jones Futures: Market Damaged But Anthropic, Meta Strong; Oracle, Micron Earnings Due",
+"url": "https://finance.yahoo.com/m/c098a5d0-5f18-3ad3-9746-2afd63666f0d/dow-jones-futures%3A-market.html?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-11T21:51:14Z",
+"seen": "2026-12-11T22:12:50Z",
+"companies": [
+"Meta"
+],
+"kind": "news",
+"cause": "Quarterly report",
+"effect": 1,
+"effects": {
+"Meta": 1
+}
+},
 {
 "id": "6eba03729de7",
 "title": "Shopify Soars 10% on JPMorgan’s Top 2027 Pick as Meta’s Muse Tops EU App Charts",
@@ -186,6 +206,24 @@
 "Netflix": 1,
 "Alphabet Pref B": 1,
 "J P Morgan Chase \\u0026 Co MM Pref": 1
+}
+},
+{
+"id": "5dfbde9905b2",
+"title": "Berkshire Hathaway's Stock: Buy or Sell?",
+"url": "https://finance.yahoo.com/markets/stocks/articles/berkshire-hathaways-stock-buy-sell-205300842.html?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-11T20:53:00Z",
+"seen": "2026-12-11T22:12:50Z",
+"companies": [
+"Berkshire Hathaway B"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Berkshire Hathaway B": 0
 }
 },
 {
@@ -7023,43 +7061,6 @@
 "effect": -1,
 "effects": {
 "NetJobs Group B": -1
-}
-},
-{
-"id": "318e622966d0",
-"title": "Kepler Cheuvreux återupptar bevakning på Aker BP med minska och riktkurs 295 norska kronor",
-"url": "https://www.placera.se/telegram/aker-bp-kepler-cheuvreux-aterupptar-bevakning-pa-aker-bp-med-minska-och-riktkurs-295-norska-kronor-bn-20261211",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-11T08:46:45Z",
-"seen": "2026-12-11T09:23:01Z",
-"companies": [
-"Aker BP"
-],
-"summary": "Kepler Cheuvreux started covering Aker BP with reduce, target 295 NOK. The share is at 301 NOK, 2% above the target.",
-"kind": "rating",
-"cause": "Analyst rating",
-"effect": -1,
-"effects": {
-"Aker BP": -1
-}
-},
-{
-"id": "0999b16ff050",
-"title": "Systemairs ordförande köper ytterligare aktier för 0,4 miljoner kronor",
-"url": "https://www.placera.se/telegram/systemair-systemairs-ordforande-koper-ytterligare-aktier-for-0-4-miljoner-kronor-20261211",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-11T08:46:01Z",
-"seen": "2026-12-11T09:23:01Z",
-"companies": [
-"Systemair"
-],
-"kind": "news",
-"cause": "Deal or takeover",
-"effect": 0,
-"effects": {
-"Systemair": 0
 }
 }
 ],
@@ -17008,6 +17009,6 @@
 "sell": 0
 }
 },
-"fiAt": "2026-12-11T21:57:56Z",
+"fiAt": "2026-12-11T22:12:50Z",
 "checked": "2026-12-11T22:00:00Z"
 }
