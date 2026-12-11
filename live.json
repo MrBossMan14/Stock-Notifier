@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-11T19:34:35Z",
+"updated": "2026-12-11T19:39:31Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -11,9 +11,11 @@
 "gnews-target": "ok 7 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-upgrade": "ok 10 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-cover": "ok 10 from https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-market": "ok 30 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-market": "ok 31 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
-"yahoo": "ok 17"
+"yahoo": "ok 17",
+"fi-insiders": "ok 50",
+"fi-shorts": "ok 332"
 },
 "news": [
 {
@@ -11532,6 +11534,13 @@
 }
 ],
 "shorts": {
+"Scandic Hotels": {
+"pct": 2.72,
+"date": "2026-12-11",
+"issuer": "Scandic Hotels Group AB",
+"prev": 2.64,
+"changed": "2026-12-11"
+},
 "Addnode": {
 "pct": 2.77,
 "date": "2026-12-10",
@@ -11782,13 +11791,6 @@
 "date": "2026-12-10",
 "issuer": "Epiroc Aktiebolag",
 "prev": 1.05,
-"changed": "2026-12-11"
-},
-"Scandic Hotels": {
-"pct": 2.64,
-"date": "2026-12-10",
-"issuer": "Scandic Hotels Group AB",
-"prev": 9.8,
 "changed": "2026-12-11"
 },
 "Nolato B": {
@@ -13692,6 +13694,14 @@
 }
 },
 "shortChanges": [
+{
+"id": "2c7340e6f34a",
+"name": "Scandic Hotels",
+"from": 2.64,
+"to": 2.72,
+"date": "2026-12-11",
+"seen": "2026-12-11T19:39:31Z"
+},
 {
 "id": "dba39f48bcd4",
 "name": "Index Pharmaceuticals",
@@ -16083,14 +16093,6 @@
 "to": 0.1,
 "date": "2023-04-27",
 "seen": "2026-12-11T18:27:28Z"
-},
-{
-"id": "b42bcd5a7593",
-"name": "Bure Equity",
-"from": 0.62,
-"to": 0.69,
-"date": "2023-04-28",
-"seen": "2026-12-11T18:27:28Z"
 }
 ],
 "analystCounts": {
@@ -16525,6 +16527,6 @@
 "sell": 0
 }
 },
-"fiAt": "2026-12-11T19:24:36Z",
+"fiAt": "2026-12-11T19:39:31Z",
 "checked": "2026-12-11T19:00:00Z"
 }
