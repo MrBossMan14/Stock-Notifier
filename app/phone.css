@@ -278,3 +278,29 @@ label.f { display: block; font-size: 12px; font-weight: 600; color: var(--ink-2)
 .ag-table .ag-col{font-size:13px}.ag-table .ag-col .pill{font-size:10px;padding:1px 6px;white-space:normal;line-height:1.25}
 .ag-open{margin:0 0 6px;color:var(--ink-2,#333)}
 .ag-lean{background:#f5f7ff;border-radius:10px;padding:8px 10px;margin-top:10px}.ag-lean p{margin:6px 0}.ag-src{font-size:12px;color:var(--muted);margin-top:4px}.ag-src a{color:var(--blue)}
+/* help "?" next to every screen title */
+.title-row{display:flex;align-items:center;gap:10px}
+.title-row h1{flex:1}
+.help-btn{flex:none;width:32px;height:32px;border-radius:50%;border:1.5px solid var(--blue,#1d3cf2);background:#fff;color:var(--blue,#1d3cf2);font:700 16px/1 inherit;cursor:pointer}
+.help-what p{margin:4px 0;color:var(--ink2,#3b3f52)}
+.help-row{display:flex;flex-direction:column;padding:8px 0;border-top:1px solid #eef0f5}
+.help-row b{font-size:14.5px}.help-row span{color:var(--muted,#6f7488);font-size:13.5px}
+/* getting started */
+.card.start .bar{height:6px;border-radius:3px;background:#eef0f5;margin:4px 0 8px;overflow:hidden}
+.card.start .bar i{display:block;height:100%;background:var(--blue,#1d3cf2);border-radius:3px}
+.card.start .step{display:flex;align-items:center;gap:10px;padding:8px 0;border-top:1px solid #f1f2f6}
+.card.start .step .tick{flex:none;width:22px;height:22px;border-radius:50%;border:2px solid #cfd4e2;display:flex;align-items:center;justify-content:center;font-size:13px;color:#fff}
+.card.start .step.done .tick{background:#1f8a4c;border-color:#1f8a4c}
+.card.start .step>div{flex:1;min-width:0}
+.card.start .step .btn{flex:none}
+.card.start .step.done b{color:var(--muted,#6f7488);text-decoration:line-through}
+.btn.small{padding:6px 12px;min-height:32px;font-size:13px}
+/* news sources */
+.src-group{margin-top:10px}
+.src-head{display:flex;align-items:center;gap:8px;padding:6px 0}
+.src-head b{flex:1}
+.opt.src-row{align-items:center}
+.opt.src-row .text{min-width:0}
+.src-logo{flex:none;width:30px;height:30px;border-radius:7px;color:#fff;font-weight:700;font-size:11px;line-height:30px;text-align:center;margin-right:10px}
+/* a card you were sent to briefly lights up */
+.card.flash,#notify-card.flash .card{box-shadow:0 0 0 3px #9fb1f6;transition:box-shadow .3s}

@@ -776,6 +776,50 @@
   }
   // ---------- ready-made answers for common questions (pattern, title, answer, button question, key words for the fallback)
   var FAQ = [
+    // --- "how do I ...?" in the apps (phone and PC)
+    [/how (do|can|should) i .*(add|put in|enter|register|lägga till).*(stock|fund|holding|share|aktie|fond|innehav|portfolio)|(add|lägga till|lägg till) (a |en |ett )?(stock|fund|holding|aktie|fond|innehav)|where do i add|hur (lägger|gör) jag .*(aktie|fond|innehav)/, "Adding a stock or fund",
+      "Phone: tap Portfolio at the bottom, then + Add a holding. Type the name, pick it from the list and fill in what it's worth (or how many shares). PC: open Portfolio, find \"What you follow\", type the name in the search box and click Add. Tip: in Stocks you can also tap a stock and choose + Add to portfolio.",
+      "How do I add a stock?", []],
+    [/how (do|can) i .*(remove|delete|change|edit|ta bort|ändra).*(stock|fund|holding|aktie|fond|innehav|value|värde|shares)|(remove|delete|ta bort) (a |en )?(stock|holding|aktie|fond)/, "Changing or removing a holding",
+      "Phone: Portfolio → tap the holding → change the value, shares or profit, or tap Remove. PC: Portfolio → What you follow → change it in the table, or click the × at the end of its row.",
+      "How do I remove a holding?", []],
+    [/how (do|can) i .*(change|pick|choose|switch|turn (on|off)|select|byta|välja|ändra).*(source|sources|källa|källor|news site|sites|sajter)|(change|pick|switch|byta|välja) (my )?(news )?(source|sources|källor)|where (are|is) (the )?sources|hur (byter|väljer|ändrar|slår) .*(källa|källor|nyhetskäll)|(byta|välja|ändra) (nyhets)?(källa|källor)/, "Choosing news sources",
+      "Phone: Settings → News sources. Switch each site on or off, or use All on / All off per group. PC: open the Sources tab and click the sites you want. Live news, the weekly update and your phone notifications then only use the sites that are on.",
+      "How do I change sources?", []],
+    [/how (do|can) i .*(turn (on|off)|enable|disable|get|stop|slå (på|av)|stänga av).*(notif|notis|alert|push|ping)|(turn (on|off)|stop|stäng av|slå på) (the )?(notif|notis)/, "Turning notifications on or off",
+      "Phone: Settings → Notifications → Turn on (on iPhone, add the app to your home screen first: Share → Add to Home Screen). Tap Send a test to check it works with the app closed. PC: open the Notifications tab and choose what you want to hear about.",
+      "How do I turn on notifications?", []],
+    [/how (do|can) i .*(link|connect|sync|pair|koppla|synka).*(pc|computer|phone|dator|mobil|telefon)|(link|sync|koppla|synka) (my )?(pc|phone|dator|mobil)/, "Linking your PC and phone",
+      "On the PC: Settings → Phone app → Show link code. On the phone: Settings → Sync with your PC → type the code → Link. After that, changes to your holdings or goal on one show up on the other within a couple of minutes.",
+      "How do I link my PC and phone?", []],
+    [/how (do|can) i .*(profit|vinst).*|(fix|wrong|fel) (the )?(profit|vinst)/, "Setting the right profit",
+      "Phone: Portfolio → tap the holding → fill in Profit with the number from Avanza. PC: Portfolio → the Profit card → type it in Profit (kr). The app then follows that profit as prices move.",
+      "How do I fix my profit?", []],
+    [/how (do|can) i .*(see|change|pick|show).*(period|year|years|month|week|graph|chart|graf|tid)|(drag|dra) (the )?timeline|exact dates/, "The graph and time periods",
+      "Above the graph, tap Today, Week, Month, Year, 5 yrs or 10 yrs+. For exact dates, tap \"Drag a timeline to pick exact dates\" under the graph and drag the two handles. Works the same on the phone (Portfolio) and the PC (Portfolio).",
+      "How do I change the graph period?", []],
+    [/how (do|can) i .*(marker|markör|mark a date)|(add|put|sätt) (a )?(marker|markör)/, "Markers on the graph",
+      "Under the graph, tap + Marker, pick a date and type a word. Or just tell me: \"put a marker today called Payday\". To remove one, tell me \"remove the Payday marker\".",
+      "How do I add a marker?", []],
+    [/how (do|can) i .*(goal|mål|save|spara)|(set|change|sätt|ändra) (a |my )?(savings )?(goal|mål)/, "Your savings goal",
+      "Phone: Portfolio (or Home) → the Goal card → pick an amount or type your own. The goal planner in Portfolio shows how long it takes at your monthly saving. PC: Portfolio → Money goal and \"When do I reach my goal?\". You can also ask me \"if I save 3000 a month, when do I reach 500 000?\".",
+      "How do I set a goal?", []],
+    [/how (do|can) i .*(budget|plan a (buy|purchase)|split my money)|what is the budget planner|budget planner/, "The budget planner",
+      "Open Stocks, tap a stock and choose + Add to budget. Do that for each stock you're thinking about, then type your amount in the Budget planner card and pick how to split it. The app does the maths; you make the choice.",
+      "How does the budget planner work?", []],
+    [/where (is|are|do i find|can i (find|see|read)) (the )?(weekly|friday|update|updates|uppdatering)|when (does|do|is) (the )?(weekly |friday )?update/, "The weekly update",
+      "A new update comes every Friday at 09:00. Phone: the Updates tab (and a short version on Home). PC: Updates, or the Latest update card on the Dashboard. You can switch off topics you don't want under Settings → What to show (phone) or Notifications (PC).",
+      "Where is the weekly update?", []],
+    [/(install|add|put) (the app |it |stock notifier )?(on|to) (my )?(home ?screen|phone)|installera|hemskärm/, "Putting the app on your home screen",
+      "iPhone (Safari): tap Share at the bottom → Add to Home Screen. Android (Chrome): tap the ⋮ menu → Install app or Add to Home screen. Then open it from the new icon.",
+      "How do I put the app on my home screen?", []],
+    [/what does (the )?(≈|≈|approx\w*|squiggl\w*) (mean|sign)|why (is there|does it say) (a )?(≈|≈)/, "What ≈ means",
+      "≈ means approximately. Values are worked out from a shared price list that can be up to about 15 minutes behind (funds update once a day), so they can differ a little from Avanza.",
+      "What does ≈ mean?", []],
+    [/where (is|are|do i find|can i find)|how do i (get to|open|find|use)|hur (hittar|gör) jag|var (finns|hittar)/, "Finding your way around",
+      "Phone: the tabs at the bottom are Home, Updates, Stocks, Portfolio, Agent and Settings, and every screen has a ? at the top that explains it. PC: the tabs along the top. Or tell me what you want to do, e.g. \"how do I change sources?\" or \"how do I add a stock?\".",
+      "How do I find things in the app?", []],
+
     [/sell (at|with) a loss|sälja (med|på) förlust|realiz|unrealiz|paper loss|losses (count|deduct)|dra av förlust/, "Selling at a loss",
       "A loss only becomes real when you sell; until then it's a \"paper loss\" that can recover. In an ISK, a loss gives no tax deduction. In an AF account you can deduct part of the loss against gains. Selling just to stop the pain often locks it in, so check whether the reason you bought still holds.",
       "What happens if I sell at a loss?", ["förlust"]],
@@ -1070,7 +1114,7 @@
     return null;
   }
 
-  var EXAMPLES = ["Volvo or Atlas Copco?", "What are shares?", "Does the share price matter?", "Why did Boliden move?", "How's my portfolio doing?", "Put a marker today called Started", "What do the banks like right now?"];
+  var EXAMPLES = ["Volvo or Atlas Copco?", "What are shares?", "How do I add a stock?", "How's my portfolio doing?", "How do I change sources?", "Put a marker today called Started", "What do the banks like right now?"];
 
   function candidatesFor(names, ctx) {
     var all = candidates(ctx);
@@ -1098,7 +1142,7 @@
       return { html: priceAnswer(ql, ctx, priceStock, pm), examples: [pm === "sell" ? "What's a good price to buy " + short(priceStock.name) + "?" : "What's a reasonable price to sell " + short(priceStock.name) + "?", "What do the banks say about " + short(priceStock.name) + "?", "When do professionals sell?"] };
     }
     if (priceQ && !priceStock) return { html: '<p class="meta">Sure, which stock? For example "what\'s a reasonable price to sell Volvo?"</p>', examples: ["What's a reasonable price to sell Volvo?", "What is Saab worth?"] };
-    if (has(ql, /\b(marker|markers|markör|markörer|markera)\b|\bmark (it|this|that|the|when|today|on)\b|\bput a mark/)) { memo.stocks = []; return markerAnswer(ql, raw, ctx); }
+    if (!has(ql, /^(how|hur|what is|vad är)\b/) && has(ql, /\b(marker|markers|markör|markörer|markera)\b|\bmark (it|this|that|the|when|today|on)\b|\bput a mark/)) { memo.stocks = []; return markerAnswer(ql, raw, ctx); }
     var basic = basicsAnswer(ql);
     if (basic && /Can I buy for you\?|Is this advice\?/.test(basic)) return { html: basic };
     if (basic && stock && /When (professionals sell|to sell)|Putting a lot in one company|When your stock drops|Buying at an all-time high/.test(basic)) return { html: basic + '<hr class="ag-hr">' + decision(q, ctx, stock) };

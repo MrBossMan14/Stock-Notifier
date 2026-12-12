@@ -135,6 +135,27 @@ def high_body(x):
     return b + " Their opinion, not advice."
 
 
+# Which news site a line came from (same rules as app/snsources.js), so a phone's switched-off sites stay quiet
+SOURCE_IDS = {"di", "placera", "affarsvarlden", "aktiespararna", "borsvarlden", "privataaffarer", "cnbc", "yahoo", "marketwatch", "wsj",
+              "barrons", "fool", "seekingalpha", "finviz", "stocktwits", "reuters", "bloomberg", "ft", "morningstar", "investing", "tradingview"}
+SOURCE_NAMES = {"di": "di", "di.se": "di", "dagens industri": "di", "placera": "placera", "placera (finwire)": "placera",
+                "affärsvärlden": "affarsvarlden", "affarsvarlden": "affarsvarlden", "aktiespararna": "aktiespararna", "börsvärlden": "borsvarlden",
+                "borsvarlden": "borsvarlden", "privata affärer": "privataaffarer", "cnbc": "cnbc", "yahoo finance": "yahoo", "yahoo": "yahoo",
+                "marketwatch": "marketwatch", "the wall street journal": "wsj", "wall street journal": "wsj", "barron's": "barrons",
+                "the motley fool": "fool", "motley fool": "fool", "seeking alpha": "seekingalpha", "finviz": "finviz", "stocktwits": "stocktwits",
+                "reuters": "reuters", "bloomberg": "bloomberg", "financial times": "ft", "morningstar": "morningstar",
+                "investing.com": "investing", "tradingview": "tradingview"}
+
+
+def source_id(item):
+    sid = str(item.get("sourceId") or "").lower()
+    if sid in SOURCE_IDS:
+        return sid
+    if sid.startswith("placera"):
+        return "placera"
+    return SOURCE_NAMES.get(str(item.get("source") or "").lower().strip(), "other")
+
+
 def news_note(n, comp):
     """Short note: company, likely effect, what happened."""
     eff = (n.get("effects") or {}).get(comp, n.get("effect", 0))
@@ -210,7 +231,7 @@ def main():
             d["hello"] = True  # new push address: say hello again so the owner sees it works
         if note.get("test"):
             d["test"] = True
-        d.update(sub=note.get("sub"), names=note.get("names") or [], tickers=note.get("tickers") or [], ts=note.get("ts", 0))
+        d.update(sub=note.get("sub"), names=note.get("names") or [], tickers=note.get("tickers") or [], srcOff=note.get("srcOff") or [], ts=note.get("ts", 0))
         devices[did] = d
         print("push: phone signed up or updated")
 
@@ -266,7 +287,8 @@ def main():
                 msgs.append({"title": "Test from Stock Notifier \u2705", "body": "This came from the news job, so notes reach this phone even when the app is closed.", "tag": "test", "url": APP})
             if d.pop("hello", False):
                 msgs.append({"title": "Stock Notifier is connected \U0001F389", "body": "Notifications now reach this phone even when the app is closed.", "tag": "hello", "url": APP})
-            fresh = [(n, mine(n, d.get("names", []))) for n in news if n["id"] not in d["sent"]]
+            off = set(d.get("srcOff") or [])
+            fresh = [(n, mine(n, d.get("names", []))) for n in news if n["id"] not in d["sent"] and source_id(n) not in off]
             for n, comp in [x for x in fresh if x[1]][:MAX_NEWS]:
                 msgs.append(news_note(n, comp))
             # "Highly recommended" (2+ banks say buy, none sell), owned or not: new ones, ones that dropped off,

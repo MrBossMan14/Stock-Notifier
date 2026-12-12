@@ -40,6 +40,7 @@
     d.budget = d.budget || { amount: 0, method: "equal", picks: [] };
     d.liveSeen = Array.isArray(d.liveSeen) ? d.liveSeen : [];
     d.moveSeen = d.moveSeen || {};
+    d.srcOff = d.srcOff || {};   // news sources switched off (all are on until you turn one off)
     return d;
   }
   var applying = false, linkApplying = false;
@@ -228,6 +229,7 @@
     return all.filter(function (it) {
       var cat = catOf(it.category).id;
       if (D.topics[cat] === false) return false;
+      if (window.SNSources && !SNSources.isOn(D.srcOff, it)) return false;
       if ((cat === "holdings" || cat === "bigMoves" || cat === "analysts") && !follows(it)) return false;
       if (cat === "bigMoves" && typeof it.movePercent === "number" && Math.abs(it.movePercent) < 5) return false;
       return true;
@@ -256,7 +258,7 @@
     return '<section class="card"><div class="head"><div><h2>' + esc(u.title || "Weekly update") + (isNew ? ' <span class="pill new">New</span>' : "") + "</h2>" +
       '<div class="sub">' + esc([u.weekLabel, u.date].filter(Boolean).join(" · ")) + "</div></div>" +
       (limit ? '<button class="link" data-tab-go="updates">All</button>' : "") + "</div>" +
-      (shown.length ? '<ul class="items">' + shown.map(itemHtml).join("") + "</ul>" : '<div class="meta">Nothing in this update matched your topics or holdings.</div>') +
+      (shown.length ? '<ul class="items">' + shown.map(itemHtml).join("") + "</ul>" : '<div class="meta">Nothing in this update matched your topics, holdings or news sources. <button class="link" data-goto="settings#sources-card">Check your settings</button></div>') +
       (limit && items.length > limit ? '<button class="btn block" style="margin-top:12px" data-tab-go="updates">Read all ' + items.length + " lines</button>" : "") +
       (!limit ? '<div class="disc">Summarised from the linked sources. Not financial advice.' + (hasViews ? " Analyst views are the named firms' own opinions." : "") + "</div>" : "") +
       "</section>";
@@ -307,11 +309,11 @@
   function pushInfo() {
     if (!D.pushId) { D.pushId = "ph-" + Math.random().toString(36).slice(2, 10) + Date.now().toString(36).slice(-4); save(); }
     var tickers = D.holdings.filter(function (h) { return h.ticker && h.type !== "Cash"; }).map(function (h) { return { name: h.name, ticker: h.ticker }; });
-    return { id: D.pushId, names: myNames(), tickers: tickers };
+    return { id: D.pushId, names: myNames(), tickers: tickers, srcOff: window.SNSources ? SNSources.offList(D.srcOff) : [] };
   }
   function pushRegister(force) {
     if (!notifyOn() || !window.SNPush || !SNPush.supported()) return Promise.resolve();
-    var info = pushInfo(), sig = JSON.stringify([info.names, info.tickers]);
+    var info = pushInfo(), sig = JSON.stringify([info.names, info.tickers, info.srcOff]);
     return SNPush.endpoint().then(function (ep) {
       if (!force && ep && ep === D.pushEp && D.pushSig === sig && Date.now() - (D.pushAt || 0) < 3 * 864e5) return;
       return SNPush.register(info).then(function (sent) { D.pushSig = sig; D.pushEp = sent || ""; D.pushAt = Date.now(); save(); });
@@ -379,6 +381,82 @@
       '</div><button class="icon-btn" data-act="hide-install" aria-label="Hide"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button></section>';
   }
 
+
+  // ------------------------------------------------------------ help: where things are and how to do them
+
+  function srcCount() { return window.SNSources ? SNSources.countOn(D.srcOff) : 0; }
+  var HELP = {
+    home: { title: "Home", what: ["Your portfolio's value today. Tap it to open Portfolio.", "News about the stocks you own, checked every 5 minutes.", "The weekly update, every Friday at 09:00."],
+      how: [["Add a stock or fund", "Tap Portfolio at the bottom, then + Add a holding."], ["Get notifications", "Settings → Notifications → Turn on."], ["Choose news sites", "Settings → News sources."]] },
+    updates: { title: "Updates", what: ["Live news, checked every 5 minutes.", "The full weekly update, every Friday at 09:00."],
+      how: [["Only news about my stocks", "Tap For you at the top. All news shows everything."], ["Read the whole article", "Tap the source name at the end of a line."], ["Fewer or more news sites", "Settings → News sources."], ["Fewer topics in the weekly update", "Settings → What to show."]] },
+    stocks: { title: "Stocks", what: ["Every stock in the app, with what banks said about it in the last 2 weeks.", "Highly recommended = 2 or more banks say buy and none say sell. It's their opinion, not advice."],
+      how: [["Find a stock", "Type its name in the search box."], ["See its graph, news and bank ratings", "Tap the stock."], ["Add it to your portfolio", "Tap the stock, then + Add to portfolio."], ["Plan a purchase", "Tap the stock, then + Add to budget. The budget planner splits the money for you."]] },
+    portfolio: { title: "Portfolio", what: ["What you own and what it's worth (≈ = approximate, from live prices).", "A graph of how your money has grown."],
+      how: [["Add a stock or fund", "Tap + Add a holding at the bottom."], ["Change or remove one", "Tap it in the list."], ["Fix the profit to match Avanza", "Tap the holding and fill in Profit."], ["See another time period", "Tap Today, Week, Month, Year, 5 yrs or 10 yrs+ above the graph."], ["Pick exact dates", "Tap Drag a timeline under the graph."], ["Mark a date on the graph", "Tap + Marker, or tell the Agent “marker today called Payday”."], ["Set a savings goal", "Pick an amount in the Goal card."]] },
+    agent: { title: "Agent", what: ["Ask questions in your own words. Typos, slang and Swedish are fine.", "It shows facts and what the sources say. It never tells you to buy or sell."],
+      how: [["Compare stocks", "Ask “Volvo or Atlas Copco?”"], ["Learn a word", "Ask “what is an ISK?” or “what does P/E mean?”"], ["Find something in the app", "Ask “how do I change sources?”"], ["Start over", "Tap Clear."]] },
+    settings: { title: "Settings", what: ["Notifications, news sources, what to show, PC sync and your data."],
+      how: [["Turn notifications on or off", "The Notifications card at the top."], ["Choose news sites", "News sources: switch each site on or off."], ["Show fewer topics", "What to show."], ["Same portfolio on PC and phone", "Sync with your PC: type the code from the PC (Settings → Phone app)."]] }
+  };
+  function helpBtn(t) { return '<button class="help-btn" data-help="' + t + '" aria-label="How to use this screen">?</button>'; }
+  function title(text, t) { return '<div class="title-row"><h1>' + text + "</h1>" + helpBtn(t) + "</div>"; }
+  function helpSheet(t) {
+    var H = HELP[t] || HELP.home, wrap = $("sheet-wrap");
+    wrap.innerHTML = '<div class="backdrop" data-act="close"></div><div class="sheet"><div class="grab"></div><h2 style="margin:4px 0 6px">' + esc(H.title) + "</h2>" +
+      '<div class="help-what">' + H.what.map(function (w) { return "<p>" + esc(w) + "</p>"; }).join("") + "</div>" +
+      '<div class="meta" style="font-weight:600;margin:12px 0 4px">How to…</div><div class="help-how">' +
+      H.how.map(function (h) { return '<div class="help-row"><b>' + esc(h[0]) + "</b><span>" + esc(h[1]) + "</span></div>"; }).join("") + "</div>" +
+      '<p class="meta" style="margin-top:12px">Stuck? Ask the Agent, e.g. “how do I add a stock?”</p>' +
+      '<button class="btn block" data-act="close" style="margin-top:10px">Got it</button></div>';
+    wrap.onclick = function (e) { if (e.target.closest("[data-act]")) closeSheet(); };
+  }
+  // go to a screen and show a card on it ("settings#sources-card")
+  function goTo(where) {
+    var parts = String(where).split("#");
+    if (parts[1] === "sources-card" && !D.srcVisited) { D.srcVisited = true; save(); }
+    go(parts[0]);
+    if (parts[1]) setTimeout(function () { var el = $(parts[1]); if (el) { var hd = document.querySelector("header"); window.scrollTo({ top: el.getBoundingClientRect().top + window.scrollY - (hd ? hd.offsetHeight : 0) - 10, behavior: "smooth" }); el.classList.add("flash"); setTimeout(function () { el.classList.remove("flash"); }, 1600); } }, 60);
+  }
+  // Getting started: the first things to do, each with a button that takes you there
+  function startSteps() {
+    return [
+      ["Add what you own", "Your stocks and funds, so the app can follow them.", D.holdings.length > 0, "add", "Add"],
+      ["Turn on notifications", "News about your stocks, even when the app is closed.", notifyOn(), "settings#notify-card", "Go"],
+      ["Choose your news sites", "Pick which sites your news comes from.", !!D.srcVisited, "settings#sources-card", "Go"],
+      ["Ask the Agent something", "E.g. “how is my portfolio doing?”", !!D.askedAgent, "agent", "Try"],
+      ["Link your PC (optional)", "Same portfolio on PC and phone.", !!D.syncKey, "settings#sync-card", "Go"]
+    ];
+  }
+  function startCard() {
+    if (D.startHidden) return "";
+    var st = startSteps(), done = st.filter(function (x) { return x[2]; }).length;
+    if (done === st.length) return "";
+    return '<section class="card start"><div class="head"><div><h2>Getting started</h2><div class="sub">' + done + " of " + st.length + ' done</div></div><button class="link" data-act="start-hide">Hide</button></div>' +
+      '<div class="bar"><i style="width:' + Math.round(done / st.length * 100) + '%"></i></div>' +
+      st.map(function (x) {
+        return '<div class="step' + (x[2] ? " done" : "") + '"><span class="tick">' + (x[2] ? "✓" : "") + '</span><div class="grow"><b>' + esc(x[0]) + '</b><div class="meta">' + esc(x[1]) + "</div></div>" +
+          (x[2] ? "" : x[3] === "add" ? '<button class="btn small" data-act="add">' + x[4] + "</button>" : '<button class="btn small" data-goto="' + x[3] + '">' + x[4] + "</button>") + "</div>";
+      }).join("") + "</section>";
+  }
+  // News sources: switch each site on or off (same list as on the PC)
+  function sourcesCard() {
+    if (!window.SNSources) return "";
+    var groups = SNSources.regions.map(function (r) {
+      var list = SNSources.list.filter(function (x) { return x.region === r[0]; });
+      var on = list.filter(function (x) { return D.srcOff[x.id] !== false; }).length;
+      return '<div class="src-group"><div class="src-head"><b>' + esc(r[0]) + '</b><span class="meta">' + on + " of " + list.length + " on</span>" +
+        (list.length > 1 ? '<button class="link" data-srcall="' + r[0] + '|' + (on === list.length ? "off" : "on") + '">' + (on === list.length ? "All off" : "All on") + "</button>" : "") + "</div>" +
+        list.map(function (x) {
+          var isOn = D.srcOff[x.id] !== false;
+          return '<div class="opt src-row"><span class="src-logo" style="background:' + x.color + '">' + esc(x.mono) + '</span><div class="text"><div>' + esc(x.name) + '</div><div class="d">' + esc(x.desc) + "</div></div>" +
+            '<button class="sw' + (isOn ? " on" : "") + '" data-src="' + x.id + '" aria-label="' + esc(x.name) + (isOn ? " is on" : " is off") + '"></button></div>';
+        }).join("") + "</div>";
+    }).join("");
+    return '<section class="card" id="sources-card"><div class="head"><div><h2>News sources</h2><div class="sub">' + srcCount() + " of " + SNSources.list.length +
+      " on. Live news, the weekly update and your notifications only use the sites that are on.</div></div></div>" + groups + "</section>";
+  }
+
   function viewHome() {
     var t = total(), day = portfolioDay(), u = updatesList()[0];
     var hour = new Date().getHours(), hi = (hour < 10 ? "Good morning" : hour < 18 ? "Hello" : "Good evening") + (D.userName ? ", " + esc(D.userName) : "");
@@ -387,7 +465,7 @@
         (day !== null ? "Today" : "Values you entered") + "</span>" + (day !== null ? '<span class="chip-pill">≈ ' + signPct(day) + "</span>" : "") + "</div></section>"
       : '<section class="card hero"><div class="label">Your portfolio</div><div class="big">Add what you own</div><div class="row2"><span>Stocks and funds, with approximate live values.</span></div>' +
         '<button class="btn" style="margin-top:14px;background:#fff" data-act="add">Add a holding</button></section>';
-    return "<h1>" + hi + '</h1><p class="lead">Your savings and the market this week.</p>' + installCard() + notifyCard(false) + hero +
+    return title(hi, "home") + '<p class="lead">Your savings and the market this week.</p>' + startCard() + installCard() + notifyCard(false) + hero +
       '<div class="tiles"><div class="tile blue"><div class="t">Next update</div><div class="v">' + nextFriday() + '</div></div>' +
       '<div class="tile teal"><div class="t">Holdings</div><div class="v">' + D.holdings.length + "</div></div></div>" +
       goalCard(false) + liveCard(4, true) +
@@ -405,7 +483,7 @@
   function liveItems(onlyMine) {
     if (!live || !live.news) return [];
     var names = myNames();
-    return live.news.filter(function (n) { return !onlyMine || SNLive.mine(n, names); });
+    return live.news.filter(function (n) { return (!window.SNSources || SNSources.isOn(D.srcOff, n)) && (!onlyMine || SNLive.mine(n, names)); });
   }
   function liveCard(limit, home) {
     if (!window.SNLive) return "";
@@ -417,9 +495,9 @@
       return '<button class="' + ((p[0] === "mine") === (liveMine && !!D.holdings.length) ? "on" : "") + '" data-live="' + p[0] + '">' + p[1] + (p[0] === "mine" && mine.length ? " (" + mine.length + ")" : "") + "</button>";
     }).join("") + "</div>";
     return '<section class="card live"><div class="head"><div><h2><span class="live-dot"></span>' + (home ? "News about your stocks" : "Live news") + '</h2><div class="sub">Checked every 5 minutes' + (when ? " \u00b7 last " + when : "") + "</div></div></div>" + seg +
-      (show.length ? SNLive.rowsHtml(show.slice(0, limit), myNames()) : '<div class="empty">' + (live ? (liveMine && D.holdings.length ? "No news about your stocks in the last 3 days." : "No news right now.") : "Loading news...") + "</div>") +
+      (show.length ? SNLive.rowsHtml(show.slice(0, limit), myNames()) : '<div class="empty">' + (live ? (!srcCount() ? "All news sources are switched off. Turn some on under Settings \u2192 News sources." : liveMine && D.holdings.length ? "No news about your stocks in the last 3 days. Tap \u201cAll news\u201d to see everything." : "No news right now.") : "Loading news...") + "</div>") +
       (show.length > limit ? '<div class="meta" style="margin-top:6px">' + (show.length - limit) + " more in the last 3 days</div>" : "") +
-      '<p class="disc">Headlines from Placera, Finwire, Affärsvärlden, Google News and Yahoo Finance. Analyst ratings are their opinions, not advice.</p></section>';
+      '<p class="disc">From your news sources (' + srcCount() + ' on). <button class="link" data-goto="settings#sources-card">Change sources</button> · Analyst ratings are their opinions, not advice.</p></section>';
   }
   // A tapped notification can say which saved version of the news it was about ("#stock=Volvo&v=abc123")
   var liveVersion = (/[#&]v=([0-9a-f]{7,40})/.exec(location.hash) || [])[1] || "";
@@ -486,7 +564,7 @@
   function viewUpdates() {
     var list = updatesList();
     setTimeout(function () { markSeen(); renderBadge(); }, 600);
-    return '<h1>Updates</h1><p class="lead">Live news every 5 minutes, and the full update every Friday at 09:00.</p>' + liveCard(12, false) +
+    return '<div class="title-row"><h1>Updates</h1>' + helpBtn("updates") + '</div><p class="lead">Live news every 5 minutes, and the full update every Friday at 09:00.</p>' + liveCard(12, false) +
       (list.length ? list.map(function (u) { return updateCard(u, 0); }).join("") : '<section class="card"><div class="empty">No updates yet. Pull down or tap refresh.</div></section>');
   }
 
@@ -615,7 +693,7 @@
         (live && d !== null ? '<div class="meta num ' + (d >= 0 ? "pos" : "neg") + '">' + signPct(d) + " today</div>" : '<div class="meta">' + (h.type === "Cash" ? "cash" : "as entered") + "</div>") + "</div></button>" + recapHtml(h, i);
     }).join("");
     var when = prices && prices.updated ? new Date(prices.updated).toLocaleString("sv-SE", { day: "numeric", month: "short", hour: "2-digit", minute: "2-digit" }) : "";
-    return '<h1>Portfolio</h1><p class="lead">' + (D.holdings.length ? approx(total()) + " in " + D.holdings.length + (D.holdings.length === 1 ? " holding" : " holdings") : "Add the stocks and funds you own.") + "</p>" +
+    return '<div class="title-row"><h1>Portfolio</h1>' + helpBtn("portfolio") + '</div><p class="lead">' + (D.holdings.length ? approx(total()) + " in " + D.holdings.length + (D.holdings.length === 1 ? " holding" : " holdings") : "Add the stocks and funds you own.") + "</p>" +
       profitsCard() + growthCard() + planCard() + '<section class="card"><div class="head"><div><h2>Holdings</h2></div></div>' + (rows || '<div class="empty">Nothing here yet.</div>') +
       '<button class="btn primary block" style="margin-top:12px" data-act="add">+ Add a holding</button></section>' +
       '<p class="disc">≈ = approximate. Prices can be about 15 minutes behind, and funds update once a day' + (when ? ". Price list from " + esc(when) : "") +
@@ -627,11 +705,11 @@
     var topics = CATS.map(function (c) {
       return '<div class="opt"><i class="dot" style="background:' + c.color + ';margin-top:0"></i><div class="text"><div>' + esc(c.name) + '</div><div class="d">' + esc(c.desc) + "</div></div>" + sw(c.id, D.topics[c.id] !== false) + "</div>";
     }).join("");
-    return '<h1>Settings</h1><p class="lead">' + (account.signedIn ? "Synced with your account." : "Everything here is saved on this phone only.") + "</p>" + notifyCard(true) + accountCard() +
+    return '<div class="title-row"><h1>Settings</h1>' + helpBtn("settings") + '</div><p class="lead">' + (account.signedIn ? "Synced with your account." : "Everything here is saved on this phone only.") + "</p>" + '<div id="notify-card">' + notifyCard(true) + "</div>" + sourcesCard() + accountCard() +
       '<section class="card"><div class="head"><div><h2>Your name</h2></div></div><input class="input" id="name-in" placeholder="What should we call you?" value="' + esc(D.userName || "") + '"></section>' + goalCard(true) +
-      '<section class="card"><div class="head"><div><h2>What to show</h2><div class="sub">Topics from the Friday update.</div></div></div>' + topics + "</section>" +
+      '<section class="card"><div class="head"><div><h2>What to show</h2><div class="sub">Which kinds of lines the Friday update shows. Switch off what you don\'t need.</div></div></div>' + topics + "</section>" +
       (D.accountId ? '<section class="card"><div class="head"><div><h2>Your account code</h2><div class="sub">This phone is linked to the portfolio from your PC with this code.</div></div></div><div class="acct-code">' + esc(D.accountId) + "</div></section>" : "") +
-      '<section class="card"><div class="head"><div><h2>Sync with your PC</h2><div class="sub">' + (D.syncKey
+      '<section class="card" id="sync-card"><div class="head"><div><h2>Sync with your PC</h2><div class="sub">' + (D.syncKey
         ? "\u2713 On. When you change your holdings or goal here or on the PC, the other one updates within a minute or two (when it is open). Encrypted; only your PC and phone can read it."
         : "Off. On your PC, open Stock Notifier, go to Settings, Phone app, and click Show link code. Type the code here.") + "</div></div>" +
         (D.syncKey ? '<button class="sw on" data-act="unlink" aria-label="Turn off sync"></button>' : "") + "</div>" +
@@ -741,7 +819,7 @@
     var chips = '<div class="chips" style="margin:0 0 8px">' + STOCK_FILTERS.map(function (f) {
       return '<button class="chip' + (stockFilter === f[0] ? " on" : "") + '" data-sfilter="' + f[0] + '">' + f[1] + "</button>";
     }).join("") + "</div>";
-    return '<h1>Stocks</h1><p class="lead">What banks and analysts said in the last 2 weeks (' + esc(analysts.covers || "") + ").</p>" +
+    return '<div class="title-row"><h1>Stocks</h1>' + helpBtn("stocks") + '</div><p class="lead">What banks and analysts said in the last 2 weeks (' + esc(analysts.covers || "") + ").</p>" +
       budgetCard() + '<section class="card info"><b>How to read the labels.</b> <span class="pill rec">Highly recommended</span> 2 or more firms say buy. <span class="pill rec1">Recommended</span> 1 firm says buy. ' +
       '<span class="pill down">Not recommended</span> a firm says sell and none say buy. These are the firms\' opinions, not advice from Stock Notifier. Tap a stock to see who said what.</section>' +
       '<input class="input" id="stock-search" placeholder="Search stocks" value="' + esc(stockQuery) + '" style="margin-bottom:8px" autocomplete="off">' + chips +
@@ -766,7 +844,7 @@
   function viewAgent() {
     var ex = (window.SNAgent ? SNAgent.examples : []).map(function (x) { return '<button class="chip" data-ask="' + esc(x) + '">' + esc(x) + "</button>"; }).join("");
     var log = agentLog.map(function (m) { return '<div class="ag-q">' + esc(m.q) + '</div><div class="ag-a card">' + m.html + (m.examples ? '<div class="chips" style="margin-top:8px">' + m.examples.map(function (x) { return '<button class="chip" data-ask="' + esc(x) + '">' + esc(x) + "</button>"; }).join("") + "</div>" : "") + "</div>"; }).join("");
-    return '<h1>Agent</h1><p class="lead">Ask me anything about stocks, your portfolio or your savings goal. Typos and slang are fine. I won\'t tell you what to buy though, that\'s your call.</p>' +
+    return '<div class="title-row"><h1>Agent</h1>' + helpBtn("agent") + '</div><p class="lead">Ask me anything about stocks, your portfolio or your savings goal. Typos and slang are fine. I won\'t tell you what to buy though, that\'s your call.</p>' +
       (log || '<div class="chips">' + ex + "</div>") +
       '<form class="ag-form" id="ag-form"><input class="input" id="ag-in" placeholder="e.g. volvo or atlas copco? / shud i buy more saab" autocomplete="off"><button class="btn primary">Ask</button></form>' +
       (agentLog.length ? '<button class="link-btn" data-act="ag-clear">Clear</button>' : "");
@@ -774,6 +852,7 @@
   function ask(q) {
     if (!window.SNAgent || !q) return;
     var r = SNAgent.answer(q, agentCtx());
+    if (!D.askedAgent) { D.askedAgent = true; save(); }
     agentAct(r.action);
     agentLog.push({ q: q, html: r.html, examples: r.examples });
     if (agentLog.length > 12) agentLog.shift();
@@ -1055,6 +1134,19 @@
     if (md) { D.markers.splice(+md.getAttribute("data-marker-del"), 1); save(); render(); return; }
     var pb = e.target.closest("[data-period]");
     if (pb && !pb.closest("#sheet-wrap")) { D.period = pb.getAttribute("data-period"); save(); render(); return; }
+    var hb = e.target.closest("[data-help]");
+    if (hb && !hb.closest("#sheet-wrap")) { helpSheet(hb.getAttribute("data-help")); return; }
+    var gt = e.target.closest("[data-goto]");
+    if (gt && !gt.closest("#sheet-wrap")) { goTo(gt.getAttribute("data-goto")); return; }
+    var sb = e.target.closest("[data-src],[data-srcall]");
+    if (sb && !sb.closest("#sheet-wrap")) {
+      if (sb.hasAttribute("data-src")) { var sid = sb.getAttribute("data-src"); if (D.srcOff[sid] === false) delete D.srcOff[sid]; else D.srcOff[sid] = false; }
+      else { var pa = sb.getAttribute("data-srcall").split("|"); SNSources.list.forEach(function (x) { if (x.region === pa[0]) { if (pa[1] === "on") delete D.srcOff[x.id]; else D.srcOff[x.id] = false; } }); }
+      D.srcVisited = true; save(); pushRegister(false);
+      var y = window.scrollY; render(); window.scrollTo(0, y);
+      toast(srcCount() + " news sources on");
+      return;
+    }
     var t = e.target.closest("[data-tab],[data-tab-go],[data-goal],[data-topic],[data-edit],[data-act]");
     if (!t || t.closest("#sheet-wrap")) return;
     if (t.hasAttribute("data-tab")) go(t.getAttribute("data-tab"));
@@ -1070,6 +1162,7 @@
       if (act === "add") openSheet(-1);
       else if (act === "goal-save") setGoal(Number(String($("goal-in").value).replace(/[^\d]/g, "")));
       else if (act === "hide-install") { D.installHidden = true; save(); render(); }
+      else if (act === "start-hide") { D.startHidden = true; save(); render(); toast("Hidden. Tap ? at the top of any screen for help"); }
       else if (act === "install" && installEvent) { installEvent.prompt(); installEvent = null; render(); }
       else if (act === "export") {
         var url = exportLink();
