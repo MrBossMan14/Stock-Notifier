@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-13T09:36:01Z",
+"updated": "2026-12-13T09:45:57Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -8,16 +8,32 @@
 "affarsvarlden": "HTTPError: HTTP Error 404: Not Found (https://www.affarsvarlden.se/rss)",
 "borsvarlden": "HTTPError: HTTP Error 404: Not Found (https://borsvarlden.com/feed.xml)",
 "gnews-ratings": "ok 2 from https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-target": "ok 5 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-target": "ok 4 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-upgrade": "ok 4 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-cover": "ok 9 from https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-market": "ok 7 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-market": "ok 9 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
-"yahoo": "ok 19",
-"fi-insiders": "ok 50",
-"fi-shorts": "ok 332"
+"yahoo": "ok 19"
 },
 "news": [
+{
+"id": "b7dace87793e",
+"title": "5 big analyst AI moves: Micron and Tesla downgraded, 2027 top picks unveiled",
+"url": "https://finance.yahoo.com/technology/ai/articles/5-big-analyst-ai-moves-093002603.html?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-13T09:30:02Z",
+"seen": "2026-12-13T09:45:57Z",
+"companies": [
+"Tesla"
+],
+"kind": "news",
+"cause": "Analyst view",
+"effect": -1,
+"effects": {
+"Tesla": -1
+}
+},
 {
 "id": "df8992de95fc",
 "title": "Uppgifter: Så mycket kan Volvos nya elbil komma att kosta",
@@ -1694,6 +1710,24 @@
 "effect": 0,
 "effects": {
 "Nvidia": 0
+}
+},
+{
+"id": "e45ced0d06d6",
+"title": "Efter raset – småsparare bottenfiskar i Volvo Cars",
+"url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOcUp1M3dXeFNTdjVHLWlvYkU2dVZrQnpfZnZOdDZ4VWFEMFNCWE1lQV9GdElaTGdSVGgxNnR6NExEMkhEODJhRVFRUEVuSElRaGNkdTJiUzBQcnNKVXhWdEd4dUJwSjQxM21OS0UyQlNKUnNDT0pLQ1lNZS1GcGpnTzFfdkZrMUFRTEJibFdLRS1uelh3OGg0NElvT1RmQnVwY2F2bGxwM05fSFk4OTNGMWtUWUgzQQ?oc=5",
+"source": "TV4 Nyheterna",
+"sourceId": "gnews-market",
+"time": "2026-12-12T11:27:24Z",
+"seen": "2026-12-13T09:45:57Z",
+"companies": [
+"Volvo A"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Volvo A": 0
 }
 },
 {
@@ -6774,42 +6808,6 @@
 "effect": 0,
 "effects": {
 "Volvo Car B": 0
-}
-},
-{
-"id": "ab75d60d697b",
-"title": "Nvidia Faces Fresh Pressure Over Chip Exports",
-"url": "https://finance.yahoo.com/technology/ai/articles/nvidia-faces-fresh-pressure-over-124037795.html?.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-11T12:40:37Z",
-"seen": "2026-12-11T13:05:23Z",
-"companies": [
-"Nvidia"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Nvidia": 0
-}
-},
-{
-"id": "cbf37b3f99e8",
-"title": "ExpreS2ions HER2-immunterapi ger funktionella antikroppar i fas I",
-"url": "https://www.placera.se/telegram/expres2ion-biotech-expres2ions-her2-immunterapi-ger-funktionella-antikroppar-i-fas-i-20261211",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-11T12:40:22Z",
-"seen": "2026-12-11T13:00:30Z",
-"companies": [
-"ExpreS2ion Biotech Holding"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"ExpreS2ion Biotech Holding": 0
 }
 }
 ],
