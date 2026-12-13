@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-13T17:02:11Z",
+"updated": "2026-12-13T17:07:00Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -9,13 +9,81 @@
 "borsvarlden": "HTTPError: HTTP Error 404: Not Found (https://borsvarlden.com/feed.xml)",
 "gnews-ratings": "ok 1 from https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-target": "ok 1 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-upgrade": "HTTPError: HTTP Error 429: Too Many Requests (https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv)",
+"gnews-upgrade": "ok 1 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-cover": "ok 9 from https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-market": "ok 4 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-market": "ok 5 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
-"yahoo": "ok 20"
+"yahoo": "ok 19"
 },
 "news": [
+{
+"id": "a56c25c396c3",
+"title": "Aktiechefen: Nya börsrekord inom räckhåll",
+"url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE43RXRQSUlsWl8xckNHNVBucElpNVNRRS13aURPNzBSRVpEYWpVNUhnOGtvTTB0UXFMNTlPcVlCSjA4QmRTaS0zWU54WmdKVUNRa3QwWl9oa0NnRTBncDVGWkNhTUFlUQ?oc=5",
+"source": "EFN",
+"sourceId": "gnews-market",
+"time": "2026-12-13T17:03:47Z",
+"seen": "2026-12-13T17:07:00Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": 1,
+"effects": {}
+},
+{
+"id": "ee8360f114d1",
+"title": "Nvidia investors may be walking into a dangerous trap",
+"url": "https://finance.yahoo.com/markets/stocks/article/nvidia-investors-may-be-walking-into-a-dangerous-trap-170000698.html?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-13T17:00:00Z",
+"seen": "2026-12-13T17:07:00Z",
+"companies": [
+"Nvidia"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Nvidia": 0
+}
+},
+{
+"id": "1eea9e8fc742",
+"title": "Prediction: Tesla and SpaceX Restart Merger Talks After June 12, 2027",
+"url": "https://www.fool.com/investing/2026/12/13/prediction-tesla-spacex-restart-merger-talks-after-june-12-2027/?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-13T16:52:02Z",
+"seen": "2026-12-13T17:07:00Z",
+"companies": [
+"Tesla"
+],
+"kind": "news",
+"cause": "Deal or takeover",
+"effect": 0,
+"effects": {
+"Tesla": 0
+}
+},
+{
+"id": "8aaf63dafa81",
+"title": "Jensen Huang Got His Nvidia Job Back. A Dec. 17 Senate Grilling Could Blow Up His Comeback",
+"url": "https://247wallst.com/investing/2026/12/13/jensen-huang-got-his-nvidia-job-back-a-dec-17-senate-grilling-could-blow-up-his-comeback/?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-13T16:48:58Z",
+"seen": "2026-12-13T17:07:00Z",
+"companies": [
+"Nvidia"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Nvidia": 0
+}
+},
 {
 "id": "92fcd96e758e",
 "title": "More Revenue, Not More 15s: Google’s Sandhu on Streaming’s Ad Load Puzzle",
@@ -3794,49 +3862,11 @@
 "sourceId": "placera-wire",
 "time": "2026-12-11T21:07:49Z",
 "seen": "2026-12-11T21:57:56Z",
-"companies": [
-"Meta Platforms",
-"Broadcom",
-"GameStop",
-"JP Morgan Chase \\u0026 Co",
-"Microsoft",
-"Tesla",
-"Chevron",
-"Delta Air Lines",
-"Nvidia",
-"Alphabet Pref A",
-"Alphabet",
-"AMD",
-"Chevron Corp.",
-"Amazon",
-"Apple",
-"Netflix",
-"Alphabet Pref B",
-"J P Morgan Chase \\u0026 Co MM Pref"
-],
+"companies": [],
 "kind": "news",
 "cause": "News",
 "effect": 1,
-"effects": {
-"Meta Platforms": 1,
-"Broadcom": 1,
-"GameStop": 1,
-"JP Morgan Chase \\u0026 Co": 1,
-"Microsoft": 1,
-"Tesla": 1,
-"Chevron": 1,
-"Delta Air Lines": 1,
-"Nvidia": 1,
-"Alphabet Pref A": 1,
-"Alphabet": 1,
-"AMD": 1,
-"Chevron Corp.": 1,
-"Amazon": 1,
-"Apple": 1,
-"Netflix": 1,
-"Alphabet Pref B": 1,
-"J P Morgan Chase \\u0026 Co MM Pref": 1
-}
+"effects": {}
 },
 {
 "id": "cd0fa2a7d65e",
@@ -4294,35 +4324,11 @@
 "sourceId": "placera-wire",
 "time": "2026-12-11T18:31:37Z",
 "seen": "2026-12-11T19:09:39Z",
-"companies": [
-"Broadcom",
-"GameStop",
-"JP Morgan Chase \\u0026 Co",
-"Chevron",
-"Delta Air Lines",
-"Nvidia",
-"AMD",
-"Chevron Corp.",
-"Amazon",
-"Netflix",
-"J P Morgan Chase \\u0026 Co MM Pref"
-],
+"companies": [],
 "kind": "news",
 "cause": "News",
 "effect": 0,
-"effects": {
-"Broadcom": 0,
-"GameStop": 0,
-"JP Morgan Chase \\u0026 Co": 0,
-"Chevron": 0,
-"Delta Air Lines": 0,
-"Nvidia": 0,
-"AMD": 0,
-"Chevron Corp.": 0,
-"Amazon": 0,
-"Netflix": 0,
-"J P Morgan Chase \\u0026 Co MM Pref": 0
-}
+"effects": {}
 },
 {
 "id": "503ceb5c6181",
@@ -4848,15 +4854,11 @@
 "sourceId": "placera-wire",
 "time": "2026-12-11T16:47:43Z",
 "seen": "2026-12-11T16:49:56Z",
-"companies": [
-"Freemelt Holding"
-],
+"companies": [],
 "kind": "news",
 "cause": "News",
 "effect": 0,
-"effects": {
-"Freemelt Holding": 0
-}
+"effects": {}
 },
 {
 "id": "f19609525e87",
@@ -5478,15 +5480,11 @@
 "sourceId": "placera-wire",
 "time": "2026-12-11T16:06:42Z",
 "seen": "2026-12-11T16:25:03Z",
-"companies": [
-"Gentoo Media"
-],
+"companies": [],
 "kind": "news",
 "cause": "Deal or takeover",
 "effect": 0,
-"effects": {
-"Gentoo Media": 0
-}
+"effects": {}
 },
 {
 "id": "bd067b881b6c",
@@ -5644,15 +5642,11 @@
 "sourceId": "placera-wire",
 "time": "2026-12-11T15:35:19Z",
 "seen": "2026-12-11T16:25:03Z",
-"companies": [
-"Evolution"
-],
+"companies": [],
 "kind": "news",
 "cause": "Dividend or buyback",
 "effect": 0,
-"effects": {
-"Evolution": 0
-}
+"effects": {}
 },
 {
 "id": "942a2864b74e",
@@ -5726,15 +5720,11 @@
 "sourceId": "placera-wire",
 "time": "2026-12-11T15:28:42Z",
 "seen": "2026-12-11T16:25:03Z",
-"companies": [
-"Evolution"
-],
+"companies": [],
 "kind": "news",
 "cause": "Dividend or buyback",
 "effect": 0,
-"effects": {
-"Evolution": 0
-}
+"effects": {}
 },
 {
 "id": "63e3bbf0a054",
@@ -5758,15 +5748,11 @@
 "sourceId": "placera-wire",
 "time": "2026-12-11T15:27:40Z",
 "seen": "2026-12-11T16:25:03Z",
-"companies": [
-"Evolution"
-],
+"companies": [],
 "kind": "news",
 "cause": "Dividend or buyback",
 "effect": 0,
-"effects": {
-"Evolution": 0
-}
+"effects": {}
 },
 {
 "id": "22b3456a0ea7",
@@ -5790,15 +5776,11 @@
 "sourceId": "placera-wire",
 "time": "2026-12-11T15:25:07Z",
 "seen": "2026-12-11T16:25:03Z",
-"companies": [
-"Evolution"
-],
+"companies": [],
 "kind": "news",
 "cause": "Dividend or buyback",
 "effect": 0,
-"effects": {
-"Evolution": 0
-}
+"effects": {}
 },
 {
 "id": "244617e164b1",
@@ -5850,17 +5832,11 @@
 "sourceId": "placera-wire",
 "time": "2026-12-11T15:20:10Z",
 "seen": "2026-12-11T16:25:03Z",
-"companies": [
-"Obducat PREF B",
-"Obducat"
-],
+"companies": [],
 "kind": "news",
 "cause": "New order",
 "effect": 1,
-"effects": {
-"Obducat PREF B": 1,
-"Obducat": 1
-}
+"effects": {}
 },
 {
 "id": "0cbd660ebeae",
@@ -5898,15 +5874,11 @@
 "sourceId": "placera-wire",
 "time": "2026-12-11T15:18:15Z",
 "seen": "2026-12-11T16:25:03Z",
-"companies": [
-"Volvo Car B"
-],
+"companies": [],
 "kind": "news",
 "cause": "Management change",
 "effect": 0,
-"effects": {
-"Volvo Car B": 0
-}
+"effects": {}
 },
 {
 "id": "50317bef87bb",
@@ -5958,15 +5930,11 @@
 "sourceId": "placera-wire",
 "time": "2026-12-11T15:16:13Z",
 "seen": "2026-12-11T16:25:03Z",
-"companies": [
-"GameStop"
-],
+"companies": [],
 "kind": "news",
 "cause": "Share move",
 "effect": -1,
-"effects": {
-"GameStop": 0
-}
+"effects": {}
 },
 {
 "id": "a196ba0cec88",
@@ -5994,15 +5962,11 @@
 "sourceId": "placera-wire",
 "time": "2026-12-11T15:13:30Z",
 "seen": "2026-12-11T16:25:03Z",
-"companies": [
-"Nvidia"
-],
+"companies": [],
 "kind": "news",
 "cause": "Management change",
 "effect": 0,
-"effects": {
-"Nvidia": 0
-}
+"effects": {}
 },
 {
 "id": "66867841adc0",
@@ -6030,15 +5994,11 @@
 "sourceId": "placera-wire",
 "time": "2026-12-11T15:05:05Z",
 "seen": "2026-12-11T15:07:41Z",
-"companies": [
-"G5 Entertainment"
-],
+"companies": [],
 "kind": "news",
 "cause": "News",
 "effect": 0,
-"effects": {
-"G5 Entertainment": 0
-}
+"effects": {}
 },
 {
 "id": "9a44f178df53",
@@ -6069,21 +6029,13 @@
 "time": "2026-12-11T15:01:29Z",
 "seen": "2026-12-11T16:25:03Z",
 "companies": [
-"GameStop",
-"Broadcom",
-"JP Morgan Chase \\u0026 Co",
-"J P Morgan Chase \\u0026 Co MM Pref",
-"AMD"
+"GameStop"
 ],
 "kind": "news",
 "cause": "Share move",
 "effect": -1,
 "effects": {
-"GameStop": -1,
-"Broadcom": -1,
-"JP Morgan Chase \\u0026 Co": -1,
-"J P Morgan Chase \\u0026 Co MM Pref": -1,
-"AMD": -1
+"GameStop": -1
 }
 },
 {
@@ -6112,15 +6064,11 @@
 "sourceId": "placera-wire",
 "time": "2026-12-11T15:00:39Z",
 "seen": "2026-12-11T16:25:03Z",
-"companies": [
-"Xspray Pharma"
-],
+"companies": [],
 "kind": "news",
 "cause": "New order",
 "effect": 1,
-"effects": {
-"Xspray Pharma": 1
-}
+"effects": {}
 },
 {
 "id": "df19cd09fe6c",
@@ -6909,68 +6857,6 @@
 "Svolder A": 0,
 "Svolder B": 0
 }
-},
-{
-"id": "6c3ce97a139b",
-"title": "Uppgifter: Volvo Cars kallar till krismöte på måndag - GP (uppdatering)",
-"url": "https://www.placera.se/telegram/volvo-car-uppgifter-volvo-cars-kallar-till-krismote-pa-mandag-gp-uppdatering-20261211",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-11T13:52:23Z",
-"seen": "2026-12-11T14:42:07Z",
-"companies": [
-"Volvo A",
-"Volvo Car B"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Volvo A": 0,
-"Volvo Car B": 0
-}
-},
-{
-"id": "c16d1f4d82c4",
-"title": "Användningen av AI i arbetslivet fortsatt begränsad",
-"url": "https://www.placera.se/telegram/anvandningen-av-ai-i-arbetslivet-fortsatt-begransad-oecd-20261211",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-11T13:46:02Z",
-"seen": "2026-12-11T14:42:07Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {}
-},
-{
-"id": "e6b1e7399864",
-"title": "PM I FOKUS MÅNDAG 14 DECEMBER",
-"url": "https://www.placera.se/telegram/pm-i-fokus-mandag-14-december-20261211",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-11T13:45:31Z",
-"seen": "2026-12-11T14:42:07Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {}
-},
-{
-"id": "d2fb685a2d53",
-"title": "PM I FOKUS 11-21 DECEMBER",
-"url": "https://www.placera.se/telegram/pm-i-fokus-11-21-december-20261211",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-11T13:45:21Z",
-"seen": "2026-12-11T14:42:07Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {}
 }
 ],
 "ratings": [
