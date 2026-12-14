@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-14T12:06:06Z",
+"updated": "2026-12-14T12:11:11Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -8,16 +8,32 @@
 "affarsvarlden": "HTTPError: HTTP Error 404: Not Found (https://www.affarsvarlden.se/rss)",
 "borsvarlden": "HTTPError: HTTP Error 404: Not Found (https://borsvarlden.com/feed.xml)",
 "gnews-ratings": "ok 6 from https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-target": "ok 5 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-target": "HTTPError: HTTP Error 429: Too Many Requests (https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv)",
 "gnews-upgrade": "ok 8 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-cover": "ok 3 from https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-market": "ok 21 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
-"yahoo": "ok 17",
-"fi-insiders": "ok 50",
-"fi-shorts": "ok 332"
+"yahoo": "ok 18"
 },
 "news": [
+{
+"id": "6127603fc2f5",
+"title": "Image Systems styrelseledamot Jörgen Hermansson gör ett mindre aktieköp",
+"url": "https://www.placera.se/telegram/image-systems-image-systems-styrelseledamot-jorgen-hermansson-gor-ett-mindre-aktiekop-20261214",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-14T12:09:04Z",
+"seen": "2026-12-14T12:11:11Z",
+"companies": [
+"Image Systems"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Image Systems": 0
+}
+},
 {
 "id": "2af78a4f0161",
 "title": "Talmannens fru Helena Norlén har avlidit",
@@ -48,6 +64,26 @@
 "effect": 0,
 "effects": {
 "NetJobs Group B": 0
+}
+},
+{
+"id": "511685e83f0c",
+"title": "Prediction: This Will Be the World's Largest Company By Year-End 2027 (Hint: It's Not Apple or Nvidia)",
+"url": "https://www.fool.com/investing/2026/12/14/prediction-this-will-be-the-world-s-largest-company-by-year-end-2027-hint-it-s-not-apple-or-nvidia/?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-14T12:01:02Z",
+"seen": "2026-12-14T12:11:11Z",
+"companies": [
+"Apple",
+"Nvidia"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Apple": 0,
+"Nvidia": 0
 }
 },
 {
@@ -167,6 +203,26 @@
 "effects": {}
 },
 {
+"id": "9292c5f278f4",
+"title": "Amazon Down on Nvidia Chips With 2 Million GPU Order",
+"url": "https://finance.yahoo.com/technology/ai/articles/amazon-down-nvidia-chips-2-114659539.html?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-14T11:46:59Z",
+"seen": "2026-12-14T12:11:11Z",
+"companies": [
+"Nvidia",
+"Amazon"
+],
+"kind": "news",
+"cause": "New order",
+"effect": 1,
+"effects": {
+"Nvidia": 1,
+"Amazon": 1
+}
+},
+{
 "id": "3bcd4bfae900",
 "title": "SL förbjuder elsparkcyklar på pendeltågen",
 "url": "https://www.placera.se/telegram/sl-forbjuder-elsparkcyklar-pa-pendeltagen-mitt-i-20261214",
@@ -246,6 +302,26 @@
 "effect": 0,
 "effects": {
 "Investor B": 0
+}
+},
+{
+"id": "e81b3e9f9922",
+"title": "Oracle, Meta, Microsoft, Anthropic, BP, and More Stocks That Explain Today’s Market",
+"url": "https://finance.yahoo.com/m/4f18590b-0020-3c3e-aabf-26722aee419a/oracle%2C-meta%2C-microsoft%2C.html?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-14T11:38:00Z",
+"seen": "2026-12-14T12:11:11Z",
+"companies": [
+"Microsoft",
+"Meta"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Microsoft": 0,
+"Meta": 0
 }
 },
 {
@@ -6728,78 +6804,6 @@
 "effect": 0,
 "effects": {
 "Apple": 0
-}
-},
-{
-"id": "fac65cfae05b",
-"title": "Meta Stock Is Back in Positive Territory for 2026. Here's Why I'm Not Buying.",
-"url": "https://www.fool.com/investing/2026/12/13/meta-stock-is-back-in-positive-territory-for-2026-here-s-why-i-m-not-buying/?.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-13T22:57:02Z",
-"seen": "2026-12-13T23:21:01Z",
-"companies": [
-"Meta"
-],
-"kind": "news",
-"cause": "News",
-"effect": 1,
-"effects": {
-"Meta": 1
-}
-},
-{
-"id": "b9d67b53429d",
-"title": "The Market Says AI Capex Is “Being Downgraded for Next Year,” per David Rosenberg. That Hits Growth and Nvidia",
-"url": "https://www.tikr.com/blog/the-market-says-ai-capex-is-being-downgraded-for-next-year-per-david-rosenberg-that-hits-growth-and-nvidia?ref=yahoofinance&tlnk=yf-261213-xx69vfh8&.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-13T22:51:10Z",
-"seen": "2026-12-13T23:11:15Z",
-"companies": [
-"Nvidia"
-],
-"kind": "news",
-"cause": "News",
-"effect": -1,
-"effects": {
-"Nvidia": -1
-}
-},
-{
-"id": "f9193fecc76f",
-"title": "Harsh: Jensen Huang Is “the Patient Zero for What Ails Nvidia,” per Catherine Rampell. Nvidia’s Board Has a Problem",
-"url": "https://www.tikr.com/blog/harsh-jensen-huang-is-the-patient-zero-for-what-ails-nvidia-per-catherine-rampell-nvidias-board-has-a-problem?ref=yahoofinance&tlnk=yf-261213-xj39gx4h&.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-13T22:35:31Z",
-"seen": "2026-12-13T23:53:43Z",
-"companies": [
-"Nvidia"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Nvidia": 0
-}
-},
-{
-"id": "3dac753e7c4e",
-"title": "Not Nvidia. Not Broadcom. This AI Chipmaker Just Posted Record Revenue and Raised Its Outlook.",
-"url": "https://www.fool.com/investing/2026/12/13/not-nvidia-not-broadcom-this-ai-chip-just-posted-record-revenue-and-raised-its-outlook/?.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-13T22:30:02Z",
-"seen": "2026-12-13T22:56:35Z",
-"companies": [
-"Nvidia"
-],
-"kind": "news",
-"cause": "Quarterly report",
-"effect": 1,
-"effects": {
-"Nvidia": 1
 }
 }
 ],
