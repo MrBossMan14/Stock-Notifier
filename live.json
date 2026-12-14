@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-14T00:23:21Z",
+"updated": "2026-12-14T01:11:00Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -8,16 +8,54 @@
 "affarsvarlden": "HTTPError: HTTP Error 404: Not Found (https://www.affarsvarlden.se/rss)",
 "borsvarlden": "HTTPError: HTTP Error 404: Not Found (https://borsvarlden.com/feed.xml)",
 "gnews-ratings": "empty https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-target": "empty https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-upgrade": "ok 1 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-cover": "ok 8 from https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-market": "ok 7 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-target": "ok 1 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-upgrade": "HTTPError: HTTP Error 429: Too Many Requests (https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv)",
+"gnews-cover": "HTTPError: HTTP Error 429: Too Many Requests (https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv)",
+"gnews-market": "ok 9 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
-"yahoo": "ok 19",
+"yahoo": "ok 20",
 "fi-insiders": "ok 40",
 "fi-shorts": "ok 332"
 },
 "news": [
+{
+"id": "42dee66b691f",
+"title": "Tesla (TSLA) Stock Gets Fair Value Trim After SpaceX Merger Talks End",
+"url": "https://finance.yahoo.com/markets/stocks/articles/tesla-tsla-stock-gets-fair-003643340.html?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-14T00:36:43Z",
+"seen": "2026-12-14T01:11:00Z",
+"companies": [
+"Tesla"
+],
+"kind": "news",
+"cause": "Deal or takeover",
+"effect": 0,
+"effects": {
+"Tesla": 0
+}
+},
+{
+"id": "821e71ac5ceb",
+"title": "An Open-Model Ban Would “Crater the Stock Market,” Says Chamath Palihapitiya. Nvidia and Meta Have the Most to Lose",
+"url": "https://www.tikr.com/blog/an-open-model-ban-would-crater-the-stock-market-says-chamath-palihapitiya-nvidia-and-meta-have-the-most-to-lose?ref=yahoofinance&tlnk=yf-261213-4gh8fjqm&.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-14T00:21:19Z",
+"seen": "2026-12-14T01:11:00Z",
+"companies": [
+"Nvidia",
+"Meta"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Nvidia": 0,
+"Meta": 0
+}
+},
 {
 "id": "63004301ac08",
 "title": "Opinion: “The U.S. Economy Is Basically an AI Economy,” per a CNBC Guest. Nvidia’s Slide Is Everyone’s Problem Now",
@@ -328,6 +366,24 @@
 "effect": -1,
 "effects": {
 "Nvidia": -1
+}
+},
+{
+"id": "4b1409038dd1",
+"title": "Fyra nya sjukdomsfall vid SSAB:s bygge i Luleå",
+"url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE12NngxR09LWVBlZFc3R2dfdENTR0lnV1g4QWdKZ3h4Rmw3MEk4SmpwZ1Bsbm5ZR29BbnV2cG52c2ozWmRnV1NOZnpEaGRKX3hUbjdsQjFMRGZrZDcwSkpVbXE0NEhEZEdrZ3dmSQ?oc=5",
+"source": "EFN",
+"sourceId": "gnews-market",
+"time": "2026-12-13T19:30:03Z",
+"seen": "2026-12-14T01:11:00Z",
+"companies": [
+"SSAB B"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"SSAB B": 0
 }
 },
 {
@@ -6953,56 +7009,6 @@
 "effects": {
 "Microsoft": 0
 }
-},
-{
-"id": "17625b78dc06",
-"title": "Fonderna lämnade Volvo Cars före VD:ns krismejl",
-"url": "https://www.placera.se/nyheter/fonderna-lamnade-volvo-cars-fore-vd-ns-krismejl-2026-12-11",
-"source": "Placera",
-"sourceId": "placera",
-"time": "2026-12-11T14:42:52Z",
-"seen": "2026-12-11T14:47:44Z",
-"companies": [
-"Volvo A"
-],
-"kind": "news",
-"cause": "Management change",
-"effect": 0,
-"effects": {
-"Volvo A": 0
-}
-},
-{
-"id": "91542037fab2",
-"title": "UPPGES SKJUTA UPP BREXITTULL FÖR BILTILLVERKARE",
-"url": "https://www.placera.se/telegram/eu-uppges-skjuta-upp-brexittull-for-biltillverkare-politico-20261211",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-11T14:42:36Z",
-"seen": "2026-12-11T15:02:46Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {}
-},
-{
-"id": "5e92a8f0b813",
-"title": "Dell Sinks 9% as Nvidia Rents Rather Than Sells AI Systems in “Stunning Change”",
-"url": "https://www.tikr.com/blog/dell-sinks-9-as-nvidia-rents-rather-than-sells-ai-systems-in-stunning-change?ref=yahoofinance&tlnk=yf-261211-pxh6m643&.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-11T14:41:42Z",
-"seen": "2026-12-11T15:07:41Z",
-"companies": [
-"Nvidia"
-],
-"kind": "news",
-"cause": "News",
-"effect": -1,
-"effects": {
-"Nvidia": -1
-}
 }
 ],
 "ratings": [
@@ -11718,6 +11724,13 @@
 "prev": 3.08,
 "changed": "2026-12-14"
 },
+"Vicore Pharma": {
+"pct": 6.5,
+"date": "2026-12-11",
+"issuer": "Vicore Pharma Holding AB",
+"prev": 6.48,
+"changed": "2026-12-14"
+},
 "Orrön Energy": {
 "pct": 2.42,
 "date": "2026-12-03",
@@ -12308,13 +12321,6 @@
 "issuer": "engcon AB",
 "prev": 0.4,
 "changed": "2026-12-12"
-},
-"Vicore Pharma": {
-"pct": 6.48,
-"date": "2026-12-09",
-"issuer": "Vicore Pharma Holding AB",
-"prev": 6.5,
-"changed": "2026-12-14"
 },
 "Duni": {
 "pct": 1.66,
@@ -13871,6 +13877,14 @@
 }
 },
 "shortChanges": [
+{
+"id": "f9abc3f3eff6",
+"name": "Vicore Pharma",
+"from": 6.48,
+"to": 6.5,
+"date": "2026-12-11",
+"seen": "2026-12-14T01:11:00Z"
+},
 {
 "id": "8365d1c3f032",
 "name": "Vicore Pharma",
@@ -16262,14 +16276,6 @@
 "to": 0.29,
 "date": "2023-04-17",
 "seen": "2026-12-12T04:25:24Z"
-},
-{
-"id": "c352854a0511",
-"name": "Fasadgruppen",
-"from": 1.19,
-"to": 0.21,
-"date": "2023-04-25",
-"seen": "2026-12-12T04:25:24Z"
 }
 ],
 "analystCounts": {
@@ -16704,6 +16710,6 @@
 "sell": 0
 }
 },
-"fiAt": "2026-12-14T00:23:21Z",
-"checked": "2026-12-14T00:00:00Z"
+"fiAt": "2026-12-14T01:11:00Z",
+"checked": "2026-12-14T01:00:00Z"
 }
