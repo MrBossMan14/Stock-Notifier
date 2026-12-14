@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-14T20:09:31Z",
+"updated": "2026-12-14T20:19:26Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -7,15 +7,13 @@
 "realtid": "ok 10 from https://www.realtid.se/feed/",
 "affarsvarlden": "HTTPError: HTTP Error 404: Not Found (https://www.affarsvarlden.se/rss)",
 "borsvarlden": "HTTPError: HTTP Error 404: Not Found (https://borsvarlden.com/feed.xml)",
-"gnews-ratings": "ok 6 from https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-ratings": "ok 9 from https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-target": "ok 6 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-upgrade": "ok 8 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-cover": "ok 5 from https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-market": "ok 22 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-upgrade": "ok 9 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-cover": "ok 4 from https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-market": "ok 20 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
-"yahoo": "ok 20",
-"fi-insiders": "ok 50",
-"fi-shorts": "ok 413"
+"yahoo": "ok 20"
 },
 "news": [
 {
@@ -30,6 +28,20 @@
 "kind": "news",
 "cause": "News",
 "effect": 0,
+"effects": {}
+},
+{
+"id": "c663bf9e160f",
+"title": "TRUMP SKA UNDERTECKNA HANDELSAVTAL MED INDIEN OCH VIETNAM",
+"url": "https://www.placera.se/telegram/usa-trump-ska-underteckna-handelsavtal-med-indien-och-vietnam-20261214",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-14T20:00:13Z",
+"seen": "2026-12-14T20:19:26Z",
+"companies": [],
+"kind": "news",
+"cause": "New order",
+"effect": 1,
 "effects": {}
 },
 {
@@ -2477,15 +2489,11 @@
 "sourceId": "placera-wire",
 "time": "2026-12-14T13:53:34Z",
 "seen": "2026-12-14T13:57:57Z",
-"companies": [
-"Nordea"
-],
+"companies": [],
 "kind": "news",
 "cause": "Outlook",
 "effect": -1,
-"effects": {
-"Nordea": -1
-}
+"effects": {}
 },
 {
 "id": "5c4e8a04ac0b",
@@ -3074,17 +3082,11 @@
 "sourceId": "placera-wire",
 "time": "2026-12-14T13:17:11Z",
 "seen": "2026-12-14T13:37:38Z",
-"companies": [
-"Besqab",
-"Besqab  Pref B"
-],
+"companies": [],
 "kind": "news",
 "cause": "News",
 "effect": 0,
-"effects": {
-"Besqab": 0,
-"Besqab  Pref B": 0
-}
+"effects": {}
 },
 {
 "id": "45b1726ccfc0",
@@ -6775,28 +6777,6 @@
 "effects": {
 "Anthropic": 0,
 "Anthropic PBC": 0
-}
-},
-{
-"id": "91ddd2cfbb27",
-"title": "EFN rekommenderar köp av Alphabets preferensaktie",
-"url": "https://www.placera.se/telegram/alphabet-efn-rekommenderar-kop-av-alphabets-preferensaktie-20261214",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-14T09:03:01Z",
-"seen": "2026-12-14T09:58:15Z",
-"companies": [
-"Alphabet",
-"Alphabet Pref B",
-"Alphabet Pref A"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Alphabet": 0,
-"Alphabet Pref B": 0,
-"Alphabet Pref A": 0
 }
 }
 ],
