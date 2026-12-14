@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-14T07:38:48Z",
+"updated": "2026-12-14T07:43:39Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -8,14 +8,83 @@
 "affarsvarlden": "HTTPError: HTTP Error 404: Not Found (https://www.affarsvarlden.se/rss)",
 "borsvarlden": "HTTPError: HTTP Error 404: Not Found (https://borsvarlden.com/feed.xml)",
 "gnews-ratings": "ok 3 from https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-target": "ok 6 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-target": "ok 7 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-upgrade": "ok 5 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-cover": "ok 4 from https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-market": "ok 15 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-cover": "ok 3 from https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-market": "ok 14 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
-"yahoo": "ok 18"
+"yahoo": "ok 18",
+"fi-insiders": "ok 41",
+"fi-shorts": "ok 332"
 },
 "news": [
+{
+"id": "5200d878b7a4",
+"title": "Pareto räknar med estimatsänkningar på cirka 10 procent för Hemnets omsättning i Q4",
+"url": "https://www.placera.se/telegram/hemnet-group-pareto-raknar-med-estimatsankningar-pa-cirka-10-procent-for-hemnets-omsattning-i-q4-20261214",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-14T07:42:56Z",
+"seen": "2026-12-14T07:43:39Z",
+"companies": [
+"Hemnet"
+],
+"kind": "news",
+"cause": "Quarterly report",
+"effect": -1,
+"effects": {
+"Hemnet": -1
+}
+},
+{
+"id": "896613cb3e16",
+"title": "Deutsche Bank höjer Saint-Gobain till köp (behåll), riktkurs 91 euro (83)",
+"url": "https://www.placera.se/telegram/compagnie-de-saint-gobain-deutsche-bank-hojer-saint-gobain-till-kop-behall-riktkurs-91-euro-83-20261214",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-14T07:40:06Z",
+"seen": "2026-12-14T07:43:39Z",
+"companies": [
+"Saint-Gobain",
+"Compagnie de Saint Gobain"
+],
+"summary": "Deutsche Bank upgraded Saint-Gobain to buy (from hold), target 91 EUR (was 83 EUR).",
+"kind": "rating"
+},
+{
+"id": "a7f67e035568",
+"title": "Disney vill förlänga med Jimmy Kimmel men sänka kostnaderna",
+"url": "https://www.placera.se/telegram/the-walt-disney-company-disney-vill-forlanga-med-jimmy-kimmel-men-sanka-kostnaderna-wsj-20261214",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-14T07:39:11Z",
+"seen": "2026-12-14T07:43:39Z",
+"companies": [
+"Disney",
+"The Walt Disney Company"
+],
+"kind": "news",
+"cause": "News",
+"effect": -1,
+"effects": {
+"Disney": -1,
+"The Walt Disney Company": -1
+}
+},
+{
+"id": "3b00f15ee033",
+"title": "Video: Svag start för börsen – experterna om cyberattackerna",
+"url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1PRnE0REc2bUZXOFcwaWhmc0ZTZENYRTAxOUo4bFFoS0JOYkFMN2hfZUo1eFJfYnctZ2ozVmFWLURQa285ZTVWSkZXTk1YNE1NMW5FVFM5Y1RJOHhrRzcwcC1iang4bFU4bmhjNEVycl9RQmtObXZiTEdYZw?oc=5",
+"source": "EFN",
+"sourceId": "gnews-market",
+"time": "2026-12-14T07:38:50Z",
+"seen": "2026-12-14T07:43:39Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": -1,
+"effects": {}
+},
 {
 "id": "2214c39ee313",
 "title": "Genel Energy stärker produktionen och kassaflödet i Kurdistan, slutför Capricorn-förvärvet",
@@ -347,6 +416,7 @@
 "Orexo",
 "AbbVie",
 "Asker Healthcare",
+"Swedish Orphan Biovitrum",
 "Getinge B",
 "Hansa Biopharma",
 "Egetis Therapeutics",
@@ -397,6 +467,7 @@
 "Orexo": 1,
 "AbbVie": 1,
 "Asker Healthcare": 1,
+"Swedish Orphan Biovitrum": 1,
 "Getinge B": 1,
 "Hansa Biopharma": 1,
 "Egetis Therapeutics": 1,
@@ -650,11 +721,15 @@
 "sourceId": "placera-wire",
 "time": "2026-12-14T07:05:35Z",
 "seen": "2026-12-14T07:28:52Z",
-"companies": [],
+"companies": [
+"Saniona"
+],
 "kind": "news",
 "cause": "News",
 "effect": 0,
-"effects": {}
+"effects": {
+"Saniona": 0
+}
 },
 {
 "id": "4a1999150562",
@@ -664,11 +739,15 @@
 "sourceId": "placera-wire",
 "time": "2026-12-14T07:05:07Z",
 "seen": "2026-12-14T07:28:52Z",
-"companies": [],
+"companies": [
+"Hemnet"
+],
 "kind": "news",
 "cause": "Quarterly report",
 "effect": -1,
-"effects": {}
+"effects": {
+"Hemnet": -1
+}
 },
 {
 "id": "0f9d5abda77b",
@@ -706,11 +785,15 @@
 "sourceId": "placera-wire",
 "time": "2026-12-14T07:04:17Z",
 "seen": "2026-12-14T07:28:52Z",
-"companies": [],
+"companies": [
+"BTS Group"
+],
 "kind": "news",
 "cause": "News",
 "effect": 1,
-"effects": {}
+"effects": {
+"BTS Group": 1
+}
 },
 {
 "id": "92761db87fcc",
@@ -757,11 +840,15 @@
 "sourceId": "placera-wire",
 "time": "2026-12-14T07:02:21Z",
 "seen": "2026-12-14T07:28:52Z",
-"companies": [],
+"companies": [
+"Netel"
+],
 "kind": "news",
 "cause": "New order",
 "effect": 1,
-"effects": {}
+"effects": {
+"Netel": 1
+}
 },
 {
 "id": "2367abd49742",
@@ -771,11 +858,15 @@
 "sourceId": "placera-wire",
 "time": "2026-12-14T07:02:14Z",
 "seen": "2026-12-14T07:28:52Z",
-"companies": [],
+"companies": [
+"Hemnet"
+],
 "kind": "news",
 "cause": "Quarterly report",
 "effect": -1,
-"effects": {}
+"effects": {
+"Hemnet": -1
+}
 },
 {
 "id": "1181eb462fe0",
@@ -895,11 +986,15 @@
 "sourceId": "placera-wire",
 "time": "2026-12-14T06:57:03Z",
 "seen": "2026-12-14T07:28:52Z",
-"companies": [],
+"companies": [
+"TotalEnergies"
+],
 "kind": "news",
 "cause": "News",
 "effect": 0,
-"effects": {}
+"effects": {
+"TotalEnergies": 0
+}
 },
 {
 "id": "4c18ad1a8461",
@@ -995,11 +1090,15 @@
 "sourceId": "placera-wire",
 "time": "2026-12-14T06:52:20Z",
 "seen": "2026-12-14T07:28:52Z",
-"companies": [],
+"companies": [
+"Meta Platforms"
+],
 "kind": "news",
 "cause": "News",
 "effect": 0,
-"effects": {}
+"effects": {
+"Meta Platforms": 0
+}
 },
 {
 "id": "8ee05fdd5389",
@@ -1009,11 +1108,15 @@
 "sourceId": "placera-wire",
 "time": "2026-12-14T06:52:18Z",
 "seen": "2026-12-14T07:28:52Z",
-"companies": [],
+"companies": [
+"Hacksaw"
+],
 "kind": "news",
 "cause": "News",
 "effect": -1,
-"effects": {}
+"effects": {
+"Hacksaw": -1
+}
 },
 {
 "id": "bbb98937780e",
@@ -1023,11 +1126,15 @@
 "sourceId": "placera-wire",
 "time": "2026-12-14T06:52:10Z",
 "seen": "2026-12-14T07:28:52Z",
-"companies": [],
+"companies": [
+"Cereno Scientific"
+],
 "kind": "news",
 "cause": "News",
 "effect": 0,
-"effects": {}
+"effects": {
+"Cereno Scientific": 0
+}
 },
 {
 "id": "6992d92c421f",
@@ -6734,74 +6841,6 @@
 "effect": -1,
 "effects": {
 "Spotify": -1
-}
-},
-{
-"id": "80f671e4ad11",
-"title": "Opinion: Nvidia Could Be “a $30 Stock,” per George Noble. Here’s What Its Earnings Would Have to Do",
-"url": "https://www.tikr.com/blog/opinion-nvidia-could-be-a-30-stock-per-george-noble-heres-what-its-earnings-would-have-to-do?ref=yahoofinance&tlnk=yf-261212-vh24gghw&.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-12T04:06:00Z",
-"seen": "2026-12-12T10:33:27Z",
-"companies": [
-"Nvidia"
-],
-"kind": "news",
-"cause": "Quarterly report",
-"effect": 0,
-"effects": {
-"Nvidia": 0
-}
-},
-{
-"id": "393483e5f64a",
-"title": "Datacenter byggs som aldrig förr i Texas – men de flesta saknar kunder",
-"url": "https://www.realtid.se/bors-finans/datacenter-byggs-som-aldrig-forr-i-texas-men-de-flesta-saknar-kunder/",
-"source": "Realtid (Finwire)",
-"sourceId": "realtid",
-"time": "2026-12-12T03:44:00Z",
-"seen": "2026-12-12T03:56:09Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {}
-},
-{
-"id": "4f1b1199c36c",
-"title": "Elon Musk Broke His Silence on the Failed Tesla-SpaceX Merger With a 9-Word Joke. Shareholders of Both Stocks Shouldn't Laugh It Off.",
-"url": "https://www.fool.com/investing/2026/12/11/elon-musk-broke-his-silence-on-the-failed-tesla-spacex-merger-with-a-9-word-joke-shareholders-of-both-stocks-shouldn-t-laugh-it-off/?.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-12T03:35:02Z",
-"seen": "2026-12-12T03:56:09Z",
-"companies": [
-"Tesla"
-],
-"kind": "news",
-"cause": "Deal or takeover",
-"effect": 0,
-"effects": {
-"Tesla": 0
-}
-},
-{
-"id": "ae2a5617b0b4",
-"title": "Alphabet Will “Do Well if AI Decelerates” Too, per Gil Luria. Its Negative Free Cash Flow Explains Why",
-"url": "https://www.tikr.com/blog/alphabet-will-do-well-if-ai-decelerates-too-per-gil-luria-its-negative-free-cash-flow-explains-why?ref=yahoofinance&tlnk=yf-261212-h66j28jf&.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-12T03:15:14Z",
-"seen": "2026-12-12T10:08:47Z",
-"companies": [
-"Alphabet"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Alphabet": 0
 }
 }
 ],
@@ -16662,6 +16701,6 @@
 "sell": 0
 }
 },
-"fiAt": "2026-12-14T07:28:52Z",
+"fiAt": "2026-12-14T07:43:39Z",
 "checked": "2026-12-14T07:00:00Z"
 }
