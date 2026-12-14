@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-14T15:57:09Z",
+"updated": "2026-12-14T16:02:02Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -10,12 +10,46 @@
 "gnews-ratings": "ok 5 from https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-target": "ok 6 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-upgrade": "ok 9 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-cover": "ok 5 from https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-market": "ok 22 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-cover": "HTTPError: HTTP Error 429: Too Many Requests (https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv)",
+"gnews-market": "ok 21 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
-"yahoo": "ok 20"
+"yahoo": "ok 20",
+"fi-insiders": "ok 50",
+"fi-shorts": "ok 332"
 },
 "news": [
+{
+"id": "453027c3107e",
+"title": "HSBC spår uppgång på 20 procent för S&P 500 under 2027",
+"url": "https://www.placera.se/telegram/hsbc-spar-uppgang-pa-20-procent-for-s-p-500-under-2027-20261214",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-14T15:57:49Z",
+"seen": "2026-12-14T16:02:02Z",
+"companies": [
+"HSBC"
+],
+"kind": "news",
+"cause": "News",
+"effect": 1,
+"effects": {
+"HSBC": 1
+}
+},
+{
+"id": "9712a8694c55",
+"title": "Källor: MTN överväger miljardbud på Telkom i Sydafrika",
+"url": "https://www.placera.se/telegram/kallor-mtn-overvager-miljardbud-pa-telkom-i-sydafrika-bn-20261214",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-14T15:56:16Z",
+"seen": "2026-12-14T16:02:02Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {}
+},
 {
 "id": "75c74215cf90",
 "title": "New York-börsen inleder veckan uppåt",
@@ -227,6 +261,24 @@
 }
 },
 {
+"id": "31f408f5fc33",
+"title": "Apple Used to “Squeeze Component Suppliers.” AI Buyers “Cannot Secure Enough Memory,” per SemiAnalysis. Micron Holds the Leverage Now",
+"url": "https://www.tikr.com/blog/apple-used-to-squeeze-component-suppliers-ai-buyers-cannot-secure-enough-memory-per-semianalysis-micron-holds-the-leverage-now?ref=yahoofinance&tlnk=yf-261214-g66cxpw4&.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-14T15:20:58Z",
+"seen": "2026-12-14T16:02:02Z",
+"companies": [
+"Apple"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Apple": 0
+}
+},
+{
 "id": "c5905bfbc10f",
 "title": "Bayer och Vanderbilt Health inleder strategisk allians",
 "url": "https://www.placera.se/telegram/bayer-bayer-och-vanderbilt-health-inleder-strategisk-allians-20261214",
@@ -270,15 +322,11 @@
 "sourceId": "placera-wire",
 "time": "2026-12-14T15:18:31Z",
 "seen": "2026-12-14T15:46:05Z",
-"companies": [
-"Linc"
-],
+"companies": [],
 "kind": "news",
 "cause": "Dividend or buyback",
 "effect": 0,
-"effects": {
-"Linc": 0
-}
+"effects": {}
 },
 {
 "id": "4d560a0261c5",
@@ -575,8 +623,7 @@
 "time": "2026-12-14T14:43:42Z",
 "seen": "2026-12-14T15:46:05Z",
 "companies": [
-"Anthropic",
-"Anthropic PBC"
+"Anthropic"
 ],
 "summary": "Bank of America started covering Anthropic with buy, target 148 USD.",
 "kind": "rating"
@@ -873,27 +920,11 @@
 "sourceId": "placera-wire",
 "time": "2026-12-14T14:00:25Z",
 "seen": "2026-12-14T15:46:05Z",
-"companies": [
-"Broadcom",
-"Oracle",
-"Boeing",
-"Anthropic",
-"HP",
-"AMD",
-"Anthropic PBC"
-],
+"companies": [],
 "kind": "news",
 "cause": "Share move",
 "effect": -1,
-"effects": {
-"Broadcom": -1,
-"Oracle": -1,
-"Boeing": -1,
-"Anthropic": -1,
-"HP": -1,
-"AMD": -1,
-"Anthropic PBC": -1
-}
+"effects": {}
 },
 {
 "id": "d3b296209642",
@@ -1607,6 +1638,20 @@
 "effects": {
 "Amazon": 0
 }
+},
+{
+"id": "abb3c2ee5184",
+"title": "Stockholmsbörsen på plus",
+"url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNUUM2MHg1MVdYSzBtbzVveUZFQk9NdjBONV9aVTlMWThtRnNhYVZwc0JjMG1OTEx1TGE3WUpiNUMzeXBDSEpsbUxxWWxLNlFLem4zOUE5Tm03NVVMNUwyTldpeUZUYTJLS21wcFRDNExXZjQzTl94UUdocmtTUENkTlJIak1pRV9RQmFmVHhSTk1WUQ?oc=5",
+"source": "Göteborgs-Posten",
+"sourceId": "gnews-market",
+"time": "2026-12-14T13:13:14Z",
+"seen": "2026-12-14T16:02:02Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {}
 },
 {
 "id": "26ceb77beb2d",
@@ -6699,78 +6744,6 @@
 "effects": {
 "BTS Group": 0
 }
-},
-{
-"id": "84a1bc8b0f52",
-"title": "FASTIGHETSLÅN CA 30 MLN DKK",
-"url": "https://www.placera.se/telegram/saniona-fastighetslan-ca-30-mln-dkk-20261214",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-14T07:07:45Z",
-"seen": "2026-12-14T07:28:52Z",
-"companies": [
-"Saniona"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Saniona": 0
-}
-},
-{
-"id": "3f8b4e703711",
-"title": "Movebybike lanserar transporttjänst för privatpersoner i Stockholm",
-"url": "https://www.placera.se/telegram/movebybike-movebybike-lanserar-transporttjanst-for-privatpersoner-i-stockholm-20261214",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-14T07:06:33Z",
-"seen": "2026-12-14T07:28:52Z",
-"companies": [
-"MoveByBike"
-],
-"kind": "news",
-"cause": "Approval or launch",
-"effect": 1,
-"effects": {
-"MoveByBike": 1
-}
-},
-{
-"id": "e109c95b4659",
-"title": "Flat Capitals Defensor ingår partnerskap med Nordan AI",
-"url": "https://www.placera.se/telegram/flat-capital-flat-capitals-defensor-ingar-partnerskap-med-nordan-ai-20261214",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-14T07:06:05Z",
-"seen": "2026-12-14T07:28:52Z",
-"companies": [
-"Flat Capital"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Flat Capital": 0
-}
-},
-{
-"id": "78b6484a0ba1",
-"title": "Saniona stärker likviditeten genom fastighetslån",
-"url": "https://www.placera.se/telegram/saniona-saniona-starker-likviditeten-genom-fastighetslan-20261214",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-14T07:05:35Z",
-"seen": "2026-12-14T07:28:52Z",
-"companies": [
-"Saniona"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Saniona": 0
-}
 }
 ],
 "ratings": [
@@ -8111,6 +8084,26 @@
 }
 ],
 "insiders": [
+{
+"id": "A004E5251",
+"published": "2026-12-14",
+"company": "INFANT BACTERIAL THERAPEUTICS AB",
+"person": "Anthon Jahreskog",
+"role": "board member",
+"related": false,
+"kind": "Teckning",
+"action": "subscribed for",
+"instrument": "Infant Bacterial Therapeutics AB BTA B",
+"type": "BTA (betald tecknad aktie)",
+"date": "2026-12-14",
+"volume": 3606.0,
+"price": 68.5,
+"currency": "SEK",
+"amount": 247011,
+"status": "",
+"url": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Rapportsammanst%C3%A4llning/Index/A004E525-1?s%C3%B6kfunktion=Insyn",
+"name": "Infant Bacterial Therapeutics"
+},
 {
 "id": "A004E5141",
 "published": "2026-12-14",
@@ -12693,6 +12686,13 @@
 }
 ],
 "shorts": {
+"Nibe Industrier": {
+"pct": 6.18,
+"date": "2026-12-11",
+"issuer": "NIBE Industrier AB",
+"prev": 6.28,
+"changed": "2026-12-14"
+},
 "Acucort": {
 "pct": 0.93,
 "date": "2026-12-14",
@@ -13027,13 +13027,6 @@
 "date": "2026-12-11",
 "issuer": "Fasadgruppen Group AB (publ)",
 "prev": 1.19,
-"changed": "2026-12-14"
-},
-"Nibe Industrier": {
-"pct": 6.28,
-"date": "2026-12-11",
-"issuer": "NIBE Industrier AB",
-"prev": 6.17,
 "changed": "2026-12-14"
 },
 "Cantargia": {
@@ -14875,6 +14868,14 @@
 }
 },
 "shortChanges": [
+{
+"id": "3654473bd347",
+"name": "Nibe Industrier",
+"from": 6.28,
+"to": 6.18,
+"date": "2026-12-11",
+"seen": "2026-12-14T16:02:02Z"
+},
 {
 "id": "285016094996",
 "name": "Hexatronic",
@@ -17266,14 +17267,6 @@
 "to": 1.09,
 "date": "2026-12-03",
 "seen": "2026-12-12T05:13:10Z"
-},
-{
-"id": "98a0a811dcd6",
-"name": "Alfa Laval",
-"from": 1.24,
-"to": 0.8,
-"date": "2026-12-02",
-"seen": "2026-12-12T05:13:10Z"
 }
 ],
 "analystCounts": {
@@ -17753,6 +17746,6 @@
 "sell": 0
 }
 },
-"fiAt": "2026-12-14T15:46:05Z",
-"checked": "2026-12-14T15:00:00Z"
+"fiAt": "2026-12-14T16:02:02Z",
+"checked": "2026-12-14T16:00:00Z"
 }
