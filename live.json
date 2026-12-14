@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-14T14:02:51Z",
+"updated": "2026-12-14T14:07:44Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -13,7 +13,9 @@
 "gnews-cover": "ok 3 from https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-market": "ok 22 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
-"yahoo": "ok 20"
+"yahoo": "ok 20",
+"fi-insiders": "TimeoutError: The read operation timed out",
+"fi-shorts": "ok 332"
 },
 "news": [
 {
@@ -12296,6 +12298,34 @@
 }
 ],
 "shorts": {
+"Munters": {
+"pct": 7.53,
+"date": "2026-12-11",
+"issuer": "Munters Group AB",
+"prev": 7.56,
+"changed": "2026-12-14"
+},
+"Bonesupport": {
+"pct": 3.2,
+"date": "2026-12-11",
+"issuer": "BONESUPPORT HOLDING AB",
+"prev": 3.08,
+"changed": "2026-12-14"
+},
+"Synact Pharma": {
+"pct": 1.39,
+"date": "2026-12-11",
+"issuer": "SynAct Pharma AB",
+"prev": 1.29,
+"changed": "2026-12-14"
+},
+"Catella": {
+"pct": 0.79,
+"date": "2026-12-11",
+"issuer": "Catella AB",
+"prev": 0.98,
+"changed": "2026-12-14"
+},
 "Biogaia": {
 "pct": 0.49,
 "date": "2026-12-11",
@@ -12499,13 +12529,6 @@
 "prev": 7.32,
 "changed": "2026-12-14"
 },
-"Bonesupport": {
-"pct": 3.08,
-"date": "2026-12-11",
-"issuer": "BONESUPPORT HOLDING AB",
-"prev": 3.18,
-"changed": "2026-12-14"
-},
 "Hemnet": {
 "pct": 13.32,
 "date": "2026-12-11",
@@ -12532,13 +12555,6 @@
 "date": "2026-12-11",
 "issuer": "Intrum AB",
 "prev": 10.08,
-"changed": "2026-12-14"
-},
-"Munters": {
-"pct": 7.56,
-"date": "2026-12-11",
-"issuer": "Munters Group AB",
-"prev": 7.53,
 "changed": "2026-12-14"
 },
 "Boliden": {
@@ -12630,13 +12646,6 @@
 "date": "2026-12-11",
 "issuer": "Swedish Orphan Biovitrum AB (publ)",
 "prev": 1.65,
-"changed": "2026-12-14"
-},
-"Catella": {
-"pct": 0.98,
-"date": "2026-12-11",
-"issuer": "Catella AB",
-"prev": 0.88,
 "changed": "2026-12-14"
 },
 "EQT": {
@@ -13336,13 +13345,6 @@
 "date": "2026-11-30",
 "issuer": "AB Sagax",
 "prev": 0.55,
-"changed": "2026-12-12"
-},
-"Synact Pharma": {
-"pct": 1.29,
-"date": "2026-12-08",
-"issuer": "SynAct Pharma AB",
-"prev": 1.82,
 "changed": "2026-12-12"
 },
 "Hanza": {
@@ -14476,6 +14478,38 @@
 }
 },
 "shortChanges": [
+{
+"id": "c6b0c119461f",
+"name": "Catella",
+"from": 0.98,
+"to": 0.79,
+"date": "2026-12-11",
+"seen": "2026-12-14T14:07:44Z"
+},
+{
+"id": "08a2fac82acb",
+"name": "Synact Pharma",
+"from": 1.29,
+"to": 1.39,
+"date": "2026-12-11",
+"seen": "2026-12-14T14:07:44Z"
+},
+{
+"id": "83701f698b36",
+"name": "Bonesupport",
+"from": 3.08,
+"to": 3.2,
+"date": "2026-12-11",
+"seen": "2026-12-14T14:07:44Z"
+},
+{
+"id": "be4f516c4d74",
+"name": "Munters",
+"from": 7.56,
+"to": 7.53,
+"date": "2026-12-11",
+"seen": "2026-12-14T14:07:44Z"
+},
 {
 "id": "5029e81c4fd6",
 "name": "Fabege",
@@ -16843,38 +16877,6 @@
 "to": 6.43,
 "date": "2026-12-08",
 "seen": "2026-12-12T05:13:10Z"
-},
-{
-"id": "5aac0ae16541",
-"name": "Terranet",
-"from": 0.48,
-"to": 0.42,
-"date": "2026-11-11",
-"seen": "2026-12-12T05:13:10Z"
-},
-{
-"id": "007094ff4263",
-"name": "Hexagon B",
-"from": 1.1,
-"to": 2.25,
-"date": "2026-12-09",
-"seen": "2026-12-12T05:13:10Z"
-},
-{
-"id": "d4c7a7548051",
-"name": "Sedana Medical",
-"from": 1.81,
-"to": 1.69,
-"date": "2026-12-09",
-"seen": "2026-12-12T05:13:10Z"
-},
-{
-"id": "13826a469b38",
-"name": "Bonesupport",
-"from": 0.68,
-"to": 3.35,
-"date": "2026-12-09",
-"seen": "2026-12-12T05:13:10Z"
 }
 ],
 "analystCounts": {
@@ -17349,6 +17351,6 @@
 "sell": 0
 }
 },
-"fiAt": "2026-12-14T13:52:42Z",
+"fiAt": "2026-12-14T14:07:44Z",
 "checked": "2026-12-14T14:00:00Z"
 }
