@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-14T13:47:49Z",
+"updated": "2026-12-14T13:52:42Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -13,9 +13,79 @@
 "gnews-cover": "ok 3 from https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-market": "ok 21 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
-"yahoo": "ok 20"
+"yahoo": "ok 20",
+"fi-insiders": "TimeoutError: The read operation timed out",
+"fi-shorts": "ok 332"
 },
 "news": [
+{
+"id": "e7f21764237e",
+"title": "Alfred Berg Nordic High Yield minskade 0,07 procent i november - volatil månad på de globala finansmarknaderna",
+"url": "https://www.placera.se/telegram/alfred-berg-nordic-hy-r-sek-alfred-berg-nordic-high-yield-minskade-0-07-procent-i-november-volatil-manad-pa-de-globala-finansmarknaderna-20261214",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-14T13:51:00Z",
+"seen": "2026-12-14T13:52:42Z",
+"companies": [
+"Alfred Berg Nordic HY R (SEK)"
+],
+"kind": "news",
+"cause": "News",
+"effect": -1,
+"effects": {
+"Alfred Berg Nordic HY R (SEK)": -1
+}
+},
+{
+"id": "b9755b2bc03f",
+"title": "Clas Ohlsons styrelseledamot Stefan Sjöstrand köper aktier för 0,2 miljoner kronor",
+"url": "https://www.placera.se/telegram/clas-ohlson-clas-ohlsons-styrelseledamot-stefan-sjostrand-koper-aktier-for-0-2-miljoner-kronor-20261214",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-14T13:49:59Z",
+"seen": "2026-12-14T13:52:42Z",
+"companies": [
+"Clas Ohlson B"
+],
+"kind": "news",
+"cause": "Deal or takeover",
+"effect": 0,
+"effects": {
+"Clas Ohlson B": 0
+}
+},
+{
+"id": "51eb96de8930",
+"title": "Korean Air och Archer utökar samarbete kring autonoma flygplan",
+"url": "https://www.placera.se/telegram/korean-air-och-archer-utokar-samarbete-kring-autonoma-flygplan-20261214",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-14T13:49:20Z",
+"seen": "2026-12-14T13:52:42Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": 1,
+"effects": {}
+},
+{
+"id": "47a268389dc1",
+"title": "Upgrade RTO 1 godkänns för notering på Spotlight den 17 december",
+"url": "https://www.placera.se/telegram/upgrade-rto-1-godkanns-for-notering-pa-spotlight-den-17-december-20261214",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-14T13:47:37Z",
+"seen": "2026-12-14T13:52:42Z",
+"companies": [
+"Upgrade Invest"
+],
+"kind": "news",
+"cause": "Approval or launch",
+"effect": 1,
+"effects": {
+"Upgrade Invest": 1
+}
+},
 {
 "id": "7253ec7d9b3d",
 "title": "Riyadh Air tar emot sitt första Airbus A321neo",
@@ -330,6 +400,24 @@
 "effect": -1,
 "effects": {
 "Alfred Berg Global R (SEK)": -1
+}
+},
+{
+"id": "b188be483fd2",
+"title": "Nvidia Stock’s Next Big Catalyst Is in Washington, Not Wall Street",
+"url": "https://finance.yahoo.com/m/1684efef-b78b-3c3f-b75c-b67dce5690c1/nvidia-stock%E2%80%99s-next-big.html?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-14T13:21:00Z",
+"seen": "2026-12-14T13:52:42Z",
+"companies": [
+"Nvidia"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Nvidia": 0
 }
 },
 {
@@ -887,11 +975,15 @@
 "sourceId": "placera-wire",
 "time": "2026-12-14T12:46:23Z",
 "seen": "2026-12-14T13:37:38Z",
-"companies": [],
+"companies": [
+"Tången Industrikapital"
+],
 "kind": "news",
 "cause": "News",
 "effect": 0,
-"effects": {}
+"effects": {
+"Tången Industrikapital": 0
+}
 },
 {
 "id": "4e4b86646d86",
@@ -915,11 +1007,17 @@
 "sourceId": "placera-wire",
 "time": "2026-12-14T12:39:20Z",
 "seen": "2026-12-14T13:37:38Z",
-"companies": [],
+"companies": [
+"Besqab",
+"Besqab  Pref B"
+],
 "kind": "news",
 "cause": "News",
 "effect": 0,
-"effects": {}
+"effects": {
+"Besqab": 0,
+"Besqab  Pref B": 0
+}
 },
 {
 "id": "296165f2040d",
@@ -5731,15 +5829,11 @@
 "sourceId": "placera-wire",
 "time": "2026-12-14T07:02:21Z",
 "seen": "2026-12-14T07:28:52Z",
-"companies": [
-"Netel"
-],
+"companies": [],
 "kind": "news",
 "cause": "New order",
 "effect": 1,
-"effects": {
-"Netel": 1
-}
+"effects": {}
 },
 {
 "id": "2367abd49742",
@@ -6662,92 +6756,6 @@
 "effect": 0,
 "effects": {
 "Lundin Mining": 0
-}
-},
-{
-"id": "752becb4c7ca",
-"title": "Samsung överväger investering i AI-chipbolaget Rebellions – Yonhap",
-"url": "https://www.placera.se/telegram/samsung-overvager-investering-i-ai-chipbolaget-rebellions-yonhap-20261214",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-14T05:42:20Z",
-"seen": "2026-12-14T05:48:19Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {}
-},
-{
-"id": "69d76d431fd0",
-"title": "Försvarsjättar får nya kontrakt från Pentagon",
-"url": "https://www.placera.se/telegram/boeing-forsvarsjattar-far-nya-kontrakt-fran-pentagon-20261214",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-14T05:40:06Z",
-"seen": "2026-12-14T05:43:27Z",
-"companies": [
-"Boeing",
-"Lockheed Martin",
-"L3Harris Technologies",
-"Northrop Grumman",
-"BAE Systems PLC"
-],
-"kind": "news",
-"cause": "New order",
-"effect": 1,
-"effects": {
-"Boeing": 1,
-"Lockheed Martin": 1,
-"L3Harris Technologies": 1,
-"Northrop Grumman": 1,
-"BAE Systems PLC": 1
-}
-},
-{
-"id": "46e4fbb2181c",
-"title": "Regeringen vill stoppa indexeringen av elskatten snarast möjligt",
-"url": "https://www.placera.se/telegram/regeringen-vill-stoppa-indexeringen-av-elskatten-snarast-mojligt-svt-20261214",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-14T05:38:41Z",
-"seen": "2026-12-14T05:43:27Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {}
-},
-{
-"id": "af5a4b2d423d",
-"title": "Trump väntas underteckna handelsavtal med Vietnam och träffa Xi under G20",
-"url": "https://www.placera.se/telegram/trump-vantas-underteckna-handelsavtal-med-vietnam-och-traffa-xi-under-g20-20261214",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-14T05:37:34Z",
-"seen": "2026-12-14T05:38:35Z",
-"companies": [],
-"kind": "news",
-"cause": "New order",
-"effect": 1,
-"effects": {}
-},
-{
-"id": "69065fa4d7f1",
-"title": "Pepsicos styrelse överväger att byta ut vd Ramon Laguarta – WSJ",
-"url": "https://www.placera.se/telegram/pepsico-pepsicos-styrelse-overvager-att-byta-ut-vd-ramon-laguarta-wsj-20261214",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-14T05:36:59Z",
-"seen": "2026-12-14T05:38:35Z",
-"companies": [
-"PepsiCo"
-],
-"kind": "news",
-"cause": "Management change",
-"effect": 0,
-"effects": {
-"PepsiCo": 0
 }
 }
 ],
@@ -12296,6 +12304,48 @@
 }
 ],
 "shorts": {
+"Biogaia": {
+"pct": 0.49,
+"date": "2026-12-11",
+"issuer": "BioGaia AB",
+"prev": 0.39,
+"changed": "2026-12-14"
+},
+"Smart Eye": {
+"pct": 3.94,
+"date": "2026-12-11",
+"issuer": "Smart Eye Aktiebolag (publ)",
+"prev": 3.92,
+"changed": "2026-12-14"
+},
+"Lime Technologies": {
+"pct": 1.0,
+"date": "2026-12-11",
+"issuer": "Lime Technologies AB (publ)",
+"prev": 0.99,
+"changed": "2026-12-14"
+},
+"SCA B": {
+"pct": 8.14,
+"date": "2026-12-11",
+"issuer": "Svenska Cellulosa Aktiebolaget SCA",
+"prev": 8.05,
+"changed": "2026-12-14"
+},
+"Yubico": {
+"pct": 2.17,
+"date": "2026-12-10",
+"issuer": "Yubico AB",
+"prev": 2.27,
+"changed": "2026-12-14"
+},
+"Addnode": {
+"pct": 2.67,
+"date": "2026-11-30",
+"issuer": "Addnode Group Aktiebolag (publ)",
+"prev": 2.77,
+"changed": "2026-12-14"
+},
 "Raysearch Laboratories": {
 "pct": 8.12,
 "date": "2026-12-11",
@@ -12350,6 +12400,13 @@
 "date": "2026-12-11",
 "issuer": "Hansa Biopharma AB",
 "prev": 4.77,
+"changed": "2026-12-14"
+},
+"Fabege": {
+"pct": 1.68,
+"date": "2026-12-11",
+"issuer": "Fabege AB",
+"prev": 1.59,
 "changed": "2026-12-14"
 },
 "SBB B": {
@@ -12681,13 +12738,6 @@
 "prev": 0.39,
 "changed": "2026-12-14"
 },
-"SCA B": {
-"pct": 8.05,
-"date": "2026-12-11",
-"issuer": "Svenska Cellulosa Aktiebolaget SCA",
-"prev": 8.08,
-"changed": "2026-12-14"
-},
 "New Wave": {
 "pct": 7.76,
 "date": "2026-12-11",
@@ -12763,13 +12813,6 @@
 "prev": 9.8,
 "changed": "2026-12-12"
 },
-"Addnode": {
-"pct": 2.77,
-"date": "2026-12-10",
-"issuer": "Addnode Group Aktiebolag (publ)",
-"prev": 0.36,
-"changed": "2026-12-12"
-},
 "Minesto": {
 "pct": 4.19,
 "date": "2026-12-10",
@@ -12803,13 +12846,6 @@
 "date": "2026-12-10",
 "issuer": "Tobii AB",
 "prev": 0.58,
-"changed": "2026-12-12"
-},
-"Smart Eye": {
-"pct": 3.92,
-"date": "2026-12-10",
-"issuer": "Smart Eye Aktiebolag (publ)",
-"prev": 1.38,
 "changed": "2026-12-12"
 },
 "Enad Global 7": {
@@ -12858,11 +12894,6 @@
 "issuer": "Elekta AB (publ)",
 "prev": 13.05,
 "changed": "2026-12-12"
-},
-"Yubico": {
-"pct": 2.27,
-"date": "2026-12-10",
-"issuer": "Yubico AB"
 },
 "Grangex": {
 "pct": 0.84,
@@ -13390,13 +13421,6 @@
 "prev": 1.86,
 "changed": "2026-12-12"
 },
-"Lime Technologies": {
-"pct": 0.99,
-"date": "2026-11-26",
-"issuer": "Lime Technologies AB (publ)",
-"prev": 0.29,
-"changed": "2026-12-12"
-},
 "Gapwaves": {
 "pct": 0.43,
 "date": "2026-12-08",
@@ -13431,25 +13455,11 @@
 "date": "2026-12-07",
 "issuer": "Plejd AB"
 },
-"Biogaia": {
-"pct": 0.39,
-"date": "2026-12-07",
-"issuer": "BioGaia AB",
-"prev": 0.6,
-"changed": "2026-12-12"
-},
 "Hms Networks": {
 "pct": 0.81,
 "date": "2026-11-19",
 "issuer": "HMS Networks AB",
 "prev": 3.31,
-"changed": "2026-12-12"
-},
-"Fabege": {
-"pct": 1.59,
-"date": "2026-12-02",
-"issuer": "Fabege AB",
-"prev": 5.67,
 "changed": "2026-12-12"
 },
 "Vitrolife": {
@@ -14474,6 +14484,62 @@
 }
 },
 "shortChanges": [
+{
+"id": "5029e81c4fd6",
+"name": "Fabege",
+"from": 1.59,
+"to": 1.68,
+"date": "2026-12-11",
+"seen": "2026-12-14T13:52:42Z"
+},
+{
+"id": "922ffc920c40",
+"name": "Addnode",
+"from": 2.77,
+"to": 2.67,
+"date": "2026-11-30",
+"seen": "2026-12-14T13:52:42Z"
+},
+{
+"id": "f835629251d1",
+"name": "Yubico",
+"from": 2.27,
+"to": 2.17,
+"date": "2026-12-10",
+"seen": "2026-12-14T13:52:42Z"
+},
+{
+"id": "9e06a6931d27",
+"name": "SCA B",
+"from": 8.05,
+"to": 8.14,
+"date": "2026-12-11",
+"seen": "2026-12-14T13:52:42Z"
+},
+{
+"id": "3622cb4f37b7",
+"name": "Lime Technologies",
+"from": 0.99,
+"to": 1.0,
+"date": "2026-12-11",
+"seen": "2026-12-14T13:52:42Z"
+},
+{
+"id": "fe8d4a21e788",
+"name": "Smart Eye",
+"from": 3.92,
+"to": 3.94,
+"date": "2026-12-11",
+"seen": "2026-12-14T13:52:42Z"
+},
+{
+"id": "40a3fc65980f",
+"name": "Biogaia",
+"from": 0.39,
+"to": 0.49,
+"date": "2026-12-11",
+"seen": "2026-12-14T13:52:42Z"
+},
 {
 "id": "94ded8335a12",
 "name": "Autoliv SDB",
@@ -16817,62 +16883,6 @@
 "to": 3.35,
 "date": "2026-12-09",
 "seen": "2026-12-12T05:13:10Z"
-},
-{
-"id": "99ab36edbaa6",
-"name": "Kinnevik B",
-"from": 1.99,
-"to": 6.02,
-"date": "2026-12-09",
-"seen": "2026-12-12T05:13:10Z"
-},
-{
-"id": "8a2408fecc23",
-"name": "Vitec Software",
-"from": 0.9,
-"to": 4.11,
-"date": "2026-12-01",
-"seen": "2026-12-12T05:13:10Z"
-},
-{
-"id": "c957caac40c0",
-"name": "Swedencare",
-"from": 1.16,
-"to": 1.38,
-"date": "2026-11-05",
-"seen": "2026-12-12T05:13:10Z"
-},
-{
-"id": "7140d2d2ff2b",
-"name": "Xspray Pharma",
-"from": 0.29,
-"to": 1.32,
-"date": "2026-12-10",
-"seen": "2026-12-12T05:13:10Z"
-},
-{
-"id": "ac7f3a8b2822",
-"name": "Surgical Science Sweden",
-"from": 0.6,
-"to": 0.21,
-"date": "2026-12-09",
-"seen": "2026-12-12T05:13:10Z"
-},
-{
-"id": "51f7fbafe1b4",
-"name": "H&M B",
-"from": 4.54,
-"to": 4.56,
-"date": "2026-12-08",
-"seen": "2026-12-12T05:13:10Z"
-},
-{
-"id": "f7e9fc050cb3",
-"name": "Knowit",
-"from": 1.82,
-"to": 1.46,
-"date": "2026-12-09",
-"seen": "2026-12-12T05:13:10Z"
 }
 ],
 "analystCounts": {
@@ -17347,6 +17357,6 @@
 "sell": 0
 }
 },
-"fiAt": "2026-12-14T13:37:38Z",
+"fiAt": "2026-12-14T13:52:42Z",
 "checked": "2026-12-14T13:00:00Z"
 }
