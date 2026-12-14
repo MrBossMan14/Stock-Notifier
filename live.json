@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-14T17:50:42Z",
+"updated": "2026-12-14T17:55:32Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -7,15 +7,67 @@
 "realtid": "ok 10 from https://www.realtid.se/feed/",
 "affarsvarlden": "HTTPError: HTTP Error 404: Not Found (https://www.affarsvarlden.se/rss)",
 "borsvarlden": "HTTPError: HTTP Error 404: Not Found (https://borsvarlden.com/feed.xml)",
-"gnews-ratings": "ok 5 from https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-target": "ok 7 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-ratings": "ok 6 from https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-target": "ok 6 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-upgrade": "ok 10 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-cover": "ok 5 from https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-market": "ok 20 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
-"yahoo": "ok 20"
+"yahoo": "ok 20",
+"fi-insiders": "ok 50",
+"fi-shorts": "ok 332"
 },
 "news": [
+{
+"id": "5afabc148551",
+"title": "Barclays sänker flera verkstadsjättar",
+"url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9KdjIxVkZRdW0tWlY5V0N2QmRndXB0ckZ4Q1E3NFhiVGhuUU1wNktXNVBhMVNlOFJGX1YtUk9Qbl9GaWJjN3A2ZzhrTmNuLXJvTW1wNUYtQW1fU2lhTGRtQmFB?oc=5",
+"source": "EFN",
+"sourceId": "gnews-ratings",
+"time": "2026-12-14T17:53:53Z",
+"seen": "2026-12-14T17:55:32Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": -1,
+"effects": {}
+},
+{
+"id": "3f21b09d3165",
+"title": "Amazon Stock Has a Profitability Opportunity That Could Surprise Investors in 2027",
+"url": "https://247wallst.com/investing/2026/12/14/amazon-stock-has-a-profitability-opportunity-that-could-surprise-investors-in-2027/?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-14T17:47:31Z",
+"seen": "2026-12-14T17:55:32Z",
+"companies": [
+"Amazon"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Amazon": 0
+}
+},
+{
+"id": "e9a0d785df28",
+"title": "Is Nvidia Stock a Buy After Hitting Its Lowest Price Since May 2025?",
+"url": "https://www.fool.com/investing/2026/12/14/is-nvidia-stock-a-buy-after-hitting-its-lowest-price-since-may-2025/?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-14T17:43:01Z",
+"seen": "2026-12-14T17:55:32Z",
+"companies": [
+"Nvidia"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Nvidia": 0
+}
+},
 {
 "id": "d3ca2a9547eb",
 "title": "Speldrottningens mystiska fastighetsköp – slog till för tre miljarder",
@@ -6677,60 +6729,6 @@
 "effect": -1,
 "effects": {
 "Systemair": -1
-}
-},
-{
-"id": "4a67f6c86eb9",
-"title": "SB1 Markets sänker riktkursen för Lea Bank till 15 kronor (18), upprepar köp",
-"url": "https://www.placera.se/telegram/lea-bank-sb1-markets-sanker-riktkursen-for-lea-bank-till-15-kronor-18-upprepar-kop-20261214",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-14T07:50:43Z",
-"seen": "2026-12-14T07:53:35Z",
-"companies": [
-"Lea Bank"
-],
-"summary": "SB1 Markets lowered its Lea Bank target to 15 kr from 18 kr but still says buy.",
-"kind": "rating",
-"cause": "Analyst rating",
-"effect": -1,
-"effects": {
-"Lea Bank": -1
-}
-},
-{
-"id": "eb40322e4a24",
-"title": "SB1 Markets höjer Instabank till köp (neutral), riktkurs 5,7 norska kronor (5,0)",
-"url": "https://www.placera.se/telegram/instabank-sb1-markets-hojer-instabank-till-kop-neutral-riktkurs-5-7-norska-kronor-5-0-20261214",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-14T07:50:17Z",
-"seen": "2026-12-14T07:53:35Z",
-"companies": [
-"Instabank"
-],
-"summary": "SB1 Markets upgraded Instabank to buy (from neutral), target 5.70 NOK (was 5 NOK).",
-"kind": "rating"
-},
-{
-"id": "9d85abe0c81e",
-"title": "SB1 Markets sänker Norion Bank till neutral (köp), upprepar riktkurs 78 kronor",
-"url": "https://www.placera.se/telegram/norion-bank-sb1-markets-sanker-norion-bank-till-neutral-kop-upprepar-riktkurs-78-kronor-20261214",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-14T07:49:51Z",
-"seen": "2026-12-14T07:53:35Z",
-"companies": [
-"Norion Bank",
-"Norion"
-],
-"summary": "SB1 Markets cut Norion Bank to neutral (from buy), target 78 kr.",
-"kind": "rating",
-"cause": "Analyst rating",
-"effect": -1,
-"effects": {
-"Norion Bank": -1,
-"Norion": -1
 }
 }
 ],
@@ -17992,6 +17990,6 @@
 "sell": 0
 }
 },
-"fiAt": "2026-12-14T17:40:44Z",
+"fiAt": "2026-12-14T17:55:32Z",
 "checked": "2026-12-14T17:00:00Z"
 }
