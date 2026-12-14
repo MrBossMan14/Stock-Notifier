@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-14T05:43:27Z",
+"updated": "2026-12-14T05:48:19Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -13,9 +13,25 @@
 "gnews-cover": "ok 9 from https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-market": "ok 11 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
-"yahoo": "ok 18"
+"yahoo": "ok 18",
+"fi-insiders": "ok 40",
+"fi-shorts": "ok 332"
 },
 "news": [
+{
+"id": "b316f2d250e2",
+"title": "Gamestop rasade på emissionsbesked när Wall Street klättrade uppåt",
+"url": "https://www.placera.se/telegram/gamestop-rasade-pa-emissionsbesked-nar-wall-street-klattrade-uppat-20261214",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-14T05:44:24Z",
+"seen": "2026-12-14T05:48:19Z",
+"companies": [],
+"kind": "news",
+"cause": "Share move",
+"effect": -1,
+"effects": {}
+},
 {
 "id": "89e5722cd7f5",
 "title": "Lundin Mining förnyar återköpsprogram",
@@ -33,6 +49,20 @@
 "effects": {
 "Lundin Mining": 0
 }
+},
+{
+"id": "752becb4c7ca",
+"title": "Samsung överväger investering i AI-chipbolaget Rebellions – Yonhap",
+"url": "https://www.placera.se/telegram/samsung-overvager-investering-i-ai-chipbolaget-rebellions-yonhap-20261214",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-14T05:42:20Z",
+"seen": "2026-12-14T05:48:19Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {}
 },
 {
 "id": "69d76d431fd0",
@@ -140,6 +170,38 @@
 "effect": 0,
 "effects": {
 "Svea Mining": 0
+}
+},
+{
+"id": "5e2fb3f02a12",
+"title": "PM RÄNTOR/VALUTOR KL 6.30",
+"url": "https://www.placera.se/telegram/pm-rantor-valutor-kl-6-30-20261214",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-14T05:31:09Z",
+"seen": "2026-12-14T05:48:19Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {}
+},
+{
+"id": "730e8fa27a37",
+"title": "FÅR ORDER I USA, VÄRDE 41 MLN KR",
+"url": "https://www.placera.se/telegram/flexqube-far-order-i-usa-varde-41-mln-kr-20261214",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-14T05:30:19Z",
+"seen": "2026-12-14T05:48:19Z",
+"companies": [
+"FlexQube"
+],
+"kind": "news",
+"cause": "New order",
+"effect": 1,
+"effects": {
+"FlexQube": 1
 }
 },
 {
@@ -6854,102 +6916,6 @@
 "kind": "news",
 "cause": "News",
 "effect": 0,
-"effects": {}
-},
-{
-"id": "d9da63b36788",
-"title": "Stockholmsbörsen backade 0,6% under fredagen – Volvo Cars rasade",
-"url": "https://www.placera.se/nyheter/stockholmsborsen-backade-0-6-under-fredagen-volvo-cars-rasade-2026-12-11",
-"source": "Placera",
-"sourceId": "placera",
-"time": "2026-12-11T16:45:23Z",
-"seen": "2026-12-11T16:49:56Z",
-"companies": [
-"Volvo A"
-],
-"kind": "news",
-"cause": "Share move",
-"effect": -1,
-"effects": {
-"Volvo A": -1
-}
-},
-{
-"id": "3c58513f84f0",
-"title": "BANKER LEDDE NEDGÅNG, FASTIGHETER VINNARE, OMXS30 -0,9%",
-"url": "https://www.placera.se/telegram/borsen-banker-ledde-nedgang-fastigheter-vinnare-omxs30-0-9-20261211",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-11T16:44:51Z",
-"seen": "2026-12-11T17:57:40Z",
-"companies": [
-"W5 Solutions",
-"SKF Vertevo",
-"SKF B",
-"Evolution",
-"AstraZeneca",
-"Alfa Laval",
-"Tele2 B",
-"Volvo Car B",
-"SKF Vertevo A",
-"H\\u0026M",
-"Intea D",
-"Intea",
-"Obducat PREF B",
-"Obducat",
-"Atrium Ljungberg B"
-],
-"kind": "news",
-"cause": "News",
-"effect": -1,
-"effects": {
-"W5 Solutions": -1,
-"SKF Vertevo": -1,
-"SKF B": -1,
-"Evolution": -1,
-"AstraZeneca": -1,
-"Alfa Laval": -1,
-"Tele2 B": -1,
-"Volvo Car B": -1,
-"SKF Vertevo A": -1,
-"H\\u0026M": -1,
-"Intea D": -1,
-"Intea": -1,
-"Obducat PREF B": -1,
-"Obducat": -1,
-"Atrium Ljungberg B": -1
-}
-},
-{
-"id": "9d93394e28dc",
-"title": "FÖRESLÅR EMISSION 8 MLN KR OCH OMVÄND SPLIT",
-"url": "https://www.placera.se/telegram/gabather-foreslar-emission-8-mln-kr-och-omvand-split-20261211",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-11T16:42:10Z",
-"seen": "2026-12-11T17:57:40Z",
-"companies": [
-"Gabather"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Gabather": 0
-}
-},
-{
-"id": "5deb25c50d47",
-"title": "Kraftig humörhöjning på Wall Street – flygbolag rusar",
-"url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE92dHJ0MzdZeXNEZnNGd3NtbnQ5VnRycXprbkJfSEVhYWQ1ZF9ZemJTWENlbUx6N01mcXpkWHhPT08zNGZfdGZ4MDYwaEVqbVZsbU13YlJHWUNnaUdsMThLaHI3cHc4cGVFVzM4SjNUd3BlUlFy?oc=5",
-"source": "EFN",
-"sourceId": "gnews-market",
-"time": "2026-12-11T16:38:33Z",
-"seen": "2026-12-11T20:49:28Z",
-"companies": [],
-"kind": "news",
-"cause": "Share move",
-"effect": 1,
 "effects": {}
 }
 ],
@@ -16730,6 +16696,6 @@
 "sell": 0
 }
 },
-"fiAt": "2026-12-14T05:33:28Z",
+"fiAt": "2026-12-14T05:48:19Z",
 "checked": "2026-12-14T05:00:00Z"
 }
