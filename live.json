@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-14T16:02:02Z",
+"updated": "2026-12-14T16:08:02Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -8,16 +8,42 @@
 "affarsvarlden": "HTTPError: HTTP Error 404: Not Found (https://www.affarsvarlden.se/rss)",
 "borsvarlden": "HTTPError: HTTP Error 404: Not Found (https://borsvarlden.com/feed.xml)",
 "gnews-ratings": "ok 5 from https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-target": "ok 6 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-target": "ok 7 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-upgrade": "ok 9 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-cover": "HTTPError: HTTP Error 429: Too Many Requests (https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv)",
+"gnews-cover": "ok 5 from https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-market": "ok 21 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
-"yahoo": "ok 20",
-"fi-insiders": "ok 50",
-"fi-shorts": "ok 332"
+"yahoo": "ok 20"
 },
 "news": [
+{
+"id": "2474a1026142",
+"title": "Aktiechefen: Goda börsutsikter inför 2027",
+"url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQMXNOdFNQM05sYWtxdGlxNlFUanZudFpCMzVWN0tsVVlSMldUbGZSQnNTY0tJNEFfVkItVFVudnoxcVEzSFRiMHAzMnJEVFVYVWswS3d5andMZGF6ak9pQk45bVotM05PZlRPRmxUbXJvU0xEUkFRTzdJRnVoYTYwTUJjY1c1eGc?oc=5",
+"source": "Carnegie",
+"sourceId": "gnews-market",
+"time": "2026-12-14T16:03:49Z",
+"seen": "2026-12-14T16:08:02Z",
+"companies": [],
+"kind": "news",
+"cause": "Outlook",
+"effect": 0,
+"effects": {}
+},
+{
+"id": "4eb855850aa8",
+"title": "Storbankerna är eniga: USA-börsen stiger kraftigt nästa år",
+"url": "https://www.realtid.se/bors-finans/storbankerna-ar-eniga-usa-borsen-stiger-kraftigt-nasta-ar/",
+"source": "Realtid (Finwire)",
+"sourceId": "realtid",
+"time": "2026-12-14T16:03:18Z",
+"seen": "2026-12-14T16:08:02Z",
+"companies": [],
+"kind": "news",
+"cause": "Share move",
+"effect": 1,
+"effects": {}
+},
 {
 "id": "453027c3107e",
 "title": "HSBC spår uppgång på 20 procent för S&P 500 under 2027",
@@ -51,6 +77,24 @@
 "effects": {}
 },
 {
+"id": "d7ba0d848ecb",
+"title": "‘That Elon Guy Is Really Difficult to Deal With,’ Says Elon Musk. Tesla Just Gained 5% a Week After SpaceX Merger Talks Collapsed",
+"url": "https://247wallst.com/investing/2026/12/14/that-elon-guy-is-really-difficult-to-deal-with-says-elon-musk-tesla-just-gained-5-a-week-after-spacex-merger-talks-collapsed/?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-14T15:53:36Z",
+"seen": "2026-12-14T16:08:02Z",
+"companies": [
+"Tesla"
+],
+"kind": "news",
+"cause": "Deal or takeover",
+"effect": 0,
+"effects": {
+"Tesla": 0
+}
+},
+{
 "id": "75c74215cf90",
 "title": "New York-börsen inleder veckan uppåt",
 "url": "https://www.placera.se/nyheter/new-york-borsen-inleder-veckan-uppat-2026-12-14",
@@ -58,6 +102,20 @@
 "sourceId": "placera",
 "time": "2026-12-14T15:52:54Z",
 "seen": "2026-12-14T15:57:09Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {}
+},
+{
+"id": "d84ca9cbe25c",
+"title": "Just nu New York-börsen inleder veckan uppåt",
+"url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9tSUtlZVFkRGh3b21MejJVM2Y0S1JQb3JNMjJHaDhpSkZDbnBNeXMtS2kwZTh1VHFyQ2NNVnhreFdKWHVna3hKa0RLVU5YazlPa3ozOFMtZmthd1RnRFdzSUhoQjQ2RmJxYnd6c2w4b25YSEZXU3FJdHdGZU4zdw?oc=5",
+"source": "Affärsvärlden",
+"sourceId": "gnews-target",
+"time": "2026-12-14T15:52:19Z",
+"seen": "2026-12-14T16:08:02Z",
 "companies": [],
 "kind": "news",
 "cause": "News",
@@ -99,6 +157,20 @@
 "effects": {
 "Nvidia": 0
 }
+},
+{
+"id": "1a79595bd835",
+"title": "STÄLLER SIG BAKOM FÖRESLAGNA KANDIDATER",
+"url": "https://www.placera.se/telegram/ecb-staller-sig-bakom-foreslagna-kandidater-20261214",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-14T15:47:13Z",
+"seen": "2026-12-14T16:08:02Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {}
 },
 {
 "id": "2d66e72a89f2",
@@ -6661,88 +6733,6 @@
 "effect": 1,
 "effects": {
 "Evolution": 1
-}
-},
-{
-"id": "8b47d85b7527",
-"title": "Vance varnar för revolution om Republikanerna inte presenterar alternativ",
-"url": "https://www.placera.se/telegram/vance-varnar-for-revolution-om-republikanerna-inte-presenterar-alternativ-wsj-20261214",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-14T07:11:12Z",
-"seen": "2026-12-14T07:28:52Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": -1,
-"effects": {}
-},
-{
-"id": "836cfbfeb378",
-"title": "Oncopeptides emitterar ytterligare teckningsoptioner till EIB",
-"url": "https://www.placera.se/telegram/oncopeptides-oncopeptides-emitterar-ytterligare-teckningsoptioner-till-eib-20261214",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-14T07:09:24Z",
-"seen": "2026-12-14T07:28:52Z",
-"companies": [
-"Oncopeptides"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Oncopeptides": 0
-}
-},
-{
-"id": "98897d25c32a",
-"title": "Hemnets nettoomsättning minskade med 26% i november",
-"url": "https://www.placera.se/nyheter/hemnets-nettoomsattning-minskade-med-26-i-november-2026-12-14",
-"source": "Placera",
-"sourceId": "placera",
-"time": "2026-12-14T07:08:58Z",
-"seen": "2026-12-14T07:28:52Z",
-"companies": [],
-"kind": "news",
-"cause": "Quarterly report",
-"effect": -1,
-"effects": {}
-},
-{
-"id": "392a15274b7e",
-"title": "NETTOOMSÄTTNINGEN SJÖNK 25,7% I NOVEMBER (NY)",
-"url": "https://www.placera.se/telegram/hemnet-nettoomsattningen-sjonk-25-7-i-november-ny-20261214",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-14T07:08:00Z",
-"seen": "2026-12-14T07:28:52Z",
-"companies": [
-"Hemnet"
-],
-"kind": "news",
-"cause": "Quarterly report",
-"effect": -1,
-"effects": {
-"Hemnet": -1
-}
-},
-{
-"id": "952f87b52c43",
-"title": "FÖRVÄNTAR SIG VÄSENTLIG ÖKNING AV INTÄKTER FRÅN AI 1 KV 2027",
-"url": "https://www.placera.se/telegram/bts-forvantar-sig-vasentlig-okning-av-intakter-fran-ai-1-kv-2027-20261214",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-14T07:07:49Z",
-"seen": "2026-12-14T07:28:52Z",
-"companies": [
-"BTS Group"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"BTS Group": 0
 }
 }
 ],
