@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-14T10:23:52Z",
+"updated": "2026-12-14T10:28:45Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -7,15 +7,81 @@
 "realtid": "ok 10 from https://www.realtid.se/feed/",
 "affarsvarlden": "HTTPError: HTTP Error 404: Not Found (https://www.affarsvarlden.se/rss)",
 "borsvarlden": "HTTPError: HTTP Error 404: Not Found (https://borsvarlden.com/feed.xml)",
-"gnews-ratings": "ok 4 from https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-ratings": "ok 5 from https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-target": "ok 4 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-upgrade": "ok 8 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-cover": "ok 2 from https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-cover": "ok 3 from https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-market": "ok 19 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
-"yahoo": "ok 19"
+"yahoo": "ok 19",
+"fi-insiders": "TimeoutError: The read operation timed out",
+"fi-shorts": "ok 332"
 },
 "news": [
+{
+"id": "0be278a6f5b0",
+"title": "Volkswagen förlorar i indisk domstol om skattekrav på 1,2 miljarder dollar",
+"url": "https://www.placera.se/telegram/volkswagen-forlorar-i-indisk-domstol-om-skattekrav-pa-1-2-miljarder-dollar-20261214",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-14T10:27:45Z",
+"seen": "2026-12-14T10:28:45Z",
+"companies": [
+"Volkswagen"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Volkswagen": 0
+}
+},
+{
+"id": "e9894b0b16df",
+"title": "Powercells ordförande Katarina Bonde köper aktier för 0,2 miljoner kronor",
+"url": "https://www.placera.se/telegram/powercell-group-powercells-ordforande-katarina-bonde-koper-aktier-for-0-2-miljoner-kronor-20261214",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-14T10:23:58Z",
+"seen": "2026-12-14T10:28:45Z",
+"companies": [
+"Powercell"
+],
+"kind": "news",
+"cause": "Deal or takeover",
+"effect": 0,
+"effects": {
+"Powercell": 0
+}
+},
+{
+"id": "e15afc9a726a",
+"title": "Samsung tar fram säkerhetsregler för AI-glasögon för att förhindra dataläckor",
+"url": "https://www.placera.se/telegram/samsung-tar-fram-sakerhetsregler-for-ai-glasogon-for-att-forhindra-datalackor-yonhap-20261214",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-14T10:23:35Z",
+"seen": "2026-12-14T10:28:45Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {}
+},
+{
+"id": "c49af2450c6b",
+"title": "Bankjätten ser 44 procents uppsida i Anthropic",
+"url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBfS1ZHYjctVDdBT05lWndHa3RPMzJJUkxnZ3huNVlfSHlUUWVuSkRsU2xCVU5xV1hNMUUzX0ZsOHBSei1UUFBZa0ZvYmNWLWJzZDhTVFBUQk1lYXBTeXNNc1NfWkU2M1Q0NUpmclhFdlZJQ1JuX3VNZ3Fn?oc=5",
+"source": "DI",
+"sourceId": "gnews-ratings",
+"time": "2026-12-14T10:22:00Z",
+"seen": "2026-12-14T10:28:45Z",
+"companies": [],
+"kind": "news",
+"cause": "Analyst view",
+"effect": 0,
+"effects": {}
+},
 {
 "id": "22028a99ad5f",
 "title": "Bioinvents styrelseledamot Kate Hermans gör sitt första aktieköp",
@@ -129,7 +195,8 @@
 "time": "2026-12-14T10:13:51Z",
 "seen": "2026-12-14T10:18:56Z",
 "companies": [
-"Anthropic"
+"Anthropic",
+"Anthropic PBC"
 ],
 "summary": "JP Morgan started covering Anthropic with overweight, target 175 USD.",
 "kind": "rating"
@@ -302,6 +369,20 @@
 }
 },
 {
+"id": "d263050e3226",
+"title": "NY INFO I KPI-DATA FRÅN OCH MED NOVEMBER-UTFALL",
+"url": "https://www.placera.se/telegram/storbritannien-ny-info-i-kpi-data-fran-och-med-november-utfall-ons-20261214",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-14T10:09:07Z",
+"seen": "2026-12-14T10:28:45Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {}
+},
+{
 "id": "48b5d09dd9dc",
 "title": "Investors finanschef Jenny Ashman Haquinius köper aktier för 1 miljon kronor",
 "url": "https://www.placera.se/telegram/investor-investors-finanschef-jenny-ashman-haquinius-koper-aktier-for-1-miljon-kronor-20261214",
@@ -345,11 +426,15 @@
 "sourceId": "placera-wire",
 "time": "2026-12-14T10:04:03Z",
 "seen": "2026-12-14T10:23:52Z",
-"companies": [],
+"companies": [
+"Investor B"
+],
 "kind": "news",
 "cause": "News",
 "effect": 0,
-"effects": {}
+"effects": {
+"Investor B": 0
+}
 },
 {
 "id": "2da46c09569c",
@@ -409,11 +494,15 @@
 "sourceId": "placera-wire",
 "time": "2026-12-14T09:58:13Z",
 "seen": "2026-12-14T10:18:56Z",
-"companies": [],
+"companies": [
+"Bravida"
+],
 "kind": "news",
 "cause": "News",
 "effect": 0,
-"effects": {}
+"effects": {
+"Bravida": 0
+}
 },
 {
 "id": "5760bbb6f37f",
@@ -529,15 +618,11 @@
 "sourceId": "gnews-upgrade",
 "time": "2026-12-14T09:46:27Z",
 "seen": "2026-12-14T09:58:15Z",
-"companies": [
-"Norion"
-],
+"companies": [],
 "kind": "news",
 "cause": "News",
 "effect": 0,
-"effects": {
-"Norion": 0
-}
+"effects": {}
 },
 {
 "id": "998f26ddbfd3",
@@ -624,7 +709,8 @@
 "time": "2026-12-14T09:43:57Z",
 "seen": "2026-12-14T09:58:15Z",
 "companies": [
-"Anthropic"
+"Anthropic",
+"Anthropic PBC"
 ],
 "summary": "Mizuho started covering Anthropic with outperform, target 145 USD.",
 "kind": "rating"
@@ -856,13 +942,15 @@
 "time": "2026-12-14T09:31:02Z",
 "seen": "2026-12-14T09:58:15Z",
 "companies": [
-"Meta"
+"Meta",
+"Meta Platforms"
 ],
 "kind": "news",
 "cause": "Dividend or buyback",
 "effect": 0,
 "effects": {
-"Meta": 0
+"Meta": 0,
+"Meta Platforms": 0
 }
 },
 {
@@ -6778,84 +6866,6 @@
 "cause": "News",
 "effect": 0,
 "effects": {}
-},
-{
-"id": "a39f0ec82ea9",
-"title": "“For Every Nvidia, You Have a Broadcom,” per Stephanie Link. Broadcom Holders Get the Steadier Half of AI",
-"url": "https://www.tikr.com/blog/for-every-nvidia-you-have-a-broadcom-per-stephanie-link-broadcom-holders-get-the-steadier-half-of-ai?ref=yahoofinance&tlnk=yf-261213-xqmxwv6m&.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-13T07:52:02Z",
-"seen": "2026-12-13T08:13:13Z",
-"companies": [
-"Nvidia"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Nvidia": 0
-}
-},
-{
-"id": "e9d703a60211",
-"title": "SpaceX, Anthropic, or Nvidia: Which Is the Best Artificial Intelligence (AI) Stock to Buy for 2027?",
-"url": "https://www.fool.com/investing/2026/12/13/spacex-anthropic-or-nvidia-which-is-the-best-artificial-intelligence-ai-stock-to-buy-for-2027/?.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-13T07:47:01Z",
-"seen": "2026-12-13T07:58:36Z",
-"companies": [
-"Nvidia"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Nvidia": 0
-}
-},
-{
-"id": "a900d07a0e8c",
-"title": "Har du slagit börsen i år? Fyra fällor när du räknar på din portfölj",
-"url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQWjQzVFN6RkRkZmtTclVXSGk2cDhVNGtkT2VDRWN6bEZYekNrT05jNnBCVUZKUGstcHpKSnpQUXZCSkVHWTV0aXNHX2NrcVZKVmtCeDcxVlVZT3NCMlpTcW1SQkFrQWc2MDd0VEp0R2ppU2JOS053dU42Y2l4Vk85THZFOVRqWlRxTjk5XzlidXp1bUFzd29GMXQzb2c1Mjl0aERMYy1Gdw?oc=5",
-"source": "Börskollen",
-"sourceId": "gnews-market",
-"time": "2026-12-13T07:00:00Z",
-"seen": "2026-12-13T12:36:17Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {}
-},
-{
-"id": "7ec784d26d68",
-"title": "Toppinvesteraren: ”Europa har blivit en teknisk koloni”",
-"url": "https://www.realtid.se/bors-finans/toppinvesteraren-europa-har-blivit-en-teknisk-koloni/",
-"source": "Realtid (Finwire)",
-"sourceId": "realtid",
-"time": "2026-12-13T06:00:00Z",
-"seen": "2026-12-13T06:06:05Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {}
-},
-{
-"id": "2ba483a6dc3e",
-"title": "Stockholmsbörsen kan inte öppna - brandlarm i datacenter",
-"url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNeWhUeGdTVGZrSGxBYW9aR3JRTldyZVdhX21fQThJR1p3Zk0wUXUwNEFqNmc5ZmxTR1hpd3YtWEJVYlRXSzdlZ05GdkVQcElQSnhwSDNiclQ1Vm5HTkIySjZQcV9zQ2R0cEkzc3BnbjNDQ2t4b2ozXzZ1WGJTWS1rLWU2TV9TODl4a25XYVRsVUhIdHJpR1pySzFrLWo1ZS1fWHZXR2Vn?oc=5",
-"source": "TV4 Nyheterna",
-"sourceId": "gnews-market",
-"time": "2026-12-13T05:42:32Z",
-"seen": "2026-12-13T14:30:26Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {}
 }
 ],
 "ratings": [
@@ -11848,39 +11858,11 @@
 }
 ],
 "shorts": {
-"Betsson B": {
-"pct": 2.26,
+"Electrolux B": {
+"pct": 9.29,
 "date": "2026-12-11",
-"issuer": "Betsson AB",
-"prev": 2.27,
-"changed": "2026-12-14"
-},
-"Skf Vertevo": {
-"pct": 4.08,
-"date": "2026-12-11",
-"issuer": "SKF Vertevo AB",
-"prev": 4.31,
-"changed": "2026-12-14"
-},
-"Cibus Real Estate": {
-"pct": 12.03,
-"date": "2026-12-11",
-"issuer": "Cibus Real Estate AB (publ)",
-"prev": 12.16,
-"changed": "2026-12-14"
-},
-"Sandvik": {
-"pct": 0.6,
-"date": "2026-11-26",
-"issuer": "Sandvik Aktiebolag",
-"prev": 0.79,
-"changed": "2026-12-14"
-},
-"Swedbank A": {
-"pct": 1.29,
-"date": "2026-12-11",
-"issuer": "Swedbank AB",
-"prev": 1.19,
+"issuer": "Aktiebolaget Electrolux",
+"prev": 9.31,
 "changed": "2026-12-14"
 },
 "Munters": {
@@ -11888,13 +11870,6 @@
 "date": "2026-12-11",
 "issuer": "Munters Group AB",
 "prev": 7.53,
-"changed": "2026-12-14"
-},
-"Ovzon": {
-"pct": 1.44,
-"date": "2026-12-11",
-"issuer": "Ovzon AB (publ)",
-"prev": 1.34,
 "changed": "2026-12-14"
 },
 "Storytel B": {
@@ -11946,18 +11921,25 @@
 "prev": 3.15,
 "changed": "2026-12-14"
 },
-"Autoliv SDB": {
-"pct": 0.7,
+"Stillfront": {
+"pct": 2.65,
 "date": "2026-12-11",
-"issuer": "AUTOLIV, INC.",
-"prev": 0.69,
+"issuer": "Stillfront Group AB (publ)",
+"prev": 2.55,
 "changed": "2026-12-14"
 },
-"SCA B": {
-"pct": 8.03,
+"SKF B": {
+"pct": 8.0,
 "date": "2026-12-11",
-"issuer": "Svenska Cellulosa Aktiebolaget SCA",
-"prev": 8.08,
+"issuer": "Aktiebolaget SKF",
+"prev": 7.9,
+"changed": "2026-12-14"
+},
+"Skf Vertevo": {
+"pct": 4.31,
+"date": "2026-12-11",
+"issuer": "SKF Vertevo AB",
+"prev": 4.08,
 "changed": "2026-12-14"
 },
 "Castellum": {
@@ -11993,13 +11975,6 @@
 "date": "2026-12-09",
 "issuer": "Duni AB",
 "prev": 1.66,
-"changed": "2026-12-14"
-},
-"Electrolux B": {
-"pct": 9.31,
-"date": "2026-12-11",
-"issuer": "Aktiebolaget Electrolux",
-"prev": 9.32,
 "changed": "2026-12-14"
 },
 "Hansa Biopharma": {
@@ -12133,13 +12108,6 @@
 "prev": 0.2,
 "changed": "2026-12-12"
 },
-"Stillfront": {
-"pct": 2.55,
-"date": "2026-12-10",
-"issuer": "Stillfront Group AB (publ)",
-"prev": 2.65,
-"changed": "2026-12-14"
-},
 "Jm": {
 "pct": 11.26,
 "date": "2026-12-10",
@@ -12221,6 +12189,13 @@
 "date": "2026-12-10",
 "issuer": "Norion Bank AB"
 },
+"Cibus Real Estate": {
+"pct": 12.16,
+"date": "2026-12-10",
+"issuer": "Cibus Real Estate AB (publ)",
+"prev": 12.03,
+"changed": "2026-12-14"
+},
 "SEB A": {
 "pct": 1.2,
 "date": "2026-12-09",
@@ -12268,6 +12243,13 @@
 "date": "2026-12-10",
 "issuer": "Swedish Logistic Property AB"
 },
+"Betsson B": {
+"pct": 2.27,
+"date": "2026-12-09",
+"issuer": "Betsson AB",
+"prev": 2.26,
+"changed": "2026-12-14"
+},
 "Embracer B": {
 "pct": 7.45,
 "date": "2026-12-10",
@@ -12295,6 +12277,13 @@
 "issuer": "Bonava AB (publ)",
 "prev": 3.43,
 "changed": "2026-12-12"
+},
+"Ovzon": {
+"pct": 1.34,
+"date": "2026-12-09",
+"issuer": "Ovzon AB (publ)",
+"prev": 1.44,
+"changed": "2026-12-14"
 },
 "Svedbergs": {
 "pct": 0.21,
@@ -12460,6 +12449,13 @@
 "prev": 0.19,
 "changed": "2026-12-12"
 },
+"SCA B": {
+"pct": 8.08,
+"date": "2026-12-10",
+"issuer": "Svenska Cellulosa Aktiebolaget SCA",
+"prev": 8.03,
+"changed": "2026-12-14"
+},
 "Seatwirl": {
 "pct": 0.3,
 "date": "2026-12-10",
@@ -12490,6 +12486,13 @@
 "issuer": "Orexo AB",
 "prev": 3.2,
 "changed": "2026-12-12"
+},
+"Sandvik": {
+"pct": 0.79,
+"date": "2026-12-09",
+"issuer": "Sandvik Aktiebolag",
+"prev": 0.6,
+"changed": "2026-12-14"
 },
 "Elon": {
 "pct": 0.12,
@@ -12534,13 +12537,6 @@
 "date": "2026-12-09",
 "issuer": "Modern Times Group MTG AB",
 "prev": 1.74,
-"changed": "2026-12-12"
-},
-"SKF B": {
-"pct": 7.9,
-"date": "2026-12-09",
-"issuer": "Aktiebolaget SKF",
-"prev": 4.54,
 "changed": "2026-12-12"
 },
 "Instalco": {
@@ -13137,6 +13133,13 @@
 "date": "2026-12-04",
 "issuer": "AcuCort AB"
 },
+"Swedbank A": {
+"pct": 1.19,
+"date": "2026-12-04",
+"issuer": "Swedbank AB",
+"prev": 1.29,
+"changed": "2026-12-14"
+},
 "Altra Fastigheter": {
 "pct": 2.48,
 "date": "2026-12-04",
@@ -13179,6 +13182,13 @@
 "pct": 0.21,
 "date": "2026-11-16",
 "issuer": "Silex Microsystems AB"
+},
+"Autoliv SDB": {
+"pct": 0.69,
+"date": "2026-12-03",
+"issuer": "AUTOLIV, INC.",
+"prev": 0.7,
+"changed": "2026-12-14"
 },
 "Asker Healthcare": {
 "pct": 4.31,
@@ -14016,6 +14026,94 @@
 }
 },
 "shortChanges": [
+{
+"id": "e1e23ff4b4e2",
+"name": "Autoliv SDB",
+"from": 0.7,
+"to": 0.69,
+"date": "2026-12-03",
+"seen": "2026-12-14T10:28:45Z"
+},
+{
+"id": "5eeb11d2d578",
+"name": "Swedbank A",
+"from": 1.29,
+"to": 1.19,
+"date": "2026-12-04",
+"seen": "2026-12-14T10:28:45Z"
+},
+{
+"id": "c8038cc649c0",
+"name": "Sandvik",
+"from": 0.6,
+"to": 0.79,
+"date": "2026-12-09",
+"seen": "2026-12-14T10:28:45Z"
+},
+{
+"id": "d2a0554ab350",
+"name": "SCA B",
+"from": 8.03,
+"to": 8.08,
+"date": "2026-12-10",
+"seen": "2026-12-14T10:28:45Z"
+},
+{
+"id": "30d23213eb42",
+"name": "Ovzon",
+"from": 1.44,
+"to": 1.34,
+"date": "2026-12-09",
+"seen": "2026-12-14T10:28:45Z"
+},
+{
+"id": "a3b98b346fd6",
+"name": "Betsson B",
+"from": 2.26,
+"to": 2.27,
+"date": "2026-12-09",
+"seen": "2026-12-14T10:28:45Z"
+},
+{
+"id": "716d82aacc6f",
+"name": "Cibus Real Estate",
+"from": 12.03,
+"to": 12.16,
+"date": "2026-12-10",
+"seen": "2026-12-14T10:28:45Z"
+},
+{
+"id": "63cc9dbb0b94",
+"name": "Skf Vertevo",
+"from": 4.08,
+"to": 4.31,
+"date": "2026-12-11",
+"seen": "2026-12-14T10:28:45Z"
+},
+{
+"id": "f7859c386685",
+"name": "SKF B",
+"from": 7.9,
+"to": 8.0,
+"date": "2026-12-11",
+"seen": "2026-12-14T10:28:45Z"
+},
+{
+"id": "998f76006ec0",
+"name": "Stillfront",
+"from": 2.55,
+"to": 2.65,
+"date": "2026-12-11",
+"seen": "2026-12-14T10:28:45Z"
+},
+{
+"id": "c8c11d9bb19c",
+"name": "Electrolux B",
+"from": 9.31,
+"to": 9.29,
+"date": "2026-12-11",
+"seen": "2026-12-14T10:28:45Z"
+},
 {
 "id": "e9aa2dc7fbfd",
 "name": "New Wave",
@@ -16327,94 +16425,6 @@
 "to": 0.21,
 "date": "2021-03-04",
 "seen": "2026-12-12T04:25:24Z"
-},
-{
-"id": "8b0c7da633f9",
-"name": "Duni",
-"from": 1.66,
-"to": 0.2,
-"date": "2021-03-09",
-"seen": "2026-12-12T04:25:24Z"
-},
-{
-"id": "477e39370c28",
-"name": "Rejlers",
-"from": 2.03,
-"to": 0.1,
-"date": "2021-03-10",
-"seen": "2026-12-12T04:25:24Z"
-},
-{
-"id": "08f8b67b6da6",
-"name": "Sensys Gatso",
-"from": 0.1,
-"to": 0.23,
-"date": "2021-03-19",
-"seen": "2026-12-12T04:25:24Z"
-},
-{
-"id": "54924a13ce43",
-"name": "AFRY",
-"from": 0.49,
-"to": 0.19,
-"date": "2021-03-30",
-"seen": "2026-12-12T04:25:24Z"
-},
-{
-"id": "d75936ffa2ae",
-"name": "Klövern",
-"from": 0.18,
-"to": 0.52,
-"date": "2021-04-09",
-"seen": "2026-12-12T04:25:24Z"
-},
-{
-"id": "fabfab137e2c",
-"name": "Nelly",
-"from": 0.38,
-"to": 0.19,
-"date": "2021-04-26",
-"seen": "2026-12-12T04:25:24Z"
-},
-{
-"id": "9e46f3973be0",
-"name": "Medivir",
-"from": 1.0,
-"to": 0.19,
-"date": "2021-05-31",
-"seen": "2026-12-12T04:25:24Z"
-},
-{
-"id": "d23952aa681f",
-"name": "Mycronic",
-"from": 0.84,
-"to": 0.64,
-"date": "2021-07-08",
-"seen": "2026-12-12T04:25:24Z"
-},
-{
-"id": "156cc1120f7e",
-"name": "Attendo",
-"from": 0.39,
-"to": 1.14,
-"date": "2021-07-15",
-"seen": "2026-12-12T04:25:24Z"
-},
-{
-"id": "5bd281e9c865",
-"name": "Collector",
-"from": 0.22,
-"to": 0.77,
-"date": "2021-08-10",
-"seen": "2026-12-12T04:25:24Z"
-},
-{
-"id": "156be30b70a5",
-"name": "Cloetta B",
-"from": 0.3,
-"to": 0.81,
-"date": "2021-10-25",
-"seen": "2026-12-12T04:25:24Z"
 }
 ],
 "analystCounts": {
@@ -16889,6 +16899,6 @@
 "sell": 0
 }
 },
-"fiAt": "2026-12-14T10:13:39Z",
+"fiAt": "2026-12-14T10:28:45Z",
 "checked": "2026-12-14T10:00:00Z"
 }
