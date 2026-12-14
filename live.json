@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-14T19:13:40Z",
+"updated": "2026-12-14T19:23:26Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -13,7 +13,9 @@
 "gnews-cover": "ok 5 from https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-market": "ok 21 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
-"yahoo": "ok 19"
+"yahoo": "ok 19",
+"fi-insiders": "ok 50",
+"fi-shorts": "ok 332"
 },
 "news": [
 {
@@ -556,11 +558,15 @@
 "sourceId": "placera-wire",
 "time": "2026-12-14T17:12:36Z",
 "seen": "2026-12-14T17:31:01Z",
-"companies": [],
+"companies": [
+"Surgical Science"
+],
 "kind": "news",
 "cause": "News",
 "effect": 0,
-"effects": {}
+"effects": {
+"Surgical Science": 0
+}
 },
 {
 "id": "3cc5d31241a2",
@@ -697,6 +703,20 @@
 "effects": {
 "Amazon": 0
 }
+},
+{
+"id": "451dffe3f68f",
+"title": "Ture Wester: Tricket som får aktierna att krossa index",
+"url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1DQUg2ZTR1dWhLRElmUEU1dW4yOFpUMWZ0YmZEbi03TnFHcEFqM2FQelQ1TmdFN1k2cFViYm5Pejh4a2lBblVlTlcxaVlPQUhBcDA0VzFWZnZKMjJXem4xNk8yNTZFaTN4ZGNzNVpVWFR1WE8wcXBj?oc=5",
+"source": "EFN",
+"sourceId": "gnews-market",
+"time": "2026-12-14T16:40:58Z",
+"seen": "2026-12-14T19:23:26Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {}
 },
 {
 "id": "76b9f73f30dc",
@@ -910,11 +930,15 @@
 "sourceId": "placera-wire",
 "time": "2026-12-14T16:08:46Z",
 "seen": "2026-12-14T16:12:57Z",
-"companies": [],
+"companies": [
+"G5 Entertainment"
+],
 "kind": "news",
 "cause": "News",
 "effect": 1,
-"effects": {}
+"effects": {
+"G5 Entertainment": 1
+}
 },
 {
 "id": "bccc659e8b34",
@@ -924,11 +948,15 @@
 "sourceId": "placera-wire",
 "time": "2026-12-14T16:08:24Z",
 "seen": "2026-12-14T17:25:58Z",
-"companies": [],
+"companies": [
+"Stellantis"
+],
 "kind": "news",
 "cause": "Share move",
 "effect": -1,
-"effects": {}
+"effects": {
+"Stellantis": -1
+}
 },
 {
 "id": "b65cab8a3444",
@@ -1284,11 +1312,15 @@
 "sourceId": "placera-wire",
 "time": "2026-12-14T15:50:27Z",
 "seen": "2026-12-14T15:52:16Z",
-"companies": [],
+"companies": [
+"Nvidia"
+],
 "kind": "news",
 "cause": "News",
 "effect": 0,
-"effects": {}
+"effects": {
+"Nvidia": 0
+}
 },
 {
 "id": "0be6f3b6c7f0",
@@ -1508,11 +1540,15 @@
 "sourceId": "placera-wire",
 "time": "2026-12-14T15:20:12Z",
 "seen": "2026-12-14T15:46:05Z",
-"companies": [],
+"companies": [
+"Bayer"
+],
 "kind": "news",
 "cause": "News",
 "effect": 0,
-"effects": {}
+"effects": {
+"Bayer": 0
+}
 },
 {
 "id": "08a85193acda",
@@ -1540,11 +1576,15 @@
 "sourceId": "placera-wire",
 "time": "2026-12-14T15:18:31Z",
 "seen": "2026-12-14T15:46:05Z",
-"companies": [],
+"companies": [
+"Linc"
+],
 "kind": "news",
 "cause": "Dividend or buyback",
 "effect": 0,
-"effects": {}
+"effects": {
+"Linc": 0
+}
 },
 {
 "id": "4d560a0261c5",
@@ -1699,8 +1739,11 @@
 "companies": [
 "Broadcom",
 "Oracle",
+"Boeing",
+"Anthropic",
 "HP",
-"AMD"
+"AMD",
+"Anthropic PBC"
 ],
 "kind": "news",
 "cause": "News",
@@ -1708,8 +1751,11 @@
 "effects": {
 "Broadcom": 1,
 "Oracle": 1,
+"Boeing": 1,
+"Anthropic": 1,
 "HP": 1,
-"AMD": 1
+"AMD": 1,
+"Anthropic PBC": 1
 }
 },
 {
@@ -1720,11 +1766,15 @@
 "sourceId": "placera-wire",
 "time": "2026-12-14T14:57:49Z",
 "seen": "2026-12-14T15:46:05Z",
-"companies": [],
+"companies": [
+"Stellantis"
+],
 "kind": "news",
 "cause": "Quarterly report",
 "effect": 0,
-"effects": {}
+"effects": {
+"Stellantis": 0
+}
 },
 {
 "id": "458870703b49",
@@ -1812,11 +1862,15 @@
 "sourceId": "placera-wire",
 "time": "2026-12-14T14:45:17Z",
 "seen": "2026-12-14T15:46:05Z",
-"companies": [],
+"companies": [
+"BTS Group"
+],
 "kind": "news",
 "cause": "News",
 "effect": 0,
-"effects": {}
+"effects": {
+"BTS Group": 0
+}
 },
 {
 "id": "7b0a86f16d97",
@@ -1827,7 +1881,8 @@
 "time": "2026-12-14T14:43:42Z",
 "seen": "2026-12-14T15:46:05Z",
 "companies": [
-"Anthropic"
+"Anthropic",
+"Anthropic PBC"
 ],
 "summary": "Bank of America started covering Anthropic with buy, target 148 USD.",
 "kind": "rating"
@@ -6717,24 +6772,6 @@
 "cause": "News",
 "effect": 1,
 "effects": {}
-},
-{
-"id": "fb2f2bf3a2e4",
-"title": "UK Atomic Energy Authority suspends Microsoft use after cyber breach",
-"url": "https://www.power-technology.com/news/uk-atomic-energy-authority-suspends-microsoft-cyber-breach/?.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-14T08:47:06Z",
-"seen": "2026-12-14T09:58:15Z",
-"companies": [
-"Microsoft"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Microsoft": 0
-}
 }
 ],
 "ratings": [
@@ -18075,6 +18112,6 @@
 "sell": 0
 }
 },
-"fiAt": "2026-12-14T19:08:34Z",
+"fiAt": "2026-12-14T19:23:26Z",
 "checked": "2026-12-14T19:00:00Z"
 }
