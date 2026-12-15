@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-15T10:58:54Z",
+"updated": "2026-12-15T11:03:47Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -7,15 +7,49 @@
 "realtid": "ok 10 from https://www.realtid.se/feed/",
 "affarsvarlden": "HTTPError: HTTP Error 404: Not Found (https://www.affarsvarlden.se/rss)",
 "borsvarlden": "HTTPError: HTTP Error 404: Not Found (https://borsvarlden.com/feed.xml)",
-"gnews-ratings": "ok 14 from https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-target": "ok 7 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-ratings": "ok 15 from https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-target": "ok 8 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-upgrade": "ok 9 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-cover": "ok 10 from https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-market": "ok 36 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-market": "ok 35 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
-"yahoo": "ok 19"
+"yahoo": "ok 19",
+"fi-insiders": "ok 50",
+"fi-shorts": "ok 331"
 },
 "news": [
+{
+"id": "a54d3f0edf7e",
+"title": "BofA ser attraktivare värdering i halvledarsektorn, men sänker riktkursen för Nokia och och Nordic Semiconductor",
+"url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNYjhGR3hoT18zY1ZtRmFRVGdMZ0xkUm5LRFYtMEVlREZJS3p1TlJwSE55a3VwaHVjVFJEVUNzaWZVZ3FKd0x6czA5ZVFBVEFnOFRwaWJsQmprMktmVmRrM0dMbE1YVlR4RE9Gc3NRVjk2Z2xBUE9GSmU5ZGh6Z0xIWUVXdDc2VDZZS05BX3hhSHFwX3ZNVFdmUzZEOXVYNHB3dVRsU044SnZ0N1lJWkhNMzRuSHdJWkdUNFpfTE42MmVXYWVoeTZRWENJLXRfV09pVzJpVE9ZLW5hS29H?oc=5",
+"source": "Börsvärlden",
+"sourceId": "gnews-target",
+"time": "2026-12-15T10:58:00Z",
+"seen": "2026-12-15T11:03:47Z",
+"companies": [
+"Nokia",
+"Nordic Semiconductor",
+"Ericsson B",
+"STMicroelectronics N.V. ADR",
+"STMicroelectronics",
+"ASM International",
+"Ericsson (ADR/ADS)",
+"Mycronic"
+],
+"kind": "news",
+"cause": "Analyst view",
+"effect": -1,
+"effects": {
+"Nokia": -1,
+"Nordic Semiconductor": -1,
+"Ericsson B": -1,
+"STMicroelectronics N.V. ADR": -1,
+"STMicroelectronics": -1,
+"ASM International": -1,
+"Ericsson (ADR/ADS)": -1,
+"Mycronic": -1
+}
+},
 {
 "id": "78ba6861da24",
 "title": "Tesla närmar sig EU-lansering av självkörning – aktien stiger",
@@ -133,6 +167,72 @@
 "cause": "News",
 "effect": 0,
 "effects": {}
+},
+{
+"id": "a5b774aa7fbd",
+"title": "EU GODKÄNT FÖRARASSISTANS ENLIGT BOLAGET, UPP I FÖRHANDEL",
+"url": "https://www.placera.se/telegram/tesla-eu-godkant-forarassistans-enligt-bolaget-upp-i-forhandel-20261215",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-15T10:45:02Z",
+"seen": "2026-12-15T11:03:47Z",
+"companies": [
+"Tesla"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Tesla": 0
+}
+},
+{
+"id": "675a38928de2",
+"title": "STRÅBERG OM MAKROÅRET, TOBBE MED TA",
+"url": "https://www.placera.se/telegram/trading-direkt-straberg-om-makroaret-tobbe-med-ta-20261215",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-15T10:44:58Z",
+"seen": "2026-12-15T11:03:47Z",
+"companies": [
+"W5 Solutions",
+"SSAB B",
+"AstraZeneca",
+"Securitas B",
+"Tesla",
+"Inwido",
+"Atlas Copco A",
+"Nvidia",
+"Alphabet Pref A",
+"Alphabet",
+"Clavister Holding",
+"Pfizer",
+"Truecaller B",
+"Alphabet Pref B",
+"Zaptec",
+"DNO"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"W5 Solutions": 0,
+"SSAB B": 0,
+"AstraZeneca": 0,
+"Securitas B": 0,
+"Tesla": 0,
+"Inwido": 0,
+"Atlas Copco A": 0,
+"Nvidia": 0,
+"Alphabet Pref A": 0,
+"Alphabet": 0,
+"Clavister Holding": 0,
+"Pfizer": 0,
+"Truecaller B": 0,
+"Alphabet Pref B": 0,
+"Zaptec": 0,
+"DNO": 0
+}
 },
 {
 "id": "5da890999c7a",
@@ -6893,64 +6993,6 @@
 "Microsoft": 0,
 "Nvidia": 0
 }
-},
-{
-"id": "025bd46fafa5",
-"title": "GOOGLE LANSERAR NY VERSION AV AI-AGENTEN GEMINI",
-"url": "https://www.placera.se/telegram/alphabet-google-lanserar-ny-version-av-ai-agenten-gemini-20261214",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-14T17:21:16Z",
-"seen": "2026-12-14T17:40:44Z",
-"companies": [
-"Alphabet Pref B",
-"Alphabet",
-"Alphabet Pref A"
-],
-"kind": "news",
-"cause": "Approval or launch",
-"effect": 1,
-"effects": {
-"Alphabet Pref B": 1,
-"Alphabet": 1,
-"Alphabet Pref A": 1
-}
-},
-{
-"id": "23be93f6478e",
-"title": "Musk: “Access Your Grok Bots From Your Tesla!” The Merger Is Dead. So What Does Tesla Get Out of It?",
-"url": "https://www.tikr.com/blog/musk-access-your-grok-bots-from-your-tesla-the-merger-is-dead-so-what-does-tesla-get-out-of-it?ref=yahoofinance&tlnk=yf-261214-wh38jxjg&.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-14T17:20:58Z",
-"seen": "2026-12-14T17:40:44Z",
-"companies": [
-"Tesla"
-],
-"kind": "news",
-"cause": "Deal or takeover",
-"effect": 0,
-"effects": {
-"Tesla": 0
-}
-},
-{
-"id": "cff4e8590204",
-"title": "INLEDER ÅTERKÖPSPROGRAM, MEDDELAR NY UTDELNINGSPOLICY",
-"url": "https://www.placera.se/telegram/surgical-science-inleder-aterkopsprogram-meddelar-ny-utdelningspolicy-20261214",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-14T17:17:55Z",
-"seen": "2026-12-14T17:35:54Z",
-"companies": [
-"Surgical Science"
-],
-"kind": "news",
-"cause": "Dividend or buyback",
-"effect": 0,
-"effects": {
-"Surgical Science": 0
-}
 }
 ],
 "ratings": [
@@ -8548,6 +8590,346 @@
 ],
 "insiders": [
 {
+"id": "A004E5541",
+"published": "2026-12-15",
+"company": "Orexo AB",
+"person": "Friedrich von Bohlen",
+"role": "chair",
+"related": false,
+"kind": "Förvärv",
+"action": "bought",
+"instrument": "Orexo AB",
+"type": "Aktie",
+"date": "2026-12-15",
+"volume": 300000.0,
+"price": 0.67,
+"currency": "SEK",
+"amount": 201000,
+"status": "",
+"url": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Rapportsammanst%C3%A4llning/Index/A004E554-1?s%C3%B6kfunktion=Insyn",
+"name": "Orexo"
+},
+{
+"id": "A004E5481",
+"published": "2026-12-15",
+"company": "Unlimited Travel Group UTG AB (publ)",
+"person": "John Andersson Löfström",
+"role": "board member",
+"related": false,
+"kind": "Förvärv",
+"action": "bought",
+"instrument": "Unlimited Travel Group AB",
+"type": "Aktie",
+"date": "2026-12-14",
+"volume": 14480.0,
+"price": 19.52,
+"currency": "SEK",
+"amount": 282650,
+"status": "",
+"url": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Rapportsammanst%C3%A4llning/Index/A004E548-1?s%C3%B6kfunktion=Insyn",
+"name": "Unlimited Travel Utg"
+},
+{
+"id": "A004E5491",
+"published": "2026-12-15",
+"company": "Bergman & Beving Aktiebolag",
+"person": "Magnus Söderlind",
+"role": "CEO",
+"related": false,
+"kind": "Förvärv",
+"action": "bought",
+"instrument": "Bergman & Beving AB ser. A",
+"type": "Aktie",
+"date": "2026-12-14",
+"volume": 20000.0,
+"price": 263.3,
+"currency": "SEK",
+"amount": 5266000,
+"status": "",
+"url": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Rapportsammanst%C3%A4llning/Index/A004E549-1?s%C3%B6kfunktion=Insyn",
+"name": "Bergman & Beving"
+},
+{
+"id": "A004E5511",
+"published": "2026-12-15",
+"company": "Gentoo Media Inc",
+"person": "Jonas Warrer",
+"role": "CEO",
+"related": false,
+"kind": "Förvärv",
+"action": "bought",
+"instrument": "Gentoo Media Inc",
+"type": "Aktie",
+"date": "2026-12-14",
+"volume": 65000.0,
+"price": 4.494,
+"currency": "SEK",
+"amount": 292110,
+"status": "",
+"url": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Rapportsammanst%C3%A4llning/Index/A004E551-1?s%C3%B6kfunktion=Insyn",
+"name": "Gentoo Media"
+},
+{
+"id": "A004E5521",
+"published": "2026-12-15",
+"company": "Heba Fastighets AB",
+"person": "Johan Vogel",
+"role": "chair",
+"related": true,
+"kind": "Förvärv",
+"action": "bought",
+"instrument": "Heba Fastighets AB Serie B",
+"type": "Aktie",
+"date": "2026-12-14",
+"volume": 478169.0,
+"price": 27.4686,
+"currency": "SEK",
+"amount": 13134633,
+"status": "",
+"url": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Rapportsammanst%C3%A4llning/Index/A004E552-1?s%C3%B6kfunktion=Insyn",
+"name": "Heba Fastighets"
+},
+{
+"id": "A004E5521",
+"published": "2026-12-15",
+"company": "Heba Fastighets AB",
+"person": "Johan Vogel",
+"role": "chair",
+"related": true,
+"kind": "Förvärv",
+"action": "bought",
+"instrument": "Heba Fastighets AB Serie B",
+"type": "Aktie",
+"date": "2026-12-14",
+"volume": 747.0,
+"price": 27.184,
+"currency": "SEK",
+"amount": 20306,
+"status": "",
+"url": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Rapportsammanst%C3%A4llning/Index/A004E552-1?s%C3%B6kfunktion=Insyn",
+"name": "Heba Fastighets"
+},
+{
+"id": "A004E5521",
+"published": "2026-12-15",
+"company": "Heba Fastighets AB",
+"person": "Johan Vogel",
+"role": "chair",
+"related": true,
+"kind": "Förvärv",
+"action": "bought",
+"instrument": "Heba Fastighets AB Serie B",
+"type": "Aktie",
+"date": "2026-12-14",
+"volume": 953.0,
+"price": 27.55,
+"currency": "SEK",
+"amount": 26255,
+"status": "",
+"url": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Rapportsammanst%C3%A4llning/Index/A004E552-1?s%C3%B6kfunktion=Insyn",
+"name": "Heba Fastighets"
+},
+{
+"id": "A004E5521",
+"published": "2026-12-15",
+"company": "Heba Fastighets AB",
+"person": "Johan Vogel",
+"role": "chair",
+"related": true,
+"kind": "Förvärv",
+"action": "bought",
+"instrument": "Heba Fastighets AB Serie B",
+"type": "Aktie",
+"date": "2026-12-14",
+"volume": 789.0,
+"price": 27.1579,
+"currency": "SEK",
+"amount": 21428,
+"status": "",
+"url": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Rapportsammanst%C3%A4llning/Index/A004E552-1?s%C3%B6kfunktion=Insyn",
+"name": "Heba Fastighets"
+},
+{
+"id": "A004E5521",
+"published": "2026-12-15",
+"company": "Heba Fastighets AB",
+"person": "Johan Vogel",
+"role": "chair",
+"related": true,
+"kind": "Förvärv",
+"action": "bought",
+"instrument": "Heba Fastighets AB Serie B",
+"type": "Aktie",
+"date": "2026-12-14",
+"volume": 272.0,
+"price": 27.175,
+"currency": "SEK",
+"amount": 7392,
+"status": "",
+"url": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Rapportsammanst%C3%A4llning/Index/A004E552-1?s%C3%B6kfunktion=Insyn",
+"name": "Heba Fastighets"
+},
+{
+"id": "A004E5521",
+"published": "2026-12-15",
+"company": "Heba Fastighets AB",
+"person": "Johan Vogel",
+"role": "chair",
+"related": true,
+"kind": "Förvärv",
+"action": "bought",
+"instrument": "Heba Fastighets AB Serie B",
+"type": "Aktie",
+"date": "2026-12-14",
+"volume": 1357.0,
+"price": 27.2,
+"currency": "SEK",
+"amount": 36910,
+"status": "",
+"url": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Rapportsammanst%C3%A4llning/Index/A004E552-1?s%C3%B6kfunktion=Insyn",
+"name": "Heba Fastighets"
+},
+{
+"id": "A004E5521",
+"published": "2026-12-15",
+"company": "Heba Fastighets AB",
+"person": "Johan Vogel",
+"role": "chair",
+"related": true,
+"kind": "Förvärv",
+"action": "bought",
+"instrument": "Heba Fastighets AB Serie B",
+"type": "Aktie",
+"date": "2026-12-14",
+"volume": 14878.0,
+"price": 27.4572,
+"currency": "SEK",
+"amount": 408508,
+"status": "",
+"url": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Rapportsammanst%C3%A4llning/Index/A004E552-1?s%C3%B6kfunktion=Insyn",
+"name": "Heba Fastighets"
+},
+{
+"id": "A004E5521",
+"published": "2026-12-15",
+"company": "Heba Fastighets AB",
+"person": "Johan Vogel",
+"role": "chair",
+"related": true,
+"kind": "Förvärv",
+"action": "bought",
+"instrument": "Heba Fastighets AB Serie B",
+"type": "Aktie",
+"date": "2026-12-14",
+"volume": 1115.0,
+"price": 27.1827,
+"currency": "SEK",
+"amount": 30309,
+"status": "",
+"url": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Rapportsammanst%C3%A4llning/Index/A004E552-1?s%C3%B6kfunktion=Insyn",
+"name": "Heba Fastighets"
+},
+{
+"id": "A004E5521",
+"published": "2026-12-15",
+"company": "Heba Fastighets AB",
+"person": "Johan Vogel",
+"role": "chair",
+"related": true,
+"kind": "Förvärv",
+"action": "bought",
+"instrument": "Heba Fastighets AB Serie B",
+"type": "Aktie",
+"date": "2026-12-14",
+"volume": 1720.0,
+"price": 27.1716,
+"currency": "SEK",
+"amount": 46735,
+"status": "",
+"url": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Rapportsammanst%C3%A4llning/Index/A004E552-1?s%C3%B6kfunktion=Insyn",
+"name": "Heba Fastighets"
+},
+{
+"id": "A004E5501",
+"published": "2026-12-15",
+"company": "Lundin Mining Corporation",
+"person": "Adam Lundin",
+"role": "chair",
+"related": true,
+"kind": "Förvärv",
+"action": "bought",
+"instrument": "Lundin Mining Corporation",
+"type": "Aktie",
+"date": "2026-12-11",
+"volume": 22500.0,
+"price": 25.75,
+"currency": "CAD",
+"amount": 579375,
+"status": "",
+"url": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Rapportsammanst%C3%A4llning/Index/A004E550-1?s%C3%B6kfunktion=Insyn",
+"name": "Lundin Mining Corporation"
+},
+{
+"id": "A004E5501",
+"published": "2026-12-15",
+"company": "Lundin Mining Corporation",
+"person": "Adam Lundin",
+"role": "chair",
+"related": true,
+"kind": "Förvärv",
+"action": "bought",
+"instrument": "Lundin Mining Corporation",
+"type": "Aktie",
+"date": "2026-12-11",
+"volume": 20300.0,
+"price": 25.75,
+"currency": "CAD",
+"amount": 522725,
+"status": "",
+"url": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Rapportsammanst%C3%A4llning/Index/A004E550-1?s%C3%B6kfunktion=Insyn",
+"name": "Lundin Mining Corporation"
+},
+{
+"id": "A004E5501",
+"published": "2026-12-15",
+"company": "Lundin Mining Corporation",
+"person": "Adam Lundin",
+"role": "chair",
+"related": true,
+"kind": "Förvärv",
+"action": "bought",
+"instrument": "Lundin Mining Corporation",
+"type": "Aktie",
+"date": "2026-12-11",
+"volume": 99100.0,
+"price": 25.726775,
+"currency": "CAD",
+"amount": 2549523,
+"status": "",
+"url": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Rapportsammanst%C3%A4llning/Index/A004E550-1?s%C3%B6kfunktion=Insyn",
+"name": "Lundin Mining Corporation"
+},
+{
+"id": "A004E5511",
+"published": "2026-12-15",
+"company": "Gentoo Media Inc",
+"person": "Jonas Warrer",
+"role": "CEO",
+"related": false,
+"kind": "Förvärv",
+"action": "bought",
+"instrument": "Gentoo Media Inc",
+"type": "Aktie",
+"date": "2026-12-11",
+"volume": 36622.0,
+"price": 4.5,
+"currency": "SEK",
+"amount": 164799,
+"status": "",
+"url": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Rapportsammanst%C3%A4llning/Index/A004E551-1?s%C3%B6kfunktion=Insyn",
+"name": "Gentoo Media"
+},
+{
 "id": "A004E5471",
 "published": "2026-12-15",
 "company": "Avarda Bank AB",
@@ -8566,6 +8948,46 @@
 "status": "",
 "url": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Rapportsammanst%C3%A4llning/Index/A004E547-1?s%C3%B6kfunktion=Insyn",
 "name": "Avarda Bank"
+},
+{
+"id": "A004E5531",
+"published": "2026-12-15",
+"company": "Nordheim Capital AB (publ)",
+"person": "Björn Germer",
+"role": "board member",
+"related": false,
+"kind": "Teckning",
+"action": "subscribed for",
+"instrument": "Nordheim Capital AB (publ)",
+"type": "Aktie",
+"date": "2026-12-10",
+"volume": 4861.0,
+"price": 26.85,
+"currency": "SEK",
+"amount": 130518,
+"status": "",
+"url": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Rapportsammanst%C3%A4llning/Index/A004E553-1?s%C3%B6kfunktion=Insyn",
+"name": "Nordheim Capital"
+},
+{
+"id": "A004E5551",
+"published": "2026-12-15",
+"company": "Nordisk Bergteknik AB (publ)",
+"person": "Göran Näsholm",
+"role": "chair",
+"related": false,
+"kind": "Förvärv",
+"action": "bought",
+"instrument": "Nordisk Bergteknik AB ser. B",
+"type": "Aktie",
+"date": "2026-12-08",
+"volume": 11545.0,
+"price": 7.58,
+"currency": "SEK",
+"amount": 87511,
+"status": "",
+"url": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Rapportsammanst%C3%A4llning/Index/A004E555-1?s%C3%B6kfunktion=Insyn",
+"name": "Nordisk Bergteknik"
 },
 {
 "id": "A004E5431",
@@ -14149,6 +14571,27 @@
 }
 ],
 "shorts": {
+"Intrum": {
+"pct": 10.51,
+"date": "2026-12-14",
+"issuer": "Intrum AB",
+"prev": 10.32,
+"changed": "2026-12-15"
+},
+"Avanza Bank": {
+"pct": 5.61,
+"date": "2026-12-14",
+"issuer": "Avanza Bank Holding AB",
+"prev": 5.5,
+"changed": "2026-12-15"
+},
+"SSAB B": {
+"pct": 3.05,
+"date": "2026-12-11",
+"issuer": "SSAB AB",
+"prev": 3.22,
+"changed": "2026-12-15"
+},
 "Paradox Interactive": {
 "pct": 1.77,
 "date": "2026-12-14",
@@ -14170,6 +14613,13 @@
 "prev": 13.32,
 "changed": "2026-12-15"
 },
+"Ericsson B": {
+"pct": 2.77,
+"date": "2026-12-14",
+"issuer": "Telefonaktiebolaget LM Ericsson",
+"prev": 2.83,
+"changed": "2026-12-15"
+},
 "Dometic": {
 "pct": 3.39,
 "date": "2026-12-14",
@@ -14177,11 +14627,39 @@
 "prev": 3.29,
 "changed": "2026-12-15"
 },
+"Addtech B": {
+"pct": 2.42,
+"date": "2026-12-14",
+"issuer": "Addtech AB",
+"prev": 2.32,
+"changed": "2026-12-15"
+},
+"G5 Entertainment": {
+"pct": 0.49,
+"date": "2026-12-01",
+"issuer": "G5 Entertainment AB (publ)",
+"prev": 0.68,
+"changed": "2026-12-15"
+},
+"Bonesupport": {
+"pct": 3.1,
+"date": "2026-12-14",
+"issuer": "BONESUPPORT HOLDING AB",
+"prev": 3.2,
+"changed": "2026-12-15"
+},
 "Invisio": {
 "pct": 6.93,
 "date": "2026-12-14",
 "issuer": "INVISIO AB",
 "prev": 7.03,
+"changed": "2026-12-15"
+},
+"Elekta B": {
+"pct": 15.37,
+"date": "2026-12-14",
+"issuer": "Elekta AB (publ)",
+"prev": 15.29,
 "changed": "2026-12-15"
 },
 "Maha Energy": {
@@ -14205,6 +14683,13 @@
 "prev": 4.9,
 "changed": "2026-12-15"
 },
+"Raysearch Laboratories": {
+"pct": 7.83,
+"date": "2026-12-14",
+"issuer": "RaySearch Laboratories AB (publ)",
+"prev": 8.12,
+"changed": "2026-12-15"
+},
 "SBB B": {
 "pct": 13.85,
 "date": "2026-12-14",
@@ -14226,11 +14711,39 @@
 "prev": 9.5,
 "changed": "2026-12-15"
 },
-"Ericsson B": {
-"pct": 2.83,
+"Hacksaw": {
+"pct": 6.5,
 "date": "2026-12-14",
-"issuer": "Telefonaktiebolaget LM Ericsson",
-"prev": 2.84,
+"issuer": "Hacksaw AB",
+"prev": 6.48,
+"changed": "2026-12-15"
+},
+"Vnv Global": {
+"pct": 0.49,
+"date": "2026-12-14",
+"issuer": "VNV Global AB (publ)",
+"prev": 0.39,
+"changed": "2026-12-15"
+},
+"Munters": {
+"pct": 7.52,
+"date": "2026-12-14",
+"issuer": "Munters Group AB",
+"prev": 7.53,
+"changed": "2026-12-15"
+},
+"Xvivo Perfusion": {
+"pct": 9.22,
+"date": "2026-12-14",
+"issuer": "Xvivo Perfusion Aktiebolag",
+"prev": 9.34,
+"changed": "2026-12-15"
+},
+"AAK": {
+"pct": 7.71,
+"date": "2026-12-14",
+"issuer": "AAK AB (publ)",
+"prev": 7.58,
 "changed": "2026-12-15"
 },
 "Volvo Car B": {
@@ -14240,6 +14753,20 @@
 "prev": 4.23,
 "changed": "2026-12-15"
 },
+"Immunovia": {
+"pct": 2.76,
+"date": "2026-12-14",
+"issuer": "Immunovia AB (publ)",
+"prev": 3.25,
+"changed": "2026-12-15"
+},
+"Jm": {
+"pct": 11.38,
+"date": "2026-12-14",
+"issuer": "JM AB",
+"prev": 11.26,
+"changed": "2026-12-15"
+},
 "Billerud": {
 "pct": 1.78,
 "date": "2026-12-11",
@@ -14247,18 +14774,25 @@
 "prev": 1.68,
 "changed": "2026-12-15"
 },
+"Holmen B": {
+"pct": 1.96,
+"date": "2026-12-11",
+"issuer": "Holmen Aktiebolag",
+"prev": 1.81,
+"changed": "2026-12-15"
+},
+"Balder B": {
+"pct": 3.57,
+"date": "2026-12-10",
+"issuer": "Fastighets AB Balder",
+"prev": 3.67,
+"changed": "2026-12-15"
+},
 "Stillfront": {
 "pct": 2.53,
 "date": "2026-12-11",
 "issuer": "Stillfront Group AB (publ)",
 "prev": 2.63,
-"changed": "2026-12-15"
-},
-"Intrum": {
-"pct": 10.32,
-"date": "2026-12-14",
-"issuer": "Intrum AB",
-"prev": 10.18,
 "changed": "2026-12-15"
 },
 "Rusta": {
@@ -14327,13 +14861,6 @@
 "prev": 6.94,
 "changed": "2026-12-15"
 },
-"Immunovia": {
-"pct": 3.25,
-"date": "2026-12-14",
-"issuer": "Immunovia AB (publ)",
-"prev": 3.03,
-"changed": "2026-12-15"
-},
 "Skf Vertevo": {
 "pct": 4.18,
 "date": "2026-12-14",
@@ -14377,20 +14904,6 @@
 "date": "2026-12-11",
 "issuer": "Hexatronic Group AB",
 "prev": 10.79,
-"changed": "2026-12-14"
-},
-"Munters": {
-"pct": 7.53,
-"date": "2026-12-11",
-"issuer": "Munters Group AB",
-"prev": 0.58,
-"changed": "2026-12-14"
-},
-"Bonesupport": {
-"pct": 3.2,
-"date": "2026-12-11",
-"issuer": "BONESUPPORT HOLDING AB",
-"prev": 0.68,
 "changed": "2026-12-14"
 },
 "Synact Pharma": {
@@ -14445,13 +14958,6 @@
 "prev": 0.36,
 "changed": "2026-12-14"
 },
-"Raysearch Laboratories": {
-"pct": 8.12,
-"date": "2026-12-11",
-"issuer": "RaySearch Laboratories AB (publ)",
-"prev": 0.54,
-"changed": "2026-12-14"
-},
 "Bioinvent International": {
 "pct": 2.88,
 "date": "2026-12-11",
@@ -14473,24 +14979,12 @@
 "prev": 0.55,
 "changed": "2026-12-14"
 },
-"Avanza Bank": {
-"pct": 5.5,
-"date": "2026-12-11",
-"issuer": "Avanza Bank Holding AB",
-"prev": 8.55,
-"changed": "2026-12-14"
-},
 "Fabege": {
 "pct": 1.68,
 "date": "2026-12-11",
 "issuer": "Fabege AB",
 "prev": 5.67,
 "changed": "2026-12-14"
-},
-"Xvivo Perfusion": {
-"pct": 9.34,
-"date": "2026-12-11",
-"issuer": "Xvivo Perfusion Aktiebolag"
 },
 "Catena": {
 "pct": 3.2,
@@ -14519,13 +15013,6 @@
 "issuer": "Boule Diagnostics AB",
 "prev": 0.11,
 "changed": "2026-12-14"
-},
-"Hacksaw": {
-"pct": 6.48,
-"date": "2026-12-11",
-"issuer": "Hacksaw AB",
-"prev": 6.5,
-"changed": "2026-12-15"
 },
 "Cereno Scientific": {
 "pct": 1.66,
@@ -14591,13 +15078,6 @@
 "date": "2026-12-11",
 "issuer": "Sandvik Aktiebolag",
 "prev": 0.99,
-"changed": "2026-12-14"
-},
-"SSAB B": {
-"pct": 3.22,
-"date": "2026-12-11",
-"issuer": "SSAB AB",
-"prev": 1.82,
 "changed": "2026-12-14"
 },
 "Swedish Logistic Property": {
@@ -14678,13 +15158,6 @@
 "date": "2026-12-11",
 "issuer": "Ovzon AB (publ)",
 "prev": 0.29,
-"changed": "2026-12-14"
-},
-"Addtech B": {
-"pct": 2.32,
-"date": "2026-12-11",
-"issuer": "Addtech AB",
-"prev": 2.15,
 "changed": "2026-12-14"
 },
 "L E Lundbergföretagen": {
@@ -14802,13 +15275,6 @@
 "prev": 0.2,
 "changed": "2026-12-14"
 },
-"Jm": {
-"pct": 11.26,
-"date": "2026-12-10",
-"issuer": "JM AB",
-"prev": 15.3,
-"changed": "2026-12-14"
-},
 "Fagerhult": {
 "pct": 0.93,
 "date": "2026-12-10",
@@ -14834,13 +15300,6 @@
 "pct": 2.82,
 "date": "2026-12-10",
 "issuer": "Apotea AB (publ)"
-},
-"Elekta B": {
-"pct": 15.29,
-"date": "2026-12-10",
-"issuer": "Elekta AB (publ)",
-"prev": 15.37,
-"changed": "2026-12-15"
 },
 "Grangex": {
 "pct": 0.84,
@@ -14912,13 +15371,6 @@
 "issuer": "Creades AB (publ)",
 "prev": 0.48,
 "changed": "2026-12-14"
-},
-"Balder B": {
-"pct": 3.67,
-"date": "2026-12-10",
-"issuer": "Fastighets AB Balder",
-"prev": 3.57,
-"changed": "2026-12-15"
 },
 "Svolder": {
 "pct": 2.14,
@@ -14998,13 +15450,6 @@
 "pct": 0.3,
 "date": "2026-12-10",
 "issuer": "SeaTwirl AB (publ)"
-},
-"AAK": {
-"pct": 7.58,
-"date": "2026-12-09",
-"issuer": "AAK AB (publ)",
-"prev": 1.68,
-"changed": "2026-12-14"
 },
 "Asmodee": {
 "pct": 0.21,
@@ -15326,13 +15771,6 @@
 "prev": 1.07,
 "changed": "2026-12-14"
 },
-"Holmen B": {
-"pct": 1.81,
-"date": "2026-12-07",
-"issuer": "Holmen Aktiebolag",
-"prev": 2.6,
-"changed": "2026-12-14"
-},
 "Atlas Copco A": {
 "pct": 0.7,
 "date": "2026-11-16",
@@ -15604,13 +16042,6 @@
 "prev": 0.19,
 "changed": "2026-12-14"
 },
-"G5 Entertainment": {
-"pct": 0.68,
-"date": "2026-12-01",
-"issuer": "G5 Entertainment AB (publ)",
-"prev": 1.49,
-"changed": "2026-12-14"
-},
 "B3 Consulting": {
 "pct": 0.19,
 "date": "2026-12-01",
@@ -15774,13 +16205,6 @@
 "issuer": "Net Insight AB",
 "prev": 0.1,
 "changed": "2026-12-14"
-},
-"Vnv Global": {
-"pct": 0.39,
-"date": "2026-11-24",
-"issuer": "VNV Global AB (publ)",
-"prev": 0.49,
-"changed": "2026-12-15"
 },
 "Investment Öresund": {
 "pct": 0.55,
@@ -16308,6 +16732,150 @@
 }
 },
 "shortChanges": [
+{
+"id": "9c49f2c49b7a",
+"name": "Balder B",
+"from": 3.67,
+"to": 3.57,
+"date": "2026-12-10",
+"seen": "2026-12-15T11:03:47Z"
+},
+{
+"id": "1d53a2ca5277",
+"name": "Holmen B",
+"from": 1.81,
+"to": 1.96,
+"date": "2026-12-11",
+"seen": "2026-12-15T11:03:47Z"
+},
+{
+"id": "a2417999e062",
+"name": "Jm",
+"from": 11.26,
+"to": 11.38,
+"date": "2026-12-14",
+"seen": "2026-12-15T11:03:47Z"
+},
+{
+"id": "27b612e3eb72",
+"name": "Immunovia",
+"from": 3.25,
+"to": 2.76,
+"date": "2026-12-14",
+"seen": "2026-12-15T11:03:47Z"
+},
+{
+"id": "c2e87ae3e7ae",
+"name": "AAK",
+"from": 7.58,
+"to": 7.71,
+"date": "2026-12-14",
+"seen": "2026-12-15T11:03:47Z"
+},
+{
+"id": "09ee41730708",
+"name": "Xvivo Perfusion",
+"from": 9.34,
+"to": 9.22,
+"date": "2026-12-14",
+"seen": "2026-12-15T11:03:47Z"
+},
+{
+"id": "36a095e2815d",
+"name": "Munters",
+"from": 7.53,
+"to": 7.52,
+"date": "2026-12-14",
+"seen": "2026-12-15T11:03:47Z"
+},
+{
+"id": "9e449c843841",
+"name": "Vnv Global",
+"from": 0.39,
+"to": 0.49,
+"date": "2026-12-14",
+"seen": "2026-12-15T11:03:47Z"
+},
+{
+"id": "fd32da5f0df5",
+"name": "Hacksaw",
+"from": 6.48,
+"to": 6.5,
+"date": "2026-12-14",
+"seen": "2026-12-15T11:03:47Z"
+},
+{
+"id": "c118f49c4297",
+"name": "Raysearch Laboratories",
+"from": 8.12,
+"to": 7.83,
+"date": "2026-12-14",
+"seen": "2026-12-15T11:03:47Z"
+},
+{
+"id": "111caf1a0ef7",
+"name": "Elekta B",
+"from": 15.29,
+"to": 15.37,
+"date": "2026-12-14",
+"seen": "2026-12-15T11:03:47Z"
+},
+{
+"id": "97aae5a0eb00",
+"name": "Bonesupport",
+"from": 3.2,
+"to": 3.1,
+"date": "2026-12-14",
+"seen": "2026-12-15T11:03:47Z"
+},
+{
+"id": "b87f6a1d7110",
+"name": "G5 Entertainment",
+"from": 0.68,
+"to": 0.49,
+"date": "2026-12-01",
+"seen": "2026-12-15T11:03:47Z"
+},
+{
+"id": "c6e4e7aae2f3",
+"name": "Addtech B",
+"from": 2.32,
+"to": 2.42,
+"date": "2026-12-14",
+"seen": "2026-12-15T11:03:47Z"
+},
+{
+"id": "d32511b75ba8",
+"name": "Ericsson B",
+"from": 2.83,
+"to": 2.77,
+"date": "2026-12-14",
+"seen": "2026-12-15T11:03:47Z"
+},
+{
+"id": "aed329e49585",
+"name": "SSAB B",
+"from": 3.22,
+"to": 3.05,
+"date": "2026-12-11",
+"seen": "2026-12-15T11:03:47Z"
+},
+{
+"id": "dce3f619b234",
+"name": "Avanza Bank",
+"from": 5.5,
+"to": 5.61,
+"date": "2026-12-14",
+"seen": "2026-12-15T11:03:47Z"
+},
+{
+"id": "2e3b6b899d34",
+"name": "Intrum",
+"from": 10.32,
+"to": 10.51,
+"date": "2026-12-14",
+"seen": "2026-12-15T11:03:47Z"
+},
 {
 "id": "aca3fce10dcf",
 "name": "Vnv Global",
@@ -18563,150 +19131,6 @@
 "to": 2.93,
 "date": "2026-12-11",
 "seen": "2026-12-14T23:23:12Z"
-},
-{
-"id": "3654473bd347",
-"name": "Nibe Industrier",
-"from": 3.86,
-"to": 6.18,
-"date": "2026-12-11",
-"seen": "2026-12-14T23:23:12Z"
-},
-{
-"id": "fbd7d7d8ccc5",
-"name": "Byggmax",
-"from": 2.33,
-"to": 0.44,
-"date": "2026-12-14",
-"seen": "2026-12-14T23:23:12Z"
-},
-{
-"id": "496a0a5aee75",
-"name": "Strax",
-"from": 0.24,
-"to": 0.2,
-"date": "2020-03-13",
-"seen": "2026-12-14T21:32:28Z"
-},
-{
-"id": "0bd02b1f3c91",
-"name": "Recipharm",
-"from": 0.17,
-"to": 0.37,
-"date": "2020-08-07",
-"seen": "2026-12-14T21:32:28Z"
-},
-{
-"id": "989e0eb6bb66",
-"name": "Nobina",
-"from": 0.21,
-"to": 0.33,
-"date": "2020-08-12",
-"seen": "2026-12-14T21:32:28Z"
-},
-{
-"id": "f487d436a1a9",
-"name": "Alimak",
-"from": 1.01,
-"to": 0.1,
-"date": "2021-01-12",
-"seen": "2026-12-14T21:32:28Z"
-},
-{
-"id": "a6b1144bb5c4",
-"name": "Troax",
-"from": 1.85,
-"to": 0.19,
-"date": "2021-02-22",
-"seen": "2026-12-14T21:32:28Z"
-},
-{
-"id": "3c2d426c121e",
-"name": "Index Pharmaceuticals",
-"from": 0.1,
-"to": 0.21,
-"date": "2021-03-04",
-"seen": "2026-12-14T21:32:28Z"
-},
-{
-"id": "8b0c7da633f9",
-"name": "Duni",
-"from": 1.5,
-"to": 0.2,
-"date": "2021-03-09",
-"seen": "2026-12-14T21:32:28Z"
-},
-{
-"id": "477e39370c28",
-"name": "Rejlers",
-"from": 2.03,
-"to": 0.1,
-"date": "2021-03-10",
-"seen": "2026-12-14T21:32:28Z"
-},
-{
-"id": "08f8b67b6da6",
-"name": "Sensys Gatso",
-"from": 0.1,
-"to": 0.23,
-"date": "2021-03-19",
-"seen": "2026-12-14T21:32:28Z"
-},
-{
-"id": "54924a13ce43",
-"name": "AFRY",
-"from": 0.49,
-"to": 0.19,
-"date": "2021-03-30",
-"seen": "2026-12-14T21:32:28Z"
-},
-{
-"id": "d75936ffa2ae",
-"name": "Klövern",
-"from": 0.18,
-"to": 0.52,
-"date": "2021-04-09",
-"seen": "2026-12-14T21:32:28Z"
-},
-{
-"id": "fabfab137e2c",
-"name": "Nelly",
-"from": 0.38,
-"to": 0.19,
-"date": "2021-04-26",
-"seen": "2026-12-14T21:32:28Z"
-},
-{
-"id": "9e46f3973be0",
-"name": "Medivir",
-"from": 1.0,
-"to": 0.19,
-"date": "2021-05-31",
-"seen": "2026-12-14T21:32:28Z"
-},
-{
-"id": "d23952aa681f",
-"name": "Mycronic",
-"from": 0.84,
-"to": 0.64,
-"date": "2021-07-08",
-"seen": "2026-12-14T21:32:28Z"
-},
-{
-"id": "156cc1120f7e",
-"name": "Attendo",
-"from": 0.38,
-"to": 1.14,
-"date": "2021-07-15",
-"seen": "2026-12-14T21:32:28Z"
-},
-{
-"id": "5bd281e9c865",
-"name": "Collector",
-"from": 0.22,
-"to": 0.77,
-"date": "2021-08-10",
-"seen": "2026-12-14T21:32:28Z"
 }
 ],
 "analystCounts": {
@@ -19221,6 +19645,6 @@
 "sell": 0
 }
 },
-"fiAt": "2026-12-15T10:48:45Z",
-"checked": "2026-12-15T10:00:00Z"
+"fiAt": "2026-12-15T11:03:47Z",
+"checked": "2026-12-15T11:00:00Z"
 }
