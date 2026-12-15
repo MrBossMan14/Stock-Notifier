@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-15T14:31:28Z",
+"updated": "2026-12-15T14:36:30Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -7,17 +7,33 @@
 "realtid": "ok 10 from https://www.realtid.se/feed/",
 "affarsvarlden": "HTTPError: HTTP Error 404: Not Found (https://www.affarsvarlden.se/rss)",
 "borsvarlden": "HTTPError: HTTP Error 404: Not Found (https://borsvarlden.com/feed.xml)",
-"gnews-ratings": "ok 15 from https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-target": "ok 12 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-upgrade": "HTTPError: HTTP Error 429: Too Many Requests (https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv)",
+"gnews-ratings": "ok 16 from https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-target": "ok 11 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-upgrade": "ok 10 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-cover": "ok 10 from https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-market": "HTTPError: HTTP Error 429: Too Many Requests (https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv)",
+"gnews-market": "ok 32 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
-"yahoo": "ok 18",
-"fi-insiders": "ok 50",
-"fi-shorts": "ok 331"
+"yahoo": "ok 18"
 },
 "news": [
+{
+"id": "fa0b84fff91c",
+"title": "Strategen spår tomterally – och utbrott i AstraZeneca",
+"url": "https://www.placera.se/nyheter/strategen-spar-tomterally-och-utbrott-i-astrazeneca-2026-12-15",
+"source": "Placera",
+"sourceId": "placera",
+"time": "2026-12-15T14:34:52Z",
+"seen": "2026-12-15T14:36:30Z",
+"companies": [
+"AstraZeneca"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"AstraZeneca": 0
+}
+},
 {
 "id": "b500de4a114e",
 "title": "Barclays sänker sektorsynen på europeiska verkstadsbolag – nedgraderar nio aktier",
@@ -63,6 +79,38 @@
 "effects": {}
 },
 {
+"id": "90236828735a",
+"title": "Ät som Nicky Hilton – här är Sveriges dyraste hummersallad",
+"url": "https://www.realtid.se/perfectweekend/at-som-nicky-hilton-har-ar-sveriges-dyraste-hummersallad/",
+"source": "Realtid (Finwire)",
+"sourceId": "realtid",
+"time": "2026-12-15T14:25:23Z",
+"seen": "2026-12-15T14:36:30Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {}
+},
+{
+"id": "b8f1a1568a3d",
+"title": "Enterprise Technology and Services Market Forecast to Grow from $1.47 Trillion (2026) to $2.07 Trillion by 2030, Profiling Microsoft, IBM, Accenture & 25 Other Key Players",
+"url": "https://finance.yahoo.com/technology/articles/enterprise-technology-services-market-forecast-142500347.html?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-15T14:25:00Z",
+"seen": "2026-12-15T14:36:30Z",
+"companies": [
+"Microsoft"
+],
+"kind": "news",
+"cause": "Outlook",
+"effect": 0,
+"effects": {
+"Microsoft": 0
+}
+},
+{
 "id": "d2fb20ea0e8a",
 "title": "Elizabeth Warren granskar Doordashs miljardbud på Instacart – WSJ",
 "url": "https://www.placera.se/telegram/doordash-elizabeth-warren-granskar-doordashs-miljardbud-pa-instacart-wsj-20261215",
@@ -101,6 +149,60 @@
 }
 },
 {
+"id": "7caa4b14bbbe",
+"title": "SLOPAR MÅL OM EBIT PÅ MINST 170 MLN KR VID UTGÅNG 2027 (NY)",
+"url": "https://www.placera.se/telegram/enzymatica-slopar-mal-om-ebit-pa-minst-170-mln-kr-vid-utgang-2027-ny-20261215",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-15T14:20:40Z",
+"seen": "2026-12-15T14:36:30Z",
+"companies": [
+"Enzymatica"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Enzymatica": 0
+}
+},
+{
+"id": "2c9b39306351",
+"title": "NVIDIA’s Earnings Aren’t the Problem—It’s the Growing Cost of Lost Trust",
+"url": "https://www.marketbeat.com/articles/nvidias-earnings-arent-the-problemits-the-growing-cost-of-lost-trust/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-15T14:20:00Z",
+"seen": "2026-12-15T14:36:30Z",
+"companies": [
+"Nvidia"
+],
+"kind": "news",
+"cause": "Quarterly report",
+"effect": 0,
+"effects": {
+"Nvidia": 0
+}
+},
+{
+"id": "fea88284e508",
+"title": "‘I Think This Stock Would Soar’ if Jensen Huang Steps Aside as CEO, Says Jim Cramer. NVIDIA Has Tumbled 24% in a Month. Here’s What It Means for a 65-Year-Old With $200,000 in NVIDIA",
+"url": "https://247wallst.com/investing/2026/12/15/i-think-this-stock-would-soar-if-jensen-huang-steps-aside-as-ceo-says-jim-cramer-nvidia-has-tumbled-24-in-a-month-heres-what-it-means-for-a-65-year-old-with-200000-in-nvidia/?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-15T14:19:54Z",
+"seen": "2026-12-15T14:36:30Z",
+"companies": [
+"Nvidia"
+],
+"kind": "news",
+"cause": "Management change",
+"effect": 0,
+"effects": {
+"Nvidia": 0
+}
+},
+{
 "id": "2e9a00e90bc7",
 "title": "Energiministern öppnar för att utvidga elstöd till företag efter kritik – Di",
 "url": "https://www.placera.se/telegram/energiministern-oppnar-for-att-utvidga-elstod-till-foretag-efter-kritik-di-20261215",
@@ -113,6 +215,42 @@
 "cause": "News",
 "effect": 0,
 "effects": {}
+},
+{
+"id": "2b00b4dcad2d",
+"title": "AVYTTRAD VERKSAMHET FÅR MÖJLIGHET NÅ SIN FULLA POTENTIAL",
+"url": "https://www.placera.se/telegram/skf-avyttrad-verksamhet-far-mojlighet-na-sin-fulla-potential-pc-20261215",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-15T14:18:10Z",
+"seen": "2026-12-15T14:36:30Z",
+"companies": [
+"SKF B"
+],
+"kind": "news",
+"cause": "Deal or takeover",
+"effect": 0,
+"effects": {
+"SKF B": 0
+}
+},
+{
+"id": "d12395f98195",
+"title": "$10,000 in Amazon Stock vs. $10,000 in Eli Lilly: Which Could Be Worth More by 2030?",
+"url": "https://247wallst.com/investing/2026/12/15/10000-in-amazon-stock-vs-10000-in-eli-lilly-which-could-be-worth-more-by-2030/?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-15T14:17:48Z",
+"seen": "2026-12-15T14:36:30Z",
+"companies": [
+"Amazon"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Amazon": 0
+}
 },
 {
 "id": "0d0ec40f4291",
@@ -206,6 +344,26 @@
 "effect": 0,
 "effects": {
 "Tesla": 0
+}
+},
+{
+"id": "eee73600720e",
+"title": "Nvidia Gives Amazon Nearly a Year to Pay for AI Chips",
+"url": "https://finance.yahoo.com/technology/ai/articles/nvidia-gives-amazon-nearly-pay-141251231.html?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-15T14:12:51Z",
+"seen": "2026-12-15T14:36:30Z",
+"companies": [
+"Nvidia",
+"Amazon"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Nvidia": 0,
+"Amazon": 0
 }
 },
 {
@@ -1636,6 +1794,20 @@
 "sourceId": "placera",
 "time": "2026-12-15T12:28:22Z",
 "seen": "2026-12-15T12:29:02Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {}
+},
+{
+"id": "d57fc50e8d3c",
+"title": "Förvaltaren om Astras fetmaköp: Passar portföljen",
+"url": "https://www.placera.se/nyheter/forvaltaren-om-astras-fetmakop-passar-astras-befintliga-portfolj-2026-12-15",
+"source": "Placera",
+"sourceId": "placera",
+"time": "2026-12-15T12:28:22Z",
+"seen": "2026-12-15T14:36:30Z",
 "companies": [],
 "kind": "news",
 "cause": "News",
@@ -6795,160 +6967,6 @@
 "effect": 0,
 "effects": {
 "Webrock Ventures": 0
-}
-},
-{
-"id": "be0cc67c9719",
-"title": "Länsförsäkringar lanserar ny lösning för tjänstepension",
-"url": "https://www.placera.se/telegram/lansforsakringar-lanserar-ny-losning-for-tjanstepension-20261215",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-15T06:19:42Z",
-"seen": "2026-12-15T06:22:00Z",
-"companies": [],
-"kind": "news",
-"cause": "Approval or launch",
-"effect": 1,
-"effects": {}
-},
-{
-"id": "3c256ac84ff8",
-"title": "USA och Indien ingår handelsavtal värt över 500 miljarder dollar",
-"url": "https://www.placera.se/telegram/usa-och-indien-ingar-handelsavtal-vart-over-500-miljarder-dollar-20261215",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-15T06:19:11Z",
-"seen": "2026-12-15T06:22:00Z",
-"companies": [],
-"kind": "news",
-"cause": "New order",
-"effect": 1,
-"effects": {}
-},
-{
-"id": "546e971e2460",
-"title": "Svaga Kinasiffror och AI-press sänker Asienbörsena",
-"url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNU3BhQWdIckkwZlBieThaOVMxR196NEtqTmY4Ym02ZEJ0T3FXMG9hSTVCeGhDb0tuME1rWWJWOEVQMmFJUGZNRnJRZW9lM0d4ZVpzdG1sNDJLT1pRTkFsSFRET0UxU19QNE1JekVrYzFXc2o1aWwwVzFlU0pFRm9xZElDUEdpSjFGVVBjbWQxMGo?oc=5",
-"source": "Affärsvärlden",
-"sourceId": "gnews-ratings",
-"time": "2026-12-15T06:17:45Z",
-"seen": "2026-12-15T12:18:50Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": -1,
-"effects": {}
-},
-{
-"id": "e6f9754bcd0c",
-"title": "Samtliga tillfrågade räknar med oförändrad styrränta i december – SEB-enkät",
-"url": "https://www.placera.se/telegram/samtliga-tillfragade-raknar-med-oforandrad-styrranta-i-december-seb-enkat-20261215",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-15T06:17:43Z",
-"seen": "2026-12-15T06:22:00Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {}
-},
-{
-"id": "7a391db96d00",
-"title": "DNB Carnegie sänker riktkursen för Hiab till 53 euro (55), upprepar behåll",
-"url": "https://www.placera.se/telegram/hiab-dnb-carnegie-sanker-riktkursen-for-hiab-till-53-euro-55-upprepar-behall-20261215",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-15T06:17:40Z",
-"seen": "2026-12-15T06:22:00Z",
-"companies": [
-"Hiab"
-],
-"summary": "DNB Carnegie lowered its Hiab target to 53 EUR from 55 EUR and still says hold.",
-"kind": "rating"
-},
-{
-"id": "661f2f777790",
-"title": "Svaga Kina-siffror tynger Asien-börser",
-"url": "https://www.placera.se/nyheter/svaga-kina-siffror-tynger-asien-borser-2026-12-15",
-"source": "Placera",
-"sourceId": "placera",
-"time": "2026-12-15T06:16:33Z",
-"seen": "2026-12-15T06:17:06Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": -1,
-"effects": {}
-},
-{
-"id": "6e3042d1480e",
-"title": "Rekordarvode till Goldman Sachs efter Sanofis köp av Insmed",
-"url": "https://www.placera.se/telegram/goldman-sachs-group-rekordarvode-till-goldman-sachs-efter-sanofis-kop-av-insmed-wsj-20261215",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-15T06:15:42Z",
-"seen": "2026-12-15T06:17:06Z",
-"companies": [
-"Goldman Sachs",
-"Sanofi"
-],
-"kind": "news",
-"cause": "News",
-"effect": 1,
-"effects": {
-"Goldman Sachs": 1,
-"Sanofi": 1
-}
-},
-{
-"id": "22c5796762d0",
-"title": "ABB investerar 200 miljoner dollar i europeisk produktion",
-"url": "https://www.placera.se/telegram/abb-abb-investerar-200-miljoner-dollar-i-europeisk-produktion-20261215",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-15T06:13:02Z",
-"seen": "2026-12-15T06:17:06Z",
-"companies": [
-"ABB"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"ABB": 0
-}
-},
-{
-"id": "e222b273d644",
-"title": "DNB Carnegie höjer Volvos riktkurs",
-"url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBhYk81YWVrdDZhR1ZCeVF3cTZ6VnFUMW42VUpXNlU2VkVwOWNpUlE0dExIMnBLRjFmemp6TkVxNXlRR0JGWkNTX0F2d1VYY2Uwa2dFOHhYYjByQnhTYk12WWdYcXphY3c3Q3phZHdkd2F1Yy1QQlZjUGcwdw?oc=5",
-"source": "Affärsvärlden",
-"sourceId": "gnews-ratings",
-"time": "2026-12-15T06:12:38Z",
-"seen": "2026-12-15T06:17:06Z",
-"companies": [],
-"kind": "news",
-"cause": "Analyst view",
-"effect": 1,
-"effects": {}
-},
-{
-"id": "5b45257eb1c2",
-"title": "SEB SÄNKER RIKTKURSEN TILL 12:50 KR (15)",
-"url": "https://www.placera.se/telegram/fagerhult-seb-sanker-riktkursen-till-12-50-kr-15-20261215",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-15T06:12:14Z",
-"seen": "2026-12-15T06:32:01Z",
-"companies": [
-"Fagerhult"
-],
-"kind": "news",
-"cause": "Analyst view",
-"effect": -1,
-"effects": {
-"Fagerhult": -1
 }
 }
 ],
