@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-15T20:39:57Z",
+"updated": "2026-12-15T21:41:04Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -7,17 +7,245 @@
 "realtid": "ok 10 from https://www.realtid.se/feed/",
 "affarsvarlden": "HTTPError: HTTP Error 404: Not Found (https://www.affarsvarlden.se/rss)",
 "borsvarlden": "HTTPError: HTTP Error 404: Not Found (https://borsvarlden.com/feed.xml)",
-"gnews-ratings": "ok 14 from https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-target": "ok 12 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-ratings": "HTTPError: HTTP Error 429: Too Many Requests (https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv)",
+"gnews-target": "HTTPError: HTTP Error 429: Too Many Requests (https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv)",
 "gnews-upgrade": "ok 10 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-cover": "ok 10 from https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-market": "ok 34 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
-"yahoo": "ok 17",
+"yahoo": "ok 20",
 "fi-insiders": "ok 50",
 "fi-shorts": "ok 331"
 },
 "news": [
+{
+"id": "fbd07b4987e8",
+"title": "Why the creators of Apple iOS Shortcuts left to create OpenAI's Skydive",
+"url": "https://finance.yahoo.com/video/why-the-creators-of-apple-ios-shortcuts-left-to-create-openais-skydive-213336900.html?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-15T21:33:36Z",
+"seen": "2026-12-15T21:41:04Z",
+"companies": [
+"Apple"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Apple": 0
+}
+},
+{
+"id": "e8ad686e3af0",
+"title": "Five Resilient Dow Jones Stocks Flash A Warning As Nvidia Hits New Low",
+"url": "https://finance.yahoo.com/m/99ec9b08-e9e8-3c8b-a37d-90f2082aebf8/five-resilient-dow-jones.html?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-15T21:25:43Z",
+"seen": "2026-12-15T21:41:04Z",
+"companies": [
+"Nvidia"
+],
+"kind": "news",
+"cause": "News",
+"effect": -1,
+"effects": {
+"Nvidia": -1
+}
+},
+{
+"id": "87a411f4920b",
+"title": "Prediction: Amazon Stock Will Be Worth This Much by the End of 2027",
+"url": "https://www.fool.com/investing/2026/12/15/prediction-amazon-stock-worth-this-much-by-end-2027/?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-15T21:24:01Z",
+"seen": "2026-12-15T21:41:04Z",
+"companies": [
+"Amazon"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Amazon": 0
+}
+},
+{
+"id": "3728605af7b8",
+"title": "Musk Thanks the EU, Which “Voted Overwhelmingly” to Approve FSD. Is Europe Worth $1 Billion a Year to Tesla?",
+"url": "https://www.tikr.com/blog/musk-thanks-the-eu-which-voted-overwhelmingly-to-approve-fsd-is-europe-worth-1-billion-a-year-to-tesla?ref=yahoofinance&tlnk=yf-261215-jh27r7h3&.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-15T21:20:45Z",
+"seen": "2026-12-15T21:41:04Z",
+"companies": [
+"Tesla"
+],
+"kind": "news",
+"cause": "News",
+"effect": 1,
+"effects": {
+"Tesla": 1
+}
+},
+{
+"id": "11b2cfc148e2",
+"title": "Is Tesla Stock a Smart Buy After Its Failed SpaceX Merger?",
+"url": "https://www.fool.com/investing/2026/12/15/is-tesla-stock-a-smart-buy-after-its-failed-spacex-merger/?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-15T21:15:01Z",
+"seen": "2026-12-15T21:41:04Z",
+"companies": [
+"Tesla"
+],
+"kind": "news",
+"cause": "Deal or takeover",
+"effect": 0,
+"effects": {
+"Tesla": 0
+}
+},
+{
+"id": "2a3ddb59a24b",
+"title": "Microsoft Copilot hits 80M weekly users, more than doubling YoY",
+"url": "https://finance.yahoo.com/technology/ai/articles/microsoft-copilot-hits-80m-weekly-211322614.html?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-15T21:13:22Z",
+"seen": "2026-12-15T21:41:04Z",
+"companies": [
+"Microsoft"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Microsoft": 0
+}
+},
+{
+"id": "a717061e9242",
+"title": "BÖRSNEDGÅNGEN TILLTOG VID STÄNGNING, S&P 500 -1,3%",
+"url": "https://www.placera.se/telegram/new-york-borsnedgangen-tilltog-vid-stangning-s-p-500-1-3-20261215",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-15T21:06:01Z",
+"seen": "2026-12-15T21:41:04Z",
+"companies": [
+"Meta Platforms",
+"Merck \\u0026 Co",
+"Broadcom",
+"Oracle",
+"Microsoft",
+"Anthropic",
+"American Express",
+"Tesla",
+"Nvidia",
+"Alphabet",
+"Alphabet Pref A",
+"Anthropic PBC",
+"Amazon",
+"Apple",
+"Pfizer",
+"Alphabet Pref B"
+],
+"kind": "news",
+"cause": "News",
+"effect": -1,
+"effects": {
+"Meta Platforms": -1,
+"Merck \\u0026 Co": -1,
+"Broadcom": -1,
+"Oracle": -1,
+"Microsoft": -1,
+"Anthropic": -1,
+"American Express": -1,
+"Tesla": -1,
+"Nvidia": -1,
+"Alphabet": -1,
+"Alphabet Pref A": -1,
+"Anthropic PBC": -1,
+"Amazon": -1,
+"Apple": -1,
+"Pfizer": -1,
+"Alphabet Pref B": -1
+}
+},
+{
+"id": "0aa3c8295e7c",
+"title": "Tesla Becomes First Carmaker To Win EU Approval For Self-Driving Software",
+"url": "https://finance.yahoo.com/m/c4b87f47-b6d4-39f4-a79f-dba935b041bb/tesla-becomes-first-carmaker.html?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-15T21:01:50Z",
+"seen": "2026-12-15T21:41:04Z",
+"companies": [
+"Tesla"
+],
+"kind": "news",
+"cause": "Approval or launch",
+"effect": 1,
+"effects": {
+"Tesla": 1
+}
+},
+{
+"id": "c00892688583",
+"title": "Update: US Equity Indexes Drop Amid Sector-Wide Declines as Core Producer Prices Turn Hot, Nvidia Dives",
+"url": "https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-drop-amid-205741294.html?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-15T20:57:41Z",
+"seen": "2026-12-15T21:41:04Z",
+"companies": [
+"Nvidia"
+],
+"kind": "news",
+"cause": "Share move",
+"effect": -1,
+"effects": {
+"Nvidia": -1
+}
+},
+{
+"id": "5c19eb491215",
+"title": "Franklin Templeton Grew Its 13F Portfolio 2.5% to $474 Billion, With Microsoft, Apple and Nvidia on Top",
+"url": "https://247wallst.com/investing/2026/12/15/franklin-templeton-grew-its-13f-portfolio-2-5-to-474-billion-with-microsoft-apple-and-nvidia-on-top/?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-15T20:53:50Z",
+"seen": "2026-12-15T21:41:04Z",
+"companies": [
+"Apple",
+"Microsoft",
+"Nvidia"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Apple": 0,
+"Microsoft": 0,
+"Nvidia": 0
+}
+},
+{
+"id": "59c246b964d3",
+"title": "ZELENSKYJ REDO ATT AVGÅ OM RYSSLAND AVSLUTAR KRIGET",
+"url": "https://www.placera.se/telegram/ukraina-zelenskyj-redo-att-avga-om-ryssland-avslutar-kriget-rtrs-20261215",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-15T20:51:02Z",
+"seen": "2026-12-15T21:41:04Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {}
+},
 {
 "id": "dc1faff85c7a",
 "title": "Tesla CEO Elon Musk Eyes FSD Approval In UK By Q1 2027 After EU Greenlight",
@@ -5350,6 +5578,20 @@
 }
 },
 {
+"id": "2ba05001f94a",
+"title": "Stockholm mot minus trots AI-lättnad i USA",
+"url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPdUdGTjkzWWxsaHY4dGFrbEIwNXZtNUJEVDhIa1IwcmpXSFJBXzM0TkFhdEt0dU44UTlrVmJERUFmUzZZcGlSRjN2TEdERmNCcnNmR2l1YTZ3UmI2RGx5c3E4RktzVUhNMXFUemZZaHRtamJELVp0VDUxUWhNaGRqLUsxSQ?oc=5",
+"source": "EFN",
+"sourceId": "gnews-market",
+"time": "2026-12-15T11:31:08Z",
+"seen": "2026-12-15T21:41:04Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {}
+},
+{
 "id": "3b25afa07410",
 "title": "SAINSBURYS UTSATT FÖR CYBERATTACK",
 "url": "https://www.placera.se/telegram/livsmedel-sainsburys-utsatt-for-cyberattack-20261215",
@@ -6945,224 +7187,6 @@
 "effect": 0,
 "effects": {
 "PulteGroup": 0
-}
-},
-{
-"id": "9d9c80a28b19",
-"title": "Motorola Solutions handlas exklusive utdelning i dag",
-"url": "https://www.placera.se/telegram/motorola-solutions-motorola-solutions-handlas-exklusive-utdelning-i-dag-20261215",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-15T09:31:08Z",
-"seen": "2026-12-15T10:33:28Z",
-"companies": [
-"Motorola Solutions"
-],
-"kind": "news",
-"cause": "Dividend or buyback",
-"effect": 0,
-"effects": {
-"Motorola Solutions": 0
-}
-},
-{
-"id": "ff197d2813dd",
-"title": "Merck & Co handlas exklusive utdelning i dag",
-"url": "https://www.placera.se/telegram/merck-co-merck-co-handlas-exklusive-utdelning-i-dag-20261215",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-15T09:31:07Z",
-"seen": "2026-12-15T10:33:28Z",
-"companies": [
-"Merck \\u0026 Co"
-],
-"kind": "news",
-"cause": "Dividend or buyback",
-"effect": 0,
-"effects": {
-"Merck \\u0026 Co": 0
-}
-},
-{
-"id": "047d81dba9a0",
-"title": "Leidos handlas exklusive utdelning i dag",
-"url": "https://www.placera.se/telegram/leidos-holdings-leidos-handlas-exklusive-utdelning-i-dag-20261215",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-15T09:31:07Z",
-"seen": "2026-12-15T10:33:28Z",
-"companies": [
-"Leidos"
-],
-"kind": "news",
-"cause": "Dividend or buyback",
-"effect": 0,
-"effects": {
-"Leidos": 0
-}
-},
-{
-"id": "7691d4f182f5",
-"title": "Iron Mountain handlas exklusive utdelning i dag",
-"url": "https://www.placera.se/telegram/iron-mountain-iron-mountain-handlas-exklusive-utdelning-i-dag-20261215",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-15T09:31:06Z",
-"seen": "2026-12-15T10:33:28Z",
-"companies": [
-"Iron Mountain"
-],
-"kind": "news",
-"cause": "Dividend or buyback",
-"effect": 0,
-"effects": {
-"Iron Mountain": 0
-}
-},
-{
-"id": "d9deee437eda",
-"title": "HCA Healthcare handlas exklusive utdelning i dag",
-"url": "https://www.placera.se/telegram/hartford-financial-services-group-hca-healthcare-handlas-exklusive-utdelning-i-dag-20261215",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-15T09:31:06Z",
-"seen": "2026-12-15T10:33:28Z",
-"companies": [
-"Hartford Financial Services Group"
-],
-"kind": "news",
-"cause": "Dividend or buyback",
-"effect": 0,
-"effects": {
-"Hartford Financial Services Group": 0
-}
-},
-{
-"id": "68471a51d2be",
-"title": "Gilead Sciences handlas exklusive utdelning i dag",
-"url": "https://www.placera.se/telegram/gilead-sciences-gilead-sciences-handlas-exklusive-utdelning-i-dag-20261215",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-15T09:31:05Z",
-"seen": "2026-12-15T10:33:28Z",
-"companies": [
-"Gilead Sciences"
-],
-"kind": "news",
-"cause": "Dividend or buyback",
-"effect": 0,
-"effects": {
-"Gilead Sciences": 0
-}
-},
-{
-"id": "301f68554876",
-"title": "Ecolab handlas exklusive utdelning i dag",
-"url": "https://www.placera.se/telegram/ecolab-ecolab-handlas-exklusive-utdelning-i-dag-20261215",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-15T09:31:04Z",
-"seen": "2026-12-15T10:33:28Z",
-"companies": [
-"Ecolab"
-],
-"kind": "news",
-"cause": "Dividend or buyback",
-"effect": 0,
-"effects": {
-"Ecolab": 0
-}
-},
-{
-"id": "7b174367f743",
-"title": "Devon Energy handlas exklusive utdelning i dag",
-"url": "https://www.placera.se/telegram/devon-energy-devon-energy-handlas-exklusive-utdelning-i-dag-20261215",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-15T09:31:03Z",
-"seen": "2026-12-15T10:33:28Z",
-"companies": [
-"Devon Energy"
-],
-"kind": "news",
-"cause": "Dividend or buyback",
-"effect": 0,
-"effects": {
-"Devon Energy": 0
-}
-},
-{
-"id": "e35a33eb8a7c",
-"title": "Dominos Pizza handlas exklusive utdelning i dag",
-"url": "https://www.placera.se/telegram/domino-s-pizza-dominos-pizza-handlas-exklusive-utdelning-i-dag-20261215",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-15T09:31:02Z",
-"seen": "2026-12-15T10:33:28Z",
-"companies": [
-"Domino's Pizza"
-],
-"kind": "news",
-"cause": "Dividend or buyback",
-"effect": 0,
-"effects": {
-"Domino's Pizza": 0
-}
-},
-{
-"id": "0fa688530dd2",
-"title": "Digital Realty Trust handlas exklusive utdelning i dag",
-"url": "https://www.placera.se/telegram/digital-realty-trust-digital-realty-trust-handlas-exklusive-utdelning-i-dag-20261215",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-15T09:31:02Z",
-"seen": "2026-12-15T10:33:28Z",
-"companies": [
-"Digital Realty Trust",
-"Digital Realty Trust Inc PR J"
-],
-"kind": "news",
-"cause": "Dividend or buyback",
-"effect": 0,
-"effects": {
-"Digital Realty Trust": 0,
-"Digital Realty Trust Inc PR J": 0
-}
-},
-{
-"id": "db4c6185ae71",
-"title": "Crown Castle handlas exklusive utdelning i dag",
-"url": "https://www.placera.se/telegram/crown-castle-international-crown-castle-handlas-exklusive-utdelning-i-dag-20261215",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-15T09:31:01Z",
-"seen": "2026-12-15T10:33:28Z",
-"companies": [
-"Crown Castle"
-],
-"kind": "news",
-"cause": "Dividend or buyback",
-"effect": 0,
-"effects": {
-"Crown Castle": 0
-}
-},
-{
-"id": "d552cdc7809c",
-"title": "Best Buy handlas exklusive utdelning i dag",
-"url": "https://www.placera.se/telegram/best-buy-best-buy-handlas-exklusive-utdelning-i-dag-20261215",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-15T09:31:00Z",
-"seen": "2026-12-15T10:33:28Z",
-"companies": [
-"Best Buy"
-],
-"kind": "news",
-"cause": "Dividend or buyback",
-"effect": 0,
-"effects": {
-"Best Buy": 0
 }
 }
 ],
@@ -8820,6 +8844,26 @@
 ],
 "insiders": [
 {
+"id": "A004E5801",
+"published": "2026-12-15",
+"company": "Studsvik AB",
+"person": "Andreas Fredrik Pettersson Rohman",
+"role": "CFO",
+"related": false,
+"kind": "Förvärv",
+"action": "bought",
+"instrument": "Studsvik AB",
+"type": "Aktie",
+"date": "2026-12-15",
+"volume": 11921.0,
+"price": 200.44,
+"currency": "SEK",
+"amount": 2389445,
+"status": "",
+"url": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Rapportsammanst%C3%A4llning/Index/A004E580-1?s%C3%B6kfunktion=Insyn",
+"name": "Studsvik"
+},
+{
 "id": "A004E5791",
 "published": "2026-12-15",
 "company": "K-Fast Holding AB *",
@@ -8938,6 +8982,26 @@
 "status": "",
 "url": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Rapportsammanst%C3%A4llning/Index/A004E554-1?s%C3%B6kfunktion=Insyn",
 "name": "Orexo"
+},
+{
+"id": "A004E5801",
+"published": "2026-12-15",
+"company": "Studsvik AB",
+"person": "Andreas Fredrik Pettersson Rohman",
+"role": "CFO",
+"related": false,
+"kind": "Förvärv",
+"action": "bought",
+"instrument": "Studsvik AB",
+"type": "Aktie",
+"date": "2026-12-14",
+"volume": 10000.0,
+"price": 197.24,
+"currency": "SEK",
+"amount": 1972400,
+"status": "",
+"url": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Rapportsammanst%C3%A4llning/Index/A004E580-1?s%C3%B6kfunktion=Insyn",
+"name": "Studsvik"
 },
 {
 "id": "A004E5781",
@@ -9700,6 +9764,26 @@
 "name": "Heba Fastighets"
 },
 {
+"id": "A004E5801",
+"published": "2026-12-15",
+"company": "Studsvik AB",
+"person": "Andreas Fredrik Pettersson Rohman",
+"role": "CFO",
+"related": false,
+"kind": "Förvärv",
+"action": "bought",
+"instrument": "Studsvik AB",
+"type": "Aktie",
+"date": "2026-12-11",
+"volume": 11147.0,
+"price": 191.9686,
+"currency": "SEK",
+"amount": 2139874,
+"status": "",
+"url": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Rapportsammanst%C3%A4llning/Index/A004E580-1?s%C3%B6kfunktion=Insyn",
+"name": "Studsvik"
+},
+{
 "id": "A004E5761",
 "published": "2026-12-15",
 "company": "Arbona AB",
@@ -10078,6 +10162,26 @@
 "status": "",
 "url": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Rapportsammanst%C3%A4llning/Index/A004E555-1?s%C3%B6kfunktion=Insyn",
 "name": "Nordisk Bergteknik"
+},
+{
+"id": "A004E5801",
+"published": "2026-12-15",
+"company": "Studsvik AB",
+"person": "Andreas Fredrik Pettersson Rohman",
+"role": "CFO",
+"related": false,
+"kind": "Förvärv",
+"action": "bought",
+"instrument": "Studsvik AB",
+"type": "Aktie",
+"date": "2026-10-01",
+"volume": 2380.0,
+"price": 210.19,
+"currency": "SEK",
+"amount": 500252,
+"status": "",
+"url": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Rapportsammanst%C3%A4llning/Index/A004E580-1?s%C3%B6kfunktion=Insyn",
+"name": "Studsvik"
 },
 {
 "id": "A004E5431",
@@ -20761,6 +20865,6 @@
 "sell": 0
 }
 },
-"fiAt": "2026-12-15T20:39:57Z",
-"checked": "2026-12-15T20:00:00Z"
+"fiAt": "2026-12-15T21:41:04Z",
+"checked": "2026-12-15T21:00:00Z"
 }
