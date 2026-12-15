@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-15T23:22:20Z",
+"updated": "2026-12-15T23:32:03Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -11,9 +11,11 @@
 "gnews-target": "ok 12 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-upgrade": "ok 9 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-cover": "ok 10 from https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-market": "ok 35 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-market": "ok 36 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
-"yahoo": "ok 18"
+"yahoo": "ok 18",
+"fi-insiders": "ok 50",
+"fi-shorts": "ok 331"
 },
 "news": [
 {
@@ -1014,11 +1016,45 @@
 "sourceId": "placera-wire",
 "time": "2026-12-15T18:34:00Z",
 "seen": "2026-12-15T18:51:31Z",
-"companies": [],
+"companies": [
+"Meta Platforms",
+"Merck \\u0026 Co",
+"Broadcom",
+"Oracle",
+"Microsoft",
+"Anthropic",
+"American Express",
+"Tesla",
+"Nvidia",
+"Alphabet Pref A",
+"Alphabet",
+"Anthropic PBC",
+"Amazon",
+"Apple",
+"Pfizer",
+"Alphabet Pref B"
+],
 "kind": "news",
 "cause": "News",
 "effect": 0,
-"effects": {}
+"effects": {
+"Meta Platforms": 0,
+"Merck \\u0026 Co": 0,
+"Broadcom": 0,
+"Oracle": 0,
+"Microsoft": 0,
+"Anthropic": 0,
+"American Express": 0,
+"Tesla": 0,
+"Nvidia": 0,
+"Alphabet Pref A": 0,
+"Alphabet": 0,
+"Anthropic PBC": 0,
+"Amazon": 0,
+"Apple": 0,
+"Pfizer": 0,
+"Alphabet Pref B": 0
+}
 },
 {
 "id": "8474789e4b38",
@@ -1380,11 +1416,15 @@
 "sourceId": "placera-wire",
 "time": "2026-12-15T17:23:52Z",
 "seen": "2026-12-15T17:38:46Z",
-"companies": [],
+"companies": [
+"Volvo Car B"
+],
 "kind": "news",
 "cause": "News",
 "effect": 0,
-"effects": {}
+"effects": {
+"Volvo Car B": 0
+}
 },
 {
 "id": "abf703ed53aa",
@@ -1909,6 +1949,7 @@
 "Swedencare",
 "Camurus",
 "Atlas Copco A",
+"Volvo Car B",
 "EQT",
 "Besqab",
 "Thule",
@@ -1929,6 +1970,7 @@
 "Swedencare": -1,
 "Camurus": -1,
 "Atlas Copco A": -1,
+"Volvo Car B": -1,
 "EQT": -1,
 "Besqab": -1,
 "Thule": -1,
@@ -2167,13 +2209,15 @@
 "time": "2026-12-15T16:09:40Z",
 "seen": "2026-12-15T16:15:04Z",
 "companies": [
-"Volvo A"
+"Volvo A",
+"Volvo Car B"
 ],
 "kind": "news",
 "cause": "News",
 "effect": 0,
 "effects": {
-"Volvo A": 0
+"Volvo A": 0,
+"Volvo Car B": 0
 }
 },
 {
@@ -2252,11 +2296,15 @@
 "sourceId": "placera-wire",
 "time": "2026-12-15T15:57:17Z",
 "seen": "2026-12-15T16:15:04Z",
-"companies": [],
+"companies": [
+"Volvo Car B"
+],
 "kind": "news",
 "cause": "News",
 "effect": 0,
-"effects": {}
+"effects": {
+"Volvo Car B": 0
+}
 },
 {
 "id": "c06af45966e1",
@@ -2488,11 +2536,15 @@
 "sourceId": "placera-wire",
 "time": "2026-12-15T15:34:54Z",
 "seen": "2026-12-15T15:59:40Z",
-"companies": [],
+"companies": [
+"Elon"
+],
 "kind": "news",
 "cause": "News",
 "effect": 0,
-"effects": {}
+"effects": {
+"Elon": 0
+}
 },
 {
 "id": "8bf229e0750b",
@@ -2556,11 +2608,15 @@
 "sourceId": "placera-wire",
 "time": "2026-12-15T15:29:53Z",
 "seen": "2026-12-15T15:59:40Z",
-"companies": [],
+"companies": [
+"Guldbrev"
+],
 "kind": "news",
 "cause": "Quarterly report",
 "effect": 0,
-"effects": {}
+"effects": {
+"Guldbrev": 0
+}
 },
 {
 "id": "1468e777855b",
@@ -2584,11 +2640,15 @@
 "sourceId": "placera-wire",
 "time": "2026-12-15T15:28:21Z",
 "seen": "2026-12-15T15:59:40Z",
-"companies": [],
+"companies": [
+"Guldbrev"
+],
 "kind": "news",
 "cause": "Quarterly report",
 "effect": 0,
-"effects": {}
+"effects": {
+"Guldbrev": 0
+}
 },
 {
 "id": "bebb0b776d09",
@@ -2703,13 +2763,15 @@
 "time": "2026-12-15T15:13:11Z",
 "seen": "2026-12-15T15:59:40Z",
 "companies": [
-"Volvo A"
+"Volvo A",
+"Volvo Car B"
 ],
 "kind": "news",
 "cause": "News",
 "effect": 1,
 "effects": {
-"Volvo A": 1
+"Volvo A": 1,
+"Volvo Car B": 1
 }
 },
 {
@@ -20831,6 +20893,6 @@
 "sell": 0
 }
 },
-"fiAt": "2026-12-15T23:17:17Z",
+"fiAt": "2026-12-15T23:32:03Z",
 "checked": "2026-12-15T23:00:00Z"
 }
