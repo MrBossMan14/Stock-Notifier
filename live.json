@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-15T14:16:47Z",
+"updated": "2026-12-15T14:21:49Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -7,17 +7,87 @@
 "realtid": "ok 10 from https://www.realtid.se/feed/",
 "affarsvarlden": "HTTPError: HTTP Error 404: Not Found (https://www.affarsvarlden.se/rss)",
 "borsvarlden": "HTTPError: HTTP Error 404: Not Found (https://borsvarlden.com/feed.xml)",
-"gnews-ratings": "ok 15 from https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-ratings": "ok 16 from https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-target": "ok 11 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-upgrade": "ok 10 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-cover": "ok 10 from https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-market": "HTTPError: HTTP Error 429: Too Many Requests (https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv)",
+"gnews-market": "ok 34 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
-"yahoo": "ok 20",
-"fi-insiders": "ok 50",
-"fi-shorts": "ok 331"
+"yahoo": "ok 20"
 },
 "news": [
+{
+"id": "584e2355796c",
+"title": "Guevoura Fund ny publik blankare i Minesto",
+"url": "https://www.placera.se/telegram/minesto-guevoura-fund-ny-publik-blankare-i-minesto-20261215",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-15T14:20:45Z",
+"seen": "2026-12-15T14:21:49Z",
+"companies": [
+"Minesto"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Minesto": 0
+}
+},
+{
+"id": "2e9a00e90bc7",
+"title": "Energiministern öppnar för att utvidga elstöd till företag efter kritik – Di",
+"url": "https://www.placera.se/telegram/energiministern-oppnar-for-att-utvidga-elstod-till-foretag-efter-kritik-di-20261215",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-15T14:19:30Z",
+"seen": "2026-12-15T14:21:49Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {}
+},
+{
+"id": "0d0ec40f4291",
+"title": "Timrå och Sundsvall säger ja till Googles miljardprojekt för AI-datacenter",
+"url": "https://www.placera.se/telegram/alphabet-timra-och-sundsvall-sager-ja-till-googles-miljardprojekt-for-ai-datacenter-dn-20261215",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-15T14:17:39Z",
+"seen": "2026-12-15T14:21:49Z",
+"companies": [
+"Alphabet Pref B",
+"Alphabet",
+"Alphabet Pref A"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Alphabet Pref B": 0,
+"Alphabet": 0,
+"Alphabet Pref A": 0
+}
+},
+{
+"id": "b9bb63c06438",
+"title": "Enzymatica slopar resultatmålet för 2027, sätter inga nya finansiella mål",
+"url": "https://www.placera.se/telegram/enzymatica-enzymatica-slopar-resultatmalet-for-2027-satter-inga-nya-finansiella-mal-20261215",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-15T14:16:21Z",
+"seen": "2026-12-15T14:21:49Z",
+"companies": [
+"Enzymatica"
+],
+"kind": "news",
+"cause": "Quarterly report",
+"effect": 0,
+"effects": {
+"Enzymatica": 0
+}
+},
 {
 "id": "ffcf4fd36952",
 "title": "Tesla gets green light for assisted driving in all 27 EU countries",
@@ -1151,6 +1221,20 @@
 "effects": {}
 },
 {
+"id": "03f4d88c3327",
+"title": "Stockholmsbörsen surnar – dagens vinnare och förlorare",
+"url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNQTlTT1dYNE5FaDlHaTFoOU1adU5fRzhFdTc5Ymw5Z0poWnpHQ0syakt2dkFvUFFKTzNNb2hWMzh3RWd6aV9fNDlZSWpac3RJTTJYejRFUUYwUHNGcVRqc0x4ZWxlQmVYR3RCVFRHNnFkNEtPUWwzbm9id0RwRTJjajZB?oc=5",
+"source": "Dagens industri",
+"sourceId": "gnews-market",
+"time": "2026-12-15T12:56:04Z",
+"seen": "2026-12-15T14:21:49Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {}
+},
+{
 "id": "f473ba47170b",
 "title": "Efter konkursen och skulder på 156 miljoner – nu blir pizzan billigare",
 "url": "https://www.realtid.se/perfectweekend/efter-konkursen-och-skulder-pa-156-miljoner-nu-blir-pizzan-billigare/",
@@ -1473,6 +1557,20 @@
 "effects": {
 "Volkswagen": 0
 }
+},
+{
+"id": "24e598e5da2e",
+"title": "Fortsatt nedåt på Stockholmsbörsen",
+"url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBfcWpGRlFRN2wwaGxKd0sxX1FUNFpwV1VkYjkxa0g5ejdfekFpUTJSU05fRi1sRHh2OVE2MDhNMGdNcU54YnNieHRMMmZMMGpCeTdWajB2MWVHQTFaTWdEM3g2a293N3NHWjJlSUxGVnF6bmkxSmNlNE9uZw?oc=5",
+"source": "Affärsvärlden",
+"sourceId": "gnews-market",
+"time": "2026-12-15T12:22:30Z",
+"seen": "2026-12-15T14:21:49Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {}
 },
 {
 "id": "5ec59b6a1343",
@@ -3242,6 +3340,20 @@
 }
 },
 {
+"id": "81b3c04a35cd",
+"title": "Rött på Stockholmsbörsen – bred nedgång",
+"url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9TTGpHRHNKaW5fbUY2RTVYcnNEOHdjd29TTFgySnZEemdGLXE1MUc0VkpiMzNjSHMxZ2tEQk84Zk5OYlE2OTJPSjNYVVplbDJjcTdYeDVJVzVDM2ZGZzVR?oc=5",
+"source": "Svenska Dagbladet",
+"sourceId": "gnews-market",
+"time": "2026-12-15T10:07:30Z",
+"seen": "2026-12-15T14:21:49Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": -1,
+"effects": {}
+},
+{
 "id": "910a920582a4",
 "title": "Swedencare flaggar för svagt fjärde kvartal – aktien rasar",
 "url": "https://www.placera.se/telegram/swedencare-swedencare-flaggar-for-svagt-fjarde-kvartal-aktien-rasar-20261215",
@@ -3642,6 +3754,20 @@
 "effects": {
 "Bergman \\u0026 Beving": 0
 }
+},
+{
+"id": "ebcb2481fe3f",
+"title": "Korruptionsjakt gör kinesiska tjänstemän rädda att investera",
+"url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPUnFhaHE4TEFnaEFxMnJOQVZyd0RYTnkycjNOUjA4dnM3eXdic0ZWTHV1dm1vQzVuaTFZdGU2UTZXQVNpNVFXblNrMDdrcEF1VnpDQWJaUm9sMjdWdHJXV3FKUnJ6ZFcxX0tYRU1oblFSOGRBYUFDNFFGbWpjZXZmRw?oc=5",
+"source": "EFN",
+"sourceId": "gnews-market",
+"time": "2026-12-15T09:35:57Z",
+"seen": "2026-12-15T14:21:49Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {}
 },
 {
 "id": "ee71418f3484",
@@ -4300,6 +4426,20 @@
 "effects": {
 "Nvidia": 0
 }
+},
+{
+"id": "81fa1872405b",
+"title": "Vilhelminaföretagare fick öppna Stockholmsbörsen: \"Det svindlar lite i tanken\"",
+"url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQQVV2ZkpqOVFPOTNVSzFuZmRlR1hUbTJBRW1wXzBSczNzNXY5eHVQRkl2cGotdjhDM3BGV2ZrMnBqQU5ySjF0cHNEN0VzOVNwTXpqN0NlMEVEYy1idXBzUHN3a1NMVlVDZWFpdU5nTTkzdWxRRGVmRHAtUzd3dWJ0Rjl3dFpuaGViZGJUMW5wbi1KdU53VE0ycUdXaWNEeFhuMFBiVk1pQ2o1QTFSWXp0YWE3UWl3bERNMUE?oc=5",
+"source": "Västerbotten | Folkbladet",
+"sourceId": "gnews-market",
+"time": "2026-12-15T09:00:38Z",
+"seen": "2026-12-15T14:21:49Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {}
 },
 {
 "id": "84dccc92a89f",
@@ -6440,8 +6580,7 @@
 "time": "2026-12-15T06:23:26Z",
 "seen": "2026-12-15T06:26:55Z",
 "companies": [
-"Vend Marketplaces",
-"Vend"
+"Vend Marketplaces"
 ],
 "summary": "SEB raised its Vend Marketplaces target to 440 NOK from 430 NOK and still says buy.",
 "kind": "rating"
@@ -6793,164 +6932,6 @@
 "sourceId": "placera-wire",
 "time": "2026-12-15T06:07:22Z",
 "seen": "2026-12-15T06:26:55Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {}
-},
-{
-"id": "2a1f34f3e4f5",
-"title": "SEB HÖJER RIKTKURSEN TILL 1.200 KR (775)",
-"url": "https://www.placera.se/telegram/camurus-seb-hojer-riktkursen-till-1-200-kr-775-20261215",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-15T06:07:09Z",
-"seen": "2026-12-15T06:26:55Z",
-"companies": [
-"Camurus"
-],
-"kind": "news",
-"cause": "Analyst view",
-"effect": 1,
-"effects": {
-"Camurus": 1
-}
-},
-{
-"id": "61b839d41710",
-"title": "Afry får ramavtal för Helsingforsregionens kollektivtrafik",
-"url": "https://www.placera.se/telegram/afry-afry-far-ramavtal-for-helsingforsregionens-kollektivtrafik-20261215",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-15T06:06:15Z",
-"seen": "2026-12-15T06:11:57Z",
-"companies": [
-"AFRY"
-],
-"kind": "news",
-"cause": "New order",
-"effect": 1,
-"effects": {
-"AFRY": 1
-}
-},
-{
-"id": "33cd5e4a59ee",
-"title": "Besqab inför utdelningsmål med ambition om höjd utdelning",
-"url": "https://www.placera.se/telegram/besqab-besqab-infor-utdelningsmal-med-ambition-om-hojd-utdelning-20261215",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-15T06:05:31Z",
-"seen": "2026-12-15T06:11:57Z",
-"companies": [
-"Besqab",
-"Besqab  Pref B"
-],
-"kind": "news",
-"cause": "Dividend or buyback",
-"effect": 1,
-"effects": {
-"Besqab": 1,
-"Besqab  Pref B": 1
-}
-},
-{
-"id": "229703ba8048",
-"title": "Sandoz lanserar biosimilar insulin i Europa",
-"url": "https://www.placera.se/telegram/sandoz-group-sandoz-lanserar-biosimilar-insulin-i-europa-20261215",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-15T06:05:14Z",
-"seen": "2026-12-15T06:11:57Z",
-"companies": [
-"Sandoz Group AG"
-],
-"kind": "news",
-"cause": "Approval or launch",
-"effect": 1,
-"effects": {
-"Sandoz Group AG": 1
-}
-},
-{
-"id": "887be88fab0a",
-"title": "Nscale-chef anklagas för stöld av företagshemligheter",
-"url": "https://www.placera.se/telegram/aker-nscale-chef-anklagas-for-stold-av-foretagshemligheter-ft-20261215",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-15T06:03:20Z",
-"seen": "2026-12-15T06:11:57Z",
-"companies": [
-"Aker BP"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Aker BP": 0
-}
-},
-{
-"id": "cbeaf6ca9259",
-"title": "GRUNDAREN OVE LINDE SÅLT AKTIER FÖR 1,8 MLN KR",
-"url": "https://www.placera.se/telegram/advenica-grundaren-ove-linde-salt-aktier-for-1-8-mln-kr-20261215",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-15T06:02:53Z",
-"seen": "2026-12-15T06:22:00Z",
-"companies": [
-"Advenica"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Advenica": 0
-}
-},
-{
-"id": "ffb4cba9c8ba",
-"title": "INFÖR UTDELNINGSMÅL",
-"url": "https://www.placera.se/telegram/besqab-infor-utdelningsmal-20261215",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-15T06:02:50Z",
-"seen": "2026-12-15T06:22:00Z",
-"companies": [
-"Besqab",
-"Besqab  Pref B"
-],
-"kind": "news",
-"cause": "Dividend or buyback",
-"effect": 0,
-"effects": {
-"Besqab": 0,
-"Besqab  Pref B": 0
-}
-},
-{
-"id": "9c3be3fb14df",
-"title": "Svaga Kina-siffror tynger Asien-börser, Nikkei 225-index backar 0,6 procent",
-"url": "https://www.placera.se/telegram/svaga-kina-siffror-tynger-asien-borser-nikkei-225-index-backar-0-6-procent-20261215",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-15T06:02:08Z",
-"seen": "2026-12-15T06:11:57Z",
-"companies": [],
-"kind": "news",
-"cause": "Share move",
-"effect": -1,
-"effects": {}
-},
-{
-"id": "7eb77b3cfd61",
-"title": "Analysvåg: Sju heta aktier i vinterkylan",
-"url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPSExIZFlvSnpJNTVBYWlwSHduQnY1WE96YmtDN0RTZThGaVFSdWRWUnRXUWhrZ1dnMW9tOXpXMVI5cGRsYk1abUFrNGdJOWdlbFBsNFFTSnJzbG5wY0JYMWpza05PTHNKM2NIckVqTW1oT3VWUmk0STUzMm9wUHlHSVB3?oc=5",
-"source": "Börskollen",
-"sourceId": "gnews-target",
-"time": "2026-12-15T06:00:00Z",
-"seen": "2026-12-15T06:11:57Z",
 "companies": [],
 "kind": "news",
 "cause": "News",
