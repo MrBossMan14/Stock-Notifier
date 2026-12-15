@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-15T06:36:55Z",
+"updated": "2026-12-15T06:41:48Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -7,15 +7,95 @@
 "realtid": "ok 10 from https://www.realtid.se/feed/",
 "affarsvarlden": "HTTPError: HTTP Error 404: Not Found (https://www.affarsvarlden.se/rss)",
 "borsvarlden": "HTTPError: HTTP Error 404: Not Found (https://borsvarlden.com/feed.xml)",
-"gnews-ratings": "ok 9 from https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-target": "ok 8 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-ratings": "ok 10 from https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-target": "HTTPError: HTTP Error 429: Too Many Requests (https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv)",
 "gnews-upgrade": "ok 9 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-cover": "ok 5 from https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-market": "ok 30 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-market": "ok 31 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
-"yahoo": "ok 19"
+"yahoo": "ok 19",
+"fi-insiders": "ok 50",
+"fi-shorts": "ok 332"
 },
 "news": [
+{
+"id": "879be0d66261",
+"title": "Uppgifter: Nvidia stoppar leveranser av AI-chip till Kina",
+"url": "https://www.placera.se/nyheter/uppgifter-nvidia-stoppar-leveranser-av-ai-chip-till-kina-2026-12-15",
+"source": "Placera",
+"sourceId": "placera",
+"time": "2026-12-15T06:39:34Z",
+"seen": "2026-12-15T06:41:48Z",
+"companies": [
+"Nvidia"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Nvidia": 0
+}
+},
+{
+"id": "250d71cd0a39",
+"title": "Logistri säljer logistikcenter till ett fastighetsvärde på nära 1,4 miljarder kronor",
+"url": "https://www.placera.se/telegram/logistri-logistri-saljer-logistikcenter-till-ett-fastighetsvarde-pa-nara-1-4-miljarder-kronor-20261215",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-15T06:37:19Z",
+"seen": "2026-12-15T06:41:48Z",
+"companies": [
+"Logistri B",
+"Logistri A"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Logistri B": 0,
+"Logistri A": 0
+}
+},
+{
+"id": "c31ae695010a",
+"title": "Nordea höjer riktkursen för Essity – ser betydande potential i omstrukturering",
+"url": "https://www.placera.se/telegram/essity-nordea-hojer-riktkursen-for-essity-ser-betydande-potential-i-omstrukturering-20261215",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-15T06:37:09Z",
+"seen": "2026-12-15T06:41:48Z",
+"companies": [
+"Essity B",
+"Nordea"
+],
+"kind": "news",
+"cause": "Analyst view",
+"effect": 1,
+"effects": {
+"Essity B": 1,
+"Nordea": 1
+}
+},
+{
+"id": "9c0300116e34",
+"title": "Källor: Nvidia stoppar leveranser av AI-chip till Kina",
+"url": "https://www.placera.se/telegram/nvidia-kallor-nvidia-stoppar-leveranser-av-ai-chip-till-kina-reuters-20261215",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-15T06:36:28Z",
+"seen": "2026-12-15T06:41:48Z",
+"companies": [
+"Nvidia",
+"Alibaba Group"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Nvidia": 0,
+"Alibaba Group": 0
+}
+},
 {
 "id": "5583cdacd8b3",
 "title": "Kungens hyreschock – nu gör Sveriges rikaste uppror",
@@ -191,6 +271,40 @@
 }
 },
 {
+"id": "e2d45f0a7d94",
+"title": "Nvidia offers Amazon one-year payment window for AI chips, FT reports",
+"url": "https://finance.yahoo.com/technology/ai/articles/nvidia-offers-amazon-one-payment-062739572.html?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-15T06:27:39Z",
+"seen": "2026-12-15T06:41:48Z",
+"companies": [
+"Nvidia",
+"Amazon"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Nvidia": 0,
+"Amazon": 0
+}
+},
+{
+"id": "624588c32f68",
+"title": "Börsen idag: Öppning i moll väntas",
+"url": "https://www.placera.se/telegram/borsen-idag-borsen-idag-oppning-i-moll-vantas-20261215",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-15T06:26:00Z",
+"seen": "2026-12-15T06:41:48Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {}
+},
+{
 "id": "110a843b4eb3",
 "title": "USA och Vietnam presenterar handelsavtal",
 "url": "https://www.placera.se/telegram/usa-och-vietnam-presenterar-handelsavtal-20261215",
@@ -203,6 +317,42 @@
 "cause": "New order",
 "effect": 1,
 "effects": {}
+},
+{
+"id": "60d15312af74",
+"title": "FAMILJEN LUNDIN KÖPT AKTIER FÖR 139 MLN KR",
+"url": "https://www.placera.se/telegram/lundin-mining-familjen-lundin-kopt-aktier-for-139-mln-kr-20261215",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-15T06:24:58Z",
+"seen": "2026-12-15T06:41:48Z",
+"companies": [
+"Lundin Mining"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Lundin Mining": 0
+}
+},
+{
+"id": "af521ea53bf9",
+"title": "AVBRYTER LEVERANSER AV VISSA CHIP TILL KINA",
+"url": "https://www.placera.se/telegram/nvidia-avbryter-leveranser-av-vissa-chip-till-kina-20261215",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-15T06:24:47Z",
+"seen": "2026-12-15T06:41:48Z",
+"companies": [
+"Nvidia"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Nvidia": 0
+}
 },
 {
 "id": "35c95adf0b64",
@@ -284,6 +434,20 @@
 "kind": "news",
 "cause": "News",
 "effect": -1,
+"effects": {}
+},
+{
+"id": "3be1f9af85c4",
+"title": "C OCH L UNDER SPÄRREN, M ÖKAR – VERIAN",
+"url": "https://www.placera.se/telegram/valbarometer-c-och-l-under-sparren-m-okar-verian-20261215",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-15T06:22:47Z",
+"seen": "2026-12-15T06:41:48Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": 1,
 "effects": {}
 },
 {
@@ -6708,160 +6872,6 @@
 "cause": "News",
 "effect": 0,
 "effects": {}
-},
-{
-"id": "9795cc635bfe",
-"title": "Lane Capital tecknar sin andel i Storage365:s företrädesemission",
-"url": "https://www.placera.se/telegram/lane-capital-group-lane-capital-tecknar-sin-andel-i-storage365-s-foretradesemission-20261214",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-14T12:02:36Z",
-"seen": "2026-12-14T12:06:06Z",
-"companies": [
-"NetJobs Group B"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"NetJobs Group B": 0
-}
-},
-{
-"id": "511685e83f0c",
-"title": "Prediction: This Will Be the World's Largest Company By Year-End 2027 (Hint: It's Not Apple or Nvidia)",
-"url": "https://www.fool.com/investing/2026/12/14/prediction-this-will-be-the-world-s-largest-company-by-year-end-2027-hint-it-s-not-apple-or-nvidia/?.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-14T12:01:02Z",
-"seen": "2026-12-14T12:11:11Z",
-"companies": [
-"Apple",
-"Nvidia"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Apple": 0,
-"Nvidia": 0
-}
-},
-{
-"id": "43417008e517",
-"title": "Google's new AI predicts how our cells talk to each other",
-"url": "https://finance.yahoo.com/video/googles-ai-predicts-cells-talk-120000474.html?.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-14T12:00:00Z",
-"seen": "2026-12-14T12:06:06Z",
-"companies": [
-"Alphabet"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Alphabet": 0
-}
-},
-{
-"id": "05c3ac821106",
-"title": "Janus Henderson varnar för avtagande vinsttillväxt och fortsatta räntehöjningar",
-"url": "https://www.placera.se/telegram/janus-henderson-varnar-for-avtagande-vinsttillvaxt-och-fortsatta-rantehojningar-20261214",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-14T11:59:32Z",
-"seen": "2026-12-14T12:01:16Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {}
-},
-{
-"id": "08e58ae818ac",
-"title": "BTS AI-vinnnare på lugn Stockholmsbörs, OMXS30-index ökar 0,2 procent",
-"url": "https://www.placera.se/telegram/bts-ai-vinnnare-pa-lugn-stockholmsbors-omxs30-index-okar-0-2-procent-20261214",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-14T11:57:56Z",
-"seen": "2026-12-14T12:01:16Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": 1,
-"effects": {}
-},
-{
-"id": "2fe93687154a",
-"title": "SB1 sänker Norion Bank till neutral efter kursuppgång",
-"url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5ZVXU2bkNvRW1JQlBGWjVTcDdlV1hzV3pYZkU2X2ZNdHVzNjRMckd6UTdZZHhhei1GZ2FGQm1SbHE0TFNtZVpheVViTWYtd0RJSjJVWWpQa0pETDVITndV?oc=5",
-"source": "Aktiellt",
-"sourceId": "gnews-upgrade",
-"time": "2026-12-14T11:56:20Z",
-"seen": "2026-12-15T04:55:41Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {}
-},
-{
-"id": "1159ef8cda11",
-"title": "Facket på Volvo Cars vittnar om stor oro, ser risk för tvingande uppsägningar",
-"url": "https://www.placera.se/telegram/volvo-car-facket-pa-volvo-cars-vittnar-om-stor-oro-ser-risk-for-tvingande-uppsagningar-gp-20261214",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-14T11:54:14Z",
-"seen": "2026-12-14T11:56:27Z",
-"companies": [
-"Volvo A",
-"Volvo Car B"
-],
-"kind": "news",
-"cause": "News",
-"effect": -1,
-"effects": {
-"Volvo A": -1,
-"Volvo Car B": -1
-}
-},
-{
-"id": "e2dfb80fd69a",
-"title": "Volvo Cars krismöte ger inget besked om uppsägningar",
-"url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOREVIX2t2QUhYOVFrU2RLR0tudEEwZ3pMVnhFT2N0LU1CX0RyQTVNWlktN2dPV2dpQ29vdGRpdzNQX0FxWDFyR1Z0QnFzQTVWMUNaRmpSUWhiZEI4MkJ3WDc0dFY2X09IMllkN2FEUUZUcllPekE2UXB4N0Q2eVkzcmx6UGtad1NKYkFXQmZ0eWV0LWc?oc=5",
-"source": "Börskollen",
-"sourceId": "gnews-target",
-"time": "2026-12-14T11:53:00Z",
-"seen": "2026-12-14T12:01:16Z",
-"companies": [
-"Volvo A"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Volvo A": 0
-}
-},
-{
-"id": "c909cf7501e6",
-"title": "Volvo Cars besked efter mötet: Inga nya varsel presenterades",
-"url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOREVIX2t2QUhYOVFrU2RLR0tudEEwZ3pMVnhFT2N0LU1CX0RyQTVNWlktN2dPV2dpQ29vdGRpdzNQX0FxWDFyR1Z0QnFzQTVWMUNaRmpSUWhiZEI4MkJ3WDc0dFY2X09IMllkN2FEUUZUcllPekE2UXB4N0Q2eVkzcmx6UGtad1NKYkFXQmZ0eWV0LWc?oc=5",
-"source": "Börskollen",
-"sourceId": "gnews-target",
-"time": "2026-12-14T11:53:00Z",
-"seen": "2026-12-14T18:53:44Z",
-"companies": [
-"Volvo A"
-],
-"kind": "news",
-"cause": "Cost cuts",
-"effect": 0,
-"effects": {
-"Volvo A": 0
-}
 }
 ],
 "ratings": [
@@ -19065,6 +19075,6 @@
 "sell": 0
 }
 },
-"fiAt": "2026-12-15T06:26:55Z",
+"fiAt": "2026-12-15T06:41:48Z",
 "checked": "2026-12-15T06:00:00Z"
 }
