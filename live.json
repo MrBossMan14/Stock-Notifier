@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-15T10:39:00Z",
+"updated": "2026-12-15T10:43:53Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -10,12 +10,63 @@
 "gnews-ratings": "ok 15 from https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-target": "ok 7 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-upgrade": "ok 9 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-cover": "ok 9 from https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-market": "ok 30 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-cover": "ok 10 from https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-market": "ok 35 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
 "yahoo": "ok 19"
 },
 "news": [
+{
+"id": "1d5b3da274c9",
+"title": "JP Morgan upprepar övervikt för Microsoft – riktkursen 625 dollar",
+"url": "https://www.placera.se/telegram/microsoft-jp-morgan-upprepar-overvikt-for-microsoft-riktkursen-625-dollar-20261215",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-15T10:42:52Z",
+"seen": "2026-12-15T10:43:53Z",
+"companies": [
+"Microsoft – riktkursen 625 dollar",
+"Microsoft"
+],
+"summary": "JP Morgan repeats buy on Microsoft – riktkursen 625 dollar, target 625 USD.",
+"kind": "rating"
+},
+{
+"id": "5540e5459573",
+"title": "Invisio har inte längre någon publik blankare",
+"url": "https://www.placera.se/telegram/invisio-invisio-har-inte-langre-nagon-publik-blankare-20261215",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-15T10:40:21Z",
+"seen": "2026-12-15T10:43:53Z",
+"companies": [
+"Invisio Communications"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Invisio Communications": 0
+}
+},
+{
+"id": "8dbadc28d76b",
+"title": "Ryanair lämnar branschorganisation efter konflikt med Lufthansa och Air France-KLM",
+"url": "https://www.placera.se/telegram/ryanair-lamnar-branschorganisation-efter-konflikt-med-lufthansa-och-air-france-klm-20261215",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-15T10:39:38Z",
+"seen": "2026-12-15T10:43:53Z",
+"companies": [
+"Deutsche Lufthansa"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Deutsche Lufthansa": 0
+}
+},
 {
 "id": "88de264e1501",
 "title": "Pentair höjer utdelningen för 51:a året i följd",
@@ -558,11 +609,15 @@
 "sourceId": "placera-wire",
 "time": "2026-12-15T09:43:03Z",
 "seen": "2026-12-15T10:33:28Z",
-"companies": [],
+"companies": [
+"Swedencare"
+],
 "kind": "news",
 "cause": "Quarterly report",
 "effect": -1,
-"effects": {}
+"effects": {
+"Swedencare": -1
+}
 },
 {
 "id": "94768721cee3",
@@ -590,11 +645,15 @@
 "sourceId": "placera-wire",
 "time": "2026-12-15T09:40:59Z",
 "seen": "2026-12-15T10:33:28Z",
-"companies": [],
+"companies": [
+"Lindab"
+],
 "kind": "news",
 "cause": "News",
 "effect": 0,
-"effects": {}
+"effects": {
+"Lindab": 0
+}
 },
 {
 "id": "7cf435ed89f6",
@@ -1911,7 +1970,7 @@
 "Handelsbanken A",
 "Electrolux Professional B"
 ],
-"summary": "Handelsbanken raised its Electrolux Professional target to 67 kr from 62 kr and still says buy. The share is at 57.1 kr, 17% below the target.",
+"summary": "Handelsbanken raised its Electrolux Professional target to 67 kr from 62 kr and still says buy. The share is at 56.4 kr, 19% below the target.",
 "kind": "rating",
 "cause": "Analyst rating",
 "effect": 1,
@@ -6914,58 +6973,6 @@
 "A.P. Møller - Mærsk": 0,
 "Aker BP": 0
 }
-},
-{
-"id": "8259543bf58e",
-"title": "Stockholmsbörsen avslutar svagt uppåt",
-"url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBkOFJicUhSUmZWTkxNaDFZME52WlVVU3JKN3NFSDRnNGlSVGt3MkdkeVJfTWhRcFNKS0hjTmVuNUplSU1iLWxlbHN3aXdKTTZCMlNHYjBBNXJjcEdSX1RjNHd3?oc=5",
-"source": "EFN",
-"sourceId": "gnews-market",
-"time": "2026-12-14T16:38:52Z",
-"seen": "2026-12-14T17:25:58Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": -1,
-"effects": {}
-},
-{
-"id": "2626c61c7808",
-"title": "AVSLUTADE BLANDAT, TYSKA BILAKTIER LYFTE, STOXX 600 -0,1%",
-"url": "https://www.placera.se/telegram/europaborser-avslutade-blandat-tyska-bilaktier-lyfte-stoxx-600-0-1-20261214",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-14T16:36:05Z",
-"seen": "2026-12-14T17:25:58Z",
-"companies": [
-"BMW",
-"BP",
-"Bayer",
-"Mercedes-Benz"
-],
-"kind": "news",
-"cause": "News",
-"effect": 1,
-"effects": {
-"BMW": 1,
-"BP": 1,
-"Bayer": 1,
-"Mercedes-Benz": 1
-}
-},
-{
-"id": "e1f17ff13df7",
-"title": "BTS vinnare på oregelbunden Stockholmsbörs, OMXS30-index ökade 0,1 procent",
-"url": "https://www.placera.se/telegram/bts-vinnare-pa-oregelbunden-stockholmsbors-omxs30-index-okade-0-1-procent-20261214",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-14T16:35:45Z",
-"seen": "2026-12-14T17:25:58Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": 1,
-"effects": {}
 }
 ],
 "ratings": [
@@ -7175,7 +7182,7 @@
 "rating": "repeats",
 "target": "67 kr",
 "date": "2026-12-15",
-"summary": "Handelsbanken raised its Electrolux Professional target to 67 kr from 62 kr and still says buy. The share is at 57.1 kr, 17% below the target.",
+"summary": "Handelsbanken raised its Electrolux Professional target to 67 kr from 62 kr and still says buy. The share is at 56.4 kr, 19% below the target.",
 "source": "Aktiellt",
 "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1GQkF0THRoZEVoZWN2bllMRDI0QWxSN2gwUFFVYTI4NG5DZ1E0dFNjMXlXb3FKT0JaWUgzektjZjdQRS0waDFtUXdyRDNtU0hmYTFINWF6YmFNeExqSHFN?oc=5"
 },
@@ -8390,10 +8397,10 @@
 ],
 "since": "2026-12-04",
 "expires": "2026-12-18",
-"price": 390.1,
+"price": 389.0,
 "currency": "SEK",
 "avgTarget": 459.0,
-"upside": 17.7
+"upside": 18.0
 },
 {
 "name": "AstraZeneca",
@@ -8405,7 +8412,7 @@
 ],
 "since": "2026-12-03",
 "expires": "2026-12-17",
-"price": 1922.0,
+"price": 1924.0,
 "currency": "SEK"
 },
 {
@@ -8417,10 +8424,10 @@
 ],
 "since": "2026-12-04",
 "expires": "2026-12-16",
-"price": 184.8,
+"price": 183.1,
 "currency": "SEK",
 "avgTarget": 240.0,
-"upside": 29.9
+"upside": 31.1
 },
 {
 "name": "Beijer Ref B",
@@ -8431,10 +8438,10 @@
 ],
 "since": "2026-12-15",
 "expires": "2026-12-28",
-"price": 171.7,
+"price": 173.0,
 "currency": "SEK",
 "avgTarget": 200.0,
-"upside": 16.5
+"upside": 15.6
 },
 {
 "name": "Carlsberg B",
@@ -8445,10 +8452,10 @@
 ],
 "since": "2026-12-14",
 "expires": "2026-12-23",
-"price": 1028.0,
+"price": 1031.5,
 "currency": "DKK",
 "avgTarget": 1185.0,
-"upside": 15.3
+"upside": 14.9
 },
 {
 "name": "Clas Ohlson B",
@@ -8460,10 +8467,10 @@
 ],
 "since": "2026-12-04",
 "expires": "2026-12-18",
-"price": 533.5,
+"price": 531.5,
 "currency": "SEK",
 "avgTarget": 565.0,
-"upside": 5.9
+"upside": 6.3
 },
 {
 "name": "Nordnet",
@@ -8474,10 +8481,10 @@
 ],
 "since": "2026-12-09",
 "expires": "2026-12-21",
-"price": 343.6,
+"price": 341.0,
 "currency": "SEK",
 "avgTarget": 406.0,
-"upside": 18.2
+"upside": 19.1
 },
 {
 "name": "Pandora",
@@ -8488,10 +8495,10 @@
 ],
 "since": "2026-12-14",
 "expires": "2026-12-22",
-"price": 933.8,
+"price": 941.8,
 "currency": "DKK",
 "avgTarget": 1150.0,
-"upside": 23.2
+"upside": 22.1
 },
 {
 "name": "Roblox",
@@ -8541,10 +8548,10 @@
 ],
 "since": "2026-12-14",
 "expires": "2026-12-28",
-"price": 78.6,
+"price": 79.4,
 "currency": "SEK",
 "avgTarget": 105.0,
-"upside": 33.6
+"upside": 32.2
 }
 ],
 "dropped": [
