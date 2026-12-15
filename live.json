@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-15T08:58:07Z",
+"updated": "2026-12-15T09:02:58Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -11,11 +11,49 @@
 "gnews-target": "ok 7 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-upgrade": "ok 9 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-cover": "ok 8 from https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-market": "ok 27 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-market": "ok 28 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
-"yahoo": "ok 17"
+"yahoo": "ok 17",
+"fi-insiders": "TimeoutError: The read operation timed out",
+"fi-shorts": "ok 332"
 },
 "news": [
+{
+"id": "84dccc92a89f",
+"title": "Barclays ser risk för lägre försäljning av Novartis Sjögren-läkemedel",
+"url": "https://www.placera.se/telegram/novartis-barclays-ser-risk-for-lagre-forsaljning-av-novartis-sjogren-lakemedel-20261215",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-15T08:59:32Z",
+"seen": "2026-12-15T09:02:58Z",
+"companies": [
+"Novartis"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Novartis": 0
+}
+},
+{
+"id": "2296052f27eb",
+"title": "Familjen Lundin köper ytterligare aktier i Lundin Mining (R)",
+"url": "https://www.placera.se/telegram/lundin-mining-familjen-lundin-koper-ytterligare-aktier-i-lundin-mining-r-20261215",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-15T08:58:52Z",
+"seen": "2026-12-15T09:02:58Z",
+"companies": [
+"Lundin Mining"
+],
+"kind": "news",
+"cause": "Deal or takeover",
+"effect": 0,
+"effects": {
+"Lundin Mining": 0
+}
+},
 {
 "id": "4eaeba4636b1",
 "title": "Familjen Lundin köper ytterligare aktier i Lundin Mining",
@@ -134,6 +172,40 @@
 "effect": 1,
 "effects": {
 "easyJet PLC": 1
+}
+},
+{
+"id": "c5e8c3f32870",
+"title": "FÅR ORDER INOM KLINISK FORSKNING",
+"url": "https://www.placera.se/telegram/lumito-far-order-inom-klinisk-forskning-20261215",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-15T08:45:31Z",
+"seen": "2026-12-15T09:02:58Z",
+"companies": [],
+"kind": "news",
+"cause": "New order",
+"effect": 1,
+"effects": {}
+},
+{
+"id": "2b9a283bfefd",
+"title": "AKTIESPARARNA REKOMMENDERAR KÖP, RIKTKURS 75 KR",
+"url": "https://www.placera.se/telegram/skf-vertevo-aktiespararna-rekommenderar-kop-riktkurs-75-kr-20261215",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-15T08:44:36Z",
+"seen": "2026-12-15T09:02:58Z",
+"companies": [
+"SKF Vertevo A",
+"SKF Vertevo"
+],
+"kind": "news",
+"cause": "Analyst view",
+"effect": 0,
+"effects": {
+"SKF Vertevo A": 0,
+"SKF Vertevo": 0
 }
 },
 {
@@ -259,6 +331,20 @@
 "effects": {
 "Alfred Berg Sverige Gambak R (SEK)": 1
 }
+},
+{
+"id": "59039342e968",
+"title": "Stockholmsbörsen öppnar svagare: OMXS30 ned 0,40 % till 3 278,45",
+"url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOZXVxbkl3S0QxZU4xc2tYeDJOOEtMbDlfcHczMUV5bGhqTUgyYmFQeUZ6bTh3bThBX0VKT3NNNUQ5Uy1sVkxHMkV4SzJHQl9sXzN4SWFWQUZZMFBuSDVSWlZJRWZtQmxMcFVxNHJsZmVnRmZxSTl1Z29aYzB0VkRGdS1uSGlhWFN6QmkyZHEwQkxVS1liYy1FY1RWRk9ydEQ5NlRCOUg0anhrc3d0YnFKY3VKTXVtZw?oc=5",
+"source": "Investing.com Sverige",
+"sourceId": "gnews-market",
+"time": "2026-12-15T08:41:00Z",
+"seen": "2026-12-15T09:02:58Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": -1,
+"effects": {}
 },
 {
 "id": "5c97628dc8c9",
@@ -535,7 +621,7 @@
 "Handelsbanken A",
 "Electrolux Professional B"
 ],
-"summary": "Handelsbanken raised its Electrolux Professional target to 67 kr from 62 kr and still says buy. The share is at 55.6 kr, 21% below the target.",
+"summary": "Handelsbanken raised its Electrolux Professional target to 67 kr from 62 kr and still says buy. The share is at 57.1 kr, 17% below the target.",
 "kind": "rating",
 "cause": "Analyst rating",
 "effect": 1,
@@ -574,7 +660,7 @@
 "companies": [
 "Evolution"
 ],
-"summary": "Kepler Cheuvreux raised its Evolution target to 994 kr from 925 kr and still says buy. The share is at 882 kr, 13% below the target.",
+"summary": "Kepler Cheuvreux raised its Evolution target to 994 kr from 925 kr and still says buy. The share is at 884 kr, 12% below the target.",
 "kind": "rating",
 "cause": "Analyst rating",
 "effect": 1,
@@ -6870,76 +6956,6 @@
 "cause": "News",
 "effect": 1,
 "effects": {}
-},
-{
-"id": "54d290d0dfbc",
-"title": "Ryssland går med på tre vapenvilor i Ukraina över jul och nyår",
-"url": "https://www.placera.se/telegram/ryssland-gar-med-pa-tre-vapenvilor-i-ukraina-over-jul-och-nyar-20261214",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-14T14:14:15Z",
-"seen": "2026-12-14T15:46:05Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {}
-},
-{
-"id": "7d366d48a44a",
-"title": "EU inför nya sanktioner mot Iran efter cyberattacker",
-"url": "https://www.placera.se/telegram/eu-infor-nya-sanktioner-mot-iran-efter-cyberattacker-20261214",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-14T14:13:34Z",
-"seen": "2026-12-14T15:46:05Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {}
-},
-{
-"id": "a1dd9fdccba9",
-"title": "PM I FOKUS 14-22 DECEMBER",
-"url": "https://www.placera.se/telegram/pm-i-fokus-14-22-december-20261214",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-14T14:11:47Z",
-"seen": "2026-12-14T15:46:05Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {}
-},
-{
-"id": "a30dd3760fcb",
-"title": "PM I FOKUS TISDAG 15 DECEMBER",
-"url": "https://www.placera.se/telegram/pm-i-fokus-tisdag-15-december-20261214",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-14T14:11:32Z",
-"seen": "2026-12-14T15:46:05Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {}
-},
-{
-"id": "fb2ada8a08ca",
-"title": "USA-börsen öppnar kring nollan – detta behöver du ha koll på",
-"url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQNGZCTHhkLTNoaEpSZ0hVMmFXQVhab0ZKMENZV1RXMmcwOXYxcXNTUVNaNmVDa1l0LVppV0hPa1RvZGJDenR4Qy0wNXgwVlRYbjJQcjZRRGVnVHpXT09YNUVNbUNuVklKTWpyOFBLZ3JhX3d6cWJGbE43bVRUMnd1eTUxa19WLWVyWDRoMGptWXFkOElDMm1OdWNIdw?oc=5",
-"source": "Börskollen",
-"sourceId": "gnews-cover",
-"time": "2026-12-14T14:11:00Z",
-"seen": "2026-12-14T15:46:05Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {}
 }
 ],
 "ratings": [
@@ -7149,7 +7165,7 @@
 "rating": "repeats",
 "target": "67 kr",
 "date": "2026-12-15",
-"summary": "Handelsbanken raised its Electrolux Professional target to 67 kr from 62 kr and still says buy. The share is at 55.6 kr, 21% below the target.",
+"summary": "Handelsbanken raised its Electrolux Professional target to 67 kr from 62 kr and still says buy. The share is at 57.1 kr, 17% below the target.",
 "source": "Aktiellt",
 "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1GQkF0THRoZEVoZWN2bllMRDI0QWxSN2gwUFFVYTI4NG5DZ1E0dFNjMXlXb3FKT0JaWUgzektjZjdQRS0waDFtUXdyRDNtU0hmYTFINWF6YmFNeExqSHFN?oc=5"
 },
@@ -7164,7 +7180,7 @@
 "rating": "repeats",
 "target": "994 kr",
 "date": "2026-12-15",
-"summary": "Kepler Cheuvreux raised its Evolution target to 994 kr from 925 kr and still says buy. The share is at 882 kr, 13% below the target.",
+"summary": "Kepler Cheuvreux raised its Evolution target to 994 kr from 925 kr and still says buy. The share is at 884 kr, 12% below the target.",
 "source": "Placera (Finwire)",
 "url": "https://www.placera.se/telegram/evolution-kepler-cheuvreux-hojer-riktkursen-for-evolution-till-994-kronor-925-upprepar-kop-bn-20261215"
 },
@@ -8364,10 +8380,10 @@
 ],
 "since": "2026-12-04",
 "expires": "2026-12-18",
-"price": 395.4,
+"price": 390.1,
 "currency": "SEK",
 "avgTarget": 459.0,
-"upside": 16.1
+"upside": 17.7
 },
 {
 "name": "AstraZeneca",
@@ -8379,7 +8395,7 @@
 ],
 "since": "2026-12-03",
 "expires": "2026-12-17",
-"price": 1914.5,
+"price": 1922.0,
 "currency": "SEK"
 },
 {
@@ -8391,10 +8407,10 @@
 ],
 "since": "2026-12-04",
 "expires": "2026-12-16",
-"price": 188.55,
+"price": 184.8,
 "currency": "SEK",
 "avgTarget": 240.0,
-"upside": 27.3
+"upside": 29.9
 },
 {
 "name": "Beijer Ref B",
@@ -8405,10 +8421,10 @@
 ],
 "since": "2026-12-15",
 "expires": "2026-12-28",
-"price": 172.1,
+"price": 171.7,
 "currency": "SEK",
 "avgTarget": 200.0,
-"upside": 16.2
+"upside": 16.5
 },
 {
 "name": "Carlsberg B",
@@ -8419,10 +8435,10 @@
 ],
 "since": "2026-12-14",
 "expires": "2026-12-23",
-"price": 1023.0,
+"price": 1028.0,
 "currency": "DKK",
 "avgTarget": 1185.0,
-"upside": 15.8
+"upside": 15.3
 },
 {
 "name": "Clas Ohlson B",
@@ -8434,10 +8450,10 @@
 ],
 "since": "2026-12-04",
 "expires": "2026-12-18",
-"price": 531.5,
+"price": 533.5,
 "currency": "SEK",
 "avgTarget": 565.0,
-"upside": 6.3
+"upside": 5.9
 },
 {
 "name": "Nordnet",
@@ -8448,10 +8464,10 @@
 ],
 "since": "2026-12-09",
 "expires": "2026-12-21",
-"price": 344.2,
+"price": 343.6,
 "currency": "SEK",
 "avgTarget": 406.0,
-"upside": 18.0
+"upside": 18.2
 },
 {
 "name": "Pandora",
@@ -8462,10 +8478,10 @@
 ],
 "since": "2026-12-14",
 "expires": "2026-12-22",
-"price": 955.0,
+"price": 933.8,
 "currency": "DKK",
 "avgTarget": 1150.0,
-"upside": 20.4
+"upside": 23.2
 },
 {
 "name": "Roblox",
@@ -8515,10 +8531,10 @@
 ],
 "since": "2026-12-14",
 "expires": "2026-12-28",
-"price": 79.5,
+"price": 78.6,
 "currency": "SEK",
 "avgTarget": 105.0,
-"upside": 32.1
+"upside": 33.6
 }
 ],
 "dropped": [
@@ -14138,6 +14154,20 @@
 }
 ],
 "shorts": {
+"Balder B": {
+"pct": 3.57,
+"date": "2026-12-10",
+"issuer": "Fastighets AB Balder",
+"prev": 3.67,
+"changed": "2026-12-15"
+},
+"Intrum": {
+"pct": 10.32,
+"date": "2026-12-14",
+"issuer": "Intrum AB",
+"prev": 10.18,
+"changed": "2026-12-15"
+},
 "Rusta": {
 "pct": 0.3,
 "date": "2026-11-06",
@@ -14489,13 +14519,6 @@
 "date": "2026-12-11",
 "issuer": "Swedbank AB",
 "prev": 0.99,
-"changed": "2026-12-14"
-},
-"Intrum": {
-"pct": 10.18,
-"date": "2026-12-11",
-"issuer": "Intrum AB",
-"prev": 10.99,
 "changed": "2026-12-14"
 },
 "Boliden": {
@@ -14870,13 +14893,6 @@
 "date": "2026-12-10",
 "issuer": "Creades AB (publ)",
 "prev": 0.48,
-"changed": "2026-12-14"
-},
-"Balder B": {
-"pct": 3.67,
-"date": "2026-12-10",
-"issuer": "Fastighets AB Balder",
-"prev": 6.1,
 "changed": "2026-12-14"
 },
 "Svolder": {
@@ -16300,6 +16316,22 @@
 }
 },
 "shortChanges": [
+{
+"id": "db7aa2402708",
+"name": "Intrum",
+"from": 10.18,
+"to": 10.32,
+"date": "2026-12-14",
+"seen": "2026-12-15T09:02:58Z"
+},
+{
+"id": "9c49f2c49b7a",
+"name": "Balder B",
+"from": 3.67,
+"to": 3.57,
+"date": "2026-12-10",
+"seen": "2026-12-15T09:02:58Z"
+},
 {
 "id": "a9a6700c72c7",
 "name": "Trelleborg B",
@@ -18683,22 +18715,6 @@
 "to": 3.2,
 "date": "2022-12-29",
 "seen": "2026-12-14T21:32:28Z"
-},
-{
-"id": "c40c8cfa6436",
-"name": "Boule Diagnostics",
-"from": 0.58,
-"to": 0.11,
-"date": "2023-01-02",
-"seen": "2026-12-14T21:32:28Z"
-},
-{
-"id": "255586b4c5fa",
-"name": "Electrolux Professional B",
-"from": 0.92,
-"to": 2.03,
-"date": "2023-01-03",
-"seen": "2026-12-14T21:32:28Z"
 }
 ],
 "analystCounts": {
@@ -19213,6 +19229,6 @@
 "sell": 0
 }
 },
-"fiAt": "2026-12-15T08:48:00Z",
-"checked": "2026-12-15T08:00:00Z"
+"fiAt": "2026-12-15T09:02:58Z",
+"checked": "2026-12-15T09:00:00Z"
 }
