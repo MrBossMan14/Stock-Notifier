@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-15T08:43:08Z",
+"updated": "2026-12-15T08:48:00Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -10,12 +10,50 @@
 "gnews-ratings": "ok 11 from https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-target": "ok 7 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-upgrade": "ok 9 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-cover": "ok 6 from https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-market": "ok 28 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-cover": "ok 8 from https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-market": "ok 27 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
-"yahoo": "ok 17"
+"yahoo": "ok 17",
+"fi-insiders": "TimeoutError: The read operation timed out",
+"fi-shorts": "ok 332"
 },
 "news": [
+{
+"id": "56e4b7d6de5c",
+"title": "Apollos bud på Easyjet väntas få EU:s konkurrensgodkännande",
+"url": "https://www.placera.se/telegram/easyjet-apollos-bud-pa-easyjet-vantas-fa-eu-s-konkurrensgodkannande-20261215",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-15T08:46:26Z",
+"seen": "2026-12-15T08:48:00Z",
+"companies": [
+"easyJet PLC"
+],
+"kind": "news",
+"cause": "Deal or takeover",
+"effect": 1,
+"effects": {
+"easyJet PLC": 1
+}
+},
+{
+"id": "e19f7ebc4a79",
+"title": "Ny köpstämpel lyfter Cloetta: ”Unikt positionerat”",
+"url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE4wTWJmWDhUb1kwVzh4a3JadElxZGY1Y0pTMnRCdVphYTRpRnRDeUF6RWF0b2llNVNsVDI4MHdWY3dsdVNpNmdoc2pmT0VsRnBhcGNVM0tXV3lLdUk0Mjl6Nmh0VDdzaGF2ZDNlU2huWQ?oc=5",
+"source": "EFN",
+"sourceId": "gnews-cover",
+"time": "2026-12-15T08:43:02Z",
+"seen": "2026-12-15T08:48:00Z",
+"companies": [
+"Cloetta B"
+],
+"kind": "news",
+"cause": "Share move",
+"effect": 1,
+"effects": {
+"Cloetta B": 1
+}
+},
 {
 "id": "86334b3d4fcf",
 "title": "Skattekrav på 50 miljoner sänker räddningsplanen för BIG Travel",
@@ -63,6 +101,20 @@
 "effects": {}
 },
 {
+"id": "b6a303f3387b",
+"title": "Stockholmsbörsen inleder nedåt – Zenicor rusar 94%",
+"url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQNFNINUJZc0xOU25zZmFjekZCRllKM1BNVURETVJxQ19nRG4waHVzYkZVR1dicG80OFdUQXR4VnlpMnBOSVBIYWJQY1Z6bnVkWFZ1RG1Mb25kcVQ4U1BYakdjMUhmdzY5SksxQVFDQkxXV3IzTUdHMlVWYnFvV3JCdS04WU1JTTQtdlJiNw?oc=5",
+"source": "Affärsvärlden",
+"sourceId": "gnews-cover",
+"time": "2026-12-15T08:38:50Z",
+"seen": "2026-12-15T08:48:00Z",
+"companies": [],
+"kind": "news",
+"cause": "Share move",
+"effect": 1,
+"effects": {}
+},
+{
 "id": "564d5e777e01",
 "title": "Estee Lauder-chef vald till vice ordförande för branschorganisationen Cosmetics Europe",
 "url": "https://www.placera.se/telegram/estee-lauder-companies-estee-lauder-chef-vald-till-vice-ordforande-for-branschorganisationen-cosmetics-europe-20261215",
@@ -101,6 +153,20 @@
 "Amazon": 0,
 "Meta Platforms": 0
 }
+},
+{
+"id": "7464bce67d0e",
+"title": "Stockholmsbörsen öppnar nedåt",
+"url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9TTGpHRHNKaW5fbUY2RTVYcnNEOHdjd29TTFgySnZEemdGLXE1MUc0VkpiMzNjSHMxZ2tEQk84Zk5OYlE2OTJPSjNYVVplbDJjcTdYeDVJVzVDM2ZGZzVR?oc=5",
+"source": "Svenska Dagbladet",
+"sourceId": "gnews-market",
+"time": "2026-12-15T08:34:48Z",
+"seen": "2026-12-15T08:48:00Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {}
 },
 {
 "id": "b5b344c0198f",
@@ -149,6 +215,24 @@
 "cause": "News",
 "effect": 0,
 "effects": {}
+},
+{
+"id": "f6a8b4c9bea0",
+"title": "INVESTERAR 12,8 MLN KR I BESÖKSUPPLEVELSE",
+"url": "https://www.placera.se/telegram/high-coast-distillery-investerar-12-8-mln-kr-i-besoksupplevelse-20261215",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-15T08:28:57Z",
+"seen": "2026-12-15T08:48:00Z",
+"companies": [
+"High Coast Distillery"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"High Coast Distillery": 0
+}
 },
 {
 "id": "1993443743fe",
@@ -6839,92 +6923,6 @@
 "effects": {
 "Boeing": 0,
 "GE Aerospace": 0
-}
-},
-{
-"id": "e7f21764237e",
-"title": "Alfred Berg Nordic High Yield minskade 0,07 procent i november - volatil månad på de globala finansmarknaderna",
-"url": "https://www.placera.se/telegram/alfred-berg-nordic-hy-r-sek-alfred-berg-nordic-high-yield-minskade-0-07-procent-i-november-volatil-manad-pa-de-globala-finansmarknaderna-20261214",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-14T13:51:00Z",
-"seen": "2026-12-14T13:52:42Z",
-"companies": [
-"Alfred Berg Nordic HY R (SEK)"
-],
-"kind": "news",
-"cause": "News",
-"effect": -1,
-"effects": {
-"Alfred Berg Nordic HY R (SEK)": -1
-}
-},
-{
-"id": "b9755b2bc03f",
-"title": "Clas Ohlsons styrelseledamot Stefan Sjöstrand köper aktier för 0,2 miljoner kronor",
-"url": "https://www.placera.se/telegram/clas-ohlson-clas-ohlsons-styrelseledamot-stefan-sjostrand-koper-aktier-for-0-2-miljoner-kronor-20261214",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-14T13:49:59Z",
-"seen": "2026-12-14T13:52:42Z",
-"companies": [
-"Clas Ohlson B"
-],
-"kind": "news",
-"cause": "Deal or takeover",
-"effect": 0,
-"effects": {
-"Clas Ohlson B": 0
-}
-},
-{
-"id": "51eb96de8930",
-"title": "Korean Air och Archer utökar samarbete kring autonoma flygplan",
-"url": "https://www.placera.se/telegram/korean-air-och-archer-utokar-samarbete-kring-autonoma-flygplan-20261214",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-14T13:49:20Z",
-"seen": "2026-12-14T13:52:42Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": 1,
-"effects": {}
-},
-{
-"id": "2aaa5350b4d5",
-"title": "This Could Be the Most Important Growth Catalyst for Alphabet Stock in 2027",
-"url": "https://247wallst.com/investing/2026/12/14/this-could-be-the-most-important-growth-catalyst-for-alphabet-stock-in-2027/?.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-14T13:47:49Z",
-"seen": "2026-12-14T14:02:51Z",
-"companies": [
-"Alphabet"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Alphabet": 0
-}
-},
-{
-"id": "47a268389dc1",
-"title": "Upgrade RTO 1 godkänns för notering på Spotlight den 17 december",
-"url": "https://www.placera.se/telegram/upgrade-rto-1-godkanns-for-notering-pa-spotlight-den-17-december-20261214",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-14T13:47:37Z",
-"seen": "2026-12-14T13:52:42Z",
-"companies": [
-"Upgrade Invest"
-],
-"kind": "news",
-"cause": "Approval or launch",
-"effect": 1,
-"effects": {
-"Upgrade Invest": 1
 }
 }
 ],
@@ -14124,6 +14122,25 @@
 }
 ],
 "shorts": {
+"Rusta": {
+"pct": 0.3,
+"date": "2026-11-06",
+"issuer": "Rusta AB (publ)"
+},
+"Thule": {
+"pct": 4.24,
+"date": "2026-12-14",
+"issuer": "Thule Group AB",
+"prev": 4.13,
+"changed": "2026-12-15"
+},
+"Trelleborg B": {
+"pct": 1.07,
+"date": "2026-12-14",
+"issuer": "Trelleborg AB",
+"prev": 1.09,
+"changed": "2026-12-15"
+},
 "Autoliv SDB": {
 "pct": 0.65,
 "date": "2026-12-14",
@@ -14428,13 +14445,6 @@
 "date": "2026-12-11",
 "issuer": "Aktiebolaget Electrolux",
 "prev": 5.4,
-"changed": "2026-12-14"
-},
-"Thule": {
-"pct": 4.13,
-"date": "2026-12-10",
-"issuer": "Thule Group AB",
-"prev": 5.68,
 "changed": "2026-12-14"
 },
 "Evolution": {
@@ -14886,11 +14896,6 @@
 "prev": 0.3,
 "changed": "2026-12-14"
 },
-"Rusta": {
-"pct": 0.3,
-"date": "2026-11-06",
-"issuer": "Rusta AB (publ)"
-},
 "Skanska B": {
 "pct": 1.92,
 "date": "2026-12-10",
@@ -15238,13 +15243,6 @@
 "date": "2026-12-08",
 "issuer": "Mycronic AB (publ)",
 "prev": 0.64,
-"changed": "2026-12-14"
-},
-"Trelleborg B": {
-"pct": 1.09,
-"date": "2026-12-08",
-"issuer": "Trelleborg AB",
-"prev": 2.45,
 "changed": "2026-12-14"
 },
 "Volvo Car B": {
@@ -16286,6 +16284,22 @@
 }
 },
 "shortChanges": [
+{
+"id": "a9a6700c72c7",
+"name": "Trelleborg B",
+"from": 1.09,
+"to": 1.07,
+"date": "2026-12-14",
+"seen": "2026-12-15T08:48:00Z"
+},
+{
+"id": "556f681ddc7f",
+"name": "Thule",
+"from": 4.13,
+"to": 4.24,
+"date": "2026-12-14",
+"seen": "2026-12-15T08:48:00Z"
+},
 {
 "id": "3046931c30ab",
 "name": "Autoliv SDB",
@@ -18669,22 +18683,6 @@
 "to": 2.03,
 "date": "2023-01-03",
 "seen": "2026-12-14T21:32:28Z"
-},
-{
-"id": "20831a19685f",
-"name": "Axichem",
-"from": 0.23,
-"to": 0.19,
-"date": "2023-02-03",
-"seen": "2026-12-14T21:32:28Z"
-},
-{
-"id": "69b24862a26e",
-"name": "Meko",
-"from": 2.01,
-"to": 0.68,
-"date": "2023-02-03",
-"seen": "2026-12-14T21:32:28Z"
 }
 ],
 "analystCounts": {
@@ -19199,6 +19197,6 @@
 "sell": 0
 }
 },
-"fiAt": "2026-12-15T08:32:58Z",
+"fiAt": "2026-12-15T08:48:00Z",
 "checked": "2026-12-15T08:00:00Z"
 }
