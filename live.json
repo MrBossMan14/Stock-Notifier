@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-15T17:38:46Z",
+"updated": "2026-12-15T17:43:51Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -7,17 +7,33 @@
 "realtid": "ok 10 from https://www.realtid.se/feed/",
 "affarsvarlden": "HTTPError: HTTP Error 404: Not Found (https://www.affarsvarlden.se/rss)",
 "borsvarlden": "HTTPError: HTTP Error 404: Not Found (https://borsvarlden.com/feed.xml)",
-"gnews-ratings": "ok 14 from https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-ratings": "ok 15 from https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-target": "ok 12 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-upgrade": "ok 9 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-upgrade": "HTTPError: HTTP Error 429: Too Many Requests (https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv)",
 "gnews-cover": "ok 10 from https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-market": "ok 34 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-market": "HTTPError: HTTP Error 429: Too Many Requests (https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv)",
 "placera-wire": "ok 50 from page",
-"yahoo": "ok 20",
-"fi-insiders": "ok 50",
-"fi-shorts": "ok 331"
+"yahoo": "ok 19"
 },
 "news": [
+{
+"id": "cd94831e83f2",
+"title": "Nvidia Stock Hits New Low On Relaxed Chip Financing",
+"url": "https://finance.yahoo.com/m/9d106664-7d42-3dc8-8098-f3a237988a8e/nvidia-stock-hits-new-low-on.html?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-15T17:31:18Z",
+"seen": "2026-12-15T17:43:51Z",
+"companies": [
+"Nvidia"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Nvidia": 0
+}
+},
 {
 "id": "f412df9d2670",
 "title": "Thailand Digital Transformation Market Forecast to Grow from $10.03 Billion (2025) to $21.64 Billion by 2034, Profiling Accenture, Microsoft, Amazon Web Services & 6 Other Key Players",
@@ -6682,6 +6698,20 @@
 "effects": {}
 },
 {
+"id": "e46311c2381d",
+"title": "Buffett testamenterade miljoner till familj och anställda",
+"url": "https://www.placera.se/nyheter/buffett-testamenterade-miljoner-till-familj-och-anstallda-2026-12-15",
+"source": "Placera",
+"sourceId": "placera",
+"time": "2026-12-15T08:51:01Z",
+"seen": "2026-12-15T17:43:51Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {}
+},
+{
 "id": "68ad26755e83",
 "title": "Azets förvärvar RSM Sveriges revisions- och rådgivningsverksamhet",
 "url": "https://www.placera.se/telegram/azets-forvarvar-rsm-sveriges-revisions-och-radgivningsverksamhet-20261215",
@@ -7073,38 +7103,6 @@
 "kind": "news",
 "cause": "News",
 "effect": 0,
-"effects": {}
-},
-{
-"id": "f6a8b4c9bea0",
-"title": "INVESTERAR 12,8 MLN KR I BESÖKSUPPLEVELSE",
-"url": "https://www.placera.se/telegram/high-coast-distillery-investerar-12-8-mln-kr-i-besoksupplevelse-20261215",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-15T08:28:57Z",
-"seen": "2026-12-15T08:48:00Z",
-"companies": [
-"High Coast Distillery"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"High Coast Distillery": 0
-}
-},
-{
-"id": "1993443743fe",
-"title": "Stockholmsbörsen inleder som väntat nedåt, sänkta rekar tynger flera verkstadsjättar",
-"url": "https://www.placera.se/telegram/stockholmsborsen-inleder-som-vantat-nedat-sankta-rekar-tynger-flera-verkstadsjattar-20261215",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-15T08:26:30Z",
-"seen": "2026-12-15T08:32:58Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": -1,
 "effects": {}
 }
 ],
