@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-15T14:41:20Z",
+"updated": "2026-12-15T14:46:10Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -8,14 +8,34 @@
 "affarsvarlden": "HTTPError: HTTP Error 404: Not Found (https://www.affarsvarlden.se/rss)",
 "borsvarlden": "HTTPError: HTTP Error 404: Not Found (https://borsvarlden.com/feed.xml)",
 "gnews-ratings": "ok 16 from https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-target": "ok 12 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-target": "HTTPError: HTTP Error 429: Too Many Requests (https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv)",
 "gnews-upgrade": "ok 10 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-cover": "ok 10 from https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-market": "ok 30 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-market": "ok 32 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
-"yahoo": "ok 18"
+"yahoo": "ok 18",
+"fi-insiders": "ok 50",
+"fi-shorts": "ok 331"
 },
 "news": [
+{
+"id": "6b323e43e9fb",
+"title": "Paypal utser Meron Colbeci till ny produktchef",
+"url": "https://www.placera.se/telegram/paypal-paypal-utser-meron-colbeci-till-ny-produktchef-20261215",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-15T14:44:01Z",
+"seen": "2026-12-15T14:46:10Z",
+"companies": [
+"PayPal"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"PayPal": 0
+}
+},
 {
 "id": "5332ae482dea",
 "title": "Indecap Sverige ökade 1,9 procent i november - fastigheter gynnades av sjunkande långränta",
@@ -143,6 +163,24 @@
 "cause": "Share move",
 "effect": -1,
 "effects": {}
+},
+{
+"id": "16131a2b69a3",
+"title": "Jim Cramer: Wall Street “Simply Doesn’t Trust Nvidia Anymore”",
+"url": "https://247wallst.com/investing/2026/12/15/jim-cramer-wall-street-simply-doesnt-trust-nvidia-anymore/?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-15T14:27:44Z",
+"seen": "2026-12-15T14:46:10Z",
+"companies": [
+"Nvidia"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Nvidia": 0
+}
 },
 {
 "id": "8cf6a74a9e2c",
@@ -2101,6 +2139,20 @@
 "effects": {
 "Apple": 0
 }
+},
+{
+"id": "623e42305f39",
+"title": "Barclays sänker svenska verkstadsjättarna – här är dagens rekar",
+"url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9ZN0NabzgySDJ1U2xyZjItSk1XM3VrcmJXNjZIdW01VTM3ZVRtMm5ueVkza3BIekFIOTBuc01iaGtlT1ZDQXVEU2swclFWd1YzN1BsbUJ1NnBtUkVybFRGekRTNWtXcjA?oc=5",
+"source": "EFN",
+"sourceId": "gnews-ratings",
+"time": "2026-12-15T12:17:22Z",
+"seen": "2026-12-15T14:46:10Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": -1,
+"effects": {}
 },
 {
 "id": "b4475fa174d2",
@@ -6909,60 +6961,6 @@
 "cause": "New order",
 "effect": 1,
 "effects": {}
-},
-{
-"id": "60d15312af74",
-"title": "FAMILJEN LUNDIN KÖPT AKTIER FÖR 139 MLN KR",
-"url": "https://www.placera.se/telegram/lundin-mining-familjen-lundin-kopt-aktier-for-139-mln-kr-20261215",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-15T06:24:58Z",
-"seen": "2026-12-15T06:41:48Z",
-"companies": [
-"Lundin Mining"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Lundin Mining": 0
-}
-},
-{
-"id": "af521ea53bf9",
-"title": "AVBRYTER LEVERANSER AV VISSA CHIP TILL KINA",
-"url": "https://www.placera.se/telegram/nvidia-avbryter-leveranser-av-vissa-chip-till-kina-20261215",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-15T06:24:47Z",
-"seen": "2026-12-15T06:41:48Z",
-"companies": [
-"Nvidia"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Nvidia": 0
-}
-},
-{
-"id": "35c95adf0b64",
-"title": "Two Sigma Investments ny publik blankare i Sivers Semiconductors",
-"url": "https://www.placera.se/telegram/sivers-semiconductors-two-sigma-investments-ny-publik-blankare-i-sivers-semiconductors-20261215",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-15T06:24:39Z",
-"seen": "2026-12-15T06:26:55Z",
-"companies": [
-"Sivers Semiconductors"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Sivers Semiconductors": 0
-}
 }
 ],
 "ratings": [
@@ -19880,6 +19878,6 @@
 "sell": 0
 }
 },
-"fiAt": "2026-12-15T14:31:28Z",
+"fiAt": "2026-12-15T14:46:10Z",
 "checked": "2026-12-15T14:00:00Z"
 }
