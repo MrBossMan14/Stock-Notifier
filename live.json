@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-15T06:11:57Z",
+"updated": "2026-12-15T06:17:06Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -7,17 +7,99 @@
 "realtid": "ok 10 from https://www.realtid.se/feed/",
 "affarsvarlden": "HTTPError: HTTP Error 404: Not Found (https://www.affarsvarlden.se/rss)",
 "borsvarlden": "HTTPError: HTTP Error 404: Not Found (https://borsvarlden.com/feed.xml)",
-"gnews-ratings": "ok 9 from https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-target": "ok 8 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-ratings": "ok 10 from https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-target": "ok 7 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-upgrade": "ok 9 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-cover": "ok 5 from https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-market": "ok 30 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
-"yahoo": "ok 19",
-"fi-insiders": "ok 50",
-"fi-shorts": "ok 332"
+"yahoo": "ok 19"
 },
 "news": [
+{
+"id": "661f2f777790",
+"title": "Svaga Kina-siffror tynger Asien-börser",
+"url": "https://www.placera.se/nyheter/svaga-kina-siffror-tynger-asien-borser-2026-12-15",
+"source": "Placera",
+"sourceId": "placera",
+"time": "2026-12-15T06:16:33Z",
+"seen": "2026-12-15T06:17:06Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": -1,
+"effects": {}
+},
+{
+"id": "6e3042d1480e",
+"title": "Rekordarvode till Goldman Sachs efter Sanofis köp av Insmed",
+"url": "https://www.placera.se/telegram/goldman-sachs-group-rekordarvode-till-goldman-sachs-efter-sanofis-kop-av-insmed-wsj-20261215",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-15T06:15:42Z",
+"seen": "2026-12-15T06:17:06Z",
+"companies": [
+"Goldman Sachs",
+"Sanofi"
+],
+"kind": "news",
+"cause": "News",
+"effect": 1,
+"effects": {
+"Goldman Sachs": 1,
+"Sanofi": 1
+}
+},
+{
+"id": "22c5796762d0",
+"title": "ABB investerar 200 miljoner dollar i europeisk produktion",
+"url": "https://www.placera.se/telegram/abb-abb-investerar-200-miljoner-dollar-i-europeisk-produktion-20261215",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-15T06:13:02Z",
+"seen": "2026-12-15T06:17:06Z",
+"companies": [
+"ABB"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"ABB": 0
+}
+},
+{
+"id": "e222b273d644",
+"title": "DNB Carnegie höjer Volvos riktkurs",
+"url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBhYk81YWVrdDZhR1ZCeVF3cTZ6VnFUMW42VUpXNlU2VkVwOWNpUlE0dExIMnBLRjFmemp6TkVxNXlRR0JGWkNTX0F2d1VYY2Uwa2dFOHhYYjByQnhTYk12WWdYcXphY3c3Q3phZHdkd2F1Yy1QQlZjUGcwdw?oc=5",
+"source": "Affärsvärlden",
+"sourceId": "gnews-ratings",
+"time": "2026-12-15T06:12:38Z",
+"seen": "2026-12-15T06:17:06Z",
+"companies": [],
+"kind": "news",
+"cause": "Analyst view",
+"effect": 1,
+"effects": {}
+},
+{
+"id": "5e387890a689",
+"title": "Amerikansk storbank höjer riktkursen för Saab",
+"url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQZDVEN2FpWURncTdUUUE4ejFwaHQxb2VBQ21TM3JHc0d6cUFqRHNCV3Y0aUhMYXdYSDFBWms4UHl2bG03bWE4bkwtcVZvWGU3elRnYlVYTThORG9HX3VtYU9nSHhMNFpSTzNrbXk2bnBjMGZHaDhoZ3ZKd1QzZ1FvOWZ5TWVoZXc5WUE?oc=5",
+"source": "Affärsvärlden",
+"sourceId": "gnews-target",
+"time": "2026-12-15T06:11:23Z",
+"seen": "2026-12-15T06:17:06Z",
+"companies": [
+"Saab B"
+],
+"kind": "news",
+"cause": "Analyst view",
+"effect": 1,
+"effects": {
+"Saab B": 1
+}
+},
 {
 "id": "19735ef49101",
 "title": "DNB Carnegie höjer riktkursen för Odfjell Drilling till 130 norska kronor (120), upprepar köp",
@@ -3037,6 +3119,20 @@
 }
 },
 {
+"id": "c02847a4a622",
+"title": "Uppåt på Stockholmsbörsen",
+"url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE43ZnJrQ2NVRXRMejBxTGlFSDZLZ3ZfQUJ6NEZjYlU4OGd2bi1ZM2kwVFdZUHRWMmxrZHI0dXFibGZkenJha2ZNdEF5QXM1bEJsdThaaDQ0bHJFRkttNDhEU0N3WklYLVZZa19uZkgtZ1ZuYWJocWlz?oc=5",
+"source": "Ålandstidningen",
+"sourceId": "gnews-market",
+"time": "2026-12-14T16:43:36Z",
+"seen": "2026-12-15T06:17:06Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {}
+},
+{
 "id": "451dffe3f68f",
 "title": "Ture Wester: Tricket som får aktierna att krossa index",
 "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1DQUg2ZTR1dWhLRElmUEU1dW4yOFpUMWZ0YmZEbi03TnFHcEFqM2FQelQ1TmdFN1k2cFViYm5Pejh4a2lBblVlTlcxaVlPQUhBcDA0VzFWZnZKMjJXem4xNk8yNTZFaTN4ZGNzNVpVWFR1WE8wcXBj?oc=5",
@@ -5026,6 +5122,20 @@
 "effects": {}
 },
 {
+"id": "d142c52ca0ca",
+"title": "JP Morgan sänker HP Inc till undervikt (neutral), upprepar riktkurs 30 dollar",
+"url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE44bEYwbWhaX2tnWnh2ODhiMWZ4Ui1qZ1p6REhuRkZEZHBZZEtqblNfR3l4UXliWWEySlpyb0YxelFCOTNLSGh6LXU4UlFCZ3VITkJ3SW9hV1JJcnJ0MHNV?oc=5",
+"source": "Aktiellt",
+"sourceId": "gnews-ratings",
+"time": "2026-12-14T13:26:20Z",
+"seen": "2026-12-15T06:17:06Z",
+"companies": [
+"HP Inc"
+],
+"summary": "JP Morgan cut HP Inc to underweight (from neutral), target 30 USD.",
+"kind": "rating"
+},
+{
 "id": "ebfeb79e61f0",
 "title": "“I’m Expecting Nvidia To Go To $30,” Says Former Fidelity Fund Manager George Noble, Who Predicts “A Total Meltdown In AI”",
 "url": "https://247wallst.com/investing/2026/12/14/im-expecting-nvidia-to-go-to-30-says-former-fidelity-fund-manager-george-noble-who-predicts-a-total-meltdown-in-ai/?.tsrc=rss",
@@ -5477,6 +5587,20 @@
 "sourceId": "placera-wire",
 "time": "2026-12-14T13:02:34Z",
 "seen": "2026-12-14T13:37:38Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {}
+},
+{
+"id": "eef8658d788f",
+"title": "Stockholmsbörsen pendlar runt nollan",
+"url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5pTzV2eFBKa3k3Rkp5VllKVHlvNkxYRGZpZ1I5aEttZlRNbVJ4c1NYUEpuTjcwZFJHYzVjUUNHRU9iSzhPV1FNc2N2OEF2T0ZmQXczU1R5V05nOEtXb3QycGZvUEdjN0QtY1NwWGF0X0UteGZVUVpucXktMA?oc=5",
+"source": "Västerbottens-Kuriren",
+"sourceId": "gnews-market",
+"time": "2026-12-14T13:01:22Z",
+"seen": "2026-12-15T06:17:06Z",
 "companies": [],
 "kind": "news",
 "cause": "News",
@@ -6772,142 +6896,6 @@
 "effects": {
 "Walmart": -1
 }
-},
-{
-"id": "5c987716e012",
-"title": "Bankerna som noterade Anthropic säger köp",
-"url": "https://www.placera.se/nyheter/bankerna-som-noterade-anthropic-sager-kop-2026-12-14",
-"source": "Placera",
-"sourceId": "placera",
-"time": "2026-12-14T11:13:05Z",
-"seen": "2026-12-14T11:51:13Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {}
-},
-{
-"id": "215f3d5cc6e8",
-"title": "Scotiabank återupptar bevakning på Exxon Mobil med sector outperform och riktkurs 188 dollar - BN (R)",
-"url": "https://www.placera.se/telegram/scotiabank-aterupptar-bevakning-pa-exxon-mobil-med-sector-outperform-och-riktkurs-188-dollar-bn-r-20261214",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-14T11:12:54Z",
-"seen": "2026-12-14T11:51:13Z",
-"companies": [
-"Exxon Mobil"
-],
-"kind": "news",
-"cause": "Analyst view",
-"effect": 0,
-"effects": {
-"Exxon Mobil": 0
-}
-},
-{
-"id": "ce91a37a580a",
-"title": "Trade Officials Probe Battery Imports. Tesla’s Megapack Business Has a Big Problem",
-"url": "https://www.tikr.com/blog/trade-officials-probe-battery-imports-teslas-megapack-business-has-a-big-problem?ref=yahoofinance&tlnk=yf-261214-62cc6hg4&.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-14T11:12:47Z",
-"seen": "2026-12-14T11:51:13Z",
-"companies": [
-"Tesla"
-],
-"kind": "news",
-"cause": "Legal or probe",
-"effect": -1,
-"effects": {
-"Tesla": -1
-}
-},
-{
-"id": "10ae1356fbd8",
-"title": "Scotiabank inleder bevakning på Exxon Mobil med sector outperform och riktkurs 188 dollar",
-"url": "https://www.placera.se/telegram/scotiabank-inleder-bevakning-pa-exxon-mobil-med-sector-outperform-och-riktkurs-188-dollar-bn-20261214",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-14T11:11:53Z",
-"seen": "2026-12-14T11:51:13Z",
-"companies": [
-"Exxon Mobil"
-],
-"kind": "news",
-"cause": "Analyst view",
-"effect": 0,
-"effects": {
-"Exxon Mobil": 0
-}
-},
-{
-"id": "50338c1f2a79",
-"title": "BOFA SÄNKER RIKTKURSEN TILL 480 KR (490)",
-"url": "https://www.placera.se/telegram/boliden-bofa-sanker-riktkursen-till-480-kr-490-20261214",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-14T11:07:51Z",
-"seen": "2026-12-14T11:51:13Z",
-"companies": [
-"Boliden"
-],
-"kind": "news",
-"cause": "Analyst view",
-"effect": -1,
-"effects": {
-"Boliden": -1
-}
-},
-{
-"id": "64f9bdffd53e",
-"title": "FÅTT ORDER OM 132 MLN KR FRÅN ELLEVIO",
-"url": "https://www.placera.se/telegram/linjemontage-fatt-order-om-132-mln-kr-fran-ellevio-20261214",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-14T11:05:36Z",
-"seen": "2026-12-14T11:51:13Z",
-"companies": [
-"Linjemontage"
-],
-"kind": "news",
-"cause": "New order",
-"effect": 1,
-"effects": {
-"Linjemontage": 1
-}
-},
-{
-"id": "e87f6af89b96",
-"title": "The Data Center Build-Out Is “Poised to Slow Down” Next Year, per Torsten Slok. Bad News for Nvidia",
-"url": "https://www.tikr.com/blog/the-data-center-build-out-is-poised-to-slow-down-next-year-per-torsten-slok-bad-news-for-nvidia?ref=yahoofinance&tlnk=yf-261214-6mgr9224&.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-14T11:05:19Z",
-"seen": "2026-12-14T11:51:13Z",
-"companies": [
-"Nvidia"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Nvidia": 0
-}
-},
-{
-"id": "e32cae5576cb",
-"title": "Bjurfors spår att bostadspriserna stiger med 5-6 procent under 2027",
-"url": "https://www.placera.se/telegram/bjurfors-spar-att-bostadspriserna-stiger-med-5-6-procent-under-2027-20261214",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-14T11:04:55Z",
-"seen": "2026-12-14T11:51:13Z",
-"companies": [],
-"kind": "news",
-"cause": "Share move",
-"effect": 1,
-"effects": {}
 }
 ],
 "ratings": [
