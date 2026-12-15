@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-15T10:33:28Z",
+"updated": "2026-12-15T10:39:00Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -7,17 +7,33 @@
 "realtid": "ok 10 from https://www.realtid.se/feed/",
 "affarsvarlden": "HTTPError: HTTP Error 404: Not Found (https://www.affarsvarlden.se/rss)",
 "borsvarlden": "HTTPError: HTTP Error 404: Not Found (https://borsvarlden.com/feed.xml)",
-"gnews-ratings": "ok 14 from https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-ratings": "ok 15 from https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-target": "ok 7 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-upgrade": "ok 9 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-cover": "ok 9 from https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-market": "ok 32 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-market": "ok 30 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
-"yahoo": "ok 19",
-"fi-insiders": "TimeoutError: The read operation timed out",
-"fi-shorts": "ok 331"
+"yahoo": "ok 19"
 },
 "news": [
+{
+"id": "88de264e1501",
+"title": "Pentair höjer utdelningen för 51:a året i följd",
+"url": "https://www.placera.se/telegram/pentair-pentair-hojer-utdelningen-for-51-a-aret-i-foljd-20261215",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-15T10:35:30Z",
+"seen": "2026-12-15T10:39:00Z",
+"companies": [
+"Pentair"
+],
+"kind": "news",
+"cause": "Dividend or buyback",
+"effect": 1,
+"effects": {
+"Pentair": 1
+}
+},
 {
 "id": "d28fd4e50d2f",
 "title": "Nvidia's valuation has collapsed, and this chart reveals just how brutal it has gotten",
@@ -86,6 +102,24 @@
 "effects": {
 "Meta": -1,
 "Meta Platforms": -1
+}
+},
+{
+"id": "bc519f1bf839",
+"title": "VIDTAR ÅTGÄRDER INOM FIBRES, SÄLJER SKOGSTILLGÅNGAR",
+"url": "https://www.placera.se/telegram/upm-vidtar-atgarder-inom-fibres-saljer-skogstillgangar-20261215",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-15T10:22:36Z",
+"seen": "2026-12-15T10:39:00Z",
+"companies": [
+"UPM-Kymmene"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"UPM-Kymmene": 0
 }
 },
 {
@@ -524,15 +558,11 @@
 "sourceId": "placera-wire",
 "time": "2026-12-15T09:43:03Z",
 "seen": "2026-12-15T10:33:28Z",
-"companies": [
-"Swedencare"
-],
+"companies": [],
 "kind": "news",
 "cause": "Quarterly report",
 "effect": -1,
-"effects": {
-"Swedencare": -1
-}
+"effects": {}
 },
 {
 "id": "94768721cee3",
@@ -560,15 +590,11 @@
 "sourceId": "placera-wire",
 "time": "2026-12-15T09:40:59Z",
 "seen": "2026-12-15T10:33:28Z",
-"companies": [
-"Lindab"
-],
+"companies": [],
 "kind": "news",
 "cause": "News",
 "effect": 0,
-"effects": {
-"Lindab": 0
-}
+"effects": {}
 },
 {
 "id": "7cf435ed89f6",
@@ -1623,6 +1649,24 @@
 "cause": "Share move",
 "effect": 1,
 "effects": {}
+},
+{
+"id": "8f6fc16f89e9",
+"title": "BofA kapar riktkursen för Nvidia – upprepar köp",
+"url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPODVMS2s2My1GSEh0b203NlFHMWU3ZER4d2lmYlVMX0dxOGFOMVVaSFRoSXRoU3FRa2dDc20wRFU0N01PMjhPNEpMZTFYX1padTY2dkcyYm91X1FacGRBZ09velVZM0t4LVNsRF9RdkpJaWFEVW5QYXplMXRxNjQxUTFfMUlVTHNFd3c?oc=5",
+"source": "Affärsvärlden",
+"sourceId": "gnews-target",
+"time": "2026-12-15T08:37:54Z",
+"seen": "2026-12-15T10:39:00Z",
+"companies": [
+"Nvidia"
+],
+"kind": "news",
+"cause": "Analyst view",
+"effect": 0,
+"effects": {
+"Nvidia": 0
+}
 },
 {
 "id": "564d5e777e01",
@@ -2801,6 +2845,20 @@
 "sourceId": "gnews-market",
 "time": "2026-12-15T07:24:57Z",
 "seen": "2026-12-15T08:32:58Z",
+"companies": [],
+"kind": "news",
+"cause": "Share move",
+"effect": -1,
+"effects": {}
+},
+{
+"id": "427f79cf0e7a",
+"title": "Börsen fortsätter nedåt efter Wall Streets fall",
+"url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNazJudVJaMWtwV0lGY2VzOExDb214UlFPUjlpSk1SUC13YVJ1cVg1R1JYY0tTS3pFM2ZfM3ozeGVVU2NCUFdYbWdpbFRzWWJ3c1ViTmtkUW80VXE2YzBUTkJHMEN0SVZXMlJVSFZsWnRWT05zb2pzaEUzSEs5U3lvaWd5d04?oc=5",
+"source": "Omni – Alla nyheter. Alla perspektiv.",
+"sourceId": "gnews-market",
+"time": "2026-12-15T07:24:57Z",
+"seen": "2026-12-15T10:39:00Z",
 "companies": [],
 "kind": "news",
 "cause": "Share move",
@@ -6908,92 +6966,6 @@
 "cause": "News",
 "effect": 1,
 "effects": {}
-},
-{
-"id": "77bbdc6a9704",
-"title": "Chip Stocks Have Lost More Than A Third Of Their Value Since June. Could A Nvidia Forecast Cut Be The Turning Point?",
-"url": "https://www.ibtimes.com/chip-stocks-nvidia-forecast-cut-semiconductor-selloff-3810852?.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-14T16:33:17Z",
-"seen": "2026-12-14T17:25:58Z",
-"companies": [
-"Nvidia"
-],
-"kind": "news",
-"cause": "Outlook",
-"effect": -1,
-"effects": {
-"Nvidia": -1
-}
-},
-{
-"id": "0c49a243eea3",
-"title": "VÄNDE UPP IGEN, BOLIDEN FÖLL, OMXS30 +0,1%",
-"url": "https://www.placera.se/telegram/borsen-vande-upp-igen-boliden-foll-omxs30-0-1-20261214",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-14T16:33:15Z",
-"seen": "2026-12-14T17:25:58Z",
-"companies": [
-"Boliden",
-"Hemnet",
-"Clas Ohlson B",
-"BTS Group",
-"Hacksaw",
-"Swedish Orphan Biovitrum",
-"Intrum"
-],
-"kind": "news",
-"cause": "Share move",
-"effect": -1,
-"effects": {
-"Boliden": -1,
-"Hemnet": -1,
-"Clas Ohlson B": -1,
-"BTS Group": -1,
-"Hacksaw": -1,
-"Swedish Orphan Biovitrum": -1,
-"Intrum": -1
-}
-},
-{
-"id": "9b2482ac92c7",
-"title": "BHG:s affärsområdeschef Johan Engström går i pension",
-"url": "https://www.placera.se/telegram/bhg-group-bhg-s-affarsomradeschef-johan-engstrom-gar-i-pension-20261214",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-14T16:32:55Z",
-"seen": "2026-12-14T17:25:58Z",
-"companies": [
-"BHG"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"BHG": 0
-}
-},
-{
-"id": "4017ed700d72",
-"title": "Mindre uppgång på börsen – Hemnet och Volvo Cars lyfte",
-"url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNSEtsaHpQelcwdlZhWEN2N29XbzdwZkc1TElOUGlHbDVqcERRblJJR0tIT25xcVA1ajZFSDJtWUNfalZ1c3I0MmlydjhmWDlCZUs1NzZxTmVMRXd4RUV0eU1VRVFOcDRzVmd2TlU3d2wxSHhkeUhTSkU4emloelF5NWFR?oc=5",
-"source": "DI",
-"sourceId": "gnews-market",
-"time": "2026-12-14T16:32:05Z",
-"seen": "2026-12-15T04:26:04Z",
-"companies": [
-"Volvo A",
-"Hemnet"
-],
-"kind": "news",
-"cause": "News",
-"effect": 1,
-"effects": {
-"Volvo A": 1,
-"Hemnet": 1
-}
 }
 ],
 "ratings": [
