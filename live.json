@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-15T14:26:39Z",
+"updated": "2026-12-15T14:31:28Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -7,15 +7,61 @@
 "realtid": "ok 10 from https://www.realtid.se/feed/",
 "affarsvarlden": "HTTPError: HTTP Error 404: Not Found (https://www.affarsvarlden.se/rss)",
 "borsvarlden": "HTTPError: HTTP Error 404: Not Found (https://borsvarlden.com/feed.xml)",
-"gnews-ratings": "ok 16 from https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-target": "ok 11 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-upgrade": "ok 10 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-ratings": "ok 15 from https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-target": "ok 12 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-upgrade": "HTTPError: HTTP Error 429: Too Many Requests (https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv)",
 "gnews-cover": "ok 10 from https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-market": "ok 31 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-market": "HTTPError: HTTP Error 429: Too Many Requests (https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv)",
 "placera-wire": "ok 50 from page",
-"yahoo": "ok 18"
+"yahoo": "ok 18",
+"fi-insiders": "ok 50",
+"fi-shorts": "ok 331"
 },
 "news": [
+{
+"id": "b500de4a114e",
+"title": "Barclays sänker sektorsynen på europeiska verkstadsbolag – nedgraderar nio aktier",
+"url": "https://www.placera.se/telegram/atlas-copco-barclays-sanker-sektorsynen-pa-europeiska-verkstadsbolag-nedgraderar-nio-aktier-20261215",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-15T14:29:51Z",
+"seen": "2026-12-15T14:31:28Z",
+"companies": [
+"Outotec Oyj",
+"ABB",
+"NKT",
+"FLSmidth \\u0026 Co.",
+"SKF B",
+"Atlas Copco A",
+"Trelleborg B"
+],
+"kind": "news",
+"cause": "News",
+"effect": -1,
+"effects": {
+"Outotec Oyj": -1,
+"ABB": -1,
+"NKT": -1,
+"FLSmidth \\u0026 Co.": -1,
+"SKF B": -1,
+"Atlas Copco A": -1,
+"Trelleborg B": -1
+}
+},
+{
+"id": "f0a4481b03b1",
+"title": "Nu blir julbordet billigare – här är maten som faller mest",
+"url": "https://www.placera.se/nyheter/nu-blir-julbordet-billigare-har-ar-maten-som-faller-mest-2026-12-15",
+"source": "Placera",
+"sourceId": "placera",
+"time": "2026-12-15T14:28:12Z",
+"seen": "2026-12-15T14:31:28Z",
+"companies": [],
+"kind": "news",
+"cause": "Share move",
+"effect": -1,
+"effects": {}
+},
 {
 "id": "d2fb20ea0e8a",
 "title": "Elizabeth Warren granskar Doordashs miljardbud på Instacart – WSJ",
@@ -103,6 +149,42 @@
 ],
 "kind": "news",
 "cause": "Quarterly report",
+"effect": 0,
+"effects": {
+"Enzymatica": 0
+}
+},
+{
+"id": "2ff33a365174",
+"title": "What Citi Sees in Apple (AAPL) Amid Smartphone Market Pressure",
+"url": "https://finance.yahoo.com/markets/stocks/articles/citi-sees-apple-aapl-amid-141542967.html?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-15T14:15:42Z",
+"seen": "2026-12-15T14:31:28Z",
+"companies": [
+"Apple"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Apple": 0
+}
+},
+{
+"id": "ff9664f9088b",
+"title": "SLOPAR MÅL OM EBIT PÅ MINST 170 MLN KR VID UTGÅNG 2027",
+"url": "https://www.placera.se/telegram/enzymatica-slopar-mal-om-ebit-pa-minst-170-mln-kr-vid-utgang-2027-20261215",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-15T14:15:07Z",
+"seen": "2026-12-15T14:31:28Z",
+"companies": [
+"Enzymatica"
+],
+"kind": "news",
+"cause": "News",
 "effect": 0,
 "effects": {
 "Enzymatica": 0
@@ -6167,6 +6249,20 @@
 "effects": {}
 },
 {
+"id": "6cbd82f1f311",
+"title": "SEB spår rally eller krasch efter ödesrapporten",
+"url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1zNUNDNnNFOV9WUG81WVZCZ2RFdXlSNVZVT0tiVUxiUDl0TTQxSzRENlQ3NkVyZzNVQ2tYOXRzamJlOEl2MFYyOWluVzdaNlgzejlRdGZRQ1VmOTJxSl9wY0hQbEFDSGVEWWFNa3lqWVdnUmJDcEN1aWhDOA?oc=5",
+"source": "DI",
+"sourceId": "gnews-target",
+"time": "2026-12-15T06:59:24Z",
+"seen": "2026-12-15T14:31:28Z",
+"companies": [],
+"kind": "news",
+"cause": "Quarterly report",
+"effect": 1,
+"effects": {}
+},
+{
 "id": "0ae66be0c2ba",
 "title": "Oracle överträffade förväntningarna",
 "url": "https://www.realtid.se/bors-finans/oracle-overtraffade-forvantningarna/",
@@ -6853,95 +6949,6 @@
 "effect": -1,
 "effects": {
 "Fagerhult": -1
-}
-},
-{
-"id": "5e387890a689",
-"title": "Amerikansk storbank höjer riktkursen för Saab",
-"url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQZDVEN2FpWURncTdUUUE4ejFwaHQxb2VBQ21TM3JHc0d6cUFqRHNCV3Y0aUhMYXdYSDFBWms4UHl2bG03bWE4bkwtcVZvWGU3elRnYlVYTThORG9HX3VtYU9nSHhMNFpSTzNrbXk2bnBjMGZHaDhoZ3ZKd1QzZ1FvOWZ5TWVoZXc5WUE?oc=5",
-"source": "Affärsvärlden",
-"sourceId": "gnews-target",
-"time": "2026-12-15T06:11:23Z",
-"seen": "2026-12-15T06:17:06Z",
-"companies": [
-"Saab B"
-],
-"kind": "news",
-"cause": "Analyst view",
-"effect": 1,
-"effects": {
-"Saab B": 1
-}
-},
-{
-"id": "19735ef49101",
-"title": "DNB Carnegie höjer riktkursen för Odfjell Drilling till 130 norska kronor (120), upprepar köp",
-"url": "https://www.placera.se/telegram/odfjell-drilling-dnb-carnegie-hojer-riktkursen-for-odfjell-drilling-till-130-norska-kronor-120-upprepar-kop-20261215",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-15T06:10:17Z",
-"seen": "2026-12-15T06:11:57Z",
-"companies": [
-"Odfjell Drilling",
-"Odfjell Drilling Ltd"
-],
-"summary": "DNB Carnegie raised its Odfjell Drilling target to 130 NOK from 120 NOK and still says buy.",
-"kind": "rating"
-},
-{
-"id": "e31cd61430e9",
-"title": "Källor: Saudiarabien tar avgörande steg mot F-35-affär värd 24,3 miljarder dollar",
-"url": "https://www.placera.se/telegram/lockheed-martin-kallor-saudiarabien-tar-avgorande-steg-mot-f-35-affar-vard-24-3-miljarder-dollar-bn-20261215",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-15T06:10:14Z",
-"seen": "2026-12-15T06:11:57Z",
-"companies": [
-"RTX Corporation",
-"Lockheed Martin"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"RTX Corporation": 0,
-"Lockheed Martin": 0
-}
-},
-{
-"id": "42f9924c9a47",
-"title": "INVESTERAR 200 MLN USD I EUROPA",
-"url": "https://www.placera.se/telegram/abb-investerar-200-mln-usd-i-europa-20261215",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-15T06:09:52Z",
-"seen": "2026-12-15T06:26:55Z",
-"companies": [
-"ABB"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"ABB": 0
-}
-},
-{
-"id": "dc7842fa8f53",
-"title": "Novartis får FDA-godkännande för första riktade behandlingen mot Sjögrens sjukdom",
-"url": "https://www.placera.se/telegram/novartis-novartis-far-fda-godkannande-for-forsta-riktade-behandlingen-mot-sjogrens-sjukdom-20261215",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-15T06:08:48Z",
-"seen": "2026-12-15T06:11:57Z",
-"companies": [
-"Novartis"
-],
-"kind": "news",
-"cause": "Approval or launch",
-"effect": 1,
-"effects": {
-"Novartis": 1
 }
 }
 ],
@@ -19860,6 +19867,6 @@
 "sell": 0
 }
 },
-"fiAt": "2026-12-15T14:16:47Z",
+"fiAt": "2026-12-15T14:31:28Z",
 "checked": "2026-12-15T14:00:00Z"
 }
