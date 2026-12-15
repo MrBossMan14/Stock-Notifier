@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-15T12:33:54Z",
+"updated": "2026-12-15T12:39:32Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -10,14 +10,34 @@
 "gnews-ratings": "ok 16 from https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-target": "ok 10 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-upgrade": "ok 9 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-cover": "HTTPError: HTTP Error 429: Too Many Requests (https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv)",
+"gnews-cover": "ok 9 from https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-market": "ok 32 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
-"yahoo": "ok 18",
-"fi-insiders": "ok 50",
-"fi-shorts": "ok 331"
+"yahoo": "ok 18"
 },
 "news": [
+{
+"id": "176e510b8cc8",
+"title": "Fransk minister vill påskynda satellitfusion mellan Airbus, Leonardo och Thales",
+"url": "https://www.placera.se/telegram/airbus-fransk-minister-vill-paskynda-satellitfusion-mellan-airbus-leonardo-och-thales-reuters-20261215",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-15T12:34:47Z",
+"seen": "2026-12-15T12:39:32Z",
+"companies": [
+"Airbus",
+"Leonardo",
+"Thales"
+],
+"kind": "news",
+"cause": "Deal or takeover",
+"effect": 0,
+"effects": {
+"Airbus": 0,
+"Leonardo": 0,
+"Thales": 0
+}
+},
 {
 "id": "23faf0dfdfda",
 "title": "SKF säljer verksamhet för 600 miljoner kronor",
@@ -63,6 +83,20 @@
 "effects": {
 "Länsförsäkringar Bekväm Fond Tillväxt A": 1
 }
+},
+{
+"id": "6df096013575",
+"title": "JP Morgan ser 46 procents uppsida i techjätten efter raset – upprepar övervikt",
+"url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOek02SklEY3BPalBZbDhkR1ltRDllTzhHVjNHY0NUQUtkRWZtR3R2R0JVcU5oWU1DdlNkR0dYeUZONVRUTVRCRlFycFNabzBfVHBFT3Z2ZzQyQUwwZl9qYnBKRUY5aXVyeEljRnV6MjJDbUhIVHlQczlTVlpkRzNLWUlObFplMElmTEFxOTBLLXJTclBXM1M4dl9Zbm50Mi1UTUJOVXVoekk0R25zZTBDRGpWaw?oc=5",
+"source": "Börskollen",
+"sourceId": "gnews-ratings",
+"time": "2026-12-15T12:30:00Z",
+"seen": "2026-12-15T12:39:32Z",
+"companies": [],
+"kind": "news",
+"cause": "Analyst view",
+"effect": 0,
+"effects": {}
 },
 {
 "id": "6a8e6a2aeec0",
@@ -130,6 +164,42 @@
 "effect": 0,
 "effects": {
 "Gerresheimer AG": 0
+}
+},
+{
+"id": "97f5e84f6717",
+"title": "SÄLJER VERKSAMHET FÖR FORDONSTÄTNINGAR (NY)",
+"url": "https://www.placera.se/telegram/skf-saljer-verksamhet-for-fordonstatningar-ny-20261215",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-15T12:19:44Z",
+"seen": "2026-12-15T12:39:32Z",
+"companies": [
+"SKF B"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"SKF B": 0
+}
+},
+{
+"id": "b10ae7491198",
+"title": "STÄLLER IN EXTRASTÄMMA 15/1, BESLUTAR OM NY 9/2",
+"url": "https://www.placera.se/telegram/cereno-scientific-staller-in-extrastamma-15-1-beslutar-om-ny-9-2-20261215",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-15T12:19:12Z",
+"seen": "2026-12-15T12:39:32Z",
+"companies": [
+"Cereno Scientific"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Cereno Scientific": 0
 }
 },
 {
@@ -262,11 +332,15 @@
 "sourceId": "placera-wire",
 "time": "2026-12-15T12:11:31Z",
 "seen": "2026-12-15T12:18:50Z",
-"companies": [],
+"companies": [
+"BP"
+],
 "kind": "news",
 "cause": "Dividend or buyback",
 "effect": 0,
-"effects": {}
+"effects": {
+"BP": 0
+}
 },
 {
 "id": "9ddfac8832f6",
@@ -400,11 +474,15 @@
 "sourceId": "placera-wire",
 "time": "2026-12-15T12:04:25Z",
 "seen": "2026-12-15T12:18:50Z",
-"companies": [],
+"companies": [
+"SKF B"
+],
 "kind": "news",
 "cause": "News",
 "effect": 0,
-"effects": {}
+"effects": {
+"SKF B": 0
+}
 },
 {
 "id": "76659a817077",
@@ -520,11 +598,15 @@
 "sourceId": "placera-wire",
 "time": "2026-12-15T11:52:56Z",
 "seen": "2026-12-15T12:18:50Z",
-"companies": [],
+"companies": [
+"Merck \\u0026 Co"
+],
 "kind": "news",
 "cause": "News",
 "effect": 0,
-"effects": {}
+"effects": {
+"Merck \\u0026 Co": 0
+}
 },
 {
 "id": "01b0211a2fc6",
@@ -534,11 +616,15 @@
 "sourceId": "placera-wire",
 "time": "2026-12-15T11:52:13Z",
 "seen": "2026-12-15T12:18:50Z",
-"companies": [],
+"companies": [
+"Fortinova"
+],
 "kind": "news",
 "cause": "News",
 "effect": 0,
-"effects": {}
+"effects": {
+"Fortinova": 0
+}
 },
 {
 "id": "a10d4839fe48",
@@ -604,11 +690,15 @@
 "sourceId": "placera-wire",
 "time": "2026-12-15T11:49:37Z",
 "seen": "2026-12-15T12:18:50Z",
-"companies": [],
+"companies": [
+"Pfizer"
+],
 "kind": "news",
 "cause": "Quarterly report",
 "effect": 0,
-"effects": {}
+"effects": {
+"Pfizer": 0
+}
 },
 {
 "id": "a41fe7890856",
@@ -799,11 +889,15 @@
 "sourceId": "placera-wire",
 "time": "2026-12-15T11:31:41Z",
 "seen": "2026-12-15T12:18:50Z",
-"companies": [],
+"companies": [
+"Skanska B"
+],
 "kind": "news",
 "cause": "New order",
 "effect": 1,
-"effects": {}
+"effects": {
+"Skanska B": 1
+}
 },
 {
 "id": "3b25afa07410",
@@ -828,6 +922,7 @@
 "time": "2026-12-15T11:29:28Z",
 "seen": "2026-12-15T12:18:50Z",
 "companies": [
+"SKF B",
 "Siemens",
 "Alfa Laval",
 "Trelleborg B",
@@ -842,6 +937,7 @@
 "cause": "News",
 "effect": 0,
 "effects": {
+"SKF B": 0,
 "Siemens": 0,
 "Alfa Laval": 0,
 "Trelleborg B": 0,
@@ -972,11 +1068,15 @@
 "sourceId": "placera-wire",
 "time": "2026-12-15T11:15:38Z",
 "seen": "2026-12-15T12:18:50Z",
-"companies": [],
+"companies": [
+"Zenergy B"
+],
 "kind": "news",
 "cause": "Management change",
 "effect": 0,
-"effects": {}
+"effects": {
+"Zenergy B": 0
+}
 },
 {
 "id": "c79a7d94345e",
@@ -1090,11 +1190,15 @@
 "sourceId": "placera-wire",
 "time": "2026-12-15T11:03:58Z",
 "seen": "2026-12-15T12:18:50Z",
-"companies": [],
+"companies": [
+"Saniona"
+],
 "kind": "news",
 "cause": "News",
 "effect": 0,
-"effects": {}
+"effects": {
+"Saniona": 0
+}
 },
 {
 "id": "e82d33acb37d",
@@ -6819,74 +6923,6 @@
 "effects": {
 "Microsoft": 0
 }
-},
-{
-"id": "f044a469be95",
-"title": "Is FSD Subscription Expansion Altering The Investment Case For Tesla (TSLA)?",
-"url": "https://finance.yahoo.com/markets/stocks/articles/fsd-subscription-expansion-altering-investment-001237964.html?.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-15T00:12:37Z",
-"seen": "2026-12-15T00:38:17Z",
-"companies": [
-"Tesla"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Tesla": 0
-}
-},
-{
-"id": "7b0a399a46d3",
-"title": "Berkshire Hathaway (BRK.A), Why Is It Back In The Spotlight?",
-"url": "https://finance.yahoo.com/markets/stocks/articles/berkshire-hathaway-brk-why-back-001225334.html?.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-15T00:12:25Z",
-"seen": "2026-12-15T00:38:17Z",
-"companies": [
-"Berkshire Hathaway B"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Berkshire Hathaway B": 0
-}
-},
-{
-"id": "a7fda2317b64",
-"title": "Tapper questions CEO on his company’s pending sale to Nvidia",
-"url": "https://www.cnn.com/2026/12/14/business/video/tapper-presses-ceo-on-his-companys-pending-sale-to-nvidia-the-lead-jake-tapper?cid=external-feeds_iluminar_yahoo&.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-14T23:19:52Z",
-"seen": "2026-12-15T00:38:17Z",
-"companies": [
-"Nvidia"
-],
-"kind": "news",
-"cause": "Management change",
-"effect": 0,
-"effects": {
-"Nvidia": 0
-}
-},
-{
-"id": "b5d4d4fe4111",
-"title": "Strateg: Därför bör du se över portföljen före nyår",
-"url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5LdWRZWDhsTWU0VDMtN1V6T3VzSjlNQzdiT3Y2X3NLYmFsbml0cHRTOThMcm1xV2hvWkhNUG5pM3BQaE9DZlhJZFJiUEI0WnpyeVpUMFI3MjNkTTJmckVXRXprZi1xYm9aeTdXTEZwcFIxU2M?oc=5",
-"source": "EFN",
-"sourceId": "gnews-market",
-"time": "2026-12-14T23:13:58Z",
-"seen": "2026-12-15T06:36:55Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {}
 }
 ],
 "ratings": [
