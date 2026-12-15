@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-15T10:48:45Z",
+"updated": "2026-12-15T10:54:00Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -7,17 +7,61 @@
 "realtid": "ok 10 from https://www.realtid.se/feed/",
 "affarsvarlden": "HTTPError: HTTP Error 404: Not Found (https://www.affarsvarlden.se/rss)",
 "borsvarlden": "HTTPError: HTTP Error 404: Not Found (https://borsvarlden.com/feed.xml)",
-"gnews-ratings": "ok 15 from https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-ratings": "ok 14 from https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-target": "ok 7 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-upgrade": "ok 9 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-cover": "ok 10 from https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-market": "ok 32 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-market": "ok 34 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
-"yahoo": "ok 19",
-"fi-insiders": "TimeoutError: The read operation timed out",
-"fi-shorts": "ok 331"
+"yahoo": "ok 19"
 },
 "news": [
+{
+"id": "cfe1636b7e95",
+"title": "Länsförsäkringar Bekväm Fond Potential ökade 2,17 procent i november - svenska småbolag och fastigheter gynnade",
+"url": "https://www.placera.se/telegram/lansforsakringar-bekvam-fond-potential-a-lansforsakringar-bekvam-fond-potential-okade-2-17-procent-i-november-svenska-smabolag-och-fastigheter-gynnade-20261215",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-15T10:51:00Z",
+"seen": "2026-12-15T10:54:00Z",
+"companies": [
+"Länsförsäkringar Bekväm Fond Potential A"
+],
+"kind": "news",
+"cause": "News",
+"effect": 1,
+"effects": {
+"Länsförsäkringar Bekväm Fond Potential A": 1
+}
+},
+{
+"id": "6af77eade78f",
+"title": "Nedgång ute på de europeiska börserna",
+"url": "https://www.placera.se/telegram/nedgang-ute-pa-de-europeiska-borserna-20261215",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-15T10:50:20Z",
+"seen": "2026-12-15T10:54:00Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": -1,
+"effects": {}
+},
+{
+"id": "c457f9c546f0",
+"title": "Jävsregler lättas: Nu kan sommarnotarier lättare byta advokatbyrå",
+"url": "https://www.realtid.se/juridik/javsregler-lattas-nu-kan-sommarnotarier-lattare-byta-advokatbyra/",
+"source": "Realtid (Finwire)",
+"sourceId": "realtid",
+"time": "2026-12-15T10:50:06Z",
+"seen": "2026-12-15T10:54:00Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {}
+},
 {
 "id": "5da890999c7a",
 "title": "Exxon varnar för högre bränslepriser vid skatt på övervinster",
@@ -84,6 +128,24 @@
 }
 },
 {
+"id": "0fb433d6abfb",
+"title": "30.8% of Berkshire Hathaway's $342 Billion Portfolio Is Parked in 2 Artificial Intelligence (AI) Stocks",
+"url": "https://www.fool.com/investing/2026/12/15/30-8-berkshire-hathaway-s-usd342-billion-portfolio-parked-2-artificial-intelligence-ai-stocks/?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-15T10:39:02Z",
+"seen": "2026-12-15T10:54:00Z",
+"companies": [
+"Berkshire Hathaway B"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Berkshire Hathaway B": 0
+}
+},
+{
 "id": "88de264e1501",
 "title": "Pentair höjer utdelningen för 51:a året i följd",
 "url": "https://www.placera.se/telegram/pentair-pentair-hojer-utdelningen-for-51-a-aret-i-foljd-20261215",
@@ -99,6 +161,24 @@
 "effect": 1,
 "effects": {
 "Pentair": 1
+}
+},
+{
+"id": "81c851234d3c",
+"title": "Så blev Nosium Medicortex – och det här är nästa steg",
+"url": "https://www.placera.se/telegram/medicortex-international-sa-blev-nosium-medicortex-och-det-har-ar-nasta-steg-20261215",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-15T10:35:03Z",
+"seen": "2026-12-15T10:54:00Z",
+"companies": [
+"NOSIUM"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"NOSIUM": 0
 }
 },
 {
@@ -169,6 +249,24 @@
 "effects": {
 "Meta": -1,
 "Meta Platforms": -1
+}
+},
+{
+"id": "95140ec8f8c2",
+"title": "Smuggled Blackwells Are an “Irrelevant Amount of Compute,” Says Gavin Baker. Nvidia’s Bigger Problem Is Washington",
+"url": "https://www.tikr.com/blog/smuggled-blackwells-are-an-irrelevant-amount-of-compute-says-gavin-baker-nvidias-bigger-problem-is-washington?ref=yahoofinance&tlnk=yf-261215-jgpcc34q&.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-15T10:25:42Z",
+"seen": "2026-12-15T10:54:00Z",
+"companies": [
+"Nvidia"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Nvidia": 0
 }
 },
 {
@@ -6857,102 +6955,6 @@
 "effects": {
 "Nvidia": 0
 }
-},
-{
-"id": "0923c1a40ee7",
-"title": "BESLUTAR OM NEDSKRIVNINGAR OM 11,7 MLN KR",
-"url": "https://www.placera.se/telegram/scandidos-beslutar-om-nedskrivningar-om-11-7-mln-kr-20261214",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-14T16:58:28Z",
-"seen": "2026-12-14T17:25:58Z",
-"companies": [
-"Scandidos"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Scandidos": 0
-}
-},
-{
-"id": "41d5ff46d702",
-"title": "Tesla Stock Jumps on Major FSD Move in China",
-"url": "https://finance.yahoo.com/markets/stocks/articles/tesla-stock-jumps-major-fsd-165235093.html?.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-14T16:52:35Z",
-"seen": "2026-12-14T17:25:58Z",
-"companies": [
-"Tesla"
-],
-"kind": "news",
-"cause": "Share move",
-"effect": 1,
-"effects": {
-"Tesla": 1
-}
-},
-{
-"id": "f43d73448fe1",
-"title": "BTS vinnare på oregelbunden Stockholmsbörs",
-"url": "https://www.placera.se/nyheter/bts-vinnare-pa-oregelbunden-stockholmsbors-2026-12-14",
-"source": "Placera",
-"sourceId": "placera",
-"time": "2026-12-14T16:50:56Z",
-"seen": "2026-12-14T17:25:58Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {}
-},
-{
-"id": "6d21a453278c",
-"title": "Fel vid återstarten av Ringhals 4",
-"url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBOVjhnVFZfQS1tRVZTOHlPSE1uOG9WV1Z4dzhadzRGbTdOdHZGTjR6ZlhCYnBVQk82eUs5UGpTcGRTTVNPNWtET1N3X0NzQ2ZPNEpkSVV0aE9DVjFh?oc=5",
-"source": "EFN",
-"sourceId": "gnews-ratings",
-"time": "2026-12-14T16:48:52Z",
-"seen": "2026-12-14T18:58:49Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {}
-},
-{
-"id": "732a500c0dbc",
-"title": "GameStop Doesn’t Need to Become the Next Amazon to Surprise Investors",
-"url": "https://247wallst.com/investing/2026/12/14/gamestop-doesnt-need-to-become-the-next-amazon-to-surprise-investors/?.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-14T16:47:19Z",
-"seen": "2026-12-14T17:25:58Z",
-"companies": [
-"Amazon"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Amazon": 0
-}
-},
-{
-"id": "c02847a4a622",
-"title": "Uppåt på Stockholmsbörsen",
-"url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE43ZnJrQ2NVRXRMejBxTGlFSDZLZ3ZfQUJ6NEZjYlU4OGd2bi1ZM2kwVFdZUHRWMmxrZHI0dXFibGZkenJha2ZNdEF5QXM1bEJsdThaaDQ0bHJFRkttNDhEU0N3WklYLVZZa19uZkgtZ1ZuYWJocWlz?oc=5",
-"source": "Ålandstidningen",
-"sourceId": "gnews-market",
-"time": "2026-12-14T16:43:36Z",
-"seen": "2026-12-15T06:17:06Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {}
 }
 ],
 "ratings": [
