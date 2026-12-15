@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-15T19:01:22Z",
+"updated": "2026-12-15T19:11:00Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -7,15 +7,91 @@
 "realtid": "ok 10 from https://www.realtid.se/feed/",
 "affarsvarlden": "HTTPError: HTTP Error 404: Not Found (https://www.affarsvarlden.se/rss)",
 "borsvarlden": "HTTPError: HTTP Error 404: Not Found (https://borsvarlden.com/feed.xml)",
-"gnews-ratings": "HTTPError: HTTP Error 429: Too Many Requests (https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv)",
+"gnews-ratings": "ok 15 from https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-target": "HTTPError: HTTP Error 429: Too Many Requests (https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv)",
 "gnews-upgrade": "ok 9 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-cover": "ok 10 from https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-market": "HTTPError: HTTP Error 429: Too Many Requests (https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv)",
+"gnews-market": "ok 36 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
-"yahoo": "ok 18"
+"yahoo": "ok 18",
+"fi-insiders": "ok 50",
+"fi-shorts": "ok 331"
 },
 "news": [
+{
+"id": "873337099d4a",
+"title": "Apple Stocks Move Lower While First Houston-Built Mac Minis Ship",
+"url": "https://finance.yahoo.com/markets/stocks/articles/apple-stocks-move-lower-while-190104217.html?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-15T19:01:04Z",
+"seen": "2026-12-15T19:11:00Z",
+"companies": [
+"Apple"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Apple": 0
+}
+},
+{
+"id": "5609a165f413",
+"title": "TSMC Stocks Fall 1.21% as Nvidia China Shipment Report Hits Taiwan Chip Shares",
+"url": "https://finance.yahoo.com/markets/stocks/articles/tsmc-stocks-fall-1-21-185734818.html?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-15T18:57:34Z",
+"seen": "2026-12-15T19:11:00Z",
+"companies": [
+"Nvidia"
+],
+"kind": "news",
+"cause": "Share move",
+"effect": -1,
+"effects": {
+"Nvidia": -1
+}
+},
+{
+"id": "62dad300b1db",
+"title": "Amazon Stocks Move Higher 0.22% After FT Reports Year-Long Payment Terms on Nvidia Chips",
+"url": "https://finance.yahoo.com/markets/stocks/articles/amazon-stocks-move-higher-0-185636219.html?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-15T18:56:36Z",
+"seen": "2026-12-15T19:11:00Z",
+"companies": [
+"Nvidia",
+"Amazon"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Nvidia": 0,
+"Amazon": 0
+}
+},
+{
+"id": "db55567a843a",
+"title": "Nvidia Stocks Fall 2.69% After Reuters Reports Halt to China-Compliant AI Chip Shipments",
+"url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-stocks-fall-2-69-185540339.html?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-15T18:55:40Z",
+"seen": "2026-12-15T19:11:00Z",
+"companies": [
+"Nvidia"
+],
+"kind": "news",
+"cause": "Share move",
+"effect": -1,
+"effects": {
+"Nvidia": -1
+}
+},
 {
 "id": "a1141a7fbac6",
 "title": "Investors weigh 2027 price targets, Nvidia buy-now- pay-later chips, tech leaders at G20",
@@ -7074,66 +7150,6 @@
 "effects": {
 "Lundin Mining": 0
 }
-},
-{
-"id": "ba14b25a3862",
-"title": "BTS rusar på svagt stigande Stockholmsbörs",
-"url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNVnYwZ3NEUWNpOEJqejEzNVVCVDM3c0w4Q1dBX1dRMEVMQ2xfTDlvQjc0c09ZdlpMMUlHWS1NZWFJa2xNVlNjb3hBa0RyUkFrbk1mc2h1N2Q5ZVRuc2tEYjlwZDROVkRnUWI1aURaTmstYU0xeC1DOEZGX3RZczRNLTR3NFdTdw?oc=5",
-"source": "Affärsvärlden",
-"sourceId": "gnews-market",
-"time": "2026-12-15T08:58:03Z",
-"seen": "2026-12-15T16:15:04Z",
-"companies": [],
-"kind": "news",
-"cause": "Share move",
-"effect": 0,
-"effects": {}
-},
-{
-"id": "4eaeba4636b1",
-"title": "Familjen Lundin köper ytterligare aktier i Lundin Mining",
-"url": "https://www.placera.se/telegram/lundin-mining-familjen-lundin-koper-ytterligare-aktier-i-lundin-mining-20261215",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-15T08:56:32Z",
-"seen": "2026-12-15T08:58:07Z",
-"companies": [
-"Lundin Mining"
-],
-"kind": "news",
-"cause": "Deal or takeover",
-"effect": 0,
-"effects": {
-"Lundin Mining": 0
-}
-},
-{
-"id": "bccebfe5109c",
-"title": "Aggregerade blankningspositioner på Stockholmsbörsen per 15 december",
-"url": "https://www.placera.se/telegram/aggregerade-blankningspositioner-pa-stockholmsborsen-per-15-december-20261215",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-15T08:53:01Z",
-"seen": "2026-12-15T08:53:15Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {}
-},
-{
-"id": "8093a4bed99b",
-"title": "Verkstadsaktier pressas på svag börs",
-"url": "https://www.placera.se/nyheter/verkstadsaktier-pressas-pa-svag-bors-2026-12-15",
-"source": "Placera",
-"sourceId": "placera",
-"time": "2026-12-15T08:52:01Z",
-"seen": "2026-12-15T08:53:15Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": -1,
-"effects": {}
 }
 ],
 "ratings": [
@@ -8789,6 +8805,26 @@
 }
 ],
 "insiders": [
+{
+"id": "A004E5791",
+"published": "2026-12-15",
+"company": "K-Fast Holding AB *",
+"person": "Camilla Wiksten",
+"role": "insider",
+"related": true,
+"kind": "Avyttring",
+"action": "sold",
+"instrument": "K-Fast Holding AB B",
+"type": "Aktie",
+"date": "2026-12-15",
+"volume": 3916.0,
+"price": 9.33839632,
+"currency": "SEK",
+"amount": 36569,
+"status": "",
+"url": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Rapportsammanst%C3%A4llning/Index/A004E579-1?s%C3%B6kfunktion=Insyn",
+"name": "K-fast *"
+},
 {
 "id": "A004E5721",
 "published": "2026-12-15",
@@ -20711,6 +20747,6 @@
 "sell": 0
 }
 },
-"fiAt": "2026-12-15T18:56:22Z",
+"fiAt": "2026-12-15T19:11:00Z",
 "checked": "2026-12-15T19:00:00Z"
 }
