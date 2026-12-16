@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-16T15:01:26Z",
+"updated": "2026-12-16T15:06:19Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -7,15 +7,87 @@
 "realtid": "ok 10 from https://www.realtid.se/feed/",
 "affarsvarlden": "HTTPError: HTTP Error 404: Not Found (https://www.affarsvarlden.se/rss)",
 "borsvarlden": "HTTPError: HTTP Error 404: Not Found (https://borsvarlden.com/feed.xml)",
-"gnews-ratings": "HTTPError: HTTP Error 429: Too Many Requests (https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv)",
+"gnews-ratings": "ok 10 from https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-target": "ok 13 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-upgrade": "HTTPError: HTTP Error 429: Too Many Requests (https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv)",
+"gnews-upgrade": "ok 8 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-cover": "ok 10 from https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-market": "ok 45 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-market": "ok 44 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
 "yahoo": "ok 20"
 },
 "news": [
+{
+"id": "9ceaeb627377",
+"title": "Profoto utser Amanda Åström till ny finanschef",
+"url": "https://www.placera.se/telegram/profoto-holding-profoto-utser-amanda-astrom-till-ny-finanschef-20261216",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-16T15:03:28Z",
+"seen": "2026-12-16T15:06:19Z",
+"companies": [
+"Profoto"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Profoto": 0
+}
+},
+{
+"id": "ec35b7453f34",
+"title": "BofA ser stärkt konkurrensposition för Alphabet med nya AI-agenter – upprepar köp",
+"url": "https://www.placera.se/telegram/alphabet-bofa-ser-starkt-konkurrensposition-for-alphabet-med-nya-ai-agenter-upprepar-kop-20261216",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-16T15:02:31Z",
+"seen": "2026-12-16T15:06:19Z",
+"companies": [
+"Alphabet",
+"Alphabet Pref B",
+"Alphabet Pref A"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Alphabet": 0,
+"Alphabet Pref B": 0,
+"Alphabet Pref A": 0
+}
+},
+{
+"id": "b630eeb4a953",
+"title": "SKF förvärvar brasilianska Dynamox för 110 miljoner dollar",
+"url": "https://www.placera.se/telegram/skf-skf-forvarvar-brasilianska-dynamox-for-110-miljoner-dollar-20261216",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-16T15:01:58Z",
+"seen": "2026-12-16T15:06:19Z",
+"companies": [
+"SKF B"
+],
+"kind": "news",
+"cause": "Deal or takeover",
+"effect": 0,
+"effects": {
+"SKF B": 0
+}
+},
+{
+"id": "6d54410c5569",
+"title": "Kristersson öppnar för sänkt elskatt och stora återbetalningar till elkonsumenter",
+"url": "https://www.placera.se/telegram/kristersson-oppnar-for-sankt-elskatt-och-stora-aterbetalningar-till-elkonsumenter-20261216",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-16T15:01:10Z",
+"seen": "2026-12-16T15:06:19Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": -1,
+"effects": {}
+},
 {
 "id": "fb48b218889a",
 "title": "Amerikanska NAHB husmarknadsindex lägre än väntat i december",
@@ -149,6 +221,26 @@
 }
 },
 {
+"id": "f25767b9b1fb",
+"title": "Healthcare Agentic AI - Global Strategic Business Report 2026-2032 | Microsoft, NVIDIA, GE HealthCare and Hippocratic AI Dominate",
+"url": "https://finance.yahoo.com/healthcare/articles/healthcare-agentic-ai-global-strategic-145300686.html?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-16T14:53:00Z",
+"seen": "2026-12-16T15:06:19Z",
+"companies": [
+"Microsoft",
+"Nvidia"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Microsoft": 0,
+"Nvidia": 0
+}
+},
+{
 "id": "3407007a9377",
 "title": "Amerikanska företag planerar större prishöjningar under 2027 – FT",
 "url": "https://www.placera.se/telegram/amerikanska-foretag-planerar-storre-prishojningar-under-2027-ft-20261216",
@@ -183,6 +275,82 @@
 }
 },
 {
+"id": "317fabac638f",
+"title": "Global AI Training Dataset in Healthcare Market to Reach $2.1 Billion by 2032 | AWS, Google, Microsoft, Appen and Scale AI Reshape the Industry",
+"url": "https://finance.yahoo.com/healthcare/articles/global-ai-training-dataset-healthcare-145000633.html?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-16T14:50:00Z",
+"seen": "2026-12-16T15:06:19Z",
+"companies": [
+"Microsoft",
+"Alphabet"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Microsoft": 0,
+"Alphabet": 0
+}
+},
+{
+"id": "b1ffbe3657f4",
+"title": "KOMBINERAT PMI SJÖNK TILL 51,3 I DECEMBER – S&P GLOBAL (NY)",
+"url": "https://www.placera.se/telegram/usa-kombinerat-pmi-sjonk-till-51-3-i-december-s-p-global-ny-20261216",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-16T14:49:46Z",
+"seen": "2026-12-16T15:06:19Z",
+"companies": [],
+"kind": "news",
+"cause": "Share move",
+"effect": -1,
+"effects": {}
+},
+{
+"id": "885bce94504a",
+"title": "UPPGÅNG MEN TRÖGT FÖR KONSUMENTBOLAG, S&P 500 +0,5%",
+"url": "https://www.placera.se/telegram/new-york-uppgang-men-trogt-for-konsumentbolag-s-p-500-0-5-20261216",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-16T14:49:01Z",
+"seen": "2026-12-16T15:06:19Z",
+"companies": [
+"Coca-Cola",
+"Anthropic",
+"Johnson \\u0026 Johnson",
+"Nvidia",
+"Alphabet Pref A",
+"Alphabet",
+"AMD",
+"Anthropic PBC",
+"Apple",
+"The Walt Disney Company",
+"SpaceX",
+"Micron Technology",
+"Alphabet Pref B"
+],
+"kind": "news",
+"cause": "News",
+"effect": 1,
+"effects": {
+"Coca-Cola": 1,
+"Anthropic": 1,
+"Johnson \\u0026 Johnson": 1,
+"Nvidia": 1,
+"Alphabet Pref A": 1,
+"Alphabet": 1,
+"AMD": 1,
+"Anthropic PBC": 1,
+"Apple": 1,
+"The Walt Disney Company": 1,
+"SpaceX": 1,
+"Micron Technology": 1,
+"Alphabet Pref B": 1
+}
+},
+{
 "id": "485d118a1add",
 "title": "Genova slutför fastighetsförvärv för 673 miljoner kronor – beslutar om kvittningsemission",
 "url": "https://www.placera.se/telegram/genova-property-group-genova-slutfor-fastighetsforvarv-for-673-miljoner-kronor-beslutar-om-kvittningsemission-20261216",
@@ -212,6 +380,20 @@
 "kind": "news",
 "cause": "New order",
 "effect": 1,
+"effects": {}
+},
+{
+"id": "fa68810498e4",
+"title": "KOMBINERAT PMI SJÖNK TILL 51,3 I DECEMBER – S&P GLOBAL",
+"url": "https://www.placera.se/telegram/usa-kombinerat-pmi-sjonk-till-51-3-i-december-s-p-global-20261216",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-16T14:46:15Z",
+"seen": "2026-12-16T15:06:19Z",
+"companies": [],
+"kind": "news",
+"cause": "Share move",
+"effect": -1,
 "effects": {}
 },
 {
@@ -6557,177 +6739,6 @@
 "effects": {
 "Swedbank A": 1,
 "Swedbank Robur Globalfond A": 1
-}
-},
-{
-"id": "e05d4b364b86",
-"title": "Inköpschefsindex för tjänsteindustrin i Tyskland lägre än väntat i december",
-"url": "https://www.placera.se/telegram/inkopschefsindex-for-tjansteindustrin-i-tyskland-lagre-an-vantat-i-december-20261216",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-16T08:30:24Z",
-"seen": "2026-12-16T08:45:50Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {}
-},
-{
-"id": "a8fceb579581",
-"title": "Inköpschefsindex för industrin i Tyskland lägre än väntat i december",
-"url": "https://www.placera.se/telegram/inkopschefsindex-for-industrin-i-tyskland-lagre-an-vantat-i-december-20261216",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-16T08:30:20Z",
-"seen": "2026-12-16T08:45:50Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {}
-},
-{
-"id": "1f1821700a02",
-"title": "Riksbanken lämnar styrräntan som väntat oförändrad vid 2,00 procent",
-"url": "https://www.placera.se/telegram/riksbanken-lamnar-styrrantan-som-vantat-oforandrad-vid-2-00-procent-20261216",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-16T08:30:16Z",
-"seen": "2026-12-16T08:45:50Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {}
-},
-{
-"id": "6bb28e3a9051",
-"title": "Where Will Nvidia Stock Be in 3 Years?",
-"url": "https://www.fool.com/investing/2026/12/16/where-will-nvidia-stock-be-in-3-years/?.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-16T08:30:02Z",
-"seen": "2026-12-16T08:45:50Z",
-"companies": [
-"Nvidia"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Nvidia": 0
-}
-},
-{
-"id": "22669daa282e",
-"title": "KOMBINERAT PMI SJÖNK TILL 46,0 I DECEMBER (NY)",
-"url": "https://www.placera.se/telegram/frankrike-kombinerat-pmi-sjonk-till-46-0-i-december-ny-20261216",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-16T08:29:08Z",
-"seen": "2026-12-16T08:45:50Z",
-"companies": [],
-"kind": "news",
-"cause": "Share move",
-"effect": -1,
-"effects": {}
-},
-{
-"id": "d5941b5e6fed",
-"title": "ABSOLENT STIGER EFTER ROSENGRENS INTRÄDE, OMXS30 -0,4%",
-"url": "https://www.placera.se/telegram/borsen-absolent-stiger-efter-rosengrens-intrade-omxs30-0-4-20261216",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-16T08:28:46Z",
-"seen": "2026-12-16T08:45:50Z",
-"companies": [
-"Precise Biometrics",
-"Lucara Diamond",
-"Hexagon B",
-"HMS Networks",
-"ABB",
-"Saab B",
-"Sandvik",
-"Volvo Car B",
-"Absolent",
-"Systemair",
-"Mycronic",
-"MilDef Group"
-],
-"kind": "news",
-"cause": "Share move",
-"effect": 1,
-"effects": {
-"Precise Biometrics": 1,
-"Lucara Diamond": 1,
-"Hexagon B": 1,
-"HMS Networks": 1,
-"ABB": 1,
-"Saab B": 1,
-"Sandvik": 1,
-"Volvo Car B": 1,
-"Absolent": 1,
-"Systemair": 1,
-"Mycronic": 1,
-"MilDef Group": 1
-}
-},
-{
-"id": "db84d428c5c6",
-"title": "Huvudägaren Mexab säljer aktier i Absolent för 100 miljoner kronor",
-"url": "https://www.placera.se/telegram/absolent-air-care-group-huvudagaren-mexab-saljer-aktier-i-absolent-for-100-miljoner-kronor-20261216",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-16T08:27:38Z",
-"seen": "2026-12-16T08:45:50Z",
-"companies": [
-"Absolent"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Absolent": 0
-}
-},
-{
-"id": "9c59500f7079",
-"title": "Arctic inleder bevakning på Systemair med köp och riktkurs 104 kronor",
-"url": "https://www.placera.se/telegram/systemair-arctic-inleder-bevakning-pa-systemair-med-kop-och-riktkurs-104-kronor-bn-20261216",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-16T08:27:23Z",
-"seen": "2026-12-16T08:45:50Z",
-"companies": [
-"Systemair"
-],
-"summary": "Arctic started covering Systemair with buy, target 104 kr. The share is at 79.4 kr, 31% below the target.",
-"kind": "rating",
-"cause": "Analyst rating",
-"effect": 1,
-"effects": {
-"Systemair": 1
-}
-},
-{
-"id": "6d2f30747626",
-"title": "DANSKE BANK INLEDER BEVAKNING MED KÖPREKOMMENDATION",
-"url": "https://www.placera.se/telegram/mycronic-danske-bank-inleder-bevakning-med-koprekommendation-20261216",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-16T08:24:30Z",
-"seen": "2026-12-16T08:45:50Z",
-"companies": [
-"Danske Bank",
-"Mycronic"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Danske Bank": 0,
-"Mycronic": 0
 }
 }
 ],
