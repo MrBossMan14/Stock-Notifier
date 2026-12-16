@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-16T13:51:28Z",
+"updated": "2026-12-16T13:56:53Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -7,15 +7,103 @@
 "realtid": "ok 10 from https://www.realtid.se/feed/",
 "affarsvarlden": "HTTPError: HTTP Error 404: Not Found (https://www.affarsvarlden.se/rss)",
 "borsvarlden": "HTTPError: HTTP Error 404: Not Found (https://borsvarlden.com/feed.xml)",
-"gnews-ratings": "HTTPError: HTTP Error 503: Service Unavailable (https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv)",
-"gnews-target": "HTTPError: HTTP Error 503: Service Unavailable (https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv)",
-"gnews-upgrade": "HTTPError: HTTP Error 503: Service Unavailable (https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv)",
+"gnews-ratings": "HTTPError: HTTP Error 429: Too Many Requests (https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv)",
+"gnews-target": "HTTPError: HTTP Error 429: Too Many Requests (https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv)",
+"gnews-upgrade": "HTTPError: HTTP Error 429: Too Many Requests (https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv)",
 "gnews-cover": "HTTPError: HTTP Error 503: Service Unavailable (https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv)",
 "gnews-market": "HTTPError: HTTP Error 503: Service Unavailable (https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv)",
 "placera-wire": "ok 50 from page",
 "yahoo": "ok 19"
 },
 "news": [
+{
+"id": "21986e63648b",
+"title": "Storägare säljer aktier i Hacksaw efter kursras – EFN",
+"url": "https://www.placera.se/telegram/hacksaw-storagare-saljer-aktier-i-hacksaw-efter-kursras-efn-20261216",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-16T13:53:59Z",
+"seen": "2026-12-16T13:56:53Z",
+"companies": [
+"Hacksaw"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Hacksaw": 0
+}
+},
+{
+"id": "9bf113a357a5",
+"title": "Danske Bank internmäklar cirka 0,6 procent av kapitalet i Better Collective",
+"url": "https://www.placera.se/telegram/better-collective-danske-bank-internmaklar-cirka-0-6-procent-av-kapitalet-i-better-collective-20261216",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-16T13:52:41Z",
+"seen": "2026-12-16T13:56:53Z",
+"companies": [
+"Danske Bank",
+"Better Collective"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Danske Bank": 0,
+"Better Collective": 0
+}
+},
+{
+"id": "d0c77c3301fb",
+"title": "Efter Tessin-krisen – VD tar över pressad husbyggare",
+"url": "https://www.placera.se/nyheter/efter-tessin-krisen-vd-tar-over-pressad-husbyggare-2026-12-16",
+"source": "Placera",
+"sourceId": "placera",
+"time": "2026-12-16T13:51:46Z",
+"seen": "2026-12-16T13:56:53Z",
+"companies": [],
+"kind": "news",
+"cause": "Management change",
+"effect": 0,
+"effects": {}
+},
+{
+"id": "8480e517edb6",
+"title": "Canada Goose utser ny kommersiell chef – Guillermo Del Nogal tillträder i januari",
+"url": "https://www.placera.se/telegram/canada-goose-holdings-canada-goose-utser-ny-kommersiell-chef-guillermo-del-nogal-tilltrader-i-januari-20261216",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-16T13:51:38Z",
+"seen": "2026-12-16T13:56:53Z",
+"companies": [
+"Canada Goose Holdings"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Canada Goose Holdings": 0
+}
+},
+{
+"id": "587773f9e48f",
+"title": "Stock Market Today: Dow Wavers After Retail Report; Anthropic, Nvidia Rally (Live Coverage)",
+"url": "https://finance.yahoo.com/m/e984e570-ded6-3ce1-bf95-659486a14b54/stock-market-today%3A-dow.html?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-16T13:45:38Z",
+"seen": "2026-12-16T13:56:53Z",
+"companies": [
+"Nvidia"
+],
+"kind": "news",
+"cause": "Share move",
+"effect": 1,
+"effects": {
+"Nvidia": 1
+}
+},
 {
 "id": "1b112f970443",
 "title": "Affärsvärlden behåller sitt neutrala råd för Online Brands efter förvärv",
@@ -167,6 +255,24 @@
 }
 },
 {
+"id": "b3540dfd1a4f",
+"title": "Amazon Books 28 Firm Launches on Relativity’s Rocket. Rocket Lab’s Neutron Has 16 in All",
+"url": "https://www.tikr.com/blog/amazon-books-28-firm-launches-on-relativitys-rocket-rocket-labs-neutron-has-16-in-all?ref=yahoofinance&tlnk=yf-261216-37h4m32g&.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-16T13:34:46Z",
+"seen": "2026-12-16T13:56:53Z",
+"companies": [
+"Amazon"
+],
+"kind": "news",
+"cause": "Approval or launch",
+"effect": 1,
+"effects": {
+"Amazon": 1
+}
+},
+{
 "id": "62638277b5c0",
 "title": "DETALJHANDELNS FÖRSÄLJNING OFÖRÄNDRAD I NOVEMBER",
 "url": "https://www.placera.se/telegram/usa-detaljhandelns-forsaljning-oforandrad-i-november-20261216",
@@ -309,6 +415,24 @@
 "cause": "News",
 "effect": 1,
 "effects": {}
+},
+{
+"id": "5548a3bdf68b",
+"title": "Microsoft Sinks 11% in a Week on Copilot Doubts and Another Azure Outage. Time to Buy?",
+"url": "https://www.tikr.com/blog/microsoft-sinks-11-in-a-week-on-copilot-doubts-and-another-azure-outage-time-to-buy?ref=yahoofinance&tlnk=yf-261216-84g5h3hf&.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-16T13:20:52Z",
+"seen": "2026-12-16T13:56:53Z",
+"companies": [
+"Microsoft"
+],
+"kind": "news",
+"cause": "News",
+"effect": -1,
+"effects": {
+"Microsoft": -1
+}
 },
 {
 "id": "16f2e79489dc",
@@ -654,15 +778,11 @@
 "sourceId": "placera-wire",
 "time": "2026-12-16T13:03:09Z",
 "seen": "2026-12-16T13:08:58Z",
-"companies": [
-"Duroc"
-],
+"companies": [],
 "kind": "news",
 "cause": "Quarterly report",
 "effect": 0,
-"effects": {
-"Duroc": 0
-}
+"effects": {}
 },
 {
 "id": "557f851f083e",
@@ -881,15 +1001,13 @@
 "time": "2026-12-16T12:44:23Z",
 "seen": "2026-12-16T12:49:13Z",
 "companies": [
-"Eli Lilly",
-"Novo Nordisk B"
+"Eli Lilly"
 ],
 "kind": "news",
 "cause": "Approval or launch",
 "effect": 1,
 "effects": {
-"Eli Lilly": 1,
-"Novo Nordisk B": 1
+"Eli Lilly": 1
 }
 },
 {
@@ -934,8 +1052,6 @@
 "seen": "2026-12-16T12:39:19Z",
 "companies": [
 "Meta Platforms",
-"SpaceX",
-"Alibaba Group",
 "Anthropic",
 "Alphabet",
 "Alphabet Pref B",
@@ -947,8 +1063,6 @@
 "effect": 0,
 "effects": {
 "Meta Platforms": 0,
-"SpaceX": 0,
-"Alibaba Group": 0,
 "Anthropic": 0,
 "Alphabet": 0,
 "Alphabet Pref B": 0,
@@ -6629,126 +6743,6 @@
 "effect": 1,
 "effects": {
 "HMS Networks": 1
-}
-},
-{
-"id": "f42477b4c583",
-"title": "Hexagon-rivalen Renishaw utser Tony George till styrelseledamot",
-"url": "https://www.placera.se/telegram/hexagon-rivalen-renishaw-utser-tony-george-till-styrelseledamot-20261216",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-16T07:15:24Z",
-"seen": "2026-12-16T07:48:50Z",
-"companies": [
-"Hexagon B"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Hexagon B": 0
-}
-},
-{
-"id": "0d8e60b2eb6b",
-"title": "Brentoljan har stigit 0,8 procent efter Stockholmsbörsens stängning på tisdagen",
-"url": "https://www.placera.se/telegram/brentoljan-har-stigit-0-8-procent-efter-stockholmsborsens-stangning-pa-tisdagen-20261216",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-16T07:14:52Z",
-"seen": "2026-12-16T07:48:50Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": -1,
-"effects": {}
-},
-{
-"id": "2786a36587cd",
-"title": "Bioteknikbolaget ställde in stämman – 49 minuter före start",
-"url": "https://www.placera.se/nyheter/bioteknikbolaget-stallde-in-stamman-49-minuter-fore-start-2026-12-16",
-"source": "Placera",
-"sourceId": "placera",
-"time": "2026-12-16T07:14:45Z",
-"seen": "2026-12-16T07:48:50Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {}
-},
-{
-"id": "b96ad2cc3b94",
-"title": "Hexagon-rivalen Renishaw spår intäktstillväxt på över 30 procent",
-"url": "https://www.placera.se/telegram/hexagon-rivalen-renishaw-spar-intaktstillvaxt-pa-over-30-procent-20261216",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-16T07:13:55Z",
-"seen": "2026-12-16T07:48:50Z",
-"companies": [
-"Hexagon B"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Hexagon B": 0
-}
-},
-{
-"id": "7c489be91ca1",
-"title": "Seafire-bolag förvärvar Hallbergs Plantskola",
-"url": "https://www.placera.se/telegram/seafire-seafire-bolag-forvarvar-hallbergs-plantskola-20261216",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-16T07:13:08Z",
-"seen": "2026-12-16T07:48:50Z",
-"companies": [
-"Seafire"
-],
-"kind": "news",
-"cause": "Deal or takeover",
-"effect": 0,
-"effects": {
-"Seafire": 0
-}
-},
-{
-"id": "0345c4187cdb",
-"title": "Crest Nicholson bekräftar uppgifter om ordförandeskifte",
-"url": "https://www.placera.se/telegram/crest-nicholson-bekraftar-uppgifter-om-ordforandeskifte-20261216",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-16T07:12:41Z",
-"seen": "2026-12-16T07:48:50Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {}
-},
-{
-"id": "4e336118bd41",
-"title": "Sensofusion deltar i konsortium som levererar drönarskydd till finska gränsbevakningen",
-"url": "https://www.placera.se/telegram/sensofusion-sensofusion-deltar-i-konsortium-som-levererar-dronarskydd-till-finska-gransbevakningen-20261216",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-16T07:11:50Z",
-"seen": "2026-12-16T07:48:50Z",
-"companies": [
-"Nokia",
-"Sensofusion",
-"Northrop Grumman",
-"Saab B"
-],
-"kind": "news",
-"cause": "Deal or takeover",
-"effect": 0,
-"effects": {
-"Nokia": 0,
-"Sensofusion": 0,
-"Northrop Grumman": 0,
-"Saab B": 0
 }
 }
 ],
