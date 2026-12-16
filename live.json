@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-16T08:13:41Z",
+"updated": "2026-12-16T08:18:32Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -11,11 +11,77 @@
 "gnews-target": "ok 11 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-upgrade": "ok 10 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-cover": "ok 10 from https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-market": "ok 34 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-market": "ok 36 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
-"yahoo": "ok 19"
+"yahoo": "ok 18",
+"fi-insiders": "TimeoutError: The read operation timed out",
+"fi-shorts": "ok 331"
 },
 "news": [
+{
+"id": "bad94b3ffa92",
+"title": "Nvidia har halverats från rekordnivån i oktober",
+"url": "https://www.placera.se/telegram/nvidia-nvidia-har-halverats-fran-rekordnivan-i-oktober-20261216",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-16T08:17:51Z",
+"seen": "2026-12-16T08:18:32Z",
+"companies": [
+"Nvidia"
+],
+"kind": "news",
+"cause": "News",
+"effect": 1,
+"effects": {
+"Nvidia": 1
+}
+},
+{
+"id": "df8cfc0661f7",
+"title": "Inköpschefsindex för tjänsteindustrin i Frankrike lägre än väntat i december",
+"url": "https://www.placera.se/telegram/inkopschefsindex-for-tjansteindustrin-i-frankrike-lagre-an-vantat-i-december-20261216",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-16T08:15:24Z",
+"seen": "2026-12-16T08:18:32Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {}
+},
+{
+"id": "1d30da0b4570",
+"title": "Inköpschefsindex för industrin i Frankrike högre än väntat i december",
+"url": "https://www.placera.se/telegram/inkopschefsindex-for-industrin-i-frankrike-hogre-an-vantat-i-december-20261216",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-16T08:15:19Z",
+"seen": "2026-12-16T08:18:32Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {}
+},
+{
+"id": "b459ed0bc8e5",
+"title": "Pareto räknar med starkt fjärde kvartal för Indutrade",
+"url": "https://www.placera.se/telegram/indutrade-pareto-raknar-med-starkt-fjarde-kvartal-for-indutrade-20261216",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-16T08:14:49Z",
+"seen": "2026-12-16T08:18:32Z",
+"companies": [
+"Indutrade"
+],
+"kind": "news",
+"cause": "Quarterly report",
+"effect": 0,
+"effects": {
+"Indutrade": 0
+}
+},
 {
 "id": "524de47c7f1e",
 "title": "Rheinmetall får luftvärnsorder värd högt tvåsiffrigt miljonbelopp i euro",
@@ -71,6 +137,20 @@
 "effects": {
 "Finnair": 1
 }
+},
+{
+"id": "8b872bdf6d81",
+"title": "Fick 650 miljoner från Dubai – banken larmar ekobrottspolisen",
+"url": "https://www.realtid.se/bors-finans/bank-fintech/fick-650-miljoner-fran-dubai-banken-larmar-ekobrottspolisen/",
+"source": "Realtid (Finwire)",
+"sourceId": "realtid",
+"time": "2026-12-16T08:10:03Z",
+"seen": "2026-12-16T08:18:32Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {}
 },
 {
 "id": "758d51a386d6",
@@ -186,6 +266,24 @@
 "sourceId": "placera-wire",
 "time": "2026-12-16T08:01:37Z",
 "seen": "2026-12-16T08:03:35Z",
+"companies": [
+"NCC B"
+],
+"kind": "news",
+"cause": "New order",
+"effect": 1,
+"effects": {
+"NCC B": 1
+}
+},
+{
+"id": "0fb52f276ff3",
+"title": "FÅR ORDER VÄRD 650 MLN KR",
+"url": "https://www.placera.se/telegram/ncc-far-order-vard-650-mln-kr-20261216",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-16T08:01:21Z",
+"seen": "2026-12-16T08:18:32Z",
 "companies": [
 "NCC B"
 ],
@@ -1163,6 +1261,20 @@
 "kind": "news",
 "cause": "News",
 "effect": 1,
+"effects": {}
+},
+{
+"id": "780294a206a6",
+"title": "Björn Rosengren tar klubban i Schörlingägt bolag",
+"url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA1WnBQZjZMOURRZnM0WlVrVmIwVlI4bE8ySm9fZ3VrcG9kbnNYeXZGU2ZoQlVLTG9aM0oyeG42OXF0N203cnBKVFlVcmRkS0NIYzR6eGdBVmF0SHhjSC02Y1BNZXFjN0ZIQjFfT1F3V0I?oc=5",
+"source": "EFN",
+"sourceId": "gnews-market",
+"time": "2026-12-16T07:18:35Z",
+"seen": "2026-12-16T08:18:32Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": 0,
 "effects": {}
 },
 {
@@ -4357,6 +4469,20 @@
 }
 },
 {
+"id": "3769564a31cd",
+"title": "Nedåt på Stockholmsbörsen",
+"url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBPYjQ4aVp4c2oyQXAxTXhybWJoaXY3TWJ5QXBfREdxbXhGVlVWaGlZZ3dtS3N6UHVDY284dWxOVWgwYW9wcWo3R1hnM0xOOXQ0MXNJZ3FyTm8wVnRQQk0yeEhUTFV3aS11NEZMSg?oc=5",
+"source": "Västerbottens-Kuriren",
+"sourceId": "gnews-market",
+"time": "2026-12-16T01:22:01Z",
+"seen": "2026-12-16T08:18:32Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {}
+},
+{
 "id": "003fcadfbebe",
 "title": "The SpaceX and Tesla Merger Is No More. Which Is the Better Buy for 2027?",
 "url": "https://www.fool.com/investing/2026/12/15/the-spacex-and-tesla-merger-is-no-more-which-is-the-better-buy-for-2027/?.tsrc=rss",
@@ -6847,138 +6973,6 @@
 "effects": {
 "GE Aerospace": 0
 }
-},
-{
-"id": "ddc1a9c95594",
-"title": "Volvo Cars uppges vilja sälja delar av fabriker till Geelysfären – Di",
-"url": "https://www.placera.se/telegram/volvo-car-volvo-cars-uppges-vilja-salja-delar-av-fabriker-till-geelysfaren-di-20261215",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-15T16:09:40Z",
-"seen": "2026-12-15T16:15:04Z",
-"companies": [
-"Volvo A"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Volvo A": 0
-}
-},
-{
-"id": "184b758e3c20",
-"title": "The $3 Million Retiree and Nvidia’s 48% Plunge: The Exact Nightmare the Wall Street Journal Was Warning About",
-"url": "https://247wallst.com/investing/2026/12/15/the-3-million-retiree-and-nvidias-48-plunge-the-exact-nightmare-the-wall-street-journal-was-warning-about/?.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-15T16:07:06Z",
-"seen": "2026-12-15T16:25:38Z",
-"companies": [
-"Nvidia"
-],
-"kind": "news",
-"cause": "Share move",
-"effect": -1,
-"effects": {
-"Nvidia": -1
-}
-},
-{
-"id": "a695691a6403",
-"title": "Familjen Lundin köper 1 miljon aktier i Lundin Mining",
-"url": "https://www.placera.se/telegram/lundin-mining-familjen-lundin-koper-1-miljon-aktier-i-lundin-mining-20261215",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-15T16:01:42Z",
-"seen": "2026-12-15T16:05:20Z",
-"companies": [
-"Lundin Mining"
-],
-"kind": "news",
-"cause": "Deal or takeover",
-"effect": 0,
-"effects": {
-"Lundin Mining": 0
-}
-},
-{
-"id": "5c63cbbdfc7d",
-"title": "Sanionas nytillträdda affärschef Carrie Cook köper mer aktier",
-"url": "https://www.placera.se/telegram/saniona-sanionas-nytilltradda-affarschef-carrie-cook-koper-mer-aktier-20261215",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-15T16:00:28Z",
-"seen": "2026-12-15T16:05:20Z",
-"companies": [
-"Saniona"
-],
-"kind": "news",
-"cause": "Deal or takeover",
-"effect": 0,
-"effects": {
-"Saniona": 0
-}
-},
-{
-"id": "6f4db7df5586",
-"title": "Apollo-ägda Brightspeed ansöker om konkursskydd, säkrar finansiering på 2,5 miljarder dollar",
-"url": "https://www.placera.se/telegram/apollo-agda-brightspeed-ansoker-om-konkursskydd-sakrar-finansiering-pa-2-5-miljarder-dollar-20261215",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-15T15:58:00Z",
-"seen": "2026-12-15T15:59:40Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {}
-},
-{
-"id": "d2949752a7ca",
-"title": "PÅ VÄG SÄLJA DELAR AV FABRIKEN I GENT",
-"url": "https://www.placera.se/telegram/volvo-cars-pa-vag-salja-delar-av-fabriken-i-gent-di-20261215",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-15T15:57:17Z",
-"seen": "2026-12-15T16:15:04Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {}
-},
-{
-"id": "c06af45966e1",
-"title": "Microsoft Stock Called Oversold After Service Outages",
-"url": "https://finance.yahoo.com/m/57501c44-f7b4-3111-b457-0a739dc95267/microsoft-stock-called.html?.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-15T15:54:51Z",
-"seen": "2026-12-15T15:59:40Z",
-"companies": [
-"Microsoft"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Microsoft": 0
-}
-},
-{
-"id": "e2c593faafb1",
-"title": "S MÖBLERAR OM I PARTIET",
-"url": "https://www.placera.se/telegram/politik-s-moblerar-om-i-partiet-20261215",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-15T15:53:48Z",
-"seen": "2026-12-15T16:10:14Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {}
 }
 ],
 "ratings": [
@@ -16109,32 +16103,11 @@
 "prev": 4.97,
 "changed": "2026-12-16"
 },
-"Electrolux B": {
-"pct": 9.62,
-"date": "2026-12-15",
-"issuer": "Aktiebolaget Electrolux",
-"prev": 9.51,
-"changed": "2026-12-16"
-},
 "Essity B": {
 "pct": 4.38,
 "date": "2026-12-15",
 "issuer": "Essity Aktiebolag (publ)",
 "prev": 4.26,
-"changed": "2026-12-16"
-},
-"Gapwaves": {
-"pct": 0.6,
-"date": "2026-12-15",
-"issuer": "Gapwaves AB",
-"prev": 0.43,
-"changed": "2026-12-16"
-},
-"Freemelt": {
-"pct": 1.34,
-"date": "2026-12-15",
-"issuer": "Freemelt Holding AB (publ)",
-"prev": 1.04,
 "changed": "2026-12-16"
 },
 "Intrum": {
@@ -16234,6 +16207,13 @@
 "issuer": "Instalco AB",
 "prev": 4.02,
 "changed": "2026-12-15"
+},
+"Freemelt": {
+"pct": 1.04,
+"date": "2026-12-14",
+"issuer": "Freemelt Holding AB (publ)",
+"prev": 1.34,
+"changed": "2026-12-16"
 },
 "Yubico": {
 "pct": 2.35,
@@ -16867,6 +16847,13 @@
 "date": "2026-12-11",
 "issuer": "Cereno Scientific AB"
 },
+"Electrolux B": {
+"pct": 9.51,
+"date": "2026-12-11",
+"issuer": "Aktiebolaget Electrolux",
+"prev": 9.62,
+"changed": "2026-12-16"
+},
 "Evolution": {
 "pct": 3.99,
 "date": "2026-12-11",
@@ -17334,6 +17321,13 @@
 "issuer": "Mycronic AB (publ)",
 "prev": 0.64,
 "changed": "2026-12-14"
+},
+"Gapwaves": {
+"pct": 0.43,
+"date": "2026-12-08",
+"issuer": "Gapwaves AB",
+"prev": 0.6,
+"changed": "2026-12-16"
 },
 "White Pearl Technology": {
 "pct": 0.51,
@@ -18282,6 +18276,30 @@
 }
 },
 "shortChanges": [
+{
+"id": "66375ebc39ae",
+"name": "Gapwaves",
+"from": 0.6,
+"to": 0.43,
+"date": "2026-12-08",
+"seen": "2026-12-16T08:18:32Z"
+},
+{
+"id": "b2f1c71c1bc9",
+"name": "Electrolux B",
+"from": 9.62,
+"to": 9.51,
+"date": "2026-12-11",
+"seen": "2026-12-16T08:18:32Z"
+},
+{
+"id": "4f51eac368a4",
+"name": "Freemelt",
+"from": 1.34,
+"to": 1.04,
+"date": "2026-12-14",
+"seen": "2026-12-16T08:18:32Z"
+},
 {
 "id": "a6d4b4fc456e",
 "name": "SSAB B",
@@ -20657,30 +20675,6 @@
 "to": 0.58,
 "date": "2026-09-28",
 "seen": "2026-12-14T23:23:12Z"
-},
-{
-"id": "1e9ca6f294e0",
-"name": "Arjo B",
-"from": 1.14,
-"to": 0.68,
-"date": "2026-12-07",
-"seen": "2026-12-14T23:23:12Z"
-},
-{
-"id": "7e1d5652fae8",
-"name": "Axfood",
-"from": 1.85,
-"to": 3.62,
-"date": "2026-11-18",
-"seen": "2026-12-14T23:23:12Z"
-},
-{
-"id": "a84349e6eb20",
-"name": "Viaplay B",
-"from": 11.88,
-"to": 0.21,
-"date": "2026-11-24",
-"seen": "2026-12-14T23:23:12Z"
 }
 ],
 "analystCounts": {
@@ -21220,6 +21214,6 @@
 "sell": 0
 }
 },
-"fiAt": "2026-12-16T08:03:35Z",
+"fiAt": "2026-12-16T08:18:32Z",
 "checked": "2026-12-16T08:00:00Z"
 }
