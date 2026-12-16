@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-16T14:46:31Z",
+"updated": "2026-12-16T14:51:22Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -9,13 +9,77 @@
 "borsvarlden": "HTTPError: HTTP Error 404: Not Found (https://borsvarlden.com/feed.xml)",
 "gnews-ratings": "ok 9 from https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-target": "ok 13 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-upgrade": "ok 8 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-upgrade": "HTTPError: HTTP Error 429: Too Many Requests (https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv)",
 "gnews-cover": "ok 10 from https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-market": "ok 42 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
 "yahoo": "ok 20"
 },
 "news": [
+{
+"id": "3407007a9377",
+"title": "Amerikanska företag planerar större prishöjningar under 2027 – FT",
+"url": "https://www.placera.se/telegram/amerikanska-foretag-planerar-storre-prishojningar-under-2027-ft-20261216",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-16T14:50:02Z",
+"seen": "2026-12-16T14:51:22Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": 1,
+"effects": {}
+},
+{
+"id": "485d118a1add",
+"title": "Genova slutför fastighetsförvärv för 673 miljoner kronor – beslutar om kvittningsemission",
+"url": "https://www.placera.se/telegram/genova-property-group-genova-slutfor-fastighetsforvarv-for-673-miljoner-kronor-beslutar-om-kvittningsemission-20261216",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-16T14:48:43Z",
+"seen": "2026-12-16T14:51:22Z",
+"companies": [
+"Genova"
+],
+"kind": "news",
+"cause": "Deal or takeover",
+"effect": 0,
+"effects": {
+"Genova": 0
+}
+},
+{
+"id": "373d291b0ad6",
+"title": "Azul ingår samarbetsavtal med Air France-KLM",
+"url": "https://www.placera.se/telegram/azul-ingar-samarbetsavtal-med-air-france-klm-20261216",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-16T14:46:39Z",
+"seen": "2026-12-16T14:51:22Z",
+"companies": [],
+"kind": "news",
+"cause": "New order",
+"effect": 1,
+"effects": {}
+},
+{
+"id": "4d14a8686af8",
+"title": "NYC Delivery Protection Act poised to license, regulate Amazon delivery drivers",
+"url": "https://finance.yahoo.com/video/nyc-delivery-protection-act-poised-to-license-regulate-amazon-delivery-drivers-144550756.html?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-16T14:45:50Z",
+"seen": "2026-12-16T14:51:22Z",
+"companies": [
+"Amazon"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Amazon": 0
+}
+},
 {
 "id": "4927df1e7cbf",
 "title": "Inköpschefsindex för industrin i USA lägre än väntat i december",
@@ -147,6 +211,24 @@
 "effects": {}
 },
 {
+"id": "b3db7d6e0877",
+"title": "Jensen Huang Couldn't Save Nvidia's Stock in 2026. Here's What Could in 2027.",
+"url": "https://www.fool.com/investing/2026/12/16/jensen-huang-couldn-t-save-nvidia-s-stock-in-2026-here-s-what-could-in-2027/?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-16T14:35:02Z",
+"seen": "2026-12-16T14:51:22Z",
+"companies": [
+"Nvidia"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Nvidia": 0
+}
+},
+{
 "id": "5abbb83b2b41",
 "title": "Apple Stock Faces a New Test as Its $123 Billion Services Business Comes Under Pressure",
 "url": "https://www.marketbeat.com/articles/apple-stock-faces-a-new-test-as-its-123-billion-services-business-comes-under-pressure/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss",
@@ -162,6 +244,24 @@
 "effect": 0,
 "effects": {
 "Apple": 0
+}
+},
+{
+"id": "78ca45cb324e",
+"title": "FÖRVÄRVAR SEX LOGISTIKFASTIGHETER FÖR 1,3 MDR KR",
+"url": "https://www.placera.se/telegram/slp-forvarvar-sex-logistikfastigheter-for-1-3-mdr-kr-20261216",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-16T14:33:35Z",
+"seen": "2026-12-16T14:51:22Z",
+"companies": [
+"SLP"
+],
+"kind": "news",
+"cause": "Deal or takeover",
+"effect": 0,
+"effects": {
+"SLP": 0
 }
 },
 {
@@ -447,6 +547,24 @@
 "cause": "New order",
 "effect": 1,
 "effects": {}
+},
+{
+"id": "d2f9e55bf39b",
+"title": "The House Voted to Keep Chinese Automakers Out “Until at Least 2042.” That’s Great News for Tesla and GM",
+"url": "https://www.tikr.com/blog/chinese-automakers-ban-house-bill-tesla-gm-stock?ref=yahoofinance&tlnk=yf-261216-pfp877qj&.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-16T14:21:18Z",
+"seen": "2026-12-16T14:51:22Z",
+"companies": [
+"Tesla"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Tesla": 0
+}
 },
 {
 "id": "23969e8b7973",
@@ -6612,130 +6730,6 @@
 "effect": 1,
 "effects": {
 "Finnair": 1
-}
-},
-{
-"id": "8b872bdf6d81",
-"title": "Fick 650 miljoner från Dubai – banken larmar ekobrottspolisen",
-"url": "https://www.realtid.se/bors-finans/bank-fintech/fick-650-miljoner-fran-dubai-banken-larmar-ekobrottspolisen/",
-"source": "Realtid (Finwire)",
-"sourceId": "realtid",
-"time": "2026-12-16T08:10:03Z",
-"seen": "2026-12-16T08:18:32Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {}
-},
-{
-"id": "758d51a386d6",
-"title": "Vestas: ”Handhavandefel” bakom rotorhaveriet",
-"url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9BZHEzazJucldxVFV4UmFZTkJTaTBUTVdLTmRodGJwLXI0UmRxSkI3d2xYb1NMWU40al9IUnpkNWpmSll6dEJ2YzcwVnRrSjNZSlptRy1XcS1YM2N1OEVKeGVfeUxLZUE?oc=5",
-"source": "EFN",
-"sourceId": "gnews-market",
-"time": "2026-12-16T08:08:45Z",
-"seen": "2026-12-16T08:13:41Z",
-"companies": [
-"Vestas"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Vestas": 0
-}
-},
-{
-"id": "9528610fe60c",
-"title": "Sur öppning på Stockholmsbörsen",
-"url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1wZjNkTGQ3WXl2eHVMdTFZRWF5SFc1TjVtbU4xbUtsT1dYUk15T25DMjVnd3FqTVRDLXRwdzlyejVPby1Ydl9YbUJ0M1BRUVZvM21FenRDRWxLbUpRbVE?oc=5",
-"source": "EFN",
-"sourceId": "gnews-market",
-"time": "2026-12-16T08:08:11Z",
-"seen": "2026-12-16T08:13:41Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {}
-},
-{
-"id": "3b24e00876be",
-"title": "Danske Bank höjer riktkursen för Beijer Ref till 190 kronor (180), upprepar köp",
-"url": "https://www.placera.se/telegram/beijer-ref-danske-bank-hojer-riktkursen-for-beijer-ref-till-190-kronor-180-upprepar-kop-bn-20261216",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-16T08:06:47Z",
-"seen": "2026-12-16T08:08:50Z",
-"companies": [
-"Beijer Ref B",
-"Danske Bank"
-],
-"summary": "Danske Bank raised its Beijer Ref target to 190 kr from 180 kr and still says buy. The share is at 172 kr, 11% below the target.",
-"kind": "rating",
-"cause": "Analyst rating",
-"effect": 1,
-"effects": {
-"Beijer Ref B": 1,
-"Danske Bank": 1
-}
-},
-{
-"id": "47f32ef2ff59",
-"title": "Nvidia shares down 50% from peak as reports of further Huang affairs emerge",
-"url": "https://www.euronews.com/2026/12/16/nvidia-shares-down-50-from-peak-as-reports-of-further-huang-affairs-emerge?.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-16T08:06:36Z",
-"seen": "2026-12-16T08:45:50Z",
-"companies": [
-"Nvidia"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Nvidia": 0
-}
-},
-{
-"id": "173242d8e5fe",
-"title": "Danske Bank sänker riktkursen för Alfa Laval till 560 kronor (605), upprepar behåll",
-"url": "https://www.placera.se/telegram/alfa-laval-danske-bank-sanker-riktkursen-for-alfa-laval-till-560-kronor-605-upprepar-behall-bn-20261216",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-16T08:06:16Z",
-"seen": "2026-12-16T08:08:50Z",
-"companies": [
-"Alfa Laval",
-"Danske Bank"
-],
-"summary": "Danske Bank lowered its Alfa Laval target to 560 kr from 605 kr and still says hold. The share is at 520 kr, 8% below the target.",
-"kind": "rating",
-"cause": "Analyst rating",
-"effect": -1,
-"effects": {
-"Alfa Laval": -1,
-"Danske Bank": -1
-}
-},
-{
-"id": "8003f7ae7a6e",
-"title": "Nvidia Is Now Down More Than 50%. History Says This Is What Happens Next",
-"url": "https://www.fool.com/investing/2026/12/16/nvidia-is-now-down-more-than-50-history-says-this-is-when-it-will-recover-those-losse/?.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-16T08:05:02Z",
-"seen": "2026-12-16T08:45:50Z",
-"companies": [
-"Nvidia"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Nvidia": 0
 }
 }
 ],
