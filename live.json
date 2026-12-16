@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-16T16:51:54Z",
+"updated": "2026-12-16T16:56:47Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -7,13 +7,15 @@
 "realtid": "ok 10 from https://www.realtid.se/feed/",
 "affarsvarlden": "HTTPError: HTTP Error 404: Not Found (https://www.affarsvarlden.se/rss)",
 "borsvarlden": "HTTPError: HTTP Error 404: Not Found (https://borsvarlden.com/feed.xml)",
-"gnews-ratings": "ok 10 from https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-ratings": "HTTPError: HTTP Error 429: Too Many Requests (https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv)",
 "gnews-target": "ok 11 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-upgrade": "HTTPError: HTTP Error 429: Too Many Requests (https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv)",
+"gnews-upgrade": "ok 8 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-cover": "ok 10 from https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-market": "ok 42 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
-"yahoo": "ok 19"
+"yahoo": "ok 19",
+"fi-insiders": "ok 50",
+"fi-shorts": "ok 331"
 },
 "news": [
 {
@@ -311,6 +313,24 @@
 }
 },
 {
+"id": "01d87cd2267d",
+"title": "Nvidia Plunges 50% From High as Huang Scrutiny Lingers Over Firm",
+"url": "https://finance.yahoo.com/video/nvidia-plunges-50-high-huang-161902810.html?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-16T16:19:02Z",
+"seen": "2026-12-16T16:56:47Z",
+"companies": [
+"Nvidia"
+],
+"kind": "news",
+"cause": "Share move",
+"effect": -1,
+"effects": {
+"Nvidia": -1
+}
+},
+{
 "id": "38464358aeca",
 "title": "Tesla applies for driverless testing permit in California",
 "url": "https://finance.yahoo.com/technology/ai/articles/tesla-applies-driverless-testing-permit-161736925.html?.tsrc=rss",
@@ -395,13 +415,15 @@
 "time": "2026-12-16T16:10:16Z",
 "seen": "2026-12-16T16:26:47Z",
 "companies": [
-"Imperial Brands Plc"
+"Imperial Brands Plc",
+"Altria Group"
 ],
 "kind": "news",
 "cause": "News",
 "effect": 1,
 "effects": {
-"Imperial Brands Plc": 1
+"Imperial Brands Plc": 1,
+"Altria Group": 1
 }
 },
 {
@@ -891,6 +913,26 @@
 "cause": "Share move",
 "effect": 1,
 "effects": {}
+},
+{
+"id": "a5196382cb5d",
+"title": "Hemnet och Truecaller åker ur Large Cap",
+"url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPeFRuRjhUdFd1MXItRlBxTC0wUWNFRHR2RkYzNnRoOVE2WVJSbFFuNkswZkl2TzdKY0pvNUhuUmxFTkUxV0JZN3lPU19NMHB5cUFVZEc1NVJQRUtFWVZuVy10UFgyR3h2VWgta1BUTjBZdzZ1R1k0T0NvMHg4OVJNeXpB?oc=5",
+"source": "Affärsvärlden",
+"sourceId": "gnews-market",
+"time": "2026-12-16T15:33:45Z",
+"seen": "2026-12-16T16:56:47Z",
+"companies": [
+"Truecaller B",
+"Hemnet"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Truecaller B": 0,
+"Hemnet": 0
+}
 },
 {
 "id": "955588332bbc",
@@ -1383,13 +1425,17 @@
 "time": "2026-12-16T15:02:31Z",
 "seen": "2026-12-16T15:06:19Z",
 "companies": [
-"Alphabet"
+"Alphabet",
+"Alphabet Pref B",
+"Alphabet Pref A"
 ],
 "kind": "news",
 "cause": "News",
 "effect": 0,
 "effects": {
-"Alphabet": 0
+"Alphabet": 0,
+"Alphabet Pref B": 0,
+"Alphabet Pref A": 0
 }
 },
 {
@@ -1440,11 +1486,15 @@
 "sourceId": "placera-wire",
 "time": "2026-12-16T15:01:58Z",
 "seen": "2026-12-16T15:06:19Z",
-"companies": [],
+"companies": [
+"SKF B"
+],
 "kind": "news",
 "cause": "Deal or takeover",
 "effect": 0,
-"effects": {}
+"effects": {
+"SKF B": 0
+}
 },
 {
 "id": "6d54410c5569",
@@ -6806,42 +6856,6 @@
 "effect": 0,
 "effects": {
 "Nvidia": 0
-}
-},
-{
-"id": "62b41ac8617d",
-"title": "Tesla Chair’s TSLA Stake Hits $49M With Zero Shares Sold — Morningstar Sees 30% Upside After EU FSD Win",
-"url": "https://stocktwits.com/news-articles/markets/equity/tesla-chair-tsla-stake-hits-49-million-with-zero-shares-sold-morningstar-sees-30-upside-after-eu-fsd-win/cNdGPqURaRx?.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-16T09:37:19Z",
-"seen": "2026-12-16T09:57:03Z",
-"companies": [
-"Tesla"
-],
-"kind": "news",
-"cause": "News",
-"effect": 1,
-"effects": {
-"Tesla": 0
-}
-},
-{
-"id": "2c84b4fcde7d",
-"title": "Stock market today: Dow, S&P 500, Nasdaq futures drift higher, Nvidia stock rises",
-"url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-16-dow-sp-500-nasdaq-093640971.html?.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-16T09:36:40Z",
-"seen": "2026-12-16T09:41:57Z",
-"companies": [
-"Nvidia"
-],
-"kind": "news",
-"cause": "News",
-"effect": 1,
-"effects": {
-"Nvidia": 1
 }
 }
 ],
@@ -17390,6 +17404,13 @@
 }
 ],
 "shorts": {
+"Seatwirl": {
+"pct": 0.78,
+"date": "2026-12-16",
+"issuer": "SeaTwirl AB (publ)",
+"prev": 0.45,
+"changed": "2026-12-16"
+},
 "Acucort": {
 "pct": 0.25,
 "date": "2026-10-05",
@@ -17409,6 +17430,34 @@
 "date": "2026-12-15",
 "issuer": "SKF Vertevo AB",
 "prev": 3.88,
+"changed": "2026-12-16"
+},
+"NCC B": {
+"pct": 0.4,
+"date": "2026-12-09",
+"issuer": "NCC Aktiebolag",
+"prev": 0.3,
+"changed": "2026-12-16"
+},
+"SBB B": {
+"pct": 13.68,
+"date": "2026-12-15",
+"issuer": "Samhällsbyggnadsbolaget i Norden AB",
+"prev": 13.79,
+"changed": "2026-12-16"
+},
+"Yubico": {
+"pct": 2.29,
+"date": "2026-12-15",
+"issuer": "Yubico AB",
+"prev": 2.2,
+"changed": "2026-12-16"
+},
+"Raysearch Laboratories": {
+"pct": 7.49,
+"date": "2026-12-15",
+"issuer": "RaySearch Laboratories AB (publ)",
+"prev": 7.37,
 "changed": "2026-12-16"
 },
 "Green Landscaping": {
@@ -17460,6 +17509,13 @@
 "prev": 0.49,
 "changed": "2026-12-16"
 },
+"SKF B": {
+"pct": 8.09,
+"date": "2026-12-15",
+"issuer": "Aktiebolaget SKF",
+"prev": 8.12,
+"changed": "2026-12-16"
+},
 "Boliden": {
 "pct": 4.27,
 "date": "2026-12-15",
@@ -17481,25 +17537,11 @@
 "prev": 0.89,
 "changed": "2026-12-16"
 },
-"Raysearch Laboratories": {
-"pct": 7.37,
-"date": "2026-12-15",
-"issuer": "RaySearch Laboratories AB (publ)",
-"prev": 7.49,
-"changed": "2026-12-16"
-},
 "Jm": {
 "pct": 11.4,
 "date": "2026-12-15",
 "issuer": "JM AB",
 "prev": 11.3,
-"changed": "2026-12-16"
-},
-"Yubico": {
-"pct": 2.2,
-"date": "2026-12-15",
-"issuer": "Yubico AB",
-"prev": 2.29,
 "changed": "2026-12-16"
 },
 "Proact IT": {
@@ -17705,13 +17747,6 @@
 "prev": 3.4,
 "changed": "2026-12-16"
 },
-"SKF B": {
-"pct": 8.12,
-"date": "2026-12-15",
-"issuer": "Aktiebolaget SKF",
-"prev": 8.09,
-"changed": "2026-12-16"
-},
 "Coffee Stain": {
 "pct": 1.79,
 "date": "2026-12-15",
@@ -17766,13 +17801,6 @@
 "date": "2026-12-15",
 "issuer": "Wihlborgs Fastigheter AB",
 "prev": 2.39,
-"changed": "2026-12-16"
-},
-"SBB B": {
-"pct": 13.79,
-"date": "2026-12-15",
-"issuer": "Samhällsbyggnadsbolaget i Norden AB",
-"prev": 13.68,
 "changed": "2026-12-16"
 },
 "Troax": {
@@ -17899,13 +17927,6 @@
 "date": "2026-12-15",
 "issuer": "NOTE AB (publ)",
 "prev": 4.54,
-"changed": "2026-12-16"
-},
-"Seatwirl": {
-"pct": 0.45,
-"date": "2026-12-15",
-"issuer": "SeaTwirl AB (publ)",
-"prev": 0.3,
 "changed": "2026-12-16"
 },
 "SSAB B": {
@@ -18702,13 +18723,6 @@
 "issuer": "MEKO AB",
 "prev": 0.68,
 "changed": "2026-12-14"
-},
-"NCC B": {
-"pct": 0.3,
-"date": "2026-12-08",
-"issuer": "NCC Aktiebolag",
-"prev": 0.4,
-"changed": "2026-12-16"
 },
 "Storskogen": {
 "pct": 1.95,
@@ -19597,6 +19611,54 @@
 }
 },
 "shortChanges": [
+{
+"id": "cf0597e3edd9",
+"name": "SKF B",
+"from": 8.12,
+"to": 8.09,
+"date": "2026-12-15",
+"seen": "2026-12-16T16:56:47Z"
+},
+{
+"id": "737351901bcc",
+"name": "Raysearch Laboratories",
+"from": 7.37,
+"to": 7.49,
+"date": "2026-12-15",
+"seen": "2026-12-16T16:56:47Z"
+},
+{
+"id": "aec1c5fe6ac4",
+"name": "Yubico",
+"from": 2.2,
+"to": 2.29,
+"date": "2026-12-15",
+"seen": "2026-12-16T16:56:47Z"
+},
+{
+"id": "80c5360620bc",
+"name": "SBB B",
+"from": 13.79,
+"to": 13.68,
+"date": "2026-12-15",
+"seen": "2026-12-16T16:56:47Z"
+},
+{
+"id": "aae27fd4fccc",
+"name": "NCC B",
+"from": 0.3,
+"to": 0.4,
+"date": "2026-12-09",
+"seen": "2026-12-16T16:56:47Z"
+},
+{
+"id": "a6fd21903975",
+"name": "Seatwirl",
+"from": 0.45,
+"to": 0.78,
+"date": "2026-12-16",
+"seen": "2026-12-16T16:56:47Z"
+},
 {
 "id": "2f9a94b64c1f",
 "name": "NCC B",
@@ -21948,54 +22010,6 @@
 "to": 3.06,
 "date": "2026-12-15",
 "seen": "2026-12-16T08:03:35Z"
-},
-{
-"id": "ea948912460a",
-"name": "Freemelt",
-"from": 1.04,
-"to": 1.34,
-"date": "2026-12-15",
-"seen": "2026-12-16T07:48:50Z"
-},
-{
-"id": "079b6bf6114e",
-"name": "Gapwaves",
-"from": 0.43,
-"to": 0.6,
-"date": "2026-12-15",
-"seen": "2026-12-16T07:48:50Z"
-},
-{
-"id": "c30d5166c598",
-"name": "Essity B",
-"from": 4.26,
-"to": 4.38,
-"date": "2026-12-15",
-"seen": "2026-12-16T07:48:50Z"
-},
-{
-"id": "85f3284bb44a",
-"name": "Electrolux B",
-"from": 9.51,
-"to": 9.62,
-"date": "2026-12-15",
-"seen": "2026-12-16T07:48:50Z"
-},
-{
-"id": "4ecb56bbfb27",
-"name": "Securitas B",
-"from": 4.97,
-"to": 5.03,
-"date": "2026-12-15",
-"seen": "2026-12-16T07:48:50Z"
-},
-{
-"id": "66375ebc39ae",
-"name": "Gapwaves",
-"from": 0.6,
-"to": 0.43,
-"date": "2026-12-08",
-"seen": "2026-12-16T07:08:03Z"
 }
 ],
 "analystCounts": {
@@ -22555,6 +22569,6 @@
 "sell": 0
 }
 },
-"fiAt": "2026-12-16T16:41:53Z",
+"fiAt": "2026-12-16T16:56:47Z",
 "checked": "2026-12-16T16:00:00Z"
 }
