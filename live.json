@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-16T13:56:53Z",
+"updated": "2026-12-16T14:02:00Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -7,15 +7,49 @@
 "realtid": "ok 10 from https://www.realtid.se/feed/",
 "affarsvarlden": "HTTPError: HTTP Error 404: Not Found (https://www.affarsvarlden.se/rss)",
 "borsvarlden": "HTTPError: HTTP Error 404: Not Found (https://borsvarlden.com/feed.xml)",
-"gnews-ratings": "HTTPError: HTTP Error 429: Too Many Requests (https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv)",
-"gnews-target": "HTTPError: HTTP Error 429: Too Many Requests (https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv)",
-"gnews-upgrade": "HTTPError: HTTP Error 429: Too Many Requests (https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv)",
-"gnews-cover": "HTTPError: HTTP Error 503: Service Unavailable (https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv)",
-"gnews-market": "HTTPError: HTTP Error 503: Service Unavailable (https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv)",
+"gnews-ratings": "ok 10 from https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-target": "ok 11 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-upgrade": "ok 7 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-cover": "ok 10 from https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-market": "ok 43 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
-"yahoo": "ok 19"
+"yahoo": "ok 19",
+"fi-insiders": "ok 50",
+"fi-shorts": "ok 331"
 },
 "news": [
+{
+"id": "323192b540aa",
+"title": "Kalender torsdag 17 december",
+"url": "https://www.placera.se/telegram/kalender-torsdag-17-december-20261216",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-16T14:00:01Z",
+"seen": "2026-12-16T14:02:00Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {}
+},
+{
+"id": "288ccdf3861e",
+"title": "Wall Street försöker sig på en comeback – Nvidia stiger i förhandeln efter halverad kurs",
+"url": "https://www.placera.se/telegram/wall-street-forsoker-sig-pa-en-comeback-nvidia-stiger-i-forhandeln-efter-halverad-kurs-20261216",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-16T13:59:47Z",
+"seen": "2026-12-16T14:02:00Z",
+"companies": [
+"Nvidia"
+],
+"kind": "news",
+"cause": "Share move",
+"effect": 1,
+"effects": {
+"Nvidia": 1
+}
+},
 {
 "id": "21986e63648b",
 "title": "Storägare säljer aktier i Hacksaw efter kursras – EFN",
@@ -32,6 +66,24 @@
 "effect": 0,
 "effects": {
 "Hacksaw": 0
+}
+},
+{
+"id": "d6cc1f5767b6",
+"title": "Netflix, Amazon and Disney Face Tougher UK Streaming Rules",
+"url": "https://finance.yahoo.com/media-advertising/articles/netflix-amazon-disney-face-tougher-135306554.html?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-16T13:53:06Z",
+"seen": "2026-12-16T14:02:00Z",
+"companies": [
+"Amazon"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Amazon": 0
 }
 },
 {
@@ -52,6 +104,42 @@
 "effects": {
 "Danske Bank": 0,
 "Better Collective": 0
+}
+},
+{
+"id": "5fa53e558f2f",
+"title": "Jensen Huang admits to more affairs: Where the cracks are forming for Nvidia",
+"url": "https://finance.yahoo.com/video/jensen-huang-admits-to-more-affairs-where-the-cracks-are-forming-for-nvidia-135240720.html?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-16T13:52:40Z",
+"seen": "2026-12-16T14:02:00Z",
+"companies": [
+"Nvidia"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Nvidia": 0
+}
+},
+{
+"id": "b8dbe97cbfa7",
+"title": "Google Strengthens European Cloud Presence With German Deal",
+"url": "https://finance.yahoo.com/technology/articles/google-strengthens-european-cloud-presence-135153145.html?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-16T13:51:53Z",
+"seen": "2026-12-16T14:02:00Z",
+"companies": [
+"Alphabet"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Alphabet": 0
 }
 },
 {
@@ -84,6 +172,24 @@
 "effect": 0,
 "effects": {
 "Canada Goose Holdings": 0
+}
+},
+{
+"id": "185a76faade7",
+"title": "‘The SaaS Apocalypse Was Real’: Joseph Carlson Dumps Salesforce, Intuit, Buys $186,000 Worth Of Meta",
+"url": "https://www.benzinga.com/markets/prediction-markets/26/12/64200037/joseph-carlson-salesforce-intuit-meta?utm_source=yahooFinance&utm_campaign=partner_feed&utm_medium=referral&.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-16T13:48:29Z",
+"seen": "2026-12-16T14:02:00Z",
+"companies": [
+"Meta"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Meta": 0
 }
 },
 {
@@ -120,6 +226,24 @@
 "effect": 0,
 "effects": {
 "Online Brands Nordic": 0
+}
+},
+{
+"id": "34b7f69c6d1f",
+"title": "AppLovin vs. Microsoft: Ray Dalio Cut Big Tech by 69% to Chase a 4.7x Ad-Tech Surge",
+"url": "https://247wallst.com/investing/2026/12/16/applovin-vs-microsoft-ray-dalio-cut-big-tech-by-69-to-chase-a-4-7x-ad-tech-surge/?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-16T13:45:00Z",
+"seen": "2026-12-16T14:02:00Z",
+"companies": [
+"Microsoft"
+],
+"kind": "news",
+"cause": "Share move",
+"effect": 0,
+"effects": {
+"Microsoft": 0
 }
 },
 {
@@ -778,11 +902,15 @@
 "sourceId": "placera-wire",
 "time": "2026-12-16T13:03:09Z",
 "seen": "2026-12-16T13:08:58Z",
-"companies": [],
+"companies": [
+"Duroc"
+],
 "kind": "news",
 "cause": "Quarterly report",
 "effect": 0,
-"effects": {}
+"effects": {
+"Duroc": 0
+}
 },
 {
 "id": "557f851f083e",
@@ -1001,13 +1129,15 @@
 "time": "2026-12-16T12:44:23Z",
 "seen": "2026-12-16T12:49:13Z",
 "companies": [
-"Eli Lilly"
+"Eli Lilly",
+"Novo Nordisk B"
 ],
 "kind": "news",
 "cause": "Approval or launch",
 "effect": 1,
 "effects": {
-"Eli Lilly": 1
+"Eli Lilly": 1,
+"Novo Nordisk B": 1
 }
 },
 {
@@ -1052,6 +1182,8 @@
 "seen": "2026-12-16T12:39:19Z",
 "companies": [
 "Meta Platforms",
+"SpaceX",
+"Alibaba Group",
 "Anthropic",
 "Alphabet",
 "Alphabet Pref B",
@@ -1063,12 +1195,28 @@
 "effect": 0,
 "effects": {
 "Meta Platforms": 0,
+"SpaceX": 0,
+"Alibaba Group": 0,
 "Anthropic": 0,
 "Alphabet": 0,
 "Alphabet Pref B": 0,
 "Alphabet Pref A": 0,
 "Anthropic PBC": 0
 }
+},
+{
+"id": "3f8f2efaeb77",
+"title": "Storbankerna faller på sur Stockholmsbörs",
+"url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9HLTRLQ3lHOFRZbjdkOWpZQTZUYWRrOVJ4X1o5aTh1YnVQWXVPZnF6VUtndldMZm10OWVmU2ZXSjlXV2ZuclVWbkhJUGlVbmFsdUJsN3dOMV9xLVJqazBTcl9tcWs2VWoxVzNoZ09JUDFLd1U?oc=5",
+"source": "DI",
+"sourceId": "gnews-market",
+"time": "2026-12-16T12:33:46Z",
+"seen": "2026-12-16T14:02:00Z",
+"companies": [],
+"kind": "news",
+"cause": "Share move",
+"effect": -1,
+"effects": {}
 },
 {
 "id": "ec33ed4230d1",
@@ -4935,6 +5083,20 @@
 }
 },
 {
+"id": "a18ef02f87a7",
+"title": "Investmentbanken köpstämplar teknikbolaget – dagens rekar",
+"url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBDUl9oYTMyR0ptQ2RDWXl3VkpRY085dWdsbXp0YlV1NnNPWnNBNUI0RTVLQjZValp2LXJmdm5GZUtxanh5NmtsV3NVWlZTOUFNOXpiRGZYcW95QVQtNFNVb1lPbENENnlzUGJRTmlNUXdYTm5EbUhJajVR?oc=5",
+"source": "EFN",
+"sourceId": "gnews-ratings",
+"time": "2026-12-16T08:33:11Z",
+"seen": "2026-12-16T14:02:00Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": 1,
+"effects": {}
+},
+{
 "id": "2495bc4b8bdb",
 "title": "Pareto höjer riktkursen för Beijer Alma till 385 kronor, upprepar köp",
 "url": "https://www.placera.se/telegram/beijer-alma-pareto-hojer-riktkursen-for-beijer-alma-till-385-kronor-upprepar-kop-20261216",
@@ -4945,7 +5107,7 @@
 "companies": [
 "Beijer Alma B"
 ],
-"summary": "Pareto Securities raised its Beijer Alma target to 385 kr and still says buy. The share is at 342 kr, 13% below the target.",
+"summary": "Pareto Securities raised its Beijer Alma target to 385 kr and still says buy. The share is at 343 kr, 12% below the target.",
 "kind": "rating",
 "cause": "Analyst rating",
 "effect": 1,
@@ -6606,144 +6768,6 @@
 "HMS Networks": 0,
 "NCC B": 0
 }
-},
-{
-"id": "cd48adedfbd9",
-"title": "FI ger Folksamföretag böter på 150 miljoner kronor",
-"url": "https://www.placera.se/telegram/fi-ger-folksamforetag-boter-pa-150-miljoner-kronor-20261216",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-16T07:22:35Z",
-"seen": "2026-12-16T07:48:50Z",
-"companies": [],
-"kind": "news",
-"cause": "Legal or probe",
-"effect": -1,
-"effects": {}
-},
-{
-"id": "ea8363583428",
-"title": "Han bygger morgondagens armé som ett startupbolag",
-"url": "https://www.realtid.se/it-tech/han-bygger-morgondagens-arme-som-ett-startupbolag/",
-"source": "Realtid (Finwire)",
-"sourceId": "realtid",
-"time": "2026-12-16T07:21:30Z",
-"seen": "2026-12-16T07:48:50Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {}
-},
-{
-"id": "d00d23665b3e",
-"title": "Studsviks blivande finanschef köper aktier för 7 miljoner kronor",
-"url": "https://www.placera.se/telegram/studsvik-studsviks-blivande-finanschef-koper-aktier-for-7-miljoner-kronor-20261216",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-16T07:20:37Z",
-"seen": "2026-12-16T07:48:50Z",
-"companies": [
-"Studsvik"
-],
-"kind": "news",
-"cause": "Deal or takeover",
-"effect": 0,
-"effects": {
-"Studsvik": 0
-}
-},
-{
-"id": "36a15472f34e",
-"title": "LANSERAR UPPGRADERAD PQC-REDO SÄKERHETSLÖSNING",
-"url": "https://www.placera.se/telegram/precise-lanserar-uppgraderad-pqc-redo-sakerhetslosning-20261216",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-16T07:19:34Z",
-"seen": "2026-12-16T07:48:50Z",
-"companies": [
-"Precise Biometrics"
-],
-"kind": "news",
-"cause": "Approval or launch",
-"effect": 1,
-"effects": {
-"Precise Biometrics": 1
-}
-},
-{
-"id": "e3ebf2a1df46",
-"title": "Arbetslösheten på väg ner: ”Behov av att anställa”",
-"url": "https://www.realtid.se/tt-nyhet/arbetslosheten-pa-vag-ner-behov-av-att-anstalla/",
-"source": "Realtid (Finwire)",
-"sourceId": "realtid",
-"time": "2026-12-16T07:19:33Z",
-"seen": "2026-12-16T07:48:50Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {}
-},
-{
-"id": "588d9395fa20",
-"title": "Indonesien höjer styrräntan som väntat till 6,25 procent",
-"url": "https://www.placera.se/telegram/indonesien-hojer-styrrantan-som-vantat-till-6-25-procent-20261216",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-16T07:18:35Z",
-"seen": "2026-12-16T07:48:50Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": 1,
-"effects": {}
-},
-{
-"id": "780294a206a6",
-"title": "Björn Rosengren tar klubban i Schörlingägt bolag",
-"url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA1WnBQZjZMOURRZnM0WlVrVmIwVlI4bE8ySm9fZ3VrcG9kbnNYeXZGU2ZoQlVLTG9aM0oyeG42OXF0N203cnBKVFlVcmRkS0NIYzR6eGdBVmF0SHhjSC02Y1BNZXFjN0ZIQjFfT1F3V0I?oc=5",
-"source": "EFN",
-"sourceId": "gnews-market",
-"time": "2026-12-16T07:18:35Z",
-"seen": "2026-12-16T08:18:32Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {}
-},
-{
-"id": "75f3d9a42208",
-"title": "Inderes höjer riktkursen för HK Foods till 2 euro (1,90), upprepar öka",
-"url": "https://www.placera.se/telegram/hkfoods-inderes-hojer-riktkursen-for-hk-foods-till-2-euro-1-90-upprepar-oka-20261216",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-16T07:17:46Z",
-"seen": "2026-12-16T07:48:50Z",
-"companies": [
-"HKFoods"
-],
-"summary": "Inderes raised its HK Foods target to 2 EUR from 1.90 EUR and still says accumulate.",
-"kind": "rating"
-},
-{
-"id": "79613d74f6b0",
-"title": "ABG MER POSITIVT TILL EFTERFRÅGEUTVECKLINGEN 2027",
-"url": "https://www.placera.se/telegram/hms-networks-abg-mer-positivt-till-efterfrageutvecklingen-2027-20261216",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-16T07:16:55Z",
-"seen": "2026-12-16T07:48:50Z",
-"companies": [
-"HMS Networks"
-],
-"kind": "news",
-"cause": "News",
-"effect": 1,
-"effects": {
-"HMS Networks": 1
-}
 }
 ],
 "ratings": [
@@ -6833,7 +6857,7 @@
 "rating": "repeats",
 "target": "475 kr",
 "date": "2026-12-16",
-"summary": "SEB raised its Swedbank target to 475 kr from 470 kr and still says buy. The share is at 381 kr, 25% below the target.",
+"summary": "SEB raised its Swedbank target to 475 kr from 470 kr and still says buy. The share is at 380 kr, 25% below the target.",
 "source": "Aktiellt",
 "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1yMzdMRWtrZ194Qmpzc1BvdkozN0hrOXdKaDVlc2dPb2IyMFBtQm9NQXE4WkJmc1ZEV3hmSlRGZTFfbEN2cFhFX3RIU2NjeXB4R0dQSncwTk5yVGFxVzNZ?oc=5"
 },
@@ -6908,7 +6932,7 @@
 "rating": "repeats",
 "target": "385 kr",
 "date": "2026-12-16",
-"summary": "Pareto Securities raised its Beijer Alma target to 385 kr and still says buy. The share is at 342 kr, 13% below the target.",
+"summary": "Pareto Securities raised its Beijer Alma target to 385 kr and still says buy. The share is at 343 kr, 12% below the target.",
 "source": "Placera (Finwire)",
 "url": "https://www.placera.se/telegram/beijer-alma-pareto-hojer-riktkursen-for-beijer-alma-till-385-kronor-upprepar-kop-20261216"
 },
@@ -9018,6 +9042,366 @@
 "status": "",
 "url": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Rapportsammanst%C3%A4llning/Index/A004E583-1?s%C3%B6kfunktion=Insyn",
 "name": "Bioinvent International"
+},
+{
+"id": "A004E6231",
+"published": "2026-12-16",
+"company": "Inission AB",
+"person": "Olle Hulteberg",
+"role": "chair",
+"related": false,
+"kind": "Avyttring",
+"action": "sold",
+"instrument": "Inission AB Aktie serie A",
+"type": "Aktie",
+"date": "2026-12-14",
+"volume": 960000.0,
+"price": 0.02,
+"currency": "SEK",
+"amount": 19200,
+"status": "",
+"url": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Rapportsammanst%C3%A4llning/Index/A004E623-1?s%C3%B6kfunktion=Insyn",
+"name": "Inission"
+},
+{
+"id": "A004E6231",
+"published": "2026-12-16",
+"company": "Inission AB",
+"person": "Olle Hulteberg",
+"role": "chair",
+"related": false,
+"kind": "Avyttring",
+"action": "sold",
+"instrument": "Inission AB Aktie serie B",
+"type": "Aktie",
+"date": "2026-12-14",
+"volume": 3972988.0,
+"price": 0.02,
+"currency": "SEK",
+"amount": 79460,
+"status": "",
+"url": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Rapportsammanst%C3%A4llning/Index/A004E623-1?s%C3%B6kfunktion=Insyn",
+"name": "Inission"
+},
+{
+"id": "A004E6241",
+"published": "2026-12-16",
+"company": "INFANT BACTERIAL THERAPEUTICS AB",
+"person": "Peter Rothschild",
+"role": "chair",
+"related": true,
+"kind": "Förvärv",
+"action": "bought",
+"instrument": "Infant Bacterial Therapeutics AB ser. B",
+"type": "BTA (betald tecknad aktie)",
+"date": "2026-12-14",
+"volume": 20000.0,
+"price": 68.5,
+"currency": "SEK",
+"amount": 1370000,
+"status": "",
+"url": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Rapportsammanst%C3%A4llning/Index/A004E624-1?s%C3%B6kfunktion=Insyn",
+"name": "Infant Bacterial Therapeutics"
+},
+{
+"id": "A004E6251",
+"published": "2026-12-16",
+"company": "Morrow Bank AB",
+"person": "Oyvind Oanes",
+"role": "CEO",
+"related": false,
+"kind": "Avyttring",
+"action": "sold",
+"instrument": "Morrow Bank AB",
+"type": "Aktie",
+"date": "2026-12-14",
+"volume": 205055.0,
+"price": 18.1132,
+"currency": "SEK",
+"amount": 3714202,
+"status": "",
+"url": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Rapportsammanst%C3%A4llning/Index/A004E625-1?s%C3%B6kfunktion=Insyn",
+"name": "Morrow Bank"
+},
+{
+"id": "A004E6251",
+"published": "2026-12-16",
+"company": "Morrow Bank AB",
+"person": "Oyvind Oanes",
+"role": "CEO",
+"related": false,
+"kind": "Lösen ökning",
+"action": "exercised options for",
+"instrument": "Morrow Bank AB",
+"type": "Aktie",
+"date": "2026-12-14",
+"volume": 462980.0,
+"price": 9.29,
+"currency": "SEK",
+"amount": 4301084,
+"status": "",
+"url": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Rapportsammanst%C3%A4llning/Index/A004E625-1?s%C3%B6kfunktion=Insyn",
+"name": "Morrow Bank"
+},
+{
+"id": "A004E6251",
+"published": "2026-12-16",
+"company": "Morrow Bank AB",
+"person": "Oyvind Oanes",
+"role": "CEO",
+"related": false,
+"kind": "Lösen minskning",
+"action": "exercised options and sold",
+"instrument": "Personaloption ESOP 2025 Morrow Bank AB",
+"type": "Option",
+"date": "2026-12-14",
+"volume": 462980.0,
+"price": 0.0,
+"currency": "SEK",
+"amount": null,
+"status": "",
+"url": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Rapportsammanst%C3%A4llning/Index/A004E625-1?s%C3%B6kfunktion=Insyn",
+"name": "Morrow Bank"
+},
+{
+"id": "A004E6261",
+"published": "2026-12-16",
+"company": "Morrow Bank AB",
+"person": "Tony Rogne",
+"role": "senior executive",
+"related": false,
+"kind": "Avyttring",
+"action": "sold",
+"instrument": "Morrow Bank aB",
+"type": "Aktie",
+"date": "2026-12-14",
+"volume": 102527.0,
+"price": 18.1132,
+"currency": "SEK",
+"amount": 1857092,
+"status": "",
+"url": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Rapportsammanst%C3%A4llning/Index/A004E626-1?s%C3%B6kfunktion=Insyn",
+"name": "Morrow Bank"
+},
+{
+"id": "A004E6261",
+"published": "2026-12-16",
+"company": "Morrow Bank AB",
+"person": "Tony Rogne",
+"role": "senior executive",
+"related": false,
+"kind": "Lösen ökning",
+"action": "exercised options for",
+"instrument": "Morrow Bank aB",
+"type": "Aktie",
+"date": "2026-12-14",
+"volume": 231490.0,
+"price": 9.29,
+"currency": "SEK",
+"amount": 2150542,
+"status": "",
+"url": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Rapportsammanst%C3%A4llning/Index/A004E626-1?s%C3%B6kfunktion=Insyn",
+"name": "Morrow Bank"
+},
+{
+"id": "A004E6261",
+"published": "2026-12-16",
+"company": "Morrow Bank AB",
+"person": "Tony Rogne",
+"role": "senior executive",
+"related": false,
+"kind": "Lösen minskning",
+"action": "exercised options and sold",
+"instrument": "Personaloption ESOP 2025 Morrow Bank AB",
+"type": "Option",
+"date": "2026-12-14",
+"volume": 231490.0,
+"price": 0.0,
+"currency": "SEK",
+"amount": null,
+"status": "",
+"url": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Rapportsammanst%C3%A4llning/Index/A004E626-1?s%C3%B6kfunktion=Insyn",
+"name": "Morrow Bank"
+},
+{
+"id": "A004E6271",
+"published": "2026-12-16",
+"company": "Morrow Bank AB",
+"person": "Wilhelm Thomassen",
+"role": "senior executive",
+"related": false,
+"kind": "Avyttring",
+"action": "sold",
+"instrument": "Morrow Bank AB",
+"type": "Aktie",
+"date": "2026-12-14",
+"volume": 120527.0,
+"price": 18.1132,
+"currency": "SEK",
+"amount": 2183130,
+"status": "",
+"url": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Rapportsammanst%C3%A4llning/Index/A004E627-1?s%C3%B6kfunktion=Insyn",
+"name": "Morrow Bank"
+},
+{
+"id": "A004E6271",
+"published": "2026-12-16",
+"company": "Morrow Bank AB",
+"person": "Wilhelm Thomassen",
+"role": "senior executive",
+"related": false,
+"kind": "Lösen ökning",
+"action": "exercised options for",
+"instrument": "Morrow Bank AB",
+"type": "Aktie",
+"date": "2026-12-14",
+"volume": 272001.0,
+"price": 9.29,
+"currency": "SEK",
+"amount": 2526889,
+"status": "",
+"url": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Rapportsammanst%C3%A4llning/Index/A004E627-1?s%C3%B6kfunktion=Insyn",
+"name": "Morrow Bank"
+},
+{
+"id": "A004E6271",
+"published": "2026-12-16",
+"company": "Morrow Bank AB",
+"person": "Wilhelm Thomassen",
+"role": "senior executive",
+"related": false,
+"kind": "Lösen minskning",
+"action": "exercised options and sold",
+"instrument": "Personaloption ESOP 2025 Morrow Bank AB",
+"type": "Option",
+"date": "2026-12-14",
+"volume": 272001.0,
+"price": 0.0,
+"currency": "SEK",
+"amount": null,
+"status": "",
+"url": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Rapportsammanst%C3%A4llning/Index/A004E627-1?s%C3%B6kfunktion=Insyn",
+"name": "Morrow Bank"
+},
+{
+"id": "A004E6281",
+"published": "2026-12-16",
+"company": "Inission AB",
+"person": "Olle Hulteberg",
+"role": "chair",
+"related": true,
+"kind": "Förvärv",
+"action": "bought",
+"instrument": "Inission AB Aktie serie A",
+"type": "Aktie",
+"date": "2026-12-14",
+"volume": 960000.0,
+"price": 0.02,
+"currency": "SEK",
+"amount": 19200,
+"status": "",
+"url": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Rapportsammanst%C3%A4llning/Index/A004E628-1?s%C3%B6kfunktion=Insyn",
+"name": "Inission"
+},
+{
+"id": "A004E6281",
+"published": "2026-12-16",
+"company": "Inission AB",
+"person": "Olle Hulteberg",
+"role": "chair",
+"related": true,
+"kind": "Förvärv",
+"action": "bought",
+"instrument": "Inission AB Aktie serie B",
+"type": "Aktie",
+"date": "2026-12-14",
+"volume": 3972988.0,
+"price": 0.02,
+"currency": "SEK",
+"amount": 79460,
+"status": "",
+"url": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Rapportsammanst%C3%A4llning/Index/A004E628-1?s%C3%B6kfunktion=Insyn",
+"name": "Inission"
+},
+{
+"id": "A004E6291",
+"published": "2026-12-16",
+"company": "Morrow Bank AB",
+"person": "Annika Ramstedt",
+"role": "senior executive",
+"related": false,
+"kind": "Lösen ökning",
+"action": "exercised options for",
+"instrument": "Morrow Bank AB",
+"type": "Aktie",
+"date": "2026-12-14",
+"volume": 318240.0,
+"price": 10.5,
+"currency": "SEK",
+"amount": 3341520,
+"status": "",
+"url": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Rapportsammanst%C3%A4llning/Index/A004E629-1?s%C3%B6kfunktion=Insyn",
+"name": "Morrow Bank"
+},
+{
+"id": "A004E6291",
+"published": "2026-12-16",
+"company": "Morrow Bank AB",
+"person": "Annika Ramstedt",
+"role": "senior executive",
+"related": false,
+"kind": "Lösen minskning",
+"action": "exercised options and sold",
+"instrument": "Personaloption ESOP 2025 Morrow Bank AB,",
+"type": "Option",
+"date": "2026-12-14",
+"volume": 318240.0,
+"price": 0.0,
+"currency": "SEK",
+"amount": null,
+"status": "",
+"url": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Rapportsammanst%C3%A4llning/Index/A004E629-1?s%C3%B6kfunktion=Insyn",
+"name": "Morrow Bank"
+},
+{
+"id": "A004E6301",
+"published": "2026-12-16",
+"company": "Morrow Bank AB",
+"person": "Eirik Holtedahl",
+"role": "CFO",
+"related": false,
+"kind": "Lösen minskning",
+"action": "exercised options and sold",
+"instrument": "Personaloption ESOP 2025 och ESOP 2022 Morrow Bank AB,",
+"type": "Option",
+"date": "2026-12-14",
+"volume": 1072001.0,
+"price": 0.0,
+"currency": "SEK",
+"amount": null,
+"status": "",
+"url": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Rapportsammanst%C3%A4llning/Index/A004E630-1?s%C3%B6kfunktion=Insyn",
+"name": "Morrow Bank"
+},
+{
+"id": "A004E6311",
+"published": "2026-12-16",
+"company": "Morrow Bank AB",
+"person": "Eirik Holtedahl",
+"role": "CFO",
+"related": true,
+"kind": "Lösen ökning",
+"action": "exercised options for",
+"instrument": "Morrow Bank AB",
+"type": "Aktie",
+"date": "2026-12-14",
+"volume": 1072001.0,
+"price": 7.55,
+"currency": "SEK",
+"amount": 8093608,
+"status": "",
+"url": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Rapportsammanst%C3%A4llning/Index/A004E631-1?s%C3%B6kfunktion=Insyn",
+"name": "Morrow Bank"
 },
 {
 "id": "A004E6191",
@@ -16641,6 +17025,13 @@
 }
 ],
 "shorts": {
+"SBB B": {
+"pct": 13.68,
+"date": "2026-12-15",
+"issuer": "Samhällsbyggnadsbolaget i Norden AB",
+"prev": 13.79,
+"changed": "2026-12-16"
+},
 "Yubico": {
 "pct": 2.29,
 "date": "2026-12-15",
@@ -17003,13 +17394,6 @@
 "date": "2026-12-15",
 "issuer": "Wihlborgs Fastigheter AB",
 "prev": 2.39,
-"changed": "2026-12-16"
-},
-"SBB B": {
-"pct": 13.79,
-"date": "2026-12-15",
-"issuer": "Samhällsbyggnadsbolaget i Norden AB",
-"prev": 13.69,
 "changed": "2026-12-16"
 },
 "Troax": {
@@ -18848,6 +19232,14 @@
 }
 },
 "shortChanges": [
+{
+"id": "80c5360620bc",
+"name": "SBB B",
+"from": 13.79,
+"to": 13.68,
+"date": "2026-12-15",
+"seen": "2026-12-16T14:02:00Z"
+},
 {
 "id": "d3be2137f324",
 "name": "Note",
@@ -21239,14 +21631,6 @@
 "to": 2.62,
 "date": "2026-12-14",
 "seen": "2026-12-15T15:59:40Z"
-},
-{
-"id": "634da7ed0550",
-"name": "Paradox Interactive",
-"from": 1.67,
-"to": 1.77,
-"date": "2026-12-14",
-"seen": "2026-12-15T14:16:47Z"
 }
 ],
 "analystCounts": {
@@ -21801,6 +22185,6 @@
 "sell": 0
 }
 },
-"fiAt": "2026-12-16T13:45:33Z",
-"checked": "2026-12-16T13:00:00Z"
+"fiAt": "2026-12-16T14:02:00Z",
+"checked": "2026-12-16T14:00:00Z"
 }
