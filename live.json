@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-16T08:03:35Z",
+"updated": "2026-12-16T08:08:50Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -10,14 +10,72 @@
 "gnews-ratings": "ok 10 from https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-target": "ok 11 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-upgrade": "ok 10 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-cover": "ok 9 from https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-market": "ok 33 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-cover": "ok 10 from https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-market": "ok 34 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
-"yahoo": "ok 19",
-"fi-insiders": "TimeoutError: The read operation timed out",
-"fi-shorts": "ok 331"
+"yahoo": "ok 19"
 },
 "news": [
+{
+"id": "3b24e00876be",
+"title": "Danske Bank höjer riktkursen för Beijer Ref till 190 kronor (180), upprepar köp",
+"url": "https://www.placera.se/telegram/beijer-ref-danske-bank-hojer-riktkursen-for-beijer-ref-till-190-kronor-180-upprepar-kop-bn-20261216",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-16T08:06:47Z",
+"seen": "2026-12-16T08:08:50Z",
+"companies": [
+"Beijer Ref B",
+"Danske Bank"
+],
+"summary": "Danske Bank raised its Beijer Ref target to 190 kr from 180 kr and still says buy. The share is at 173 kr, 10% below the target.",
+"kind": "rating",
+"cause": "Analyst rating",
+"effect": 1,
+"effects": {
+"Beijer Ref B": 1,
+"Danske Bank": 1
+}
+},
+{
+"id": "173242d8e5fe",
+"title": "Danske Bank sänker riktkursen för Alfa Laval till 560 kronor (605), upprepar behåll",
+"url": "https://www.placera.se/telegram/alfa-laval-danske-bank-sanker-riktkursen-for-alfa-laval-till-560-kronor-605-upprepar-behall-bn-20261216",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-16T08:06:16Z",
+"seen": "2026-12-16T08:08:50Z",
+"companies": [
+"Alfa Laval",
+"Danske Bank"
+],
+"summary": "Danske Bank lowered its Alfa Laval target to 560 kr from 605 kr and still says hold. The share is at 528 kr, 6% below the target.",
+"kind": "rating",
+"cause": "Analyst rating",
+"effect": -1,
+"effects": {
+"Alfa Laval": -1,
+"Danske Bank": -1
+}
+},
+{
+"id": "91b32c975b26",
+"title": "Peptonic lanserar ny intimvårdsprodukt - inleder distribution till apotek",
+"url": "https://www.placera.se/telegram/peptonic-medical-peptonic-lanserar-ny-intimvardsprodukt-inleder-distribution-till-apotek-20261216",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-16T08:04:29Z",
+"seen": "2026-12-16T08:08:50Z",
+"companies": [
+"Peptonic Medical"
+],
+"kind": "news",
+"cause": "Approval or launch",
+"effect": 1,
+"effects": {
+"Peptonic Medical": 1
+}
+},
 {
 "id": "01510fc288e5",
 "title": "Nya nedgångar på börsen – få storbolag på grönt",
@@ -1403,6 +1461,20 @@
 "kind": "news",
 "cause": "News",
 "effect": 1,
+"effects": {}
+},
+{
+"id": "e6da1191bd89",
+"title": "Fem saker att ha koll på innan börsen öppnar",
+"url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE42QmJLcmliWFBFcHVtVU53WjJ0d0ZoV0VZZmhUNkJDMkJtUVM3d3Rsbl9aNE93MW05bHdjR2Z1RTQ2VlhzSDV1NEhRdWZMRDZuMlJ1ZGtDb25fVTFSUDE4cVUyR3RyNzNhV1luTkpYNXNCTy1sVG8xUlR6d3YzUlE?oc=5",
+"source": "DI",
+"sourceId": "gnews-market",
+"time": "2026-12-16T07:03:05Z",
+"seen": "2026-12-16T08:08:50Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": 0,
 "effects": {}
 },
 {
@@ -6503,6 +6575,24 @@
 }
 },
 {
+"id": "e19f7ebc4a79",
+"title": "Ny köpstämpel lyfter Cloetta: ”Unikt positionerat”",
+"url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE4wTWJmWDhUb1kwVzh4a3JadElxZGY1Y0pTMnRCdVphYTRpRnRDeUF6RWF0b2llNVNsVDI4MHdWY3dsdVNpNmdoc2pmT0VsRnBhcGNVM0tXV3lLdUk0Mjl6Nmh0VDdzaGF2ZDNlU2huWQ?oc=5",
+"source": "EFN",
+"sourceId": "gnews-cover",
+"time": "2026-12-15T16:30:37Z",
+"seen": "2026-12-16T08:08:50Z",
+"companies": [
+"Cloetta B"
+],
+"kind": "news",
+"cause": "Share move",
+"effect": 1,
+"effects": {
+"Cloetta B": 1
+}
+},
+{
 "id": "d5761da780b4",
 "title": "Guldet faller – dollarn räddar fondspararna",
 "url": "https://www.placera.se/nyheter/guldet-faller-dollarn-raddar-fondspararna-2026-12-15",
@@ -6887,92 +6977,6 @@
 "effects": {
 "Apple": -1
 }
-},
-{
-"id": "9e4670bf4966",
-"title": "OpenAI Is Reportedly Missing Its Q4 Targets. That’s a Bigger Problem for Cerebras Than for Nvidia",
-"url": "https://www.tikr.com/blog/openai-is-reportedly-missing-its-q4-targets-thats-a-bigger-problem-for-cerebras-than-for-nvidia?ref=yahoofinance&tlnk=yf-261215-8jqxh4ww&.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-15T15:38:19Z",
-"seen": "2026-12-15T15:59:40Z",
-"companies": [
-"Nvidia"
-],
-"kind": "news",
-"cause": "Quarterly report",
-"effect": 0,
-"effects": {
-"Nvidia": 0
-}
-},
-{
-"id": "6d668bd1d34a",
-"title": "FÖRLORAT TVIST I HOVRÄTTEN, SKA BETALA 8,5 MLN KR",
-"url": "https://www.placera.se/telegram/elon-forlorat-tvist-i-hovratten-ska-betala-8-5-mln-kr-20261215",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-15T15:37:06Z",
-"seen": "2026-12-15T15:59:40Z",
-"companies": [
-"Elon"
-],
-"kind": "news",
-"cause": "Legal or probe",
-"effect": -1,
-"effects": {
-"Elon": -1
-}
-},
-{
-"id": "859db97fa61e",
-"title": "Tesla wins EU approval for full self-driving, stock gains",
-"url": "https://finance.yahoo.com/video/tesla-wins-eu-approval-for-full-self-driving-stock-gains-153649770.html?.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-15T15:36:49Z",
-"seen": "2026-12-15T15:59:40Z",
-"companies": [
-"Tesla"
-],
-"kind": "news",
-"cause": "Approval or launch",
-"effect": 1,
-"effects": {
-"Tesla": 1
-}
-},
-{
-"id": "684e487a6a44",
-"title": "Blandat på Wall Street",
-"url": "https://www.placera.se/telegram/blandat-pa-wall-street-oracle-rusar-pa-rapport-20261215",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-15T15:36:41Z",
-"seen": "2026-12-15T15:59:40Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {}
-},
-{
-"id": "2f27960306b7",
-"title": "Greg Abel's First Year Running Berkshire Hathaway Is Almost Over. 3 Things to Watch in 2027.",
-"url": "https://www.fool.com/investing/2026/12/15/greg-abel-s-first-year-running-berkshire-hathaway-is-almost-over-3-things-to-watch-in-2027/?.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-15T15:35:02Z",
-"seen": "2026-12-15T15:59:40Z",
-"companies": [
-"Berkshire Hathaway B"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Berkshire Hathaway B": 0
-}
 }
 ],
 "ratings": [
@@ -7245,6 +7249,36 @@
 "summary": "Danske Bank started covering Mycronic with buy, target 335 kr. The share is at 296 kr, 13% below the target.",
 "source": "Placera (Finwire)",
 "url": "https://www.placera.se/telegram/mycronic-danske-bank-inleder-bevakning-pa-mycronic-med-kop-och-riktkurs-335-kronor-20261216"
+},
+{
+"id": "5fd0c66e3656",
+"name": "Beijer Ref B",
+"symbol": "BEIJ-B.ST",
+"known": true,
+"firm": "Danske Bank",
+"kind": "buy",
+"action": "target_up",
+"rating": "repeats",
+"target": "190 kr",
+"date": "2026-12-16",
+"summary": "Danske Bank raised its Beijer Ref target to 190 kr from 180 kr and still says buy. The share is at 173 kr, 10% below the target.",
+"source": "Placera (Finwire)",
+"url": "https://www.placera.se/telegram/beijer-ref-danske-bank-hojer-riktkursen-for-beijer-ref-till-190-kronor-180-upprepar-kop-bn-20261216"
+},
+{
+"id": "a35e230163f8",
+"name": "Alfa Laval",
+"symbol": "ALFA.ST",
+"known": true,
+"firm": "Danske Bank",
+"kind": "hold",
+"action": "target_down",
+"rating": "repeats",
+"target": "560 kr",
+"date": "2026-12-16",
+"summary": "Danske Bank lowered its Alfa Laval target to 560 kr from 605 kr and still says hold. The share is at 528 kr, 6% below the target.",
+"source": "Placera (Finwire)",
+"url": "https://www.placera.se/telegram/alfa-laval-danske-bank-sanker-riktkursen-for-alfa-laval-till-560-kronor-605-upprepar-behall-bn-20261216"
 },
 {
 "id": "cb28e2613ebb",
@@ -8763,14 +8797,15 @@
 "symbol": "BEIJ-B.ST",
 "firms": [
 "SB1 Markets",
-"Barclays"
+"Barclays",
+"Danske Bank"
 ],
 "since": "2026-12-15",
-"expires": "2026-12-28",
+"expires": "2026-12-29",
 "price": 173.1,
 "currency": "SEK",
-"avgTarget": 200.0,
-"upside": 15.5
+"avgTarget": 196.67,
+"upside": 13.6
 },
 {
 "name": "Camurus",
@@ -20724,7 +20759,7 @@
 },
 "Alfa Laval": {
 "buy": 1,
-"hold": 2,
+"hold": 3,
 "sell": 1
 },
 "Assa Abloy B": {
@@ -20952,6 +20987,11 @@
 "hold": 0,
 "sell": 0
 },
+"Beijer Ref B": {
+"buy": 3,
+"hold": 0,
+"sell": 0
+},
 "Fagerhult": {
 "buy": 0,
 "hold": 1,
@@ -20966,11 +21006,6 @@
 "buy": 0,
 "hold": 0,
 "sell": 1
-},
-"Beijer Ref B": {
-"buy": 2,
-"hold": 0,
-"sell": 0
 },
 "Metso": {
 "buy": 0,
