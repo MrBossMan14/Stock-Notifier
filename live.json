@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-16T15:41:10Z",
+"updated": "2026-12-16T15:46:02Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -7,15 +7,51 @@
 "realtid": "ok 10 from https://www.realtid.se/feed/",
 "affarsvarlden": "HTTPError: HTTP Error 404: Not Found (https://www.affarsvarlden.se/rss)",
 "borsvarlden": "HTTPError: HTTP Error 404: Not Found (https://borsvarlden.com/feed.xml)",
-"gnews-ratings": "ok 10 from https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-ratings": "HTTPError: HTTP Error 429: Too Many Requests (https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv)",
 "gnews-target": "ok 12 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-upgrade": "ok 8 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-cover": "ok 10 from https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-market": "ok 43 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
-"yahoo": "ok 19"
+"yahoo": "ok 19",
+"fi-insiders": "ok 50",
+"fi-shorts": "ok 331"
 },
 "news": [
+{
+"id": "ab028195c925",
+"title": "New York-börserna stiger svagt uppåt - Micron rusar på Apple-avtal",
+"url": "https://www.placera.se/telegram/new-york-borserna-stiger-svagt-uppat-micron-rusar-pa-apple-avtal-20261216",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-16T15:42:30Z",
+"seen": "2026-12-16T15:46:02Z",
+"companies": [
+"Apple",
+"Micron"
+],
+"kind": "news",
+"cause": "New order",
+"effect": 1,
+"effects": {
+"Apple": 1,
+"Micron": 1
+}
+},
+{
+"id": "67b85f6fbb09",
+"title": "Samsung höjer investeringarna i Texas till 133 miljarder dollar – bygger tre nya chipfabriker",
+"url": "https://www.placera.se/telegram/samsung-hojer-investeringarna-i-texas-till-133-miljarder-dollar-bygger-tre-nya-chipfabriker-20261216",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-16T15:41:48Z",
+"seen": "2026-12-16T15:46:02Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": 1,
+"effects": {}
+},
 {
 "id": "4851d3b8c102",
 "title": "Leiv Synnes väljs in i Svenska Handelsfastigheters styrelse",
@@ -149,6 +185,24 @@
 "cause": "Share move",
 "effect": -1,
 "effects": {}
+},
+{
+"id": "8c1516ffd04c",
+"title": "Musk Says FSD Is “Probably Approved in the UK” by Early March. Tesla’s Software Revenue Could Get a New Market",
+"url": "https://www.tikr.com/blog/musk-says-fsd-is-probably-approved-in-the-uk-by-early-march-teslas-software-revenue-could-get-a-new-market?ref=yahoofinance&tlnk=yf-261216-8cjchq26&.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-16T15:30:29Z",
+"seen": "2026-12-16T15:46:02Z",
+"companies": [
+"Tesla"
+],
+"kind": "news",
+"cause": "Quarterly report",
+"effect": 1,
+"effects": {
+"Tesla": 1
+}
 },
 {
 "id": "45667b99e23a",
@@ -1860,6 +1914,20 @@
 "kind": "news",
 "cause": "Analyst view",
 "effect": -1,
+"effects": {}
+},
+{
+"id": "1d2819fe4de3",
+"title": "JM produktionsstartar projekt i Axelsberg",
+"url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBzZzJFeWJpQ1AwRTdhQXZFT2pndHNTRUtQUXQtTlpmWDZvQ3p1RWs0Y2ZSMFd5ZFlEbS1kVGJ6OS1ULTdhMFBEWVBULWI2M29WbnJLRmRRZ3N1LV9IaGVtOXB1U2JRQXc?oc=5",
+"source": "EFN",
+"sourceId": "gnews-market",
+"time": "2026-12-16T14:13:12Z",
+"seen": "2026-12-16T15:46:02Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": 0,
 "effects": {}
 },
 {
@@ -3638,6 +3706,20 @@
 "sourceId": "gnews-market",
 "time": "2026-12-16T12:18:58Z",
 "seen": "2026-12-16T12:39:19Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {}
+},
+{
+"id": "806dd5df08e4",
+"title": "Boråsbanken gör succé: ”Smäller högt”",
+"url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQSUVDRkNkRWE4Ym91YkYwT0lNa3FFMkZCQklsd3hCenVaekZoQWpUeDRVRDJJSG5Xc3pLOWlWNUM2bnhvMEVsN3FCb1ZJZzVUaFQ3U0N4SHYyM1Nxd0ZMNFJoU0EtRXJGc3dJU1NGRUlUT3BWZ0VIQm84RUpzVXVjOU8zZ3ZZSnFXdVZwSW9udC0?oc=5",
+"source": "Borås Tidning",
+"sourceId": "gnews-market",
+"time": "2026-12-16T12:18:58Z",
+"seen": "2026-12-16T15:46:02Z",
 "companies": [],
 "kind": "news",
 "cause": "News",
@@ -6693,90 +6775,6 @@
 "effects": {
 "Microsoft": 0
 }
-},
-{
-"id": "81fc65675d7b",
-"title": "Kepler Cheuvreux inleder bevakning på Incap med köp och riktkurs 12,50 euro",
-"url": "https://www.placera.se/telegram/incap-kepler-cheuvreux-inleder-bevakning-pa-incap-med-kop-och-riktkurs-12-50-euro-bn-20261216",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-16T09:06:49Z",
-"seen": "2026-12-16T09:11:22Z",
-"companies": [
-"Incap"
-],
-"summary": "Kepler Cheuvreux started covering Incap with buy, target 12.50 EUR.",
-"kind": "rating"
-},
-{
-"id": "636c7f8635b8",
-"title": "FÖRVÄRVAR GRUVTEKNOLOGIBOLAG MED OMSÄTTNING 147 MLN KR",
-"url": "https://www.placera.se/telegram/sandvik-forvarvar-gruvteknologibolag-med-omsattning-147-mln-kr-20261216",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-16T09:06:18Z",
-"seen": "2026-12-16T09:41:57Z",
-"companies": [
-"Sandvik"
-],
-"kind": "news",
-"cause": "Quarterly report",
-"effect": 0,
-"effects": {
-"Sandvik": 0
-}
-},
-{
-"id": "08f8848de648",
-"title": "Börsraset fortsätter – AI-jättens aktie har halverats",
-"url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9xUXFUbGg1WU1GNTdJMXFPUHpyNnZXQWxuYzJiVW5ZXzRrbXdlWGRvVHBFR3U5SHRUc1puWHQ0R09CbHRNQkNXVjcyM2tlR09MbWhwMFBMZFZmUVhOb2R3Y09MRzJibzE1R3ZMOE9mVUNKbEg0?oc=5",
-"source": "Nu.se",
-"sourceId": "gnews-market",
-"time": "2026-12-16T09:05:40Z",
-"seen": "2026-12-16T09:11:22Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {}
-},
-{
-"id": "d29edbe67159",
-"title": "Sandvik förvärvar gruvteknikbolag med intäkter på 147 miljoner kronor",
-"url": "https://www.placera.se/telegram/sandvik-sandvik-forvarvar-gruvteknikbolag-med-intakter-pa-147-miljoner-kronor-20261216",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-16T09:04:41Z",
-"seen": "2026-12-16T09:06:29Z",
-"companies": [
-"Sandvik"
-],
-"kind": "news",
-"cause": "Deal or takeover",
-"effect": 0,
-"effects": {
-"Sandvik": 0
-}
-},
-{
-"id": "ec3719db80bc",
-"title": "Besqab produktionsstartar 85 bostäder i Täby",
-"url": "https://www.placera.se/telegram/besqab-besqab-produktionsstartar-85-bostader-i-taby-20261216",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-16T09:04:36Z",
-"seen": "2026-12-16T09:06:29Z",
-"companies": [
-"Besqab",
-"Besqab  Pref B"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Besqab": 0,
-"Besqab  Pref B": 0
-}
 }
 ],
 "ratings": [
@@ -8832,6 +8830,26 @@
 }
 ],
 "insiders": [
+{
+"id": "A004E6391",
+"published": "2026-12-16",
+"company": "Emittentens LEI-kod",
+"person": "Lars-Ola Lundkvist",
+"role": "board member",
+"related": false,
+"kind": "Förvärv",
+"action": "bought",
+"instrument": "Karnell Group B",
+"type": "Aktie",
+"date": "2026-12-16",
+"volume": 300.0,
+"price": 82.8,
+"currency": "SEK",
+"amount": 24840,
+"status": "",
+"url": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Rapportsammanst%C3%A4llning/Index/A004E639-1?s%C3%B6kfunktion=Insyn",
+"name": "Emittentens Lei-kod"
+},
 {
 "id": "A004E6381",
 "published": "2026-12-16",
@@ -17194,6 +17212,20 @@
 }
 ],
 "shorts": {
+"Acucort": {
+"pct": 0.25,
+"date": "2026-10-05",
+"issuer": "AcuCort AB",
+"prev": 0.74,
+"changed": "2026-12-16"
+},
+"Freemelt": {
+"pct": 1.53,
+"date": "2026-12-16",
+"issuer": "Freemelt Holding AB (publ)",
+"prev": 1.34,
+"changed": "2026-12-16"
+},
 "Skf Vertevo": {
 "pct": 3.77,
 "date": "2026-12-15",
@@ -17705,13 +17737,6 @@
 "prev": 0.3,
 "changed": "2026-12-16"
 },
-"Acucort": {
-"pct": 0.74,
-"date": "2026-12-04",
-"issuer": "AcuCort AB",
-"prev": 0.93,
-"changed": "2026-12-16"
-},
 "SSAB B": {
 "pct": 3.06,
 "date": "2026-12-15",
@@ -17738,13 +17763,6 @@
 "date": "2026-12-15",
 "issuer": "Gapwaves AB",
 "prev": 0.43,
-"changed": "2026-12-16"
-},
-"Freemelt": {
-"pct": 1.34,
-"date": "2026-12-15",
-"issuer": "Freemelt Holding AB (publ)",
-"prev": 1.04,
 "changed": "2026-12-16"
 },
 "Hansa Biopharma": {
@@ -19401,6 +19419,22 @@
 }
 },
 "shortChanges": [
+{
+"id": "4e2e1c049cb5",
+"name": "Freemelt",
+"from": 1.34,
+"to": 1.53,
+"date": "2026-12-16",
+"seen": "2026-12-16T15:46:02Z"
+},
+{
+"id": "0c82d807e5bf",
+"name": "Acucort",
+"from": 0.74,
+"to": 0.25,
+"date": "2026-10-05",
+"seen": "2026-12-16T15:46:02Z"
+},
 {
 "id": "cf0597e3edd9",
 "name": "SKF B",
@@ -21784,22 +21818,6 @@
 "to": 0.99,
 "date": "2026-12-14",
 "seen": "2026-12-15T17:38:46Z"
-},
-{
-"id": "2207562092c6",
-"name": "Vicore Pharma",
-"from": 6.5,
-"to": 6.4,
-"date": "2026-12-11",
-"seen": "2026-12-15T17:38:46Z"
-},
-{
-"id": "8e9a28e48919",
-"name": "Truecaller B",
-"from": 7.79,
-"to": 7.82,
-"date": "2026-12-14",
-"seen": "2026-12-15T17:38:46Z"
 }
 ],
 "analystCounts": {
@@ -22354,6 +22372,6 @@
 "sell": 0
 }
 },
-"fiAt": "2026-12-16T15:30:52Z",
+"fiAt": "2026-12-16T15:46:02Z",
 "checked": "2026-12-16T15:00:00Z"
 }
