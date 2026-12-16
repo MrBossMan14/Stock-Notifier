@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-16T19:29:46Z",
+"updated": "2026-12-16T19:34:48Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -9,15 +9,35 @@
 "borsvarlden": "HTTPError: HTTP Error 404: Not Found (https://borsvarlden.com/feed.xml)",
 "gnews-ratings": "ok 10 from https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-target": "ok 12 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-upgrade": "ok 8 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-upgrade": "ok 9 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-cover": "ok 10 from https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-market": "ok 42 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
-"yahoo": "ok 18",
-"fi-insiders": "ok 50",
-"fi-shorts": "ok 331"
+"yahoo": "ok 18"
 },
 "news": [
+{
+"id": "f077a82f9754",
+"title": "FÖRHANDLAR OM SÄLJA CHIP TILL ANTHROPIC FÖR 17 MDR USD",
+"url": "https://www.placera.se/telegram/nvidia-forhandlar-om-salja-chip-till-anthropic-for-17-mdr-usd-ft-20261216",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-16T19:19:46Z",
+"seen": "2026-12-16T19:34:48Z",
+"companies": [
+"Anthropic",
+"Nvidia",
+"Anthropic PBC"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Anthropic": 0,
+"Nvidia": 0,
+"Anthropic PBC": 0
+}
+},
 {
 "id": "7f52202e6620",
 "title": "State Street får skulden för rapporteringsfel – riskkapital-aktie rasade",
@@ -1397,13 +1417,15 @@
 "time": "2026-12-16T16:10:16Z",
 "seen": "2026-12-16T16:26:47Z",
 "companies": [
-"Imperial Brands Plc"
+"Imperial Brands Plc",
+"Altria Group"
 ],
 "kind": "news",
 "cause": "News",
 "effect": 1,
 "effects": {
-"Imperial Brands Plc": 1
+"Imperial Brands Plc": 1,
+"Altria Group": 1
 }
 },
 {
@@ -1451,13 +1473,17 @@
 "time": "2026-12-16T16:02:55Z",
 "seen": "2026-12-16T16:26:47Z",
 "companies": [
-"Alphabet"
+"Alphabet",
+"Alphabet Pref B",
+"Alphabet Pref A"
 ],
 "kind": "news",
 "cause": "News",
 "effect": 0,
 "effects": {
-"Alphabet": 0
+"Alphabet": 0,
+"Alphabet Pref B": 0,
+"Alphabet Pref A": 0
 }
 },
 {
@@ -1590,11 +1616,15 @@
 "sourceId": "placera-wire",
 "time": "2026-12-16T15:55:00Z",
 "seen": "2026-12-16T15:56:00Z",
-"companies": [],
+"companies": [
+"Nvidia"
+],
 "kind": "news",
 "cause": "Deal or takeover",
 "effect": 0,
-"effects": {}
+"effects": {
+"Nvidia": 0
+}
 },
 {
 "id": "05424f1cc150",
@@ -2415,13 +2445,17 @@
 "time": "2026-12-16T15:02:31Z",
 "seen": "2026-12-16T15:06:19Z",
 "companies": [
-"Alphabet"
+"Alphabet",
+"Alphabet Pref B",
+"Alphabet Pref A"
 ],
 "kind": "news",
 "cause": "News",
 "effect": 0,
 "effects": {
-"Alphabet": 0
+"Alphabet": 0,
+"Alphabet Pref B": 0,
+"Alphabet Pref A": 0
 }
 },
 {
@@ -2472,11 +2506,15 @@
 "sourceId": "placera-wire",
 "time": "2026-12-16T15:01:58Z",
 "seen": "2026-12-16T15:06:19Z",
-"companies": [],
+"companies": [
+"SKF B"
+],
 "kind": "news",
 "cause": "Deal or takeover",
 "effect": 0,
-"effects": {}
+"effects": {
+"SKF B": 0
+}
 },
 {
 "id": "6d54410c5569",
@@ -6932,24 +6970,6 @@
 "effect": -1,
 "effects": {
 "Vestas": -1
-}
-},
-{
-"id": "202838109338",
-"title": "SKAGEN Global ökade 6,78 procent i november - avyttrade JP Morgan",
-"url": "https://www.placera.se/telegram/skagen-global-a-skagen-global-okade-6-78-procent-i-november-avyttrade-jp-morgan-20261216",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-16T10:31:00Z",
-"seen": "2026-12-16T10:39:29Z",
-"companies": [
-"SKAGEN Global A"
-],
-"kind": "news",
-"cause": "Deal or takeover",
-"effect": 1,
-"effects": {
-"SKAGEN Global A": 1
 }
 }
 ],
