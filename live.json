@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-16T15:56:00Z",
+"updated": "2026-12-16T16:00:52Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -10,12 +10,58 @@
 "gnews-ratings": "ok 10 from https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-target": "ok 12 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-upgrade": "ok 8 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-cover": "ok 10 from https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-market": "ok 43 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-cover": "HTTPError: HTTP Error 429: Too Many Requests (https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv)",
+"gnews-market": "HTTPError: HTTP Error 429: Too Many Requests (https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv)",
 "placera-wire": "ok 50 from page",
-"yahoo": "ok 19"
+"yahoo": "ok 19",
+"fi-insiders": "TimeoutError: The read operation timed out",
+"fi-shorts": "ok 331"
 },
 "news": [
+{
+"id": "7040007b6333",
+"title": "Piper Sandler höjer Procter & Gamble till övervikt, sänker Hershey och Pepsico till neutral",
+"url": "https://www.placera.se/telegram/procter-gamble-piper-sandler-hojer-procter-gamble-till-overvikt-sanker-hershey-och-pepsico-till-neutral-20261216",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-16T15:57:25Z",
+"seen": "2026-12-16T16:00:52Z",
+"companies": [
+"Procter & Gamble",
+"PepsiCo",
+"Hershey",
+"Procter \\u0026 Gamble"
+],
+"summary": "Piper Sandler upgraded Procter & Gamble to overweight. The share is at 173 USD.",
+"kind": "rating",
+"cause": "Analyst rating",
+"effect": 1,
+"effects": {
+"Procter & Gamble": 1,
+"PepsiCo": 1,
+"Hershey": 1,
+"Procter \\u0026 Gamble": 1
+}
+},
+{
+"id": "726e2292e584",
+"title": "ABG Sundal Collier höjer riktkursen för Avarda Bank till 250 kronor (230), upprepar köp",
+"url": "https://www.placera.se/telegram/avarda-bank-abg-sundal-collier-hojer-riktkursen-for-avarda-bank-till-250-kronor-230-upprepar-kop-bn-20261216",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-16T15:57:16Z",
+"seen": "2026-12-16T16:00:52Z",
+"companies": [
+"Avarda Bank"
+],
+"summary": "ABG Sundal Collier raised its Avarda Bank target to 250 kr from 230 kr and still says buy.",
+"kind": "rating",
+"cause": "Analyst rating",
+"effect": 1,
+"effects": {
+"Avarda Bank": 1
+}
+},
 {
 "id": "d81bdb1f9e7d",
 "title": "EU-domstol upphäver beslut om granskning av Nvidias förvärv av Run:ai",
@@ -6737,34 +6783,6 @@
 "effects": {
 "Absolent": 0
 }
-},
-{
-"id": "c1cec6d4090a",
-"title": "BÄTTRE LÄGE, MEN STORA OMSTÄLLNINGBEHOV",
-"url": "https://www.placera.se/telegram/skr-battre-lage-men-stora-omstallningbehov-rpt-20261216",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-16T09:19:10Z",
-"seen": "2026-12-16T09:41:57Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {}
-},
-{
-"id": "415efb52d294",
-"title": "RÄNTAN SÄNKS I ETT AV ALTERNATIVSCENARIER",
-"url": "https://www.placera.se/telegram/rb-rantan-sanks-i-ett-av-alternativscenarier-20261216",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-16T09:18:42Z",
-"seen": "2026-12-16T09:41:57Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": -1,
-"effects": {}
 }
 ],
 "ratings": [
@@ -6854,7 +6872,7 @@
 "rating": "repeats",
 "target": "475 kr",
 "date": "2026-12-16",
-"summary": "SEB raised its Swedbank target to 475 kr from 470 kr and still says buy. The share is at 380 kr, 25% below the target.",
+"summary": "SEB raised its Swedbank target to 475 kr from 470 kr and still says buy. The share is at 381 kr, 25% below the target.",
 "source": "Aktiellt",
 "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1yMzdMRWtrZ194Qmpzc1BvdkozN0hrOXdKaDVlc2dPb2IyMFBtQm9NQXE4WkJmc1ZEV3hmSlRGZTFfbEN2cFhFX3RIU2NjeXB4R0dQSncwTk5yVGFxVzNZ?oc=5"
 },
@@ -6929,7 +6947,7 @@
 "rating": "repeats",
 "target": "385 kr",
 "date": "2026-12-16",
-"summary": "Pareto Securities raised its Beijer Alma target to 385 kr and still says buy. The share is at 341 kr, 13% below the target.",
+"summary": "Pareto Securities raised its Beijer Alma target to 385 kr and still says buy. The share is at 342 kr, 13% below the target.",
 "source": "Börsvärlden",
 "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPOU1LOFVxY0ZTcjJOODJQVDhJZVhHMDJoUlNibDBSRmo0QmRsQ3VHUHc2UXRFcjZQU1FjN3ZTX1lwZ05VTVJubFJHMm5jNHM4TUR1cVZfMXpzY0JmaWVDRGRRcW5nRTNMRnVvVWJHejdUZmN5MzdQaVNqYWZxZk9PYktFZHpKYWs0bjBjaFBwSjZGcXI4em9lcHcxMTZEbDJ4VGE4?oc=5"
 },
@@ -7127,6 +7145,36 @@
 "summary": "Piper Sandler cut PepsiCo to neutral (from overweight), target 134 USD (was 140 USD). The share is at 137 USD, 2% above the target.",
 "source": "Placera (Finwire)",
 "url": "https://www.placera.se/telegram/pepsico-piper-sandler-sanker-pepsico-till-neutral-overvikt-riktkurs-134-dollar-140-20261216"
+},
+{
+"id": "fffde1a22745",
+"name": "Procter & Gamble",
+"symbol": "PG",
+"known": true,
+"firm": "Piper Sandler",
+"kind": "buy",
+"action": "upgrade",
+"rating": "upgrade",
+"target": "",
+"date": "2026-12-16",
+"summary": "Piper Sandler upgraded Procter & Gamble to overweight. The share is at 173 USD.",
+"source": "Placera (Finwire)",
+"url": "https://www.placera.se/telegram/procter-gamble-piper-sandler-hojer-procter-gamble-till-overvikt-sanker-hershey-och-pepsico-till-neutral-20261216"
+},
+{
+"id": "2a0f8d1b8925",
+"name": "Avarda Bank",
+"symbol": "",
+"known": false,
+"firm": "ABG Sundal Collier",
+"kind": "buy",
+"action": "target_up",
+"rating": "repeats",
+"target": "250 kr",
+"date": "2026-12-16",
+"summary": "ABG Sundal Collier raised its Avarda Bank target to 250 kr from 230 kr and still says buy.",
+"source": "Placera (Finwire)",
+"url": "https://www.placera.se/telegram/avarda-bank-abg-sundal-collier-hojer-riktkursen-for-avarda-bank-till-250-kronor-230-upprepar-kop-bn-20261216"
 },
 {
 "id": "cb28e2613ebb",
@@ -8579,10 +8627,10 @@
 ],
 "since": "2026-12-11",
 "expires": "2026-12-25",
-"price": 179.86,
+"price": 181.16,
 "currency": "USD",
 "avgTarget": 220.0,
-"upside": 22.3
+"upside": 21.4
 },
 {
 "name": "Assa Abloy B",
@@ -8594,10 +8642,10 @@
 ],
 "since": "2026-12-04",
 "expires": "2026-12-18",
-"price": 384.5,
+"price": 384.1,
 "currency": "SEK",
 "avgTarget": 459.0,
-"upside": 19.4
+"upside": 19.5
 },
 {
 "name": "AstraZeneca",
@@ -8609,7 +8657,7 @@
 ],
 "since": "2026-12-10",
 "expires": "2026-12-24",
-"price": 1848.5,
+"price": 1862.0,
 "currency": "SEK"
 },
 {
@@ -8621,10 +8669,10 @@
 ],
 "since": "2026-12-04",
 "expires": "2026-12-16",
-"price": 184.9,
+"price": 184.3,
 "currency": "SEK",
 "avgTarget": 240.0,
-"upside": 29.8
+"upside": 30.2
 },
 {
 "name": "Beijer Alma B",
@@ -8635,10 +8683,10 @@
 ],
 "since": "2026-12-16",
 "expires": "2026-12-24",
-"price": 341.0,
+"price": 341.5,
 "currency": "SEK",
 "avgTarget": 382.5,
-"upside": 12.2
+"upside": 12.0
 },
 {
 "name": "Beijer Ref B",
@@ -8650,10 +8698,10 @@
 ],
 "since": "2026-12-15",
 "expires": "2026-12-29",
-"price": 171.7,
+"price": 171.5,
 "currency": "SEK",
 "avgTarget": 196.67,
-"upside": 14.5
+"upside": 14.7
 },
 {
 "name": "Camurus",
@@ -8664,10 +8712,10 @@
 ],
 "since": "2026-12-15",
 "expires": "2026-12-17",
-"price": 840.0,
+"price": 842.0,
 "currency": "SEK",
 "avgTarget": 1080.0,
-"upside": 28.6
+"upside": 28.3
 },
 {
 "name": "Carlsberg B",
@@ -8678,10 +8726,10 @@
 ],
 "since": "2026-12-14",
 "expires": "2026-12-23",
-"price": 1030.0,
+"price": 1026.5,
 "currency": "DKK",
 "avgTarget": 1185.0,
-"upside": 15.0
+"upside": 15.4
 },
 {
 "name": "Clas Ohlson B",
@@ -8717,7 +8765,7 @@
 ],
 "since": "2026-12-09",
 "expires": "2026-12-21",
-"price": 338.4,
+"price": 338.2,
 "currency": "SEK",
 "avgTarget": 406.0,
 "upside": 20.0
@@ -8731,10 +8779,10 @@
 ],
 "since": "2026-12-14",
 "expires": "2026-12-22",
-"price": 905.4,
+"price": 906.6,
 "currency": "DKK",
 "avgTarget": 1150.0,
-"upside": 27.0
+"upside": 26.8
 },
 {
 "name": "Roblox",
@@ -8745,10 +8793,10 @@
 ],
 "since": "2026-12-11",
 "expires": "2026-12-25",
-"price": 69.25,
+"price": 68.86,
 "currency": "USD",
 "avgTarget": 83.0,
-"upside": 19.8
+"upside": 20.5
 },
 {
 "name": "SKF Vertevo",
@@ -8769,10 +8817,10 @@
 ],
 "since": "2026-12-08",
 "expires": "2026-12-17",
-"price": 607.45,
+"price": 609.22,
 "currency": "USD",
 "avgTarget": 740.0,
-"upside": 21.8
+"upside": 21.5
 },
 {
 "name": "Swedbank A",
@@ -8783,10 +8831,10 @@
 ],
 "since": "2026-12-16",
 "expires": "2026-12-18",
-"price": 379.5,
+"price": 380.8,
 "currency": "SEK",
 "avgTarget": 470.5,
-"upside": 24.0
+"upside": 23.6
 },
 {
 "name": "Systemair",
@@ -8799,10 +8847,10 @@
 ],
 "since": "2026-12-14",
 "expires": "2026-12-28",
-"price": 77.9,
+"price": 78.4,
 "currency": "SEK",
 "avgTarget": 104.75,
-"upside": 34.5
+"upside": 33.6
 }
 ],
 "dropped": [
@@ -17216,41 +17264,6 @@
 "prev": 1.34,
 "changed": "2026-12-16"
 },
-"Skf Vertevo": {
-"pct": 3.77,
-"date": "2026-12-15",
-"issuer": "SKF Vertevo AB",
-"prev": 3.88,
-"changed": "2026-12-16"
-},
-"NCC B": {
-"pct": 0.4,
-"date": "2026-12-09",
-"issuer": "NCC Aktiebolag",
-"prev": 0.3,
-"changed": "2026-12-16"
-},
-"SBB B": {
-"pct": 13.68,
-"date": "2026-12-15",
-"issuer": "Samhällsbyggnadsbolaget i Norden AB",
-"prev": 13.79,
-"changed": "2026-12-16"
-},
-"Yubico": {
-"pct": 2.29,
-"date": "2026-12-15",
-"issuer": "Yubico AB",
-"prev": 2.2,
-"changed": "2026-12-16"
-},
-"Raysearch Laboratories": {
-"pct": 7.49,
-"date": "2026-12-15",
-"issuer": "RaySearch Laboratories AB (publ)",
-"prev": 7.37,
-"changed": "2026-12-16"
-},
 "Green Landscaping": {
 "pct": 0.81,
 "date": "2026-12-16",
@@ -17286,34 +17299,6 @@
 "prev": 0.91,
 "changed": "2026-12-16"
 },
-"W5 Solutions": {
-"pct": 0.3,
-"date": "2026-11-20",
-"issuer": "W5 Solutions AB (publ)",
-"prev": 0.49,
-"changed": "2026-12-16"
-},
-"Biogaia": {
-"pct": 0.39,
-"date": "2026-12-07",
-"issuer": "BioGaia AB",
-"prev": 0.49,
-"changed": "2026-12-16"
-},
-"SKF B": {
-"pct": 8.09,
-"date": "2026-12-15",
-"issuer": "Aktiebolaget SKF",
-"prev": 8.12,
-"changed": "2026-12-16"
-},
-"Boliden": {
-"pct": 4.27,
-"date": "2026-12-15",
-"issuer": "Boliden AB",
-"prev": 4.38,
-"changed": "2026-12-16"
-},
 "Plejd": {
 "pct": 2.33,
 "date": "2026-12-15",
@@ -17328,11 +17313,25 @@
 "prev": 0.89,
 "changed": "2026-12-16"
 },
+"Raysearch Laboratories": {
+"pct": 7.37,
+"date": "2026-12-15",
+"issuer": "RaySearch Laboratories AB (publ)",
+"prev": 7.49,
+"changed": "2026-12-16"
+},
 "Jm": {
 "pct": 11.4,
 "date": "2026-12-15",
 "issuer": "JM AB",
 "prev": 11.3,
+"changed": "2026-12-16"
+},
+"Yubico": {
+"pct": 2.2,
+"date": "2026-12-15",
+"issuer": "Yubico AB",
+"prev": 2.29,
 "changed": "2026-12-16"
 },
 "Proact IT": {
@@ -17405,6 +17404,13 @@
 "prev": 3.73,
 "changed": "2026-12-16"
 },
+"Skf Vertevo": {
+"pct": 3.88,
+"date": "2026-12-15",
+"issuer": "SKF Vertevo AB",
+"prev": 3.77,
+"changed": "2026-12-16"
+},
 "Swedencare": {
 "pct": 1.45,
 "date": "2026-12-15",
@@ -17459,6 +17465,13 @@
 "date": "2026-12-15",
 "issuer": "Elekta AB (publ)",
 "prev": 15.32,
+"changed": "2026-12-16"
+},
+"Boliden": {
+"pct": 4.38,
+"date": "2026-12-15",
+"issuer": "Boliden AB",
+"prev": 4.27,
 "changed": "2026-12-16"
 },
 "Ovzon": {
@@ -17538,6 +17551,13 @@
 "prev": 3.4,
 "changed": "2026-12-16"
 },
+"SKF B": {
+"pct": 8.12,
+"date": "2026-12-15",
+"issuer": "Aktiebolaget SKF",
+"prev": 8.09,
+"changed": "2026-12-16"
+},
 "Coffee Stain": {
 "pct": 1.79,
 "date": "2026-12-15",
@@ -17592,6 +17612,13 @@
 "date": "2026-12-15",
 "issuer": "Wihlborgs Fastigheter AB",
 "prev": 2.39,
+"changed": "2026-12-16"
+},
+"SBB B": {
+"pct": 13.79,
+"date": "2026-12-15",
+"issuer": "Samhällsbyggnadsbolaget i Norden AB",
+"prev": 13.68,
 "changed": "2026-12-16"
 },
 "Troax": {
@@ -18155,6 +18182,13 @@
 "date": "2026-12-11",
 "issuer": "Catella AB"
 },
+"Biogaia": {
+"pct": 0.49,
+"date": "2026-12-11",
+"issuer": "BioGaia AB",
+"prev": 0.39,
+"changed": "2026-12-16"
+},
 "Addnode": {
 "pct": 2.67,
 "date": "2026-11-30",
@@ -18522,6 +18556,13 @@
 "prev": 0.68,
 "changed": "2026-12-14"
 },
+"NCC B": {
+"pct": 0.3,
+"date": "2026-12-08",
+"issuer": "NCC Aktiebolag",
+"prev": 0.4,
+"changed": "2026-12-16"
+},
 "Storskogen": {
 "pct": 1.95,
 "date": "2026-12-08",
@@ -18863,6 +18904,13 @@
 "issuer": "AddLife AB",
 "prev": 0.87,
 "changed": "2026-12-14"
+},
+"W5 Solutions": {
+"pct": 0.49,
+"date": "2026-11-25",
+"issuer": "W5 Solutions AB (publ)",
+"prev": 0.3,
+"changed": "2026-12-16"
 },
 "Alimak": {
 "pct": 1.01,
@@ -19409,6 +19457,78 @@
 }
 },
 "shortChanges": [
+{
+"id": "8b9f55cbdfe1",
+"name": "W5 Solutions",
+"from": 0.3,
+"to": 0.49,
+"date": "2026-11-25",
+"seen": "2026-12-16T16:00:52Z"
+},
+{
+"id": "2f9a94b64c1f",
+"name": "NCC B",
+"from": 0.4,
+"to": 0.3,
+"date": "2026-12-08",
+"seen": "2026-12-16T16:00:52Z"
+},
+{
+"id": "40a3fc65980f",
+"name": "Biogaia",
+"from": 0.39,
+"to": 0.49,
+"date": "2026-12-11",
+"seen": "2026-12-16T16:00:52Z"
+},
+{
+"id": "70973189b645",
+"name": "SBB B",
+"from": 13.68,
+"to": 13.79,
+"date": "2026-12-15",
+"seen": "2026-12-16T16:00:52Z"
+},
+{
+"id": "948bf7d1c0a3",
+"name": "SKF B",
+"from": 8.09,
+"to": 8.12,
+"date": "2026-12-15",
+"seen": "2026-12-16T16:00:52Z"
+},
+{
+"id": "756bbde29cd0",
+"name": "Boliden",
+"from": 4.27,
+"to": 4.38,
+"date": "2026-12-15",
+"seen": "2026-12-16T16:00:52Z"
+},
+{
+"id": "bbfac65bd392",
+"name": "Skf Vertevo",
+"from": 3.77,
+"to": 3.88,
+"date": "2026-12-15",
+"seen": "2026-12-16T16:00:52Z"
+},
+{
+"id": "932468ffd39e",
+"name": "Yubico",
+"from": 2.29,
+"to": 2.2,
+"date": "2026-12-15",
+"seen": "2026-12-16T16:00:52Z"
+},
+{
+"id": "724571219792",
+"name": "Raysearch Laboratories",
+"from": 7.49,
+"to": 7.37,
+"date": "2026-12-15",
+"seen": "2026-12-16T16:00:52Z"
+},
 {
 "id": "4e2e1c049cb5",
 "name": "Freemelt",
@@ -21736,78 +21856,6 @@
 "to": 2.7,
 "date": "2026-12-15",
 "seen": "2026-12-16T02:55:08Z"
-},
-{
-"id": "1d8e412fddec",
-"name": "Tobii",
-"from": 3.94,
-"to": 3.93,
-"date": "2026-12-15",
-"seen": "2026-12-16T02:55:08Z"
-},
-{
-"id": "0ac90ea6b0a0",
-"name": "Clavister",
-"from": 0.48,
-"to": 0.49,
-"date": "2026-12-15",
-"seen": "2026-12-16T00:32:58Z"
-},
-{
-"id": "7ddeb8c83250",
-"name": "New Wave",
-"from": 7.76,
-"to": 7.86,
-"date": "2026-12-15",
-"seen": "2026-12-15T21:55:45Z"
-},
-{
-"id": "7fc2ee325d94",
-"name": "Mildef",
-"from": 4.17,
-"to": 4.28,
-"date": "2026-12-15",
-"seen": "2026-12-15T20:10:19Z"
-},
-{
-"id": "955429fc9387",
-"name": "Dometic",
-"from": 3.39,
-"to": 3.3,
-"date": "2026-12-15",
-"seen": "2026-12-15T20:10:19Z"
-},
-{
-"id": "934583f88a6f",
-"name": "Instalco",
-"from": 4.02,
-"to": 4.12,
-"date": "2026-12-15",
-"seen": "2026-12-15T17:53:36Z"
-},
-{
-"id": "59c8674391d0",
-"name": "Skf Vertevo",
-"from": 4.27,
-"to": 4.38,
-"date": "2026-12-14",
-"seen": "2026-12-15T17:53:36Z"
-},
-{
-"id": "a4c14a8f38a5",
-"name": "Hexatronic",
-"from": 6.92,
-"to": 7.0,
-"date": "2026-12-14",
-"seen": "2026-12-15T17:38:46Z"
-},
-{
-"id": "63f28122d24b",
-"name": "Lime Technologies",
-"from": 1.0,
-"to": 0.99,
-"date": "2026-12-14",
-"seen": "2026-12-15T17:38:46Z"
 }
 ],
 "analystCounts": {
@@ -22136,6 +22184,16 @@
 "hold": 1,
 "sell": 0
 },
+"Procter & Gamble": {
+"buy": 1,
+"hold": 0,
+"sell": 0
+},
+"Avarda Bank": {
+"buy": 1,
+"hold": 1,
+"sell": 0
+},
 "Fagerhult": {
 "buy": 0,
 "hold": 1,
@@ -22207,11 +22265,6 @@
 "sell": 0
 },
 "Norion Bank": {
-"buy": 0,
-"hold": 1,
-"sell": 0
-},
-"Avarda Bank": {
 "buy": 0,
 "hold": 1,
 "sell": 0
@@ -22362,6 +22415,6 @@
 "sell": 0
 }
 },
-"fiAt": "2026-12-16T15:46:02Z",
-"checked": "2026-12-16T15:00:00Z"
+"fiAt": "2026-12-16T16:00:52Z",
+"checked": "2026-12-16T16:00:00Z"
 }
