@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-16T17:22:02Z",
+"updated": "2026-12-16T17:26:52Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -7,15 +7,31 @@
 "realtid": "ok 10 from https://www.realtid.se/feed/",
 "affarsvarlden": "HTTPError: HTTP Error 404: Not Found (https://www.affarsvarlden.se/rss)",
 "borsvarlden": "HTTPError: HTTP Error 404: Not Found (https://borsvarlden.com/feed.xml)",
-"gnews-ratings": "ok 9 from https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-ratings": "HTTPError: HTTP Error 429: Too Many Requests (https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv)",
 "gnews-target": "ok 11 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-upgrade": "ok 8 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-cover": "ok 10 from https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-cover": "ok 9 from https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-market": "ok 43 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
-"yahoo": "ok 18"
+"yahoo": "ok 18",
+"fi-insiders": "ok 50",
+"fi-shorts": "ok 331"
 },
 "news": [
+{
+"id": "47c8deb1c0bc",
+"title": "Advokatjätten öppnar egen mötesplats för finanseliten – på exklusiv adress",
+"url": "https://www.realtid.se/juridik/advokatjatten-oppnar-egen-motesplats-for-finanseliten-pa-exklusiv-adress/",
+"source": "Realtid (Finwire)",
+"sourceId": "realtid",
+"time": "2026-12-16T17:23:00Z",
+"seen": "2026-12-16T17:26:52Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {}
+},
 {
 "id": "bc4ba5ebd1d0",
 "title": "Börsen idag: OMXS30 föll 1,1 procent efter räntebeskedet – Volvo Cars ned 3,9 procent",
@@ -35,6 +51,24 @@
 }
 },
 {
+"id": "042bf02b4468",
+"title": "The New York attorney general is investigating Nvidia, a source tells AP",
+"url": "https://finance.yahoo.com/technology/ai/articles/york-attorney-general-investigating-ai-171438867.html?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-16T17:14:38Z",
+"seen": "2026-12-16T17:26:52Z",
+"companies": [
+"Nvidia"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Nvidia": 0
+}
+},
+{
 "id": "18ad604e32bd",
 "title": "Anthropic in talks to buy $17 billion in Nvidia chips",
 "url": "https://finance.yahoo.com/markets/stocks/article/anthropic-in-talks-to-buy-17-billion-in-nvidia-chips-171327710.html?.tsrc=rss",
@@ -50,6 +84,24 @@
 "effect": 0,
 "effects": {
 "Nvidia": 0
+}
+},
+{
+"id": "482c16825a85",
+"title": "Tesla Seeks California’s Approval To Test Fully Driverless Robotaxis: Willing To Face Same ‘Public Scrutiny’ As Waymo, Says Analyst",
+"url": "https://stocktwits.com/news-articles/markets/equity/tesla-seeks-california-s-approval-to-test-fully-driverless-robotaxis-willing-to-face-same-public-scrutiny-as-waymo-says-analyst/cNdGLAHRaTo?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-16T17:06:56Z",
+"seen": "2026-12-16T17:26:52Z",
+"companies": [
+"Tesla"
+],
+"kind": "news",
+"cause": "Analyst view",
+"effect": 1,
+"effects": {
+"Tesla": 1
 }
 },
 {
@@ -178,6 +230,24 @@
 "effect": 0,
 "effects": {
 "Nvidia": 0
+}
+},
+{
+"id": "d4adfb211216",
+"title": "Jefferies Is the Third Firm in a Week to Put a $750 Target on Spotify. Is It Still Too Low?",
+"url": "https://www.tikr.com/blog/spotify-stock-750-price-target-jefferies?ref=yahoofinance&tlnk=yf-261216-448r2fmp&.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-16T16:50:37Z",
+"seen": "2026-12-16T17:26:52Z",
+"companies": [
+"Spotify"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Spotify": 0
 }
 },
 {
@@ -649,13 +719,15 @@
 "time": "2026-12-16T16:10:16Z",
 "seen": "2026-12-16T16:26:47Z",
 "companies": [
-"Imperial Brands Plc"
+"Imperial Brands Plc",
+"Altria Group"
 ],
 "kind": "news",
 "cause": "News",
 "effect": 1,
 "effects": {
-"Imperial Brands Plc": 1
+"Imperial Brands Plc": 1,
+"Altria Group": 1
 }
 },
 {
@@ -1657,13 +1729,17 @@
 "time": "2026-12-16T15:02:31Z",
 "seen": "2026-12-16T15:06:19Z",
 "companies": [
-"Alphabet"
+"Alphabet",
+"Alphabet Pref B",
+"Alphabet Pref A"
 ],
 "kind": "news",
 "cause": "News",
 "effect": 0,
 "effects": {
-"Alphabet": 0
+"Alphabet": 0,
+"Alphabet Pref B": 0,
+"Alphabet Pref A": 0
 }
 },
 {
@@ -1714,11 +1790,15 @@
 "sourceId": "placera-wire",
 "time": "2026-12-16T15:01:58Z",
 "seen": "2026-12-16T15:06:19Z",
-"companies": [],
+"companies": [
+"SKF B"
+],
 "kind": "news",
 "cause": "Deal or takeover",
 "effect": 0,
-"effects": {}
+"effects": {
+"SKF B": 0
+}
 },
 {
 "id": "6d54410c5569",
@@ -6801,70 +6881,6 @@
 "cause": "News",
 "effect": -1,
 "effects": {}
-},
-{
-"id": "7f5f1b501564",
-"title": "Mångmiljonvite för PPI efter budmiss",
-"url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1yZ2p0WDEyUkgza0JEMFd0U2tYdHpTOFEyV0VhM3lRZ08yMnIxNWlZRmF5dWtrUGNIUmRxaDB2VFhaY2ExM2JwZThkQWE1amFXck5NS0tXRkFQNnVxSmdPWnQzS3NyaVhjdUlaY0NlQWNYbnppcjFEYlpYc0t0UQ?oc=5",
-"source": "Affärsvärlden",
-"sourceId": "gnews-market",
-"time": "2026-12-16T09:51:02Z",
-"seen": "2026-12-16T09:52:09Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {}
-},
-{
-"id": "7cf2fc0027a9",
-"title": "Numeric Investors är ny publik blankare i Note",
-"url": "https://www.placera.se/telegram/note-numeric-investors-ar-ny-publik-blankare-i-note-20261216",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-16T09:50:41Z",
-"seen": "2026-12-16T09:52:09Z",
-"companies": [
-"Note"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Note": 0
-}
-},
-{
-"id": "c1e6f6dafd6c",
-"title": "Tesla Jumps as EU States Approve Its Assisted Driving System, Formerly FSD. “The Software Is Ready to Go”",
-"url": "https://www.tikr.com/blog/tesla-jumps-as-eu-states-approve-its-assisted-driving-system-formerly-fsd-the-software-is-ready-to-go?ref=yahoofinance&tlnk=yf-261216-5m459ghr&.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-16T09:50:20Z",
-"seen": "2026-12-16T10:39:29Z",
-"companies": [
-"Tesla"
-],
-"kind": "news",
-"cause": "Share move",
-"effect": 1,
-"effects": {
-"Tesla": 1
-}
-},
-{
-"id": "143939d4a5a8",
-"title": "Rekordvite för Batljans bolag efter budmissen",
-"url": "https://www.placera.se/nyheter/rekordvite-for-batljans-bolag-efter-budmissen-2026-12-16",
-"source": "Placera",
-"sourceId": "placera",
-"time": "2026-12-16T09:50:13Z",
-"seen": "2026-12-16T09:52:09Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": 1,
-"effects": {}
 }
 ],
 "ratings": [
@@ -9111,6 +9127,26 @@
 "name": "Absolent Air Care"
 },
 {
+"id": "A004E6421",
+"published": "2026-12-16",
+"company": "Nodebis Applications AB (publ)",
+"person": "Lars Save",
+"role": "chair",
+"related": true,
+"kind": "Avyttring",
+"action": "sold",
+"instrument": "Nodebis Applications",
+"type": "Aktie",
+"date": "2026-12-15",
+"volume": 1000.0,
+"price": 20.0,
+"currency": "SEK",
+"amount": 20000,
+"status": "",
+"url": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Rapportsammanst%C3%A4llning/Index/A004E642-1?s%C3%B6kfunktion=Insyn",
+"name": "Nodebis Applications"
+},
+{
 "id": "A004E6371",
 "published": "2026-12-16",
 "company": "Hoodin AB",
@@ -9309,6 +9345,26 @@
 "status": "",
 "url": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Rapportsammanst%C3%A4llning/Index/A004E583-1?s%C3%B6kfunktion=Insyn",
 "name": "Bioinvent International"
+},
+{
+"id": "A004E6431",
+"published": "2026-12-16",
+"company": "Nodebis Applications AB (publ)",
+"person": "Lars Save",
+"role": "chair",
+"related": true,
+"kind": "Avyttring",
+"action": "sold",
+"instrument": "Nodebis Applications",
+"type": "Aktie",
+"date": "2026-12-14",
+"volume": 1315.0,
+"price": 23.0,
+"currency": "SEK",
+"amount": 30245,
+"status": "",
+"url": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Rapportsammanst%C3%A4llning/Index/A004E643-1?s%C3%B6kfunktion=Insyn",
+"name": "Nodebis Applications"
 },
 {
 "id": "A004E6411",
@@ -17433,10 +17489,10 @@
 ],
 "shorts": {
 "Green Landscaping": {
-"pct": 0.69,
-"date": "2026-12-11",
+"pct": 0.81,
+"date": "2026-12-15",
 "issuer": "Green Landscaping Group AB (publ)",
-"prev": 0.81,
+"prev": 0.69,
 "changed": "2026-12-16"
 },
 "Seatwirl": {
@@ -19639,6 +19695,14 @@
 }
 },
 "shortChanges": [
+{
+"id": "2f069db1a5b7",
+"name": "Green Landscaping",
+"from": 0.69,
+"to": 0.81,
+"date": "2026-12-15",
+"seen": "2026-12-16T17:26:52Z"
+},
 {
 "id": "2782a302d40b",
 "name": "Green Landscaping",
@@ -22030,14 +22094,6 @@
 "to": 9.51,
 "date": "2026-12-11",
 "seen": "2026-12-16T08:18:32Z"
-},
-{
-"id": "4f51eac368a4",
-"name": "Freemelt",
-"from": 1.34,
-"to": 1.04,
-"date": "2026-12-14",
-"seen": "2026-12-16T08:18:32Z"
 }
 ],
 "analystCounts": {
@@ -22597,6 +22653,6 @@
 "sell": 0
 }
 },
-"fiAt": "2026-12-16T17:12:00Z",
+"fiAt": "2026-12-16T17:26:52Z",
 "checked": "2026-12-16T17:00:00Z"
 }
