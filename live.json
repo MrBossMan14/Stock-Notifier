@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-16T19:44:28Z",
+"updated": "2026-12-16T19:49:30Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -8,16 +8,50 @@
 "affarsvarlden": "HTTPError: HTTP Error 404: Not Found (https://www.affarsvarlden.se/rss)",
 "borsvarlden": "HTTPError: HTTP Error 404: Not Found (https://borsvarlden.com/feed.xml)",
 "gnews-ratings": "ok 10 from https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-target": "ok 12 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-target": "ok 13 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-upgrade": "ok 9 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-cover": "ok 10 from https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-market": "ok 41 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-market": "ok 42 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
-"yahoo": "ok 17",
-"fi-insiders": "ok 50",
-"fi-shorts": "ok 331"
+"yahoo": "ok 18"
 },
 "news": [
+{
+"id": "e6df3172b976",
+"title": "Apple Stocks Move Lower as First Houston-Built Mac Minis Ship to Customers",
+"url": "https://finance.yahoo.com/markets/stocks/articles/apple-stocks-move-lower-first-193959922.html?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-16T19:39:59Z",
+"seen": "2026-12-16T19:49:30Z",
+"companies": [
+"Apple"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Apple": 0
+}
+},
+{
+"id": "fc5ba233f030",
+"title": "Amazon Stocks Fall 1.31% as AWS Locks In AI Laser Supply With STMicroelectronics Warrants",
+"url": "https://finance.yahoo.com/markets/stocks/articles/amazon-stocks-fall-1-31-193748921.html?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-16T19:37:48Z",
+"seen": "2026-12-16T19:49:30Z",
+"companies": [
+"Amazon"
+],
+"kind": "news",
+"cause": "Share move",
+"effect": -1,
+"effects": {
+"Amazon": -1
+}
+},
 {
 "id": "83453aa9f572",
 "title": "Nvidia's board faces growing scrutiny over the decision to reinstate Jensen Huang",
@@ -35,6 +69,20 @@
 "effects": {
 "Nvidia": 0
 }
+},
+{
+"id": "6317b6b8e5b9",
+"title": "IMPERIAL BRANDS FÅTT TREDJE BUD FRÅN ALTRIA, JAPAN TOBACCO",
+"url": "https://www.placera.se/telegram/tobak-imperial-brands-fatt-tredje-bud-fran-altria-japan-tobacco-20261216",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-16T19:29:44Z",
+"seen": "2026-12-16T19:49:30Z",
+"companies": [],
+"kind": "news",
+"cause": "Deal or takeover",
+"effect": 0,
+"effects": {}
 },
 {
 "id": "a049d9af9429",
@@ -6939,52 +6987,6 @@
 "effects": {
 "Caterpillar": 1
 }
-},
-{
-"id": "29116884a484",
-"title": "TSMC planerar investering på 22,6 miljarder dollar i Texas",
-"url": "https://www.placera.se/telegram/tsmc-planerar-investering-pa-22-6-miljarder-dollar-i-texas-20261216",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-16T10:38:06Z",
-"seen": "2026-12-16T10:39:29Z",
-"companies": [
-"TSMC"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"TSMC": 0
-}
-},
-{
-"id": "830a1c162763",
-"title": "Bankjätten: Köplägen efter kraftiga kursfallen",
-"url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBuUmxSNkJrZGc2ZlNCTGxQSFpMbk1lQmVhV1oxbTVJV2pDUDNsd284NHpfdkc1dHdzSmwzM09NMnhRVGEzVDlhWFN6cUc4YWpqTUhHSktnYnR2ZXNWMkNYVXkzUWFaX2RSQ0M2LQ?oc=5",
-"source": "EFN",
-"sourceId": "gnews-market",
-"time": "2026-12-16T10:37:57Z",
-"seen": "2026-12-16T12:00:18Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {}
-},
-{
-"id": "74f9b6d089cd",
-"title": "Släktfejden på skånska slottet – advokaternas nota över 40 miljoner",
-"url": "https://www.realtid.se/juridik/slaktfejden-pa-skanska-slottet-advokaternas-nota-over-40-miljoner/",
-"source": "Realtid (Finwire)",
-"sourceId": "realtid",
-"time": "2026-12-16T10:37:40Z",
-"seen": "2026-12-16T10:44:46Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {}
 }
 ],
 "ratings": [
