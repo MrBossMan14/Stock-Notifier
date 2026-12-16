@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-16T18:08:31Z",
+"updated": "2026-12-16T18:13:21Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -10,12 +10,32 @@
 "gnews-ratings": "ok 9 from https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-target": "ok 11 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-upgrade": "ok 8 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-cover": "ok 10 from https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-cover": "ok 9 from https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-market": "ok 44 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
-"yahoo": "ok 19"
+"yahoo": "ok 20",
+"fi-insiders": "ok 50",
+"fi-shorts": "ok 331"
 },
 "news": [
+{
+"id": "44009cc1fad0",
+"title": "Micron stock surges on expanded deal with Apple ahead of highly anticipated earnings",
+"url": "https://finance.yahoo.com/markets/stocks/article/micron-stock-surges-on-expanded-deal-with-apple-ahead-of-highly-anticipated-earnings-180652688.html?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-16T18:06:52Z",
+"seen": "2026-12-16T18:13:21Z",
+"companies": [
+"Apple"
+],
+"kind": "news",
+"cause": "Quarterly report",
+"effect": 1,
+"effects": {
+"Apple": 1
+}
+},
 {
 "id": "3ab24e9b387e",
 "title": "Anthropic Reportedly Seeks First $17B Slice Of Nvidia’s $500B Financing Framework",
@@ -6869,24 +6889,6 @@
 "cause": "News",
 "effect": 1,
 "effects": {}
-},
-{
-"id": "a8a578b4fd51",
-"title": "GE Vernova fördubblar kvartalsutdelningen - vd blir även styrelseordförande",
-"url": "https://www.placera.se/telegram/ge-vernova-ge-vernova-fordubblar-kvartalsutdelningen-vd-blir-aven-styrelseordforande-20261216",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-16T10:05:09Z",
-"seen": "2026-12-16T10:07:19Z",
-"companies": [
-"GE Vernova"
-],
-"kind": "news",
-"cause": "Quarterly report",
-"effect": 0,
-"effects": {
-"GE Vernova": 0
-}
 }
 ],
 "ratings": [
@@ -17528,13 +17530,6 @@
 "prev": 6.4,
 "changed": "2026-12-16"
 },
-"Seatwirl": {
-"pct": 0.78,
-"date": "2026-12-16",
-"issuer": "SeaTwirl AB (publ)",
-"prev": 0.45,
-"changed": "2026-12-16"
-},
 "Acucort": {
 "pct": 0.25,
 "date": "2026-10-05",
@@ -18044,6 +18039,13 @@
 "date": "2026-12-15",
 "issuer": "NOTE AB (publ)",
 "prev": 4.54,
+"changed": "2026-12-16"
+},
+"Seatwirl": {
+"pct": 0.45,
+"date": "2026-12-15",
+"issuer": "SeaTwirl AB (publ)",
+"prev": 0.78,
 "changed": "2026-12-16"
 },
 "SSAB B": {
@@ -19721,6 +19723,14 @@
 }
 },
 "shortChanges": [
+{
+"id": "89cf30bca0e0",
+"name": "Seatwirl",
+"from": 0.78,
+"to": 0.45,
+"date": "2026-12-15",
+"seen": "2026-12-16T18:13:21Z"
+},
 {
 "id": "8d51c5d82be6",
 "name": "Vicore Pharma",
@@ -22112,14 +22122,6 @@
 "to": 0.74,
 "date": "2026-12-04",
 "seen": "2026-12-16T08:45:50Z"
-},
-{
-"id": "66375ebc39ae",
-"name": "Gapwaves",
-"from": 0.6,
-"to": 0.43,
-"date": "2026-12-08",
-"seen": "2026-12-16T08:18:32Z"
 }
 ],
 "analystCounts": {
@@ -22679,6 +22681,6 @@
 "sell": 0
 }
 },
-"fiAt": "2026-12-16T17:58:39Z",
+"fiAt": "2026-12-16T18:13:21Z",
 "checked": "2026-12-16T18:00:00Z"
 }
