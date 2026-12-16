@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-16T12:44:22Z",
+"updated": "2026-12-16T12:49:13Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -7,15 +7,69 @@
 "realtid": "ok 10 from https://www.realtid.se/feed/",
 "affarsvarlden": "HTTPError: HTTP Error 404: Not Found (https://www.affarsvarlden.se/rss)",
 "borsvarlden": "HTTPError: HTTP Error 404: Not Found (https://borsvarlden.com/feed.xml)",
-"gnews-ratings": "ok 10 from https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-ratings": "HTTPError: HTTP Error 429: Too Many Requests (https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv)",
 "gnews-target": "ok 12 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-upgrade": "ok 8 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-cover": "ok 10 from https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-market": "ok 43 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-market": "ok 44 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
-"yahoo": "ok 19"
+"yahoo": "ok 20"
 },
 "news": [
+{
+"id": "32243218037a",
+"title": "BT blir första brittiska leverantören av suverän molntjänst för Servicenow",
+"url": "https://www.placera.se/telegram/bt-group-bt-blir-forsta-brittiska-leverantoren-av-suveran-molntjanst-for-servicenow-20261216",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-16T12:47:31Z",
+"seen": "2026-12-16T12:49:13Z",
+"companies": [
+"BT Group PLC",
+"ServiceNow"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"BT Group PLC": 0,
+"ServiceNow": 0
+}
+},
+{
+"id": "29efbbc430b9",
+"title": "Eli Lilly får EU-godkännande för tablett mot fetma och typ 2-diabetes",
+"url": "https://www.placera.se/telegram/eli-lilly-eli-lilly-far-eu-godkannande-for-tablett-mot-fetma-och-typ-2-diabetes-20261216",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-16T12:44:23Z",
+"seen": "2026-12-16T12:49:13Z",
+"companies": [
+"Eli Lilly",
+"Novo Nordisk B"
+],
+"kind": "news",
+"cause": "Approval or launch",
+"effect": 1,
+"effects": {
+"Eli Lilly": 1,
+"Novo Nordisk B": 1
+}
+},
+{
+"id": "0d59bc36780f",
+"title": "Atos förlänger datacenteravtal med Weidmüller i fem år",
+"url": "https://www.placera.se/telegram/atos-forlanger-datacenteravtal-med-weidmuller-i-fem-ar-20261216",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-16T12:43:27Z",
+"seen": "2026-12-16T12:49:13Z",
+"companies": [],
+"kind": "news",
+"cause": "New order",
+"effect": 1,
+"effects": {}
+},
 {
 "id": "4c4bd7e78181",
 "title": "DNB Carnegie ser fortsatt potential i Devyser trots MolDX-försening – upprepar köp",
@@ -2405,6 +2459,20 @@
 }
 },
 {
+"id": "963f8a23c39a",
+"title": "Stockholmsbörsen mot nytt tapp inför räntebeskedet",
+"url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFAxZHZEdTU3a210akxtSFVPWENGTnpHSVdjNUsyclBjN180bmFRSklJQnVUbm43REUtWUpoaXk4WjRqUTF1MF9TUTFzd0draDc3aTM5OFRjek1RYm5nRW1nY1BIYURfZjhJUUllWGE0bEdjamM?oc=5",
+"source": "EFN",
+"sourceId": "gnews-market",
+"time": "2026-12-16T09:43:11Z",
+"seen": "2026-12-16T12:49:13Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {}
+},
+{
 "id": "e4aa99781fb1",
 "title": "INGA SKÄL ATT SPÅ KORTSIKTIG FÖRBÄTTRING",
 "url": "https://www.placera.se/telegram/aak-inga-skal-att-spa-kortsiktig-forbattring-bofa-20261216",
@@ -4150,6 +4218,24 @@
 "effects": {
 "Swedbank A": 1,
 "Swedbank Robur Corp Bond Nordic HY A": 1
+}
+},
+{
+"id": "e33ac52b0fa3",
+"title": "Video: Castellum miljardsäljer – Thules vd efter uppdateringen",
+"url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQaE1DWU5XeEJicmlGSXJZWFp2RkJjMFZTOHlUTlRobVNhZG9PLWY2ak5NRHNlQ1RzaGpVaVFza0RmVEJOYkZ3VExmc3FMSnFIN05rSlhnVk5mblNYajhUUzVuTEpXQlU1a0tlZEpoV2gtVnhxVVVQZjF6Z1pOc2JrdDByTUt0ZjhmQTVZ?oc=5",
+"source": "EFN",
+"sourceId": "gnews-market",
+"time": "2026-12-16T08:18:11Z",
+"seen": "2026-12-16T12:49:13Z",
+"companies": [
+"Castellum"
+],
+"kind": "news",
+"cause": "Management change",
+"effect": 0,
+"effects": {
+"Castellum": 0
 }
 },
 {
@@ -6673,90 +6759,6 @@
 "cause": "News",
 "effect": 0,
 "effects": {}
-},
-{
-"id": "cc100ee0dbd8",
-"title": "Oddo höjer Demant till outperform (neutral), riktkurs 410 danska kronor",
-"url": "https://www.placera.se/telegram/demant-oddo-hojer-demant-till-outperform-neutral-riktkurs-410-danska-kronor-bn-20261216",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-16T06:29:58Z",
-"seen": "2026-12-16T06:38:46Z",
-"companies": [
-"Demant"
-],
-"summary": "Oddo upgraded Demant to outperform (from neutral), target 410 DKK.",
-"kind": "rating"
-},
-{
-"id": "4271cda53a3c",
-"title": "Microsoft Copilot har över 80 miljoner veckovisa företagsanvändare",
-"url": "https://www.placera.se/telegram/microsoft-microsoft-copilot-har-over-80-miljoner-veckovisa-foretagsanvandare-20261216",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-16T06:29:40Z",
-"seen": "2026-12-16T06:38:46Z",
-"companies": [
-"Microsoft"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Microsoft": 0
-}
-},
-{
-"id": "1f79ba622df2",
-"title": "DocMorris planerar ordförandeskifte 2028",
-"url": "https://www.placera.se/telegram/docmorris-planerar-ordforandeskifte-2028-20261216",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-16T06:27:57Z",
-"seen": "2026-12-16T06:38:46Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {}
-},
-{
-"id": "eb7d37949500",
-"title": "PARETO HÖJER RIKTKURSEN TILL 385 KR (360)",
-"url": "https://www.placera.se/telegram/beijer-alma-pareto-hojer-riktkursen-till-385-kr-360-20261216",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-16T06:26:38Z",
-"seen": "2026-12-16T06:43:47Z",
-"companies": [
-"Beijer Alma B"
-],
-"kind": "news",
-"cause": "Analyst view",
-"effect": 1,
-"effects": {
-"Beijer Alma B": 1
-}
-},
-{
-"id": "5716043fe100",
-"title": "ST Microelectronics stärker sitt AI-erbjudande genom förvärv av laserteknik",
-"url": "https://www.placera.se/telegram/stmicroelectronics-st-microelectronics-starker-sitt-ai-erbjudande-genom-forvarv-av-laserteknik-20261216",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-16T06:26:26Z",
-"seen": "2026-12-16T06:38:46Z",
-"companies": [
-"STMicroelectronics N.V. ADR",
-"STMicroelectronics"
-],
-"kind": "news",
-"cause": "Deal or takeover",
-"effect": 0,
-"effects": {
-"STMicroelectronics N.V. ADR": 0,
-"STMicroelectronics": 0
-}
 }
 ],
 "ratings": [
