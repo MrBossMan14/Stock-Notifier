@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-16T03:00:06Z",
+"updated": "2026-12-16T03:04:59Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -9,13 +9,33 @@
 "borsvarlden": "HTTPError: HTTP Error 404: Not Found (https://borsvarlden.com/feed.xml)",
 "gnews-ratings": "ok 12 from https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-target": "ok 11 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-upgrade": "ok 10 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-upgrade": "ok 9 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-cover": "ok 10 from https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-market": "ok 34 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
 "yahoo": "ok 19"
 },
 "news": [
+{
+"id": "575f6440d044",
+"title": "Amazon & Meta shares could rise before their free cash flow rebounds",
+"url": "https://www.thestreet.com/investing/amazon-meta-shares-could-rise-before-their-free-cash-flow-rebounds?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-16T02:56:41Z",
+"seen": "2026-12-16T03:04:59Z",
+"companies": [
+"Amazon",
+"Meta"
+],
+"kind": "news",
+"cause": "News",
+"effect": 1,
+"effects": {
+"Amazon": 1,
+"Meta": 1
+}
+},
 {
 "id": "2adb8cae049a",
 "title": "Dow Jones Futures: Techs Rise After Dow, Nvidia Hit New Lows; Anthropic, SpaceX, Cloudflare Rise",
@@ -5009,6 +5029,20 @@
 }
 },
 {
+"id": "81b3c04a35cd",
+"title": "Rött på Stockholmsbörsen – bred nedgång",
+"url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNX3FrU0M4bjFudWk3aWFoZ0hnbjZlLXZySldoeURTRmI1OENlSU0zMG9Bd0RtbHNrbmNUMUUwQ05TNFB6RXpDaVUtUVJPUkRXUmV3c0ZLRmtOVjBORjJsMXBWMU1yYWp4RGVRVGJ2RFJwWnBWU2NleDVFYmFsS3NmWHZmX05CUGlo?oc=5",
+"source": "Ålandstidningen",
+"sourceId": "gnews-market",
+"time": "2026-12-15T12:40:12Z",
+"seen": "2026-12-16T03:04:59Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": -1,
+"effects": {}
+},
+{
 "id": "f3eac9e9c5c1",
 "title": "A Philadelphia 'whiz kid' took $100K to ditch MIT. He's now sold 2 startups — to Apple and OpenAI. Meet Ari Weinstein",
 "url": "https://finance.yahoo.com/technology/ai/articles/philadelphia-whiz-kid-took-100k-124000299.html?.tsrc=rss",
@@ -7101,38 +7135,6 @@
 "effect": 0,
 "effects": {
 "Front Ventures B": 0
-}
-},
-{
-"id": "392f382c3d88",
-"title": "ZEW-INDEX SJÖNK TILL 24,0 I DECEMBER (NY)",
-"url": "https://www.placera.se/telegram/tyskland-zew-index-sjonk-till-24-0-i-december-ny-20261215",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-15T10:12:09Z",
-"seen": "2026-12-15T10:33:28Z",
-"companies": [],
-"kind": "news",
-"cause": "Share move",
-"effect": -1,
-"effects": {}
-},
-{
-"id": "50bf1ad9ab93",
-"title": "Alzinovas vd om huvudvillkoren med Fujirebio och läget inför 2027",
-"url": "https://www.placera.se/telegram/alzinova-alzinovas-vd-om-huvudvillkoren-med-fujirebio-och-laget-infor-2027-20261215",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-15T10:10:05Z",
-"seen": "2026-12-15T10:33:28Z",
-"companies": [
-"Alzinova"
-],
-"kind": "news",
-"cause": "Management change",
-"effect": 0,
-"effects": {
-"Alzinova": 0
 }
 }
 ],
