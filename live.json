@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-16T16:37:00Z",
+"updated": "2026-12-16T16:41:53Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -7,15 +7,63 @@
 "realtid": "ok 10 from https://www.realtid.se/feed/",
 "affarsvarlden": "HTTPError: HTTP Error 404: Not Found (https://www.affarsvarlden.se/rss)",
 "borsvarlden": "HTTPError: HTTP Error 404: Not Found (https://borsvarlden.com/feed.xml)",
-"gnews-ratings": "ok 9 from https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-ratings": "ok 10 from https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-target": "ok 12 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-upgrade": "ok 8 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-cover": "ok 10 from https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-market": "ok 43 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
-"yahoo": "ok 18"
+"yahoo": "ok 18",
+"fi-insiders": "ok 50",
+"fi-shorts": "ok 331"
 },
 "news": [
+{
+"id": "e4935c897812",
+"title": "Omkring 200 000 Coopkunder drabbade av dataintrång – SVT",
+"url": "https://www.placera.se/telegram/omkring-200-000-coopkunder-drabbade-av-dataintrang-svt-20261216",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-16T16:38:39Z",
+"seen": "2026-12-16T16:41:53Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {}
+},
+{
+"id": "105aaa26f5ec",
+"title": "Stockholmsbörsen backar för andra dagen i rad",
+"url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBrSi0zdGRyTlRDLVlEUE5HZ2Z5WlMwQUJqSlhHVlpmVjRISmxEZXVZSHBHRW9sT1U2UFRkM2VmQ0w5MGp1TWhhWk5jTWNGVmIwMW9KdTZpTUxlNmlpbE5IMmRWWl9kMFNrbWljUw?oc=5",
+"source": "EFN",
+"sourceId": "gnews-market",
+"time": "2026-12-16T16:38:13Z",
+"seen": "2026-12-16T16:41:53Z",
+"companies": [],
+"kind": "news",
+"cause": "Share move",
+"effect": -1,
+"effects": {}
+},
+{
+"id": "129b58661a2e",
+"title": "NFO Drives får order på 240 000 euro",
+"url": "https://www.placera.se/telegram/nfo-drives-nfo-drives-far-order-pa-240-000-euro-20261216",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-16T16:38:05Z",
+"seen": "2026-12-16T16:41:53Z",
+"companies": [
+"NFO Drives"
+],
+"kind": "news",
+"cause": "New order",
+"effect": 1,
+"effects": {
+"NFO Drives": 1
+}
+},
 {
 "id": "b5bf84cb1d71",
 "title": "Ny nedgång på börsen – Absolent rusade",
@@ -46,6 +94,24 @@
 "effect": -1,
 "effects": {
 "Salesforce": -1
+}
+},
+{
+"id": "1103466b348d",
+"title": "OpenAI’s First In-House AI Chip Champs Nvidia’s Vera Rubin",
+"url": "https://app.moby.co/home/news/news-openais-first-in-house-ai-chip-champs-nvdias-vera-rubin?utm_source=yahoo_finance&utm_medium=rss&.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-16T16:25:25Z",
+"seen": "2026-12-16T16:41:53Z",
+"companies": [
+"Nvidia"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Nvidia": 0
 }
 },
 {
@@ -6739,74 +6805,6 @@
 "cause": "Legal or probe",
 "effect": -1,
 "effects": {}
-},
-{
-"id": "dc9285a9e58b",
-"title": "KOMBINERAT PMI SJÖNK TILL 50,5 I DECEMBER",
-"url": "https://www.placera.se/telegram/storbrit-kombinerat-pmi-sjonk-till-50-5-i-december-20261216",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-16T09:31:32Z",
-"seen": "2026-12-16T09:47:16Z",
-"companies": [],
-"kind": "news",
-"cause": "Share move",
-"effect": -1,
-"effects": {}
-},
-{
-"id": "aa7b07bc9d9a",
-"title": "Vici Properties handlas exklusive utdelning i dag",
-"url": "https://www.placera.se/telegram/vici-properties-vici-properties-handlas-exklusive-utdelning-i-dag-20261216",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-16T09:31:04Z",
-"seen": "2026-12-16T09:41:57Z",
-"companies": [
-"VICI Properties"
-],
-"kind": "news",
-"cause": "Dividend or buyback",
-"effect": 0,
-"effects": {
-"VICI Properties": 0
-}
-},
-{
-"id": "a25a006aae28",
-"title": "Prologis handlas exklusive utdelning i dag",
-"url": "https://www.placera.se/telegram/prologis-prologis-handlas-exklusive-utdelning-i-dag-20261216",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-16T09:31:03Z",
-"seen": "2026-12-16T09:41:57Z",
-"companies": [
-"Prologis"
-],
-"kind": "news",
-"cause": "Dividend or buyback",
-"effect": 0,
-"effects": {
-"Prologis": 0
-}
-},
-{
-"id": "0f9c6b76ce2f",
-"title": "T Rowe Price handlas exklusive utdelning i dag",
-"url": "https://www.placera.se/telegram/t-rowe-price-group-t-rowe-price-handlas-exklusive-utdelning-i-dag-20261216",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-16T09:31:03Z",
-"seen": "2026-12-16T09:41:57Z",
-"companies": [
-"T. Rowe Price Group"
-],
-"kind": "news",
-"cause": "Dividend or buyback",
-"effect": 0,
-"effects": {
-"T. Rowe Price Group": 0
-}
 }
 ],
 "ratings": [
@@ -10071,6 +10069,86 @@
 "status": "",
 "url": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Rapportsammanst%C3%A4llning/Index/A004E597-1?s%C3%B6kfunktion=Insyn",
 "name": "Skanska B"
+},
+{
+"id": "A004E6401",
+"published": "2026-12-16",
+"company": "Tele2 AB",
+"person": "Thomas Reynaud",
+"role": "chair",
+"related": true,
+"kind": "Förvärv",
+"action": "bought",
+"instrument": "Tele2 AB ser. B",
+"type": "Aktie",
+"date": "2026-12-11",
+"volume": 7378284.0,
+"price": 165.462,
+"currency": "SEK",
+"amount": 1220825627,
+"status": "",
+"url": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Rapportsammanst%C3%A4llning/Index/A004E640-1?s%C3%B6kfunktion=Insyn",
+"name": "Tele2 B"
+},
+{
+"id": "A004E6401",
+"published": "2026-12-16",
+"company": "Tele2 AB",
+"person": "Thomas Reynaud",
+"role": "chair",
+"related": true,
+"kind": "Avyttring",
+"action": "sold",
+"instrument": "Total Return Swap",
+"type": "Swap",
+"date": "2026-12-11",
+"volume": 7378284.0,
+"price": 165.462,
+"currency": "SEK",
+"amount": 1220825627,
+"status": "",
+"url": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Rapportsammanst%C3%A4llning/Index/A004E640-1?s%C3%B6kfunktion=Insyn",
+"name": "Tele2 B"
+},
+{
+"id": "A004E6401",
+"published": "2026-12-16",
+"company": "Tele2 AB",
+"person": "Thomas Reynaud",
+"role": "chair",
+"related": true,
+"kind": "Utbyte ökning",
+"action": "",
+"instrument": "Tele2 AB ser. B",
+"type": "Aktie",
+"date": "2026-12-11",
+"volume": 1080000.0,
+"price": 0.0,
+"currency": "SEK",
+"amount": null,
+"status": "",
+"url": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Rapportsammanst%C3%A4llning/Index/A004E640-1?s%C3%B6kfunktion=Insyn",
+"name": "Tele2 B"
+},
+{
+"id": "A004E6401",
+"published": "2026-12-16",
+"company": "Tele2 AB",
+"person": "Thomas Reynaud",
+"role": "chair",
+"related": true,
+"kind": "Utbyte minskning",
+"action": "",
+"instrument": "Tele2 AB ser. A",
+"type": "Aktie",
+"date": "2026-12-11",
+"volume": 1080000.0,
+"price": 0.0,
+"currency": "SEK",
+"amount": null,
+"status": "",
+"url": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Rapportsammanst%C3%A4llning/Index/A004E640-1?s%C3%B6kfunktion=Insyn",
+"name": "Tele2 B"
 },
 {
 "id": "A004E5981",
@@ -17295,34 +17373,6 @@
 "prev": 3.88,
 "changed": "2026-12-16"
 },
-"NCC B": {
-"pct": 0.4,
-"date": "2026-12-09",
-"issuer": "NCC Aktiebolag",
-"prev": 0.3,
-"changed": "2026-12-16"
-},
-"SBB B": {
-"pct": 13.68,
-"date": "2026-12-15",
-"issuer": "Samhällsbyggnadsbolaget i Norden AB",
-"prev": 13.79,
-"changed": "2026-12-16"
-},
-"Yubico": {
-"pct": 2.29,
-"date": "2026-12-15",
-"issuer": "Yubico AB",
-"prev": 2.2,
-"changed": "2026-12-16"
-},
-"Raysearch Laboratories": {
-"pct": 7.49,
-"date": "2026-12-15",
-"issuer": "RaySearch Laboratories AB (publ)",
-"prev": 7.37,
-"changed": "2026-12-16"
-},
 "Green Landscaping": {
 "pct": 0.81,
 "date": "2026-12-16",
@@ -17372,13 +17422,6 @@
 "prev": 0.49,
 "changed": "2026-12-16"
 },
-"SKF B": {
-"pct": 8.09,
-"date": "2026-12-15",
-"issuer": "Aktiebolaget SKF",
-"prev": 8.12,
-"changed": "2026-12-16"
-},
 "Boliden": {
 "pct": 4.27,
 "date": "2026-12-15",
@@ -17400,11 +17443,25 @@
 "prev": 0.89,
 "changed": "2026-12-16"
 },
+"Raysearch Laboratories": {
+"pct": 7.37,
+"date": "2026-12-15",
+"issuer": "RaySearch Laboratories AB (publ)",
+"prev": 7.49,
+"changed": "2026-12-16"
+},
 "Jm": {
 "pct": 11.4,
 "date": "2026-12-15",
 "issuer": "JM AB",
 "prev": 11.3,
+"changed": "2026-12-16"
+},
+"Yubico": {
+"pct": 2.2,
+"date": "2026-12-15",
+"issuer": "Yubico AB",
+"prev": 2.29,
 "changed": "2026-12-16"
 },
 "Proact IT": {
@@ -17610,6 +17667,13 @@
 "prev": 3.4,
 "changed": "2026-12-16"
 },
+"SKF B": {
+"pct": 8.12,
+"date": "2026-12-15",
+"issuer": "Aktiebolaget SKF",
+"prev": 8.09,
+"changed": "2026-12-16"
+},
 "Coffee Stain": {
 "pct": 1.79,
 "date": "2026-12-15",
@@ -17664,6 +17728,13 @@
 "date": "2026-12-15",
 "issuer": "Wihlborgs Fastigheter AB",
 "prev": 2.39,
+"changed": "2026-12-16"
+},
+"SBB B": {
+"pct": 13.79,
+"date": "2026-12-15",
+"issuer": "Samhällsbyggnadsbolaget i Norden AB",
+"prev": 13.68,
 "changed": "2026-12-16"
 },
 "Troax": {
@@ -18594,6 +18665,13 @@
 "prev": 0.68,
 "changed": "2026-12-14"
 },
+"NCC B": {
+"pct": 0.3,
+"date": "2026-12-08",
+"issuer": "NCC Aktiebolag",
+"prev": 0.4,
+"changed": "2026-12-16"
+},
 "Storskogen": {
 "pct": 1.95,
 "date": "2026-12-08",
@@ -19481,6 +19559,46 @@
 }
 },
 "shortChanges": [
+{
+"id": "2f9a94b64c1f",
+"name": "NCC B",
+"from": 0.4,
+"to": 0.3,
+"date": "2026-12-08",
+"seen": "2026-12-16T16:41:53Z"
+},
+{
+"id": "70973189b645",
+"name": "SBB B",
+"from": 13.68,
+"to": 13.79,
+"date": "2026-12-15",
+"seen": "2026-12-16T16:41:53Z"
+},
+{
+"id": "948bf7d1c0a3",
+"name": "SKF B",
+"from": 8.09,
+"to": 8.12,
+"date": "2026-12-15",
+"seen": "2026-12-16T16:41:53Z"
+},
+{
+"id": "932468ffd39e",
+"name": "Yubico",
+"from": 2.29,
+"to": 2.2,
+"date": "2026-12-15",
+"seen": "2026-12-16T16:41:53Z"
+},
+{
+"id": "724571219792",
+"name": "Raysearch Laboratories",
+"from": 7.49,
+"to": 7.37,
+"date": "2026-12-15",
+"seen": "2026-12-16T16:41:53Z"
+},
 {
 "id": "2bbacfbb0a10",
 "name": "Boliden",
@@ -21840,46 +21958,6 @@
 "to": 0.43,
 "date": "2026-12-08",
 "seen": "2026-12-16T07:08:03Z"
-},
-{
-"id": "4f51eac368a4",
-"name": "Freemelt",
-"from": 1.34,
-"to": 1.04,
-"date": "2026-12-14",
-"seen": "2026-12-16T07:08:03Z"
-},
-{
-"id": "079b6bf6114e",
-"name": "Gapwaves",
-"from": 0.43,
-"to": 0.6,
-"date": "2026-12-15",
-"seen": "2026-12-16T06:53:26Z"
-},
-{
-"id": "ea948912460a",
-"name": "Freemelt",
-"from": 1.04,
-"to": 1.34,
-"date": "2026-12-15",
-"seen": "2026-12-16T06:38:46Z"
-},
-{
-"id": "c419adf13bec",
-"name": "Note",
-"from": 4.44,
-"to": 4.54,
-"date": "2026-12-15",
-"seen": "2026-12-16T04:36:03Z"
-},
-{
-"id": "2859208c7620",
-"name": "SBB B",
-"from": 13.78,
-"to": 13.69,
-"date": "2026-12-15",
-"seen": "2026-12-16T04:36:03Z"
 }
 ],
 "analystCounts": {
@@ -22439,6 +22517,6 @@
 "sell": 0
 }
 },
-"fiAt": "2026-12-16T16:26:47Z",
+"fiAt": "2026-12-16T16:41:53Z",
 "checked": "2026-12-16T16:00:00Z"
 }
