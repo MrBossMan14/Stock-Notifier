@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-16T14:56:13Z",
+"updated": "2026-12-16T15:01:26Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -7,17 +7,93 @@
 "realtid": "ok 10 from https://www.realtid.se/feed/",
 "affarsvarlden": "HTTPError: HTTP Error 404: Not Found (https://www.affarsvarlden.se/rss)",
 "borsvarlden": "HTTPError: HTTP Error 404: Not Found (https://borsvarlden.com/feed.xml)",
-"gnews-ratings": "ok 10 from https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-ratings": "HTTPError: HTTP Error 429: Too Many Requests (https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv)",
 "gnews-target": "ok 13 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-upgrade": "ok 8 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-upgrade": "HTTPError: HTTP Error 429: Too Many Requests (https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv)",
 "gnews-cover": "ok 10 from https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-market": "ok 42 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-market": "ok 45 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
-"yahoo": "ok 20",
-"fi-insiders": "TimeoutError: The read operation timed out",
-"fi-shorts": "ok 331"
+"yahoo": "ok 20"
 },
 "news": [
+{
+"id": "fb48b218889a",
+"title": "Amerikanska NAHB husmarknadsindex lägre än väntat i december",
+"url": "https://www.placera.se/telegram/amerikanska-nahb-husmarknadsindex-lagre-an-vantat-i-december-20261216",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-16T15:00:53Z",
+"seen": "2026-12-16T15:01:26Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {}
+},
+{
+"id": "a744b2a19255",
+"title": "Industrilagren i USA ökade som väntat i månadstakt i oktober",
+"url": "https://www.placera.se/telegram/industrilagren-i-usa-okade-som-vantat-i-manadstakt-i-oktober-20261216",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-16T15:00:49Z",
+"seen": "2026-12-16T15:01:26Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": 1,
+"effects": {}
+},
+{
+"id": "3eeb9493c410",
+"title": "Redeye ser begränsat AI-hot mot Cheffelos affärsmodell",
+"url": "https://www.placera.se/telegram/cheffelo-redeye-ser-begransat-ai-hot-mot-cheffelos-affarsmodell-20261216",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-16T14:58:33Z",
+"seen": "2026-12-16T15:01:26Z",
+"companies": [
+"Cheffelo"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Cheffelo": 0
+}
+},
+{
+"id": "f4a21d74fff0",
+"title": "Sheinbaum: Mexikos senat väntas behandla handelsavtal med EU i februari",
+"url": "https://www.placera.se/telegram/sheinbaum-mexikos-senat-vantas-behandla-handelsavtal-med-eu-i-februari-20261216",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-16T14:57:55Z",
+"seen": "2026-12-16T15:01:26Z",
+"companies": [],
+"kind": "news",
+"cause": "New order",
+"effect": 1,
+"effects": {}
+},
+{
+"id": "4f324da620c1",
+"title": "DOW wipes out gains for 2026, Huang admits to more affairs, Barron's pulls stock pick of Nvidia",
+"url": "https://finance.yahoo.com/video/dow-wipes-out-gains-for-2026-huang-admits-to-more-affairs-barrons-pulls-stock-pick-of-nvidia-145545725.html?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-16T14:55:45Z",
+"seen": "2026-12-16T15:01:26Z",
+"companies": [
+"Nvidia"
+],
+"kind": "news",
+"cause": "News",
+"effect": 1,
+"effects": {
+"Nvidia": 1
+}
+},
 {
 "id": "bc2bb9cac645",
 "title": "Novo Nordisks Cagrisema uppges få varumärket Glemway – Finans",
@@ -85,6 +161,26 @@
 "cause": "News",
 "effect": 1,
 "effects": {}
+},
+{
+"id": "446cd22bde6f",
+"title": "Can Alphabet Topple Apple's $5 Trillion Market Value by 2030?",
+"url": "https://www.fool.com/investing/2026/12/16/can-alphabet-topple-apple-5-trillion-market-value-by-2030/?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-16T14:50:02Z",
+"seen": "2026-12-16T15:01:26Z",
+"companies": [
+"Apple",
+"Alphabet"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Apple": 0,
+"Alphabet": 0
+}
 },
 {
 "id": "485d118a1add",
@@ -6632,108 +6728,6 @@
 "effects": {
 "Danske Bank": 0,
 "Mycronic": 0
-}
-},
-{
-"id": "ab9e48120a75",
-"title": "Swedbank Robur Corporate Bond Nordic High Yield ökade 0,53 procent i november - förbättrat sentiment för fastighetsbolag",
-"url": "https://www.placera.se/telegram/swedbank-robur-corp-bond-nordic-hy-a-swedbank-robur-corporate-bond-nordic-high-yield-okade-0-53-procent-i-november-forbattrat-sentiment-for-fastighetsbolag-20261216",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-16T08:21:00Z",
-"seen": "2026-12-16T08:45:50Z",
-"companies": [
-"Swedbank A",
-"Swedbank Robur Corp Bond Nordic HY A"
-],
-"kind": "news",
-"cause": "News",
-"effect": 1,
-"effects": {
-"Swedbank A": 1,
-"Swedbank Robur Corp Bond Nordic HY A": 1
-}
-},
-{
-"id": "e33ac52b0fa3",
-"title": "Video: Castellum miljardsäljer – Thules vd efter uppdateringen",
-"url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQaE1DWU5XeEJicmlGSXJZWFp2RkJjMFZTOHlUTlRobVNhZG9PLWY2ak5NRHNlQ1RzaGpVaVFza0RmVEJOYkZ3VExmc3FMSnFIN05rSlhnVk5mblNYajhUUzVuTEpXQlU1a0tlZEpoV2gtVnhxVVVQZjF6Z1pOc2JrdDByTUt0ZjhmQTVZ?oc=5",
-"source": "EFN",
-"sourceId": "gnews-market",
-"time": "2026-12-16T08:18:11Z",
-"seen": "2026-12-16T12:49:13Z",
-"companies": [
-"Castellum"
-],
-"kind": "news",
-"cause": "Management change",
-"effect": 0,
-"effects": {
-"Castellum": 0
-}
-},
-{
-"id": "bad94b3ffa92",
-"title": "Nvidia har halverats från rekordnivån i oktober",
-"url": "https://www.placera.se/telegram/nvidia-nvidia-har-halverats-fran-rekordnivan-i-oktober-20261216",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-16T08:17:51Z",
-"seen": "2026-12-16T08:18:32Z",
-"companies": [
-"Nvidia"
-],
-"kind": "news",
-"cause": "News",
-"effect": 1,
-"effects": {
-"Nvidia": 1
-}
-},
-{
-"id": "ce87c0a58102",
-"title": "Fem saker att ha koll på under handelsdagen",
-"url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5NTFg4UEhYcDJzZnhEWW9VakdYRVdWTnFyWVY5SnJGTWlpaWcwLUs3dEVndFMweFE0aUhWdFF4WkZsZWVVOGxZZTdVUThZVFBOZVZINDBfeE5XR0RGWTRENGJ3SzN0TjFQM3ZXeEtmNVlpTzVwdVRKU2VwM3BHUQ?oc=5",
-"source": "DI",
-"sourceId": "gnews-market",
-"time": "2026-12-16T08:17:39Z",
-"seen": "2026-12-16T08:45:50Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {}
-},
-{
-"id": "03c843e79de1",
-"title": "KOMBINERAT PMI SJÖNK TILL 46,0 I DECEMBER",
-"url": "https://www.placera.se/telegram/frankrike-kombinerat-pmi-sjonk-till-46-0-i-december-20261216",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-16T08:17:17Z",
-"seen": "2026-12-16T08:45:50Z",
-"companies": [],
-"kind": "news",
-"cause": "Share move",
-"effect": -1,
-"effects": {}
-},
-{
-"id": "d4913f6c43c9",
-"title": "ARCTIC HAR INLETT BEVAKNING MED REKOMMENDATION KÖP (NY)",
-"url": "https://www.placera.se/telegram/systemair-arctic-har-inlett-bevakning-med-rekommendation-kop-ny-20261216",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-16T08:17:16Z",
-"seen": "2026-12-16T08:45:50Z",
-"companies": [
-"Systemair"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Systemair": 0
 }
 }
 ],
@@ -22193,5 +22187,5 @@
 }
 },
 "fiAt": "2026-12-16T14:56:13Z",
-"checked": "2026-12-16T14:00:00Z"
+"checked": "2026-12-16T15:00:00Z"
 }
