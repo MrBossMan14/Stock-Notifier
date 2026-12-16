@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-16T13:04:05Z",
+"updated": "2026-12-16T13:08:58Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -13,9 +13,125 @@
 "gnews-cover": "ok 10 from https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-market": "ok 44 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
-"yahoo": "ok 20"
+"yahoo": "ok 20",
+"fi-insiders": "TimeoutError: The read operation timed out",
+"fi-shorts": "HTTPError: HTTP Error 404: Not Found"
 },
 "news": [
+{
+"id": "f7c0f23087a0",
+"title": "Nidec ökar omsättning och resultat – höjer prognosen trots fortsatta revisionsproblem",
+"url": "https://www.placera.se/telegram/nidec-okar-omsattning-och-resultat-hojer-prognosen-trots-fortsatta-revisionsproblem-20261216",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-16T13:07:26Z",
+"seen": "2026-12-16T13:08:58Z",
+"companies": [],
+"kind": "news",
+"cause": "Quarterly report",
+"effect": 1,
+"effects": {}
+},
+{
+"id": "17d5cf2b15e7",
+"title": "EU-kommissionen satsar 1 miljard euro på försvarsforskning och utveckling",
+"url": "https://www.placera.se/telegram/eu-kommissionen-satsar-1-miljard-euro-pa-forsvarsforskning-och-utveckling-20261216",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-16T13:05:33Z",
+"seen": "2026-12-16T13:08:58Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {}
+},
+{
+"id": "4b55a8e3bb92",
+"title": "Baltic Dry Index backade med 0,93 procent på onsdagen",
+"url": "https://www.placera.se/telegram/baltic-dry-index-backade-med-0-93-procent-pa-onsdagen-20261216",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-16T13:04:49Z",
+"seen": "2026-12-16T13:08:58Z",
+"companies": [],
+"kind": "news",
+"cause": "Share move",
+"effect": -1,
+"effects": {}
+},
+{
+"id": "653ba94f86b3",
+"title": "EU-kommissionen godkänner Aliexpress åtgärdsplan mot olagliga produkter",
+"url": "https://www.placera.se/telegram/alibaba-group-eu-kommissionen-godkanner-aliexpress-atgardsplan-mot-olagliga-produkter-20261216",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-16T13:03:57Z",
+"seen": "2026-12-16T13:08:58Z",
+"companies": [
+"Alibaba Group"
+],
+"kind": "news",
+"cause": "Approval or launch",
+"effect": 1,
+"effects": {
+"Alibaba Group": 1
+}
+},
+{
+"id": "45bdabc72cfe",
+"title": "Duroc förvärvar Teijo med omsättning på 75 miljoner kronor",
+"url": "https://www.placera.se/telegram/duroc-duroc-forvarvar-teijo-med-omsattning-pa-75-miljoner-kronor-20261216",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-16T13:03:09Z",
+"seen": "2026-12-16T13:08:58Z",
+"companies": [
+"Duroc"
+],
+"kind": "news",
+"cause": "Quarterly report",
+"effect": 0,
+"effects": {
+"Duroc": 0
+}
+},
+{
+"id": "7be0fed8e853",
+"title": "Nvidia, Micron lead stocks' bid to claw back $4 trillion December wipeout: Chart of the Day",
+"url": "https://finance.yahoo.com/markets/article/nvidia-micron-lead-stocks-bid-to-claw-back-4-trillion-december-wipeout-chart-of-the-day-130225048.html?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-16T13:02:25Z",
+"seen": "2026-12-16T13:08:58Z",
+"companies": [
+"Nvidia"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Nvidia": 0
+}
+},
+{
+"id": "f0e7980d5962",
+"title": "Beyond GPUs: Amazon's multibillion-dollar bet on laser chips",
+"url": "https://finance.yahoo.com/technology/article/beyond-gpus-amazons-multibillion-dollar-bet-on-laser-chips-125933561.html?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-16T12:59:33Z",
+"seen": "2026-12-16T13:08:58Z",
+"companies": [
+"Amazon"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Amazon": 0
+}
+},
 {
 "id": "096188308976",
 "title": "Tyskland vill slopa ny 5G-auktion",
@@ -6643,125 +6759,6 @@
 "effect": 0,
 "effects": {
 "TotalEnergies": 0
-}
-},
-{
-"id": "b212a6ad27c9",
-"title": "ÖVERENS MED USA OM CHIP-SAMARBETE",
-"url": "https://www.placera.se/telegram/kina-overens-med-usa-om-chip-samarbete-bn-20261216",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-16T06:48:47Z",
-"seen": "2026-12-16T07:08:03Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {}
-},
-{
-"id": "8b2fedc55270",
-"title": "Börsen idag: Öppning nedåt väntas",
-"url": "https://www.placera.se/telegram/borsen-idag-borsen-idag-oppning-nedat-vantas-20261216",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-16T06:48:30Z",
-"seen": "2026-12-16T07:08:03Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {}
-},
-{
-"id": "2df2bd70601a",
-"title": "Ifo: Försämrat stämningsläge inom tyskt bostadsbyggande",
-"url": "https://www.placera.se/telegram/ifo-forsamrat-stamningslage-inom-tyskt-bostadsbyggande-20261216",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-16T06:47:31Z",
-"seen": "2026-12-16T06:48:36Z",
-"companies": [],
-"kind": "news",
-"cause": "Legal or probe",
-"effect": -1,
-"effects": {}
-},
-{
-"id": "9425ce32dd38",
-"title": "Oddo sänker riktkursen för SSAB till 122 kronor (126), upprepar outperform",
-"url": "https://www.placera.se/telegram/ssab-oddo-sanker-riktkursen-for-ssab-till-122-kronor-126-upprepar-outperform-bn-20261216",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-16T06:45:55Z",
-"seen": "2026-12-16T06:48:36Z",
-"companies": [
-"SSAB B"
-],
-"summary": "Oddo lowered its SSAB target to 122 kr from 126 kr but still says outperform. The share is at 86.5 kr, 41% below the target.",
-"kind": "rating",
-"cause": "Analyst rating",
-"effect": -1,
-"effects": {
-"SSAB B": -1
-}
-},
-{
-"id": "c739c0a3c404",
-"title": "Eltel ska byta 750 000 elmätare i Finland",
-"url": "https://www.placera.se/telegram/eltel-eltel-ska-byta-750-000-elmatare-i-finland-20261216",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-16T06:43:15Z",
-"seen": "2026-12-16T06:48:36Z",
-"companies": [
-"Eltel"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Eltel": 0
-}
-},
-{
-"id": "4cd676f3125e",
-"title": "UPPGIFTER OM STÖDKÖP DÄMPAR NEDGÅNG",
-"url": "https://www.placera.se/telegram/asien-uppgifter-om-stodkop-dampar-nedgang-20261216",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-16T06:41:58Z",
-"seen": "2026-12-16T06:58:25Z",
-"companies": [
-"TSMC",
-"HSBC",
-"HSBC Holdings PLC"
-],
-"kind": "news",
-"cause": "News",
-"effect": -1,
-"effects": {
-"TSMC": -1,
-"HSBC": -1,
-"HSBC Holdings PLC": -1
-}
-},
-{
-"id": "73123291254a",
-"title": "PARETO SPÅR FÖRDELAR FRÅN FÖRVÄRV OCH VALUTA",
-"url": "https://www.placera.se/telegram/beijer-alma-pareto-spar-fordelar-fran-forvarv-och-valuta-20261216",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-16T06:40:54Z",
-"seen": "2026-12-16T06:58:25Z",
-"companies": [
-"Beijer Alma B"
-],
-"kind": "news",
-"cause": "Deal or takeover",
-"effect": 0,
-"effects": {
-"Beijer Alma B": 0
 }
 }
 ],
@@ -21816,6 +21813,6 @@
 "sell": 0
 }
 },
-"fiAt": "2026-12-16T12:54:00Z",
+"fiAt": "2026-12-16T13:08:58Z",
 "checked": "2026-12-16T13:00:00Z"
 }
