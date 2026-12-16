@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-16T09:52:09Z",
+"updated": "2026-12-16T09:57:03Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -11,11 +11,67 @@
 "gnews-target": "ok 12 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-upgrade": "ok 10 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-cover": "ok 10 from https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-market": "ok 37 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-market": "ok 36 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
-"yahoo": "ok 18"
+"yahoo": "ok 19",
+"fi-insiders": "TimeoutError: The read operation timed out",
+"fi-shorts": "ok 331"
 },
 "news": [
+{
+"id": "3ad1052b3524",
+"title": "Cantargias finanschef Patrik Renblad fyller på portföljen med fler aktier",
+"url": "https://www.placera.se/telegram/cantargia-cantargias-finanschef-patrik-renblad-fyller-pa-portfoljen-med-fler-aktier-20261216",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-16T09:54:38Z",
+"seen": "2026-12-16T09:57:03Z",
+"companies": [
+"Cantargia"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Cantargia": 0
+}
+},
+{
+"id": "799abd0bba02",
+"title": "Analytikerkonsensus inför dagens USA-rapporter",
+"url": "https://www.placera.se/telegram/the-toro-company-analytikerkonsensus-infor-dagens-usa-rapporter-20261216",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-16T09:52:18Z",
+"seen": "2026-12-16T09:57:03Z",
+"companies": [
+"The Toro Company",
+"Lennar",
+"Lennar A"
+],
+"kind": "news",
+"cause": "Analyst view",
+"effect": 0,
+"effects": {
+"The Toro Company": 0,
+"Lennar": 0,
+"Lennar A": 0
+}
+},
+{
+"id": "8d35fe14e5a3",
+"title": "Burnham varnar för cyberattacker som kan slå ut brittiska banksystem",
+"url": "https://www.placera.se/telegram/burnham-varnar-for-cyberattacker-som-kan-sla-ut-brittiska-banksystem-20261216",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-16T09:51:28Z",
+"seen": "2026-12-16T09:57:03Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": -1,
+"effects": {}
+},
 {
 "id": "7f5f1b501564",
 "title": "Mångmiljonvite för PPI efter budmiss",
@@ -159,6 +215,20 @@
 "effects": {}
 },
 {
+"id": "a5f3b4f0bc78",
+"title": "KOMBINERAT PMI SJÖNK TILL 50,5 I DECEMBER (NY)",
+"url": "https://www.placera.se/telegram/storbrit-kombinerat-pmi-sjonk-till-50-5-i-december-ny-20261216",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-16T09:39:07Z",
+"seen": "2026-12-16T09:57:03Z",
+"companies": [],
+"kind": "news",
+"cause": "Share move",
+"effect": -1,
+"effects": {}
+},
+{
 "id": "83f837e4c098",
 "title": "Woolworths näthandel förblir stängd till 2027 efter cyberattacker",
 "url": "https://www.placera.se/telegram/doordash-woolworths-nathandel-forblir-stangd-till-2027-efter-cyberattacker-20261216",
@@ -174,6 +244,24 @@
 "effect": -1,
 "effects": {
 "DoorDash": -1
+}
+},
+{
+"id": "62b41ac8617d",
+"title": "Tesla Chair’s TSLA Stake Hits $49M With Zero Shares Sold — Morningstar Sees 30% Upside After EU FSD Win",
+"url": "https://stocktwits.com/news-articles/markets/equity/tesla-chair-tsla-stake-hits-49-million-with-zero-shares-sold-morningstar-sees-30-upside-after-eu-fsd-win/cNdGPqURaRx?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-16T09:37:19Z",
+"seen": "2026-12-16T09:57:03Z",
+"companies": [
+"Tesla"
+],
+"kind": "news",
+"cause": "News",
+"effect": 1,
+"effects": {
+"Tesla": 0
 }
 },
 {
@@ -2225,6 +2313,20 @@
 "Mycronic": 1,
 "Danske Bank": 1
 }
+},
+{
+"id": "087062eebfe8",
+"title": "Fortstta börsfall i Asien på onsdagsmorgon – styrräntan väntas lämnas oförändrad idag – dataläckor ökar dramatiskt pga AI",
+"url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQeVZjeWwzZE4wYmphUzNiUXMtUExWRFBQclRSdHpScGdEMUh2RnRaQTBodUJrTUc2cno3SlJkc1V2MDk3MHdwYTZnSHRpV2RaNnpMN0lXUmxRaXRYNTJXRUMtVXQza1ZwN1d4ZFJhOFdZVV9reXJ5dVd6d003S0NBUy01SHJSSEpRRHdIam8wSWxUaVBncHpBRWd0OEdzM2Rzejl3QjBkNEtKWXR0U0s2Nm5MODlGYlRpQm15blg1VXdGSFRKeXhLU1pRQS1WOUw1ZTdvOWE5dUJFaUJ0OFpsMVZ3?oc=5",
+"source": "Cornucopia?",
+"sourceId": "gnews-market",
+"time": "2026-12-16T07:57:19Z",
+"seen": "2026-12-16T09:57:03Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": 1,
+"effects": {}
 },
 {
 "id": "cbee9867e29e",
@@ -6643,112 +6745,6 @@
 "effect": 0,
 "effects": {
 "Amazon": 0
-}
-},
-{
-"id": "d41cc6e330af",
-"title": "Amazon, Meta and Netflix Are Mark Mahaney’s “Top Three Picks in Large Cap.” Time to Buy?",
-"url": "https://www.tikr.com/blog/amazon-meta-and-netflix-are-mark-mahaneys-top-three-picks-in-large-cap-time-to-buy?ref=yahoofinance&tlnk=yf-261215-67qp6wv9&.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-15T22:50:56Z",
-"seen": "2026-12-15T23:12:24Z",
-"companies": [
-"Amazon",
-"Meta"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Amazon": 0,
-"Meta": 0
-}
-},
-{
-"id": "8804256dc873",
-"title": "Nvidia Suspends China Shipments of Four Chips Still Cleared for Export",
-"url": "https://www.cryptoprowl.com/releases/nvidia-suspends-china-shipments-of-four-chips-still-cleared-for-export-8403?.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-15T22:46:00Z",
-"seen": "2026-12-15T23:02:26Z",
-"companies": [
-"Nvidia"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Nvidia": 0
-}
-},
-{
-"id": "37de268f90c1",
-"title": "OMXS30-indexet på rött – breda indexet förlängde sviten",
-"url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9pTThKWFR4UjhZMVpTWlZudU1FQXlsWHl5RV9VeS1veEZDbzA2UGN1enl1NU1TRTJ6RHFYM2gzTEMycUFkMkpXUWRsY1FCM3pOTWpPSGE3VXdHaTNvTlNHTzBPQnFySHJLZTZTTERsdXJBM2xlLWtF?oc=5",
-"source": "EFN",
-"sourceId": "gnews-market",
-"time": "2026-12-15T22:39:15Z",
-"seen": "2026-12-16T00:32:58Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {}
-},
-{
-"id": "9ef4f613e6cd",
-"title": "Musk: Tesla Maintenance Costs Are “Already Much Lower.” That Makes Cybercab’s Cost-per-Mile Math Easier",
-"url": "https://www.tikr.com/blog/musk-tesla-maintenance-costs-are-already-much-lower-that-makes-cybercabs-cost-per-mile-math-easier?ref=yahoofinance&tlnk=yf-261215-25r3hr8g&.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-15T22:39:11Z",
-"seen": "2026-12-16T00:32:58Z",
-"companies": [
-"Tesla"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Tesla": 0
-}
-},
-{
-"id": "deabf32c19f1",
-"title": "24% Microsoft Stock Crash Sparks a 2027 Bull Case as JPMorgan Sees AI Fears Overdone",
-"url": "https://beincrypto.com/jpmorgan-microsoft-stock-focus-list-2027/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-15T22:30:00Z",
-"seen": "2026-12-15T23:22:20Z",
-"companies": [
-"Microsoft"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Microsoft": 0
-}
-},
-{
-"id": "14fb2df90355",
-"title": "BofA Sees Another “10 to 15 Percent Decline” in Chip Stocks. Nvidia Dip Buyers Are Early",
-"url": "https://www.tikr.com/blog/bofa-sees-another-10-to-15-percent-decline-in-chip-stocks-nvidia-dip-buyers-are-early?ref=yahoofinance&tlnk=yf-261215-9c6xcw2g&.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-15T22:25:17Z",
-"seen": "2026-12-15T23:02:26Z",
-"companies": [
-"Nvidia"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Nvidia": 0
 }
 }
 ],
@@ -16282,6 +16278,13 @@
 }
 ],
 "shorts": {
+"Beijer Ref B": {
+"pct": 7.46,
+"date": "2026-12-15",
+"issuer": "Beijer Ref AB (publ)",
+"prev": 7.55,
+"changed": "2026-12-16"
+},
 "Instalco": {
 "pct": 4.22,
 "date": "2026-12-15",
@@ -16294,6 +16297,34 @@
 "date": "2026-12-15",
 "issuer": "Hemnet Group AB (publ)",
 "prev": 13.38,
+"changed": "2026-12-16"
+},
+"Assa Abloy B": {
+"pct": 0.95,
+"date": "2026-12-15",
+"issuer": "ASSA ABLOY AB",
+"prev": 0.96,
+"changed": "2026-12-16"
+},
+"Avanza Bank": {
+"pct": 5.73,
+"date": "2026-12-15",
+"issuer": "Avanza Bank Holding AB",
+"prev": 5.61,
+"changed": "2026-12-16"
+},
+"Kinnevik B": {
+"pct": 6.22,
+"date": "2026-12-15",
+"issuer": "Kinnevik AB",
+"prev": 6.12,
+"changed": "2026-12-16"
+},
+"Note": {
+"pct": 4.58,
+"date": "2026-12-15",
+"issuer": "NOTE AB (publ)",
+"prev": 4.54,
 "changed": "2026-12-16"
 },
 "Seatwirl": {
@@ -16310,13 +16341,6 @@
 "prev": 6.5,
 "changed": "2026-12-16"
 },
-"SSAB B": {
-"pct": 3.06,
-"date": "2026-12-15",
-"issuer": "SSAB AB",
-"prev": 3.05,
-"changed": "2026-12-16"
-},
 "Securitas B": {
 "pct": 5.03,
 "date": "2026-12-15",
@@ -16331,6 +16355,13 @@
 "prev": 4.26,
 "changed": "2026-12-16"
 },
+"Gapwaves": {
+"pct": 0.6,
+"date": "2026-12-15",
+"issuer": "Gapwaves AB",
+"prev": 0.43,
+"changed": "2026-12-16"
+},
 "Intrum": {
 "pct": 10.58,
 "date": "2026-12-15",
@@ -16343,13 +16374,6 @@
 "date": "2026-12-15",
 "issuer": "Samhällsbyggnadsbolaget i Norden AB",
 "prev": 13.78,
-"changed": "2026-12-16"
-},
-"Note": {
-"pct": 4.54,
-"date": "2026-12-15",
-"issuer": "NOTE AB (publ)",
-"prev": 4.44,
 "changed": "2026-12-16"
 },
 "Hansa Biopharma": {
@@ -16798,26 +16822,19 @@
 "prev": 1.78,
 "changed": "2026-12-15"
 },
-"Assa Abloy B": {
-"pct": 0.96,
-"date": "2026-12-14",
-"issuer": "ASSA ABLOY AB",
-"prev": 1.0,
-"changed": "2026-12-15"
-},
-"Avanza Bank": {
-"pct": 5.61,
-"date": "2026-12-14",
-"issuer": "Avanza Bank Holding AB",
-"prev": 5.5,
-"changed": "2026-12-15"
-},
 "Catena": {
 "pct": 3.4,
 "date": "2026-12-14",
 "issuer": "Catena AB",
 "prev": 3.2,
 "changed": "2026-12-15"
+},
+"SSAB B": {
+"pct": 3.05,
+"date": "2026-12-11",
+"issuer": "SSAB AB",
+"prev": 3.06,
+"changed": "2026-12-16"
 },
 "Paradox Interactive": {
 "pct": 1.77,
@@ -17098,13 +17115,6 @@
 "prev": 3.43,
 "changed": "2026-12-14"
 },
-"Kinnevik B": {
-"pct": 6.12,
-"date": "2026-12-11",
-"issuer": "Kinnevik AB",
-"prev": 1.99,
-"changed": "2026-12-14"
-},
 "Storytel B": {
 "pct": 2.82,
 "date": "2026-12-11",
@@ -17244,13 +17254,6 @@
 "date": "2026-12-10",
 "issuer": "Embracer Group AB",
 "prev": 5.57,
-"changed": "2026-12-14"
-},
-"Beijer Ref B": {
-"pct": 7.55,
-"date": "2026-12-10",
-"issuer": "Beijer Ref AB (publ)",
-"prev": 6.41,
 "changed": "2026-12-14"
 },
 "Svedbergs": {
@@ -17518,13 +17521,6 @@
 "issuer": "Mycronic AB (publ)",
 "prev": 0.64,
 "changed": "2026-12-14"
-},
-"Gapwaves": {
-"pct": 0.43,
-"date": "2026-12-08",
-"issuer": "Gapwaves AB",
-"prev": 0.6,
-"changed": "2026-12-16"
 },
 "White Pearl Technology": {
 "pct": 0.51,
@@ -18473,6 +18469,62 @@
 }
 },
 "shortChanges": [
+{
+"id": "aed329e49585",
+"name": "SSAB B",
+"from": 3.06,
+"to": 3.05,
+"date": "2026-12-11",
+"seen": "2026-12-16T09:57:03Z"
+},
+{
+"id": "079b6bf6114e",
+"name": "Gapwaves",
+"from": 0.43,
+"to": 0.6,
+"date": "2026-12-15",
+"seen": "2026-12-16T09:57:03Z"
+},
+{
+"id": "d3be2137f324",
+"name": "Note",
+"from": 4.54,
+"to": 4.58,
+"date": "2026-12-15",
+"seen": "2026-12-16T09:57:03Z"
+},
+{
+"id": "03f29078102c",
+"name": "Kinnevik B",
+"from": 6.12,
+"to": 6.22,
+"date": "2026-12-15",
+"seen": "2026-12-16T09:57:03Z"
+},
+{
+"id": "6e17c2d36827",
+"name": "Avanza Bank",
+"from": 5.61,
+"to": 5.73,
+"date": "2026-12-15",
+"seen": "2026-12-16T09:57:03Z"
+},
+{
+"id": "afa85e6b3613",
+"name": "Assa Abloy B",
+"from": 0.96,
+"to": 0.95,
+"date": "2026-12-15",
+"seen": "2026-12-16T09:57:03Z"
+},
+{
+"id": "2fd70cfeea37",
+"name": "Beijer Ref B",
+"from": 7.55,
+"to": 7.46,
+"date": "2026-12-15",
+"seen": "2026-12-16T09:57:03Z"
+},
 {
 "id": "66375ebc39ae",
 "name": "Gapwaves",
@@ -20816,62 +20868,6 @@
 "to": 0.49,
 "date": "2026-12-02",
 "seen": "2026-12-14T23:23:12Z"
-},
-{
-"id": "6e365818d196",
-"name": "Clas Ohlson B",
-"from": 1.86,
-"to": 1.45,
-"date": "2026-12-02",
-"seen": "2026-12-14T23:23:12Z"
-},
-{
-"id": "511bb9fcbaaa",
-"name": "Scandi Standard",
-"from": 0.37,
-"to": 0.32,
-"date": "2026-12-02",
-"seen": "2026-12-14T23:23:12Z"
-},
-{
-"id": "66ba517ca596",
-"name": "Egetis Therapeutics",
-"from": 0.79,
-"to": 0.19,
-"date": "2026-11-24",
-"seen": "2026-12-14T23:23:12Z"
-},
-{
-"id": "2128244ddfd4",
-"name": "Gomspace",
-"from": 0.1,
-"to": 1.07,
-"date": "2026-12-02",
-"seen": "2026-12-14T23:23:12Z"
-},
-{
-"id": "95b88811a812",
-"name": "Acast",
-"from": 0.19,
-"to": 0.4,
-"date": "2026-12-02",
-"seen": "2026-12-14T23:23:12Z"
-},
-{
-"id": "eccd1d476901",
-"name": "Flat Capital",
-"from": 0.49,
-"to": 0.3,
-"date": "2026-12-01",
-"seen": "2026-12-14T23:23:12Z"
-},
-{
-"id": "0c9f7ef4806f",
-"name": "Kambi",
-"from": 0.46,
-"to": 0.58,
-"date": "2026-12-02",
-"seen": "2026-12-14T23:23:12Z"
 }
 ],
 "analystCounts": {
@@ -21411,6 +21407,6 @@
 "sell": 0
 }
 },
-"fiAt": "2026-12-16T09:41:57Z",
+"fiAt": "2026-12-16T09:57:03Z",
 "checked": "2026-12-16T09:00:00Z"
 }
