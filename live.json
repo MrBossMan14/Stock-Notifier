@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-16T23:22:33Z",
+"updated": "2026-12-16T23:27:22Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -8,14 +8,34 @@
 "affarsvarlden": "HTTPError: HTTP Error 404: Not Found (https://www.affarsvarlden.se/rss)",
 "borsvarlden": "HTTPError: HTTP Error 404: Not Found (https://borsvarlden.com/feed.xml)",
 "gnews-ratings": "ok 9 from https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-target": "ok 11 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-target": "ok 12 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-upgrade": "ok 8 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-cover": "ok 10 from https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-market": "ok 41 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
-"yahoo": "ok 16"
+"yahoo": "ok 16",
+"fi-insiders": "ok 50",
+"fi-shorts": "ok 331"
 },
 "news": [
+{
+"id": "258fbdd322f8",
+"title": "History favors Nvidia bulls: The stock's past 50% drops all ended in recovery",
+"url": "https://finance.yahoo.com/markets/stocks/article/history-favors-nvidia-bulls-the-stocks-past-50-drops-all-ended-in-recovery-232154950.html?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-16T23:21:54Z",
+"seen": "2026-12-16T23:27:22Z",
+"companies": [
+"Nvidia"
+],
+"kind": "news",
+"cause": "Share move",
+"effect": -1,
+"effects": {
+"Nvidia": -1
+}
+},
 {
 "id": "5fefa85b7ba0",
 "title": "Efter Volvo Cars ras – så värderas de bland biltillverkarna",
@@ -32,6 +52,24 @@
 "effect": 0,
 "effects": {
 "Volvo A": 0
+}
+},
+{
+"id": "ca038b6f77c7",
+"title": "Wall Street is scrambling to influence lawmakers with Howard Lutnick caught in the middle as Nvidia saga unwinds on Capitol Hill: sources",
+"url": "https://nypost.com/2026/12/16/business/wall-street-is-scrambling-to-influence-lawmakers-as-nvidia-saga-unwinds-on-capitol-hill-sources/?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-16T22:57:04Z",
+"seen": "2026-12-16T23:27:22Z",
+"companies": [
+"Nvidia"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Nvidia": 0
 }
 },
 {
@@ -6971,42 +7009,6 @@
 "cause": "Share move",
 "effect": -1,
 "effects": {}
-},
-{
-"id": "e88602101778",
-"title": "Citi ser fortsatt uppsida i Vestas efter besked om bladskador",
-"url": "https://www.placera.se/telegram/vestas-wind-systems-citi-ser-fortsatt-uppsida-i-vestas-efter-besked-om-bladskador-20261216",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-16T11:57:47Z",
-"seen": "2026-12-16T12:00:18Z",
-"companies": [
-"Vestas"
-],
-"kind": "news",
-"cause": "Analyst view",
-"effect": 0,
-"effects": {
-"Vestas": 0
-}
-},
-{
-"id": "3cdec000bce9",
-"title": "Volkswagen godkänner Audis miljardinvestering i amerikansk fabrik",
-"url": "https://www.placera.se/telegram/volkswagen-godkanner-audis-miljardinvestering-i-amerikansk-fabrik-20261216",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-16T11:56:39Z",
-"seen": "2026-12-16T12:00:18Z",
-"companies": [
-"Volkswagen"
-],
-"kind": "news",
-"cause": "Approval or launch",
-"effect": 1,
-"effects": {
-"Volkswagen": 1
-}
 }
 ],
 "ratings": [
@@ -22899,6 +22901,6 @@
 "sell": 0
 }
 },
-"fiAt": "2026-12-16T23:12:45Z",
+"fiAt": "2026-12-16T23:27:22Z",
 "checked": "2026-12-16T23:00:00Z"
 }
