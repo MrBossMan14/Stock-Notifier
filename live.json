@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-16T18:56:59Z",
+"updated": "2026-12-16T19:01:59Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -7,17 +7,51 @@
 "realtid": "ok 10 from https://www.realtid.se/feed/",
 "affarsvarlden": "HTTPError: HTTP Error 404: Not Found (https://www.affarsvarlden.se/rss)",
 "borsvarlden": "HTTPError: HTTP Error 404: Not Found (https://borsvarlden.com/feed.xml)",
-"gnews-ratings": "ok 10 from https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-target": "ok 11 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-upgrade": "ok 8 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-ratings": "ok 9 from https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-target": "ok 12 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-upgrade": "ok 9 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-cover": "ok 10 from https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-market": "ok 42 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
-"yahoo": "ok 19",
-"fi-insiders": "ok 50",
-"fi-shorts": "ok 331"
+"yahoo": "ok 19"
 },
 "news": [
+{
+"id": "05b045af62da",
+"title": "Tesla Applies For California Robotaxi Permit. The EV Giant Will Have To Do This.",
+"url": "https://finance.yahoo.com/m/634d7e64-b065-3279-8882-4a01d71bc7b1/tesla-applies-for-california.html?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-16T18:49:23Z",
+"seen": "2026-12-16T19:01:59Z",
+"companies": [
+"Tesla"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Tesla": 0
+}
+},
+{
+"id": "65e83d1183c9",
+"title": "Stock Market Today: Dow, Nasdaq Rebounding As Nvidia Turns Up; Bitcoin, Crypto Names Drop (Live Coverage)",
+"url": "https://finance.yahoo.com/m/e984e570-ded6-3ce1-bf95-659486a14b54/stock-market-today%3A-dow%2C.html?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-16T18:48:54Z",
+"seen": "2026-12-16T19:01:59Z",
+"companies": [
+"Nvidia"
+],
+"kind": "news",
+"cause": "Share move",
+"effect": 0,
+"effects": {
+"Nvidia": 0
+}
+},
 {
 "id": "516547ac9e22",
 "title": "Best’s Special Report: Scrutiny on Nvidia Illustrates the Importance of Enterprise Risk Management Practices",
@@ -1239,15 +1273,13 @@
 "time": "2026-12-16T16:10:16Z",
 "seen": "2026-12-16T16:26:47Z",
 "companies": [
-"Imperial Brands Plc",
-"Altria Group"
+"Imperial Brands Plc"
 ],
 "kind": "news",
 "cause": "News",
 "effect": 1,
 "effects": {
-"Imperial Brands Plc": 1,
-"Altria Group": 1
+"Imperial Brands Plc": 1
 }
 },
 {
@@ -1295,17 +1327,13 @@
 "time": "2026-12-16T16:02:55Z",
 "seen": "2026-12-16T16:26:47Z",
 "companies": [
-"Alphabet",
-"Alphabet Pref B",
-"Alphabet Pref A"
+"Alphabet"
 ],
 "kind": "news",
 "cause": "News",
 "effect": 0,
 "effects": {
-"Alphabet": 0,
-"Alphabet Pref B": 0,
-"Alphabet Pref A": 0
+"Alphabet": 0
 }
 },
 {
@@ -1438,15 +1466,11 @@
 "sourceId": "placera-wire",
 "time": "2026-12-16T15:55:00Z",
 "seen": "2026-12-16T15:56:00Z",
-"companies": [
-"Nvidia"
-],
+"companies": [],
 "kind": "news",
 "cause": "Deal or takeover",
 "effect": 0,
-"effects": {
-"Nvidia": 0
-}
+"effects": {}
 },
 {
 "id": "05424f1cc150",
@@ -2267,17 +2291,13 @@
 "time": "2026-12-16T15:02:31Z",
 "seen": "2026-12-16T15:06:19Z",
 "companies": [
-"Alphabet",
-"Alphabet Pref B",
-"Alphabet Pref A"
+"Alphabet"
 ],
 "kind": "news",
 "cause": "News",
 "effect": 0,
 "effects": {
-"Alphabet": 0,
-"Alphabet Pref B": 0,
-"Alphabet Pref A": 0
+"Alphabet": 0
 }
 },
 {
@@ -2328,15 +2348,11 @@
 "sourceId": "placera-wire",
 "time": "2026-12-16T15:01:58Z",
 "seen": "2026-12-16T15:06:19Z",
-"companies": [
-"SKF B"
-],
+"companies": [],
 "kind": "news",
 "cause": "Deal or takeover",
 "effect": 0,
-"effects": {
-"SKF B": 0
-}
+"effects": {}
 },
 {
 "id": "6d54410c5569",
@@ -6920,38 +6936,6 @@
 "effect": -1,
 "effects": {
 "Devyser Diagnostics": -1
-}
-},
-{
-"id": "3769564a31cd",
-"title": "Nedåt på Stockholmsbörsen",
-"url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNdmhhVW1zd29EWmswc2x2aC1IdnZxeGJraHpMSFlFN1hZMEtaTjE4eV9POUNiVHMyLVZ2eGh1ckJ2dU81SGNsblN3eFNDSkpZLXhldGtCNXR1Vm8zUHBQMHo1MVNuNEZreXlZYzZMUE5jTkNjZkg0eG1ZajFzakUwanA1cE91aVpEc2VEanBqRQ?oc=5",
-"source": "Göteborgs-Posten",
-"sourceId": "gnews-market",
-"time": "2026-12-16T10:22:56Z",
-"seen": "2026-12-16T17:17:08Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {}
-},
-{
-"id": "f3097521eec7",
-"title": "NICE rekommenderar Novo Nordisks Wegovy mot leversjukdom",
-"url": "https://www.placera.se/telegram/novo-nordisk-nice-rekommenderar-novo-nordisks-wegovy-mot-leversjukdom-20261216",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-16T10:22:53Z",
-"seen": "2026-12-16T10:39:29Z",
-"companies": [
-"Novo Nordisk B"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Novo Nordisk B": 0
 }
 }
 ],
@@ -22766,5 +22750,5 @@
 }
 },
 "fiAt": "2026-12-16T18:56:59Z",
-"checked": "2026-12-16T18:00:00Z"
+"checked": "2026-12-16T19:00:00Z"
 }
