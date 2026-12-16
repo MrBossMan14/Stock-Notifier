@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-16T16:46:58Z",
+"updated": "2026-12-16T16:51:54Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -8,14 +8,32 @@
 "affarsvarlden": "HTTPError: HTTP Error 404: Not Found (https://www.affarsvarlden.se/rss)",
 "borsvarlden": "HTTPError: HTTP Error 404: Not Found (https://borsvarlden.com/feed.xml)",
 "gnews-ratings": "ok 10 from https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-target": "ok 12 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-upgrade": "ok 8 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-target": "ok 11 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-upgrade": "HTTPError: HTTP Error 429: Too Many Requests (https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv)",
 "gnews-cover": "ok 10 from https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-market": "ok 43 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-market": "ok 42 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
-"yahoo": "ok 18"
+"yahoo": "ok 19"
 },
 "news": [
+{
+"id": "8c820324c87b",
+"title": "Stockholmsbörsen tyngdes av bankerna och Saab",
+"url": "https://www.placera.se/nyheter/stockholmsborsen-tyngdes-av-bankerna-och-saab-2026-12-16",
+"source": "Placera",
+"sourceId": "placera",
+"time": "2026-12-16T16:48:44Z",
+"seen": "2026-12-16T16:51:54Z",
+"companies": [
+"Saab B"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Saab B": 0
+}
+},
 {
 "id": "ea0fb5e0e2a8",
 "title": "Stockholmsbörsen backade – bankerna och Saab tyngde index – Absolent rusade",
@@ -99,6 +117,84 @@
 }
 },
 {
+"id": "43335f8d9d2f",
+"title": "RÖD STÄNGNING, AI-BOLAG STEG, STOXX 600 -0,9%",
+"url": "https://www.placera.se/telegram/europaborser-rod-stangning-ai-bolag-steg-stoxx-600-0-9-20261216",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-16T16:35:22Z",
+"seen": "2026-12-16T16:51:54Z",
+"companies": [
+"STMicroelectronics N.V. ADR",
+"Infineon Technologies",
+"UniCredit",
+"ASML Holding",
+"STMicroelectronics",
+"ThyssenKrupp",
+"Altria Group",
+"ASML HOLDING"
+],
+"kind": "news",
+"cause": "News",
+"effect": -1,
+"effects": {
+"STMicroelectronics N.V. ADR": -1,
+"Infineon Technologies": -1,
+"UniCredit": -1,
+"ASML Holding": -1,
+"STMicroelectronics": -1,
+"ThyssenKrupp": -1,
+"Altria Group": -1,
+"ASML HOLDING": -1
+}
+},
+{
+"id": "bc017aa709b8",
+"title": "SÄNKTES SUCCESSIVT, VOLVO CARS NED, OMXS30 -1,1%",
+"url": "https://www.placera.se/telegram/borsen-sanktes-successivt-volvo-cars-ned-omxs30-1-1-20261216",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-16T16:35:02Z",
+"seen": "2026-12-16T16:51:54Z",
+"companies": [
+"Volvo A",
+"NP3 Fastigheter",
+"Precise Biometrics",
+"Lucara Diamond",
+"HMS Networks",
+"NP3 Pref",
+"ABB",
+"Saab B",
+"Volvo Car B",
+"Storytel B",
+"Absolent",
+"Fabege",
+"Systemair",
+"Mycronic",
+"MilDef Group"
+],
+"kind": "news",
+"cause": "News",
+"effect": -1,
+"effects": {
+"Volvo A": -1,
+"NP3 Fastigheter": -1,
+"Precise Biometrics": -1,
+"Lucara Diamond": -1,
+"HMS Networks": -1,
+"NP3 Pref": -1,
+"ABB": -1,
+"Saab B": -1,
+"Volvo Car B": -1,
+"Storytel B": -1,
+"Absolent": -1,
+"Fabege": -1,
+"Systemair": -1,
+"Mycronic": -1,
+"MilDef Group": -1
+}
+},
+{
 "id": "573309121076",
 "title": "Tusentals placerade sparpengar hos investerare i Dubai – nu kan allt vara borta",
 "url": "https://www.realtid.se/bors-finans/tusentals-placerade-sparpengar-hos-investerare-i-dubai-nu-kan-de-vara-borta/",
@@ -111,6 +207,40 @@
 "cause": "News",
 "effect": 0,
 "effects": {}
+},
+{
+"id": "115db9339359",
+"title": "VESTAS LYFTE I KÖPENHAMN, VINX 30 -0,9%",
+"url": "https://www.placera.se/telegram/norden-vestas-lyfte-i-kopenhamn-vinx-30-0-9-20261216",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-16T16:32:36Z",
+"seen": "2026-12-16T16:51:54Z",
+"companies": [
+"Vestas",
+"Nokia",
+"Bittium Oyj",
+"Pandora",
+"SalMar",
+"Qt Group",
+"Ørsted",
+"Norsk Hydro",
+"TGS-Nopec"
+],
+"kind": "news",
+"cause": "News",
+"effect": 1,
+"effects": {
+"Vestas": 1,
+"Nokia": 1,
+"Bittium Oyj": 1,
+"Pandora": 1,
+"SalMar": 1,
+"Qt Group": 1,
+"Ørsted": 1,
+"Norsk Hydro": 1,
+"TGS-Nopec": 1
+}
 },
 {
 "id": "b5bf84cb1d71",
@@ -265,15 +395,13 @@
 "time": "2026-12-16T16:10:16Z",
 "seen": "2026-12-16T16:26:47Z",
 "companies": [
-"Imperial Brands Plc",
-"Altria Group"
+"Imperial Brands Plc"
 ],
 "kind": "news",
 "cause": "News",
 "effect": 1,
 "effects": {
-"Imperial Brands Plc": 1,
-"Altria Group": 1
+"Imperial Brands Plc": 1
 }
 },
 {
@@ -1255,17 +1383,13 @@
 "time": "2026-12-16T15:02:31Z",
 "seen": "2026-12-16T15:06:19Z",
 "companies": [
-"Alphabet",
-"Alphabet Pref B",
-"Alphabet Pref A"
+"Alphabet"
 ],
 "kind": "news",
 "cause": "News",
 "effect": 0,
 "effects": {
-"Alphabet": 0,
-"Alphabet Pref B": 0,
-"Alphabet Pref A": 0
+"Alphabet": 0
 }
 },
 {
@@ -1316,15 +1440,11 @@
 "sourceId": "placera-wire",
 "time": "2026-12-16T15:01:58Z",
 "seen": "2026-12-16T15:06:19Z",
-"companies": [
-"SKF B"
-],
+"companies": [],
 "kind": "news",
 "cause": "Deal or takeover",
 "effect": 0,
-"effects": {
-"SKF B": 0
-}
+"effects": {}
 },
 {
 "id": "6d54410c5569",
@@ -6722,82 +6842,6 @@
 "effect": 1,
 "effects": {
 "Nvidia": 1
-}
-},
-{
-"id": "15cff6d07208",
-"title": "MEDICARE-PROGRAM KRÄVER MER INFO, AKTIEN NED",
-"url": "https://www.placera.se/telegram/devyser-diagnostics-medicare-program-kraver-mer-info-aktien-ned-20261216",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-16T09:36:20Z",
-"seen": "2026-12-16T09:52:09Z",
-"companies": [
-"Devyser Diagnostics"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Devyser Diagnostics": 0
-}
-},
-{
-"id": "a5196382cb5d",
-"title": "Hemnet och Truecaller åker ur Large Cap",
-"url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPeFRuRjhUdFd1MXItRlBxTC0wUWNFRHR2RkYzNnRoOVE2WVJSbFFuNkswZkl2TzdKY0pvNUhuUmxFTkUxV0JZN3lPU19NMHB5cUFVZEc1NVJQRUtFWVZuVy10UFgyR3h2VWgta1BUTjBZdzZ1R1k0T0NvMHg4OVJNeXpB?oc=5",
-"source": "Affärsvärlden",
-"sourceId": "gnews-market",
-"time": "2026-12-16T09:35:31Z",
-"seen": "2026-12-16T09:41:57Z",
-"companies": [
-"Truecaller B",
-"Hemnet"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Truecaller B": 0,
-"Hemnet": 0
-}
-},
-{
-"id": "79666355d921",
-"title": "Fastpartner säljer logistikfastighet i Haninge för 270 miljoner kronor",
-"url": "https://www.placera.se/telegram/fastpartner-fastpartner-saljer-logistikfastighet-i-haninge-for-270-miljoner-kronor-20261216",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-16T09:34:47Z",
-"seen": "2026-12-16T09:41:57Z",
-"companies": [
-"Fastpartner",
-"Fastpartner D"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Fastpartner": 0,
-"Fastpartner D": 0
-}
-},
-{
-"id": "096fae108657",
-"title": "Devyser får begäran om kompletterande information från MolDX",
-"url": "https://www.placera.se/telegram/devyser-diagnostics-devyser-far-begaran-om-kompletterande-information-fran-moldx-20261216",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-16T09:34:12Z",
-"seen": "2026-12-16T09:41:57Z",
-"companies": [
-"Devyser Diagnostics"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Devyser Diagnostics": 0
 }
 }
 ],
