@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-16T18:37:25Z",
+"updated": "2026-12-16T18:42:17Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -8,14 +8,52 @@
 "affarsvarlden": "HTTPError: HTTP Error 404: Not Found (https://www.affarsvarlden.se/rss)",
 "borsvarlden": "HTTPError: HTTP Error 404: Not Found (https://borsvarlden.com/feed.xml)",
 "gnews-ratings": "ok 10 from https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-target": "ok 12 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-target": "ok 11 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-upgrade": "ok 9 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-cover": "ok 10 from https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-market": "ok 44 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-market": "ok 42 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
-"yahoo": "ok 19"
+"yahoo": "ok 19",
+"fi-insiders": "ok 50",
+"fi-shorts": "ok 331"
 },
 "news": [
+{
+"id": "caf99e829b2d",
+"title": "Nvidia stock is down 42%: Can it stage a comeback?",
+"url": "https://finance.yahoo.com/video/nvidia-stock-is-down-42-can-it-stage-a-comeback-183332548.html?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-16T18:33:32Z",
+"seen": "2026-12-16T18:42:17Z",
+"companies": [
+"Nvidia"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Nvidia": 0
+}
+},
+{
+"id": "10106435bdbe",
+"title": "NY attorney general probing Nvidia over Jensen Huang, Megaspeed",
+"url": "https://www.cbsnews.com/news/nvidia-jensen-huang-megaspeed-new-york-investigation/?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-16T18:16:49Z",
+"seen": "2026-12-16T18:42:17Z",
+"companies": [
+"Nvidia"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Nvidia": 0
+}
+},
 {
 "id": "01b24ed10837",
 "title": "AG Letitia James launches state probe of Nvidia board, Huang",
@@ -1077,15 +1115,13 @@
 "time": "2026-12-16T16:10:16Z",
 "seen": "2026-12-16T16:26:47Z",
 "companies": [
-"Imperial Brands Plc",
-"Altria Group"
+"Imperial Brands Plc"
 ],
 "kind": "news",
 "cause": "News",
 "effect": 1,
 "effects": {
-"Imperial Brands Plc": 1,
-"Altria Group": 1
+"Imperial Brands Plc": 1
 }
 },
 {
@@ -2105,17 +2141,13 @@
 "time": "2026-12-16T15:02:31Z",
 "seen": "2026-12-16T15:06:19Z",
 "companies": [
-"Alphabet",
-"Alphabet Pref B",
-"Alphabet Pref A"
+"Alphabet"
 ],
 "kind": "news",
 "cause": "News",
 "effect": 0,
 "effects": {
-"Alphabet": 0,
-"Alphabet Pref B": 0,
-"Alphabet Pref A": 0
+"Alphabet": 0
 }
 },
 {
@@ -2166,15 +2198,11 @@
 "sourceId": "placera-wire",
 "time": "2026-12-16T15:01:58Z",
 "seen": "2026-12-16T15:06:19Z",
-"companies": [
-"SKF B"
-],
+"companies": [],
 "kind": "news",
 "cause": "Deal or takeover",
 "effect": 0,
-"effects": {
-"SKF B": 0
-}
+"effects": {}
 },
 {
 "id": "6d54410c5569",
@@ -6875,38 +6903,6 @@
 "Nordea": 1,
 "Swedbank A": 1
 }
-},
-{
-"id": "a49c31815a57",
-"title": "Pareto: Överreaktion i Devyser efter försenad MolDX-process",
-"url": "https://www.placera.se/telegram/devyser-diagnostics-pareto-overreaktion-i-devyser-efter-forsenad-moldx-process-20261216",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-16T10:16:44Z",
-"seen": "2026-12-16T10:39:29Z",
-"companies": [
-"Devyser Diagnostics"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Devyser Diagnostics": 0
-}
-},
-{
-"id": "31354a1541f1",
-"title": "SVENSKA RÄNTOR NED, KRONAN TAPPAR",
-"url": "https://www.placera.se/telegram/rantor-valutor-svenska-rantor-ned-kronan-tappar-20261216",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-16T10:14:08Z",
-"seen": "2026-12-16T10:39:29Z",
-"companies": [],
-"kind": "news",
-"cause": "Share move",
-"effect": -1,
-"effects": {}
 }
 ],
 "ratings": [
@@ -22699,6 +22695,6 @@
 "sell": 0
 }
 },
-"fiAt": "2026-12-16T18:28:02Z",
+"fiAt": "2026-12-16T18:42:17Z",
 "checked": "2026-12-16T18:00:00Z"
 }
