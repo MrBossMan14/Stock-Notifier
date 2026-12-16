@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-16T05:36:28Z",
+"updated": "2026-12-16T05:41:21Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -10,12 +10,51 @@
 "gnews-ratings": "ok 10 from https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-target": "ok 9 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-upgrade": "ok 10 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-cover": "ok 10 from https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-cover": "ok 9 from https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-market": "ok 32 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
 "yahoo": "ok 19"
 },
 "news": [
+{
+"id": "94e541de4f36",
+"title": "Klarna ska betala 16 miljoner dollar i USA-förlikning över vilseledande marknadsföring",
+"url": "https://www.placera.se/telegram/klarna-klarna-ska-betala-16-miljoner-dollar-i-usa-forlikning-over-vilseledande-marknadsforing-20261216",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-16T05:38:41Z",
+"seen": "2026-12-16T05:41:21Z",
+"companies": [
+"Flat Capital",
+"Klarna Group"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Flat Capital": 0,
+"Klarna Group": 0
+}
+},
+{
+"id": "d58f4a998f33",
+"title": "DNB Carnegie sänker riktkursen för HMS Networks till 615 kronor (654), upprepar köp",
+"url": "https://www.placera.se/telegram/hms-networks-dnb-carnegie-sanker-riktkursen-for-hms-networks-till-615-kronor-654-upprepar-kop-20261216",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-16T05:35:40Z",
+"seen": "2026-12-16T05:41:21Z",
+"companies": [
+"HMS Networks"
+],
+"summary": "DNB Carnegie lowered its HMS Networks target to 615 kr from 654 kr but still says buy.",
+"kind": "rating",
+"cause": "Analyst rating",
+"effect": -1,
+"effects": {
+"HMS Networks": -1
+}
+},
 {
 "id": "deb30d071746",
 "title": "Handelsbanken höjer Orkla till köp (behåll), riktkurs 127 norska kronor (105)",
@@ -7038,44 +7077,6 @@
 "effects": {
 "Microsoft": 0
 }
-},
-{
-"id": "17a30dd72cc7",
-"title": "Meta's $299 Muse Charm Is a Bet Against Apple's App Store",
-"url": "https://www.fool.com/investing/2026/12/15/meta-usd299-muse-charm-is-a-bet-against-apple-app-store/?.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-15T11:50:02Z",
-"seen": "2026-12-15T12:18:50Z",
-"companies": [
-"Apple",
-"Meta"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Apple": 0,
-"Meta": 0
-}
-},
-{
-"id": "728a3c86b550",
-"title": "SER JUSTERAT RESULTAT PER AKTIE 2:70-2:90 USD FÖR 2027 (EST 2:94)",
-"url": "https://www.placera.se/telegram/pfizer-ser-justerat-resultat-per-aktie-2-70-2-90-usd-for-2027-est-2-94-20261215",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-15T11:49:37Z",
-"seen": "2026-12-15T12:18:50Z",
-"companies": [
-"Pfizer"
-],
-"kind": "news",
-"cause": "Quarterly report",
-"effect": 0,
-"effects": {
-"Pfizer": 0
-}
 }
 ],
 "ratings": [
@@ -7168,6 +7169,21 @@
 "summary": "SEB raised its Swedbank target to 475 kr from 470 kr and still says buy. The share is at 391 kr, 21% below the target.",
 "source": "Placera (Finwire)",
 "url": "https://www.placera.se/telegram/swedbank-seb-hojer-riktkursen-for-swedbank-till-475-kronor-470-upprepar-kop-20261216"
+},
+{
+"id": "2dd21f1fbc4d",
+"name": "HMS Networks",
+"symbol": "",
+"known": false,
+"firm": "DNB Carnegie",
+"kind": "buy",
+"action": "target_down",
+"rating": "repeats",
+"target": "615 kr",
+"date": "2026-12-16",
+"summary": "DNB Carnegie lowered its HMS Networks target to 615 kr from 654 kr but still says buy.",
+"source": "Placera (Finwire)",
+"url": "https://www.placera.se/telegram/hms-networks-dnb-carnegie-sanker-riktkursen-for-hms-networks-till-615-kronor-654-upprepar-kop-20261216"
 },
 {
 "id": "cb28e2613ebb",
@@ -20687,6 +20703,11 @@
 "sell": 0
 },
 "Oracle": {
+"buy": 1,
+"hold": 0,
+"sell": 0
+},
+"HMS Networks": {
 "buy": 1,
 "hold": 0,
 "sell": 0
