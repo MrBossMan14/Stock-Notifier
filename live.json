@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-16T11:50:12Z",
+"updated": "2026-12-16T11:55:23Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -9,15 +9,69 @@
 "borsvarlden": "HTTPError: HTTP Error 404: Not Found (https://borsvarlden.com/feed.xml)",
 "gnews-ratings": "ok 10 from https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-target": "ok 12 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-upgrade": "ok 10 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-upgrade": "ok 9 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-cover": "ok 10 from https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-market": "ok 42 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-market": "ok 40 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
-"yahoo": "ok 16",
-"fi-insiders": "TimeoutError: The read operation timed out",
-"fi-shorts": "ok 331"
+"yahoo": "ok 16"
 },
 "news": [
+{
+"id": "ef9ac0f21ba7",
+"title": "Volvo Cars backar på sur börs",
+"url": "https://www.placera.se/nyheter/volvo-cars-backar-pa-sur-bors-2026-12-16",
+"source": "Placera",
+"sourceId": "placera",
+"time": "2026-12-16T11:52:46Z",
+"seen": "2026-12-16T11:55:23Z",
+"companies": [
+"Volvo A"
+],
+"kind": "news",
+"cause": "Share move",
+"effect": -1,
+"effects": {
+"Volvo A": -1
+}
+},
+{
+"id": "af3976d1ac59",
+"title": "SKAGEN Focus ökade 2,91 procent i november - ökade innehavet i Renault",
+"url": "https://www.placera.se/telegram/skagen-focus-a-skagen-focus-okade-2-91-procent-i-november-okade-innehavet-i-renault-20261216",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-16T11:51:00Z",
+"seen": "2026-12-16T11:55:23Z",
+"companies": [
+"SKAGEN Focus A"
+],
+"kind": "news",
+"cause": "News",
+"effect": 1,
+"effects": {
+"SKAGEN Focus A": 1
+}
+},
+{
+"id": "f754451f88bd",
+"title": "Coinbase lanserar aktieterminer för amerikanska kunder med handel dygnet runt",
+"url": "https://www.placera.se/telegram/coinbase-global-coinbase-lanserar-aktieterminer-for-amerikanska-kunder-med-handel-dygnet-runt-20261216",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-16T11:50:19Z",
+"seen": "2026-12-16T11:55:23Z",
+"companies": [
+"Coinbase",
+"Coinbase Global"
+],
+"kind": "news",
+"cause": "Approval or launch",
+"effect": 1,
+"effects": {
+"Coinbase": 1,
+"Coinbase Global": 1
+}
+},
 {
 "id": "9c414c7e351f",
 "title": "Merck uppnår samtliga primära och centrala sekundära mål i fas 3-studie",
@@ -34,6 +88,24 @@
 "effect": 0,
 "effects": {
 "Merck \\u0026 Co": 0
+}
+},
+{
+"id": "42880b3c0fd1",
+"title": "Dow Jones Futures: Techs Signal Another Strong Open, What Could Go Wrong? Anthropic, Nvidia Rising",
+"url": "https://finance.yahoo.com/m/b6d32695-5725-3fdd-affc-b5d61500670b/dow-jones-futures%3A-techs.html?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-16T11:45:02Z",
+"seen": "2026-12-16T11:55:23Z",
+"companies": [
+"Nvidia"
+],
+"kind": "news",
+"cause": "News",
+"effect": 1,
+"effects": {
+"Nvidia": 1
 }
 },
 {
@@ -55,6 +127,24 @@
 }
 },
 {
+"id": "acc0d339e75d",
+"title": "BEGRÄNSAD NEDSIDA I USA-FÖRSENING",
+"url": "https://www.placera.se/telegram/devyser-diagnostics-begransad-nedsida-i-usa-forsening-dnb-carnegie-20261216",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-16T11:39:27Z",
+"seen": "2026-12-16T11:55:23Z",
+"companies": [
+"Devyser Diagnostics"
+],
+"kind": "news",
+"cause": "Analyst view",
+"effect": 0,
+"effects": {
+"Devyser Diagnostics": 0
+}
+},
+{
 "id": "83e063a2c3ef",
 "title": "USA:s senat begär underrättelser om misstänkt tekniköverföring till Kina",
 "url": "https://www.placera.se/telegram/nvidia-usa-s-senat-begar-underrattelser-om-misstankt-teknikoverforing-till-kina-20261216",
@@ -73,6 +163,20 @@
 "Alibaba Group": 0,
 "Nvidia": 0
 }
+},
+{
+"id": "bfa52cfafed3",
+"title": "HÖGRE OLJEPRISER, LÄGRE ÄDELMETALLER",
+"url": "https://www.placera.se/telegram/ravaror-hogre-oljepriser-lagre-adelmetaller-tabell-20261216",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-16T11:35:53Z",
+"seen": "2026-12-16T11:55:23Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {}
 },
 {
 "id": "cab1faafd204",
@@ -6618,119 +6722,6 @@
 "cause": "Share move",
 "effect": -1,
 "effects": {}
-},
-{
-"id": "c3bcbbcf2d6e",
-"title": "ABG Sundal Collier höjer HMS Networks till köp (behåll), riktkurs 560 kronor",
-"url": "https://www.placera.se/telegram/hms-networks-abg-sundal-collier-hojer-hms-networks-till-kop-behall-riktkurs-560-kronor-bn-20261216",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-16T05:48:31Z",
-"seen": "2026-12-16T05:51:19Z",
-"companies": [
-"HMS Networks"
-],
-"summary": "ABG Sundal Collier upgraded HMS Networks to buy (from hold), target 560 kr.",
-"kind": "rating",
-"cause": "Analyst rating",
-"effect": 1,
-"effects": {
-"HMS Networks": 1
-}
-},
-{
-"id": "e5245c15ac08",
-"title": "Becton Dickinson utser Karim Mansour till Europachef",
-"url": "https://www.placera.se/telegram/becton-dickinson-co-becton-dickinson-utser-karim-mansour-till-europachef-20261216",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-16T05:45:59Z",
-"seen": "2026-12-16T05:51:19Z",
-"companies": [
-"Becton Dickinson \\u0026 Co"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Becton Dickinson \\u0026 Co": 0
-}
-},
-{
-"id": "b2c968b24932",
-"title": "Double Bond Pharma flaggar för ändrade ägarförhållanden efter emission",
-"url": "https://www.placera.se/telegram/double-bond-pharmaceutical-double-bond-pharma-flaggar-for-andrade-agarforhallanden-efter-emission-20261216",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-16T05:45:07Z",
-"seen": "2026-12-16T05:51:19Z",
-"companies": [
-"Double Bond Pharmaceutical"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Double Bond Pharmaceutical": 0
-}
-},
-{
-"id": "2aa180aa7269",
-"title": "Sobi och Pfizer förlänger tillverkningsavtal till 2035",
-"url": "https://www.placera.se/telegram/swedish-orphan-biovitrum-sobi-och-pfizer-forlanger-tillverkningsavtal-till-2035-20261216",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-16T05:43:59Z",
-"seen": "2026-12-16T05:46:14Z",
-"companies": [
-"Sobi",
-"Pfizer",
-"Swedish Orphan Biovitrum"
-],
-"kind": "news",
-"cause": "New order",
-"effect": 1,
-"effects": {
-"Sobi": 1,
-"Pfizer": 1,
-"Swedish Orphan Biovitrum": 1
-}
-},
-{
-"id": "64c44e8d6bbe",
-"title": "Jensen Huang's Affairs With Foreign Women Spark 'Blackmail' Fears in Congress as Nvidia Defends His Testimony",
-"url": "https://finance.yahoo.com/markets/stocks/articles/jensen-huangs-affairs-foreign-women-054359043.html?.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-16T05:43:59Z",
-"seen": "2026-12-16T06:53:26Z",
-"companies": [
-"Nvidia"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Nvidia": 0
-}
-},
-{
-"id": "f9df6feb7143",
-"title": "Airbus expanderar anläggning i North Carolina – skapar 300 arbetstillfällen",
-"url": "https://www.placera.se/telegram/airbus-airbus-expanderar-anlaggning-i-north-carolina-skapar-300-arbetstillfallen-20261216",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-16T05:41:59Z",
-"seen": "2026-12-16T05:46:14Z",
-"companies": [
-"Airbus"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Airbus": 0
-}
 }
 ],
 "ratings": [
