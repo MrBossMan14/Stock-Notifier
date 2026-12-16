@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-16T18:28:02Z",
+"updated": "2026-12-16T18:37:25Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -8,16 +8,32 @@
 "affarsvarlden": "HTTPError: HTTP Error 404: Not Found (https://www.affarsvarlden.se/rss)",
 "borsvarlden": "HTTPError: HTTP Error 404: Not Found (https://borsvarlden.com/feed.xml)",
 "gnews-ratings": "ok 10 from https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-target": "ok 11 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-target": "ok 12 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-upgrade": "ok 9 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-cover": "ok 9 from https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-market": "ok 43 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-cover": "ok 10 from https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-market": "ok 44 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
-"yahoo": "ok 19",
-"fi-insiders": "ok 50",
-"fi-shorts": "ok 331"
+"yahoo": "ok 19"
 },
 "news": [
+{
+"id": "01b24ed10837",
+"title": "AG Letitia James launches state probe of Nvidia board, Huang",
+"url": "https://www.nydailynews.com/2026/12/16/letitia-james-nvidia-board-jensen-huang/?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-16T18:16:00Z",
+"seen": "2026-12-16T18:37:25Z",
+"companies": [
+"Nvidia"
+],
+"kind": "news",
+"cause": "Legal or probe",
+"effect": -1,
+"effects": {
+"Nvidia": -1
+}
+},
 {
 "id": "254df5bf87d4",
 "title": "Billionaire Warren Stephens’ Stephens Inc. Reported a $9.1 Billion 13F Portfolio Across 1,319 Positions, With Apple on Top",
@@ -52,6 +68,42 @@
 "effect": 0,
 "effects": {
 "Apple": 0
+}
+},
+{
+"id": "a15ef9792bf7",
+"title": "Tesla’s US Sales Set To Fall 10% In 2026, Toyota To Close Gap On GM, Cox Automotive Says",
+"url": "https://stocktwits.com/news-articles/markets/equity/tesla-s-us-sales-set-to-fall-10-in-2026-toyota-to-close-gap-on-gm-cox-automotive-says/cNdGKLyRaTM?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-16T18:09:54Z",
+"seen": "2026-12-16T18:37:25Z",
+"companies": [
+"Tesla"
+],
+"kind": "news",
+"cause": "Share move",
+"effect": -1,
+"effects": {
+"Tesla": -1
+}
+},
+{
+"id": "bd622f0b132d",
+"title": "Micron Stock Soars After Apple Deal Promises Billions in Memory Chip Orders",
+"url": "https://finance.yahoo.com/markets/stocks/articles/micron-stock-soars-apple-deal-180804930.html?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-16T18:08:04Z",
+"seen": "2026-12-16T18:37:25Z",
+"companies": [
+"Apple"
+],
+"kind": "news",
+"cause": "New order",
+"effect": 1,
+"effects": {
+"Apple": 1
 }
 },
 {
@@ -1025,13 +1077,15 @@
 "time": "2026-12-16T16:10:16Z",
 "seen": "2026-12-16T16:26:47Z",
 "companies": [
-"Imperial Brands Plc"
+"Imperial Brands Plc",
+"Altria Group"
 ],
 "kind": "news",
 "cause": "News",
 "effect": 1,
 "effects": {
-"Imperial Brands Plc": 1
+"Imperial Brands Plc": 1,
+"Altria Group": 1
 }
 },
 {
@@ -2051,13 +2105,17 @@
 "time": "2026-12-16T15:02:31Z",
 "seen": "2026-12-16T15:06:19Z",
 "companies": [
-"Alphabet"
+"Alphabet",
+"Alphabet Pref B",
+"Alphabet Pref A"
 ],
 "kind": "news",
 "cause": "News",
 "effect": 0,
 "effects": {
-"Alphabet": 0
+"Alphabet": 0,
+"Alphabet Pref B": 0,
+"Alphabet Pref A": 0
 }
 },
 {
@@ -2108,11 +2166,15 @@
 "sourceId": "placera-wire",
 "time": "2026-12-16T15:01:58Z",
 "seen": "2026-12-16T15:06:19Z",
-"companies": [],
+"companies": [
+"SKF B"
+],
 "kind": "news",
 "cause": "Deal or takeover",
 "effect": 0,
-"effects": {}
+"effects": {
+"SKF B": 0
+}
 },
 {
 "id": "6d54410c5569",
@@ -6843,52 +6905,6 @@
 "companies": [],
 "kind": "news",
 "cause": "Share move",
-"effect": -1,
-"effects": {}
-},
-{
-"id": "c67fc7dff9da",
-"title": "SNS presenterar ett tjugotal förslag för att höja svensk produktivitet",
-"url": "https://www.placera.se/telegram/sns-presenterar-ett-tjugotal-forslag-for-att-hoja-svensk-produktivitet-20261216",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-16T10:12:26Z",
-"seen": "2026-12-16T10:39:29Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": 1,
-"effects": {}
-},
-{
-"id": "5295ac289f50",
-"title": "Market Chatter: Nvidia Faces New York Probe Into Huang's Relationships, Megaspeed Business Dealings",
-"url": "https://finance.yahoo.com/markets/stocks/articles/market-chatter-nvidia-faces-york-101041739.html?.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-16T10:10:41Z",
-"seen": "2026-12-16T10:39:29Z",
-"companies": [
-"Nvidia"
-],
-"kind": "news",
-"cause": "Legal or probe",
-"effect": -1,
-"effects": {
-"Nvidia": -1
-}
-},
-{
-"id": "9ec2be6ace0c",
-"title": "Tingsrätten avvisar obligationsinnehavares talan mot Ilija Batljan Invest",
-"url": "https://www.placera.se/telegram/tingsratten-avvisar-obligationsinnehavares-talan-mot-ilija-batljan-invest-20261216",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-16T10:09:08Z",
-"seen": "2026-12-16T10:12:11Z",
-"companies": [],
-"kind": "news",
-"cause": "Legal or probe",
 "effect": -1,
 "effects": {}
 }
