@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-16T03:31:43Z",
+"updated": "2026-12-16T03:46:32Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -8,7 +8,7 @@
 "affarsvarlden": "HTTPError: HTTP Error 404: Not Found (https://www.affarsvarlden.se/rss)",
 "borsvarlden": "HTTPError: HTTP Error 404: Not Found (https://borsvarlden.com/feed.xml)",
 "gnews-ratings": "ok 12 from https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-target": "ok 11 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-target": "ok 10 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-upgrade": "ok 9 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-cover": "ok 10 from https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-market": "ok 35 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
@@ -18,6 +18,24 @@
 "fi-shorts": "ok 331"
 },
 "news": [
+{
+"id": "ec4bdec9675d",
+"title": "Dow Jones Futures Rise, Techs Jump After Dow, Nvidia Hit New Lows; Anthropic, SpaceX, Cloudflare Lead",
+"url": "https://finance.yahoo.com/m/b6d32695-5725-3fdd-affc-b5d61500670b/dow-jones-futures-rise%2C-techs.html?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-16T03:37:16Z",
+"seen": "2026-12-16T03:46:32Z",
+"companies": [
+"Nvidia"
+],
+"kind": "news",
+"cause": "Share move",
+"effect": 1,
+"effects": {
+"Nvidia": 1
+}
+},
 {
 "id": "575f6440d044",
 "title": "Amazon & Meta shares could rise before their free cash flow rebounds",
@@ -1302,11 +1320,45 @@
 "sourceId": "placera-wire",
 "time": "2026-12-15T18:34:00Z",
 "seen": "2026-12-15T18:51:31Z",
-"companies": [],
+"companies": [
+"Meta Platforms",
+"Merck \\u0026 Co",
+"Broadcom",
+"Oracle",
+"Microsoft",
+"Anthropic",
+"American Express",
+"Tesla",
+"Nvidia",
+"Alphabet Pref A",
+"Alphabet",
+"Anthropic PBC",
+"Amazon",
+"Apple",
+"Pfizer",
+"Alphabet Pref B"
+],
 "kind": "news",
 "cause": "News",
 "effect": 0,
-"effects": {}
+"effects": {
+"Meta Platforms": 0,
+"Merck \\u0026 Co": 0,
+"Broadcom": 0,
+"Oracle": 0,
+"Microsoft": 0,
+"Anthropic": 0,
+"American Express": 0,
+"Tesla": 0,
+"Nvidia": 0,
+"Alphabet Pref A": 0,
+"Alphabet": 0,
+"Anthropic PBC": 0,
+"Amazon": 0,
+"Apple": 0,
+"Pfizer": 0,
+"Alphabet Pref B": 0
+}
 },
 {
 "id": "8474789e4b38",
@@ -1668,11 +1720,15 @@
 "sourceId": "placera-wire",
 "time": "2026-12-15T17:23:52Z",
 "seen": "2026-12-15T17:38:46Z",
-"companies": [],
+"companies": [
+"Volvo Car B"
+],
 "kind": "news",
 "cause": "News",
 "effect": 0,
-"effects": {}
+"effects": {
+"Volvo Car B": 0
+}
 },
 {
 "id": "abf703ed53aa",
@@ -2197,6 +2253,7 @@
 "Swedencare",
 "Camurus",
 "Atlas Copco A",
+"Volvo Car B",
 "EQT",
 "Besqab",
 "Thule",
@@ -2217,6 +2274,7 @@
 "Swedencare": -1,
 "Camurus": -1,
 "Atlas Copco A": -1,
+"Volvo Car B": -1,
 "EQT": -1,
 "Besqab": -1,
 "Thule": -1,
@@ -2455,13 +2513,15 @@
 "time": "2026-12-15T16:09:40Z",
 "seen": "2026-12-15T16:15:04Z",
 "companies": [
-"Volvo A"
+"Volvo A",
+"Volvo Car B"
 ],
 "kind": "news",
 "cause": "News",
 "effect": 0,
 "effects": {
-"Volvo A": 0
+"Volvo A": 0,
+"Volvo Car B": 0
 }
 },
 {
@@ -2540,11 +2600,15 @@
 "sourceId": "placera-wire",
 "time": "2026-12-15T15:57:17Z",
 "seen": "2026-12-15T16:15:04Z",
-"companies": [],
+"companies": [
+"Volvo Car B"
+],
 "kind": "news",
 "cause": "News",
 "effect": 0,
-"effects": {}
+"effects": {
+"Volvo Car B": 0
+}
 },
 {
 "id": "c06af45966e1",
@@ -2776,11 +2840,15 @@
 "sourceId": "placera-wire",
 "time": "2026-12-15T15:34:54Z",
 "seen": "2026-12-15T15:59:40Z",
-"companies": [],
+"companies": [
+"Elon"
+],
 "kind": "news",
 "cause": "News",
 "effect": 0,
-"effects": {}
+"effects": {
+"Elon": 0
+}
 },
 {
 "id": "8bf229e0750b",
@@ -2844,11 +2912,15 @@
 "sourceId": "placera-wire",
 "time": "2026-12-15T15:29:53Z",
 "seen": "2026-12-15T15:59:40Z",
-"companies": [],
+"companies": [
+"Guldbrev"
+],
 "kind": "news",
 "cause": "Quarterly report",
 "effect": 0,
-"effects": {}
+"effects": {
+"Guldbrev": 0
+}
 },
 {
 "id": "1468e777855b",
@@ -2872,11 +2944,15 @@
 "sourceId": "placera-wire",
 "time": "2026-12-15T15:28:21Z",
 "seen": "2026-12-15T15:59:40Z",
-"companies": [],
+"companies": [
+"Guldbrev"
+],
 "kind": "news",
 "cause": "Quarterly report",
 "effect": 0,
-"effects": {}
+"effects": {
+"Guldbrev": 0
+}
 },
 {
 "id": "bebb0b776d09",
@@ -2991,13 +3067,15 @@
 "time": "2026-12-15T15:13:11Z",
 "seen": "2026-12-15T15:59:40Z",
 "companies": [
-"Volvo A"
+"Volvo A",
+"Volvo Car B"
 ],
 "kind": "news",
 "cause": "News",
 "effect": 1,
 "effects": {
-"Volvo A": 1
+"Volvo A": 1,
+"Volvo Car B": 1
 }
 },
 {
@@ -7120,24 +7198,6 @@
 ],
 "summary": "Goldman Sachs cut Birkenstock to neutral (from buy), target 32 USD (was 55 USD).",
 "kind": "rating"
-},
-{
-"id": "56e5c96b4715",
-"title": "SÄLJER INNEHAVET I VOPY, INGEN RESULTATPÅVERKAN",
-"url": "https://www.placera.se/telegram/front-ventures-saljer-innehavet-i-vopy-ingen-resultatpaverkan-20261215",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-15T10:14:47Z",
-"seen": "2026-12-15T10:33:28Z",
-"companies": [
-"Front Ventures B"
-],
-"kind": "news",
-"cause": "Quarterly report",
-"effect": 0,
-"effects": {
-"Front Ventures B": 0
-}
 }
 ],
 "ratings": [
@@ -15754,20 +15814,6 @@
 }
 ],
 "shorts": {
-"Hansa Biopharma": {
-"pct": 4.63,
-"date": "2026-12-15",
-"issuer": "Hansa Biopharma AB",
-"prev": 4.72,
-"changed": "2026-12-16"
-},
-"Saab B": {
-"pct": 1.69,
-"date": "2026-12-15",
-"issuer": "SAAB Aktiebolag",
-"prev": 1.79,
-"changed": "2026-12-16"
-},
 "Tobii": {
 "pct": 3.93,
 "date": "2026-12-15",
@@ -16164,6 +16210,13 @@
 "issuer": "Hoist Finance AB (publ)",
 "prev": 1.09,
 "changed": "2026-12-15"
+},
+"Hansa Biopharma": {
+"pct": 4.72,
+"date": "2026-12-14",
+"issuer": "Hansa Biopharma AB",
+"prev": 4.63,
+"changed": "2026-12-16"
 },
 "Sagax B": {
 "pct": 2.37,
@@ -16687,6 +16740,13 @@
 "issuer": "Skandinaviska Enskilda Banken AB",
 "prev": 1.22,
 "changed": "2026-12-14"
+},
+"Saab B": {
+"pct": 1.79,
+"date": "2026-12-10",
+"issuer": "SAAB Aktiebolag",
+"prev": 1.69,
+"changed": "2026-12-16"
 },
 "Nolato B": {
 "pct": 0.81,
@@ -17941,6 +18001,22 @@
 }
 },
 "shortChanges": [
+{
+"id": "8aa09ca692d4",
+"name": "Saab B",
+"from": 1.69,
+"to": 1.79,
+"date": "2026-12-10",
+"seen": "2026-12-16T03:46:32Z"
+},
+{
+"id": "df690c6d69c2",
+"name": "Hansa Biopharma",
+"from": 4.63,
+"to": 4.72,
+"date": "2026-12-14",
+"seen": "2026-12-16T03:46:32Z"
+},
 {
 "id": "d2440d08a381",
 "name": "Saab B",
@@ -20324,22 +20400,6 @@
 "to": 1.3,
 "date": "2026-12-08",
 "seen": "2026-12-14T23:23:12Z"
-},
-{
-"id": "e646e9114655",
-"name": "Sagax B",
-"from": 0.55,
-"to": 2.47,
-"date": "2026-11-30",
-"seen": "2026-12-14T23:23:12Z"
-},
-{
-"id": "ad5e30897729",
-"name": "Hoist Finance",
-"from": 1.33,
-"to": 1.09,
-"date": "2026-12-03",
-"seen": "2026-12-14T23:23:12Z"
 }
 ],
 "analystCounts": {
@@ -20849,6 +20909,6 @@
 "sell": 0
 }
 },
-"fiAt": "2026-12-16T03:31:43Z",
+"fiAt": "2026-12-16T03:46:32Z",
 "checked": "2026-12-16T03:00:00Z"
 }
