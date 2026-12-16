@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-16T20:11:54Z",
+"updated": "2026-12-16T20:16:46Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -11,11 +11,31 @@
 "gnews-target": "ok 12 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-upgrade": "ok 9 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-cover": "ok 10 from https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-market": "ok 41 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-market": "ok 42 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
-"yahoo": "ok 18"
+"yahoo": "ok 17",
+"fi-insiders": "ok 50",
+"fi-shorts": "ok 331"
 },
 "news": [
+{
+"id": "a00a4e12bd28",
+"title": "Nvidia shareholders face their next big test on Dec. 17",
+"url": "https://www.thestreet.com/investing/stocks/nvidia-shareholders-face-their-next-big-test-on-dec-17?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-16T20:13:00Z",
+"seen": "2026-12-16T20:16:46Z",
+"companies": [
+"Nvidia"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Nvidia": 0
+}
+},
 {
 "id": "e7cb9d1cecf0",
 "title": "Stilla öppning väntas på Stockholmsbörsen",
@@ -6943,20 +6963,6 @@
 "effects": {
 "Nanexa": 0
 }
-},
-{
-"id": "355be61846ea",
-"title": "Europa satsar 260 miljoner euro på självständigt rymdprogram",
-"url": "https://www.placera.se/telegram/europa-satsar-260-miljoner-euro-pa-sjalvstandigt-rymdprogram-20261216",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-16T10:54:27Z",
-"seen": "2026-12-16T10:59:40Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {}
 }
 ],
 "ratings": [
@@ -9042,6 +9048,26 @@
 }
 ],
 "insiders": [
+{
+"id": "A004E6461",
+"published": "2026-12-16",
+"company": "Nordisk Bergteknik AB (publ)",
+"person": "Göran Näsholm",
+"role": "chair",
+"related": false,
+"kind": "Förvärv",
+"action": "bought",
+"instrument": "Nordisk Bergteknik AB ser. B",
+"type": "Aktie",
+"date": "2026-12-16",
+"volume": 8455.0,
+"price": 7.7,
+"currency": "SEK",
+"amount": 65104,
+"status": "",
+"url": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Rapportsammanst%C3%A4llning/Index/A004E646-1?s%C3%B6kfunktion=Insyn",
+"name": "Nordisk Bergteknik"
+},
 {
 "id": "A004E6451",
 "published": "2026-12-16",
@@ -22769,6 +22795,6 @@
 "sell": 0
 }
 },
-"fiAt": "2026-12-16T19:59:07Z",
+"fiAt": "2026-12-16T20:16:46Z",
 "checked": "2026-12-16T20:00:00Z"
 }
