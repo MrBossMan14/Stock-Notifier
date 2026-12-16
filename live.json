@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-16T10:49:40Z",
+"updated": "2026-12-16T10:54:33Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -11,9 +11,11 @@
 "gnews-target": "ok 12 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-upgrade": "ok 10 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-cover": "ok 10 from https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-market": "ok 39 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-market": "ok 40 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
-"yahoo": "ok 20"
+"yahoo": "ok 20",
+"fi-insiders": "ok 50",
+"fi-shorts": "ok 331"
 },
 "news": [
 {
@@ -187,6 +189,20 @@
 "effects": {
 "Hemnet": 0
 }
+},
+{
+"id": "1bbd31d60d08",
+"title": "BOLAG SÖKER YTTERLIGARE STÖD FÖR BRÄNSLEKOSTNADER",
+"url": "https://www.placera.se/telegram/flyg-bolag-soker-ytterligare-stod-for-branslekostnader-20261216",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-16T10:34:48Z",
+"seen": "2026-12-16T10:54:33Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {}
 },
 {
 "id": "e9520cb2d914",
@@ -1693,8 +1709,7 @@
 "time": "2026-12-16T09:12:29Z",
 "seen": "2026-12-16T09:16:13Z",
 "companies": [
-"Anthropic",
-"Anthropic PBC"
+"Anthropic"
 ],
 "summary": "Piper Sandler started covering Anthropic with overweight, target 170 USD.",
 "kind": "rating"
@@ -3983,6 +3998,20 @@
 "effects": {
 "Nvidia": -1
 }
+},
+{
+"id": "69aeba911f86",
+"title": "USA-terminerna stiger efter tisdagens ras, AI-aktier repar sig",
+"url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOZ2UycFJRVWlpdGZOeW04c3pHOV9UVTREckIyOGpLeE9wc2JDWENrd1huMktWRHppMjBjVVhQRUYyLVNmMzh0RnpoaVktMDZoSU4wUGdKZU1abjNhakljenJOMDUwRV9fdnFCOFduVzZZWHFQTG9UTkNncDBtMFNPWE1LNXA5MEdReVJYYlZ5MWZjd2p4UDZOLQ?oc=5",
+"source": "https://morgonbladet.se/",
+"sourceId": "gnews-market",
+"time": "2026-12-16T07:26:24Z",
+"seen": "2026-12-16T10:54:33Z",
+"companies": [],
+"kind": "news",
+"cause": "Share move",
+"effect": 1,
+"effects": {}
 },
 {
 "id": "755487bc0d74",
@@ -6708,34 +6737,6 @@
 "cause": "New order",
 "effect": 1,
 "effects": {}
-},
-{
-"id": "c268bd8c88ef",
-"title": "Arbetslösheten i Sydkorea uppgick till 2,6 procent i november - väntat 2,5",
-"url": "https://www.placera.se/telegram/arbetslosheten-i-sydkorea-uppgick-till-2-6-procent-i-november-vantat-2-5-20261216",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-16T05:03:15Z",
-"seen": "2026-12-16T05:05:43Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {}
-},
-{
-"id": "830a1c162763",
-"title": "Bankjätten: Köplägen efter kraftiga kursfallen",
-"url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBuUmxSNkJrZGc2ZlNCTGxQSFpMbk1lQmVhV1oxbTVJV2pDUDNsd284NHpfdkc1dHdzSmwzM09NMnhRVGEzVDlhWFN6cUc4YWpqTUhHSktnYnR2ZXNWMkNYVXkzUWFaX2RSQ0M2LQ?oc=5",
-"source": "EFN",
-"sourceId": "gnews-market",
-"time": "2026-12-16T05:03:09Z",
-"seen": "2026-12-16T10:39:29Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {}
 }
 ],
 "ratings": [
@@ -8777,6 +8778,46 @@
 ],
 "insiders": [
 {
+"id": "A004E6101",
+"published": "2026-12-16",
+"company": "CANTARGIA AB",
+"person": "Patrik Renblad",
+"role": "CFO",
+"related": true,
+"kind": "Förvärv",
+"action": "bought",
+"instrument": "Cantargia AB",
+"type": "Aktie",
+"date": "2026-12-16",
+"volume": 52729.0,
+"price": 1.169,
+"currency": "SEK",
+"amount": 61640,
+"status": "",
+"url": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Rapportsammanst%C3%A4llning/Index/A004E610-1?s%C3%B6kfunktion=Insyn",
+"name": "Cantargia"
+},
+{
+"id": "A004E6151",
+"published": "2026-12-16",
+"company": "Sweden BuyersClub AB",
+"person": "Johan Rosenson",
+"role": "senior executive",
+"related": true,
+"kind": "Förvärv",
+"action": "bought",
+"instrument": "Sweden BuyersClub AB",
+"type": "Aktie",
+"date": "2026-12-16",
+"volume": 3000.0,
+"price": 6.9,
+"currency": "SEK",
+"amount": 20700,
+"status": "",
+"url": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Rapportsammanst%C3%A4llning/Index/A004E615-1?s%C3%B6kfunktion=Insyn",
+"name": "Sweden Buyersclub"
+},
+{
 "id": "A004E5851",
 "published": "2026-12-16",
 "company": "Absolent Air Care Group AB",
@@ -8795,6 +8836,126 @@
 "status": "",
 "url": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Rapportsammanst%C3%A4llning/Index/A004E585-1?s%C3%B6kfunktion=Insyn",
 "name": "Absolent Air Care"
+},
+{
+"id": "A004E6081",
+"published": "2026-12-16",
+"company": "Enity Holding AB (Publ)",
+"person": "Björn Lander",
+"role": "CEO",
+"related": false,
+"kind": "Interntransaktion – Förvärv",
+"action": "",
+"instrument": "Enity Holding AB (Publ)",
+"type": "Aktie",
+"date": "2026-12-15",
+"volume": 10559.0,
+"price": 83.3,
+"currency": "SEK",
+"amount": 879565,
+"status": "",
+"url": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Rapportsammanst%C3%A4llning/Index/A004E608-1?s%C3%B6kfunktion=Insyn",
+"name": "Enity"
+},
+{
+"id": "A004E6091",
+"published": "2026-12-16",
+"company": "Enity Holding AB (Publ)",
+"person": "Björn Lander",
+"role": "CEO",
+"related": true,
+"kind": "Interntransaktion – Avyttring",
+"action": "",
+"instrument": "Enity Holding AB (Publ)",
+"type": "Aktie",
+"date": "2026-12-15",
+"volume": 10559.0,
+"price": 83.3,
+"currency": "SEK",
+"amount": 879565,
+"status": "",
+"url": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Rapportsammanst%C3%A4llning/Index/A004E609-1?s%C3%B6kfunktion=Insyn",
+"name": "Enity"
+},
+{
+"id": "A004E6111",
+"published": "2026-12-16",
+"company": "NCC AB",
+"person": "Johan Lindqvist",
+"role": "insider",
+"related": false,
+"kind": "Förvärv",
+"action": "bought",
+"instrument": "NCC B",
+"type": "Aktie",
+"date": "2026-12-15",
+"volume": 1500.0,
+"price": 189.978067,
+"currency": "SEK",
+"amount": 284967,
+"status": "",
+"url": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Rapportsammanst%C3%A4llning/Index/A004E611-1?s%C3%B6kfunktion=Insyn",
+"name": "NCC B"
+},
+{
+"id": "A004E6121",
+"published": "2026-12-16",
+"company": "MIPS AB",
+"person": "Max Strandwitz",
+"role": "CEO",
+"related": false,
+"kind": "Lösen ökning",
+"action": "exercised options for",
+"instrument": "Mips AB",
+"type": "Aktie",
+"date": "2026-12-15",
+"volume": 40560.0,
+"price": 381.08,
+"currency": "SEK",
+"amount": 15456605,
+"status": "",
+"url": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Rapportsammanst%C3%A4llning/Index/A004E612-1?s%C3%B6kfunktion=Insyn",
+"name": "Mips"
+},
+{
+"id": "A004E6121",
+"published": "2026-12-16",
+"company": "MIPS AB",
+"person": "Max Strandwitz",
+"role": "CEO",
+"related": false,
+"kind": "Lösen minskning",
+"action": "exercised options and sold",
+"instrument": "Mips AB TO4",
+"type": "Teckningsoption",
+"date": "2026-12-15",
+"volume": 39000.0,
+"price": 0.0,
+"currency": "SEK",
+"amount": null,
+"status": "",
+"url": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Rapportsammanst%C3%A4llning/Index/A004E612-1?s%C3%B6kfunktion=Insyn",
+"name": "Mips"
+},
+{
+"id": "A004E6141",
+"published": "2026-12-16",
+"company": "Sweden BuyersClub AB",
+"person": "Johan Rosenson",
+"role": "senior executive",
+"related": false,
+"kind": "Förvärv",
+"action": "bought",
+"instrument": "Sweden BuyersClub AB",
+"type": "Aktie",
+"date": "2026-12-15",
+"volume": 1000.0,
+"price": 6.8,
+"currency": "SEK",
+"amount": 6800,
+"status": "",
+"url": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Rapportsammanst%C3%A4llning/Index/A004E614-1?s%C3%B6kfunktion=Insyn",
+"name": "Sweden Buyersclub"
 },
 {
 "id": "A004E5841",
@@ -8835,6 +8996,46 @@
 "status": "",
 "url": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Rapportsammanst%C3%A4llning/Index/A004E583-1?s%C3%B6kfunktion=Insyn",
 "name": "Bioinvent International"
+},
+{
+"id": "A004E6131",
+"published": "2026-12-16",
+"company": "Freja eID Group AB",
+"person": "Morgan Sellén",
+"role": "board member",
+"related": false,
+"kind": "Avyttring",
+"action": "sold",
+"instrument": "Freja eID Group AB",
+"type": "Aktie",
+"date": "2026-12-14",
+"volume": 2000.0,
+"price": 20.61,
+"currency": "SEK",
+"amount": 41220,
+"status": "",
+"url": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Rapportsammanst%C3%A4llning/Index/A004E613-1?s%C3%B6kfunktion=Insyn",
+"name": "Freja Eid"
+},
+{
+"id": "A004E6161",
+"published": "2026-12-16",
+"company": "MIPS AB",
+"person": "Jonas Söderqvist",
+"role": "senior executive",
+"related": false,
+"kind": "Avyttring",
+"action": "sold",
+"instrument": "Mips AB",
+"type": "Aktie",
+"date": "2026-12-14",
+"volume": 1085.0,
+"price": 472.569401,
+"currency": "SEK",
+"amount": 512738,
+"status": "",
+"url": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Rapportsammanst%C3%A4llning/Index/A004E616-1?s%C3%B6kfunktion=Insyn",
+"name": "Mips"
 },
 {
 "id": "A004E5881",
@@ -16298,6 +16499,34 @@
 }
 ],
 "shorts": {
+"Cloetta B": {
+"pct": 0.2,
+"date": "2026-12-10",
+"issuer": "Cloetta AB",
+"prev": 0.3,
+"changed": "2026-12-16"
+},
+"Guldbrev": {
+"pct": 0.91,
+"date": "2026-12-08",
+"issuer": "Guldbrev Holding AB (publ)",
+"prev": 1.02,
+"changed": "2026-12-16"
+},
+"Swedencare": {
+"pct": 1.55,
+"date": "2026-12-15",
+"issuer": "Swedencare AB (publ)",
+"prev": 1.38,
+"changed": "2026-12-16"
+},
+"Troax": {
+"pct": 1.95,
+"date": "2026-12-15",
+"issuer": "Troax Group AB (publ)",
+"prev": 1.85,
+"changed": "2026-12-16"
+},
 "Maha Energy": {
 "pct": 2.33,
 "date": "2026-12-15",
@@ -16333,6 +16562,13 @@
 "prev": 1.2,
 "changed": "2026-12-16"
 },
+"Securitas B": {
+"pct": 5.02,
+"date": "2026-12-15",
+"issuer": "Securitas AB",
+"prev": 5.03,
+"changed": "2026-12-16"
+},
 "Nibe Industrier": {
 "pct": 6.17,
 "date": "2026-12-15",
@@ -16359,6 +16595,20 @@
 "date": "2026-12-02",
 "issuer": "Asker Healthcare Group AB",
 "prev": 4.31,
+"changed": "2026-12-16"
+},
+"Hexatronic": {
+"pct": 6.96,
+"date": "2026-12-15",
+"issuer": "Hexatronic Group AB",
+"prev": 7.0,
+"changed": "2026-12-16"
+},
+"Embracer B": {
+"pct": 7.41,
+"date": "2026-12-15",
+"issuer": "Embracer Group AB",
+"prev": 7.45,
 "changed": "2026-12-16"
 },
 "Beijer Ref B": {
@@ -16410,6 +16660,13 @@
 "prev": 4.12,
 "changed": "2026-12-16"
 },
+"Assa Abloy B": {
+"pct": 0.95,
+"date": "2026-12-15",
+"issuer": "ASSA ABLOY AB",
+"prev": 0.96,
+"changed": "2026-12-16"
+},
 "Avanza Bank": {
 "pct": 5.73,
 "date": "2026-12-15",
@@ -16422,6 +16679,13 @@
 "date": "2026-12-15",
 "issuer": "Kinnevik AB",
 "prev": 6.12,
+"changed": "2026-12-16"
+},
+"Note": {
+"pct": 4.58,
+"date": "2026-12-15",
+"issuer": "NOTE AB (publ)",
+"prev": 4.54,
 "changed": "2026-12-16"
 },
 "Seatwirl": {
@@ -16450,13 +16714,6 @@
 "date": "2026-12-15",
 "issuer": "SSAB AB",
 "prev": 3.05,
-"changed": "2026-12-16"
-},
-"Securitas B": {
-"pct": 5.03,
-"date": "2026-12-15",
-"issuer": "Securitas AB",
-"prev": 4.97,
 "changed": "2026-12-16"
 },
 "Electrolux B": {
@@ -16492,13 +16749,6 @@
 "date": "2026-12-15",
 "issuer": "Samhällsbyggnadsbolaget i Norden AB",
 "prev": 13.78,
-"changed": "2026-12-16"
-},
-"Note": {
-"pct": 4.54,
-"date": "2026-12-15",
-"issuer": "NOTE AB (publ)",
-"prev": 4.58,
 "changed": "2026-12-16"
 },
 "Hansa Biopharma": {
@@ -16630,13 +16880,6 @@
 "date": "2026-12-14",
 "issuer": "Lime Technologies AB (publ)",
 "prev": 1.0,
-"changed": "2026-12-15"
-},
-"Hexatronic": {
-"pct": 7.0,
-"date": "2026-12-14",
-"issuer": "Hexatronic Group AB",
-"prev": 6.92,
 "changed": "2026-12-15"
 },
 "Mips": {
@@ -16793,13 +17036,6 @@
 "prev": 0.55,
 "changed": "2026-12-15"
 },
-"Guldbrev": {
-"pct": 1.02,
-"date": "2026-12-14",
-"issuer": "Guldbrev Holding AB (publ)",
-"prev": 0.91,
-"changed": "2026-12-15"
-},
 "Swedish Logistic Property": {
 "pct": 0.87,
 "date": "2026-12-14",
@@ -16911,13 +17147,6 @@
 "issuer": "Billerud Aktiebolag (publ)",
 "prev": 1.78,
 "changed": "2026-12-15"
-},
-"Assa Abloy B": {
-"pct": 0.96,
-"date": "2026-12-14",
-"issuer": "ASSA ABLOY AB",
-"prev": 0.95,
-"changed": "2026-12-16"
 },
 "Catena": {
 "pct": 3.4,
@@ -17257,13 +17486,6 @@
 "prev": 0.3,
 "changed": "2026-12-14"
 },
-"Cloetta B": {
-"pct": 0.3,
-"date": "2026-12-10",
-"issuer": "Cloetta AB",
-"prev": 0.81,
-"changed": "2026-12-14"
-},
 "Camurus": {
 "pct": 3.31,
 "date": "2026-12-10",
@@ -17281,13 +17503,6 @@
 "date": "2026-12-10",
 "issuer": "Nolato Aktiebolag",
 "prev": 0.84,
-"changed": "2026-12-14"
-},
-"Embracer B": {
-"pct": 7.45,
-"date": "2026-12-10",
-"issuer": "Embracer Group AB",
-"prev": 5.57,
 "changed": "2026-12-14"
 },
 "Svedbergs": {
@@ -17435,13 +17650,6 @@
 "date": "2026-12-10",
 "issuer": "Xspray Pharma AB (publ)",
 "prev": 0.29,
-"changed": "2026-12-14"
-},
-"Swedencare": {
-"pct": 1.38,
-"date": "2026-11-05",
-"issuer": "Swedencare AB (publ)",
-"prev": 1.16,
 "changed": "2026-12-14"
 },
 "Hexagon B": {
@@ -17842,13 +18050,6 @@
 "date": "2026-12-01",
 "issuer": "BICO Group AB",
 "prev": 3.95,
-"changed": "2026-12-14"
-},
-"Troax": {
-"pct": 1.85,
-"date": "2026-12-01",
-"issuer": "Troax Group AB (publ)",
-"prev": 0.19,
 "changed": "2026-12-14"
 },
 "Bufab": {
@@ -18491,6 +18692,78 @@
 }
 },
 "shortChanges": [
+{
+"id": "d3be2137f324",
+"name": "Note",
+"from": 4.54,
+"to": 4.58,
+"date": "2026-12-15",
+"seen": "2026-12-16T10:54:33Z"
+},
+{
+"id": "afa85e6b3613",
+"name": "Assa Abloy B",
+"from": 0.96,
+"to": 0.95,
+"date": "2026-12-15",
+"seen": "2026-12-16T10:54:33Z"
+},
+{
+"id": "5884c40d185d",
+"name": "Embracer B",
+"from": 7.45,
+"to": 7.41,
+"date": "2026-12-15",
+"seen": "2026-12-16T10:54:33Z"
+},
+{
+"id": "d60c836f4ee9",
+"name": "Hexatronic",
+"from": 7.0,
+"to": 6.96,
+"date": "2026-12-15",
+"seen": "2026-12-16T10:54:33Z"
+},
+{
+"id": "40479528eaae",
+"name": "Securitas B",
+"from": 5.03,
+"to": 5.02,
+"date": "2026-12-15",
+"seen": "2026-12-16T10:54:33Z"
+},
+{
+"id": "087f7f7fbbf1",
+"name": "Troax",
+"from": 1.85,
+"to": 1.95,
+"date": "2026-12-15",
+"seen": "2026-12-16T10:54:33Z"
+},
+{
+"id": "650e3357b4a7",
+"name": "Swedencare",
+"from": 1.38,
+"to": 1.55,
+"date": "2026-12-15",
+"seen": "2026-12-16T10:54:33Z"
+},
+{
+"id": "287f0aa500cf",
+"name": "Guldbrev",
+"from": 1.02,
+"to": 0.91,
+"date": "2026-12-08",
+"seen": "2026-12-16T10:54:33Z"
+},
+{
+"id": "31ddc27f17b0",
+"name": "Cloetta B",
+"from": 0.3,
+"to": 0.2,
+"date": "2026-12-10",
+"seen": "2026-12-16T10:54:33Z"
+},
 {
 "id": "7f325a5d5704",
 "name": "Ericsson B",
@@ -20818,78 +21091,6 @@
 "to": 0.92,
 "date": "2026-11-17",
 "seen": "2026-12-14T23:23:12Z"
-},
-{
-"id": "9952bf82ade2",
-"name": "Nanexa",
-"from": 0.47,
-"to": 0.55,
-"date": "2026-11-17",
-"seen": "2026-12-14T23:23:12Z"
-},
-{
-"id": "7cdeaa32b365",
-"name": "K-fast",
-"from": 1.34,
-"to": 0.4,
-"date": "2026-03-23",
-"seen": "2026-12-14T23:23:12Z"
-},
-{
-"id": "f642c3deadb8",
-"name": "Lindab International",
-"from": 0.48,
-"to": 0.9,
-"date": "2026-11-20",
-"seen": "2026-12-14T23:23:12Z"
-},
-{
-"id": "18ec8ea222cb",
-"name": "Volvo A",
-"from": 0.9,
-"to": 0.94,
-"date": "2026-11-20",
-"seen": "2026-12-14T23:23:12Z"
-},
-{
-"id": "b7864515c103",
-"name": "Bhg",
-"from": 5.11,
-"to": 0.69,
-"date": "2026-11-20",
-"seen": "2026-12-14T23:23:12Z"
-},
-{
-"id": "e58344611915",
-"name": "Zinzino",
-"from": 0.19,
-"to": 1.37,
-"date": "2026-11-20",
-"seen": "2026-12-14T23:23:12Z"
-},
-{
-"id": "79c6c1c75731",
-"name": "Synsam",
-"from": 0.98,
-"to": 0.62,
-"date": "2026-08-28",
-"seen": "2026-12-14T23:23:12Z"
-},
-{
-"id": "129465b59470",
-"name": "Nederman",
-"from": 0.15,
-"to": 0.39,
-"date": "2026-11-20",
-"seen": "2026-12-14T23:23:12Z"
-},
-{
-"id": "8265066cd9b6",
-"name": "Investment Öresund",
-"from": 0.1,
-"to": 0.55,
-"date": "2026-11-24",
-"seen": "2026-12-14T23:23:12Z"
 }
 ],
 "analystCounts": {
@@ -21439,6 +21640,6 @@
 "sell": 0
 }
 },
-"fiAt": "2026-12-16T10:39:29Z",
+"fiAt": "2026-12-16T10:54:33Z",
 "checked": "2026-12-16T10:00:00Z"
 }
