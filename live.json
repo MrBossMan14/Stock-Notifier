@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-16T08:56:01Z",
+"updated": "2026-12-16T09:00:53Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -9,13 +9,29 @@
 "borsvarlden": "HTTPError: HTTP Error 404: Not Found (https://borsvarlden.com/feed.xml)",
 "gnews-ratings": "ok 10 from https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-target": "ok 12 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-upgrade": "ok 10 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-upgrade": "ok 9 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-cover": "ok 10 from https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-market": "ok 36 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-market": "HTTPError: HTTP Error 429: Too Many Requests (https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv)",
 "placera-wire": "ok 50 from page",
-"yahoo": "ok 17"
+"yahoo": "ok 18",
+"fi-insiders": "TimeoutError: The read operation timed out",
+"fi-shorts": "ok 331"
 },
 "news": [
+{
+"id": "c521e40c0fc8",
+"title": "Riksbanken lämnar styrräntan som väntat oförändrad vid 2,00 procent (uppdatering 2)",
+"url": "https://www.placera.se/telegram/riksbanken-lamnar-styrrantan-som-vantat-oforandrad-vid-2-00-procent-uppdatering-2-20261216",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-16T08:57:01Z",
+"seen": "2026-12-16T09:00:53Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {}
+},
 {
 "id": "ac041653a39d",
 "title": "Bioinvents styrelseledamot Scott Zinober köper aktier för knappt 1 miljon kronor",
@@ -101,6 +117,50 @@
 "effects": {}
 },
 {
+"id": "e131c5f11ebd",
+"title": "MEST NEDÅT, MEN ST MICROELECTRONICS LYFTER",
+"url": "https://www.placera.se/telegram/europaborser-mest-nedat-men-st-microelectronics-lyfter-20261216",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-16T08:43:39Z",
+"seen": "2026-12-16T09:00:53Z",
+"companies": [
+"Infineon Technologies",
+"UniCredit",
+"ASML Holding",
+"Vestas",
+"ThyssenKrupp",
+"Altria Group",
+"ASML HOLDING"
+],
+"kind": "news",
+"cause": "Share move",
+"effect": 1,
+"effects": {
+"Infineon Technologies": 1,
+"UniCredit": 1,
+"ASML Holding": 1,
+"Vestas": 1,
+"ThyssenKrupp": 1,
+"Altria Group": 1,
+"ASML HOLDING": 1
+}
+},
+{
+"id": "0142ea0b8fe1",
+"title": "INFLATIONSPROGNOSER",
+"url": "https://www.placera.se/telegram/rb-inflationsprognoser-tabell-20261216",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-16T08:43:21Z",
+"seen": "2026-12-16T09:00:53Z",
+"companies": [],
+"kind": "news",
+"cause": "Outlook",
+"effect": 0,
+"effects": {}
+},
+{
 "id": "6634af6b4af0",
 "title": "ST Microelectronics tecknar mångmiljardavtal med Amazon Web Services",
 "url": "https://www.placera.se/telegram/stmicroelectronics-st-microelectronics-tecknar-mangmiljardavtal-med-amazon-web-services-20261216",
@@ -148,6 +208,20 @@
 "kind": "news",
 "cause": "News",
 "effect": 0,
+"effects": {}
+},
+{
+"id": "b8c6711e1979",
+"title": "KOMBINERAT PMI SJÖNK TILL 53,1 I DECEMBER (NY)",
+"url": "https://www.placera.se/telegram/tyskland-kombinerat-pmi-sjonk-till-53-1-i-december-ny-20261216",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-16T08:41:03Z",
+"seen": "2026-12-16T09:00:53Z",
+"companies": [],
+"kind": "news",
+"cause": "Share move",
+"effect": -1,
 "effects": {}
 },
 {
@@ -1117,6 +1191,30 @@
 }
 },
 {
+"id": "ddb3ddf80d63",
+"title": "Zacks Investment Ideas feature highlights: Anthropic, Google, Meta, Microsoft, Amazon and Oracle",
+"url": "https://finance.yahoo.com/technology/ai/articles/zacks-investment-ideas-feature-highlights-075000502.html?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-16T07:50:00Z",
+"seen": "2026-12-16T09:00:53Z",
+"companies": [
+"Microsoft",
+"Amazon",
+"Alphabet",
+"Meta"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Microsoft": 0,
+"Amazon": 0,
+"Alphabet": 0,
+"Meta": 0
+}
+},
+{
 "id": "fbf3b3cbd98f",
 "title": "BMO inleder bevakning på Kraft Heinz med market perform och riktkurs 25 dollar",
 "url": "https://www.placera.se/telegram/kraft-heinz-bmo-inleder-bevakning-pa-kraft-heinz-med-market-perform-och-riktkurs-25-dollar-bn-20261216",
@@ -1528,6 +1626,24 @@
 "effect": 0,
 "effects": {
 "SEB A": 0
+}
+},
+{
+"id": "66d91d561e47",
+"title": "The Zacks Analyst Blog Highlights Amazon, Morgan Stanley, Applied Materials and Alpha Pro Tech",
+"url": "https://finance.yahoo.com/markets/stocks/articles/zacks-analyst-blog-highlights-amazon-073900961.html?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-16T07:39:00Z",
+"seen": "2026-12-16T09:00:53Z",
+"companies": [
+"Amazon"
+],
+"kind": "news",
+"cause": "Analyst view",
+"effect": 0,
+"effects": {
+"Amazon": 0
 }
 },
 {
@@ -6768,118 +6884,6 @@
 "effect": 0,
 "effects": {
 "Nvidia": 0
-}
-},
-{
-"id": "1a4db04df4a1",
-"title": "MÖJLIGA TRANSAKTIONER FÖR FABRIKER I GENT OCH CHENGDU (OMS)",
-"url": "https://www.placera.se/telegram/volvo-cars-mojliga-transaktioner-for-fabriker-i-gent-och-chengdu-oms-20261215",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-15T17:30:06Z",
-"seen": "2026-12-15T17:48:43Z",
-"companies": [
-"Volvo Car B"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Volvo Car B": 0
-}
-},
-{
-"id": "aeb7046e2271",
-"title": "Nordea ser slagläge i Essity – spår 42 procents totalavkastning",
-"url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQeDZVcUtwUXRiZzY2YXZWUEN1d0VkWFlkeW9TUS1KYkpWUmVvU1VsQzhISUN2cGtudUpCUEtNSUJqUUZEZkFHRS1CNTNoNkIzSW91LXZNa1BwSUR6dHVWU1lYaWxEd1BDY2g1b1liNWNuNWh3eDU3UEJTOUVpcEszXzZB?oc=5",
-"source": "EFN",
-"sourceId": "gnews-market",
-"time": "2026-12-15T17:28:39Z",
-"seen": "2026-12-16T07:03:14Z",
-"companies": [
-"Essity B",
-"Nordea"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Essity B": 0,
-"Nordea": 0
-}
-},
-{
-"id": "f412df9d2670",
-"title": "Thailand Digital Transformation Market Forecast to Grow from $10.03 Billion (2025) to $21.64 Billion by 2034, Profiling Accenture, Microsoft, Amazon Web Services & 6 Other Key Players",
-"url": "https://finance.yahoo.com/technology/articles/thailand-digital-transformation-market-forecast-172700559.html?.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-15T17:27:00Z",
-"seen": "2026-12-15T17:38:46Z",
-"companies": [
-"Microsoft",
-"Amazon"
-],
-"kind": "news",
-"cause": "Outlook",
-"effect": 0,
-"effects": {
-"Microsoft": 0,
-"Amazon": 0
-}
-},
-{
-"id": "71bb05bb66f2",
-"title": "Börsen idag: Börsen föll 1,4 procent inför räntebeskedet – AstraZeneca köper för 106 miljarder",
-"url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE8zUW54aG9RTVBuRDhJQS1zQ2s3UElTZVJickppUl9Ubm4yRkowNDJuOVdNcmdIVkFWNVdKTmxCNFV1cUtRUkxsMm15NXJFbE92UlNFOTRMTW5kQXNCN1E?oc=5",
-"source": "Finanstid",
-"sourceId": "gnews-market",
-"time": "2026-12-15T17:26:13Z",
-"seen": "2026-12-15T17:29:00Z",
-"companies": [
-"AstraZeneca"
-],
-"kind": "news",
-"cause": "Deal or takeover",
-"effect": -1,
-"effects": {
-"AstraZeneca": 0
-}
-},
-{
-"id": "09830fe3e300",
-"title": "Tesla gets green light to sell its assisted driving software across the EU",
-"url": "https://finance.yahoo.com/technology/ai/articles/tesla-gets-green-light-sell-172556414.html?.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-15T17:25:56Z",
-"seen": "2026-12-15T17:48:43Z",
-"companies": [
-"Tesla"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Tesla": 0
-}
-},
-{
-"id": "6ee717730b09",
-"title": "MÖJLIGA TRANSAKTIONER FÖR FABRIKER I GENT OCH CHENGDU",
-"url": "https://www.placera.se/telegram/volvo-cars-mojliga-transaktioner-for-fabriker-i-gent-och-chengdu-20261215",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-15T17:23:52Z",
-"seen": "2026-12-15T17:38:46Z",
-"companies": [
-"Volvo Car B"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Volvo Car B": 0
 }
 }
 ],
@@ -16413,32 +16417,11 @@
 }
 ],
 "shorts": {
-"Acucort": {
-"pct": 0.74,
-"date": "2026-12-04",
-"issuer": "AcuCort AB",
-"prev": 0.93,
-"changed": "2026-12-16"
-},
-"Hacksaw": {
-"pct": 6.62,
+"Seatwirl": {
+"pct": 0.45,
 "date": "2026-12-15",
-"issuer": "Hacksaw AB",
-"prev": 6.5,
-"changed": "2026-12-16"
-},
-"Intrum": {
-"pct": 10.66,
-"date": "2026-12-15",
-"issuer": "Intrum AB",
-"prev": 10.58,
-"changed": "2026-12-16"
-},
-"SSAB B": {
-"pct": 3.06,
-"date": "2026-12-15",
-"issuer": "SSAB AB",
-"prev": 3.05,
+"issuer": "SeaTwirl AB (publ)",
+"prev": 0.3,
 "changed": "2026-12-16"
 },
 "Securitas B": {
@@ -16474,6 +16457,13 @@
 "date": "2026-12-15",
 "issuer": "Freemelt Holding AB (publ)",
 "prev": 1.04,
+"changed": "2026-12-16"
+},
+"Intrum": {
+"pct": 10.58,
+"date": "2026-12-15",
+"issuer": "Intrum AB",
+"prev": 10.66,
 "changed": "2026-12-16"
 },
 "SBB B": {
@@ -16957,6 +16947,13 @@
 "prev": 3.2,
 "changed": "2026-12-15"
 },
+"SSAB B": {
+"pct": 3.05,
+"date": "2026-12-11",
+"issuer": "SSAB AB",
+"prev": 3.06,
+"changed": "2026-12-16"
+},
 "Paradox Interactive": {
 "pct": 1.77,
 "date": "2026-12-14",
@@ -17019,6 +17016,13 @@
 "issuer": "EQT AB",
 "prev": 3.07,
 "changed": "2026-12-15"
+},
+"Hacksaw": {
+"pct": 6.5,
+"date": "2026-12-14",
+"issuer": "Hacksaw AB",
+"prev": 6.62,
+"changed": "2026-12-16"
 },
 "Vnv Global": {
 "pct": 0.49,
@@ -17113,6 +17117,13 @@
 "issuer": "NIBE Industrier AB",
 "prev": 3.86,
 "changed": "2026-12-14"
+},
+"Acucort": {
+"pct": 0.93,
+"date": "2026-12-14",
+"issuer": "AcuCort AB",
+"prev": 0.74,
+"changed": "2026-12-16"
 },
 "Sinch": {
 "pct": 2.93,
@@ -17455,11 +17466,6 @@
 "pct": 1.95,
 "date": "2026-12-10",
 "issuer": "ALVOTECH"
-},
-"Seatwirl": {
-"pct": 0.3,
-"date": "2026-12-10",
-"issuer": "SeaTwirl AB (publ)"
 },
 "Hexpol B": {
 "pct": 0.11,
@@ -18602,6 +18608,46 @@
 }
 },
 "shortChanges": [
+{
+"id": "1dfa8a6ef0a3",
+"name": "Acucort",
+"from": 0.74,
+"to": 0.93,
+"date": "2026-12-14",
+"seen": "2026-12-16T09:00:53Z"
+},
+{
+"id": "fd32da5f0df5",
+"name": "Hacksaw",
+"from": 6.62,
+"to": 6.5,
+"date": "2026-12-14",
+"seen": "2026-12-16T09:00:53Z"
+},
+{
+"id": "aed329e49585",
+"name": "SSAB B",
+"from": 3.06,
+"to": 3.05,
+"date": "2026-12-11",
+"seen": "2026-12-16T09:00:53Z"
+},
+{
+"id": "6b9ee8abe389",
+"name": "Intrum",
+"from": 10.66,
+"to": 10.58,
+"date": "2026-12-15",
+"seen": "2026-12-16T09:00:53Z"
+},
+{
+"id": "89cf30bca0e0",
+"name": "Seatwirl",
+"from": 0.3,
+"to": 0.45,
+"date": "2026-12-15",
+"seen": "2026-12-16T09:00:53Z"
+},
 {
 "id": "ea948912460a",
 "name": "Freemelt",
@@ -20961,46 +21007,6 @@
 "to": 0.29,
 "date": "2026-11-24",
 "seen": "2026-12-14T23:23:12Z"
-},
-{
-"id": "d8827d3f3b72",
-"name": "Skistar B",
-"from": 1.17,
-"to": 0.63,
-"date": "2026-12-04",
-"seen": "2026-12-14T23:23:12Z"
-},
-{
-"id": "f199cb4dbdbb",
-"name": "Corem Property",
-"from": 2.2,
-"to": 4.7,
-"date": "2026-12-04",
-"seen": "2026-12-14T23:23:12Z"
-},
-{
-"id": "5b16d1a612c8",
-"name": "Enea",
-"from": 0.47,
-"to": 0.6,
-"date": "2026-12-04",
-"seen": "2026-12-14T23:23:12Z"
-},
-{
-"id": "bcfef5a37dd3",
-"name": "Eolus Vind",
-"from": 0.76,
-"to": 0.2,
-"date": "2026-12-04",
-"seen": "2026-12-14T23:23:12Z"
-},
-{
-"id": "d8830d992dc7",
-"name": "Boozt",
-"from": 3.03,
-"to": 0.9,
-"date": "2026-11-30",
-"seen": "2026-12-14T23:23:12Z"
 }
 ],
 "analystCounts": {
@@ -21540,6 +21546,6 @@
 "sell": 0
 }
 },
-"fiAt": "2026-12-16T08:45:50Z",
-"checked": "2026-12-16T08:00:00Z"
+"fiAt": "2026-12-16T09:00:53Z",
+"checked": "2026-12-16T09:00:00Z"
 }
