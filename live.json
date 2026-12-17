@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-17T00:13:26Z",
+"updated": "2026-12-17T00:18:35Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -10,14 +10,30 @@
 "gnews-ratings": "ok 10 from https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-target": "ok 11 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-upgrade": "ok 9 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-cover": "ok 9 from https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-cover": "ok 10 from https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-market": "ok 41 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
-"yahoo": "ok 18",
-"fi-insiders": "ok 50",
-"fi-shorts": "ok 331"
+"yahoo": "ok 18"
 },
 "news": [
+{
+"id": "9f8a7acc3425",
+"title": "Meta Reportedly Plans To Set Monthly AI Limits To Curb Compute Costs",
+"url": "https://stocktwits.com/news-articles/markets/equity/meta-reportedly-plans-to-set-monthly-ai-limits-to-curb-compute-costs/cNdTxZIRac2?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-17T00:03:00Z",
+"seen": "2026-12-17T00:18:35Z",
+"companies": [
+"Meta"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Meta": 0
+}
+},
 {
 "id": "9eab2fa06934",
 "title": "De tog bort chefen och satsade på AI – då gick jobbet 15 gånger snabbare",
@@ -1108,11 +1124,19 @@
 "sourceId": "placera-wire",
 "time": "2026-12-16T19:19:46Z",
 "seen": "2026-12-16T19:34:48Z",
-"companies": [],
+"companies": [
+"Anthropic",
+"Nvidia",
+"Anthropic PBC"
+],
 "kind": "news",
 "cause": "News",
 "effect": 0,
-"effects": {}
+"effects": {
+"Anthropic": 0,
+"Nvidia": 0,
+"Anthropic PBC": 0
+}
 },
 {
 "id": "7f52202e6620",
@@ -1407,15 +1431,47 @@
 "time": "2026-12-16T18:35:07Z",
 "seen": "2026-12-16T18:52:08Z",
 "companies": [
+"Meta Platforms",
+"Merck \\u0026 Co",
+"Broadcom",
 "McDonald's",
-"Micron Technology"
+"Microsoft",
+"Anthropic",
+"Tesla",
+"Nvidia",
+"Alphabet Pref A",
+"Alphabet",
+"AMD",
+"Anthropic PBC",
+"Amazon",
+"Apple",
+"The Walt Disney Company",
+"SpaceX",
+"Micron Technology",
+"Alphabet Pref B"
 ],
 "kind": "news",
 "cause": "News",
 "effect": 0,
 "effects": {
+"Meta Platforms": 0,
+"Merck \\u0026 Co": 0,
+"Broadcom": 0,
 "McDonald's": 0,
-"Micron Technology": 0
+"Microsoft": 0,
+"Anthropic": 0,
+"Tesla": 0,
+"Nvidia": 0,
+"Alphabet Pref A": 0,
+"Alphabet": 0,
+"AMD": 0,
+"Anthropic PBC": 0,
+"Amazon": 0,
+"Apple": 0,
+"The Walt Disney Company": 0,
+"SpaceX": 0,
+"Micron Technology": 0,
+"Alphabet Pref B": 0
 }
 },
 {
@@ -2543,13 +2599,15 @@
 "time": "2026-12-16T16:10:16Z",
 "seen": "2026-12-16T16:26:47Z",
 "companies": [
-"Imperial Brands Plc"
+"Imperial Brands Plc",
+"Altria Group"
 ],
 "kind": "news",
 "cause": "News",
 "effect": 1,
 "effects": {
-"Imperial Brands Plc": 1
+"Imperial Brands Plc": 1,
+"Altria Group": 1
 }
 },
 {
@@ -2597,13 +2655,17 @@
 "time": "2026-12-16T16:02:55Z",
 "seen": "2026-12-16T16:26:47Z",
 "companies": [
-"Alphabet"
+"Alphabet",
+"Alphabet Pref B",
+"Alphabet Pref A"
 ],
 "kind": "news",
 "cause": "News",
 "effect": 0,
 "effects": {
-"Alphabet": 0
+"Alphabet": 0,
+"Alphabet Pref B": 0,
+"Alphabet Pref A": 0
 }
 },
 {
@@ -2736,11 +2798,15 @@
 "sourceId": "placera-wire",
 "time": "2026-12-16T15:55:00Z",
 "seen": "2026-12-16T15:56:00Z",
-"companies": [],
+"companies": [
+"Nvidia"
+],
 "kind": "news",
 "cause": "Deal or takeover",
 "effect": 0,
-"effects": {}
+"effects": {
+"Nvidia": 0
+}
 },
 {
 "id": "05424f1cc150",
@@ -6942,20 +7008,6 @@
 "kind": "news",
 "cause": "Share move",
 "effect": -1,
-"effects": {}
-},
-{
-"id": "6e0177708f62",
-"title": "STATLIGA NEDSKÄRNINGAR SKA FINANSIERA BURNHAMS 10-ÅRSPLAN",
-"url": "https://www.placera.se/telegram/storbritannien-statliga-nedskarningar-ska-finansiera-burnhams-10-arsplan-20261216",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-16T12:05:24Z",
-"seen": "2026-12-16T12:39:19Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": 0,
 "effects": {}
 }
 ],
