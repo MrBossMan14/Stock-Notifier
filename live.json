@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-17T00:08:28Z",
+"updated": "2026-12-17T00:13:26Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -11,9 +11,11 @@
 "gnews-target": "ok 11 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-upgrade": "ok 9 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-cover": "ok 9 from https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-market": "empty https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-market": "ok 41 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
-"yahoo": "ok 18"
+"yahoo": "ok 18",
+"fi-insiders": "ok 50",
+"fi-shorts": "ok 331"
 },
 "news": [
 {
@@ -1106,19 +1108,11 @@
 "sourceId": "placera-wire",
 "time": "2026-12-16T19:19:46Z",
 "seen": "2026-12-16T19:34:48Z",
-"companies": [
-"Anthropic",
-"Nvidia",
-"Anthropic PBC"
-],
+"companies": [],
 "kind": "news",
 "cause": "News",
 "effect": 0,
-"effects": {
-"Anthropic": 0,
-"Nvidia": 0,
-"Anthropic PBC": 0
-}
+"effects": {}
 },
 {
 "id": "7f52202e6620",
@@ -1413,47 +1407,15 @@
 "time": "2026-12-16T18:35:07Z",
 "seen": "2026-12-16T18:52:08Z",
 "companies": [
-"Meta Platforms",
-"Merck \\u0026 Co",
-"Broadcom",
 "McDonald's",
-"Microsoft",
-"Anthropic",
-"Tesla",
-"Nvidia",
-"Alphabet Pref A",
-"Alphabet",
-"AMD",
-"Anthropic PBC",
-"Amazon",
-"Apple",
-"The Walt Disney Company",
-"SpaceX",
-"Micron Technology",
-"Alphabet Pref B"
+"Micron Technology"
 ],
 "kind": "news",
 "cause": "News",
 "effect": 0,
 "effects": {
-"Meta Platforms": 0,
-"Merck \\u0026 Co": 0,
-"Broadcom": 0,
 "McDonald's": 0,
-"Microsoft": 0,
-"Anthropic": 0,
-"Tesla": 0,
-"Nvidia": 0,
-"Alphabet Pref A": 0,
-"Alphabet": 0,
-"AMD": 0,
-"Anthropic PBC": 0,
-"Amazon": 0,
-"Apple": 0,
-"The Walt Disney Company": 0,
-"SpaceX": 0,
-"Micron Technology": 0,
-"Alphabet Pref B": 0
+"Micron Technology": 0
 }
 },
 {
@@ -2581,15 +2543,13 @@
 "time": "2026-12-16T16:10:16Z",
 "seen": "2026-12-16T16:26:47Z",
 "companies": [
-"Imperial Brands Plc",
-"Altria Group"
+"Imperial Brands Plc"
 ],
 "kind": "news",
 "cause": "News",
 "effect": 1,
 "effects": {
-"Imperial Brands Plc": 1,
-"Altria Group": 1
+"Imperial Brands Plc": 1
 }
 },
 {
@@ -2637,17 +2597,13 @@
 "time": "2026-12-16T16:02:55Z",
 "seen": "2026-12-16T16:26:47Z",
 "companies": [
-"Alphabet",
-"Alphabet Pref B",
-"Alphabet Pref A"
+"Alphabet"
 ],
 "kind": "news",
 "cause": "News",
 "effect": 0,
 "effects": {
-"Alphabet": 0,
-"Alphabet Pref B": 0,
-"Alphabet Pref A": 0
+"Alphabet": 0
 }
 },
 {
@@ -2780,15 +2736,11 @@
 "sourceId": "placera-wire",
 "time": "2026-12-16T15:55:00Z",
 "seen": "2026-12-16T15:56:00Z",
-"companies": [
-"Nvidia"
-],
+"companies": [],
 "kind": "news",
 "cause": "Deal or takeover",
 "effect": 0,
-"effects": {
-"Nvidia": 0
-}
+"effects": {}
 },
 {
 "id": "05424f1cc150",
@@ -3892,6 +3844,26 @@
 "effect": 1,
 "effects": {
 "Apple": 0
+}
+},
+{
+"id": "2aa95873a367",
+"title": "Apple och Micron i avtal för 8,5 miljarder dollar",
+"url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNZTI0M3V4YXBqYy1PQjR5ZjRsMDRUREVBT1FjQmFrdGt0ckJIY0ViSGdwU09VVmpxeEd6YUMxcnVFTk4xN21Rd2oteFJGMlRSWFlUZzlaUlhIekJqSk5TbThHcjBIZVJqWV9nN2tJRGVmVm5IdUdnWE1wdVl1ZnpNb2RoNjJMNVIxYnFDUTNpSQ?oc=5",
+"source": "Affärsvärlden",
+"sourceId": "gnews-market",
+"time": "2026-12-16T14:55:40Z",
+"seen": "2026-12-17T00:13:26Z",
+"companies": [
+"Apple",
+"Micron"
+],
+"kind": "news",
+"cause": "New order",
+"effect": 1,
+"effects": {
+"Apple": 1,
+"Micron": 1
 }
 },
 {
@@ -6985,24 +6957,6 @@
 "cause": "News",
 "effect": 0,
 "effects": {}
-},
-{
-"id": "e76df7db610e",
-"title": "Minesto utökar projektplanen i Wales till över 100 megawatt",
-"url": "https://www.placera.se/telegram/minesto-minesto-utokar-projektplanen-i-wales-till-over-100-megawatt-20261216",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-16T12:05:20Z",
-"seen": "2026-12-16T12:39:19Z",
-"companies": [
-"Minesto"
-],
-"kind": "news",
-"cause": "News",
-"effect": 1,
-"effects": {
-"Minesto": 1
-}
 }
 ],
 "ratings": [
@@ -22872,6 +22826,6 @@
 "sell": 0
 }
 },
-"fiAt": "2026-12-16T23:57:05Z",
+"fiAt": "2026-12-17T00:13:26Z",
 "checked": "2026-12-17T00:00:00Z"
 }
