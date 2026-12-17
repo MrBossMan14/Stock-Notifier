@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-17T18:58:25Z",
+"updated": "2026-12-17T19:03:33Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -11,13 +11,47 @@
 "gnews-target": "ok 10 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-upgrade": "ok 9 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-cover": "ok 10 from https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-market": "ok 39 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-market": "ok 41 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
-"yahoo": "ok 17",
-"fi-insiders": "ok 50",
-"fi-shorts": "HTTPError: HTTP Error 404: Not Found"
+"yahoo": "ok 17"
 },
 "news": [
+{
+"id": "3d35f8900dff",
+"title": "Market Chatter: Nvidia Proposing New Revenue-Sharing Model With Cloud Providers",
+"url": "https://finance.yahoo.com/technology/articles/market-chatter-nvidia-proposing-revenue-185315903.html?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-17T18:53:15Z",
+"seen": "2026-12-17T19:03:33Z",
+"companies": [
+"Nvidia"
+],
+"kind": "news",
+"cause": "Quarterly report",
+"effect": 0,
+"effects": {
+"Nvidia": 0
+}
+},
+{
+"id": "5d5eb1f27523",
+"title": "NORDAMERIKA-CHEF SÅLT AKTIER FÖR 4,5 MLN KR (R)",
+"url": "https://www.placera.se/telegram/securitas-nordamerika-chef-salt-aktier-for-4-5-mln-kr-r-20261217",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-17T18:46:37Z",
+"seen": "2026-12-17T19:03:33Z",
+"companies": [
+"Securitas B"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Securitas B": 0
+}
+},
 {
 "id": "5d6ae47b05b6",
 "title": "Tesla Rises 4% as AI Rally Lifts Nasdaq Ahead of Micron Earnings",
@@ -4761,6 +4795,24 @@
 }
 },
 {
+"id": "fd438fc8b134",
+"title": "Skanska tar order på 16 miljarder kronor",
+"url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5ab1RFUEpzQkM4N1JSZTVhUHpraFFyVU1LSG5fLUU3MHhiZWlFcU1qZ1dqQmlHYWNqSjBMa0NDS2VzZVF1dXI1TnhJUEtVcF9jN21abGYxeVlNaVBpYjUxWVc0YUREUQ?oc=5",
+"source": "EFN",
+"sourceId": "gnews-market",
+"time": "2026-12-17T12:58:05Z",
+"seen": "2026-12-17T19:03:33Z",
+"companies": [
+"Skanska B"
+],
+"kind": "news",
+"cause": "New order",
+"effect": 1,
+"effects": {
+"Skanska B": 1
+}
+},
+{
 "id": "1352e632c320",
 "title": "SHB FONDER FLAGGAR UPP ÖVER 5% AV RÖSTER (R)",
 "url": "https://www.placera.se/telegram/hexpol-shb-fonder-flaggar-upp-over-5-av-roster-r-20261217",
@@ -6897,70 +6949,6 @@
 "cause": "News",
 "effect": 0,
 "effects": {}
-},
-{
-"id": "f34ed7055d32",
-"title": "Sentia får badhuskontrakt värt 460 miljoner kronor",
-"url": "https://www.placera.se/telegram/sentia-sentia-far-badhuskontrakt-vart-460-miljoner-kronor-20261217",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-17T10:23:50Z",
-"seen": "2026-12-17T10:32:39Z",
-"companies": [
-"Ratos B",
-"Sentia"
-],
-"kind": "news",
-"cause": "New order",
-"effect": 1,
-"effects": {
-"Ratos B": 1,
-"Sentia": 1
-}
-},
-{
-"id": "799abd0bba02",
-"title": "Analytikerkonsensus inför dagens USA-rapporter",
-"url": "https://www.placera.se/telegram/accenture-analytikerkonsensus-infor-dagens-usa-rapporter-20261217",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-17T10:20:21Z",
-"seen": "2026-12-17T10:32:39Z",
-"companies": [
-"Micron Technology",
-"Blackberry",
-"Accenture",
-"Nike",
-"FactSet Research Systems"
-],
-"kind": "news",
-"cause": "Analyst view",
-"effect": 0,
-"effects": {
-"Micron Technology": 0,
-"Blackberry": 0,
-"Accenture": 0,
-"Nike": 0,
-"FactSet Research Systems": 0
-}
-},
-{
-"id": "884994095ccc",
-"title": "Berkshire Hathaway Stock Gained 26% While the S&P 500 Lost Nearly Half Its Value From 2000 to 2002. Can It Hold Up Like That Again?",
-"url": "https://www.fool.com/investing/2026/12/17/berkshire-hathaway-stock-gained-26-while-the-sp-500-lost-nearly-half-its-value-from-2000-to-2002-can-it-hold-up-like-that-again/?.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-17T10:20:02Z",
-"seen": "2026-12-17T10:32:39Z",
-"companies": [
-"Berkshire Hathaway B"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Berkshire Hathaway B": 0
-}
 }
 ],
 "ratings": [
@@ -24743,5 +24731,5 @@
 }
 },
 "fiAt": "2026-12-17T18:58:25Z",
-"checked": "2026-12-17T18:00:00Z"
+"checked": "2026-12-17T19:00:00Z"
 }
