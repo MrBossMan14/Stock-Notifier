@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-17T14:26:23Z",
+"updated": "2026-12-17T14:31:14Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -7,15 +7,33 @@
 "realtid": "ok 10 from https://www.realtid.se/feed/",
 "affarsvarlden": "HTTPError: HTTP Error 404: Not Found (https://www.affarsvarlden.se/rss)",
 "borsvarlden": "HTTPError: HTTP Error 404: Not Found (https://borsvarlden.com/feed.xml)",
-"gnews-ratings": "ok 11 from https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-ratings": "ok 10 from https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-target": "ok 14 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-upgrade": "ok 9 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-upgrade": "HTTPError: HTTP Error 429: Too Many Requests (https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv)",
 "gnews-cover": "ok 10 from https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-market": "ok 39 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
 "yahoo": "ok 19"
 },
 "news": [
+{
+"id": "684c3fd7f9ec",
+"title": "GE Healthcare ingår tioårigt vårdteknikavtal med Tufts Medicine",
+"url": "https://www.placera.se/telegram/ge-healthcare-technologies-ge-healthcare-ingar-tioarigt-vardteknikavtal-med-tufts-medicine-20261217",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-17T14:28:27Z",
+"seen": "2026-12-17T14:31:14Z",
+"companies": [
+"GE Healthcare Technologies"
+],
+"kind": "news",
+"cause": "New order",
+"effect": 1,
+"effects": {
+"GE Healthcare Technologies": 1
+}
+},
 {
 "id": "11f32a56666f",
 "title": "Micron investerar 25 miljarder dollar i ny anläggning för avancerad chipförpackning",
@@ -125,6 +143,24 @@
 }
 },
 {
+"id": "904a8673528b",
+"title": "IREN Stock Surges Premarket – Neocloud Firm’s First Nvidia B300-Powered Managed AI Cloud Deployment Goes Live",
+"url": "https://stocktwits.com/news-articles/markets/equity/iren-stock-surges-premarket-neocloud-firm-s-first-nvidia-b300-powered-managed-ai-cloud-deployment-goes-live/cNdcSJXRa2i?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-17T14:12:36Z",
+"seen": "2026-12-17T14:31:14Z",
+"companies": [
+"Nvidia"
+],
+"kind": "news",
+"cause": "Share move",
+"effect": 1,
+"effects": {
+"Nvidia": 0
+}
+},
+{
 "id": "89145ac77159",
 "title": "Folksam: Josef Halldelius blir ny vd för Tre Kronor",
 "url": "https://www.placera.se/telegram/folksam-josef-halldelius-blir-ny-vd-for-tre-kronor-20261217",
@@ -151,6 +187,24 @@
 "cause": "News",
 "effect": 0,
 "effects": {}
+},
+{
+"id": "17f6a82f6664",
+"title": "Microsoft (MSFT) Stock Looks Reasonable After A 44% Cash Flow Gap",
+"url": "https://finance.yahoo.com/markets/stocks/articles/microsoft-msft-stock-looks-reasonable-140835339.html?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-17T14:08:35Z",
+"seen": "2026-12-17T14:31:14Z",
+"companies": [
+"Microsoft"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Microsoft": 0
+}
 },
 {
 "id": "3565be3a6f48",
@@ -4574,6 +4628,20 @@
 "effects": {}
 },
 {
+"id": "ee7e1b49a12f",
+"title": "NCC har återuppbyggt Oceana – då öppnar vattenparken",
+"url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1rWXA2bWVhRjFDRzdjVnoxbF81b01ZOTE4NTR5aHExMVVRaHpuY2xiZ3U3dVlwcjZDY2dpbm5leVJId2Q0WDB5S1lJYUU4S2RydTB5YnphcVZmRk1XRFNrTFhUVS11Ry1FR3psc2o0R1ZaS3c?oc=5",
+"source": "EFN",
+"sourceId": "gnews-market",
+"time": "2026-12-17T09:38:15Z",
+"seen": "2026-12-17T14:31:14Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {}
+},
+{
 "id": "fb5df345f516",
 "title": "VILL ÅTERSKAPA KÄNSLA AV HOPP I LANDET",
 "url": "https://www.placera.se/telegram/storbrit-vill-aterskapa-kansla-av-hopp-i-landet-burnham-20261217",
@@ -6757,74 +6825,6 @@
 "effect": 1,
 "effects": {
 "Alleima": 1
-}
-},
-{
-"id": "8938d214975a",
-"title": "SB1 Markets inleder bevakning av BHG med neutral - återhämtningen till stor del inprisad",
-"url": "https://www.placera.se/telegram/bhg-group-sb1-markets-inleder-bevakning-av-bhg-med-neutral-aterhamtningen-till-stor-del-inprisad-20261217",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-17T07:56:55Z",
-"seen": "2026-12-17T07:58:54Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": 1,
-"effects": {}
-},
-{
-"id": "18ba124b07cf",
-"title": "VILLKORAT FÖRVÄRV AV SVENSKA GOLF & TURF FÖR 23 MLN KR",
-"url": "https://www.placera.se/telegram/lyckegard-villkorat-forvarv-av-svenska-golf-turf-for-23-mln-kr-20261217",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-17T07:56:20Z",
-"seen": "2026-12-17T08:14:55Z",
-"companies": [
-"Lyckegård"
-],
-"kind": "news",
-"cause": "Deal or takeover",
-"effect": 0,
-"effects": {
-"Lyckegård": 0
-}
-},
-{
-"id": "3f4876344d0c",
-"title": "DANSKE INLEDER MED KÖPREKOMMENDATION",
-"url": "https://www.placera.se/telegram/addnode-danske-inleder-med-koprekommendation-20261217",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-17T07:56:08Z",
-"seen": "2026-12-17T08:14:55Z",
-"companies": [
-"Addnode Group"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Addnode Group": 0
-}
-},
-{
-"id": "c45d6dbf02ef",
-"title": "Säljläge i Hemnet enligt SB1 Markets - ser 20 procents nedsida",
-"url": "https://www.placera.se/telegram/hemnet-group-saljlage-i-hemnet-enligt-sb1-markets-ser-20-procents-nedsida-20261217",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-17T07:56:05Z",
-"seen": "2026-12-17T07:58:54Z",
-"companies": [
-"Hemnet"
-],
-"kind": "news",
-"cause": "Analyst view",
-"effect": 0,
-"effects": {
-"Hemnet": 0
 }
 }
 ],
