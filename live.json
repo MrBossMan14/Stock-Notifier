@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-17T08:03:46Z",
+"updated": "2026-12-17T08:10:01Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -9,15 +9,73 @@
 "borsvarlden": "HTTPError: HTTP Error 404: Not Found (https://borsvarlden.com/feed.xml)",
 "gnews-ratings": "ok 12 from https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-target": "ok 13 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-upgrade": "HTTPError: HTTP Error 429: Too Many Requests (https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv)",
+"gnews-upgrade": "ok 10 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-cover": "ok 10 from https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-market": "HTTPError: HTTP Error 429: Too Many Requests (https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv)",
+"gnews-market": "ok 37 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
-"yahoo": "ok 16",
-"fi-insiders": "TimeoutError: The read operation timed out",
-"fi-shorts": "ok 330"
+"yahoo": "ok 17"
 },
 "news": [
+{
+"id": "a7037dae13eb",
+"title": "Rejält lyft på Stockholmsbörsen – Skanska klättrar på miljardorder",
+"url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQc2JKQ1lLQm5zNjBXUnZIZ050ci15TFdaVmFHdm1Mb0tkczllZ0xlcUpWSWNPVUNWQlV6TXpiaVY2QW9ZZllJc2pyYVZPYmNXSmJRV1ZtTGpMeTRscWpwWDFtWlBVY1ZmcFIxcVRWVXRkQjd4OS13bWMyWTk3c1BBaVF5NFBuQQ?oc=5",
+"source": "EFN",
+"sourceId": "gnews-market",
+"time": "2026-12-17T08:08:15Z",
+"seen": "2026-12-17T08:10:01Z",
+"companies": [
+"Skanska B"
+],
+"kind": "news",
+"cause": "New order",
+"effect": 1,
+"effects": {
+"Skanska B": 1
+}
+},
+{
+"id": "67468ac4c244",
+"title": "KI: Lågkonjunkturen är över",
+"url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE8ydlZhUlNfQXRsTzg0UHRwSmVsOXN6bmx1Y0xlN1BaQjAyUVNsdmtDOTMxOXlNVXRPRzFLU21XVE1LRERLMERSU2kwNTJMU0d2U0JF?oc=5",
+"source": "EFN",
+"sourceId": "gnews-market",
+"time": "2026-12-17T08:08:15Z",
+"seen": "2026-12-17T08:10:01Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {}
+},
+{
+"id": "8c8f904fccb9",
+"title": "Statens budget visade överskott på 29,6 miljarder kronor i november",
+"url": "https://www.placera.se/telegram/statens-budget-visade-overskott-pa-29-6-miljarder-kronor-i-november-20261217",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-17T08:05:30Z",
+"seen": "2026-12-17T08:10:01Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {}
+},
+{
+"id": "58be4fc9270e",
+"title": "KI höjer BNP-prognosen för 2026 – räknar med högre inflation och ränta 2027",
+"url": "https://www.placera.se/telegram/ki-hojer-bnp-prognosen-for-2026-raknar-med-hogre-inflation-och-ranta-2027-20261217",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-17T08:04:10Z",
+"seen": "2026-12-17T08:10:01Z",
+"companies": [],
+"kind": "news",
+"cause": "Outlook",
+"effect": 1,
+"effects": {}
+},
 {
 "id": "10744e037212",
 "title": "Tomra säljer gruvverksamheten till Metso",
@@ -141,6 +199,24 @@
 "effects": {}
 },
 {
+"id": "1e0512beabe7",
+"title": "SB1 MARKETS INLEDER MED SÄLJ",
+"url": "https://www.placera.se/telegram/hemnet-sb1-markets-inleder-med-salj-20261217",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-17T07:54:02Z",
+"seen": "2026-12-17T08:10:01Z",
+"companies": [
+"Hemnet"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Hemnet": 0
+}
+},
+{
 "id": "8efc47fe0ce2",
 "title": "Analytiker: Datacenter ger köpläge i AQ",
 "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1hT1JuUXVvYjR6ZjNqVDk5RXV3VWlSQ3kwMTVVRjNMZUVldElCV3haNC03T1poVldOTW4wQl8wcHhDZHByVS01bnNXdWVfZ1lhNjU5dFlJbDBwdkRhd0RQaGxzME9hdTdfNDI1RGxkbw?oc=5",
@@ -202,6 +278,24 @@
 "effect": 1,
 "effects": {
 "Bilia A": 1
+}
+},
+{
+"id": "e73258af662a",
+"title": "Elon Musk Denies SpaceX-Broadcom Chip Report — Cathie Wood’s ARK Picks SpaceX Over Microsoft In AI Race",
+"url": "https://stocktwits.com/news-articles/markets/equity/elon-musk-denies-spacex-broadcom-chip-report-cathie-wood-ark-spacex-over-microsoft-ai-race/cNdc7RyRact?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-17T07:51:18Z",
+"seen": "2026-12-17T08:10:01Z",
+"companies": [
+"Microsoft"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Microsoft": 0
 }
 },
 {
@@ -282,6 +376,24 @@
 "effect": 0,
 "effects": {
 "Bulten": 0
+}
+},
+{
+"id": "aedb75b2cad4",
+"title": "ABG SUNDAL COLLIER SÄNKER REKOMMENDATION TILL BEHÅLL FRÅN KÖP",
+"url": "https://www.placera.se/telegram/camurus-abg-sundal-collier-sanker-rekommendation-till-behall-fran-kop-20261217",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-17T07:49:42Z",
+"seen": "2026-12-17T08:10:01Z",
+"companies": [
+"Camurus"
+],
+"kind": "news",
+"cause": "News",
+"effect": -1,
+"effects": {
+"Camurus": -1
 }
 },
 {
@@ -1148,6 +1260,20 @@
 "kind": "news",
 "cause": "News",
 "effect": -1,
+"effects": {}
+},
+{
+"id": "b8cc9a50e30d",
+"title": "Stockholmsbörsen mot stark uppgång: ”Nyvunnen styrka”",
+"url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFA5SlBfX1hsa1hGd1FBd0s2bUx2QUZyS25PM084WkdHR0FrZnFRZk9lR0EzRDdNdjFXTUdUZHNZYzMzTkUxLUVyRjhNTWpwd2NFUDF4NTRXd0JPQy1MVGF4aWp4aVk2azlubFl6ZDZicWVZQ28?oc=5",
+"source": "EFN",
+"sourceId": "gnews-market",
+"time": "2026-12-17T07:08:15Z",
+"seen": "2026-12-17T08:10:01Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": 1,
 "effects": {}
 },
 {
@@ -3850,6 +3976,24 @@
 "cause": "Quarterly report",
 "effect": -1,
 "effects": {}
+},
+{
+"id": "936dd18eda8d",
+"title": "Därför rasar Hemnet på börsen – igen",
+"url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1BWW94MWpfTFk1NzJEcWNlb1RCSDBqVTVyc3NoX0FRWEY1MThrSHhlOXRORWpNV19PbHE3cnpVZ3Z1VzVCVTB3SEZOQ1BielVMcUtkWDVWbm1KQVdoblE?oc=5",
+"source": "EFN",
+"sourceId": "gnews-ratings",
+"time": "2026-12-17T05:03:15Z",
+"seen": "2026-12-17T08:10:01Z",
+"companies": [
+"Hemnet"
+],
+"kind": "news",
+"cause": "Share move",
+"effect": -1,
+"effects": {
+"Hemnet": -1
+}
 },
 {
 "id": "c74795f00a10",
@@ -6878,214 +7022,6 @@
 "effect": 1,
 "effects": {
 "Tesla": 1
-}
-},
-{
-"id": "ea0fb5e0e2a8",
-"title": "Stockholmsbörsen backade – bankerna och Saab tyngde index – Absolent rusade",
-"url": "https://www.placera.se/telegram/stockholmsborsen-backade-bankerna-och-saab-tyngde-index-absolent-rusade-20261216",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-16T16:41:38Z",
-"seen": "2026-12-16T16:46:58Z",
-"companies": [
-"Saab B"
-],
-"kind": "news",
-"cause": "Share move",
-"effect": 0,
-"effects": {
-"Saab B": 0
-}
-},
-{
-"id": "e4935c897812",
-"title": "Omkring 200 000 Coopkunder drabbade av dataintrång – SVT",
-"url": "https://www.placera.se/telegram/omkring-200-000-coopkunder-drabbade-av-dataintrang-svt-20261216",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-16T16:38:39Z",
-"seen": "2026-12-16T16:41:53Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {}
-},
-{
-"id": "105aaa26f5ec",
-"title": "Stockholmsbörsen backar för andra dagen i rad",
-"url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBrSi0zdGRyTlRDLVlEUE5HZ2Z5WlMwQUJqSlhHVlpmVjRISmxEZXVZSHBHRW9sT1U2UFRkM2VmQ0w5MGp1TWhhWk5jTWNGVmIwMW9KdTZpTUxlNmlpbE5IMmRWWl9kMFNrbWljUw?oc=5",
-"source": "EFN",
-"sourceId": "gnews-market",
-"time": "2026-12-16T16:38:13Z",
-"seen": "2026-12-16T16:41:53Z",
-"companies": [],
-"kind": "news",
-"cause": "Share move",
-"effect": -1,
-"effects": {}
-},
-{
-"id": "129b58661a2e",
-"title": "NFO Drives får order på 240 000 euro",
-"url": "https://www.placera.se/telegram/nfo-drives-nfo-drives-far-order-pa-240-000-euro-20261216",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-16T16:38:05Z",
-"seen": "2026-12-16T16:41:53Z",
-"companies": [
-"NFO Drives"
-],
-"kind": "news",
-"cause": "New order",
-"effect": 1,
-"effects": {
-"NFO Drives": 1
-}
-},
-{
-"id": "4de045dfd1df",
-"title": "LG ELECTRONICS ANNOUNCES U.S. PRICING AND AVAILABILITY FOR NEW SMART HOME ACCESSORIES DESIGNED IN COLLABORATION WITH APPLE",
-"url": "https://finance.yahoo.com/technology/articles/lg-electronics-announces-u-pricing-163600820.html?.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-16T16:36:00Z",
-"seen": "2026-12-16T16:46:58Z",
-"companies": [
-"Apple"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Apple": 0
-}
-},
-{
-"id": "43335f8d9d2f",
-"title": "RÖD STÄNGNING, AI-BOLAG STEG, STOXX 600 -0,9%",
-"url": "https://www.placera.se/telegram/europaborser-rod-stangning-ai-bolag-steg-stoxx-600-0-9-20261216",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-16T16:35:22Z",
-"seen": "2026-12-16T16:51:54Z",
-"companies": [
-"STMicroelectronics N.V. ADR",
-"Infineon Technologies",
-"UniCredit",
-"ASML Holding",
-"STMicroelectronics",
-"ThyssenKrupp",
-"Altria Group",
-"ASML HOLDING"
-],
-"kind": "news",
-"cause": "News",
-"effect": -1,
-"effects": {
-"STMicroelectronics N.V. ADR": -1,
-"Infineon Technologies": -1,
-"UniCredit": -1,
-"ASML Holding": -1,
-"STMicroelectronics": -1,
-"ThyssenKrupp": -1,
-"Altria Group": -1,
-"ASML HOLDING": -1
-}
-},
-{
-"id": "bc017aa709b8",
-"title": "SÄNKTES SUCCESSIVT, VOLVO CARS NED, OMXS30 -1,1%",
-"url": "https://www.placera.se/telegram/borsen-sanktes-successivt-volvo-cars-ned-omxs30-1-1-20261216",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-16T16:35:02Z",
-"seen": "2026-12-16T16:51:54Z",
-"companies": [
-"Volvo A",
-"NP3 Fastigheter",
-"Precise Biometrics",
-"Lucara Diamond",
-"HMS Networks",
-"NP3 Pref",
-"ABB",
-"Saab B",
-"Volvo Car B",
-"Storytel B",
-"Absolent",
-"Fabege",
-"Systemair",
-"Mycronic",
-"MilDef Group"
-],
-"kind": "news",
-"cause": "News",
-"effect": -1,
-"effects": {
-"Volvo A": -1,
-"NP3 Fastigheter": -1,
-"Precise Biometrics": -1,
-"Lucara Diamond": -1,
-"HMS Networks": -1,
-"NP3 Pref": -1,
-"ABB": -1,
-"Saab B": -1,
-"Volvo Car B": -1,
-"Storytel B": -1,
-"Absolent": -1,
-"Fabege": -1,
-"Systemair": -1,
-"Mycronic": -1,
-"MilDef Group": -1
-}
-},
-{
-"id": "573309121076",
-"title": "Tusentals placerade sparpengar hos investerare i Dubai – nu kan allt vara borta",
-"url": "https://www.realtid.se/bors-finans/tusentals-placerade-sparpengar-hos-investerare-i-dubai-nu-kan-de-vara-borta/",
-"source": "Realtid (Finwire)",
-"sourceId": "realtid",
-"time": "2026-12-16T16:34:09Z",
-"seen": "2026-12-16T16:46:58Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {}
-},
-{
-"id": "115db9339359",
-"title": "VESTAS LYFTE I KÖPENHAMN, VINX 30 -0,9%",
-"url": "https://www.placera.se/telegram/norden-vestas-lyfte-i-kopenhamn-vinx-30-0-9-20261216",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-16T16:32:36Z",
-"seen": "2026-12-16T16:51:54Z",
-"companies": [
-"Vestas",
-"Nokia",
-"Bittium Oyj",
-"Pandora",
-"SalMar",
-"Qt Group",
-"Ørsted",
-"Norsk Hydro",
-"TGS-Nopec"
-],
-"kind": "news",
-"cause": "News",
-"effect": 1,
-"effects": {
-"Vestas": 1,
-"Nokia": 1,
-"Bittium Oyj": 1,
-"Pandora": 1,
-"SalMar": 1,
-"Qt Group": 1,
-"Ørsted": 1,
-"Norsk Hydro": 1,
-"TGS-Nopec": 1
 }
 }
 ],
