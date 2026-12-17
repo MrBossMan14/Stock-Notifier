@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-17T05:44:00Z",
+"updated": "2026-12-17T05:48:51Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -8,14 +8,84 @@
 "affarsvarlden": "HTTPError: HTTP Error 404: Not Found (https://www.affarsvarlden.se/rss)",
 "borsvarlden": "HTTPError: HTTP Error 404: Not Found (https://borsvarlden.com/feed.xml)",
 "gnews-ratings": "ok 10 from https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-target": "ok 11 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-target": "ok 12 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-upgrade": "ok 8 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-cover": "ok 10 from https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-market": "ok 41 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
-"yahoo": "ok 18"
+"yahoo": "ok 18",
+"fi-insiders": "ok 50",
+"fi-shorts": "ok 330"
 },
 "news": [
+{
+"id": "10fb00b7db75",
+"title": "GSK förvärvar Clement Therapeutics i miljardaffär",
+"url": "https://www.placera.se/telegram/gsk-forvarvar-clement-therapeutics-i-miljardaffar-20261217",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-17T05:47:05Z",
+"seen": "2026-12-17T05:48:51Z",
+"companies": [],
+"kind": "news",
+"cause": "New order",
+"effect": 1,
+"effects": {}
+},
+{
+"id": "5db3f8917bf6",
+"title": "Vattenfall slopar avgifter för avbetalning av elräkningar",
+"url": "https://www.placera.se/telegram/vattenfall-slopar-avgifter-for-avbetalning-av-elrakningar-20261217",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-17T05:46:28Z",
+"seen": "2026-12-17T05:48:51Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {}
+},
+{
+"id": "8e44601a29fd",
+"title": "Meta stäms i Danmark för hantering av barns personuppgifter",
+"url": "https://www.placera.se/telegram/meta-platforms-meta-stams-i-danmark-for-hantering-av-barns-personuppgifter-20261217",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-17T05:45:48Z",
+"seen": "2026-12-17T05:48:51Z",
+"companies": [
+"Meta",
+"Meta Platforms"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Meta": 0,
+"Meta Platforms": 0
+}
+},
+{
+"id": "b9fe3e7d5844",
+"title": "Micron och Nvidia steg på New York-börsen, S&P 500-index ökade 1,2 procent.",
+"url": "https://www.placera.se/telegram/micron-och-nvidia-steg-pa-new-york-borsen-s-p-500-index-okade-1-2-procent-20261217",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-17T05:43:11Z",
+"seen": "2026-12-17T05:48:51Z",
+"companies": [
+"Nvidia",
+"Micron"
+],
+"kind": "news",
+"cause": "News",
+"effect": 1,
+"effects": {
+"Nvidia": 1,
+"Micron": 1
+}
+},
 {
 "id": "1f3986594c35",
 "title": "Uber ingår partnerskap med Illumia för studentmarknaden",
@@ -162,6 +232,24 @@
 "effects": {}
 },
 {
+"id": "0b253f063b44",
+"title": "BESLUTAT OM ÅTERKÖP, SKA GE NYA FINANSIELLA MÅL",
+"url": "https://www.placera.se/telegram/upsales-beslutat-om-aterkop-ska-ge-nya-finansiella-mal-20261217",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-17T05:33:45Z",
+"seen": "2026-12-17T05:48:51Z",
+"companies": [
+"Upsales Technology"
+],
+"kind": "news",
+"cause": "Dividend or buyback",
+"effect": 0,
+"effects": {
+"Upsales Technology": 0
+}
+},
+{
 "id": "e15ad4ffa1ce",
 "title": "Bernstein sänker Kering till underperform (market perform)",
 "url": "https://www.placera.se/telegram/kering-bernstein-sanker-kering-till-underperform-market-perform-bn-20261217",
@@ -174,6 +262,20 @@
 ],
 "summary": "Bernstein cut Kering to underperform (from market perform).",
 "kind": "rating"
+},
+{
+"id": "5e2fb3f02a12",
+"title": "PM RÄNTOR/VALUTOR KL 6.30",
+"url": "https://www.placera.se/telegram/pm-rantor-valutor-kl-6-30-20261217",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-17T05:31:02Z",
+"seen": "2026-12-17T05:48:51Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {}
 },
 {
 "id": "b12c6535d529",
@@ -863,16 +965,14 @@
 "time": "2026-12-17T05:10:11Z",
 "seen": "2026-12-17T05:34:03Z",
 "companies": [
-"Dynavox",
-"Dynavox Group"
+"Dynavox"
 ],
 "summary": "SEB raised its Dynavox target to 130 kr from 120 kr and still says buy.",
 "kind": "rating",
 "cause": "Analyst rating",
 "effect": 1,
 "effects": {
-"Dynavox": 1,
-"Dynavox Group": 1
+"Dynavox": 1
 }
 },
 {
@@ -6995,126 +7095,6 @@
 "effect": 1,
 "effects": {
 "Nvidia": 1
-}
-},
-{
-"id": "2faaaac91bff",
-"title": "SEB: Så stora blir Swedbanks och Handelsbankens utdelningar i vår",
-"url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPM2RKaWxMbW43cnBNLXFPY21ZMXhfRk9jODdaZHk2T1FMOWtIdzdka1BDWGl2WXdpRVJzRnRqeW5hSFQ4ZlZJOFlLYnFpSU0yam10SFU0ZXNFdTUtSjlOZHYxNVd4UElBRllSRnpZNURnR0dyeWRINEIzZWFTRW4wQjhoNDZDUQ?oc=5",
-"source": "EFN",
-"sourceId": "gnews-ratings",
-"time": "2026-12-16T13:59:02Z",
-"seen": "2026-12-17T05:39:08Z",
-"companies": [],
-"kind": "news",
-"cause": "Dividend or buyback",
-"effect": 0,
-"effects": {}
-},
-{
-"id": "072a1751316f",
-"title": "ILIJA BATJLANS BOLAG BRUTIT MOT GOD REDOVISNINGSSED - DI (OMS)",
-"url": "https://www.placera.se/telegram/ekonomi-ilija-batjlans-bolag-brutit-mot-god-redovisningssed-di-oms-20261216",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-16T13:58:53Z",
-"seen": "2026-12-16T14:17:42Z",
-"companies": [
-"SBB B"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"SBB B": 0
-}
-},
-{
-"id": "2f624ef21f41",
-"title": "ILIJA BATJLANS BOLAF BRUTIT MOT GOD REDOVISNINGSSED",
-"url": "https://www.placera.se/telegram/ekonomi-ilija-batjlans-bolaf-brutit-mot-god-redovisningssed-di-20261216",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-16T13:57:20Z",
-"seen": "2026-12-16T14:12:50Z",
-"companies": [
-"SBB B"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"SBB B": 0
-}
-},
-{
-"id": "21986e63648b",
-"title": "Storägare säljer aktier i Hacksaw efter kursras – EFN",
-"url": "https://www.placera.se/telegram/hacksaw-storagare-saljer-aktier-i-hacksaw-efter-kursras-efn-20261216",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-16T13:53:59Z",
-"seen": "2026-12-16T13:56:53Z",
-"companies": [
-"Hacksaw"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Hacksaw": 0
-}
-},
-{
-"id": "3d00ab7c53c2",
-"title": "TERMINER UPP, STÄMNINGSANSÖKAN RÅR INTE PÅ AI-BOLAG",
-"url": "https://www.placera.se/telegram/new-york-terminer-upp-stamningsansokan-rar-inte-pa-ai-bolag-20261216",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-16T13:53:57Z",
-"seen": "2026-12-16T14:12:50Z",
-"companies": [
-"SpaceX",
-"Micron Technology",
-"Anthropic",
-"Alphabet Pref B",
-"Alphabet",
-"Nvidia",
-"Alphabet Pref A",
-"AMD",
-"Anthropic PBC"
-],
-"kind": "news",
-"cause": "Legal or probe",
-"effect": -1,
-"effects": {
-"SpaceX": -1,
-"Micron Technology": -1,
-"Anthropic": -1,
-"Alphabet Pref B": -1,
-"Alphabet": -1,
-"Nvidia": -1,
-"Alphabet Pref A": -1,
-"AMD": -1,
-"Anthropic PBC": -1
-}
-},
-{
-"id": "d6cc1f5767b6",
-"title": "Netflix, Amazon and Disney Face Tougher UK Streaming Rules",
-"url": "https://finance.yahoo.com/media-advertising/articles/netflix-amazon-disney-face-tougher-135306554.html?.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-16T13:53:06Z",
-"seen": "2026-12-16T14:02:00Z",
-"companies": [
-"Amazon"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Amazon": 0
 }
 }
 ],
@@ -23108,6 +23088,6 @@
 "sell": 0
 }
 },
-"fiAt": "2026-12-17T05:34:03Z",
+"fiAt": "2026-12-17T05:48:51Z",
 "checked": "2026-12-17T05:00:00Z"
 }
