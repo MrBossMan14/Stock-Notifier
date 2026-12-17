@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-17T08:50:35Z",
+"updated": "2026-12-17T08:55:28Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -10,12 +10,64 @@
 "gnews-ratings": "ok 12 from https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-target": "ok 11 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-upgrade": "ok 10 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-cover": "ok 10 from https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-market": "ok 34 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-cover": "ok 9 from https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-market": "ok 36 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
-"yahoo": "ok 18"
+"yahoo": "ok 18",
+"fi-insiders": "TimeoutError: The read operation timed out",
+"fi-shorts": "ok 331"
 },
 "news": [
+{
+"id": "2b5095ff13cb",
+"title": "Sagax storägare Salénia säljer aktier för 200 miljoner kronor",
+"url": "https://www.placera.se/telegram/sagax-sagax-storagare-salenia-saljer-aktier-for-200-miljoner-kronor-20261217",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-17T08:54:58Z",
+"seen": "2026-12-17T08:55:28Z",
+"companies": [
+"Sagax B"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Sagax B": 0
+}
+},
+{
+"id": "1a25a6a94f11",
+"title": "Storbritanniens premiärminister presenterar tioårsplan för landet",
+"url": "https://www.placera.se/telegram/storbritanniens-premiarminister-presenterar-tioarsplan-for-landet-20261217",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-17T08:50:56Z",
+"seen": "2026-12-17T08:55:28Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {}
+},
+{
+"id": "3d40303bbe49",
+"title": "Micropos Medicals vd Richard Forsberg fortsätter köpa aktier",
+"url": "https://www.placera.se/telegram/micropos-medical-micropos-medicals-vd-richard-forsberg-fortsatter-kopa-aktier-20261217",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-17T08:50:13Z",
+"seen": "2026-12-17T08:55:28Z",
+"companies": [
+"Micropos Medical"
+],
+"kind": "news",
+"cause": "Analyst view",
+"effect": 0,
+"effects": {
+"Micropos Medical": 0
+}
+},
 {
 "id": "6912068eeeb3",
 "title": "IPC:s vd William Lundin köper aktier för 5,4 miljoner kronor",
@@ -84,6 +136,42 @@
 "effect": 1,
 "effects": {
 "Mycronic": 1
+}
+},
+{
+"id": "8cf8792a27e8",
+"title": "LEDAMOT SÅLT AKTIER FÖR 0,8 MLN KR",
+"url": "https://www.placera.se/telegram/catena-media-ledamot-salt-aktier-for-0-8-mln-kr-20261217",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-17T08:38:22Z",
+"seen": "2026-12-17T08:55:28Z",
+"companies": [
+"Catena Media"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Catena Media": 0
+}
+},
+{
+"id": "a41d14c4a468",
+"title": "ABG BEDÖMER ATT KURSUPPGÅNG BEGRÄNSAR UPPSIDA FRÅN SORENTO",
+"url": "https://www.placera.se/telegram/camurus-abg-bedomer-att-kursuppgang-begransar-uppsida-fran-sorento-20261217",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-17T08:37:38Z",
+"seen": "2026-12-17T08:55:28Z",
+"companies": [
+"Camurus"
+],
+"kind": "news",
+"cause": "Analyst view",
+"effect": 1,
+"effects": {
+"Camurus": 1
 }
 },
 {
@@ -998,15 +1086,11 @@
 "sourceId": "placera-wire",
 "time": "2026-12-17T07:56:55Z",
 "seen": "2026-12-17T07:58:54Z",
-"companies": [
-"BHG"
-],
+"companies": [],
 "kind": "news",
 "cause": "News",
 "effect": 1,
-"effects": {
-"BHG": 0
-}
+"effects": {}
 },
 {
 "id": "18ba124b07cf",
@@ -6880,96 +6964,6 @@
 "sourceId": "yahoo",
 "time": "2026-12-16T19:18:31Z",
 "seen": "2026-12-16T19:39:39Z",
-"companies": [
-"Nvidia"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Nvidia": 0
-}
-},
-{
-"id": "1b4ae246f782",
-"title": "What Does Amazon.com (AMZN) Gain From Its Laser AI Chip Deal?",
-"url": "https://finance.yahoo.com/technology/ai/articles/does-amazon-com-amzn-gain-191219003.html?.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-16T19:12:19Z",
-"seen": "2026-12-16T19:39:39Z",
-"companies": [
-"Amazon"
-],
-"kind": "news",
-"cause": "News",
-"effect": 1,
-"effects": {
-"Amazon": 1
-}
-},
-{
-"id": "6ff02f05f584",
-"title": "Berkshire Hathaway (BRK.A) Collected A $212 Million Dividend From A Core Holding",
-"url": "https://finance.yahoo.com/markets/stocks/articles/berkshire-hathaway-brk-collected-212-191056478.html?.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-16T19:10:56Z",
-"seen": "2026-12-16T19:39:39Z",
-"companies": [
-"Berkshire Hathaway B"
-],
-"kind": "news",
-"cause": "Dividend or buyback",
-"effect": 0,
-"effects": {
-"Berkshire Hathaway B": 0
-}
-},
-{
-"id": "59da12fc0d68",
-"title": "Google agrees to pay FTC $1 billion, let schools turn off AI mode for students",
-"url": "https://finance.yahoo.com/markets/stocks/article/google-agrees-to-pay-ftc-1-billion-let-schools-turn-off-ai-mode-for-students-185945130.html?.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-16T18:59:45Z",
-"seen": "2026-12-16T19:06:50Z",
-"companies": [
-"Alphabet"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Alphabet": 0
-}
-},
-{
-"id": "57a67d9bf8f2",
-"title": "Consumers Don’t Care About Advertisers’ Silos: Google’s Ravi Viswanathan",
-"url": "https://www.beet.tv/2026/12/consumers-dont-care-about-advertisers-silos-googles-ravi-viswanathan.html?.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-16T18:59:36Z",
-"seen": "2026-12-16T19:29:46Z",
-"companies": [
-"Alphabet"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Alphabet": 0
-}
-},
-{
-"id": "d19fa2a83ed3",
-"title": "Michael Burry Flips On Nvidia With Long Calls While Doubling Down On Beaten-Down Value Stocks",
-"url": "https://stocktwits.com/news-articles/markets/equity/michael-burry-flips-on-nvidia-with-long-calls-while-doubling-down-on-beaten-down-value-stocks/cNdG1YuRaTC?.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-16T18:58:45Z",
-"seen": "2026-12-16T19:29:46Z",
 "companies": [
 "Nvidia"
 ],
@@ -18292,6 +18286,27 @@
 }
 ],
 "shorts": {
+"H&M B": {
+"pct": 4.42,
+"date": "2026-12-16",
+"issuer": "H & M Hennes & Mauritz AB",
+"prev": 4.56,
+"changed": "2026-12-17"
+},
+"Plejd": {
+"pct": 2.43,
+"date": "2026-12-16",
+"issuer": "Plejd AB",
+"prev": 2.33,
+"changed": "2026-12-17"
+},
+"Handelsbanken A": {
+"pct": 3.61,
+"date": "2026-12-16",
+"issuer": "Svenska Handelsbanken AB",
+"prev": 3.5,
+"changed": "2026-12-17"
+},
 "Kdventures": {
 "pct": 0.1,
 "date": "2026-12-16",
@@ -18302,6 +18317,41 @@
 "date": "2026-12-16",
 "issuer": "Hacksaw AB",
 "prev": 6.41,
+"changed": "2026-12-17"
+},
+"Nibe Industrier": {
+"pct": 6.18,
+"date": "2026-12-16",
+"issuer": "NIBE Industrier AB",
+"prev": 6.17,
+"changed": "2026-12-17"
+},
+"Xspray Pharma": {
+"pct": 1.36,
+"date": "2026-12-17",
+"issuer": "Xspray Pharma AB (publ)",
+"prev": 1.32,
+"changed": "2026-12-17"
+},
+"Balder B": {
+"pct": 3.67,
+"date": "2026-12-16",
+"issuer": "Fastighets AB Balder",
+"prev": 3.57,
+"changed": "2026-12-17"
+},
+"Jm": {
+"pct": 11.29,
+"date": "2026-12-15",
+"issuer": "JM AB",
+"prev": 11.4,
+"changed": "2026-12-17"
+},
+"Hanza": {
+"pct": 1.41,
+"date": "2026-12-16",
+"issuer": "HANZA AB",
+"prev": 1.3,
 "changed": "2026-12-17"
 },
 "SKF B": {
@@ -18465,26 +18515,12 @@
 "prev": 4.38,
 "changed": "2026-12-16"
 },
-"Plejd": {
-"pct": 2.33,
-"date": "2026-12-15",
-"issuer": "Plejd AB",
-"prev": 2.22,
-"changed": "2026-12-16"
-},
 "Sdiptech B": {
 "pct": 0.79,
 "date": "2026-12-15",
 "issuer": "Sdiptech AB (publ)",
 "prev": 0.89,
 "changed": "2026-12-16"
-},
-"Jm": {
-"pct": 11.4,
-"date": "2026-12-15",
-"issuer": "JM AB",
-"prev": 11.29,
-"changed": "2026-12-17"
 },
 "Proact IT": {
 "pct": 0.2,
@@ -18773,13 +18809,6 @@
 "prev": 5.03,
 "changed": "2026-12-16"
 },
-"Nibe Industrier": {
-"pct": 6.17,
-"date": "2026-12-15",
-"issuer": "NIBE Industrier AB",
-"prev": 6.18,
-"changed": "2026-12-16"
-},
 "Asker Healthcare": {
 "pct": 4.13,
 "date": "2026-12-02",
@@ -18799,13 +18828,6 @@
 "date": "2026-12-15",
 "issuer": "Embracer Group AB",
 "prev": 7.45,
-"changed": "2026-12-16"
-},
-"Handelsbanken A": {
-"pct": 3.5,
-"date": "2026-12-15",
-"issuer": "Svenska Handelsbanken AB",
-"prev": 3.39,
 "changed": "2026-12-16"
 },
 "Tele2 B": {
@@ -19198,13 +19220,6 @@
 "prev": 1.81,
 "changed": "2026-12-15"
 },
-"Balder B": {
-"pct": 3.57,
-"date": "2026-12-10",
-"issuer": "Fastighets AB Balder",
-"prev": 3.67,
-"changed": "2026-12-15"
-},
 "Rusta": {
 "pct": 0.3,
 "date": "2026-11-06",
@@ -19498,25 +19513,11 @@
 "prev": 1.82,
 "changed": "2026-12-14"
 },
-"H&M B": {
-"pct": 4.56,
-"date": "2026-12-08",
-"issuer": "H & M Hennes & Mauritz AB",
-"prev": 4.54,
-"changed": "2026-12-14"
-},
 "Surgical Science Sweden": {
 "pct": 0.21,
 "date": "2026-12-09",
 "issuer": "Surgical Science Sweden AB",
 "prev": 0.6,
-"changed": "2026-12-14"
-},
-"Xspray Pharma": {
-"pct": 1.32,
-"date": "2026-12-10",
-"issuer": "Xspray Pharma AB (publ)",
-"prev": 0.29,
 "changed": "2026-12-14"
 },
 "Hexagon B": {
@@ -19595,13 +19596,6 @@
 "pct": 0.99,
 "date": "2026-12-08",
 "issuer": "VBG GROUP AB (publ)"
-},
-"Hanza": {
-"pct": 1.3,
-"date": "2026-12-08",
-"issuer": "HANZA AB",
-"prev": 1.41,
-"changed": "2026-12-17"
 },
 "Meko": {
 "pct": 2.01,
@@ -20497,6 +20491,70 @@
 }
 },
 "shortChanges": [
+{
+"id": "1fb33036f0df",
+"name": "Hanza",
+"from": 1.3,
+"to": 1.41,
+"date": "2026-12-16",
+"seen": "2026-12-17T08:55:28Z"
+},
+{
+"id": "b88a149cf6c5",
+"name": "Jm",
+"from": 11.4,
+"to": 11.29,
+"date": "2026-12-15",
+"seen": "2026-12-17T08:55:28Z"
+},
+{
+"id": "2ba564e19bc5",
+"name": "Balder B",
+"from": 3.57,
+"to": 3.67,
+"date": "2026-12-16",
+"seen": "2026-12-17T08:55:28Z"
+},
+{
+"id": "94e948f5f2d5",
+"name": "Xspray Pharma",
+"from": 1.32,
+"to": 1.36,
+"date": "2026-12-17",
+"seen": "2026-12-17T08:55:28Z"
+},
+{
+"id": "c8d48dcc9b95",
+"name": "Nibe Industrier",
+"from": 6.17,
+"to": 6.18,
+"date": "2026-12-16",
+"seen": "2026-12-17T08:55:28Z"
+},
+{
+"id": "da5438ee0c30",
+"name": "Handelsbanken A",
+"from": 3.5,
+"to": 3.61,
+"date": "2026-12-16",
+"seen": "2026-12-17T08:55:28Z"
+},
+{
+"id": "47a0da8b5308",
+"name": "Plejd",
+"from": 2.33,
+"to": 2.43,
+"date": "2026-12-16",
+"seen": "2026-12-17T08:55:28Z"
+},
+{
+"id": "429750dacac6",
+"name": "H&M B",
+"from": 4.56,
+"to": 4.42,
+"date": "2026-12-16",
+"seen": "2026-12-17T08:55:28Z"
+},
 {
 "id": "6d69aee6cabe",
 "name": "Hanza",
@@ -22832,70 +22890,6 @@
 "to": 6.51,
 "date": "2026-12-15",
 "seen": "2026-12-16T10:12:11Z"
-},
-{
-"id": "aed329e49585",
-"name": "SSAB B",
-"from": 3.06,
-"to": 3.05,
-"date": "2026-12-11",
-"seen": "2026-12-16T09:57:03Z"
-},
-{
-"id": "079b6bf6114e",
-"name": "Gapwaves",
-"from": 0.43,
-"to": 0.6,
-"date": "2026-12-15",
-"seen": "2026-12-16T09:57:03Z"
-},
-{
-"id": "d3be2137f324",
-"name": "Note",
-"from": 4.54,
-"to": 4.58,
-"date": "2026-12-15",
-"seen": "2026-12-16T09:57:03Z"
-},
-{
-"id": "03f29078102c",
-"name": "Kinnevik B",
-"from": 6.12,
-"to": 6.22,
-"date": "2026-12-15",
-"seen": "2026-12-16T09:57:03Z"
-},
-{
-"id": "6e17c2d36827",
-"name": "Avanza Bank",
-"from": 5.61,
-"to": 5.73,
-"date": "2026-12-15",
-"seen": "2026-12-16T09:57:03Z"
-},
-{
-"id": "afa85e6b3613",
-"name": "Assa Abloy B",
-"from": 0.96,
-"to": 0.95,
-"date": "2026-12-15",
-"seen": "2026-12-16T09:57:03Z"
-},
-{
-"id": "2fd70cfeea37",
-"name": "Beijer Ref B",
-"from": 7.55,
-"to": 7.46,
-"date": "2026-12-15",
-"seen": "2026-12-16T09:57:03Z"
-},
-{
-"id": "66375ebc39ae",
-"name": "Gapwaves",
-"from": 0.6,
-"to": 0.43,
-"date": "2026-12-08",
-"seen": "2026-12-16T09:41:57Z"
 }
 ],
 "analystCounts": {
@@ -23505,6 +23499,6 @@
 "sell": 0
 }
 },
-"fiAt": "2026-12-17T08:40:28Z",
+"fiAt": "2026-12-17T08:55:28Z",
 "checked": "2026-12-17T08:00:00Z"
 }
