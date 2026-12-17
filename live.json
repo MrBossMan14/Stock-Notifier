@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-17T14:41:43Z",
+"updated": "2026-12-17T14:46:37Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -7,15 +7,51 @@
 "realtid": "ok 10 from https://www.realtid.se/feed/",
 "affarsvarlden": "HTTPError: HTTP Error 404: Not Found (https://www.affarsvarlden.se/rss)",
 "borsvarlden": "HTTPError: HTTP Error 404: Not Found (https://borsvarlden.com/feed.xml)",
-"gnews-ratings": "ok 10 from https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-ratings": "ok 11 from https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-target": "ok 14 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-upgrade": "ok 9 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-cover": "ok 10 from https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-market": "ok 39 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-upgrade": "ok 10 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-cover": "HTTPError: HTTP Error 429: Too Many Requests (https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv)",
+"gnews-market": "ok 37 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
 "yahoo": "ok 20"
 },
 "news": [
+{
+"id": "4f6ad09369fa",
+"title": "Affärsvärlden ser Lundin Golds värdering som obegriplig",
+"url": "https://www.placera.se/telegram/lundin-gold-affarsvarlden-ser-lundin-golds-vardering-som-obegriplig-20261217",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-17T14:44:56Z",
+"seen": "2026-12-17T14:46:37Z",
+"companies": [
+"Lundin Gold"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Lundin Gold": 0
+}
+},
+{
+"id": "6ce3e3ae6fc7",
+"title": "Eniro utser Fredrik Isaksson till ny finanschef - kommer från Bahnhof",
+"url": "https://www.placera.se/telegram/eniro-group-eniro-utser-fredrik-isaksson-till-ny-finanschef-kommer-fran-bahnhof-20261217",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-17T14:41:52Z",
+"seen": "2026-12-17T14:46:37Z",
+"companies": [
+"Eniro Group"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Eniro Group": 0
+}
+},
 {
 "id": "c825ecd65445",
 "title": "Fjärde AP-fonden ökar till över 5 procent i Camurus",
@@ -207,6 +243,38 @@
 "effects": {}
 },
 {
+"id": "754449569b15",
+"title": "Texas Clears Chevron’s 2.7-Gigawatt Gas Plant to Power Microsoft for 20 Years. Chevron Is Becoming a Power Company",
+"url": "https://www.tikr.com/blog/texas-clears-chevrons-2-7-gigawatt-gas-plant-to-power-microsoft-for-20-years-chevron-is-becoming-a-power-company?ref=yahoofinance&tlnk=yf-261217-86jrf5rv&.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-17T14:30:04Z",
+"seen": "2026-12-17T14:46:37Z",
+"companies": [
+"Microsoft"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Microsoft": 0
+}
+},
+{
+"id": "ebaa1c36436e",
+"title": "RÄNTEBANAN AVGÖRS AV INFLATIONSUTVECKLINGEN",
+"url": "https://www.placera.se/telegram/fed-rantebanan-avgors-av-inflationsutvecklingen-goolsbee-20261217",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-17T14:28:43Z",
+"seen": "2026-12-17T14:46:37Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {}
+},
+{
 "id": "684c3fd7f9ec",
 "title": "GE Healthcare ingår tioårigt vårdteknikavtal med Tufts Medicine",
 "url": "https://www.placera.se/telegram/ge-healthcare-technologies-ge-healthcare-ingar-tioarigt-vardteknikavtal-med-tufts-medicine-20261217",
@@ -222,6 +290,24 @@
 "effect": 1,
 "effects": {
 "GE Healthcare Technologies": 1
+}
+},
+{
+"id": "98b743ee1d08",
+"title": "Musk: China’s Solar Output Will “Exceed Coal in 3 or 4 Years.” Can Tesla’s 100GW Solar Plan Keep Up?",
+"url": "https://www.tikr.com/blog/musk-chinas-solar-output-will-exceed-coal-in-3-or-4-years-can-teslas-100gw-solar-plan-keep-up?ref=yahoofinance&tlnk=yf-261217-8272q695&.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-17T14:25:24Z",
+"seen": "2026-12-17T14:46:37Z",
+"companies": [
+"Tesla"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Tesla": 0
 }
 },
 {
@@ -358,11 +444,15 @@
 "sourceId": "placera-wire",
 "time": "2026-12-17T14:19:53Z",
 "seen": "2026-12-17T14:36:07Z",
-"companies": [],
+"companies": [
+"Bahnhof"
+],
 "kind": "news",
 "cause": "News",
 "effect": 0,
-"effects": {}
+"effects": {
+"Bahnhof": 0
+}
 },
 {
 "id": "374410c7fe7e",
@@ -648,11 +738,15 @@
 "sourceId": "placera-wire",
 "time": "2026-12-17T14:04:08Z",
 "seen": "2026-12-17T14:21:13Z",
-"companies": [],
+"companies": [
+"Firefly"
+],
 "kind": "news",
 "cause": "Management change",
 "effect": -1,
-"effects": {}
+"effects": {
+"Firefly": -1
+}
 },
 {
 "id": "dc5c0d28ace7",
@@ -680,11 +774,15 @@
 "sourceId": "placera-wire",
 "time": "2026-12-17T14:02:52Z",
 "seen": "2026-12-17T14:21:13Z",
-"companies": [],
+"companies": [
+"Rusta"
+],
 "kind": "news",
 "cause": "Management change",
 "effect": 0,
-"effects": {}
+"effects": {
+"Rusta": 0
+}
 },
 {
 "id": "42b4991f2346",
@@ -735,7 +833,8 @@
 "Wells Fargo",
 "ASML Holding",
 "Wells Fargo \\u0026 Co L Pref",
-"ASML HOLDING"
+"ASML HOLDING",
+"Nvidia"
 ],
 "kind": "news",
 "cause": "News",
@@ -749,7 +848,8 @@
 "Wells Fargo": 1,
 "ASML Holding": 1,
 "Wells Fargo \\u0026 Co L Pref": 1,
-"ASML HOLDING": 1
+"ASML HOLDING": 1,
+"Nvidia": 1
 }
 },
 {
@@ -835,11 +935,15 @@
 "sourceId": "placera-wire",
 "time": "2026-12-17T13:53:49Z",
 "seen": "2026-12-17T14:21:13Z",
-"companies": [],
+"companies": [
+"SolidX"
+],
 "kind": "news",
 "cause": "News",
 "effect": 0,
-"effects": {}
+"effects": {
+"SolidX": 0
+}
 },
 {
 "id": "f2c72a87c9a0",
@@ -1065,11 +1169,15 @@
 "sourceId": "placera-wire",
 "time": "2026-12-17T13:39:28Z",
 "seen": "2026-12-17T13:44:59Z",
-"companies": [],
+"companies": [
+"Bahnhof"
+],
 "kind": "news",
 "cause": "Management change",
 "effect": -1,
-"effects": {}
+"effects": {
+"Bahnhof": -1
+}
 },
 {
 "id": "f6a022ab3323",
@@ -1147,11 +1255,15 @@
 "sourceId": "placera-wire",
 "time": "2026-12-17T13:35:17Z",
 "seen": "2026-12-17T13:55:00Z",
-"companies": [],
+"companies": [
+"Loomis"
+],
 "kind": "news",
 "cause": "New order",
 "effect": 1,
-"effects": {}
+"effects": {
+"Loomis": 1
+}
 },
 {
 "id": "63d3fe0eb686",
@@ -6712,92 +6824,6 @@
 "cause": "News",
 "effect": 1,
 "effects": {}
-},
-{
-"id": "c847a41ed440",
-"title": "Uppgång på Stockholmsbörsen",
-"url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1jZ2VfUFBfODVrclFHM3h5ZmQ4T1BHbnhyV29vVm9HUFE1UTRpbTVqei04M0tRY0ppZUhHWDNlQTFhRlBENW9FaDVqR2lpeTl5QUJzbU5wS3VjWnZkTS1MZXFFOGpyRmJia2ZpMWRvcw?oc=5",
-"source": "Västerbottens-Kuriren",
-"sourceId": "gnews-market",
-"time": "2026-12-17T08:13:03Z",
-"seen": "2026-12-17T08:19:48Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": 1,
-"effects": {}
-},
-{
-"id": "877ef383786f",
-"title": "UPPSIDA MED BEGRÄNSAD RISK, KÖP",
-"url": "https://www.placera.se/telegram/bergman-beving-uppsida-med-begransad-risk-kop-aktiespararna-20261217",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-17T08:10:52Z",
-"seen": "2026-12-17T08:40:28Z",
-"companies": [
-"Bergman \\u0026 Beving"
-],
-"kind": "news",
-"cause": "Analyst view",
-"effect": 0,
-"effects": {
-"Bergman \\u0026 Beving": 0
-}
-},
-{
-"id": "ca11df18b6d3",
-"title": "SynAct blickar tillbaka på 2026 och framåt mot 2027",
-"url": "https://www.placera.se/telegram/synact-pharma-synact-blickar-tillbaka-pa-2026-och-framat-mot-2027-20261217",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-17T08:08:49Z",
-"seen": "2026-12-17T08:40:28Z",
-"companies": [
-"Synact Pharma"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Synact Pharma": 0
-}
-},
-{
-"id": "8531ebbfe53b",
-"title": "BRITTISK ORDER VÄRD 16,4 MDR KR AVSER HS2-PROJEKT (NY)",
-"url": "https://www.placera.se/telegram/skanska-brittisk-order-vard-16-4-mdr-kr-avser-hs2-projekt-ny-20261217",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-17T08:08:37Z",
-"seen": "2026-12-17T08:40:28Z",
-"companies": [
-"Skanska B"
-],
-"kind": "news",
-"cause": "New order",
-"effect": 1,
-"effects": {
-"Skanska B": 1
-}
-},
-{
-"id": "a7037dae13eb",
-"title": "Rejält lyft på Stockholmsbörsen – Skanska klättrar på miljardorder",
-"url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQc2JKQ1lLQm5zNjBXUnZIZ050ci15TFdaVmFHdm1Mb0tkczllZ0xlcUpWSWNPVUNWQlV6TXpiaVY2QW9ZZllJc2pyYVZPYmNXSmJRV1ZtTGpMeTRscWpwWDFtWlBVY1ZmcFIxcVRWVXRkQjd4OS13bWMyWTk3c1BBaVF5NFBuQQ?oc=5",
-"source": "EFN",
-"sourceId": "gnews-market",
-"time": "2026-12-17T08:08:15Z",
-"seen": "2026-12-17T08:10:01Z",
-"companies": [
-"Skanska B"
-],
-"kind": "news",
-"cause": "New order",
-"effect": 1,
-"effects": {
-"Skanska B": 1
-}
 }
 ],
 "ratings": [
