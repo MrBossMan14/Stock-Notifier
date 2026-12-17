@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-17T16:14:23Z",
+"updated": "2026-12-17T16:19:16Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -11,9 +11,11 @@
 "gnews-target": "ok 11 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-upgrade": "ok 10 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-cover": "ok 10 from https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-market": "ok 41 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-market": "ok 40 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
-"yahoo": "ok 19"
+"yahoo": "ok 19",
+"fi-insiders": "TimeoutError: The read operation timed out",
+"fi-shorts": "HTTPError: HTTP Error 404: Not Found"
 },
 "news": [
 {
@@ -53,6 +55,24 @@
 }
 },
 {
+"id": "fa90cc4d0cf0",
+"title": "Lutnick testifies that US sold, licensed 127K Nvidia H200 chips to China",
+"url": "https://finance.yahoo.com/video/lutnick-testifies-that-us-sold-licensed-127k-nvidia-h200-chips-to-china-160435293.html?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-17T16:04:35Z",
+"seen": "2026-12-17T16:19:16Z",
+"companies": [
+"Nvidia"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Nvidia": 0
+}
+},
+{
 "id": "653f4bf639cf",
 "title": "Skanska ska bygga nytt arkiv i norska Ålesund",
 "url": "https://www.placera.se/telegram/skanska-skanska-ska-bygga-nytt-arkiv-i-norska-alesund-20261217",
@@ -69,6 +89,56 @@
 "effects": {
 "Skanska B": 0
 }
+},
+{
+"id": "7befa2a1363b",
+"title": "Nvidia Stock Rises As Commerce Secretary Decries 'Fake News'",
+"url": "https://finance.yahoo.com/m/477829d5-def7-3ed2-9657-17b1c438662d/nvidia-stock-rises-as.html?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-17T16:03:10Z",
+"seen": "2026-12-17T16:19:16Z",
+"companies": [
+"Nvidia"
+],
+"kind": "news",
+"cause": "News",
+"effect": 1,
+"effects": {
+"Nvidia": 1
+}
+},
+{
+"id": "35e6290aa08a",
+"title": "‘If the Stock Goes Up, He Stays,’ Says Jim Cramer of Jensen Huang. NVIDIA Just Jumped 8% as Washington Weighs Its China Chip Ties",
+"url": "https://247wallst.com/investing/2026/12/17/if-the-stock-goes-up-he-stays-says-jim-cramer-of-jensen-huang-nvidia-just-jumped-8-as-washington-weighs-its-china-chip-ties/?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-17T16:02:48Z",
+"seen": "2026-12-17T16:19:16Z",
+"companies": [
+"Nvidia"
+],
+"kind": "news",
+"cause": "Share move",
+"effect": 1,
+"effects": {
+"Nvidia": 1
+}
+},
+{
+"id": "158b2badd077",
+"title": "KANSAS CITY FED INDEX SJÖNK I DECEMBER",
+"url": "https://www.placera.se/telegram/usa-kansas-city-fed-index-sjonk-i-december-20261217",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-17T16:00:15Z",
+"seen": "2026-12-17T16:19:16Z",
+"companies": [],
+"kind": "news",
+"cause": "Share move",
+"effect": -1,
+"effects": {}
 },
 {
 "id": "7f71f4c46a78",
@@ -6806,78 +6876,6 @@
 "effects": {
 "Nvidia": 0
 }
-},
-{
-"id": "a40aa19a20b9",
-"title": "Scan köper Skövde Slakteri och Gudruns",
-"url": "https://www.placera.se/telegram/scan-koper-skovde-slakteri-och-gudruns-20261217",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-17T09:29:46Z",
-"seen": "2026-12-17T09:37:46Z",
-"companies": [],
-"kind": "news",
-"cause": "Deal or takeover",
-"effect": 0,
-"effects": {}
-},
-{
-"id": "d07af679c2ae",
-"title": "KANTHAL GÅR BRA, BEHÅLL AKTIEN",
-"url": "https://www.placera.se/telegram/alleima-kanthal-gar-bra-behall-aktien-danske-bank-20261217",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-17T09:28:20Z",
-"seen": "2026-12-17T09:48:01Z",
-"companies": [
-"Alleima"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Alleima": 0
-}
-},
-{
-"id": "f6a291bb6787",
-"title": "UPPÅTREKYL EFTER DEPPIGA DAGAR, STOXX 600 +0,8%",
-"url": "https://www.placera.se/telegram/europaborser-uppatrekyl-efter-deppiga-dagar-stoxx-600-0-8-20261217",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-17T09:28:10Z",
-"seen": "2026-12-17T09:48:01Z",
-"companies": [
-"STMicroelectronics N.V. ADR",
-"Infineon Technologies",
-"ASML Holding",
-"STMicroelectronics",
-"ASML HOLDING"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"STMicroelectronics N.V. ADR": 0,
-"Infineon Technologies": 0,
-"ASML Holding": 0,
-"STMicroelectronics": 0,
-"ASML HOLDING": 0
-}
-},
-{
-"id": "dae69762312a",
-"title": "NORSKA KRONAN STÄRKS EFTER RÄNTEBESKED",
-"url": "https://www.placera.se/telegram/rantor-valutor-norska-kronan-starks-efter-rantebesked-20261217",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-17T09:26:07Z",
-"seen": "2026-12-17T09:43:07Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {}
 }
 ],
 "ratings": [
@@ -24479,6 +24477,6 @@
 "sell": 0
 }
 },
-"fiAt": "2026-12-17T16:04:14Z",
+"fiAt": "2026-12-17T16:19:16Z",
 "checked": "2026-12-17T16:00:00Z"
 }
