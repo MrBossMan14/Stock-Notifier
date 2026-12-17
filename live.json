@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-17T20:37:56Z",
+"updated": "2026-12-17T20:42:49Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -11,11 +11,31 @@
 "gnews-target": "ok 10 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-upgrade": "ok 10 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-cover": "ok 10 from https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-market": "ok 41 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-market": "ok 40 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
-"yahoo": "ok 18"
+"yahoo": "ok 18",
+"fi-insiders": "ok 50",
+"fi-shorts": "ok 331"
 },
 "news": [
+{
+"id": "52f0ea1d1969",
+"title": "Why Michael Burry Flipped From Nvidia (NVDA) Puts to Calls",
+"url": "https://finance.yahoo.com/markets/options/articles/why-michael-burry-flipped-nvidia-203000555.html?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-17T20:30:00Z",
+"seen": "2026-12-17T20:42:49Z",
+"companies": [
+"Nvidia"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Nvidia": 0
+}
+},
 {
 "id": "5b2402b8c549",
 "title": "What a 55-Inch Smart TV Costs a Delhi Tenant Over an 11-Month Lease in 2026, Rented, Bought, on EMI or Second-Hand, as Rentomojo Lists a 55-Inch Google TV at ₹2,080 a Month and a 32-Inch at ₹803 on an 11-Month Plan",
@@ -178,6 +198,24 @@
 "effect": 0,
 "effects": {
 "Amazon": 0
+}
+},
+{
+"id": "92952c86c19d",
+"title": "Nvidia catapults US stocks after Lutnick hearing provides ‘no smoking gun’",
+"url": "https://www.cnn.com/2026/12/17/investing/dow-nvidia-lutnick-stocks?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-17T20:03:19Z",
+"seen": "2026-12-17T20:42:49Z",
+"companies": [
+"Nvidia"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Nvidia": 0
 }
 },
 {
@@ -886,15 +924,11 @@
 "sourceId": "placera-wire",
 "time": "2026-12-17T17:31:57Z",
 "seen": "2026-12-17T17:58:58Z",
-"companies": [
-"Securitas B"
-],
+"companies": [],
 "kind": "news",
 "cause": "News",
 "effect": 0,
-"effects": {
-"Securitas B": 0
-}
+"effects": {}
 },
 {
 "id": "795c25fa60de",
@@ -1229,9 +1263,7 @@
 "companies": [
 "STMicroelectronics N.V. ADR",
 "Infineon Technologies",
-"ASML Holding",
-"STMicroelectronics",
-"ASML HOLDING"
+"STMicroelectronics"
 ],
 "kind": "news",
 "cause": "News",
@@ -1239,9 +1271,7 @@
 "effects": {
 "STMicroelectronics N.V. ADR": 1,
 "Infineon Technologies": 1,
-"ASML Holding": 1,
-"STMicroelectronics": 1,
-"ASML HOLDING": 1
+"STMicroelectronics": 1
 }
 },
 {
@@ -1731,15 +1761,11 @@
 "sourceId": "placera-wire",
 "time": "2026-12-17T15:51:36Z",
 "seen": "2026-12-17T16:09:31Z",
-"companies": [
-"Nvidia"
-],
+"companies": [],
 "kind": "news",
 "cause": "Legal or probe",
 "effect": -1,
-"effects": {
-"Nvidia": -1
-}
+"effects": {}
 },
 {
 "id": "35fb7bf62d13",
@@ -2806,31 +2832,13 @@
 "time": "2026-12-17T14:49:46Z",
 "seen": "2026-12-17T15:12:25Z",
 "companies": [
-"Nvidia",
-"Merck \\u0026 Co",
-"Broadcom",
-"SpaceX",
-"Accenture",
-"Wells Fargo",
-"ASML Holding",
-"Wells Fargo \\u0026 Co L Pref",
-"Moderna",
-"ASML HOLDING"
+"Nvidia"
 ],
 "kind": "news",
 "cause": "News",
 "effect": 1,
 "effects": {
-"Nvidia": 1,
-"Merck \\u0026 Co": 1,
-"Broadcom": 1,
-"SpaceX": 1,
-"Accenture": 1,
-"Wells Fargo": 1,
-"ASML Holding": 1,
-"Wells Fargo \\u0026 Co L Pref": 1,
-"Moderna": 1,
-"ASML HOLDING": 1
+"Nvidia": 1
 }
 },
 {
@@ -2917,15 +2925,11 @@
 "sourceId": "placera-wire",
 "time": "2026-12-17T14:47:18Z",
 "seen": "2026-12-17T15:12:25Z",
-"companies": [
-"Wonderful Times Group"
-],
+"companies": [],
 "kind": "news",
 "cause": "News",
 "effect": 0,
-"effects": {
-"Wonderful Times Group": 0
-}
+"effects": {}
 },
 {
 "id": "4f6ad09369fa",
@@ -6955,42 +6959,6 @@
 "effect": 0,
 "effects": {
 "Bulten": 0
-}
-},
-{
-"id": "1a80ac81002f",
-"title": "KÖPER BOLAG I CHILE MED 91 MLN KR I OMSÄTTNING",
-"url": "https://www.placera.se/telegram/sandvik-koper-bolag-i-chile-med-91-mln-kr-i-omsattning-20261217",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-17T11:02:16Z",
-"seen": "2026-12-17T11:27:18Z",
-"companies": [
-"Sandvik"
-],
-"kind": "news",
-"cause": "Quarterly report",
-"effect": 0,
-"effects": {
-"Sandvik": 0
-}
-},
-{
-"id": "7fe46837be68",
-"title": "Nvidia stock got cut in half — and the bond market saw it coming: Chart of the Day",
-"url": "https://finance.yahoo.com/markets/article/nvidia-stock-got-cut-in-half--and-the-bond-market-saw-it-coming-chart-of-the-day-110000732.html?.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-17T11:00:00Z",
-"seen": "2026-12-17T11:27:18Z",
-"companies": [
-"Nvidia"
-],
-"kind": "news",
-"cause": "News",
-"effect": -1,
-"effects": {
-"Nvidia": -1
 }
 }
 ],
@@ -24853,6 +24821,6 @@
 "sell": 0
 }
 },
-"fiAt": "2026-12-17T20:27:59Z",
+"fiAt": "2026-12-17T20:42:49Z",
 "checked": "2026-12-17T20:00:00Z"
 }
