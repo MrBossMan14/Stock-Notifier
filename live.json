@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-17T03:59:37Z",
+"updated": "2026-12-17T04:34:45Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -11,13 +11,28 @@
 "gnews-target": "ok 11 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-upgrade": "ok 9 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-cover": "ok 10 from https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-market": "ok 41 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-market": "ok 42 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
-"yahoo": "ok 18",
+"yahoo": "ok 20",
 "fi-insiders": "ok 50",
-"fi-shorts": "HTTPError: HTTP Error 404: Not Found"
+"fi-shorts": "ok 330"
 },
 "news": [
+{
+"id": "307525ac5eac",
+"title": "Barclays höjer riktkursen för Novonesis till 520 danska kronor (510), upprepar övervikt",
+"url": "https://www.placera.se/telegram/novonesis-barclays-hojer-riktkursen-for-novonesis-till-520-danska-kronor-510-upprepar-overvikt-20261217",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-17T04:30:48Z",
+"seen": "2026-12-17T04:34:45Z",
+"companies": [
+"Novonesis",
+"Novozymes B"
+],
+"summary": "Barclays raised its Novonesis target to 520 DKK from 510 DKK and still says overweight.",
+"kind": "rating"
+},
 {
 "id": "b7ee2f7c0b0b",
 "title": "Nvidia's Best Quarter Ever Came With a List of Warnings. Here Are 3 Worth Reading.",
@@ -90,6 +105,24 @@
 "effect": 0,
 "effects": {
 "Apple": 0
+}
+},
+{
+"id": "bbbc5a628460",
+"title": "Google to Pay Record $1 Billion Over Gemini Rollout to Children: Zohran Mamdani Says ‘Big Tech Doesn’t Dictate How Our Kids Learn’",
+"url": "https://finance.yahoo.com/technology/ai/articles/google-pay-record-1-billion-025025727.html?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-17T02:50:25Z",
+"seen": "2026-12-17T04:34:45Z",
+"companies": [
+"Alphabet"
+],
+"kind": "news",
+"cause": "News",
+"effect": 1,
+"effects": {
+"Alphabet": 1
 }
 },
 {
@@ -443,6 +476,20 @@
 "effects": {
 "Meta": 0
 }
+},
+{
+"id": "9fca26cde4a0",
+"title": "Tillfällig lättnad när New York-börsen bröt sviten",
+"url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9qWWpfX3V5MGpNdzA1VklFOGlsdzVoMlNVdng1RjNFeF90aURqZi1JMW1aVVY4N0d6Q242T1JRWld2YjBxV21DUmY5R1B0TzVPNDhLNVZMLWNDX3FzN01XM2RjYlE5Z2REV1JJQVZfWHMzNkU?oc=5",
+"source": "EFN",
+"sourceId": "gnews-market",
+"time": "2026-12-17T00:20:36Z",
+"seen": "2026-12-17T04:34:45Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {}
 },
 {
 "id": "9f8a7acc3425",
@@ -1552,19 +1599,11 @@
 "sourceId": "placera-wire",
 "time": "2026-12-16T19:19:46Z",
 "seen": "2026-12-16T19:34:48Z",
-"companies": [
-"Anthropic",
-"Nvidia",
-"Anthropic PBC"
-],
+"companies": [],
 "kind": "news",
 "cause": "News",
 "effect": 0,
-"effects": {
-"Anthropic": 0,
-"Nvidia": 0,
-"Anthropic PBC": 0
-}
+"effects": {}
 },
 {
 "id": "7f52202e6620",
@@ -1859,47 +1898,15 @@
 "time": "2026-12-16T18:35:07Z",
 "seen": "2026-12-16T18:52:08Z",
 "companies": [
-"Meta Platforms",
-"Merck \\u0026 Co",
-"Broadcom",
 "McDonald's",
-"Microsoft",
-"Anthropic",
-"Tesla",
-"Nvidia",
-"Alphabet Pref A",
-"Alphabet",
-"AMD",
-"Anthropic PBC",
-"Amazon",
-"Apple",
-"The Walt Disney Company",
-"SpaceX",
-"Micron Technology",
-"Alphabet Pref B"
+"Micron Technology"
 ],
 "kind": "news",
 "cause": "News",
 "effect": 0,
 "effects": {
-"Meta Platforms": 0,
-"Merck \\u0026 Co": 0,
-"Broadcom": 0,
 "McDonald's": 0,
-"Microsoft": 0,
-"Anthropic": 0,
-"Tesla": 0,
-"Nvidia": 0,
-"Alphabet Pref A": 0,
-"Alphabet": 0,
-"AMD": 0,
-"Anthropic PBC": 0,
-"Amazon": 0,
-"Apple": 0,
-"The Walt Disney Company": 0,
-"SpaceX": 0,
-"Micron Technology": 0,
-"Alphabet Pref B": 0
+"Micron Technology": 0
 }
 },
 {
@@ -3027,15 +3034,13 @@
 "time": "2026-12-16T16:10:16Z",
 "seen": "2026-12-16T16:26:47Z",
 "companies": [
-"Imperial Brands Plc",
-"Altria Group"
+"Imperial Brands Plc"
 ],
 "kind": "news",
 "cause": "News",
 "effect": 1,
 "effects": {
-"Imperial Brands Plc": 1,
-"Altria Group": 1
+"Imperial Brands Plc": 1
 }
 },
 {
@@ -3083,17 +3088,13 @@
 "time": "2026-12-16T16:02:55Z",
 "seen": "2026-12-16T16:26:47Z",
 "companies": [
-"Alphabet",
-"Alphabet Pref B",
-"Alphabet Pref A"
+"Alphabet"
 ],
 "kind": "news",
 "cause": "News",
 "effect": 0,
 "effects": {
-"Alphabet": 0,
-"Alphabet Pref B": 0,
-"Alphabet Pref A": 0
+"Alphabet": 0
 }
 },
 {
@@ -3226,15 +3227,11 @@
 "sourceId": "placera-wire",
 "time": "2026-12-16T15:55:00Z",
 "seen": "2026-12-16T15:56:00Z",
-"companies": [
-"Nvidia"
-],
+"companies": [],
 "kind": "news",
 "cause": "Deal or takeover",
 "effect": 0,
-"effects": {
-"Nvidia": 0
-}
+"effects": {}
 },
 {
 "id": "05424f1cc150",
@@ -7012,56 +7009,6 @@
 "sourceId": "gnews-market",
 "time": "2026-12-16T12:33:46Z",
 "seen": "2026-12-16T14:02:00Z",
-"companies": [],
-"kind": "news",
-"cause": "Share move",
-"effect": -1,
-"effects": {}
-},
-{
-"id": "ec33ed4230d1",
-"title": "Is AI A Bubble? Meta's Cash Has A Clue",
-"url": "https://www.trefis.com/stock/meta/articles/635303/is-ai-a-bubble-meta-s-cash-has-a-clue/2026-12-16?.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-16T12:33:04Z",
-"seen": "2026-12-16T12:59:13Z",
-"companies": [
-"Meta"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Meta": 0
-}
-},
-{
-"id": "bed4c97cdf56",
-"title": "Why Is Nvidia Walking Away From Legal Chip Sales in China?",
-"url": "https://247wallst.com/investing/2026/12/16/why-is-nvidia-walking-away-from-legal-chip-sales-in-china/?.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-16T12:32:17Z",
-"seen": "2026-12-16T12:54:00Z",
-"companies": [
-"Nvidia"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Nvidia": 0
-}
-},
-{
-"id": "4bb30f015709",
-"title": "Bankerna faller på svag börs",
-"url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE44SGN0V0MyU1MwektwbkdMY1RHS1JWU0piOTF1SmtBOVV6eEh5NndJZHFCWF96US14VXNEc1lnNk1XanJwVUhXMFJHaTZiY3lzREk5MWhNWWRFbTBMWDNzdWo3OHFIaG1TN0NzV1BLZlhkQlU?oc=5",
-"source": "Affärsvärlden",
-"sourceId": "gnews-market",
-"time": "2026-12-16T12:30:03Z",
-"seen": "2026-12-17T03:30:19Z",
 "companies": [],
 "kind": "news",
 "cause": "Share move",
@@ -17786,6 +17733,34 @@
 }
 ],
 "shorts": {
+"SKF B": {
+"pct": 7.9,
+"date": "2026-12-15",
+"issuer": "Aktiebolaget SKF",
+"prev": 8.09,
+"changed": "2026-12-17"
+},
+"Immunovia": {
+"pct": 2.76,
+"date": "2026-12-16",
+"issuer": "Immunovia AB (publ)",
+"prev": 2.7,
+"changed": "2026-12-17"
+},
+"Alligator Bioscience": {
+"pct": 1.38,
+"date": "2026-12-16",
+"issuer": "Alligator Bioscience AB",
+"prev": 1.28,
+"changed": "2026-12-17"
+},
+"Modern Times Mtg": {
+"pct": 3.27,
+"date": "2026-12-16",
+"issuer": "Modern Times Group MTG AB",
+"prev": 3.17,
+"changed": "2026-12-17"
+},
 "New Wave": {
 "pct": 7.86,
 "date": "2026-12-15",
@@ -17910,13 +17885,6 @@
 "date": "2026-12-07",
 "issuer": "BioGaia AB",
 "prev": 0.49,
-"changed": "2026-12-16"
-},
-"SKF B": {
-"pct": 8.09,
-"date": "2026-12-15",
-"issuer": "Aktiebolaget SKF",
-"prev": 8.12,
 "changed": "2026-12-16"
 },
 "Boliden": {
@@ -18269,13 +18237,6 @@
 "prev": 7.45,
 "changed": "2026-12-16"
 },
-"Alligator Bioscience": {
-"pct": 1.28,
-"date": "2026-12-15",
-"issuer": "Alligator Bioscience AB",
-"prev": 1.33,
-"changed": "2026-12-16"
-},
 "Handelsbanken A": {
 "pct": 3.5,
 "date": "2026-12-15",
@@ -18372,13 +18333,6 @@
 "date": "2026-12-15",
 "issuer": "Tobii AB",
 "prev": 3.94,
-"changed": "2026-12-16"
-},
-"Immunovia": {
-"pct": 2.7,
-"date": "2026-12-15",
-"issuer": "Immunovia AB (publ)",
-"prev": 2.62,
 "changed": "2026-12-16"
 },
 "Clavister": {
@@ -18957,13 +18911,6 @@
 "date": "2026-12-09",
 "issuer": "Stendörren Fastigheter AB",
 "prev": 0.14,
-"changed": "2026-12-14"
-},
-"Modern Times Mtg": {
-"pct": 3.17,
-"date": "2026-12-09",
-"issuer": "Modern Times Group MTG AB",
-"prev": 1.74,
 "changed": "2026-12-14"
 },
 "Alleima": {
@@ -19986,6 +19933,38 @@
 }
 },
 "shortChanges": [
+{
+"id": "51610ea4bab6",
+"name": "Modern Times Mtg",
+"from": 3.17,
+"to": 3.27,
+"date": "2026-12-16",
+"seen": "2026-12-17T04:34:45Z"
+},
+{
+"id": "f9aa12ec0769",
+"name": "Alligator Bioscience",
+"from": 1.28,
+"to": 1.38,
+"date": "2026-12-16",
+"seen": "2026-12-17T04:34:45Z"
+},
+{
+"id": "7a3ce5aa818f",
+"name": "Immunovia",
+"from": 2.7,
+"to": 2.76,
+"date": "2026-12-16",
+"seen": "2026-12-17T04:34:45Z"
+},
+{
+"id": "5c54cfc2f96f",
+"name": "SKF B",
+"from": 8.09,
+"to": 7.9,
+"date": "2026-12-15",
+"seen": "2026-12-17T04:34:45Z"
+},
 {
 "id": "a6fd21903975",
 "name": "Seatwirl",
@@ -22353,38 +22332,6 @@
 "to": 6.62,
 "date": "2026-12-15",
 "seen": "2026-12-16T09:16:13Z"
-},
-{
-"id": "6eeb4c41689c",
-"name": "Acucort",
-"from": 0.93,
-"to": 0.74,
-"date": "2026-12-04",
-"seen": "2026-12-16T09:16:13Z"
-},
-{
-"id": "1dfa8a6ef0a3",
-"name": "Acucort",
-"from": 0.74,
-"to": 0.93,
-"date": "2026-12-14",
-"seen": "2026-12-16T09:00:53Z"
-},
-{
-"id": "fd32da5f0df5",
-"name": "Hacksaw",
-"from": 6.62,
-"to": 6.5,
-"date": "2026-12-14",
-"seen": "2026-12-16T09:00:53Z"
-},
-{
-"id": "aed329e49585",
-"name": "SSAB B",
-"from": 3.06,
-"to": 3.05,
-"date": "2026-12-11",
-"seen": "2026-12-16T09:00:53Z"
 }
 ],
 "analystCounts": {
@@ -22929,6 +22876,6 @@
 "sell": 0
 }
 },
-"fiAt": "2026-12-17T03:59:37Z",
-"checked": "2026-12-17T03:00:00Z"
+"fiAt": "2026-12-17T04:34:45Z",
+"checked": "2026-12-17T04:00:00Z"
 }
