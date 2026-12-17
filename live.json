@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-17T08:40:28Z",
+"updated": "2026-12-17T08:45:41Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -9,15 +9,33 @@
 "borsvarlden": "HTTPError: HTTP Error 404: Not Found (https://borsvarlden.com/feed.xml)",
 "gnews-ratings": "ok 12 from https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-target": "ok 11 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-upgrade": "ok 9 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-upgrade": "ok 10 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-cover": "ok 10 from https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-market": "ok 36 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-market": "HTTPError: HTTP Error 429: Too Many Requests (https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv)",
 "placera-wire": "ok 50 from page",
-"yahoo": "ok 18",
-"fi-insiders": "ok 50",
-"fi-shorts": "ok 331"
+"yahoo": "ok 18"
 },
 "news": [
+{
+"id": "c03bec9fb1bc",
+"title": "Barclays förvärvar delar av Investecs brittiska verksamhet",
+"url": "https://www.placera.se/telegram/barclays-barclays-forvarvar-delar-av-investecs-brittiska-verksamhet-20261217",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-17T08:40:35Z",
+"seen": "2026-12-17T08:45:41Z",
+"companies": [
+"Investec PLC",
+"Barclays PLC"
+],
+"kind": "news",
+"cause": "Deal or takeover",
+"effect": 0,
+"effects": {
+"Investec PLC": 0,
+"Barclays PLC": 0
+}
+},
 {
 "id": "fda539f1c420",
 "title": "Mycronic lyfter på stigande börs",
@@ -88,7 +106,7 @@
 "Vestas",
 "Danske Bank"
 ],
-"summary": "Danske Bank raised its Vestas target to 250 DKK from 220 DKK and still says buy. The share is at 164 DKK, 52% below the target.",
+"summary": "Danske Bank raised its Vestas target to 250 DKK from 220 DKK and still says buy. The share is at 167 DKK, 49% below the target.",
 "kind": "rating",
 "cause": "Analyst rating",
 "effect": 1,
@@ -123,7 +141,7 @@
 "Alleima",
 "Danske Bank"
 ],
-"summary": "Danske Bank upgraded Alleima to hold (from sell), target 85 kr. The share is at 85.2 kr.",
+"summary": "Danske Bank upgraded Alleima to hold (from sell), target 85 kr. The share is at 88.5 kr, 4% above the target.",
 "kind": "rating",
 "cause": "Analyst rating",
 "effect": 1,
@@ -185,7 +203,7 @@
 "SSAB B",
 "Danske Bank"
 ],
-"summary": "Danske Bank lowered its SSAB target to 135 kr from 140 kr but still says buy. The share is at 85.3 kr, 58% below the target.",
+"summary": "Danske Bank lowered its SSAB target to 135 kr from 140 kr but still says buy. The share is at 86.8 kr, 56% below the target.",
 "kind": "rating",
 "cause": "Analyst rating",
 "effect": -1,
@@ -206,7 +224,7 @@
 "Sandvik",
 "Danske Bank"
 ],
-"summary": "Danske Bank lowered its Sandvik target to 420 kr from 465 kr but still says buy. The share is at 331 kr, 27% below the target.",
+"summary": "Danske Bank lowered its Sandvik target to 420 kr from 465 kr but still says buy. The share is at 341 kr, 23% below the target.",
 "kind": "rating",
 "cause": "Analyst rating",
 "effect": -1,
@@ -262,6 +280,56 @@
 "kind": "news",
 "cause": "News",
 "effect": 0,
+"effects": {}
+},
+{
+"id": "9629817dd2d3",
+"title": "BREDA UPPGÅNGAR I ÖPPNINGSHANDELN, OMXS30 +1,2%",
+"url": "https://www.placera.se/telegram/borsen-breda-uppgangar-i-oppningshandeln-omxs30-1-2-20261217",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-17T08:29:07Z",
+"seen": "2026-12-17T08:45:41Z",
+"companies": [
+"AQ Group",
+"Telia Company",
+"Handelsbanken A",
+"AstraZeneca",
+"Swedbank A",
+"Raysearch",
+"Camurus",
+"Skanska B",
+"Hemnet",
+"Mycronic"
+],
+"kind": "news",
+"cause": "News",
+"effect": 1,
+"effects": {
+"AQ Group": 1,
+"Telia Company": 1,
+"Handelsbanken A": 1,
+"AstraZeneca": 1,
+"Swedbank A": 1,
+"Raysearch": 1,
+"Camurus": 1,
+"Skanska B": 1,
+"Hemnet": 1,
+"Mycronic": 1
+}
+},
+{
+"id": "ab964884e722",
+"title": "KEPLER CHEUVREUX SÄNKER RIKTKURSEN TILL 93 KR (102)",
+"url": "https://www.placera.se/telegram/ssab-kepler-cheuvreux-sanker-riktkursen-till-93-kr-102-20261217",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-17T08:28:38Z",
+"seen": "2026-12-17T08:45:41Z",
+"companies": [],
+"kind": "news",
+"cause": "Analyst view",
+"effect": -1,
 "effects": {}
 },
 {
@@ -538,15 +606,11 @@
 "sourceId": "placera-wire",
 "time": "2026-12-17T08:08:37Z",
 "seen": "2026-12-17T08:40:28Z",
-"companies": [
-"Skanska B"
-],
+"companies": [],
 "kind": "news",
 "cause": "New order",
 "effect": 1,
-"effects": {
-"Skanska B": 1
-}
+"effects": {}
 },
 {
 "id": "a7037dae13eb",
@@ -683,15 +747,13 @@
 "time": "2026-12-17T08:04:44Z",
 "seen": "2026-12-17T08:19:48Z",
 "companies": [
-"Metso",
-"Tomra"
+"Metso"
 ],
 "kind": "news",
 "cause": "New order",
 "effect": 1,
 "effects": {
-"Metso": 1,
-"Tomra": 1
+"Metso": 1
 }
 },
 {
@@ -702,15 +764,11 @@
 "sourceId": "placera-wire",
 "time": "2026-12-17T08:04:23Z",
 "seen": "2026-12-17T08:19:48Z",
-"companies": [
-"SSAB B"
-],
+"companies": [],
 "kind": "news",
 "cause": "Analyst view",
 "effect": -1,
-"effects": {
-"SSAB B": -1
-}
+"effects": {}
 },
 {
 "id": "58be4fc9270e",
@@ -748,15 +806,11 @@
 "sourceId": "placera-wire",
 "time": "2026-12-17T08:03:01Z",
 "seen": "2026-12-17T08:19:48Z",
-"companies": [
-"Sandvik"
-],
+"companies": [],
 "kind": "news",
 "cause": "Analyst view",
 "effect": -1,
-"effects": {
-"Sandvik": -1
-}
+"effects": {}
 },
 {
 "id": "10744e037212",
@@ -767,17 +821,13 @@
 "time": "2026-12-17T08:01:40Z",
 "seen": "2026-12-17T08:03:46Z",
 "companies": [
-"Metso",
-"Outotec Oyj",
-"Tomra"
+"Metso"
 ],
 "kind": "news",
 "cause": "News",
 "effect": 0,
 "effects": {
-"Metso": 0,
-"Outotec Oyj": 0,
-"Tomra": 0
+"Metso": 0
 }
 },
 {
@@ -788,15 +838,11 @@
 "sourceId": "placera-wire",
 "time": "2026-12-17T08:01:31Z",
 "seen": "2026-12-17T08:19:48Z",
-"companies": [
-"Billerud"
-],
+"companies": [],
 "kind": "news",
 "cause": "Analyst view",
 "effect": 1,
-"effects": {
-"Billerud": 1
-}
+"effects": {}
 },
 {
 "id": "9732be258464",
@@ -856,15 +902,11 @@
 "sourceId": "placera-wire",
 "time": "2026-12-17T07:59:57Z",
 "seen": "2026-12-17T08:03:46Z",
-"companies": [
-"Bergman \\u0026 Beving"
-],
+"companies": [],
 "kind": "news",
 "cause": "Analyst view",
 "effect": 0,
-"effects": {
-"Bergman \\u0026 Beving": 0
-}
+"effects": {}
 },
 {
 "id": "4057ef0fb4e1",
@@ -874,15 +916,11 @@
 "sourceId": "placera-wire",
 "time": "2026-12-17T07:57:36Z",
 "seen": "2026-12-17T08:14:55Z",
-"companies": [
-"Alleima"
-],
+"companies": [],
 "kind": "news",
 "cause": "News",
 "effect": 1,
-"effects": {
-"Alleima": 1
-}
+"effects": {}
 },
 {
 "id": "8938d214975a",
@@ -892,15 +930,11 @@
 "sourceId": "placera-wire",
 "time": "2026-12-17T07:56:55Z",
 "seen": "2026-12-17T07:58:54Z",
-"companies": [
-"BHG"
-],
+"companies": [],
 "kind": "news",
 "cause": "News",
 "effect": 1,
-"effects": {
-"BHG": 0
-}
+"effects": {}
 },
 {
 "id": "18ba124b07cf",
@@ -928,15 +962,11 @@
 "sourceId": "placera-wire",
 "time": "2026-12-17T07:56:08Z",
 "seen": "2026-12-17T08:14:55Z",
-"companies": [
-"Addnode Group"
-],
+"companies": [],
 "kind": "news",
 "cause": "News",
 "effect": 0,
-"effects": {
-"Addnode Group": 0
-}
+"effects": {}
 },
 {
 "id": "c45d6dbf02ef",
@@ -6909,60 +6939,6 @@
 "effects": {
 "Tesla": 0
 }
-},
-{
-"id": "65e83d1183c9",
-"title": "Stock Market Today: Dow, Nasdaq Rebounding As Nvidia Turns Up; Bitcoin, Crypto Names Drop (Live Coverage)",
-"url": "https://finance.yahoo.com/m/e984e570-ded6-3ce1-bf95-659486a14b54/stock-market-today%3A-dow%2C.html?.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-16T18:48:54Z",
-"seen": "2026-12-16T19:01:59Z",
-"companies": [
-"Nvidia"
-],
-"kind": "news",
-"cause": "Share move",
-"effect": 0,
-"effects": {
-"Nvidia": 0
-}
-},
-{
-"id": "49fd9848061b",
-"title": "Alphabet Stocks Move Lower 0.37% as Four States Sue to Pause High-Risk AI Models",
-"url": "https://finance.yahoo.com/technology/ai/articles/alphabet-stocks-move-lower-0-184712033.html?.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-16T18:47:12Z",
-"seen": "2026-12-16T19:06:50Z",
-"companies": [
-"Alphabet"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Alphabet": 0
-}
-},
-{
-"id": "516547ac9e22",
-"title": "Best’s Special Report: Scrutiny on Nvidia Illustrates the Importance of Enterprise Risk Management Practices",
-"url": "https://finance.yahoo.com/technology/articles/best-special-report-scrutiny-nvidia-184500127.html?.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-16T18:45:00Z",
-"seen": "2026-12-16T18:56:59Z",
-"companies": [
-"Nvidia"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Nvidia": 0
-}
 }
 ],
 "ratings": [
@@ -7232,7 +7208,7 @@
 "rating": "repeats",
 "target": "250 DKK",
 "date": "2026-12-17",
-"summary": "Danske Bank raised its Vestas target to 250 DKK from 220 DKK and still says buy. The share is at 164 DKK, 52% below the target.",
+"summary": "Danske Bank raised its Vestas target to 250 DKK from 220 DKK and still says buy. The share is at 167 DKK, 49% below the target.",
 "source": "Placera (Finwire)",
 "url": "https://www.placera.se/telegram/vestas-wind-systems-danske-bank-hojer-riktkursen-for-vestas-till-250-danska-kronor-220-upprepar-kop-bn-20261217"
 },
@@ -7247,7 +7223,7 @@
 "rating": "upgrade",
 "target": "85 kr",
 "date": "2026-12-17",
-"summary": "Danske Bank upgraded Alleima to hold (from sell), target 85 kr. The share is at 85.2 kr.",
+"summary": "Danske Bank upgraded Alleima to hold (from sell), target 85 kr. The share is at 88.5 kr, 4% above the target.",
 "source": "Placera (Finwire)",
 "url": "https://www.placera.se/telegram/alleima-danske-bank-hojer-alleima-till-behall-salj-riktkurs-85-kronor-bn-20261217"
 },
@@ -7277,7 +7253,7 @@
 "rating": "repeats",
 "target": "135 kr",
 "date": "2026-12-17",
-"summary": "Danske Bank lowered its SSAB target to 135 kr from 140 kr but still says buy. The share is at 85.3 kr, 58% below the target.",
+"summary": "Danske Bank lowered its SSAB target to 135 kr from 140 kr but still says buy. The share is at 86.8 kr, 56% below the target.",
 "source": "Placera (Finwire)",
 "url": "https://www.placera.se/telegram/ssab-danske-bank-sanker-riktkursen-for-ssab-till-135-kronor-140-upprepar-kop-bn-20261217"
 },
@@ -7292,7 +7268,7 @@
 "rating": "repeats",
 "target": "420 kr",
 "date": "2026-12-17",
-"summary": "Danske Bank lowered its Sandvik target to 420 kr from 465 kr but still says buy. The share is at 331 kr, 27% below the target.",
+"summary": "Danske Bank lowered its Sandvik target to 420 kr from 465 kr but still says buy. The share is at 341 kr, 23% below the target.",
 "source": "Placera (Finwire)",
 "url": "https://www.placera.se/telegram/sandvik-danske-bank-sanker-riktkursen-for-sandvik-till-420-kronor-465-upprepar-kop-bn-20261217"
 },
@@ -9168,10 +9144,10 @@
 ],
 "since": "2026-12-04",
 "expires": "2026-12-29",
-"price": 384.4,
+"price": 386.2,
 "currency": "SEK",
 "avgTarget": 454.25,
-"upside": 18.2
+"upside": 17.6
 },
 {
 "name": "AstraZeneca",
@@ -9183,7 +9159,7 @@
 ],
 "since": "2026-12-10",
 "expires": "2026-12-24",
-"price": 1855.5,
+"price": 1831.0,
 "currency": "SEK"
 },
 {
@@ -9195,10 +9171,10 @@
 ],
 "since": "2026-12-16",
 "expires": "2026-12-24",
-"price": 342.0,
+"price": 349.0,
 "currency": "SEK",
 "avgTarget": 382.5,
-"upside": 11.8
+"upside": 9.6
 },
 {
 "name": "Beijer Ref B",
@@ -9210,10 +9186,10 @@
 ],
 "since": "2026-12-15",
 "expires": "2026-12-29",
-"price": 172.1,
+"price": 173.9,
 "currency": "SEK",
 "avgTarget": 196.67,
-"upside": 14.3
+"upside": 13.1
 },
 {
 "name": "Camurus",
@@ -9224,10 +9200,10 @@
 ],
 "since": "2026-12-15",
 "expires": "2026-12-17",
-"price": 843.0,
+"price": 812.0,
 "currency": "SEK",
 "avgTarget": 1080.0,
-"upside": 28.1
+"upside": 33.0
 },
 {
 "name": "Carlsberg B",
@@ -9238,10 +9214,10 @@
 ],
 "since": "2026-12-14",
 "expires": "2026-12-23",
-"price": 1028.0,
+"price": 1022.5,
 "currency": "DKK",
 "avgTarget": 1185.0,
-"upside": 15.3
+"upside": 15.9
 },
 {
 "name": "Clas Ohlson B",
@@ -9253,10 +9229,10 @@
 ],
 "since": "2026-12-04",
 "expires": "2026-12-18",
-"price": 519.5,
+"price": 521.5,
 "currency": "SEK",
 "avgTarget": 565.0,
-"upside": 8.8
+"upside": 8.3
 },
 {
 "name": "HMS Networks",
@@ -9277,10 +9253,10 @@
 ],
 "since": "2026-12-09",
 "expires": "2026-12-21",
-"price": 340.0,
+"price": 348.0,
 "currency": "SEK",
 "avgTarget": 406.0,
-"upside": 19.4
+"upside": 16.7
 },
 {
 "name": "Pandora",
@@ -9291,10 +9267,10 @@
 ],
 "since": "2026-12-14",
 "expires": "2026-12-22",
-"price": 910.2,
+"price": 906.2,
 "currency": "DKK",
 "avgTarget": 1150.0,
-"upside": 26.3
+"upside": 26.9
 },
 {
 "name": "Roblox",
@@ -9329,10 +9305,10 @@
 ],
 "since": "2026-12-17",
 "expires": "2026-12-30",
-"price": 83.82,
+"price": 85.46,
 "currency": "SEK",
 "avgTarget": 128.5,
-"upside": 53.3
+"upside": 50.4
 },
 {
 "name": "Sandvik",
@@ -9343,10 +9319,10 @@
 ],
 "since": "2026-12-17",
 "expires": "2026-12-29",
-"price": 330.7,
+"price": 340.8,
 "currency": "SEK",
 "avgTarget": 422.5,
-"upside": 27.8
+"upside": 24.0
 },
 {
 "name": "Spotify",
@@ -9371,10 +9347,10 @@
 ],
 "since": "2026-12-16",
 "expires": "2026-12-18",
-"price": 380.5,
+"price": 386.2,
 "currency": "SEK",
 "avgTarget": 470.5,
-"upside": 23.7
+"upside": 21.8
 },
 {
 "name": "Systemair",
@@ -9387,10 +9363,10 @@
 ],
 "since": "2026-12-14",
 "expires": "2026-12-28",
-"price": 78.3,
+"price": 79.5,
 "currency": "SEK",
 "avgTarget": 104.75,
-"upside": 33.8
+"upside": 31.8
 }
 ],
 "dropped": [
