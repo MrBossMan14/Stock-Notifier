@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-17T21:32:23Z",
+"updated": "2026-12-17T21:59:43Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -9,13 +9,123 @@
 "borsvarlden": "HTTPError: HTTP Error 404: Not Found (https://borsvarlden.com/feed.xml)",
 "gnews-ratings": "ok 12 from https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-target": "ok 10 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-upgrade": "ok 10 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-upgrade": "ok 9 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-cover": "ok 10 from https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-market": "ok 39 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-market": "ok 37 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
-"yahoo": "ok 19"
+"yahoo": "ok 20",
+"fi-insiders": "ok 50",
+"fi-shorts": "HTTPError: HTTP Error 404: Not Found"
 },
 "news": [
+{
+"id": "cc41a2a1136a",
+"title": "Dow Jones Futures: Nasdaq, Nvidia Fly, Palantir Leads New Buys; Micron Falls Late Despite Strong Earnings",
+"url": "https://finance.yahoo.com/m/9fb619af-df1b-3b63-a8a9-e50c60331585/dow-jones-futures%3A-nasdaq%2C.html?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-17T21:53:19Z",
+"seen": "2026-12-17T21:59:43Z",
+"companies": [
+"Nvidia"
+],
+"kind": "news",
+"cause": "Quarterly report",
+"effect": 0,
+"effects": {
+"Nvidia": 0
+}
+},
+{
+"id": "ab6d04048282",
+"title": "JUSTERAT RES 39:93 USD/AKTIE 1 KV (EST 38:44)(NY2)",
+"url": "https://www.placera.se/telegram/micron-justerat-res-39-93-usd-aktie-1-kv-est-38-44-ny2-20261217",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-17T21:35:19Z",
+"seen": "2026-12-17T21:59:43Z",
+"companies": [
+"AMD"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"AMD": 0
+}
+},
+{
+"id": "5947e9d30231",
+"title": "Meta Quest Expands 3D Film Offerings Via NBCU Partnership",
+"url": "https://www.mediapost.com/publications/article/420190/meta-quest-expands-3d-film-offerings-via-nbcu-part.html?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-17T21:34:52Z",
+"seen": "2026-12-17T21:59:43Z",
+"companies": [
+"Meta"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Meta": 0
+}
+},
+{
+"id": "3b3410e83e70",
+"title": "New York Hits Amazon With New Delivery Rules. A Bigger Crackdown Could Be Coming.",
+"url": "https://finance.yahoo.com/m/20412e1c-0371-3c1c-9295-8964e91e895f/new-york-hits-amazon-with-new.html?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-17T21:34:00Z",
+"seen": "2026-12-17T21:59:43Z",
+"companies": [
+"Amazon"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Amazon": 0
+}
+},
+{
+"id": "90dc695b0939",
+"title": "New York City passes bill tightening oversight on Amazon delivery model",
+"url": "https://www.supplychaindive.com/news/new-york-city-passes-bill-tightening-oversight-on-amazon-delivery-model/886050/?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-17T21:29:00Z",
+"seen": "2026-12-17T21:59:43Z",
+"companies": [
+"Amazon"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Amazon": 0
+}
+},
+{
+"id": "39a70e31591f",
+"title": "TAPPAR I EFTERHANDELN PÅ RAPPORT",
+"url": "https://www.placera.se/telegram/nike-tappar-i-efterhandeln-pa-rapport-20261217",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-17T21:23:07Z",
+"seen": "2026-12-17T21:59:43Z",
+"companies": [
+"Nike"
+],
+"kind": "news",
+"cause": "Quarterly report",
+"effect": -1,
+"effects": {
+"Nike": -1
+}
+},
 {
 "id": "f506c669b472",
 "title": "Meta's Alexandr Wang 'spices' things up with Dune-inspired Muse Video 2 launch",
@@ -32,6 +142,26 @@
 "effect": 1,
 "effects": {
 "Meta": 1
+}
+},
+{
+"id": "30d17b5a9905",
+"title": "Nvidia, Anthropic, Micron, Alphabet, Moderna, Accenture, and More Stocks That Explain Today’s Market",
+"url": "https://finance.yahoo.com/m/3c664bdc-c722-34c8-8b0b-8dc8e1a722ef/nvidia%2C-anthropic%2C-micron%2C.html?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-17T21:22:00Z",
+"seen": "2026-12-17T21:59:43Z",
+"companies": [
+"Nvidia",
+"Alphabet"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Nvidia": 0,
+"Alphabet": 0
 }
 },
 {
@@ -6873,118 +7003,6 @@
 "source": "Placera (Finwire)",
 "sourceId": "placera-wire",
 "time": "2026-12-17T11:22:20Z",
-"seen": "2026-12-17T11:27:18Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {}
-},
-{
-"id": "e02c37a00699",
-"title": "FÅR BÖTER OM 1,9 MDR EURO AV EU",
-"url": "https://www.placera.se/telegram/tiktok-far-boter-om-1-9-mdr-euro-av-eu-20261217",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-17T11:21:16Z",
-"seen": "2026-12-17T11:37:44Z",
-"companies": [],
-"kind": "news",
-"cause": "Legal or probe",
-"effect": -1,
-"effects": {}
-},
-{
-"id": "50b072eecf7a",
-"title": "Bill Gates vs. Elon Musk: Is Microsoft or Tesla the Better Stock to Own in 2027?",
-"url": "https://www.fool.com/investing/2026/12/17/bill-gates-vs-elon-musk-is-microsoft-or-tesla-the-better-stock-to-own-in-2027/?.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-17T11:20:02Z",
-"seen": "2026-12-17T11:37:44Z",
-"companies": [
-"Microsoft",
-"Tesla"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Microsoft": 0,
-"Tesla": 0
-}
-},
-{
-"id": "1ec146bead10",
-"title": "Bessent: Nvidias H200 sätter gränsen för amerikansk chipexport till Kina",
-"url": "https://www.placera.se/telegram/nvidia-bessent-nvidias-h200-satter-gransen-for-amerikansk-chipexport-till-kina-20261217",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-17T11:18:55Z",
-"seen": "2026-12-17T11:27:18Z",
-"companies": [
-"Nvidia"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Nvidia": 0
-}
-},
-{
-"id": "cea25c033d91",
-"title": "EU betalar ut 2,7 miljarder euro till investeringar i ren energi",
-"url": "https://www.placera.se/telegram/eu-betalar-ut-2-7-miljarder-euro-till-investeringar-i-ren-energi-20261217",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-17T11:17:59Z",
-"seen": "2026-12-17T11:27:18Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {}
-},
-{
-"id": "7247d1ab4f4b",
-"title": "LOVAR BUDGETUPPGÖRELSE I JANUARI",
-"url": "https://www.placera.se/telegram/eu-lovar-budgetuppgorelse-i-januari-costa-20261217",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-17T11:17:44Z",
-"seen": "2026-12-17T11:32:51Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {}
-},
-{
-"id": "b10e84796829",
-"title": "Anthropic in Talks to Raise $17 Billion for Nvidia AI Chip Purchases, Bloomberg Reports",
-"url": "https://investorshub.advfn.com/market-news/article/42047/anthropic-in-talks-to-raise-17-billion-for-nvidia-ai-chip-purchases-bloomberg-reports?.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-17T11:17:39Z",
-"seen": "2026-12-17T11:47:41Z",
-"companies": [
-"Nvidia"
-],
-"kind": "news",
-"cause": "Deal or takeover",
-"effect": 1,
-"effects": {
-"Nvidia": 1
-}
-},
-{
-"id": "31e85b004f32",
-"title": "Källor: Witkoff uppges fördröja insatser för fängslade amerikaner i Ryssland",
-"url": "https://www.placera.se/telegram/kallor-witkoff-uppges-fordroja-insatser-for-fangslade-amerikaner-i-ryssland-reuters-20261217",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-17T11:16:59Z",
 "seen": "2026-12-17T11:27:18Z",
 "companies": [],
 "kind": "news",
@@ -24872,6 +24890,6 @@
 "sell": 0
 }
 },
-"fiAt": "2026-12-17T21:27:22Z",
+"fiAt": "2026-12-17T21:59:43Z",
 "checked": "2026-12-17T21:00:00Z"
 }
