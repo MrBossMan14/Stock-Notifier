@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-17T22:24:39Z",
+"updated": "2026-12-17T22:29:32Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -13,9 +13,29 @@
 "gnews-cover": "ok 10 from https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-market": "ok 36 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
-"yahoo": "ok 20"
+"yahoo": "ok 20",
+"fi-insiders": "ok 50",
+"fi-shorts": "ok 331"
 },
 "news": [
+{
+"id": "85bc72cb628a",
+"title": "There’s Only 1 Way Nvidia Gets Back to $5 Trillion. It Has Little to Do With AI.",
+"url": "https://www.fool.com/investing/2026/12/17/there-s-only-1-way-nvidia-gets-back-to-usd5-trillion-it-has-little-to-do-with-ai/?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-17T22:15:07Z",
+"seen": "2026-12-17T22:29:32Z",
+"companies": [
+"Nvidia"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Nvidia": 0
+}
+},
 {
 "id": "a0f097fa5cdf",
 "title": "Cisco's Jeetu Patel explains Nvidia's plan to rent chips abroad",
@@ -32,6 +52,24 @@
 "effect": 0,
 "effects": {
 "Nvidia": 0
+}
+},
+{
+"id": "ecf4bd2b2967",
+"title": "Stock Market Today, Dec. 17: Nvidia Jumps on Renewed AI-Chip Demand Ahead of Micron Earnings",
+"url": "https://www.fool.com/coverage/stock-market-today/2026/12/17/stock-market-today-dec-17-nvidia-jumps-on-renewed-ai-chip-demand-ahead-of-micron-earnings/?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-17T22:06:54Z",
+"seen": "2026-12-17T22:29:32Z",
+"companies": [
+"Nvidia"
+],
+"kind": "news",
+"cause": "Quarterly report",
+"effect": 1,
+"effects": {
+"Nvidia": 1
 }
 },
 {
@@ -6275,6 +6313,20 @@
 }
 },
 {
+"id": "4948027795a3",
+"title": "Gröna siffror på Stockholmsbörsen – gruvbolagen stiger",
+"url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1ESmJlWVk3OVRoU0E0SkRhYkpmalFSQkdvN0lKLXI2ejBaNDJvbnVVb1p4cGx3amNSNmVvM2JJMzBjUm1NQVh1blZhSllWZ3gtNnpLMGJhS0doTi1KY2UxSUJiNlNDYkl1UktZVm9KMWd1elJTWEE?oc=5",
+"source": "EFN",
+"sourceId": "gnews-market",
+"time": "2026-12-17T12:15:24Z",
+"seen": "2026-12-17T22:29:32Z",
+"companies": [],
+"kind": "news",
+"cause": "Share move",
+"effect": 1,
+"effects": {}
+},
+{
 "id": "293bbf78b661",
 "title": "LÄMNAR STYRRÄNTA OFÖRÄNDRAD (NY2)",
 "url": "https://www.placera.se/telegram/bank-of-england-lamnar-styrranta-oforandrad-ny2-20261217",
@@ -6961,60 +7013,6 @@
 "cause": "Legal or probe",
 "effect": -1,
 "effects": {}
-},
-{
-"id": "6c71a627f92d",
-"title": "Upgrade RTO 1 söker bolag värda 50-250 miljoner, 'affär möjlig under första halvåret'",
-"url": "https://www.placera.se/telegram/upgrade-rto-1-upgrade-rto-1-soker-bolag-varda-50-250-miljoner-affar-mojlig-under-forsta-halvaret-20261217",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-17T11:28:23Z",
-"seen": "2026-12-17T11:32:51Z",
-"companies": [
-"Upgrade RTO 1"
-],
-"kind": "news",
-"cause": "News",
-"effect": 1,
-"effects": {
-"Upgrade RTO 1": 1
-}
-},
-{
-"id": "22b8b8e1e22a",
-"title": "DRAR TILLBAKA GUIDNING 2026 OCH VINSTVARNAR",
-"url": "https://www.placera.se/telegram/etteplan-drar-tillbaka-guidning-2026-och-vinstvarnar-20261217",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-17T11:27:42Z",
-"seen": "2026-12-17T11:47:41Z",
-"companies": [
-"Etteplan"
-],
-"kind": "news",
-"cause": "Profit warning",
-"effect": -1,
-"effects": {
-"Etteplan": -1
-}
-},
-{
-"id": "3d8e4222e023",
-"title": "Atlas Copco tar hjälp av externa cybersäkerhetsspecialister efter cyberangrepp – Di",
-"url": "https://www.placera.se/telegram/atlas-copco-atlas-copco-tar-hjalp-av-externa-cybersakerhetsspecialister-efter-cyberangrepp-di-20261217",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-17T11:25:47Z",
-"seen": "2026-12-17T11:27:18Z",
-"companies": [
-"Atlas Copco A"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Atlas Copco A": 0
-}
 }
 ],
 "ratings": [
@@ -24896,6 +24894,6 @@
 "sell": 0
 }
 },
-"fiAt": "2026-12-17T22:14:39Z",
+"fiAt": "2026-12-17T22:29:32Z",
 "checked": "2026-12-17T22:00:00Z"
 }
