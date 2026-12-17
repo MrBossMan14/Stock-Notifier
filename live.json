@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-17T21:12:42Z",
+"updated": "2026-12-17T21:17:41Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -7,17 +7,51 @@
 "realtid": "ok 10 from https://www.realtid.se/feed/",
 "affarsvarlden": "HTTPError: HTTP Error 404: Not Found (https://www.affarsvarlden.se/rss)",
 "borsvarlden": "HTTPError: HTTP Error 404: Not Found (https://borsvarlden.com/feed.xml)",
-"gnews-ratings": "ok 13 from https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-ratings": "ok 12 from https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-target": "ok 10 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-upgrade": "ok 10 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-cover": "ok 10 from https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-market": "ok 40 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-market": "ok 38 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
-"yahoo": "ok 18",
-"fi-insiders": "ok 50",
-"fi-shorts": "ok 331"
+"yahoo": "ok 19"
 },
 "news": [
+{
+"id": "807482c90359",
+"title": "Nvidia's dependence on Jensen Huang is becoming a liability",
+"url": "https://www.thestreet.com/investing/nvidia-jensen-huang-succession-risk?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-17T21:07:00Z",
+"seen": "2026-12-17T21:17:41Z",
+"companies": [
+"Nvidia"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Nvidia": 0
+}
+},
+{
+"id": "29f0da402f07",
+"title": "Musk Promises 2027 “Will Be Even Wilder.” Tesla’s Robotaxi Now Has to Show Up in Its Revenue",
+"url": "https://www.tikr.com/blog/musk-promises-2027-will-be-even-wilder-teslas-robotaxi-now-has-to-show-up-in-its-revenue?ref=yahoofinance&tlnk=yf-261217-mcfgjvmj&.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-17T21:03:11Z",
+"seen": "2026-12-17T21:17:41Z",
+"companies": [
+"Tesla"
+],
+"kind": "news",
+"cause": "Quarterly report",
+"effect": 0,
+"effects": {
+"Tesla": 0
+}
+},
 {
 "id": "81bbc6fc1e41",
 "title": "Nvidia or Anthropic? Here's Which Stock Analysts Expect to Perform Better by the End of 2027.",
@@ -6927,72 +6961,6 @@
 "effect": 0,
 "effects": {
 "Amazon": 0
-}
-},
-{
-"id": "3d149d5f5edc",
-"title": "ALLGON KÖPER BOLAG FÖR 100 MLN USD",
-"url": "https://www.placera.se/telegram/bure-allgon-koper-bolag-for-100-mln-usd-20261217",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-17T11:07:51Z",
-"seen": "2026-12-17T11:27:18Z",
-"companies": [
-"Bure"
-],
-"kind": "news",
-"cause": "Deal or takeover",
-"effect": 0,
-"effects": {
-"Bure": 0
-}
-},
-{
-"id": "bc5207f8f41e",
-"title": "CYKLISKT I TOPPEN PÅ BREDA INDEXLYFT, OMXS30 +0,8%",
-"url": "https://www.placera.se/telegram/borsen-cykliskt-i-toppen-pa-breda-indexlyft-omxs30-0-8-20261217",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-17T11:06:07Z",
-"seen": "2026-12-17T11:27:18Z",
-"companies": [
-"Boliden",
-"AQ Group",
-"Telia Company",
-"Munters",
-"AstraZeneca",
-"Swedbank A",
-"Raysearch",
-"ABB",
-"Camurus",
-"Atlas Copco A",
-"Sandvik",
-"Skanska B",
-"Essity B",
-"Hemnet",
-"Swedish Orphan Biovitrum",
-"Mycronic"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Boliden": 0,
-"AQ Group": 0,
-"Telia Company": 0,
-"Munters": 0,
-"AstraZeneca": 0,
-"Swedbank A": 0,
-"Raysearch": 0,
-"ABB": 0,
-"Camurus": 0,
-"Atlas Copco A": 0,
-"Sandvik": 0,
-"Skanska B": 0,
-"Essity B": 0,
-"Hemnet": 0,
-"Swedish Orphan Biovitrum": 0,
-"Mycronic": 0
 }
 }
 ],
