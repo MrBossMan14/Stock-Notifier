@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-17T02:51:01Z",
+"updated": "2026-12-17T02:56:01Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -7,17 +7,33 @@
 "realtid": "ok 10 from https://www.realtid.se/feed/",
 "affarsvarlden": "HTTPError: HTTP Error 404: Not Found (https://www.affarsvarlden.se/rss)",
 "borsvarlden": "HTTPError: HTTP Error 404: Not Found (https://borsvarlden.com/feed.xml)",
-"gnews-ratings": "ok 9 from https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-target": "ok 11 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-ratings": "ok 10 from https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-target": "ok 12 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-upgrade": "ok 9 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-cover": "ok 9 from https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-market": "ok 41 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-market": "ok 40 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
-"yahoo": "ok 17",
-"fi-insiders": "ok 50",
-"fi-shorts": "ok 330"
+"yahoo": "ok 17"
 },
 "news": [
+{
+"id": "bd5613efc464",
+"title": "Tim Cook Promised to Put Apple’s Tariff Refunds Into American Manufacturing. Now, Apple Is Committing $8.5 Billion to Micron for Memory Made in Virginia",
+"url": "https://247wallst.com/investing/2026/12/16/tim-cook-promised-to-put-apples-tariff-refunds-into-american-manufacturing-now-apple-is-committing-8-5-billion-to-micron-for-memory-made-in-virginia/?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-17T02:35:24Z",
+"seen": "2026-12-17T02:56:01Z",
+"companies": [
+"Apple"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Apple": 0
+}
+},
 {
 "id": "da1ef3af23c0",
 "title": "Amazon, Microsoft Join Google, Meta In Trump’s AI Safety Pact: What It Means For Big Tech",
@@ -76,6 +92,24 @@
 "effect": 0,
 "effects": {
 "Alphabet": 0
+}
+},
+{
+"id": "a8df0870a3bf",
+"title": "Micron Stock Jumps 8% on Apple Deal, but Will Earnings Extend Rally or Sink It?",
+"url": "https://beincrypto.com/micron-earnings-rally-or-sink-stock/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-17T02:11:00Z",
+"seen": "2026-12-17T02:56:01Z",
+"companies": [
+"Apple"
+],
+"kind": "news",
+"cause": "Quarterly report",
+"effect": 1,
+"effects": {
+"Apple": 1
 }
 },
 {
@@ -1406,11 +1440,19 @@
 "sourceId": "placera-wire",
 "time": "2026-12-16T19:19:46Z",
 "seen": "2026-12-16T19:34:48Z",
-"companies": [],
+"companies": [
+"Anthropic",
+"Nvidia",
+"Anthropic PBC"
+],
 "kind": "news",
 "cause": "News",
 "effect": 0,
-"effects": {}
+"effects": {
+"Anthropic": 0,
+"Nvidia": 0,
+"Anthropic PBC": 0
+}
 },
 {
 "id": "7f52202e6620",
@@ -1705,15 +1747,47 @@
 "time": "2026-12-16T18:35:07Z",
 "seen": "2026-12-16T18:52:08Z",
 "companies": [
+"Meta Platforms",
+"Merck \\u0026 Co",
+"Broadcom",
 "McDonald's",
-"Micron Technology"
+"Microsoft",
+"Anthropic",
+"Tesla",
+"Nvidia",
+"Alphabet Pref A",
+"Alphabet",
+"AMD",
+"Anthropic PBC",
+"Amazon",
+"Apple",
+"The Walt Disney Company",
+"SpaceX",
+"Micron Technology",
+"Alphabet Pref B"
 ],
 "kind": "news",
 "cause": "News",
 "effect": 0,
 "effects": {
+"Meta Platforms": 0,
+"Merck \\u0026 Co": 0,
+"Broadcom": 0,
 "McDonald's": 0,
-"Micron Technology": 0
+"Microsoft": 0,
+"Anthropic": 0,
+"Tesla": 0,
+"Nvidia": 0,
+"Alphabet Pref A": 0,
+"Alphabet": 0,
+"AMD": 0,
+"Anthropic PBC": 0,
+"Amazon": 0,
+"Apple": 0,
+"The Walt Disney Company": 0,
+"SpaceX": 0,
+"Micron Technology": 0,
+"Alphabet Pref B": 0
 }
 },
 {
@@ -2841,13 +2915,15 @@
 "time": "2026-12-16T16:10:16Z",
 "seen": "2026-12-16T16:26:47Z",
 "companies": [
-"Imperial Brands Plc"
+"Imperial Brands Plc",
+"Altria Group"
 ],
 "kind": "news",
 "cause": "News",
 "effect": 1,
 "effects": {
-"Imperial Brands Plc": 1
+"Imperial Brands Plc": 1,
+"Altria Group": 1
 }
 },
 {
@@ -2895,13 +2971,17 @@
 "time": "2026-12-16T16:02:55Z",
 "seen": "2026-12-16T16:26:47Z",
 "companies": [
-"Alphabet"
+"Alphabet",
+"Alphabet Pref B",
+"Alphabet Pref A"
 ],
 "kind": "news",
 "cause": "News",
 "effect": 0,
 "effects": {
-"Alphabet": 0
+"Alphabet": 0,
+"Alphabet Pref B": 0,
+"Alphabet Pref A": 0
 }
 },
 {
@@ -3034,11 +3114,15 @@
 "sourceId": "placera-wire",
 "time": "2026-12-16T15:55:00Z",
 "seen": "2026-12-16T15:56:00Z",
-"companies": [],
+"companies": [
+"Nvidia"
+],
 "kind": "news",
 "cause": "Deal or takeover",
 "effect": 0,
-"effects": {}
+"effects": {
+"Nvidia": 0
+}
 },
 {
 "id": "05424f1cc150",
@@ -6962,44 +7046,6 @@
 "effect": 0,
 "effects": {
 "Meta": 0
-}
-},
-{
-"id": "e4c85e4a4dae",
-"title": "Rio Tinto och Hindalco överväger samriskbolag för aluminiumproduktion i Indien",
-"url": "https://www.placera.se/telegram/rio-tinto-rio-tinto-och-hindalco-overvager-samriskbolag-for-aluminiumproduktion-i-indien-20261216",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-16T12:21:29Z",
-"seen": "2026-12-16T12:39:19Z",
-"companies": [
-"Rio Tinto plc"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Rio Tinto plc": 0
-}
-},
-{
-"id": "db30992f947c",
-"title": "SKAGEN m2 ökade 6,02 procent i november - Catena och Helios Towers gynnade utvecklingen",
-"url": "https://www.placera.se/telegram/skagen-m2-a-skagen-m2-okade-6-02-procent-i-november-catena-och-helios-towers-gynnade-utvecklingen-20261216",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-16T12:21:00Z",
-"seen": "2026-12-16T12:39:19Z",
-"companies": [
-"Catena",
-"SKAGEN m2 A"
-],
-"kind": "news",
-"cause": "News",
-"effect": 1,
-"effects": {
-"Catena": 0,
-"SKAGEN m2 A": 1
 }
 }
 ],
