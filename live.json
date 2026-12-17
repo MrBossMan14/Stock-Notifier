@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-17T23:34:10Z",
+"updated": "2026-12-17T23:39:01Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -9,11 +9,13 @@
 "borsvarlden": "HTTPError: HTTP Error 404: Not Found (https://borsvarlden.com/feed.xml)",
 "gnews-ratings": "ok 10 from https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-target": "ok 10 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-upgrade": "ok 9 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-upgrade": "ok 8 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-cover": "ok 10 from https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-market": "ok 38 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
-"yahoo": "ok 17"
+"yahoo": "ok 18",
+"fi-insiders": "ok 50",
+"fi-shorts": "ok 331"
 },
 "news": [
 {
@@ -42,6 +44,24 @@
 "sourceId": "yahoo",
 "time": "2026-12-17T23:20:02Z",
 "seen": "2026-12-17T23:34:10Z",
+"companies": [
+"Nvidia"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Nvidia": 0
+}
+},
+{
+"id": "3be921be5b20",
+"title": "NVIDIA Executive Sees Robotics Training Budgets Rising as Much as 10-Fold in a Year",
+"url": "https://www.marketbeat.com/instant-alerts/event-nvidia-executive-sees-robotics-training-budgets-rising-as-much-as-10-fold-in-a-year-2026-12-17/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-17T23:14:18Z",
+"seen": "2026-12-17T23:39:01Z",
 "companies": [
 "Nvidia"
 ],
@@ -505,7 +525,6 @@
 "Moderna",
 "Anthropic",
 "ASML HOLDING",
-"AMD",
 "Anthropic PBC",
 "SpaceX",
 "Micron Technology",
@@ -524,7 +543,6 @@
 "Moderna": 1,
 "Anthropic": 1,
 "ASML HOLDING": 1,
-"AMD": 1,
 "Anthropic PBC": 1,
 "SpaceX": 1,
 "Micron Technology": 1,
@@ -612,15 +630,11 @@
 "sourceId": "placera-wire",
 "time": "2026-12-17T21:02:43Z",
 "seen": "2026-12-17T21:22:32Z",
-"companies": [
-"AMD"
-],
+"companies": [],
 "kind": "news",
 "cause": "News",
 "effect": 0,
-"effects": {
-"AMD": 0
-}
+"effects": {}
 },
 {
 "id": "85b25735c107",
@@ -1116,15 +1130,11 @@
 "sourceId": "placera-wire",
 "time": "2026-12-17T19:13:20Z",
 "seen": "2026-12-17T19:34:35Z",
-"companies": [
-"Nvidia"
-],
+"companies": [],
 "kind": "news",
 "cause": "News",
 "effect": 0,
-"effects": {
-"Nvidia": 0
-}
+"effects": {}
 },
 {
 "id": "33e8bdbc17e7",
@@ -1193,31 +1203,13 @@
 "time": "2026-12-17T18:56:05Z",
 "seen": "2026-12-17T19:34:35Z",
 "companies": [
-"Nvidia",
-"Merck \\u0026 Co",
-"Broadcom",
-"SpaceX",
-"Accenture",
-"Wells Fargo",
-"ASML Holding",
-"Wells Fargo \\u0026 Co L Pref",
-"Moderna",
-"ASML HOLDING"
+"Nvidia"
 ],
 "kind": "news",
 "cause": "Share move",
 "effect": 1,
 "effects": {
-"Nvidia": 1,
-"Merck \\u0026 Co": 1,
-"Broadcom": 1,
-"SpaceX": 1,
-"Accenture": 1,
-"Wells Fargo": 1,
-"ASML Holding": 1,
-"Wells Fargo \\u0026 Co L Pref": 1,
-"Moderna": 1,
-"ASML HOLDING": 1
+"Nvidia": 1
 }
 },
 {
@@ -1390,17 +1382,11 @@
 "sourceId": "placera-wire",
 "time": "2026-12-17T18:16:52Z",
 "seen": "2026-12-17T18:38:35Z",
-"companies": [
-"Anthropic",
-"Anthropic PBC"
-],
+"companies": [],
 "kind": "news",
 "cause": "Approval or launch",
 "effect": 1,
-"effects": {
-"Anthropic": 1,
-"Anthropic PBC": 1
-}
+"effects": {}
 },
 {
 "id": "6a7b28fe0e52",
@@ -1610,15 +1596,11 @@
 "sourceId": "placera-wire",
 "time": "2026-12-17T17:31:57Z",
 "seen": "2026-12-17T17:58:58Z",
-"companies": [
-"Securitas B"
-],
+"companies": [],
 "kind": "news",
 "cause": "News",
 "effect": 0,
-"effects": {
-"Securitas B": 0
-}
+"effects": {}
 },
 {
 "id": "795c25fa60de",
@@ -1953,9 +1935,7 @@
 "companies": [
 "STMicroelectronics N.V. ADR",
 "Infineon Technologies",
-"ASML Holding",
-"STMicroelectronics",
-"ASML HOLDING"
+"STMicroelectronics"
 ],
 "kind": "news",
 "cause": "News",
@@ -1963,9 +1943,7 @@
 "effects": {
 "STMicroelectronics N.V. ADR": 1,
 "Infineon Technologies": 1,
-"ASML Holding": 1,
-"STMicroelectronics": 1,
-"ASML HOLDING": 1
+"STMicroelectronics": 1
 }
 },
 {
@@ -2455,15 +2433,11 @@
 "sourceId": "placera-wire",
 "time": "2026-12-17T15:51:36Z",
 "seen": "2026-12-17T16:09:31Z",
-"companies": [
-"Nvidia"
-],
+"companies": [],
 "kind": "news",
 "cause": "Legal or probe",
 "effect": -1,
-"effects": {
-"Nvidia": -1
-}
+"effects": {}
 },
 {
 "id": "35fb7bf62d13",
@@ -7002,20 +6976,6 @@
 "kind": "news",
 "cause": "New order",
 "effect": 1,
-"effects": {}
-},
-{
-"id": "522fc5b030e6",
-"title": "Tiktok bötfälls på nästan 2 miljarder euro",
-"url": "https://www.placera.se/nyheter/tiktok-botfalls-pa-nastan-2-miljarder-euro-2026-12-17",
-"source": "Placera",
-"sourceId": "placera",
-"time": "2026-12-17T11:44:09Z",
-"seen": "2026-12-17T11:47:41Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": 0,
 "effects": {}
 }
 ],
@@ -19670,18 +19630,32 @@
 }
 ],
 "shorts": {
+"Engcon B": {
+"pct": 4.93,
+"date": "2026-12-17",
+"issuer": "engcon AB",
+"prev": 5.03,
+"changed": "2026-12-17"
+},
+"New Wave": {
+"pct": 8.08,
+"date": "2026-12-17",
+"issuer": "New Wave Group AB",
+"prev": 7.98,
+"changed": "2026-12-17"
+},
+"Husqvarna B": {
+"pct": 4.71,
+"date": "2026-12-17",
+"issuer": "Husqvarna AB",
+"prev": 4.62,
+"changed": "2026-12-17"
+},
 "Raysearch Laboratories": {
 "pct": 7.12,
 "date": "2026-12-17",
 "issuer": "RaySearch Laboratories AB (publ)",
 "prev": 7.11,
-"changed": "2026-12-17"
-},
-"SCA B": {
-"pct": 8.13,
-"date": "2026-12-17",
-"issuer": "Svenska Cellulosa Aktiebolaget SCA",
-"prev": 8.24,
 "changed": "2026-12-17"
 },
 "Avanza Bank": {
@@ -19731,13 +19705,6 @@
 "date": "2026-12-16",
 "issuer": "Ovzon AB (publ)",
 "prev": 1.54,
-"changed": "2026-12-17"
-},
-"New Wave": {
-"pct": 7.98,
-"date": "2026-12-16",
-"issuer": "New Wave Group AB",
-"prev": 8.08,
 "changed": "2026-12-17"
 },
 "Note": {
@@ -20473,6 +20440,13 @@
 "prev": 0.24,
 "changed": "2026-12-16"
 },
+"SCA B": {
+"pct": 8.24,
+"date": "2026-12-15",
+"issuer": "Svenska Cellulosa Aktiebolaget SCA",
+"prev": 8.13,
+"changed": "2026-12-17"
+},
 "Grangex": {
 "pct": 1.09,
 "date": "2026-12-15",
@@ -20592,13 +20566,6 @@
 "prev": 0.12,
 "changed": "2026-12-15"
 },
-"Engcon B": {
-"pct": 5.03,
-"date": "2026-12-14",
-"issuer": "engcon AB",
-"prev": 4.93,
-"changed": "2026-12-15"
-},
 "Sprint Bioscience": {
 "pct": 0.12,
 "date": "2026-12-14",
@@ -20638,13 +20605,6 @@
 "issuer": "Dynavox Group AB",
 "prev": 6.84,
 "changed": "2026-12-15"
-},
-"Husqvarna B": {
-"pct": 4.62,
-"date": "2026-12-14",
-"issuer": "Husqvarna AB",
-"prev": 4.71,
-"changed": "2026-12-17"
 },
 "Altra Fastigheter": {
 "pct": 2.46,
@@ -21885,6 +21845,38 @@
 }
 },
 "shortChanges": [
+{
+"id": "c31ef7dbb65c",
+"name": "SCA B",
+"from": 8.13,
+"to": 8.24,
+"date": "2026-12-15",
+"seen": "2026-12-17T23:39:01Z"
+},
+{
+"id": "b4f2e08ff594",
+"name": "Husqvarna B",
+"from": 4.62,
+"to": 4.71,
+"date": "2026-12-17",
+"seen": "2026-12-17T23:39:01Z"
+},
+{
+"id": "6fd799ddcf5f",
+"name": "New Wave",
+"from": 7.98,
+"to": 8.08,
+"date": "2026-12-17",
+"seen": "2026-12-17T23:39:01Z"
+},
+{
+"id": "cf5510ac5358",
+"name": "Engcon B",
+"from": 5.03,
+"to": 4.93,
+"date": "2026-12-17",
+"seen": "2026-12-17T23:39:01Z"
+},
 {
 "id": "a1af534ab8c0",
 "name": "Husqvarna B",
@@ -24252,38 +24244,6 @@
 "to": 0.98,
 "date": "2026-12-16",
 "seen": "2026-12-16T21:21:26Z"
-},
-{
-"id": "a6fd21903975",
-"name": "Seatwirl",
-"from": 0.45,
-"to": 0.78,
-"date": "2026-12-16",
-"seen": "2026-12-16T19:29:46Z"
-},
-{
-"id": "89cf30bca0e0",
-"name": "Seatwirl",
-"from": 0.78,
-"to": 0.45,
-"date": "2026-12-15",
-"seen": "2026-12-16T18:13:21Z"
-},
-{
-"id": "8d51c5d82be6",
-"name": "Vicore Pharma",
-"from": 6.4,
-"to": 6.28,
-"date": "2026-12-11",
-"seen": "2026-12-16T17:41:44Z"
-},
-{
-"id": "2f069db1a5b7",
-"name": "Green Landscaping",
-"from": 0.69,
-"to": 0.81,
-"date": "2026-12-15",
-"seen": "2026-12-16T17:26:52Z"
 }
 ],
 "analystCounts": {
@@ -24898,6 +24858,6 @@
 "sell": 0
 }
 },
-"fiAt": "2026-12-17T23:24:22Z",
+"fiAt": "2026-12-17T23:39:01Z",
 "checked": "2026-12-17T23:00:00Z"
 }
