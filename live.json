@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-17T14:31:14Z",
+"updated": "2026-12-17T14:36:07Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -9,13 +9,127 @@
 "borsvarlden": "HTTPError: HTTP Error 404: Not Found (https://borsvarlden.com/feed.xml)",
 "gnews-ratings": "ok 10 from https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-target": "ok 14 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-upgrade": "HTTPError: HTTP Error 429: Too Many Requests (https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv)",
+"gnews-upgrade": "ok 9 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-cover": "ok 10 from https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-market": "ok 39 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-market": "ok 38 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
-"yahoo": "ok 19"
+"yahoo": "ok 20",
+"fi-insiders": "TimeoutError: The read operation timed out",
+"fi-shorts": "HTTPError: HTTP Error 404: Not Found"
 },
 "news": [
+{
+"id": "1cb74f5c6900",
+"title": "Hemliga klubben för cyberförsvar: Svenska bolag lämnas utanför",
+"url": "https://www.placera.se/nyheter/hemliga-klubben-for-cyberforsvar-svenska-bolag-lamnas-utanfor-2026-12-17",
+"source": "Placera",
+"sourceId": "placera",
+"time": "2026-12-17T14:35:16Z",
+"seen": "2026-12-17T14:36:07Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {}
+},
+{
+"id": "104e2a3c3ff7",
+"title": "Børsen: Danske Bank utsatt för cyberattack – cirka 430 kunder drabbade",
+"url": "https://www.placera.se/telegram/danske-bank-borsen-danske-bank-utsatt-for-cyberattack-cirka-430-kunder-drabbade-20261217",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-17T14:34:54Z",
+"seen": "2026-12-17T14:36:07Z",
+"companies": [
+"Danske Bank"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Danske Bank": 0
+}
+},
+{
+"id": "ddd7b5dc2cc0",
+"title": "ECB: Lagarde räknar med stigande inflation de närmaste månaderna",
+"url": "https://www.placera.se/nyheter/ecb-lagarde-raknar-med-stigande-inflation-de-narmaste-manaderna-2026-12-17",
+"source": "Placera",
+"sourceId": "placera",
+"time": "2026-12-17T14:34:33Z",
+"seen": "2026-12-17T14:36:07Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {}
+},
+{
+"id": "460da5132b67",
+"title": "Fed-chef: Inflationsutvecklingen avgör behovet av ytterligare räntehöjningar",
+"url": "https://www.placera.se/telegram/fed-chef-inflationsutvecklingen-avgor-behovet-av-ytterligare-rantehojningar-cnbc-20261217",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-17T14:34:02Z",
+"seen": "2026-12-17T14:36:07Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": 1,
+"effects": {}
+},
+{
+"id": "2cc42bf4768a",
+"title": "UPS utökar flygflottan med 20 Boeing 777-fraktflygplan",
+"url": "https://www.placera.se/telegram/united-parcel-service-ups-utokar-flygflottan-med-20-boeing-777-fraktflygplan-20261217",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-17T14:33:41Z",
+"seen": "2026-12-17T14:36:07Z",
+"companies": [
+"Boeing",
+"United Parcel Service"
+],
+"kind": "news",
+"cause": "News",
+"effect": 1,
+"effects": {
+"Boeing": 1,
+"United Parcel Service": 1
+}
+},
+{
+"id": "1cd182da4b4f",
+"title": "USA:s handelsminister väntar sig åtal mot två personer i exportärende",
+"url": "https://www.placera.se/telegram/nvidia-usa-s-handelsminister-vantar-sig-atal-mot-tva-personer-i-exportarende-bn-20261217",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-17T14:32:28Z",
+"seen": "2026-12-17T14:36:07Z",
+"companies": [
+"Nvidia"
+],
+"kind": "news",
+"cause": "Legal or probe",
+"effect": -1,
+"effects": {
+"Nvidia": -1
+}
+},
+{
+"id": "c6f1e82ed34f",
+"title": "Egypten lämnar styrräntan som väntat oförändrad vid 20 procent",
+"url": "https://www.placera.se/telegram/egypten-lamnar-styrrantan-som-vantat-oforandrad-vid-20-procent-20261217",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-17T14:30:15Z",
+"seen": "2026-12-17T14:36:07Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {}
+},
 {
 "id": "684c3fd7f9ec",
 "title": "GE Healthcare ingår tioårigt vårdteknikavtal med Tufts Medicine",
@@ -104,6 +218,74 @@
 "effect": 0,
 "effects": {
 "Immunovia": 0
+}
+},
+{
+"id": "3252a9062cef",
+"title": "Here's What $1,257 Invested in Nvidia Today Could Be Worth by 2031",
+"url": "https://www.fool.com/investing/2026/12/17/what-usd1257-invested-nvidia-today-worth-by-2031/?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-17T14:20:02Z",
+"seen": "2026-12-17T14:36:07Z",
+"companies": [
+"Nvidia"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Nvidia": 0
+}
+},
+{
+"id": "57865108eb66",
+"title": "AVNOTERAS MED SISTA HANDELSDAG 30/12",
+"url": "https://www.placera.se/telegram/bahnhof-avnoteras-med-sista-handelsdag-30-12-20261217",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-17T14:19:53Z",
+"seen": "2026-12-17T14:36:07Z",
+"companies": [
+"Bahnhof"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Bahnhof": 0
+}
+},
+{
+"id": "374410c7fe7e",
+"title": "SER FORTSATTA RISKER FRÅN ENERGI OCH FINANSMARKNADER",
+"url": "https://www.placera.se/telegram/lagarde-ser-fortsatta-risker-fran-energi-och-finansmarknader-20261217",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-17T14:19:13Z",
+"seen": "2026-12-17T14:36:07Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {}
+},
+{
+"id": "bf3cefd496e6",
+"title": "Sen. Scott Highlights Slew of Unanswered Questions From Nvidia Saga",
+"url": "https://finance.yahoo.com/video/sen-scott-highlights-slew-unanswered-141900188.html?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-17T14:19:00Z",
+"seen": "2026-12-17T14:36:07Z",
+"companies": [
+"Nvidia"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Nvidia": 0
 }
 },
 {
@@ -1980,6 +2162,20 @@
 "Handelsbanken A": 0,
 "Hexpol B": 0
 }
+},
+{
+"id": "f8213a284e31",
+"title": "Breda uppgångar på börsen – AI-bolag lyfter",
+"url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE51a0ctRWd1cW9jSUg1Z2lpVXpzY2xoVDJUbWR6RnEtUU10em1tM1VMS2VpRkFrSzdZUzNwdlV6LVNtcGVWVlZ4V2xBQWpLVHdkdUlYekMwSHZsNUR4NEY5cmw1RV95VVFacGkyN3J0OXY1cVE?oc=5",
+"source": "DI",
+"sourceId": "gnews-market",
+"time": "2026-12-17T12:43:49Z",
+"seen": "2026-12-17T14:36:07Z",
+"companies": [],
+"kind": "news",
+"cause": "Share move",
+"effect": 1,
+"effects": {}
 },
 {
 "id": "cca7e2c44510",
@@ -6622,210 +6818,6 @@
 "cause": "Outlook",
 "effect": 1,
 "effects": {}
-},
-{
-"id": "3759946d9a80",
-"title": "Intrums norska storägare säljer innehav i Instabank",
-"url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFAwLWpiUzV6TVZiVktjbEhwdl8wMHg4ZUM0cDNnemkzWmFLcHZNTkhsdk9Pamt6WGlOZkc3QVVXZmQ5Nm1Cc1BHN2FwREhkMGV4bDhTTWE5aGV2RUg4cHFsSlQwMjJOdUdLNEU0WXpfUEpkNEVH?oc=5",
-"source": "EFN",
-"sourceId": "gnews-market",
-"time": "2026-12-17T08:03:45Z",
-"seen": "2026-12-17T11:27:18Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {}
-},
-{
-"id": "32ded5dd0b49",
-"title": "Uppgifter: Jensen Huang har medgett fler relationer",
-"url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1BT3BGbFFiNjFjSzlWSzVNVTk4d1hyQlRZNEZoZDdhSXFjUFNkOWFKMVRQWU9PVzB1X0g4bUQ5RlQtU2VWV0E1QmhpaEUtd044NER2TF9hQ2JxNjkxeDE2MmhPb181Si1PekgxQ052S1JQVjA?oc=5",
-"source": "EFN",
-"sourceId": "gnews-market",
-"time": "2026-12-17T08:03:45Z",
-"seen": "2026-12-17T11:27:18Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {}
-},
-{
-"id": "c4f59d2fa592",
-"title": "LÅGKONJUNKTUREN ÄR ÖVER, BNP +2,9% 2027",
-"url": "https://www.placera.se/telegram/ki-lagkonjunkturen-ar-over-bnp-2-9-2027-20261217",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-17T08:03:35Z",
-"seen": "2026-12-17T08:19:48Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {}
-},
-{
-"id": "ec607d364b3f",
-"title": "DANSKE SÄNKER RIKTKURSEN TILL 420 KR (465)",
-"url": "https://www.placera.se/telegram/sandvik-danske-sanker-riktkursen-till-420-kr-465-20261217",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-17T08:03:01Z",
-"seen": "2026-12-17T08:19:48Z",
-"companies": [
-"Sandvik"
-],
-"kind": "news",
-"cause": "Analyst view",
-"effect": -1,
-"effects": {
-"Sandvik": -1
-}
-},
-{
-"id": "10744e037212",
-"title": "Tomra säljer gruvverksamheten till Metso",
-"url": "https://www.placera.se/telegram/tomra-systems-tomra-saljer-gruvverksamheten-till-metso-20261217",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-17T08:01:40Z",
-"seen": "2026-12-17T08:03:46Z",
-"companies": [
-"Metso",
-"Outotec Oyj",
-"Tomra"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Metso": 0,
-"Outotec Oyj": 0,
-"Tomra": 0
-}
-},
-{
-"id": "5156ec665c2d",
-"title": "DANSKE HÖJER RIKTKURSEN TILL 105 KR (100)",
-"url": "https://www.placera.se/telegram/billerud-danske-hojer-riktkursen-till-105-kr-100-20261217",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-17T08:01:31Z",
-"seen": "2026-12-17T08:19:48Z",
-"companies": [
-"Billerud"
-],
-"kind": "news",
-"cause": "Analyst view",
-"effect": 1,
-"effects": {
-"Billerud": 1
-}
-},
-{
-"id": "d5ff59bf55e1",
-"title": "Stark uppstuds på börsen – Camurus mot strömmen",
-"url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1vOHZhVnRRSDhkMW9YeGJrb1l4TmxWVWlQSkhTdzVJczhJaldCUWR0bFY1R0Zsdm1wTjQzVm5OQmt0LUJ5ek5US2JZZVl0eE5tM0wzR0FXeWdGY2J1VzgyeEdDRzNYcmFiYlpJUlg4Y1BDdkx6V0c1SA?oc=5",
-"source": "DI",
-"sourceId": "gnews-market",
-"time": "2026-12-17T08:01:27Z",
-"seen": "2026-12-17T10:03:05Z",
-"companies": [
-"Camurus"
-],
-"kind": "news",
-"cause": "News",
-"effect": 1,
-"effects": {
-"Camurus": 0
-}
-},
-{
-"id": "9732be258464",
-"title": "Kronans Apotek tar goodwillnedskrivning på 147 miljoner kronor",
-"url": "https://www.placera.se/telegram/oriola-kronans-apotek-tar-goodwillnedskrivning-pa-147-miljoner-kronor-20261217",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-17T08:00:57Z",
-"seen": "2026-12-17T08:03:46Z",
-"companies": [
-"Oriola Oyj"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Oriola Oyj": 0
-}
-},
-{
-"id": "4f372b9ee03e",
-"title": "Konsumentpriserna i Österrike reviderades ned till 3,1 procent i årstakt i november, från preliminära 3,2",
-"url": "https://www.placera.se/telegram/konsumentpriserna-i-osterrike-reviderades-ned-till-3-1-procent-i-arstakt-i-november-fran-preliminara-3-2-20261217",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-17T08:00:52Z",
-"seen": "2026-12-17T08:03:46Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {}
-},
-{
-"id": "02b26f3149c3",
-"title": "DANSKE SÄNKER RIKTKURSEN TILL 1.000 KR (1.100)",
-"url": "https://www.placera.se/telegram/abb-danske-sanker-riktkursen-till-1-000-kr-1-100-20261217",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-17T08:00:01Z",
-"seen": "2026-12-17T08:19:48Z",
-"companies": [
-"ABB"
-],
-"kind": "news",
-"cause": "Analyst view",
-"effect": -1,
-"effects": {
-"ABB": -1
-}
-},
-{
-"id": "e6153b398e6d",
-"title": "Aktiespararna rekommenderar köp av Bergman & Beving – riktkurs 310 kronor",
-"url": "https://www.placera.se/telegram/bergman-beving-aktiespararna-rekommenderar-kop-av-bergman-beving-riktkurs-310-kronor-20261217",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-17T07:59:57Z",
-"seen": "2026-12-17T08:03:46Z",
-"companies": [
-"Bergman \\u0026 Beving"
-],
-"kind": "news",
-"cause": "Analyst view",
-"effect": 0,
-"effects": {
-"Bergman \\u0026 Beving": 0
-}
-},
-{
-"id": "4057ef0fb4e1",
-"title": "DANSKE HÖJER REKOMMENDATION TILL BEHÅLL FRÅN SÄLJ",
-"url": "https://www.placera.se/telegram/alleima-danske-hojer-rekommendation-till-behall-fran-salj-20261217",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-17T07:57:36Z",
-"seen": "2026-12-17T08:14:55Z",
-"companies": [
-"Alleima"
-],
-"kind": "news",
-"cause": "News",
-"effect": 1,
-"effects": {
-"Alleima": 1
-}
 }
 ],
 "ratings": [
@@ -7575,7 +7567,7 @@
 "rating": "upgrade",
 "target": "",
 "date": "2026-12-16",
-"summary": "Piper Sandler upgraded Procter & Gamble to overweight. The share is at 173 USD.",
+"summary": "Piper Sandler upgraded Procter & Gamble to overweight. The share is at 171 USD.",
 "source": "Affärsvärlden",
 "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPR25VQ1hvQVZ4bkQ1REVVY2c2U21tM2ZsOUNQY1FVZmpoV1ZDazhmMkE4S3dCbmtGM2RfbkZIXzEwVGgzQlhqdnNhTjNsU0FUQXUxczRMdTdKbG1HRDEyNHE2ajdDdVJ4OGhSS0hDaURHUmg2Qkl6WUhxQ1R1N0tNaEpkUlFSV0pJelkyQ1Y4VWVCNHNWVVBnNnFtZXQ5Q1V5M1VQWVBUM1hvZnpYNTZINGlvTk9scmVnSnk4WlBBZHJEcEwwU1pvdg?oc=5"
 },
@@ -9045,10 +9037,10 @@
 ],
 "since": "2026-12-11",
 "expires": "2026-12-25",
-"price": 182.21,
+"price": 181.62,
 "currency": "USD",
 "avgTarget": 220.0,
-"upside": 20.7
+"upside": 21.1
 },
 {
 "name": "Assa Abloy B",
@@ -9061,10 +9053,10 @@
 ],
 "since": "2026-12-04",
 "expires": "2026-12-29",
-"price": 387.9,
+"price": 387.0,
 "currency": "SEK",
 "avgTarget": 454.25,
-"upside": 17.1
+"upside": 17.4
 },
 {
 "name": "AstraZeneca",
@@ -9076,7 +9068,7 @@
 ],
 "since": "2026-12-10",
 "expires": "2026-12-24",
-"price": 1829.5,
+"price": 1828.0,
 "currency": "SEK"
 },
 {
@@ -9103,10 +9095,10 @@
 ],
 "since": "2026-12-15",
 "expires": "2026-12-29",
-"price": 174.1,
+"price": 173.6,
 "currency": "SEK",
 "avgTarget": 196.67,
-"upside": 13.0
+"upside": 13.3
 },
 {
 "name": "Camurus",
@@ -9131,10 +9123,10 @@
 ],
 "since": "2026-12-14",
 "expires": "2026-12-23",
-"price": 1020.5,
+"price": 1018.5,
 "currency": "DKK",
 "avgTarget": 1185.0,
-"upside": 16.1
+"upside": 16.3
 },
 {
 "name": "Clas Ohlson B",
@@ -9146,10 +9138,10 @@
 ],
 "since": "2026-12-04",
 "expires": "2026-12-18",
-"price": 519.5,
+"price": 518.5,
 "currency": "SEK",
 "avgTarget": 565.0,
-"upside": 8.8
+"upside": 9.0
 },
 {
 "name": "HMS Networks",
@@ -9170,10 +9162,10 @@
 ],
 "since": "2026-12-09",
 "expires": "2026-12-21",
-"price": 343.6,
+"price": 344.2,
 "currency": "SEK",
 "avgTarget": 406.0,
-"upside": 18.2
+"upside": 18.0
 },
 {
 "name": "Pandora",
@@ -9184,10 +9176,10 @@
 ],
 "since": "2026-12-14",
 "expires": "2026-12-22",
-"price": 902.4,
+"price": 900.2,
 "currency": "DKK",
 "avgTarget": 1150.0,
-"upside": 27.4
+"upside": 27.7
 },
 {
 "name": "Roblox",
@@ -9198,10 +9190,10 @@
 ],
 "since": "2026-12-11",
 "expires": "2026-12-25",
-"price": 69.46,
+"price": 70.8,
 "currency": "USD",
 "avgTarget": 83.0,
-"upside": 19.5
+"upside": 17.2
 },
 {
 "name": "SKF Vertevo",
@@ -9222,10 +9214,10 @@
 ],
 "since": "2026-12-17",
 "expires": "2026-12-30",
-"price": 86.4,
+"price": 86.54,
 "currency": "SEK",
 "avgTarget": 128.5,
-"upside": 48.7
+"upside": 48.5
 },
 {
 "name": "Sandvik",
@@ -9236,10 +9228,10 @@
 ],
 "since": "2026-12-17",
 "expires": "2026-12-29",
-"price": 340.3,
+"price": 339.2,
 "currency": "SEK",
 "avgTarget": 422.5,
-"upside": 24.2
+"upside": 24.6
 },
 {
 "name": "Spotify",
@@ -9264,10 +9256,10 @@
 ],
 "since": "2026-12-16",
 "expires": "2026-12-18",
-"price": 376.9,
+"price": 376.7,
 "currency": "SEK",
 "avgTarget": 470.5,
-"upside": 24.8
+"upside": 24.9
 },
 {
 "name": "Systemair",
@@ -24395,6 +24387,6 @@
 "sell": 0
 }
 },
-"fiAt": "2026-12-17T14:21:13Z",
+"fiAt": "2026-12-17T14:36:07Z",
 "checked": "2026-12-17T14:00:00Z"
 }
