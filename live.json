@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-17T07:58:54Z",
+"updated": "2026-12-17T08:03:46Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -7,15 +7,89 @@
 "realtid": "ok 10 from https://www.realtid.se/feed/",
 "affarsvarlden": "HTTPError: HTTP Error 404: Not Found (https://www.affarsvarlden.se/rss)",
 "borsvarlden": "HTTPError: HTTP Error 404: Not Found (https://borsvarlden.com/feed.xml)",
-"gnews-ratings": "ok 11 from https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-target": "ok 12 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-upgrade": "ok 10 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-cover": "ok 9 from https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-market": "ok 37 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-ratings": "ok 12 from https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-target": "ok 13 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-upgrade": "HTTPError: HTTP Error 429: Too Many Requests (https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv)",
+"gnews-cover": "ok 10 from https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-market": "HTTPError: HTTP Error 429: Too Many Requests (https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv)",
 "placera-wire": "ok 50 from page",
-"yahoo": "ok 16"
+"yahoo": "ok 16",
+"fi-insiders": "TimeoutError: The read operation timed out",
+"fi-shorts": "ok 330"
 },
 "news": [
+{
+"id": "10744e037212",
+"title": "Tomra säljer gruvverksamheten till Metso",
+"url": "https://www.placera.se/telegram/tomra-systems-tomra-saljer-gruvverksamheten-till-metso-20261217",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-17T08:01:40Z",
+"seen": "2026-12-17T08:03:46Z",
+"companies": [
+"Metso",
+"Outotec Oyj",
+"Tomra"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Metso": 0,
+"Outotec Oyj": 0,
+"Tomra": 0
+}
+},
+{
+"id": "9732be258464",
+"title": "Kronans Apotek tar goodwillnedskrivning på 147 miljoner kronor",
+"url": "https://www.placera.se/telegram/oriola-kronans-apotek-tar-goodwillnedskrivning-pa-147-miljoner-kronor-20261217",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-17T08:00:57Z",
+"seen": "2026-12-17T08:03:46Z",
+"companies": [
+"Oriola Oyj"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Oriola Oyj": 0
+}
+},
+{
+"id": "4f372b9ee03e",
+"title": "Konsumentpriserna i Österrike reviderades ned till 3,1 procent i årstakt i november, från preliminära 3,2",
+"url": "https://www.placera.se/telegram/konsumentpriserna-i-osterrike-reviderades-ned-till-3-1-procent-i-arstakt-i-november-fran-preliminara-3-2-20261217",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-17T08:00:52Z",
+"seen": "2026-12-17T08:03:46Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {}
+},
+{
+"id": "e6153b398e6d",
+"title": "Aktiespararna rekommenderar köp av Bergman & Beving – riktkurs 310 kronor",
+"url": "https://www.placera.se/telegram/bergman-beving-aktiespararna-rekommenderar-kop-av-bergman-beving-riktkurs-310-kronor-20261217",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-17T07:59:57Z",
+"seen": "2026-12-17T08:03:46Z",
+"companies": [
+"Bergman \\u0026 Beving"
+],
+"kind": "news",
+"cause": "Analyst view",
+"effect": 0,
+"effects": {
+"Bergman \\u0026 Beving": 0
+}
+},
 {
 "id": "8938d214975a",
 "title": "SB1 Markets inleder bevakning av BHG med neutral - återhämtningen till stor del inprisad",
@@ -272,6 +346,38 @@
 "effect": 0,
 "effects": {
 "Hoodin": 0
+}
+},
+{
+"id": "2ddabe33a5ef",
+"title": "KONFIDENSINDIKATOR INDUSTRIN STEG I DECEMBER",
+"url": "https://www.placera.se/telegram/frankrike-konfidensindikator-industrin-steg-i-december-20261217",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-17T07:46:01Z",
+"seen": "2026-12-17T08:03:46Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {}
+},
+{
+"id": "eb3253e2047a",
+"title": "DEUTSCHE BANK SÄNKER RIKTKURSEN TILL 120 GBP (125)",
+"url": "https://www.placera.se/telegram/astra-zeneca-deutsche-bank-sanker-riktkursen-till-120-gbp-125-20261217",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-17T07:45:59Z",
+"seen": "2026-12-17T08:03:46Z",
+"companies": [
+"AstraZeneca"
+],
+"kind": "news",
+"cause": "Analyst view",
+"effect": -1,
+"effects": {
+"AstraZeneca": -1
 }
 },
 {
@@ -6980,110 +7086,6 @@
 "Ørsted": 1,
 "Norsk Hydro": 1,
 "TGS-Nopec": 1
-}
-},
-{
-"id": "b5bf84cb1d71",
-"title": "Ny nedgång på börsen – Absolent rusade",
-"url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE00QU44NG9jX2c2c1dFQXdrUFF2MXhmNGFSdTVqV2kwZ3JmX3gzc2NTMlhKbnUwRXpkQ21RejctRDNpUnA5c3VCX3BBZWEyOVpqZXdIbVM3d0EyVW8wVG03eWtzY1NYbmsxb1dpRA?oc=5",
-"source": "DI",
-"sourceId": "gnews-market",
-"time": "2026-12-16T16:31:56Z",
-"seen": "2026-12-16T16:37:00Z",
-"companies": [],
-"kind": "news",
-"cause": "Share move",
-"effect": 0,
-"effects": {}
-},
-{
-"id": "b43a7b1187c5",
-"title": "Salesforce-aktien faller efter KeyBancs sänkning och AI-risker",
-"url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPUDdPbW5tUjRzM1o5MVRGdU9LOHhSRkNJZHJ5a2tCR3JMUXdERnBXV2F0VFB2NVBKU3dLTnVIaVpQY2c2WFU1b09QUmpaeUdFNzZ1U0dwd2FXNHk2cWZ3cUpKSlM5d0lhMWNRekRSbE5Tc0RzVlEwcVM1cDRzSllCRXlXVEIxcFZtMGRuOEhYb0tOb2ZtcEFLdHdNa0QxRzVEMjdrNExPRQ?oc=5",
-"source": "Invezz",
-"sourceId": "gnews-target",
-"time": "2026-12-16T16:28:43Z",
-"seen": "2026-12-16T16:32:06Z",
-"companies": [
-"Salesforce"
-],
-"kind": "news",
-"cause": "Share move",
-"effect": -1,
-"effects": {
-"Salesforce": -1
-}
-},
-{
-"id": "1103466b348d",
-"title": "OpenAI’s First In-House AI Chip Champs Nvidia’s Vera Rubin",
-"url": "https://app.moby.co/home/news/news-openais-first-in-house-ai-chip-champs-nvdias-vera-rubin?utm_source=yahoo_finance&utm_medium=rss&.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-16T16:25:25Z",
-"seen": "2026-12-16T16:41:53Z",
-"companies": [
-"Nvidia"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Nvidia": 0
-}
-},
-{
-"id": "57bb7eb80509",
-"title": "Micron Stock Jumps On $8.5 Billion Apple Supply Deal",
-"url": "https://finance.yahoo.com/m/e68b2754-b72d-3a04-8eb8-e2749c93cf6b/micron-stock-jumps-on-%248.5.html?.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-16T16:21:01Z",
-"seen": "2026-12-16T16:37:00Z",
-"companies": [
-"Apple"
-],
-"kind": "news",
-"cause": "Share move",
-"effect": 1,
-"effects": {
-"Apple": 1
-}
-},
-{
-"id": "01d87cd2267d",
-"title": "Nvidia Plunges 50% From High as Huang Scrutiny Lingers Over Firm",
-"url": "https://finance.yahoo.com/video/nvidia-plunges-50-high-huang-161902810.html?.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-16T16:19:02Z",
-"seen": "2026-12-16T16:56:47Z",
-"companies": [
-"Nvidia"
-],
-"kind": "news",
-"cause": "Share move",
-"effect": -1,
-"effects": {
-"Nvidia": -1
-}
-},
-{
-"id": "38464358aeca",
-"title": "Tesla applies for driverless testing permit in California",
-"url": "https://finance.yahoo.com/technology/ai/articles/tesla-applies-driverless-testing-permit-161736925.html?.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-16T16:17:36Z",
-"seen": "2026-12-16T16:26:47Z",
-"companies": [
-"Tesla"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Tesla": 0
 }
 }
 ],
@@ -18140,6 +18142,20 @@
 }
 ],
 "shorts": {
+"Jm": {
+"pct": 11.29,
+"date": "2026-12-15",
+"issuer": "JM AB",
+"prev": 11.4,
+"changed": "2026-12-17"
+},
+"Hanza": {
+"pct": 1.41,
+"date": "2026-12-16",
+"issuer": "HANZA AB",
+"prev": 1.3,
+"changed": "2026-12-17"
+},
 "SKF B": {
 "pct": 7.9,
 "date": "2026-12-15",
@@ -18314,13 +18330,6 @@
 "issuer": "Sdiptech AB (publ)",
 "prev": 0.89,
 "changed": "2026-12-16"
-},
-"Jm": {
-"pct": 11.4,
-"date": "2026-12-15",
-"issuer": "JM AB",
-"prev": 11.29,
-"changed": "2026-12-17"
 },
 "Proact IT": {
 "pct": 0.2,
@@ -19439,13 +19448,6 @@
 "date": "2026-12-08",
 "issuer": "VBG GROUP AB (publ)"
 },
-"Hanza": {
-"pct": 1.3,
-"date": "2026-12-08",
-"issuer": "HANZA AB",
-"prev": 1.41,
-"changed": "2026-12-17"
-},
 "Meko": {
 "pct": 2.01,
 "date": "2026-12-08",
@@ -20340,6 +20342,22 @@
 }
 },
 "shortChanges": [
+{
+"id": "1fb33036f0df",
+"name": "Hanza",
+"from": 1.3,
+"to": 1.41,
+"date": "2026-12-16",
+"seen": "2026-12-17T08:03:46Z"
+},
+{
+"id": "b88a149cf6c5",
+"name": "Jm",
+"from": 11.4,
+"to": 11.29,
+"date": "2026-12-15",
+"seen": "2026-12-17T08:03:46Z"
+},
 {
 "id": "6d69aee6cabe",
 "name": "Hanza",
@@ -22723,22 +22741,6 @@
 "to": 1.04,
 "date": "2026-12-14",
 "seen": "2026-12-16T09:41:57Z"
-},
-{
-"id": "6b9ee8abe389",
-"name": "Intrum",
-"from": 10.66,
-"to": 10.58,
-"date": "2026-12-15",
-"seen": "2026-12-16T09:41:57Z"
-},
-{
-"id": "3e87ef3bb67b",
-"name": "Hemnet",
-"from": 13.38,
-"to": 13.5,
-"date": "2026-12-15",
-"seen": "2026-12-16T09:41:57Z"
 }
 ],
 "analystCounts": {
@@ -23333,6 +23335,6 @@
 "sell": 0
 }
 },
-"fiAt": "2026-12-17T07:48:51Z",
-"checked": "2026-12-17T07:00:00Z"
+"fiAt": "2026-12-17T08:03:46Z",
+"checked": "2026-12-17T08:00:00Z"
 }
