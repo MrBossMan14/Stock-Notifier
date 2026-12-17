@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-17T08:45:41Z",
+"updated": "2026-12-17T08:50:35Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -11,11 +11,43 @@
 "gnews-target": "ok 11 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-upgrade": "ok 10 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-cover": "ok 10 from https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-market": "HTTPError: HTTP Error 429: Too Many Requests (https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv)",
+"gnews-market": "ok 34 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
 "yahoo": "ok 18"
 },
 "news": [
+{
+"id": "6912068eeeb3",
+"title": "IPC:s vd William Lundin köper aktier för 5,4 miljoner kronor",
+"url": "https://www.placera.se/telegram/international-petroleum-ipc-s-vd-william-lundin-koper-aktier-for-5-4-miljoner-kronor-20261217",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-17T08:47:06Z",
+"seen": "2026-12-17T08:50:35Z",
+"companies": [
+"IPC"
+],
+"kind": "news",
+"cause": "Deal or takeover",
+"effect": 0,
+"effects": {
+"IPC": 0
+}
+},
+{
+"id": "72374366c428",
+"title": "Europa viktiga bolag klockan 09.30 - Hochtief ökar 3,6 procent",
+"url": "https://www.placera.se/telegram/europa-viktiga-bolag-klockan-09-30-hochtief-okar-3-6-procent-20261217",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-17T08:46:14Z",
+"seen": "2026-12-17T08:50:35Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": 1,
+"effects": {}
+},
 {
 "id": "c03bec9fb1bc",
 "title": "Barclays förvärvar delar av Investecs brittiska verksamhet",
@@ -298,6 +330,7 @@
 "Swedbank A",
 "Raysearch",
 "Camurus",
+"Sandvik",
 "Skanska B",
 "Hemnet",
 "Mycronic"
@@ -313,6 +346,7 @@
 "Swedbank A": 1,
 "Raysearch": 1,
 "Camurus": 1,
+"Sandvik": 1,
 "Skanska B": 1,
 "Hemnet": 1,
 "Mycronic": 1
@@ -326,11 +360,15 @@
 "sourceId": "placera-wire",
 "time": "2026-12-17T08:28:38Z",
 "seen": "2026-12-17T08:45:41Z",
-"companies": [],
+"companies": [
+"SSAB B"
+],
 "kind": "news",
 "cause": "Analyst view",
 "effect": -1,
-"effects": {}
+"effects": {
+"SSAB B": -1
+}
 },
 {
 "id": "b97e6f54ae91",
@@ -606,11 +644,15 @@
 "sourceId": "placera-wire",
 "time": "2026-12-17T08:08:37Z",
 "seen": "2026-12-17T08:40:28Z",
-"companies": [],
+"companies": [
+"Skanska B"
+],
 "kind": "news",
 "cause": "New order",
 "effect": 1,
-"effects": {}
+"effects": {
+"Skanska B": 1
+}
 },
 {
 "id": "a7037dae13eb",
@@ -747,13 +789,15 @@
 "time": "2026-12-17T08:04:44Z",
 "seen": "2026-12-17T08:19:48Z",
 "companies": [
-"Metso"
+"Metso",
+"Tomra"
 ],
 "kind": "news",
 "cause": "New order",
 "effect": 1,
 "effects": {
-"Metso": 1
+"Metso": 1,
+"Tomra": 1
 }
 },
 {
@@ -764,11 +808,15 @@
 "sourceId": "placera-wire",
 "time": "2026-12-17T08:04:23Z",
 "seen": "2026-12-17T08:19:48Z",
-"companies": [],
+"companies": [
+"SSAB B"
+],
 "kind": "news",
 "cause": "Analyst view",
 "effect": -1,
-"effects": {}
+"effects": {
+"SSAB B": -1
+}
 },
 {
 "id": "58be4fc9270e",
@@ -806,11 +854,15 @@
 "sourceId": "placera-wire",
 "time": "2026-12-17T08:03:01Z",
 "seen": "2026-12-17T08:19:48Z",
-"companies": [],
+"companies": [
+"Sandvik"
+],
 "kind": "news",
 "cause": "Analyst view",
 "effect": -1,
-"effects": {}
+"effects": {
+"Sandvik": -1
+}
 },
 {
 "id": "10744e037212",
@@ -821,13 +873,17 @@
 "time": "2026-12-17T08:01:40Z",
 "seen": "2026-12-17T08:03:46Z",
 "companies": [
-"Metso"
+"Metso",
+"Outotec Oyj",
+"Tomra"
 ],
 "kind": "news",
 "cause": "News",
 "effect": 0,
 "effects": {
-"Metso": 0
+"Metso": 0,
+"Outotec Oyj": 0,
+"Tomra": 0
 }
 },
 {
@@ -838,11 +894,15 @@
 "sourceId": "placera-wire",
 "time": "2026-12-17T08:01:31Z",
 "seen": "2026-12-17T08:19:48Z",
-"companies": [],
+"companies": [
+"Billerud"
+],
 "kind": "news",
 "cause": "Analyst view",
 "effect": 1,
-"effects": {}
+"effects": {
+"Billerud": 1
+}
 },
 {
 "id": "9732be258464",
@@ -902,11 +962,15 @@
 "sourceId": "placera-wire",
 "time": "2026-12-17T07:59:57Z",
 "seen": "2026-12-17T08:03:46Z",
-"companies": [],
+"companies": [
+"Bergman \\u0026 Beving"
+],
 "kind": "news",
 "cause": "Analyst view",
 "effect": 0,
-"effects": {}
+"effects": {
+"Bergman \\u0026 Beving": 0
+}
 },
 {
 "id": "4057ef0fb4e1",
@@ -916,11 +980,15 @@
 "sourceId": "placera-wire",
 "time": "2026-12-17T07:57:36Z",
 "seen": "2026-12-17T08:14:55Z",
-"companies": [],
+"companies": [
+"Alleima"
+],
 "kind": "news",
 "cause": "News",
 "effect": 1,
-"effects": {}
+"effects": {
+"Alleima": 1
+}
 },
 {
 "id": "8938d214975a",
@@ -930,11 +998,15 @@
 "sourceId": "placera-wire",
 "time": "2026-12-17T07:56:55Z",
 "seen": "2026-12-17T07:58:54Z",
-"companies": [],
+"companies": [
+"BHG"
+],
 "kind": "news",
 "cause": "News",
 "effect": 1,
-"effects": {}
+"effects": {
+"BHG": 0
+}
 },
 {
 "id": "18ba124b07cf",
@@ -962,11 +1034,15 @@
 "sourceId": "placera-wire",
 "time": "2026-12-17T07:56:08Z",
 "seen": "2026-12-17T08:14:55Z",
-"companies": [],
+"companies": [
+"Addnode Group"
+],
 "kind": "news",
 "cause": "News",
 "effect": 0,
-"effects": {}
+"effects": {
+"Addnode Group": 0
+}
 },
 {
 "id": "c45d6dbf02ef",
@@ -6902,42 +6978,6 @@
 "effect": 0,
 "effects": {
 "Nvidia": 0
-}
-},
-{
-"id": "fd230796f66c",
-"title": "Nvidia's $200 Million Chip Heist Exposes Growing AI Risk",
-"url": "https://finance.yahoo.com/technology/ai/articles/nvidias-200-million-chip-heist-185423538.html?.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-16T18:54:23Z",
-"seen": "2026-12-16T19:06:50Z",
-"companies": [
-"Nvidia"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Nvidia": 0
-}
-},
-{
-"id": "05b045af62da",
-"title": "Tesla Applies For California Robotaxi Permit. The EV Giant Will Have To Do This.",
-"url": "https://finance.yahoo.com/m/634d7e64-b065-3279-8882-4a01d71bc7b1/tesla-applies-for-california.html?.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-16T18:49:23Z",
-"seen": "2026-12-16T19:01:59Z",
-"companies": [
-"Tesla"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Tesla": 0
 }
 }
 ],
