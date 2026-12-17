@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-17T17:33:43Z",
+"updated": "2026-12-17T17:38:38Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -13,7 +13,9 @@
 "gnews-cover": "ok 10 from https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-market": "ok 41 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
-"yahoo": "ok 17"
+"yahoo": "ok 17",
+"fi-insiders": "ok 50",
+"fi-shorts": "TimeoutError: The read operation timed out"
 },
 "news": [
 {
@@ -78,6 +80,24 @@
 "effect": 0,
 "effects": {
 "Alphabet": 0
+}
+},
+{
+"id": "c9e2efd58c58",
+"title": "Cathie Wood’s ARK Sees $46 Trillion in SpaceX Profit by 2036. What It Means for Tesla Shareholders",
+"url": "https://247wallst.com/investing/2026/12/17/cathie-woods-ark-sees-46-trillion-in-spacex-profit-by-2036-what-it-means-for-tesla-shareholders/?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-17T17:17:04Z",
+"seen": "2026-12-17T17:38:38Z",
+"companies": [
+"Tesla"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Tesla": 0
 }
 },
 {
@@ -1914,8 +1934,10 @@
 "SpaceX",
 "Accenture",
 "Wells Fargo",
+"ASML Holding",
 "Wells Fargo \\u0026 Co L Pref",
-"Moderna"
+"Moderna",
+"ASML HOLDING"
 ],
 "kind": "news",
 "cause": "News",
@@ -1927,8 +1949,10 @@
 "SpaceX": 1,
 "Accenture": 1,
 "Wells Fargo": 1,
+"ASML Holding": 1,
 "Wells Fargo \\u0026 Co L Pref": 1,
-"Moderna": 1
+"Moderna": 1,
+"ASML HOLDING": 1
 }
 },
 {
@@ -2015,11 +2039,15 @@
 "sourceId": "placera-wire",
 "time": "2026-12-17T14:47:18Z",
 "seen": "2026-12-17T15:12:25Z",
-"companies": [],
+"companies": [
+"Wonderful Times Group"
+],
 "kind": "news",
 "cause": "News",
 "effect": 0,
-"effects": {}
+"effects": {
+"Wonderful Times Group": 0
+}
 },
 {
 "id": "4f6ad09369fa",
@@ -2029,11 +2057,15 @@
 "sourceId": "placera-wire",
 "time": "2026-12-17T14:44:56Z",
 "seen": "2026-12-17T14:46:37Z",
-"companies": [],
+"companies": [
+"Lundin Gold"
+],
 "kind": "news",
 "cause": "News",
 "effect": 0,
-"effects": {}
+"effects": {
+"Lundin Gold": 0
+}
 },
 {
 "id": "2084a517405e",
@@ -2043,11 +2075,15 @@
 "sourceId": "placera-wire",
 "time": "2026-12-17T14:43:00Z",
 "seen": "2026-12-17T15:12:25Z",
-"companies": [],
+"companies": [
+"Camurus"
+],
 "kind": "news",
 "cause": "News",
 "effect": 0,
-"effects": {}
+"effects": {
+"Camurus": 0
+}
 },
 {
 "id": "6ce3e3ae6fc7",
@@ -6876,24 +6912,6 @@
 "effect": 1,
 "effects": {
 "Cell Impact": 1
-}
-},
-{
-"id": "1ecae6377439",
-"title": "Deutsche Börse överklagar amerikanskt domstolsbeslut om iranska tillgångar",
-"url": "https://www.placera.se/telegram/deutsche-boerse-deutsche-borse-overklagar-amerikanskt-domstolsbeslut-om-iranska-tillgangar-20261217",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-17T09:59:13Z",
-"seen": "2026-12-17T10:03:05Z",
-"companies": [
-"Deutsche Boerse"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Deutsche Boerse": 0
 }
 }
 ],
@@ -24616,6 +24634,6 @@
 "sell": 0
 }
 },
-"fiAt": "2026-12-17T17:23:45Z",
+"fiAt": "2026-12-17T17:38:38Z",
 "checked": "2026-12-17T17:00:00Z"
 }
