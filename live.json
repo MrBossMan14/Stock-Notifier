@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-17T16:04:14Z",
+"updated": "2026-12-17T16:09:31Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -7,17 +7,33 @@
 "realtid": "ok 10 from https://www.realtid.se/feed/",
 "affarsvarlden": "HTTPError: HTTP Error 404: Not Found (https://www.affarsvarlden.se/rss)",
 "borsvarlden": "HTTPError: HTTP Error 404: Not Found (https://borsvarlden.com/feed.xml)",
-"gnews-ratings": "ok 10 from https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-ratings": "ok 11 from https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-target": "ok 11 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-upgrade": "ok 10 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-cover": "ok 10 from https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-market": "ok 40 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-market": "ok 41 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
-"yahoo": "ok 19",
-"fi-insiders": "TimeoutError: The read operation timed out",
-"fi-shorts": "ok 331"
+"yahoo": "ok 19"
 },
 "news": [
+{
+"id": "653f4bf639cf",
+"title": "Skanska ska bygga nytt arkiv i norska Ålesund",
+"url": "https://www.placera.se/telegram/skanska-skanska-ska-bygga-nytt-arkiv-i-norska-alesund-20261217",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-17T16:04:19Z",
+"seen": "2026-12-17T16:09:31Z",
+"companies": [
+"Skanska B"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Skanska B": 0
+}
+},
 {
 "id": "7f71f4c46a78",
 "title": "Antler and Google for Startups partner to bring frontier AI to the earliest-stage startups",
@@ -126,6 +142,24 @@
 "effects": {
 "Hexagon B": -1,
 "Goldman Sachs": -1
+}
+},
+{
+"id": "4ce55c5c31db",
+"title": "LUTNICK RÄKNAR MED ÅTAL MOT ALICE HUANG \"MYCKET SNART\"",
+"url": "https://www.placera.se/telegram/nvidia-lutnick-raknar-med-atal-mot-alice-huang-mycket-snart-20261217",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-17T15:51:36Z",
+"seen": "2026-12-17T16:09:31Z",
+"companies": [
+"Nvidia"
+],
+"kind": "news",
+"cause": "Legal or probe",
+"effect": -1,
+"effects": {
+"Nvidia": -1
 }
 },
 {
@@ -6422,6 +6456,28 @@
 }
 },
 {
+"id": "0fef284aba5f",
+"title": "Bill Ackman ser extremt billiga aktier – lyfter Microsoft, Netflix och Uber",
+"url": "https://www.placera.se/nyheter/bill-ackman-ser-extremt-billiga-aktier-lyfter-microsoft-netflix-och-uber-2026-12-17",
+"source": "Placera",
+"sourceId": "placera",
+"time": "2026-12-17T09:38:37Z",
+"seen": "2026-12-17T16:09:31Z",
+"companies": [
+"Microsoft",
+"Netflix",
+"Uber"
+],
+"kind": "news",
+"cause": "Share move",
+"effect": 1,
+"effects": {
+"Microsoft": 1,
+"Netflix": 1,
+"Uber": 1
+}
+},
+{
 "id": "74cafffef8ec",
 "title": "Ny mätning: M största parti – C under spärren",
 "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5EZ185TUluQ1RLLTdBS3JudW5lQ2RlVXBWYnB6dW5hVnBWS2tBbllzVW9YVHUteFEybDlnMzhQVjJFUjVOSlZEOHhoZV9tSzBiWExQbFhwejVtSUNINGNjYWJFWDdRV1NU?oc=5",
@@ -6809,56 +6865,6 @@
 "effect": 1,
 "effects": {
 "ABB": 1
-}
-},
-{
-"id": "8125f9f2d303",
-"title": "Arctic ser attraktiv uppsida i Itab",
-"url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBpalBBbTNldXdkUVdZQndpVVV6X0ZoaDFHc0hjWnQxcEkxTGhxbnBPZTBQNGNaUzhwb2JETHdFV0JDYk5CTVRMQkc4b3NRdDFrLXBoTHZOYTBtdGJaZHdCQ1JIdWZCQk9HQkg0?oc=5",
-"source": "DI",
-"sourceId": "gnews-cover",
-"time": "2026-12-17T09:23:24Z",
-"seen": "2026-12-17T09:37:46Z",
-"companies": [],
-"kind": "news",
-"cause": "Analyst view",
-"effect": 0,
-"effects": {}
-},
-{
-"id": "a69fc0a88a1c",
-"title": "DANMARKS RIKASTE MAN HAR ÖKAT SITT INNEHAV IGEN",
-"url": "https://www.placera.se/telegram/klarna-danmarks-rikaste-man-har-okat-sitt-innehav-igen-20261217",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-17T09:22:29Z",
-"seen": "2026-12-17T09:37:46Z",
-"companies": [
-"Klarna Group"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Klarna Group": 0
-}
-},
-{
-"id": "206a7ebbdf77",
-"title": "Elon Musk Recalls Berkshire Legend Charlie Munger Calling Tesla A ‘Dumb Idea’ — And The BYD Bet He Never Mentioned",
-"url": "https://stocktwits.com/news-articles/markets/equity/elon-musk-recalls-berkshire-legend-charlie-munger-calling-tesla-dumb-idea-and-the-byd-bet-he-never-mentioned/cNdca1vRacC?.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-17T09:22:25Z",
-"seen": "2026-12-17T09:37:46Z",
-"companies": [
-"Tesla"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Tesla": 0
 }
 }
 ],
