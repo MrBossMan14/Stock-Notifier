@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-17T22:04:51Z",
+"updated": "2026-12-17T22:09:45Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -7,11 +7,11 @@
 "realtid": "ok 10 from https://www.realtid.se/feed/",
 "affarsvarlden": "HTTPError: HTTP Error 404: Not Found (https://www.affarsvarlden.se/rss)",
 "borsvarlden": "HTTPError: HTTP Error 404: Not Found (https://borsvarlden.com/feed.xml)",
-"gnews-ratings": "ok 12 from https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-ratings": "ok 11 from https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-target": "ok 10 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-upgrade": "ok 9 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-cover": "ok 10 from https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-market": "ok 37 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-market": "ok 38 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
 "yahoo": "ok 20"
 },
@@ -29,6 +29,24 @@
 ],
 "kind": "news",
 "cause": "Quarterly report",
+"effect": 0,
+"effects": {
+"Nvidia": 0
+}
+},
+{
+"id": "e8d89c66980f",
+"title": "Nvidia Scandal a Major Wildcard for Trump, Huang in 2027",
+"url": "https://finance.yahoo.com/video/nvidia-scandal-major-wildcard-trump-214044135.html?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-17T21:40:44Z",
+"seen": "2026-12-17T22:09:45Z",
+"companies": [
+"Nvidia"
+],
+"kind": "news",
+"cause": "News",
 "effect": 0,
 "effects": {
 "Nvidia": 0
@@ -197,6 +215,7 @@
 "Moderna",
 "Anthropic",
 "ASML HOLDING",
+"AMD",
 "Anthropic PBC",
 "SpaceX",
 "Micron Technology",
@@ -215,6 +234,7 @@
 "Moderna": 1,
 "Anthropic": 1,
 "ASML HOLDING": 1,
+"AMD": 1,
 "Anthropic PBC": 1,
 "SpaceX": 1,
 "Micron Technology": 1,
@@ -302,11 +322,15 @@
 "sourceId": "placera-wire",
 "time": "2026-12-17T21:02:43Z",
 "seen": "2026-12-17T21:22:32Z",
-"companies": [],
+"companies": [
+"AMD"
+],
 "kind": "news",
 "cause": "News",
 "effect": 0,
-"effects": {}
+"effects": {
+"AMD": 0
+}
 },
 {
 "id": "81bbc6fc1e41",
@@ -521,6 +545,20 @@
 "effects": {
 "Berkshire Hathaway B": 0
 }
+},
+{
+"id": "392eb852484c",
+"title": "Återhämtning på Wall Street",
+"url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5oWnpmbFZjOUR5ODRISEp3SnlLN2RYV2xJNlp3T3RoMFRHYnNEOWVPcDBJUmduZ0s4ZzlNY0ZTMW9oc012bVNlTE55N3I5b0NjcWRFQXprZFBoeWF2VDUxOTUyQW1Hc3hTRFJmbA?oc=5",
+"source": "Svenska Epoch Times",
+"sourceId": "gnews-market",
+"time": "2026-12-17T20:07:51Z",
+"seen": "2026-12-17T22:09:45Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": 1,
+"effects": {}
 },
 {
 "id": "8df48af37c44",
@@ -770,11 +808,15 @@
 "sourceId": "placera-wire",
 "time": "2026-12-17T19:13:20Z",
 "seen": "2026-12-17T19:34:35Z",
-"companies": [],
+"companies": [
+"Nvidia"
+],
 "kind": "news",
 "cause": "News",
 "effect": 0,
-"effects": {}
+"effects": {
+"Nvidia": 0
+}
 },
 {
 "id": "33e8bdbc17e7",
@@ -843,13 +885,31 @@
 "time": "2026-12-17T18:56:05Z",
 "seen": "2026-12-17T19:34:35Z",
 "companies": [
-"Nvidia"
+"Nvidia",
+"Merck \\u0026 Co",
+"Broadcom",
+"SpaceX",
+"Accenture",
+"Wells Fargo",
+"ASML Holding",
+"Wells Fargo \\u0026 Co L Pref",
+"Moderna",
+"ASML HOLDING"
 ],
 "kind": "news",
 "cause": "Share move",
 "effect": 1,
 "effects": {
-"Nvidia": 1
+"Nvidia": 1,
+"Merck \\u0026 Co": 1,
+"Broadcom": 1,
+"SpaceX": 1,
+"Accenture": 1,
+"Wells Fargo": 1,
+"ASML Holding": 1,
+"Wells Fargo \\u0026 Co L Pref": 1,
+"Moderna": 1,
+"ASML HOLDING": 1
 }
 },
 {
@@ -1022,11 +1082,17 @@
 "sourceId": "placera-wire",
 "time": "2026-12-17T18:16:52Z",
 "seen": "2026-12-17T18:38:35Z",
-"companies": [],
+"companies": [
+"Anthropic",
+"Anthropic PBC"
+],
 "kind": "news",
 "cause": "Approval or launch",
 "effect": 1,
-"effects": {}
+"effects": {
+"Anthropic": 1,
+"Anthropic PBC": 1
+}
 },
 {
 "id": "6a7b28fe0e52",
@@ -1236,11 +1302,15 @@
 "sourceId": "placera-wire",
 "time": "2026-12-17T17:31:57Z",
 "seen": "2026-12-17T17:58:58Z",
-"companies": [],
+"companies": [
+"Securitas B"
+],
 "kind": "news",
 "cause": "News",
 "effect": 0,
-"effects": {}
+"effects": {
+"Securitas B": 0
+}
 },
 {
 "id": "795c25fa60de",
@@ -1575,7 +1645,9 @@
 "companies": [
 "STMicroelectronics N.V. ADR",
 "Infineon Technologies",
-"STMicroelectronics"
+"ASML Holding",
+"STMicroelectronics",
+"ASML HOLDING"
 ],
 "kind": "news",
 "cause": "News",
@@ -1583,7 +1655,9 @@
 "effects": {
 "STMicroelectronics N.V. ADR": 1,
 "Infineon Technologies": 1,
-"STMicroelectronics": 1
+"ASML Holding": 1,
+"STMicroelectronics": 1,
+"ASML HOLDING": 1
 }
 },
 {
@@ -2073,11 +2147,15 @@
 "sourceId": "placera-wire",
 "time": "2026-12-17T15:51:36Z",
 "seen": "2026-12-17T16:09:31Z",
-"companies": [],
+"companies": [
+"Nvidia"
+],
 "kind": "news",
 "cause": "Legal or probe",
 "effect": -1,
-"effects": {}
+"effects": {
+"Nvidia": -1
+}
 },
 {
 "id": "35fb7bf62d13",
@@ -6933,34 +7011,6 @@
 "cause": "Share move",
 "effect": 1,
 "effects": {}
-},
-{
-"id": "e1b242de1989",
-"title": "AI-avtal lyfter Asienbörserna: ”Tillfälligt fotfäste”",
-"url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE4wbzZkekpicTAtbzNOeWpwRUVlNHoxOXpjaUVsUjJjNEZDb2NKcW9kRWhIMnZZWlZuSV9KcGs4aUZhODZTN2hDMVFqNTFwYkpONmcyelR5YXNib0JmQy1QeW1ETGRtOFJsb29MTjBHYVc5X0U?oc=5",
-"source": "EFN",
-"sourceId": "gnews-market",
-"time": "2026-12-17T11:23:15Z",
-"seen": "2026-12-17T16:29:24Z",
-"companies": [],
-"kind": "news",
-"cause": "New order",
-"effect": 1,
-"effects": {}
-},
-{
-"id": "dcdf8401c913",
-"title": "Megamarket: Globala företagsaffärer når näst högsta värdet någonsin under 2026 – WSJ",
-"url": "https://www.placera.se/telegram/megamarket-globala-foretagsaffarer-nar-nast-hogsta-vardet-nagonsin-under-2026-wsj-20261217",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-17T11:22:20Z",
-"seen": "2026-12-17T11:27:18Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {}
 }
 ],
 "ratings": [
@@ -9210,10 +9260,10 @@
 ],
 "since": "2026-12-11",
 "expires": "2026-12-25",
-"price": 183.22,
+"price": 182.45,
 "currency": "USD",
 "avgTarget": 220.0,
-"upside": 20.1
+"upside": 20.6
 },
 {
 "name": "Assa Abloy B",
@@ -9363,10 +9413,10 @@
 ],
 "since": "2026-12-11",
 "expires": "2026-12-25",
-"price": 71.39,
+"price": 71.48,
 "currency": "USD",
 "avgTarget": 83.0,
-"upside": 16.3
+"upside": 16.1
 },
 {
 "name": "SKF Vertevo",
@@ -9415,10 +9465,10 @@
 ],
 "since": "2026-12-08",
 "expires": "2026-12-17",
-"price": 589.95,
+"price": 582.15,
 "currency": "USD",
 "avgTarget": 740.0,
-"upside": 25.4
+"upside": 27.1
 },
 {
 "name": "Swedbank A",
