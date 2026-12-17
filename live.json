@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-17T19:34:35Z",
+"updated": "2026-12-17T19:44:36Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -9,13 +9,11 @@
 "borsvarlden": "HTTPError: HTTP Error 404: Not Found (https://borsvarlden.com/feed.xml)",
 "gnews-ratings": "ok 12 from https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-target": "ok 10 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-upgrade": "ok 9 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-upgrade": "ok 10 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-cover": "ok 10 from https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-market": "ok 40 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
-"yahoo": "ok 19",
-"fi-insiders": "ok 50",
-"fi-shorts": "ok 331"
+"yahoo": "ok 19"
 },
 "news": [
 {
@@ -26,6 +24,20 @@
 "sourceId": "realtid",
 "time": "2026-12-17T19:28:00Z",
 "seen": "2026-12-17T19:34:35Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {}
+},
+{
+"id": "4726c52d677d",
+"title": "CENTRALBANKEN LÄMNAR SOM VÄNTAT STYRRÄNTAN OFÖRÄNDRAD",
+"url": "https://www.placera.se/telegram/mexiko-centralbanken-lamnar-som-vantat-styrrantan-oforandrad-20261217",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-17T19:25:41Z",
+"seen": "2026-12-17T19:44:36Z",
 "companies": [],
 "kind": "news",
 "cause": "News",
@@ -84,6 +96,24 @@
 "effect": 0,
 "effects": {
 "Nvidia": 0
+}
+},
+{
+"id": "e0024264cca0",
+"title": "How Investors Are Reacting To Berkshire Hathaway (BRK.A) Buybacks And New Deals",
+"url": "https://finance.yahoo.com/markets/stocks/articles/investors-reacting-berkshire-hathaway-brk-191849292.html?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-17T19:18:49Z",
+"seen": "2026-12-17T19:44:36Z",
+"companies": [
+"Berkshire Hathaway B"
+],
+"kind": "news",
+"cause": "Dividend or buyback",
+"effect": 0,
+"effects": {
+"Berkshire Hathaway B": 0
 }
 },
 {
@@ -6954,38 +6984,6 @@
 "effect": 0,
 "effects": {
 "BAE Systems PLC": 0
-}
-},
-{
-"id": "a560fcae7554",
-"title": "Stigande Europa-börser inför ECB-besked, Stoxx 600-index ökar 0,8 procent",
-"url": "https://www.placera.se/telegram/stigande-europa-borser-infor-ecb-besked-stoxx-600-index-okar-0-8-procent-20261217",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-17T10:45:06Z",
-"seen": "2026-12-17T10:47:56Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": 1,
-"effects": {}
-},
-{
-"id": "740bb63e7791",
-"title": "Broadcom, Cisco, and Microsoft Are Among This AI Analyst’s Top Stock Picks",
-"url": "https://finance.yahoo.com/m/d103966f-611c-3454-9d69-6bff499609c7/broadcom%2C-cisco%2C-and.html?.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-17T10:45:00Z",
-"seen": "2026-12-17T11:27:18Z",
-"companies": [
-"Microsoft"
-],
-"kind": "news",
-"cause": "Analyst view",
-"effect": 0,
-"effects": {
-"Microsoft": 0
 }
 }
 ],
