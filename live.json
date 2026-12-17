@@ -1,11 +1,11 @@
 {
-"updated": "2026-12-17T18:08:53Z",
+"updated": "2026-12-17T18:14:03Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
 "placera": "ok 30 from https://www.placera.se/artiklar/rss.xml",
 "realtid": "ok 10 from https://www.realtid.se/feed/",
-"affarsvarlden": "TimeoutError: The read operation timed out (https://www.affarsvarlden.se/rss)",
+"affarsvarlden": "HTTPError: HTTP Error 404: Not Found (https://www.affarsvarlden.se/rss)",
 "borsvarlden": "HTTPError: HTTP Error 404: Not Found (https://borsvarlden.com/feed.xml)",
 "gnews-ratings": "ok 13 from https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-target": "ok 10 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
@@ -13,9 +13,29 @@
 "gnews-cover": "ok 10 from https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-market": "ok 41 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
-"yahoo": "ok 19"
+"yahoo": "ok 19",
+"fi-insiders": "ok 50",
+"fi-shorts": "ok 331"
 },
 "news": [
+{
+"id": "fd09802b42dc",
+"title": "Meta Platforms Stocks Gain 3.4% as AI Spending Fears Ease",
+"url": "https://finance.yahoo.com/markets/stocks/articles/meta-platforms-stocks-gain-3-175536661.html?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-17T17:55:36Z",
+"seen": "2026-12-17T18:14:03Z",
+"companies": [
+"Meta"
+],
+"kind": "news",
+"cause": "News",
+"effect": 1,
+"effects": {
+"Meta": 1
+}
+},
 {
 "id": "d097104531d4",
 "title": "Forget Oracle: IREN Has More to Lose If Microsoft Keeps Handing Back GPUs",
@@ -86,6 +106,24 @@
 "effect": 0,
 "effects": {
 "Nvidia": 0
+}
+},
+{
+"id": "8d469a1dabd5",
+"title": "Nvidia shares jump 10% as Howard Lutnick defends China chip controls, Jensen Huang",
+"url": "https://nypost.com/2026/12/17/business/nvidia-shares-jump-10-as-howard-lutnick-defends-china-chip-controls-jensen-huang/?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-17T17:45:15Z",
+"seen": "2026-12-17T18:14:03Z",
+"companies": [
+"Nvidia"
+],
+"kind": "news",
+"cause": "Share move",
+"effect": 1,
+"effects": {
+"Nvidia": 1
 }
 },
 {
@@ -6897,38 +6935,6 @@
 "effects": {
 "Heba B": 0
 }
-},
-{
-"id": "1bfee2a771e1",
-"title": "Matsmart stärker styrelsen med McDonald's Sverigechef",
-"url": "https://www.placera.se/telegram/matsmart-starker-styrelsen-med-mcdonald-s-sverigechef-20261217",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-17T10:02:26Z",
-"seen": "2026-12-17T10:07:58Z",
-"companies": [
-"McDonald's"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"McDonald's": 0
-}
-},
-{
-"id": "193483ec2745",
-"title": "EXTRASTÄMMAN GODKÄNDE NAMNBYTET TILL NODEVIK",
-"url": "https://www.placera.se/telegram/bulten-extrastamman-godkande-namnbytet-till-nodevik-20261217",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-17T10:02:15Z",
-"seen": "2026-12-17T10:32:39Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {}
 }
 ],
 "ratings": [
@@ -9440,6 +9446,26 @@
 }
 ],
 "insiders": [
+{
+"id": "A004E6851",
+"published": "2026-12-17",
+"company": "Bahnhof AB (publ)",
+"person": "Jens Nylander",
+"role": "chair",
+"related": false,
+"kind": "Avyttring",
+"action": "sold",
+"instrument": "Bahnhof AB ser. B",
+"type": "Aktie",
+"date": "2026-12-17",
+"volume": 16700.0,
+"price": 62.0,
+"currency": "SEK",
+"amount": 1035400,
+"status": "",
+"url": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Rapportsammanst%C3%A4llning/Index/A004E685-1?s%C3%B6kfunktion=Insyn",
+"name": "Bahnhof"
+},
 {
 "id": "A004E6841",
 "published": "2026-12-17",
@@ -24650,6 +24676,6 @@
 "sell": 0
 }
 },
-"fiAt": "2026-12-17T17:58:58Z",
+"fiAt": "2026-12-17T18:14:03Z",
 "checked": "2026-12-17T18:00:00Z"
 }
