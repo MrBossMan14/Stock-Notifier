@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-18T06:38:04Z",
+"updated": "2026-12-18T06:43:09Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -9,15 +9,96 @@
 "borsvarlden": "HTTPError: HTTP Error 404: Not Found (https://borsvarlden.com/feed.xml)",
 "gnews-ratings": "ok 10 from https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-target": "ok 10 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-upgrade": "ok 8 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-upgrade": "ok 9 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-cover": "ok 10 from https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-market": "ok 38 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-market": "ok 37 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
-"yahoo": "ok 20",
-"fi-insiders": "ok 50",
-"fi-shorts": "ok 331"
+"yahoo": "ok 20"
 },
 "news": [
+{
+"id": "7d5e41c3ced9",
+"title": "Höjd riktkurs för storbanken – här är dagens rekar",
+"url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQYnpPTW42VFlBMWw3cldQYzdOY1hCLVRMcFZKeS1GM1dHbWwyQ2JZZzc1bjRIVktsR3B6QjlaVFh4a2NaN2luY2tFd20zNWRYMEkwOEZpdEJ0blNFLTlYU3dwc3dBbDZKTTF3bnZIalBqdmZLSU1objdpUjJWS0xJOXZjaGw?oc=5",
+"source": "DI",
+"sourceId": "gnews-ratings",
+"time": "2026-12-18T06:42:00Z",
+"seen": "2026-12-18T06:43:09Z",
+"companies": [],
+"kind": "news",
+"cause": "Analyst view",
+"effect": 1,
+"effects": {}
+},
+{
+"id": "21b2d8d443b2",
+"title": "USA och Kina i tidiga samtal om oljeleveranser för raffinering",
+"url": "https://www.placera.se/telegram/usa-och-kina-i-tidiga-samtal-om-oljeleveranser-for-raffinering-20261218",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-18T06:41:22Z",
+"seen": "2026-12-18T06:43:09Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {}
+},
+{
+"id": "2afb828c9786",
+"title": "DNB Carnegie höjer riktkursen för Vimian till 52 kronor (45), upprepar köp",
+"url": "https://www.placera.se/telegram/vimian-group-dnb-carnegie-hojer-riktkursen-for-vimian-till-52-kronor-45-upprepar-kop-20261218",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-18T06:40:01Z",
+"seen": "2026-12-18T06:43:09Z",
+"companies": [
+"Vimian"
+],
+"summary": "DNB Carnegie raised its Vimian target to 52 kr from 45 kr and still says buy.",
+"kind": "rating",
+"cause": "Analyst rating",
+"effect": 1,
+"effects": {
+"Vimian": 1
+}
+},
+{
+"id": "7b67bc741174",
+"title": "Nordea höjer riktkursen för Swedbank – upprepar köp",
+"url": "https://www.placera.se/telegram/swedbank-nordea-hojer-riktkursen-for-swedbank-upprepar-kop-20261218",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-18T06:39:56Z",
+"seen": "2026-12-18T06:43:09Z",
+"companies": [
+"Nordea",
+"Swedbank A"
+],
+"kind": "news",
+"cause": "Analyst view",
+"effect": 1,
+"effects": {
+"Nordea": 1,
+"Swedbank A": 1
+}
+},
+{
+"id": "147fb5f99235",
+"title": "Nordea upprepar sälj för Handelsbanken – ser strukturella lönsamhetsproblem",
+"url": "https://www.placera.se/telegram/handelsbanken-nordea-upprepar-salj-for-handelsbanken-ser-strukturella-lonsamhetsproblem-20261218",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-18T06:38:28Z",
+"seen": "2026-12-18T06:43:09Z",
+"companies": [
+"Handelsbanken – ser strukturella lönsamhetsproblem",
+"Handelsbanken A",
+"Nordea"
+],
+"summary": "Nordea repeats sell on Handelsbanken – ser strukturella lönsamhetsproblem.",
+"kind": "rating"
+},
 {
 "id": "183e4405aabd",
 "title": "Skanska tecknar hyresavtal med Actalos",
@@ -2879,6 +2960,20 @@
 }
 },
 {
+"id": "41ce04e4af93",
+"title": "Lundbergs får höjt kreditbetyg",
+"url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1HdGZBV3BGeC1RQVBnYmZIVVRIclFuOGJoS1dnRVkxSnBSMkM5djRnYzlDTXZNMUNkTUtYd0FYZWVieWlqRll5aFJrN0p4Y2U3Z0gzNzlDc2M?oc=5",
+"source": "EFN",
+"sourceId": "gnews-upgrade",
+"time": "2026-12-17T21:26:47Z",
+"seen": "2026-12-18T06:43:09Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": 1,
+"effects": {}
+},
+{
 "id": "39a70e31591f",
 "title": "TAPPAR I EFTERHANDELN PÅ RAPPORT",
 "url": "https://www.placera.se/telegram/nike-tappar-i-efterhandeln-pa-rapport-20261217",
@@ -3769,6 +3864,20 @@
 "effects": {
 "Securitas B": 0
 }
+},
+{
+"id": "b8cc9a50e30d",
+"title": "Stockholmsbörsen mot stark uppgång: ”Nyvunnen styrka”",
+"url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFA5SlBfX1hsa1hGd1FBd0s2bUx2QUZyS25PM084WkdHR0FrZnFRZk9lR0EzRDdNdjFXTUdUZHNZYzMzTkUxLUVyRjhNTWpwd2NFUDF4NTRXd0JPQy1MVGF4aWp4aVk2azlubFl6ZDZicWVZQ28?oc=5",
+"source": "EFN",
+"sourceId": "gnews-market",
+"time": "2026-12-17T18:36:42Z",
+"seen": "2026-12-18T06:43:09Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": 1,
+"effects": {}
 },
 {
 "id": "5d6ae47b05b6",
@@ -6960,149 +7069,6 @@
 "cause": "Management change",
 "effect": 0,
 "effects": {}
-},
-{
-"id": "42b4991f2346",
-"title": "Kalender fredag 18 december",
-"url": "https://www.placera.se/telegram/kalender-fredag-18-december-20261217",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-17T14:01:00Z",
-"seen": "2026-12-17T14:21:13Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {}
-},
-{
-"id": "086be932c70f",
-"title": "Thursday’s Biggest Dividend Stock Calls From Wall Street: Microsoft, Wells Fargo, Devon Energy and More",
-"url": "https://247wallst.com/investing/2026/12/17/thursdays-biggest-dividend-stock-calls-from-wall-street-microsoft-wells-fargo-devon-energy-and-more/?.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-17T13:59:13Z",
-"seen": "2026-12-17T14:21:13Z",
-"companies": [
-"Microsoft"
-],
-"kind": "news",
-"cause": "Dividend or buyback",
-"effect": 0,
-"effects": {
-"Microsoft": 0
-}
-},
-{
-"id": "2a976ed86b51",
-"title": "MODERNA VÄNTAS TOPPA UPPGÅNG I TIDIG HANDEL",
-"url": "https://www.placera.se/telegram/new-york-moderna-vantas-toppa-uppgang-i-tidig-handel-20261217",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-17T13:57:49Z",
-"seen": "2026-12-17T14:21:13Z",
-"companies": [
-"Moderna",
-"Merck \\u0026 Co",
-"Broadcom",
-"SpaceX",
-"Accenture",
-"Wells Fargo",
-"ASML Holding",
-"Wells Fargo \\u0026 Co L Pref",
-"ASML HOLDING",
-"Nvidia"
-],
-"kind": "news",
-"cause": "News",
-"effect": 1,
-"effects": {
-"Moderna": 1,
-"Merck \\u0026 Co": 1,
-"Broadcom": 1,
-"SpaceX": 1,
-"Accenture": 1,
-"Wells Fargo": 1,
-"ASML Holding": 1,
-"Wells Fargo \\u0026 Co L Pref": 1,
-"ASML HOLDING": 1,
-"Nvidia": 1
-}
-},
-{
-"id": "088a6594e446",
-"title": "Solidx kvalificeras till danskt inköpssystem",
-"url": "https://www.placera.se/telegram/solidx-solidx-kvalificeras-till-danskt-inkopssystem-20261217",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-17T13:57:21Z",
-"seen": "2026-12-17T13:59:53Z",
-"companies": [
-"SolidX"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"SolidX": 0
-}
-},
-{
-"id": "40c937d71592",
-"title": "Lundin Mining: Familjens jätteköp stärker köpcaset",
-"url": "https://www.placera.se/kommentar/lundin-mining-tung-kopsignal-fran-huvudagarna-2026-12-17",
-"source": "Placera",
-"sourceId": "placera",
-"time": "2026-12-17T13:56:29Z",
-"seen": "2026-12-17T13:59:53Z",
-"companies": [
-"Lundin Mining"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Lundin Mining": 0
-}
-},
-{
-"id": "d5c8c3ac6f93",
-"title": "Forget OpenAI's IPO Date: Microsoft Investors Have a Bigger Catalyst to Watch",
-"url": "https://www.marketbeat.com/articles/forget-openais-ipo-date-microsoft-investors-have-a-bigger-catalyst-to-watch/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-17T13:55:00Z",
-"seen": "2026-12-17T14:21:13Z",
-"companies": [
-"Microsoft"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Microsoft": 0
-}
-},
-{
-"id": "da22b398cbb2",
-"title": "Pareto upprepar köp för Lime Technologies med riktkurs 295 kronor",
-"url": "https://www.placera.se/telegram/lime-technologies-pareto-upprepar-kop-for-lime-technologies-med-riktkurs-295-kronor-20261217",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-17T13:54:43Z",
-"seen": "2026-12-17T13:59:53Z",
-"companies": [
-"Lime Technologies med riktkurs 295 kronor",
-"Lime Technologies"
-],
-"summary": "Pareto Securities repeats buy on Lime Technologies med riktkurs 295 kronor, target 295 kr.",
-"kind": "rating",
-"cause": "Analyst rating",
-"effect": 1,
-"effects": {
-"Lime Technologies med riktkurs 295 kronor": 1,
-"Lime Technologies": 1
-}
 }
 ],
 "ratings": [
@@ -7300,6 +7266,21 @@
 "summary": "Arctic raised its Cellavision target to 245 kr from 215 kr and still says buy.",
 "source": "Placera (Finwire)",
 "url": "https://www.placera.se/telegram/cellavision-arctic-hojer-riktkursen-for-cellavision-till-245-kronor-215-upprepar-kop-bn-20261218"
+},
+{
+"id": "2e10b6879d0c",
+"name": "Vimian",
+"symbol": "",
+"known": false,
+"firm": "DNB Carnegie",
+"kind": "buy",
+"action": "target_up",
+"rating": "repeats",
+"target": "52 kr",
+"date": "2026-12-18",
+"summary": "DNB Carnegie raised its Vimian target to 52 kr from 45 kr and still says buy.",
+"source": "Placera (Finwire)",
+"url": "https://www.placera.se/telegram/vimian-group-dnb-carnegie-hojer-riktkursen-for-vimian-till-52-kronor-45-upprepar-kop-20261218"
 },
 {
 "id": "8077addb1771",
@@ -24853,6 +24834,11 @@
 "sell": 0
 },
 "Cellavision": {
+"buy": 1,
+"hold": 0,
+"sell": 0
+},
+"Vimian": {
 "buy": 1,
 "hold": 0,
 "sell": 0
