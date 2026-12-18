@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-18T05:31:27Z",
+"updated": "2026-12-18T05:36:30Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -7,17 +7,66 @@
 "realtid": "ok 10 from https://www.realtid.se/feed/",
 "affarsvarlden": "HTTPError: HTTP Error 404: Not Found (https://www.affarsvarlden.se/rss)",
 "borsvarlden": "HTTPError: HTTP Error 404: Not Found (https://borsvarlden.com/feed.xml)",
-"gnews-ratings": "ok 10 from https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-ratings": "ok 9 from https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-target": "ok 10 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-upgrade": "ok 8 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-cover": "ok 10 from https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-market": "ok 37 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
-"yahoo": "ok 20",
-"fi-insiders": "ok 50",
-"fi-shorts": "ok 331"
+"yahoo": "ok 20"
 },
 "news": [
+{
+"id": "9e03711002cc",
+"title": "DNB Carnegie höjer riktkursen för Lagercrantz till 243 kronor (242), upprepar behåll",
+"url": "https://www.placera.se/telegram/lagercrantz-group-dnb-carnegie-hojer-riktkursen-for-lagercrantz-till-243-kronor-242-upprepar-behall-20261218",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-18T05:35:40Z",
+"seen": "2026-12-18T05:36:30Z",
+"companies": [
+"Lagercrantz B"
+],
+"summary": "DNB Carnegie raised its Lagercrantz target to 243 kr from 242 kr and still says hold. The share is at 236 kr, 3% below the target.",
+"kind": "rating",
+"cause": "Analyst rating",
+"effect": 1,
+"effects": {
+"Lagercrantz B": 1
+}
+},
+{
+"id": "4776ed5b7a5f",
+"title": "Japan höjer styrräntan som väntat till 1,50 procent (uppdatering)",
+"url": "https://www.placera.se/telegram/japan-hojer-styrrantan-som-vantat-till-1-50-procent-uppdatering-20261218",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-18T05:33:48Z",
+"seen": "2026-12-18T05:36:30Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": 1,
+"effects": {}
+},
+{
+"id": "285bcabdbe6f",
+"title": "Sanofi tecknar avtal med Cheplapharm värt 3 miljarder euro",
+"url": "https://www.placera.se/telegram/sanofi-sanofi-tecknar-avtal-med-cheplapharm-vart-3-miljarder-euro-20261218",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-18T05:32:07Z",
+"seen": "2026-12-18T05:36:30Z",
+"companies": [
+"Sanofi"
+],
+"kind": "news",
+"cause": "New order",
+"effect": 1,
+"effects": {
+"Sanofi": 1
+}
+},
 {
 "id": "da9d19224a5f",
 "title": "Aktivistinvesteraren Elliott ökar pressen på Pepsico – WSJ",
@@ -225,6 +274,58 @@
 "effects": {
 "Micron": 1,
 "Micron Technology": 1
+}
+},
+{
+"id": "a649ff590899",
+"title": "BOJ HÖJER RÄNTAN, STARKARE YEN",
+"url": "https://www.placera.se/telegram/rantor-valutor-boj-hojer-rantan-starkare-yen-20261218",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-18T05:16:58Z",
+"seen": "2026-12-18T05:36:30Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": 1,
+"effects": {}
+},
+{
+"id": "0fe74aeb58fb",
+"title": "LANSERAR DIKTERINGSVERKTYG (OMS)",
+"url": "https://www.placera.se/telegram/anthropic-lanserar-dikteringsverktyg-oms-20261218",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-18T05:16:43Z",
+"seen": "2026-12-18T05:36:30Z",
+"companies": [
+"Anthropic",
+"Anthropic PBC"
+],
+"kind": "news",
+"cause": "Approval or launch",
+"effect": 1,
+"effects": {
+"Anthropic": 1,
+"Anthropic PBC": 1
+}
+},
+{
+"id": "112b266148b8",
+"title": "LÅNGSAMMARE TILLVÄXT FÖR COPILOT (OMS)",
+"url": "https://www.placera.se/telegram/microsoft-langsammare-tillvaxt-for-copilot-oms-20261218",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-18T05:16:34Z",
+"seen": "2026-12-18T05:36:30Z",
+"companies": [
+"Microsoft"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Microsoft": 0
 }
 },
 {
@@ -6924,110 +7025,6 @@
 "effects": {
 "Hemnet": 1
 }
-},
-{
-"id": "d5ab55e28049",
-"title": "JOAKIM NORSTRÖM BLIR NY VD",
-"url": "https://www.placera.se/telegram/bonasudden-joakim-norstrom-blir-ny-vd-20261217",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-17T13:06:26Z",
-"seen": "2026-12-17T13:30:01Z",
-"companies": [
-"Bonäsudden"
-],
-"kind": "news",
-"cause": "Management change",
-"effect": 0,
-"effects": {
-"Bonäsudden": 0
-}
-},
-{
-"id": "b44040dcb39a",
-"title": "Rheinmetall får miljardorder på artilleriammunition från Bundeswehr",
-"url": "https://www.placera.se/telegram/rheinmetall-rheinmetall-far-miljardorder-pa-artilleriammunition-fran-bundeswehr-20261217",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-17T13:04:53Z",
-"seen": "2026-12-17T13:30:01Z",
-"companies": [
-"Rheinmetall"
-],
-"kind": "news",
-"cause": "New order",
-"effect": 1,
-"effects": {
-"Rheinmetall": 1
-}
-},
-{
-"id": "6aa567771402",
-"title": "Baltic Dry Index backade med 0,63 procent på torsdagen",
-"url": "https://www.placera.se/telegram/baltic-dry-index-backade-med-0-63-procent-pa-torsdagen-20261217",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-17T13:04:47Z",
-"seen": "2026-12-17T13:30:01Z",
-"companies": [],
-"kind": "news",
-"cause": "Share move",
-"effect": -1,
-"effects": {}
-},
-{
-"id": "55f3a5671963",
-"title": "Amazon Picks STMicro to Supply Laser Chips for Its AI Data Centers",
-"url": "https://247wallst.com/investing/2026/12/17/amazon-picks-stmicro-to-supply-laser-chips-for-its-ai-data-centers/?.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-17T13:03:45Z",
-"seen": "2026-12-17T13:30:01Z",
-"companies": [
-"Amazon"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Amazon": 0
-}
-},
-{
-"id": "cdc9b6fd14a1",
-"title": "FÅR ORDER PÅ PRODUKTIONSUTRUSTNING FRÅN SAMRISKBOLAG",
-"url": "https://www.placera.se/telegram/midsummer-far-order-pa-produktionsutrustning-fran-samriskbolag-20261217",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-17T13:03:27Z",
-"seen": "2026-12-17T13:30:01Z",
-"companies": [
-"Midsummer"
-],
-"kind": "news",
-"cause": "New order",
-"effect": 1,
-"effects": {
-"Midsummer": 1
-}
-},
-{
-"id": "ce249c0a7fd8",
-"title": "John Mattson inleder nytt återköpsprogram på upp till 100 miljoner kronor",
-"url": "https://www.placera.se/telegram/john-mattson-john-mattson-inleder-nytt-aterkopsprogram-pa-upp-till-100-miljoner-kronor-20261217",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-17T13:03:25Z",
-"seen": "2026-12-17T13:30:01Z",
-"companies": [
-"John Mattson"
-],
-"kind": "news",
-"cause": "Dividend or buyback",
-"effect": 0,
-"effects": {
-"John Mattson": 0
-}
 }
 ],
 "ratings": [
@@ -7105,6 +7102,21 @@
 "summary": "SEB raised its Hoist target to 253 kr from 244 kr and still says buy.",
 "source": "Placera (Finwire)",
 "url": "https://www.placera.se/telegram/hoist-finance-seb-hojer-riktkursen-for-hoist-till-253-kronor-244-upprepar-kop-20261218"
+},
+{
+"id": "f45dffb406bc",
+"name": "Lagercrantz B",
+"symbol": "LAGR-B.ST",
+"known": true,
+"firm": "DNB Carnegie",
+"kind": "hold",
+"action": "target_up",
+"rating": "repeats",
+"target": "243 kr",
+"date": "2026-12-18",
+"summary": "DNB Carnegie raised its Lagercrantz target to 243 kr from 242 kr and still says hold. The share is at 236 kr, 3% below the target.",
+"source": "Placera (Finwire)",
+"url": "https://www.placera.se/telegram/lagercrantz-group-dnb-carnegie-hojer-riktkursen-for-lagercrantz-till-243-kronor-242-upprepar-behall-20261218"
 },
 {
 "id": "8077addb1771",
@@ -24602,6 +24614,11 @@
 "hold": 0,
 "sell": 0
 },
+"Lagercrantz B": {
+"buy": 0,
+"hold": 2,
+"sell": 0
+},
 "LVMH": {
 "buy": 0,
 "hold": 1,
@@ -24940,11 +24957,6 @@
 "Addtech B": {
 "buy": 1,
 "hold": 0,
-"sell": 0
-},
-"Lagercrantz B": {
-"buy": 0,
-"hold": 1,
 "sell": 0
 },
 "Paradox": {
