@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-18T18:10:58Z",
+"updated": "2026-12-18T18:15:59Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -7,17 +7,65 @@
 "realtid": "ok 10 from https://www.realtid.se/feed/",
 "affarsvarlden": "HTTPError: HTTP Error 404: Not Found (https://www.affarsvarlden.se/rss)",
 "borsvarlden": "HTTPError: HTTP Error 404: Not Found (https://borsvarlden.com/feed.xml)",
-"gnews-ratings": "ok 10 from https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-ratings": "HTTPError: HTTP Error 429: Too Many Requests (https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv)",
 "gnews-target": "ok 10 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-upgrade": "ok 10 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-cover": "ok 10 from https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-market": "ok 38 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
-"yahoo": "ok 19",
-"fi-insiders": "ok 50",
-"fi-shorts": "ok 331"
+"yahoo": "ok 20"
 },
 "news": [
+{
+"id": "571f41eeb9a5",
+"title": "Citi Cuts Microsoft Stock Target to $650 but Remains Bullish",
+"url": "https://finance.yahoo.com/markets/stocks/articles/citi-cuts-microsoft-stock-target-180901143.html?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-18T18:09:01Z",
+"seen": "2026-12-18T18:15:59Z",
+"companies": [
+"Microsoft"
+],
+"kind": "news",
+"cause": "News",
+"effect": -1,
+"effects": {
+"Microsoft": -1
+}
+},
+{
+"id": "ff26dce36847",
+"title": "MoffettNathanson Flags Growing Risks for Apple Stock in 2027",
+"url": "https://finance.yahoo.com/markets/stocks/articles/moffettnathanson-flags-growing-risks-apple-180752372.html?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-18T18:07:52Z",
+"seen": "2026-12-18T18:15:59Z",
+"companies": [
+"Apple"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Apple": 0
+}
+},
+{
+"id": "933a5b29e9b3",
+"title": "SVARTLISTAR FÖRETAG AV SÄKERHETSSKÄL",
+"url": "https://www.placera.se/telegram/usa-svartlistar-foretag-av-sakerhetsskal-20261218",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-18T17:57:13Z",
+"seen": "2026-12-18T18:15:59Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {}
+},
 {
 "id": "b2fafc73efc5",
 "title": "What's Going On With Nvidia Stock Friday",
@@ -6930,56 +6978,6 @@
 "effect": -1,
 "effects": {
 "Vinci": -1
-}
-},
-{
-"id": "df58c1c23812",
-"title": "SanDisk-aktien möter verkligheten efter sänkt riktkurs med 39 %",
-"url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOVm5qS2ZUNXJjOF9EU0g2VUhEVzRRU3liaEtEMElXZXdCNEZjbTdwQ18yMTl0YUdjRTVfczhUOWF5RnNKQzNIMGE5UmFfNU82RTlqNG9TaVpBZ0xIa0xIWC0yVWpzWGZZRUtSRWJqb2NYak5lR0M0VXRGV0VGcTZmV1pxRFZncVFYUnBjS1Nic2NuT3RzRjQ3azc0T056ZHA1cXc4c28yQjB2QllxT1NPaQ?oc=5",
-"source": "Invezz",
-"sourceId": "gnews-ratings",
-"time": "2026-12-18T09:31:33Z",
-"seen": "2026-12-18T09:37:26Z",
-"companies": [],
-"kind": "news",
-"cause": "Analyst view",
-"effect": -1,
-"effects": {}
-},
-{
-"id": "2545114226bb",
-"title": "Paccar handlas exklusive utdelning i dag",
-"url": "https://www.placera.se/telegram/paccar-paccar-handlas-exklusive-utdelning-i-dag-20261218",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-18T09:31:04Z",
-"seen": "2026-12-18T09:37:26Z",
-"companies": [
-"PACCAR"
-],
-"kind": "news",
-"cause": "Dividend or buyback",
-"effect": 0,
-"effects": {
-"PACCAR": 0
-}
-},
-{
-"id": "422c2461f203",
-"title": "Omnicom handlas exklusive utdelning i dag",
-"url": "https://www.placera.se/telegram/omnicom-group-omnicom-handlas-exklusive-utdelning-i-dag-20261218",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-18T09:31:03Z",
-"seen": "2026-12-18T09:37:26Z",
-"companies": [
-"Omnicom Group"
-],
-"kind": "news",
-"cause": "Dividend or buyback",
-"effect": 0,
-"effects": {
-"Omnicom Group": 0
 }
 }
 ],
