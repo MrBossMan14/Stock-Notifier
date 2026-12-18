@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-18T08:49:54Z",
+"updated": "2026-12-18T08:54:46Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -11,11 +11,45 @@
 "gnews-target": "ok 13 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-upgrade": "ok 11 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-cover": "ok 10 from https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-market": "ok 41 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-market": "ok 39 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
-"yahoo": "ok 20"
+"yahoo": "ok 20",
+"fi-insiders": "TimeoutError: The read operation timed out",
+"fi-shorts": "ok 331"
 },
 "news": [
+{
+"id": "ed1853aabee1",
+"title": "Så mycket höjs pensionerna nästa år",
+"url": "https://www.placera.se/nyheter/sa-mycket-hojs-pensionerna-nasta-ar-2026-12-18",
+"source": "Placera",
+"sourceId": "placera",
+"time": "2026-12-18T08:51:25Z",
+"seen": "2026-12-18T08:54:46Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": 1,
+"effects": {}
+},
+{
+"id": "0a8e58308f68",
+"title": "SB1 sänker riktkursen för Paradox - ser risk för estimatsänkningar",
+"url": "https://www.placera.se/telegram/paradox-interactive-sb1-sanker-riktkursen-for-paradox-ser-risk-for-estimatsankningar-20261218",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-18T08:50:43Z",
+"seen": "2026-12-18T08:54:46Z",
+"companies": [
+"Paradox Interactive"
+],
+"kind": "news",
+"cause": "Analyst view",
+"effect": -1,
+"effects": {
+"Paradox Interactive": -1
+}
+},
 {
 "id": "9ccd598d97e4",
 "title": "Svenska Spel utser Marie Wedin till ny affärsområdeschef för Tur",
@@ -91,6 +125,20 @@
 "effects": {}
 },
 {
+"id": "51938652380e",
+"title": "Ozempicjättens nya spruta godkänd – men förlorade mot rivalen",
+"url": "https://www.realtid.se/bors-finans/ozempicjattens-nya-spruta-godkand-men-forlorade-mot-rivalen/",
+"source": "Realtid (Finwire)",
+"sourceId": "realtid",
+"time": "2026-12-18T08:42:46Z",
+"seen": "2026-12-18T08:54:46Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {}
+},
+{
 "id": "886742088800",
 "title": "SB1 tror fortsatt på SCA trots sänkta prognoser - sänker riktkursen",
 "url": "https://www.placera.se/telegram/sca-sb1-tror-fortsatt-pa-sca-trots-sankta-prognoser-sanker-riktkursen-20261218",
@@ -153,6 +201,66 @@
 "cause": "News",
 "effect": 0,
 "effects": {}
+},
+{
+"id": "b37400db6f9a",
+"title": "NÅGOT UPP FÖR INDUSTRIBOLAG OCH BANKER, OMXS30 +0,3%",
+"url": "https://www.placera.se/telegram/borsen-nagot-upp-for-industribolag-och-banker-omxs30-0-3-20261218",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-18T08:36:47Z",
+"seen": "2026-12-18T08:54:46Z",
+"companies": [
+"Boliden",
+"Fagerhult",
+"SKF B",
+"Dynavox Group",
+"Swedbank A",
+"SCA B",
+"Skistar B",
+"Volvo Car B",
+"NCAB Group",
+"Polygiene",
+"Truecaller B",
+"Grangex",
+"Mycronic"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Boliden": 0,
+"Fagerhult": 0,
+"SKF B": 0,
+"Dynavox Group": 0,
+"Swedbank A": 0,
+"SCA B": 0,
+"Skistar B": 0,
+"Volvo Car B": 0,
+"NCAB Group": 0,
+"Polygiene": 0,
+"Truecaller B": 0,
+"Grangex": 0,
+"Mycronic": 0
+}
+},
+{
+"id": "4ed6eb989cdf",
+"title": "RUSAR EFTER BESKED OM MÖJLIGT NORSKT INVESTERINGSBIDRAG",
+"url": "https://www.placera.se/telegram/grangex-rusar-efter-besked-om-mojligt-norskt-investeringsbidrag-20261218",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-18T08:36:12Z",
+"seen": "2026-12-18T08:54:46Z",
+"companies": [
+"Grangex"
+],
+"kind": "news",
+"cause": "Share move",
+"effect": 1,
+"effects": {
+"Grangex": 1
+}
 },
 {
 "id": "618a3180a488",
@@ -6784,96 +6892,6 @@
 "effect": 0,
 "effects": {
 "Nvidia": 0
-}
-},
-{
-"id": "33fa862673e7",
-"title": "Market Chatter: Microsoft Omits Copilot Paid Seat Count Amid Slowing Growth",
-"url": "https://finance.yahoo.com/markets/stocks/articles/market-chatter-microsoft-omits-copilot-181340287.html?.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-17T18:13:40Z",
-"seen": "2026-12-17T18:38:35Z",
-"companies": [
-"Microsoft"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Microsoft": 0
-}
-},
-{
-"id": "63ec0e649ba2",
-"title": "Could Nvidia be 'dead money' for a while?",
-"url": "https://finance.yahoo.com/video/could-nvidia-be-dead-money-for-a-while-181234305.html?.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-17T18:12:34Z",
-"seen": "2026-12-17T18:23:58Z",
-"companies": [
-"Nvidia"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Nvidia": 0
-}
-},
-{
-"id": "63091bc0e3dd",
-"title": "GE Vernova Rises 5%, Eaton Up 5% as Anthropic Seeks $17 Billion Loan for Nvidia Chips",
-"url": "https://www.tikr.com/blog/ge-vernova-rises-5-eaton-up-5-as-anthropic-seeks-17-billion-loan-for-nvidia-chips?ref=yahoofinance&tlnk=yf-261217-cm2r6cj5&.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-17T18:00:13Z",
-"seen": "2026-12-17T18:19:07Z",
-"companies": [
-"Nvidia"
-],
-"kind": "news",
-"cause": "News",
-"effect": 1,
-"effects": {
-"Nvidia": 1
-}
-},
-{
-"id": "fd09802b42dc",
-"title": "Meta Platforms Stocks Gain 3.4% as AI Spending Fears Ease",
-"url": "https://finance.yahoo.com/markets/stocks/articles/meta-platforms-stocks-gain-3-175536661.html?.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-17T17:55:36Z",
-"seen": "2026-12-17T18:14:03Z",
-"companies": [
-"Meta"
-],
-"kind": "news",
-"cause": "News",
-"effect": 1,
-"effects": {
-"Meta": 1
-}
-},
-{
-"id": "d097104531d4",
-"title": "Forget Oracle: IREN Has More to Lose If Microsoft Keeps Handing Back GPUs",
-"url": "https://www.tikr.com/blog/forget-oracle-iren-has-more-to-lose-if-microsoft-keeps-handing-back-gpus?ref=yahoofinance&tlnk=yf-261217-6ccpp6qf&.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-17T17:53:40Z",
-"seen": "2026-12-17T17:58:58Z",
-"companies": [
-"Microsoft"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Microsoft": 0
 }
 }
 ],
@@ -20027,25 +20045,25 @@
 }
 ],
 "shorts": {
-"Freemelt": {
-"pct": 1.42,
-"date": "2026-12-16",
-"issuer": "Freemelt Holding AB (publ)",
-"prev": 1.53,
+"Lagercrantz B": {
+"pct": 1.5,
+"date": "2026-12-11",
+"issuer": "Lagercrantz Group Aktiebolag",
+"prev": 1.61,
 "changed": "2026-12-18"
 },
-"Nibe Industrier": {
-"pct": 6.26,
+"Vitrolife": {
+"pct": 1.03,
 "date": "2026-12-17",
-"issuer": "NIBE Industrier AB",
-"prev": 6.27,
+"issuer": "Vitrolife AB",
+"prev": 0.87,
 "changed": "2026-12-18"
 },
-"SCA B": {
-"pct": 8.16,
+"Paradox Interactive": {
+"pct": 1.92,
 "date": "2026-12-17",
-"issuer": "Svenska Cellulosa Aktiebolaget SCA",
-"prev": 8.13,
+"issuer": "Paradox Interactive AB (publ)",
+"prev": 1.77,
 "changed": "2026-12-18"
 },
 "SSAB B": {
@@ -20074,6 +20092,13 @@
 "date": "2026-12-17",
 "issuer": "Wihlborgs Fastigheter AB",
 "prev": 2.59,
+"changed": "2026-12-18"
+},
+"Jm": {
+"pct": 11.3,
+"date": "2026-12-17",
+"issuer": "JM AB",
+"prev": 11.2,
 "changed": "2026-12-18"
 },
 "Maha Energy": {
@@ -20181,6 +20206,13 @@
 "prev": 7.11,
 "changed": "2026-12-17"
 },
+"SCA B": {
+"pct": 8.13,
+"date": "2026-12-17",
+"issuer": "Svenska Cellulosa Aktiebolaget SCA",
+"prev": 8.16,
+"changed": "2026-12-18"
+},
 "Avanza Bank": {
 "pct": 5.69,
 "date": "2026-12-17",
@@ -20200,13 +20232,6 @@
 "date": "2026-12-15",
 "issuer": "Coffee Stain Group AB",
 "prev": 1.79,
-"changed": "2026-12-17"
-},
-"Jm": {
-"pct": 11.2,
-"date": "2026-12-16",
-"issuer": "JM AB",
-"prev": 11.31,
 "changed": "2026-12-17"
 },
 "Saab B": {
@@ -20524,6 +20549,13 @@
 "prev": 4.58,
 "changed": "2026-12-17"
 },
+"Nibe Industrier": {
+"pct": 6.27,
+"date": "2026-12-16",
+"issuer": "NIBE Industrier AB",
+"prev": 6.26,
+"changed": "2026-12-18"
+},
 "Hoist Finance": {
 "pct": 1.19,
 "date": "2026-12-16",
@@ -20710,6 +20742,13 @@
 "issuer": "SeaTwirl AB (publ)",
 "prev": 0.45,
 "changed": "2026-12-16"
+},
+"Freemelt": {
+"pct": 1.53,
+"date": "2026-12-16",
+"issuer": "Freemelt Holding AB (publ)",
+"prev": 1.42,
+"changed": "2026-12-18"
 },
 "Epiroc B": {
 "pct": 1.9,
@@ -21059,13 +21098,6 @@
 "prev": 0.96,
 "changed": "2026-12-15"
 },
-"Paradox Interactive": {
-"pct": 1.77,
-"date": "2026-12-14",
-"issuer": "Paradox Interactive AB (publ)",
-"prev": 1.67,
-"changed": "2026-12-15"
-},
 "Addtech B": {
 "pct": 2.42,
 "date": "2026-12-14",
@@ -21130,13 +21162,6 @@
 "date": "2026-12-11",
 "issuer": "Atrium Ljungberg AB",
 "prev": 0.98,
-"changed": "2026-12-14"
-},
-"Lagercrantz B": {
-"pct": 1.61,
-"date": "2026-12-11",
-"issuer": "Lagercrantz Group Aktiebolag",
-"prev": 0.55,
 "changed": "2026-12-14"
 },
 "Fabege": {
@@ -21406,13 +21431,6 @@
 "pct": 0.69,
 "date": "2026-12-07",
 "issuer": "OssDsign AB"
-},
-"Vitrolife": {
-"pct": 0.87,
-"date": "2026-12-07",
-"issuer": "Vitrolife AB",
-"prev": 1.07,
-"changed": "2026-12-14"
 },
 "Atlas Copco A": {
 "pct": 0.7,
@@ -22242,6 +22260,62 @@
 }
 },
 "shortChanges": [
+{
+"id": "4e2e1c049cb5",
+"name": "Freemelt",
+"from": 1.42,
+"to": 1.53,
+"date": "2026-12-16",
+"seen": "2026-12-18T08:54:46Z"
+},
+{
+"id": "6040437ce4e7",
+"name": "Nibe Industrier",
+"from": 6.26,
+"to": 6.27,
+"date": "2026-12-16",
+"seen": "2026-12-18T08:54:46Z"
+},
+{
+"id": "7dc60dd0e881",
+"name": "SCA B",
+"from": 8.16,
+"to": 8.13,
+"date": "2026-12-17",
+"seen": "2026-12-18T08:54:46Z"
+},
+{
+"id": "95ce60496fd6",
+"name": "Jm",
+"from": 11.2,
+"to": 11.3,
+"date": "2026-12-17",
+"seen": "2026-12-18T08:54:46Z"
+},
+{
+"id": "a594dcb59dbf",
+"name": "Paradox Interactive",
+"from": 1.77,
+"to": 1.92,
+"date": "2026-12-17",
+"seen": "2026-12-18T08:54:46Z"
+},
+{
+"id": "0e4d979332a9",
+"name": "Vitrolife",
+"from": 0.87,
+"to": 1.03,
+"date": "2026-12-17",
+"seen": "2026-12-18T08:54:46Z"
+},
+{
+"id": "53f69bd2614e",
+"name": "Lagercrantz B",
+"from": 1.61,
+"to": 1.5,
+"date": "2026-12-11",
+"seen": "2026-12-18T08:54:46Z"
+},
 {
 "id": "51610ea4bab6",
 "name": "Modern Times Mtg",
@@ -24585,62 +24659,6 @@
 "to": 7.56,
 "date": "2026-12-15",
 "seen": "2026-12-17T10:07:58Z"
-},
-{
-"id": "c9b8c0adfc5b",
-"name": "Yubico",
-"from": 2.29,
-"to": 2.15,
-"date": "2026-12-15",
-"seen": "2026-12-17T10:07:58Z"
-},
-{
-"id": "837d59a83bf4",
-"name": "Hacksaw",
-"from": 6.45,
-"to": 6.55,
-"date": "2026-12-16",
-"seen": "2026-12-17T10:07:58Z"
-},
-{
-"id": "f7ebf48d259f",
-"name": "Hufvudstaden A",
-"from": 2.28,
-"to": 2.15,
-"date": "2026-12-16",
-"seen": "2026-12-17T10:07:58Z"
-},
-{
-"id": "8328b57db7e6",
-"name": "Jm",
-"from": 11.29,
-"to": 11.31,
-"date": "2026-12-16",
-"seen": "2026-12-17T10:07:58Z"
-},
-{
-"id": "9c49f2c49b7a",
-"name": "Balder B",
-"from": 3.67,
-"to": 3.57,
-"date": "2026-12-10",
-"seen": "2026-12-17T09:52:59Z"
-},
-{
-"id": "47494fbd0a9b",
-"name": "Vitec Software",
-"from": 4.18,
-"to": 4.08,
-"date": "2026-12-14",
-"seen": "2026-12-17T09:52:59Z"
-},
-{
-"id": "82ce000643ea",
-"name": "Nibe Industrier",
-"from": 6.18,
-"to": 6.17,
-"date": "2026-12-15",
-"seen": "2026-12-17T09:52:59Z"
 }
 ],
 "analystCounts": {
@@ -25280,6 +25298,6 @@
 "sell": 0
 }
 },
-"fiAt": "2026-12-18T08:39:53Z",
+"fiAt": "2026-12-18T08:54:46Z",
 "checked": "2026-12-18T08:00:00Z"
 }
