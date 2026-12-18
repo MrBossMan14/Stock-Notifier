@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-18T09:47:37Z",
+"updated": "2026-12-18T09:52:30Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -13,9 +13,29 @@
 "gnews-cover": "ok 10 from https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-market": "ok 42 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
-"yahoo": "ok 20"
+"yahoo": "ok 19",
+"fi-insiders": "TimeoutError: The read operation timed out",
+"fi-shorts": "ok 331"
 },
 "news": [
+{
+"id": "3e3ccaecd154",
+"title": "BTIG inleder bevakning på Coca-Cola med rekommendationen neutral",
+"url": "https://www.placera.se/telegram/coca-cola-btig-inleder-bevakning-pa-coca-cola-med-rekommendationen-neutral-20261218",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-18T09:50:34Z",
+"seen": "2026-12-18T09:52:30Z",
+"companies": [
+"Coca-Cola"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Coca-Cola": 0
+}
+},
 {
 "id": "3536ea4c507a",
 "title": "KB Components huvudägare delar upp aktieinnehavet i samband med generationsskifte",
@@ -180,6 +200,36 @@
 "effect": 0,
 "effects": {
 "Tesla": 0
+}
+},
+{
+"id": "bd14214197f8",
+"title": "MÅTTLIGA UPPGÅNGAR, NOVO UPP PÅ FDA-BESKED",
+"url": "https://www.placera.se/telegram/europaborser-mattliga-uppgangar-novo-upp-pa-fda-besked-20261218",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-18T09:35:44Z",
+"seen": "2026-12-18T09:52:30Z",
+"companies": [
+"STMicroelectronics N.V. ADR",
+"Infineon Technologies",
+"Stellantis",
+"ASML Holding",
+"Bayer",
+"STMicroelectronics",
+"ASML HOLDING"
+],
+"kind": "news",
+"cause": "Approval or launch",
+"effect": 1,
+"effects": {
+"STMicroelectronics N.V. ADR": 1,
+"Infineon Technologies": 1,
+"Stellantis": 1,
+"ASML Holding": 1,
+"Bayer": 1,
+"STMicroelectronics": 1,
+"ASML HOLDING": 1
 }
 },
 {
@@ -2728,6 +2778,20 @@
 "sourceId": "placera-wire",
 "time": "2026-12-18T07:13:19Z",
 "seen": "2026-12-18T07:51:50Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {}
+},
+{
+"id": "7dc5c1fa3788",
+"title": "Stockholmsbörsen steg på torsdagen",
+"url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE41eEg2Q0VrMzRsNUxLVkRhWGZNajZlbDZWeWdvSloydDJpSmxuYXQ1d28yU3VyV2xrUjdsOFJfUHNsck4zTmYtTHJlcFdlY0Z1T3pLSFB3Y0VFNWRVUXc?oc=5",
+"source": "EFN",
+"sourceId": "gnews-market",
+"time": "2026-12-18T07:13:19Z",
+"seen": "2026-12-18T09:52:30Z",
 "companies": [],
 "kind": "news",
 "cause": "News",
@@ -6734,62 +6798,6 @@
 "effect": -1,
 "effects": {
 "Nike": -1
-}
-},
-{
-"id": "f506c669b472",
-"title": "Meta's Alexandr Wang 'spices' things up with Dune-inspired Muse Video 2 launch",
-"url": "https://finance.yahoo.com/video/metas-alexandr-wang-spices-things-up-with-dune-inspired-muse-video-2-launch-212305415.html?.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-17T21:23:05Z",
-"seen": "2026-12-17T21:32:23Z",
-"companies": [
-"Meta"
-],
-"kind": "news",
-"cause": "Approval or launch",
-"effect": 1,
-"effects": {
-"Meta": 1
-}
-},
-{
-"id": "30d17b5a9905",
-"title": "Nvidia, Anthropic, Micron, Alphabet, Moderna, Accenture, and More Stocks That Explain Today’s Market",
-"url": "https://finance.yahoo.com/m/3c664bdc-c722-34c8-8b0b-8dc8e1a722ef/nvidia%2C-anthropic%2C-micron%2C.html?.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-17T21:22:00Z",
-"seen": "2026-12-17T21:59:43Z",
-"companies": [
-"Nvidia",
-"Alphabet"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Nvidia": 0,
-"Alphabet": 0
-}
-},
-{
-"id": "fc0679bee990",
-"title": "NYC passes Mamdani-backed bill that Amazon said will make it move delivery operations out of the city",
-"url": "https://finance.yahoo.com/technology/article/nyc-passes-mamdani-backed-bill-that-amazon-said-will-make-it-move-delivery-operations-out-of-the-city-212134148.html?.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-17T21:21:34Z",
-"seen": "2026-12-17T21:27:22Z",
-"companies": [
-"Amazon"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Amazon": 0
 }
 }
 ],
@@ -19943,18 +19951,25 @@
 }
 ],
 "shorts": {
+"SCA B": {
+"pct": 8.15,
+"date": "2026-12-17",
+"issuer": "Svenska Cellulosa Aktiebolaget SCA",
+"prev": 8.16,
+"changed": "2026-12-18"
+},
+"Mips": {
+"pct": 9.43,
+"date": "2026-12-17",
+"issuer": "Mips AB",
+"prev": 9.53,
+"changed": "2026-12-18"
+},
 "Raysearch Laboratories": {
 "pct": 7.02,
 "date": "2026-12-17",
 "issuer": "RaySearch Laboratories AB (publ)",
 "prev": 7.12,
-"changed": "2026-12-18"
-},
-"Bonesupport": {
-"pct": 3.22,
-"date": "2026-12-17",
-"issuer": "BONESUPPORT HOLDING AB",
-"prev": 3.1,
 "changed": "2026-12-18"
 },
 "Grangex": {
@@ -19964,13 +19979,6 @@
 "prev": 1.09,
 "changed": "2026-12-18"
 },
-"Freemelt": {
-"pct": 1.42,
-"date": "2026-12-16",
-"issuer": "Freemelt Holding AB (publ)",
-"prev": 1.53,
-"changed": "2026-12-18"
-},
 "Nibe Industrier": {
 "pct": 6.26,
 "date": "2026-12-17",
@@ -19978,25 +19986,11 @@
 "prev": 6.27,
 "changed": "2026-12-18"
 },
-"SCA B": {
-"pct": 8.16,
-"date": "2026-12-17",
-"issuer": "Svenska Cellulosa Aktiebolaget SCA",
-"prev": 8.13,
-"changed": "2026-12-18"
-},
 "SSAB B": {
 "pct": 2.95,
 "date": "2026-12-17",
 "issuer": "SSAB AB",
 "prev": 2.96,
-"changed": "2026-12-18"
-},
-"Castellum": {
-"pct": 7.49,
-"date": "2026-12-17",
-"issuer": "Castellum Aktiebolag",
-"prev": 7.36,
 "changed": "2026-12-18"
 },
 "Wihlborgs Fastigheter": {
@@ -20011,6 +20005,13 @@
 "date": "2026-12-17",
 "issuer": "Modern Times Group MTG AB",
 "prev": 3.27,
+"changed": "2026-12-18"
+},
+"Jm": {
+"pct": 11.3,
+"date": "2026-12-17",
+"issuer": "JM AB",
+"prev": 11.2,
 "changed": "2026-12-18"
 },
 "Maha Energy": {
@@ -20032,6 +20033,13 @@
 "date": "2026-12-17",
 "issuer": "Hemnet Group AB (publ)",
 "prev": 13.53,
+"changed": "2026-12-18"
+},
+"Castellum": {
+"pct": 7.36,
+"date": "2026-12-17",
+"issuer": "Castellum Aktiebolag",
+"prev": 7.49,
 "changed": "2026-12-18"
 },
 "Boliden": {
@@ -20131,13 +20139,6 @@
 "issuer": "Coffee Stain Group AB",
 "prev": 1.79,
 "changed": "2026-12-17"
-},
-"Jm": {
-"pct": 11.2,
-"date": "2026-12-16",
-"issuer": "JM AB",
-"prev": 11.3,
-"changed": "2026-12-18"
 },
 "Saab B": {
 "pct": 1.57,
@@ -20641,6 +20642,13 @@
 "prev": 0.45,
 "changed": "2026-12-16"
 },
+"Freemelt": {
+"pct": 1.53,
+"date": "2026-12-16",
+"issuer": "Freemelt Holding AB (publ)",
+"prev": 1.42,
+"changed": "2026-12-18"
+},
 "Epiroc B": {
 "pct": 1.9,
 "date": "2026-12-15",
@@ -20905,13 +20913,6 @@
 "prev": 0.57,
 "changed": "2026-12-15"
 },
-"Mips": {
-"pct": 9.53,
-"date": "2026-12-14",
-"issuer": "Mips AB",
-"prev": 9.54,
-"changed": "2026-12-15"
-},
 "Apotea": {
 "pct": 2.81,
 "date": "2026-12-14",
@@ -21002,6 +21003,13 @@
 "issuer": "G5 Entertainment AB (publ)",
 "prev": 0.68,
 "changed": "2026-12-15"
+},
+"Bonesupport": {
+"pct": 3.1,
+"date": "2026-12-14",
+"issuer": "BONESUPPORT HOLDING AB",
+"prev": 3.22,
+"changed": "2026-12-18"
 },
 "Rusta": {
 "pct": 0.3,
@@ -22158,6 +22166,54 @@
 }
 },
 "shortChanges": [
+{
+"id": "97aae5a0eb00",
+"name": "Bonesupport",
+"from": 3.22,
+"to": 3.1,
+"date": "2026-12-14",
+"seen": "2026-12-18T09:52:30Z"
+},
+{
+"id": "4e2e1c049cb5",
+"name": "Freemelt",
+"from": 1.42,
+"to": 1.53,
+"date": "2026-12-16",
+"seen": "2026-12-18T09:52:30Z"
+},
+{
+"id": "bb4127d9d2cc",
+"name": "Castellum",
+"from": 7.49,
+"to": 7.36,
+"date": "2026-12-17",
+"seen": "2026-12-18T09:52:30Z"
+},
+{
+"id": "95ce60496fd6",
+"name": "Jm",
+"from": 11.2,
+"to": 11.3,
+"date": "2026-12-17",
+"seen": "2026-12-18T09:52:30Z"
+},
+{
+"id": "fadab70a8cca",
+"name": "Mips",
+"from": 9.53,
+"to": 9.43,
+"date": "2026-12-17",
+"seen": "2026-12-18T09:52:30Z"
+},
+{
+"id": "10de8316a2f8",
+"name": "SCA B",
+"from": 8.16,
+"to": 8.15,
+"date": "2026-12-17",
+"seen": "2026-12-18T09:52:30Z"
+},
 {
 "id": "fe0a9e7dfdfe",
 "name": "Xvivo Perfusion",
@@ -24509,54 +24565,6 @@
 "to": 4.75,
 "date": "2026-12-16",
 "seen": "2026-12-17T10:47:56Z"
-},
-{
-"id": "7949a52241d9",
-"name": "Kinnevik B",
-"from": 6.22,
-"to": 6.03,
-"date": "2026-12-15",
-"seen": "2026-12-17T10:47:56Z"
-},
-{
-"id": "38be8a18ff50",
-"name": "SSAB B",
-"from": 3.06,
-"to": 2.96,
-"date": "2026-12-15",
-"seen": "2026-12-17T10:47:56Z"
-},
-{
-"id": "9b344986c370",
-"name": "Elekta B",
-"from": 15.3,
-"to": 15.39,
-"date": "2026-12-16",
-"seen": "2026-12-17T10:47:56Z"
-},
-{
-"id": "b88a149cf6c5",
-"name": "Jm",
-"from": 11.31,
-"to": 11.29,
-"date": "2026-12-15",
-"seen": "2026-12-17T10:32:39Z"
-},
-{
-"id": "2ba564e19bc5",
-"name": "Balder B",
-"from": 3.57,
-"to": 3.67,
-"date": "2026-12-16",
-"seen": "2026-12-17T10:32:39Z"
-},
-{
-"id": "c8d48dcc9b95",
-"name": "Nibe Industrier",
-"from": 6.17,
-"to": 6.18,
-"date": "2026-12-16",
-"seen": "2026-12-17T10:32:39Z"
 }
 ],
 "analystCounts": {
@@ -25196,6 +25204,6 @@
 "sell": 0
 }
 },
-"fiAt": "2026-12-18T09:37:26Z",
+"fiAt": "2026-12-18T09:52:30Z",
 "checked": "2026-12-18T09:00:00Z"
 }
