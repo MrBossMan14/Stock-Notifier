@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-18T10:02:41Z",
+"updated": "2026-12-18T10:07:32Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -11,11 +11,73 @@
 "gnews-target": "ok 14 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-upgrade": "ok 11 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-cover": "ok 10 from https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-market": "ok 46 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-market": "ok 45 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
-"yahoo": "ok 19"
+"yahoo": "ok 19",
+"fi-insiders": "TimeoutError: The read operation timed out",
+"fi-shorts": "ok 331"
 },
 "news": [
+{
+"id": "0fd168dc4018",
+"title": "ECB:s löneindikator pekar mot avtalade löneökningar på 2,7 procent under 2027",
+"url": "https://www.placera.se/telegram/ecb-s-loneindikator-pekar-mot-avtalade-loneokningar-pa-2-7-procent-under-2027-20261218",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-18T10:05:45Z",
+"seen": "2026-12-18T10:07:32Z",
+"companies": [],
+"kind": "news",
+"cause": "New order",
+"effect": 1,
+"effects": {}
+},
+{
+"id": "a1303da4fea0",
+"title": "Indien räknar med miljardintäkter från statliga aktieförsäljningar och utdelningar",
+"url": "https://www.placera.se/telegram/indien-raknar-med-miljardintakter-fran-statliga-aktieforsaljningar-och-utdelningar-20261218",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-18T10:04:34Z",
+"seen": "2026-12-18T10:07:32Z",
+"companies": [],
+"kind": "news",
+"cause": "Dividend or buyback",
+"effect": 0,
+"effects": {}
+},
+{
+"id": "87e51a0b6429",
+"title": "OMXS30-index på väg mot andra minusveckan på raken",
+"url": "https://www.placera.se/telegram/omxs30-index-pa-vag-mot-andra-minusveckan-pa-raken-20261218",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-18T10:03:30Z",
+"seen": "2026-12-18T10:07:32Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {}
+},
+{
+"id": "9fe185d2fab1",
+"title": "Freja eid tecknar direktavtal med Försvarsmakten – avropsutrymme på 60 miljoner kronor",
+"url": "https://www.placera.se/telegram/freja-eid-freja-eid-tecknar-direktavtal-med-forsvarsmakten-avropsutrymme-pa-60-miljoner-kronor-20261218",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-18T10:03:14Z",
+"seen": "2026-12-18T10:07:32Z",
+"companies": [
+"Freja eID"
+],
+"kind": "news",
+"cause": "New order",
+"effect": 1,
+"effects": {
+"Freja eID": 1
+}
+},
 {
 "id": "a6d0729e284e",
 "title": "Byggproduktionen i EMU sjönk i årstakt i oktober (uppdatering)",
@@ -140,6 +202,42 @@
 "effect": 0,
 "effects": {
 "Tesla": 0
+}
+},
+{
+"id": "1d335d35d2dd",
+"title": "Recruitment picks up in OncoZenge’s phase III study",
+"url": "https://www.placera.se/telegram/oncozenge-recruitment-picks-up-in-oncozenge-s-phase-iii-study-20261218",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-18T09:49:39Z",
+"seen": "2026-12-18T10:07:32Z",
+"companies": [
+"OncoZenge"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"OncoZenge": 0
+}
+},
+{
+"id": "21a4cf1e300c",
+"title": "Rekryteringen tar fart i OncoZenges fas III-studie",
+"url": "https://www.placera.se/telegram/oncozenge-rekryteringen-tar-fart-i-oncozenges-fas-iii-studie-20261218",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-18T09:49:39Z",
+"seen": "2026-12-18T10:07:32Z",
+"companies": [
+"OncoZenge"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"OncoZenge": 0
 }
 },
 {
@@ -1146,15 +1244,11 @@
 "sourceId": "placera-wire",
 "time": "2026-12-18T08:37:48Z",
 "seen": "2026-12-18T08:39:53Z",
-"companies": [
-"Tången Industrikapital"
-],
+"companies": [],
 "kind": "news",
 "cause": "Analyst view",
 "effect": 0,
-"effects": {
-"Tången Industrikapital": 0
-}
+"effects": {}
 },
 {
 "id": "6959a4d08e50",
@@ -6652,114 +6746,6 @@
 "effects": {
 "Microsoft": 0,
 "Meta": 0
-}
-},
-{
-"id": "214f4c7d9e75",
-"title": "Stock Market Today, Dec. 17: Stocks Surge as Nvidia Jumps Nearly 12%. Is Wall Street's AI Sell-Off Over?",
-"url": "https://www.fool.com/coverage/stock-market-today/2026/12/17/stock-market-today-dec-17-stocks-surge-as-nvidia-jumps-nearly-12-is-wall-street-s-ai-sell-off-over/?.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-17T22:54:15Z",
-"seen": "2026-12-17T23:24:22Z",
-"companies": [
-"Nvidia"
-],
-"kind": "news",
-"cause": "Share move",
-"effect": 1,
-"effects": {
-"Nvidia": 1
-}
-},
-{
-"id": "241876175afd",
-"title": "Consumers can expect to pay more for slower deliveries after NYC passes controversial Amazon bill: study",
-"url": "https://nypost.com/2026/12/17/business/consumers-can-expect-to-pay-more-for-slower-deliveries-after-nyc-passes-controversial-amazon-bill/?.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-17T22:50:08Z",
-"seen": "2026-12-17T23:24:22Z",
-"companies": [
-"Amazon"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Amazon": 0
-}
-},
-{
-"id": "fcfd6d9faa83",
-"title": "Prediction: Nvidia Stock Will Be Worth This Much by the End of 2027",
-"url": "https://www.fool.com/investing/2026/12/17/prediction-nvidia-stock-will-be-worth-this-much-by-the-end-of-2027/?.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-17T22:44:01Z",
-"seen": "2026-12-17T23:02:24Z",
-"companies": [
-"Nvidia"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Nvidia": 0
-}
-},
-{
-"id": "ac9190a6a272",
-"title": "Amazon Faces Possible NYC Delivery Overhaul After Council Vote",
-"url": "https://wwd.com/sourcing-journal/logistics/amazon-delivery-protection-act-new-york-city-council-vote-mamdani-1239504731/?.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-17T22:39:40Z",
-"seen": "2026-12-17T23:24:22Z",
-"companies": [
-"Amazon"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Amazon": 0
-}
-},
-{
-"id": "f74162362e03",
-"title": "Elon Musk says owning a Tesla, or any car, will soon be optional",
-"url": "https://www.thestreet.com/investing/stocks/elon-musk-says-owning-a-tesla-or-any-car-will-soon-be-optional?.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-17T22:33:00Z",
-"seen": "2026-12-17T22:47:52Z",
-"companies": [
-"Tesla"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Tesla": 0
-}
-},
-{
-"id": "85bc72cb628a",
-"title": "There’s Only 1 Way Nvidia Gets Back to $5 Trillion. It Has Little to Do With AI.",
-"url": "https://www.fool.com/investing/2026/12/17/there-s-only-1-way-nvidia-gets-back-to-usd5-trillion-it-has-little-to-do-with-ai/?.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-17T22:15:07Z",
-"seen": "2026-12-17T22:29:32Z",
-"companies": [
-"Nvidia"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Nvidia": 0
 }
 }
 ],
@@ -19913,18 +19899,32 @@
 }
 ],
 "shorts": {
-"SCA B": {
-"pct": 8.15,
+"Nibe Industrier": {
+"pct": 6.27,
 "date": "2026-12-17",
-"issuer": "Svenska Cellulosa Aktiebolaget SCA",
-"prev": 8.16,
+"issuer": "NIBE Industrier AB",
+"prev": 6.26,
 "changed": "2026-12-18"
 },
-"Mips": {
-"pct": 9.43,
+"Volvo A": {
+"pct": 1.04,
 "date": "2026-12-17",
-"issuer": "Mips AB",
-"prev": 9.53,
+"issuer": "Aktiebolaget Volvo",
+"prev": 0.94,
+"changed": "2026-12-18"
+},
+"Tobii": {
+"pct": 3.83,
+"date": "2026-12-17",
+"issuer": "Tobii AB",
+"prev": 3.93,
+"changed": "2026-12-18"
+},
+"Ericsson B": {
+"pct": 2.37,
+"date": "2026-12-17",
+"issuer": "Telefonaktiebolaget LM Ericsson",
+"prev": 2.4,
 "changed": "2026-12-18"
 },
 "Raysearch Laboratories": {
@@ -19934,6 +19934,13 @@
 "prev": 7.12,
 "changed": "2026-12-18"
 },
+"Bonesupport": {
+"pct": 3.22,
+"date": "2026-12-17",
+"issuer": "BONESUPPORT HOLDING AB",
+"prev": 3.1,
+"changed": "2026-12-18"
+},
 "Grangex": {
 "pct": 1.32,
 "date": "2026-12-18",
@@ -19941,11 +19948,46 @@
 "prev": 1.09,
 "changed": "2026-12-18"
 },
-"Nibe Industrier": {
-"pct": 6.26,
+"AAK": {
+"pct": 7.59,
+"date": "2026-12-16",
+"issuer": "AAK AB (publ)",
+"prev": 7.71,
+"changed": "2026-12-17"
+},
+"Lagercrantz B": {
+"pct": 1.5,
+"date": "2026-12-11",
+"issuer": "Lagercrantz Group Aktiebolag",
+"prev": 1.61,
+"changed": "2026-12-18"
+},
+"Vitrolife": {
+"pct": 1.03,
 "date": "2026-12-17",
-"issuer": "NIBE Industrier AB",
-"prev": 6.27,
+"issuer": "Vitrolife AB",
+"prev": 0.87,
+"changed": "2026-12-18"
+},
+"Paradox Interactive": {
+"pct": 1.92,
+"date": "2026-12-17",
+"issuer": "Paradox Interactive AB (publ)",
+"prev": 1.77,
+"changed": "2026-12-18"
+},
+"Freemelt": {
+"pct": 1.42,
+"date": "2026-12-16",
+"issuer": "Freemelt Holding AB (publ)",
+"prev": 1.53,
+"changed": "2026-12-18"
+},
+"SCA B": {
+"pct": 8.16,
+"date": "2026-12-17",
+"issuer": "Svenska Cellulosa Aktiebolaget SCA",
+"prev": 8.15,
 "changed": "2026-12-18"
 },
 "SSAB B": {
@@ -19955,25 +19997,25 @@
 "prev": 2.96,
 "changed": "2026-12-18"
 },
+"Castellum": {
+"pct": 7.49,
+"date": "2026-12-17",
+"issuer": "Castellum Aktiebolag",
+"prev": 7.36,
+"changed": "2026-12-18"
+},
+"Gapwaves": {
+"pct": 0.78,
+"date": "2026-12-17",
+"issuer": "Gapwaves AB",
+"prev": 0.71,
+"changed": "2026-12-18"
+},
 "Wihlborgs Fastigheter": {
 "pct": 2.69,
 "date": "2026-12-17",
 "issuer": "Wihlborgs Fastigheter AB",
 "prev": 2.59,
-"changed": "2026-12-18"
-},
-"Modern Times Mtg": {
-"pct": 3.37,
-"date": "2026-12-17",
-"issuer": "Modern Times Group MTG AB",
-"prev": 3.27,
-"changed": "2026-12-18"
-},
-"Jm": {
-"pct": 11.3,
-"date": "2026-12-17",
-"issuer": "JM AB",
-"prev": 11.2,
 "changed": "2026-12-18"
 },
 "Maha Energy": {
@@ -19995,13 +20037,6 @@
 "date": "2026-12-17",
 "issuer": "Hemnet Group AB (publ)",
 "prev": 13.53,
-"changed": "2026-12-18"
-},
-"Castellum": {
-"pct": 7.36,
-"date": "2026-12-17",
-"issuer": "Castellum Aktiebolag",
-"prev": 7.49,
 "changed": "2026-12-18"
 },
 "Boliden": {
@@ -20053,13 +20088,6 @@
 "prev": 4.75,
 "changed": "2026-12-18"
 },
-"Ericsson B": {
-"pct": 2.4,
-"date": "2026-12-16",
-"issuer": "Telefonaktiebolaget LM Ericsson",
-"prev": 2.5,
-"changed": "2026-12-18"
-},
 "Assa Abloy B": {
 "pct": 0.85,
 "date": "2026-12-15",
@@ -20101,6 +20129,13 @@
 "issuer": "Coffee Stain Group AB",
 "prev": 1.79,
 "changed": "2026-12-17"
+},
+"Jm": {
+"pct": 11.2,
+"date": "2026-12-16",
+"issuer": "JM AB",
+"prev": 11.3,
+"changed": "2026-12-18"
 },
 "Saab B": {
 "pct": 1.57,
@@ -20151,13 +20186,6 @@
 "prev": 2.16,
 "changed": "2026-12-17"
 },
-"Gapwaves": {
-"pct": 0.71,
-"date": "2026-12-16",
-"issuer": "Gapwaves AB",
-"prev": 0.78,
-"changed": "2026-12-18"
-},
 "Logistea B": {
 "pct": 1.74,
 "date": "2026-12-16",
@@ -20184,13 +20212,6 @@
 "date": "2026-12-16",
 "issuer": "CANTARGIA AB",
 "prev": 1.86,
-"changed": "2026-12-17"
-},
-"AAK": {
-"pct": 7.59,
-"date": "2026-12-16",
-"issuer": "AAK AB (publ)",
-"prev": 7.71,
 "changed": "2026-12-17"
 },
 "Skf Vertevo": {
@@ -20576,6 +20597,13 @@
 "prev": 8.09,
 "changed": "2026-12-17"
 },
+"Modern Times Mtg": {
+"pct": 3.27,
+"date": "2026-12-16",
+"issuer": "Modern Times Group MTG AB",
+"prev": 3.37,
+"changed": "2026-12-18"
+},
 "Vnv Global": {
 "pct": 0.59,
 "date": "2026-12-16",
@@ -20603,13 +20631,6 @@
 "issuer": "SeaTwirl AB (publ)",
 "prev": 0.45,
 "changed": "2026-12-16"
-},
-"Freemelt": {
-"pct": 1.53,
-"date": "2026-12-16",
-"issuer": "Freemelt Holding AB (publ)",
-"prev": 1.42,
-"changed": "2026-12-18"
 },
 "Epiroc B": {
 "pct": 1.9,
@@ -20828,13 +20849,6 @@
 "prev": 9.51,
 "changed": "2026-12-16"
 },
-"Tobii": {
-"pct": 3.93,
-"date": "2026-12-15",
-"issuer": "Tobii AB",
-"prev": 3.94,
-"changed": "2026-12-16"
-},
 "Clavister": {
 "pct": 0.49,
 "date": "2026-12-15",
@@ -20874,6 +20888,13 @@
 "issuer": "NP3 Fastigheter AB",
 "prev": 0.57,
 "changed": "2026-12-15"
+},
+"Mips": {
+"pct": 9.53,
+"date": "2026-12-14",
+"issuer": "Mips AB",
+"prev": 9.43,
+"changed": "2026-12-18"
 },
 "Apotea": {
 "pct": 2.81,
@@ -20945,13 +20966,6 @@
 "prev": 0.96,
 "changed": "2026-12-15"
 },
-"Paradox Interactive": {
-"pct": 1.77,
-"date": "2026-12-14",
-"issuer": "Paradox Interactive AB (publ)",
-"prev": 1.92,
-"changed": "2026-12-18"
-},
 "Addtech B": {
 "pct": 2.42,
 "date": "2026-12-14",
@@ -20965,13 +20979,6 @@
 "issuer": "G5 Entertainment AB (publ)",
 "prev": 0.68,
 "changed": "2026-12-15"
-},
-"Bonesupport": {
-"pct": 3.1,
-"date": "2026-12-14",
-"issuer": "BONESUPPORT HOLDING AB",
-"prev": 3.22,
-"changed": "2026-12-18"
 },
 "Rusta": {
 "pct": 0.3,
@@ -21017,13 +21024,6 @@
 "issuer": "Atrium Ljungberg AB",
 "prev": 0.98,
 "changed": "2026-12-14"
-},
-"Lagercrantz B": {
-"pct": 1.61,
-"date": "2026-12-11",
-"issuer": "Lagercrantz Group Aktiebolag",
-"prev": 1.5,
-"changed": "2026-12-18"
 },
 "Fabege": {
 "pct": 1.68,
@@ -21292,13 +21292,6 @@
 "pct": 0.69,
 "date": "2026-12-07",
 "issuer": "OssDsign AB"
-},
-"Vitrolife": {
-"pct": 0.87,
-"date": "2026-12-07",
-"issuer": "Vitrolife AB",
-"prev": 1.03,
-"changed": "2026-12-18"
 },
 "Atlas Copco A": {
 "pct": 0.7,
@@ -21652,13 +21645,6 @@
 "date": "2026-11-20",
 "issuer": "BHG Group AB",
 "prev": 5.11,
-"changed": "2026-12-14"
-},
-"Volvo A": {
-"pct": 0.94,
-"date": "2026-11-20",
-"issuer": "Aktiebolaget Volvo",
-"prev": 0.9,
 "changed": "2026-12-14"
 },
 "Lindab International": {
@@ -22128,6 +22114,126 @@
 }
 },
 "shortChanges": [
+{
+"id": "f1ead8c6bd77",
+"name": "Mips",
+"from": 9.43,
+"to": 9.53,
+"date": "2026-12-14",
+"seen": "2026-12-18T10:07:32Z"
+},
+{
+"id": "51610ea4bab6",
+"name": "Modern Times Mtg",
+"from": 3.37,
+"to": 3.27,
+"date": "2026-12-16",
+"seen": "2026-12-18T10:07:32Z"
+},
+{
+"id": "29ac831f2ebe",
+"name": "Jm",
+"from": 11.3,
+"to": 11.2,
+"date": "2026-12-16",
+"seen": "2026-12-18T10:07:32Z"
+},
+{
+"id": "0de6791a0c5d",
+"name": "Gapwaves",
+"from": 0.71,
+"to": 0.78,
+"date": "2026-12-17",
+"seen": "2026-12-18T10:07:32Z"
+},
+{
+"id": "1560c8354f56",
+"name": "Castellum",
+"from": 7.36,
+"to": 7.49,
+"date": "2026-12-17",
+"seen": "2026-12-18T10:07:32Z"
+},
+{
+"id": "98861e75dd7c",
+"name": "SCA B",
+"from": 8.15,
+"to": 8.16,
+"date": "2026-12-17",
+"seen": "2026-12-18T10:07:32Z"
+},
+{
+"id": "f05f8334ee50",
+"name": "Freemelt",
+"from": 1.53,
+"to": 1.42,
+"date": "2026-12-16",
+"seen": "2026-12-18T10:07:32Z"
+},
+{
+"id": "a594dcb59dbf",
+"name": "Paradox Interactive",
+"from": 1.77,
+"to": 1.92,
+"date": "2026-12-17",
+"seen": "2026-12-18T10:07:32Z"
+},
+{
+"id": "0e4d979332a9",
+"name": "Vitrolife",
+"from": 0.87,
+"to": 1.03,
+"date": "2026-12-17",
+"seen": "2026-12-18T10:07:32Z"
+},
+{
+"id": "53f69bd2614e",
+"name": "Lagercrantz B",
+"from": 1.61,
+"to": 1.5,
+"date": "2026-12-11",
+"seen": "2026-12-18T10:07:32Z"
+},
+{
+"id": "f0a0dd0c5a7d",
+"name": "Bonesupport",
+"from": 3.1,
+"to": 3.22,
+"date": "2026-12-17",
+"seen": "2026-12-18T10:07:32Z"
+},
+{
+"id": "1011c272f1d7",
+"name": "Ericsson B",
+"from": 2.4,
+"to": 2.37,
+"date": "2026-12-17",
+"seen": "2026-12-18T10:07:32Z"
+},
+{
+"id": "560c8a8bd386",
+"name": "Tobii",
+"from": 3.93,
+"to": 3.83,
+"date": "2026-12-17",
+"seen": "2026-12-18T10:07:32Z"
+},
+{
+"id": "2f9bc4e6ad45",
+"name": "Volvo A",
+"from": 0.94,
+"to": 1.04,
+"date": "2026-12-17",
+"seen": "2026-12-18T10:07:32Z"
+},
+{
+"id": "cd1babfe9a80",
+"name": "Nibe Industrier",
+"from": 6.26,
+"to": 6.27,
+"date": "2026-12-17",
+"seen": "2026-12-18T10:07:32Z"
+},
 {
 "id": "97aae5a0eb00",
 "name": "Bonesupport",
@@ -24407,126 +24513,6 @@
 "to": 7.31,
 "date": "2026-12-16",
 "seen": "2026-12-17T11:02:59Z"
-},
-{
-"id": "4555f93294ec",
-"name": "International Petroleum Corporation",
-"from": 1.27,
-"to": 1.28,
-"date": "2026-12-16",
-"seen": "2026-12-17T11:02:59Z"
-},
-{
-"id": "8328b57db7e6",
-"name": "Jm",
-"from": 11.29,
-"to": 11.31,
-"date": "2026-12-16",
-"seen": "2026-12-17T11:02:59Z"
-},
-{
-"id": "0aa041265414",
-"name": "Asmodee",
-"from": 0.31,
-"to": 0.45,
-"date": "2026-12-16",
-"seen": "2026-12-17T11:02:59Z"
-},
-{
-"id": "e7791b6f1660",
-"name": "Vitec Software",
-"from": 4.18,
-"to": 4.3,
-"date": "2026-12-16",
-"seen": "2026-12-17T11:02:59Z"
-},
-{
-"id": "617a92a48369",
-"name": "Ambea",
-"from": 1.2,
-"to": 1.29,
-"date": "2026-12-16",
-"seen": "2026-12-17T11:02:59Z"
-},
-{
-"id": "968c115cc5ca",
-"name": "Bioinvent International",
-"from": 2.98,
-"to": 3.05,
-"date": "2026-12-16",
-"seen": "2026-12-17T11:02:59Z"
-},
-{
-"id": "20a9d9367a0f",
-"name": "Catena",
-"from": 3.3,
-"to": 3.2,
-"date": "2026-12-14",
-"seen": "2026-12-17T11:02:59Z"
-},
-{
-"id": "0b3100723728",
-"name": "Essity B",
-"from": 4.38,
-"to": 4.29,
-"date": "2026-12-16",
-"seen": "2026-12-17T11:02:59Z"
-},
-{
-"id": "c2d0e4064d9d",
-"name": "International Petroleum Corporation",
-"from": 1.28,
-"to": 1.27,
-"date": "2026-12-02",
-"seen": "2026-12-17T10:47:56Z"
-},
-{
-"id": "e8f1e79f92ae",
-"name": "Asmodee",
-"from": 0.45,
-"to": 0.31,
-"date": "2026-12-14",
-"seen": "2026-12-17T10:47:56Z"
-},
-{
-"id": "c30d5166c598",
-"name": "Essity B",
-"from": 4.19,
-"to": 4.38,
-"date": "2026-12-15",
-"seen": "2026-12-17T10:47:56Z"
-},
-{
-"id": "5884c40d185d",
-"name": "Embracer B",
-"from": 7.31,
-"to": 7.41,
-"date": "2026-12-15",
-"seen": "2026-12-17T10:47:56Z"
-},
-{
-"id": "136b8da36d31",
-"name": "Cynca Nordic",
-"from": 2.95,
-"to": 2.94,
-"date": "2026-12-16",
-"seen": "2026-12-17T10:47:56Z"
-},
-{
-"id": "c4c573f342c4",
-"name": "Castellum",
-"from": 7.23,
-"to": 7.33,
-"date": "2026-12-16",
-"seen": "2026-12-17T10:47:56Z"
-},
-{
-"id": "a77fd7e62c23",
-"name": "Hansa Biopharma",
-"from": 4.63,
-"to": 4.75,
-"date": "2026-12-16",
-"seen": "2026-12-17T10:47:56Z"
 }
 ],
 "analystCounts": {
@@ -25166,6 +25152,6 @@
 "sell": 0
 }
 },
-"fiAt": "2026-12-18T09:52:30Z",
+"fiAt": "2026-12-18T10:07:32Z",
 "checked": "2026-12-18T10:00:00Z"
 }
