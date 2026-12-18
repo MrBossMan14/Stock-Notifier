@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-18T05:41:19Z",
+"updated": "2026-12-18T05:46:09Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -9,13 +9,67 @@
 "borsvarlden": "HTTPError: HTTP Error 404: Not Found (https://borsvarlden.com/feed.xml)",
 "gnews-ratings": "ok 10 from https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-target": "ok 10 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-upgrade": "ok 9 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-upgrade": "ok 8 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-cover": "ok 10 from https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-market": "ok 37 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
-"yahoo": "ok 20"
+"yahoo": "ok 20",
+"fi-insiders": "ok 50",
+"fi-shorts": "ok 331"
 },
 "news": [
+{
+"id": "42e975e3587c",
+"title": "Anthropic lanserar nya röstfunktioner för Claude",
+"url": "https://www.placera.se/telegram/anthropic-anthropic-lanserar-nya-rostfunktioner-for-claude-20261218",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-18T05:44:34Z",
+"seen": "2026-12-18T05:46:09Z",
+"companies": [
+"Anthropic",
+"Anthropic PBC"
+],
+"kind": "news",
+"cause": "Approval or launch",
+"effect": 1,
+"effects": {
+"Anthropic": 1,
+"Anthropic PBC": 1
+}
+},
+{
+"id": "e0ba83f31054",
+"title": "Hushållen planerar en billigare jul och ökat sparande 2027",
+"url": "https://www.placera.se/telegram/hushallen-planerar-en-billigare-jul-och-okat-sparande-2027-swedbank-20261218",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-18T05:43:06Z",
+"seen": "2026-12-18T05:46:09Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {}
+},
+{
+"id": "acf8c7e821cc",
+"title": "VAT Group ökar investeringarna för att möta tillväxt inom halvledarindustrin",
+"url": "https://www.placera.se/telegram/vat-group-vat-group-okar-investeringarna-for-att-mota-tillvaxt-inom-halvledarindustrin-20261218",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-18T05:40:45Z",
+"seen": "2026-12-18T05:46:09Z",
+"companies": [
+"VAT Group AG"
+],
+"kind": "news",
+"cause": "News",
+"effect": 1,
+"effects": {
+"VAT Group AG": 1
+}
+},
 {
 "id": "1272961e57ac",
 "title": "Storägaren Linc tackar nej till budet på Egetis Therapeutics – Di",
@@ -179,6 +233,24 @@
 "effects": {
 "Micron": 1,
 "Micron Technology": 1
+}
+},
+{
+"id": "74fbbb651abb",
+"title": "JUSTERAT RES 39:93 USD/AKTIE 1 KV (EST 38:44)(OMS)",
+"url": "https://www.placera.se/telegram/micron-justerat-res-39-93-usd-aktie-1-kv-est-38-44-oms-20261218",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-18T05:27:45Z",
+"seen": "2026-12-18T05:46:09Z",
+"companies": [
+"AMD"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"AMD": 0
 }
 },
 {
@@ -638,6 +710,24 @@
 "sourceId": "yahoo",
 "time": "2026-12-18T04:51:13Z",
 "seen": "2026-12-18T05:07:19Z",
+"companies": [
+"Nvidia"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Nvidia": 0
+}
+},
+{
+"id": "5da23344011a",
+"title": "Nvidia Options Went Wild During Howard Lutnick’s Senate Grilling and One Seller Collected $13 Million: Report",
+"url": "https://finance.yahoo.com/markets/options/articles/nvidia-options-went-wild-during-043546698.html?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-18T04:35:46Z",
+"seen": "2026-12-18T05:46:09Z",
 "companies": [
 "Nvidia"
 ],
@@ -6936,96 +7026,6 @@
 "effect": 0,
 "effects": {
 "Alphabet": 0
-}
-},
-{
-"id": "cb4e26fefd29",
-"title": "Handelsbanken Fonder går över 5 procent i Cellavision",
-"url": "https://www.placera.se/telegram/cellavision-handelsbanken-fonder-gar-over-5-procent-i-cellavision-20261217",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-17T13:13:57Z",
-"seen": "2026-12-17T13:30:01Z",
-"companies": [
-"Handelsbanken A",
-"Cellavision"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Handelsbanken A": 0,
-"Cellavision": 0
-}
-},
-{
-"id": "2a71b6b7f612",
-"title": "Midsummer får order för solcellsfabrik i Indonesien - värde 18,4 miljoner euro",
-"url": "https://www.placera.se/telegram/midsummer-midsummer-far-order-for-solcellsfabrik-i-indonesien-varde-18-4-miljoner-euro-20261217",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-17T13:10:13Z",
-"seen": "2026-12-17T13:30:01Z",
-"companies": [
-"Midsummer"
-],
-"kind": "news",
-"cause": "New order",
-"effect": 1,
-"effects": {
-"Midsummer": 1
-}
-},
-{
-"id": "1667341a90f8",
-"title": "Amerikanska förhandeln: Moderna stiger mest bland S&P 500-aktierna",
-"url": "https://www.placera.se/telegram/amerikanska-forhandeln-moderna-stiger-mest-bland-s-p-500-aktierna-20261217",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-17T13:09:21Z",
-"seen": "2026-12-17T13:30:01Z",
-"companies": [
-"Moderna"
-],
-"kind": "news",
-"cause": "Share move",
-"effect": 1,
-"effects": {
-"Moderna": 1
-}
-},
-{
-"id": "1924b05af1f2",
-"title": "Amerikanska förhandeln: Arm bland de mest stigande Nasdaq 100-aktierna",
-"url": "https://www.placera.se/telegram/amerikanska-forhandeln-arm-bland-de-mest-stigande-nasdaq-100-aktierna-20261217",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-17T13:09:07Z",
-"seen": "2026-12-17T13:30:01Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {}
-},
-{
-"id": "30674868ad5c",
-"title": "Viaplay förlänger rättigheterna till UFC till 2029",
-"url": "https://www.placera.se/telegram/viaplay-group-viaplay-forlanger-rattigheterna-till-ufc-till-2029-20261217",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-17T13:08:10Z",
-"seen": "2026-12-17T13:30:01Z",
-"companies": [
-"Viaplay B",
-"Viaplay Group A"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Viaplay B": 0,
-"Viaplay Group A": 0
 }
 }
 ],
@@ -24977,6 +24977,6 @@
 "sell": 0
 }
 },
-"fiAt": "2026-12-18T05:31:27Z",
+"fiAt": "2026-12-18T05:46:09Z",
 "checked": "2026-12-18T05:00:00Z"
 }
