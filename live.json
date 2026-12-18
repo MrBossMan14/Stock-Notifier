@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-18T04:00:20Z",
+"updated": "2026-12-18T04:05:10Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -7,15 +7,31 @@
 "realtid": "ok 10 from https://www.realtid.se/feed/",
 "affarsvarlden": "HTTPError: HTTP Error 404: Not Found (https://www.affarsvarlden.se/rss)",
 "borsvarlden": "HTTPError: HTTP Error 404: Not Found (https://borsvarlden.com/feed.xml)",
-"gnews-ratings": "ok 9 from https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-ratings": "ok 10 from https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-target": "ok 10 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-upgrade": "ok 8 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-cover": "ok 10 from https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-market": "ok 39 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-market": "ok 40 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
-"yahoo": "ok 20"
+"yahoo": "ok 20",
+"fi-insiders": "ok 50",
+"fi-shorts": "ok 331"
 },
 "news": [
+{
+"id": "e281ac3bc0e6",
+"title": "Detta händer fredag 18 december",
+"url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9DYzNuOFFnNVZ3RE9tSkxVdlVrYTN2V3pOczJtSmFvYi1BZHI1RHFCQl9wdG5IaVk4ZlZZV1MxUVpZY2E5aVJRa2VmZzR3TllYcmZpSlluc21Ja3dPeTZoOEU2akNuMFdNSlgxMER3?oc=5",
+"source": "DI",
+"sourceId": "gnews-market",
+"time": "2026-12-18T04:00:00Z",
+"seen": "2026-12-18T04:05:10Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {}
+},
 {
 "id": "2322ead3d841",
 "title": "Prediction: A $5,000 Investment in Nvidia Now Will Be Worth This Much by the End of 2027",
@@ -875,6 +891,7 @@
 "Moderna",
 "Anthropic",
 "ASML HOLDING",
+"AMD",
 "Anthropic PBC",
 "SpaceX",
 "Micron Technology",
@@ -893,6 +910,7 @@
 "Moderna": 1,
 "Anthropic": 1,
 "ASML HOLDING": 1,
+"AMD": 1,
 "Anthropic PBC": 1,
 "SpaceX": 1,
 "Micron Technology": 1,
@@ -980,11 +998,15 @@
 "sourceId": "placera-wire",
 "time": "2026-12-17T21:02:43Z",
 "seen": "2026-12-17T21:22:32Z",
-"companies": [],
+"companies": [
+"AMD"
+],
 "kind": "news",
 "cause": "News",
 "effect": 0,
-"effects": {}
+"effects": {
+"AMD": 0
+}
 },
 {
 "id": "85b25735c107",
@@ -1494,11 +1516,15 @@
 "sourceId": "placera-wire",
 "time": "2026-12-17T19:13:20Z",
 "seen": "2026-12-17T19:34:35Z",
-"companies": [],
+"companies": [
+"Nvidia"
+],
 "kind": "news",
 "cause": "News",
 "effect": 0,
-"effects": {}
+"effects": {
+"Nvidia": 0
+}
 },
 {
 "id": "33e8bdbc17e7",
@@ -1567,13 +1593,31 @@
 "time": "2026-12-17T18:56:05Z",
 "seen": "2026-12-17T19:34:35Z",
 "companies": [
-"Nvidia"
+"Nvidia",
+"Merck \\u0026 Co",
+"Broadcom",
+"SpaceX",
+"Accenture",
+"Wells Fargo",
+"ASML Holding",
+"Wells Fargo \\u0026 Co L Pref",
+"Moderna",
+"ASML HOLDING"
 ],
 "kind": "news",
 "cause": "Share move",
 "effect": 1,
 "effects": {
-"Nvidia": 1
+"Nvidia": 1,
+"Merck \\u0026 Co": 1,
+"Broadcom": 1,
+"SpaceX": 1,
+"Accenture": 1,
+"Wells Fargo": 1,
+"ASML Holding": 1,
+"Wells Fargo \\u0026 Co L Pref": 1,
+"Moderna": 1,
+"ASML HOLDING": 1
 }
 },
 {
@@ -1746,11 +1790,17 @@
 "sourceId": "placera-wire",
 "time": "2026-12-17T18:16:52Z",
 "seen": "2026-12-17T18:38:35Z",
-"companies": [],
+"companies": [
+"Anthropic",
+"Anthropic PBC"
+],
 "kind": "news",
 "cause": "Approval or launch",
 "effect": 1,
-"effects": {}
+"effects": {
+"Anthropic": 1,
+"Anthropic PBC": 1
+}
 },
 {
 "id": "6a7b28fe0e52",
@@ -1960,11 +2010,15 @@
 "sourceId": "placera-wire",
 "time": "2026-12-17T17:31:57Z",
 "seen": "2026-12-17T17:58:58Z",
-"companies": [],
+"companies": [
+"Securitas B"
+],
 "kind": "news",
 "cause": "News",
 "effect": 0,
-"effects": {}
+"effects": {
+"Securitas B": 0
+}
 },
 {
 "id": "795c25fa60de",
@@ -2313,7 +2367,9 @@
 "companies": [
 "STMicroelectronics N.V. ADR",
 "Infineon Technologies",
-"STMicroelectronics"
+"ASML Holding",
+"STMicroelectronics",
+"ASML HOLDING"
 ],
 "kind": "news",
 "cause": "News",
@@ -2321,7 +2377,9 @@
 "effects": {
 "STMicroelectronics N.V. ADR": 1,
 "Infineon Technologies": 1,
-"STMicroelectronics": 1
+"ASML Holding": 1,
+"STMicroelectronics": 1,
+"ASML HOLDING": 1
 }
 },
 {
@@ -2811,11 +2869,15 @@
 "sourceId": "placera-wire",
 "time": "2026-12-17T15:51:36Z",
 "seen": "2026-12-17T16:09:31Z",
-"companies": [],
+"companies": [
+"Nvidia"
+],
 "kind": "news",
 "cause": "Legal or probe",
 "effect": -1,
-"effects": {}
+"effects": {
+"Nvidia": -1
+}
 },
 {
 "id": "35fb7bf62d13",
@@ -6979,20 +7041,6 @@
 "Alphabet Pref B": 1,
 "Alphabet Pref A": 1
 }
-},
-{
-"id": "a6b9decc26bb",
-"title": "Bank of England lämnar styrräntan oväntat oförändrad på 4,00 procent – splittrad direktion (uppdatering)",
-"url": "https://www.placera.se/telegram/bank-of-england-lamnar-styrrantan-ovantat-oforandrad-pa-4-00-procent-splittrad-direktion-uppdatering-20261217",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-17T12:07:04Z",
-"seen": "2026-12-17T12:10:26Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {}
 }
 ],
 "ratings": [
@@ -19621,6 +19669,13 @@
 }
 ],
 "shorts": {
+"Inwido": {
+"pct": 1.64,
+"date": "2026-12-07",
+"issuer": "Inwido AB (publ)",
+"prev": 1.74,
+"changed": "2026-12-18"
+},
 "Hansa Biopharma": {
 "pct": 4.57,
 "date": "2026-12-16",
@@ -20644,13 +20699,6 @@
 "date": "2026-12-14",
 "issuer": "Meren Energy Inc.",
 "prev": 0.96,
-"changed": "2026-12-15"
-},
-"Inwido": {
-"pct": 1.74,
-"date": "2026-12-07",
-"issuer": "Inwido AB (publ)",
-"prev": 1.84,
 "changed": "2026-12-15"
 },
 "Paradox Interactive": {
@@ -21836,6 +21884,14 @@
 }
 },
 "shortChanges": [
+{
+"id": "f415d8833593",
+"name": "Inwido",
+"from": 1.74,
+"to": 1.64,
+"date": "2026-12-07",
+"seen": "2026-12-18T04:05:10Z"
+},
 {
 "id": "7bb6f1ea8718",
 "name": "Assa Abloy B",
@@ -24227,14 +24283,6 @@
 "to": 11.29,
 "date": "2026-12-15",
 "seen": "2026-12-17T08:03:46Z"
-},
-{
-"id": "6d69aee6cabe",
-"name": "Hanza",
-"from": 1.41,
-"to": 1.3,
-"date": "2026-12-08",
-"seen": "2026-12-17T07:48:51Z"
 }
 ],
 "analystCounts": {
@@ -24819,6 +24867,6 @@
 "sell": 0
 }
 },
-"fiAt": "2026-12-18T03:50:30Z",
+"fiAt": "2026-12-18T04:05:10Z",
 "checked": "2026-12-18T04:00:00Z"
 }
