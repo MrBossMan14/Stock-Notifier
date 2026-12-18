@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-18T08:39:53Z",
+"updated": "2026-12-18T08:45:01Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -11,13 +11,43 @@
 "gnews-target": "ok 13 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-upgrade": "ok 11 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-cover": "ok 10 from https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-market": "ok 37 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-market": "ok 38 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
-"yahoo": "ok 20",
-"fi-insiders": "ok 50",
-"fi-shorts": "ok 331"
+"yahoo": "ok 20"
 },
 "news": [
+{
+"id": "886742088800",
+"title": "SB1 tror fortsatt på SCA trots sänkta prognoser - sänker riktkursen",
+"url": "https://www.placera.se/telegram/sca-sb1-tror-fortsatt-pa-sca-trots-sankta-prognoser-sanker-riktkursen-20261218",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-18T08:40:35Z",
+"seen": "2026-12-18T08:45:01Z",
+"companies": [
+"SCA B"
+],
+"kind": "news",
+"cause": "Analyst view",
+"effect": -1,
+"effects": {
+"SCA B": -1
+}
+},
+{
+"id": "a382167c4061",
+"title": "ECB-toppar: Oron för inflationen sprider sig",
+"url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE01VW9mdUZnWE8zNTZudE1BWTYtVVB2U2VVZjNYZkFmMVNwNDdxN2gtalF5TzBUUVdXNGppRW1fbVp4OUYxbVFFcVhSRHVtempEUFkyNE5aTTdTUmhYWHE4VlJSV2l4dHBIdEJodVJmc1FtRVJWc2c?oc=5",
+"source": "DI",
+"sourceId": "gnews-market",
+"time": "2026-12-18T08:39:41Z",
+"seen": "2026-12-18T08:45:01Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {}
+},
 {
 "id": "5ab62f622b0b",
 "title": "SB1 inleder bevakning av Tången Industrikapital med neutral - riktkurs 96 kronor",
@@ -164,6 +194,20 @@
 "kind": "news",
 "cause": "New order",
 "effect": 1,
+"effects": {}
+},
+{
+"id": "ea81353cd0d0",
+"title": "INFLATIONEN SPRIDER SIG",
+"url": "https://www.placera.se/telegram/ecb-inflationen-sprider-sig-ledamoter-20261218",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-18T08:29:15Z",
+"seen": "2026-12-18T08:45:01Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": 0,
 "effects": {}
 },
 {
@@ -368,7 +412,7 @@
 "companies": [
 "Gränges"
 ],
-"summary": "Kepler Cheuvreux lowered its Gränges target to 210 kr from 225 kr but still says buy. The share is at 166 kr, 27% below the target.",
+"summary": "Kepler Cheuvreux lowered its Gränges target to 210 kr from 225 kr but still says buy. The share is at 163 kr, 29% below the target.",
 "kind": "rating",
 "cause": "Analyst rating",
 "effect": -1,
@@ -707,7 +751,7 @@
 "companies": [
 "Vitrolife"
 ],
-"summary": "SEB raised its Vitrolife target to 145 kr from 125 kr and still says buy. The share is at 129 kr, 13% below the target.",
+"summary": "SEB raised its Vitrolife target to 145 kr from 125 kr and still says buy. The share is at 130 kr, 12% below the target.",
 "kind": "rating",
 "cause": "Analyst rating",
 "effect": 1,
@@ -929,7 +973,7 @@
 "companies": [
 "SCA B"
 ],
-"summary": "SB1 Markets lowered its SCA target to 126 kr from 148 kr but still says buy. The share is at 105 kr, 21% below the target.",
+"summary": "SB1 Markets lowered its SCA target to 126 kr from 148 kr but still says buy. The share is at 104 kr, 22% below the target.",
 "kind": "rating",
 "cause": "Analyst rating",
 "effect": -1,
@@ -6853,52 +6897,6 @@
 "effects": {
 "Securitas B": 0
 }
-},
-{
-"id": "795c25fa60de",
-"title": "Börsen idag: ECB höjer räntan till 2,75 procent – OMXS30 steg 1,1 procent och bröt nedgången",
-"url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFB4cHQxZ2s2X1V4aWZ4YW5ReDZJb1ZocjdWV2t3dVFtc1RqbFBScW9rcF81b0FiT3N5VW5oRENFbVktUWQxMDR5VU9nUHQ5aXEzUnVFdVFpa3lGdzJaT2c?oc=5",
-"source": "Finanstid",
-"sourceId": "gnews-market",
-"time": "2026-12-17T17:28:13Z",
-"seen": "2026-12-17T17:33:43Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {}
-},
-{
-"id": "cbb0d89f2436",
-"title": "Lutnick: Nvidia and AMD can't be let 'off the hook' over chip exports",
-"url": "https://finance.yahoo.com/video/lutnick-nvidia-and-amd-cant-be-let-off-the-hook-over-chip-exports-172729963.html?.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-17T17:27:29Z",
-"seen": "2026-12-17T17:33:43Z",
-"companies": [
-"Nvidia"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Nvidia": 0
-}
-},
-{
-"id": "d87fa7011a81",
-"title": "Storbankerna lånar ut mer pengar – tjänar på lättade kapitalkrav",
-"url": "https://www.realtid.se/bors-finans/bank-fintech/storbankerna-lanar-ut-mer-pengar-tjanar-pa-lattade-kapitalkrav/",
-"source": "Realtid (Finwire)",
-"sourceId": "realtid",
-"time": "2026-12-17T17:19:00Z",
-"seen": "2026-12-17T17:33:43Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {}
 }
 ],
 "ratings": [
@@ -7153,7 +7151,7 @@
 "rating": "repeats",
 "target": "126 kr",
 "date": "2026-12-18",
-"summary": "SB1 Markets lowered its SCA target to 126 kr from 148 kr but still says buy. The share is at 105 kr, 21% below the target.",
+"summary": "SB1 Markets lowered its SCA target to 126 kr from 148 kr but still says buy. The share is at 104 kr, 22% below the target.",
 "source": "Placera (Finwire)",
 "url": "https://www.placera.se/telegram/sca-sb1-markets-sanker-riktkursen-for-sca-till-126-kronor-148-upprepar-kop-20261218"
 },
@@ -7198,7 +7196,7 @@
 "rating": "repeats",
 "target": "145 kr",
 "date": "2026-12-18",
-"summary": "SEB raised its Vitrolife target to 145 kr from 125 kr and still says buy. The share is at 129 kr, 13% below the target.",
+"summary": "SEB raised its Vitrolife target to 145 kr from 125 kr and still says buy. The share is at 130 kr, 12% below the target.",
 "source": "Placera (Finwire)",
 "url": "https://www.placera.se/telegram/vitrolife-seb-hojer-riktkursen-for-vitrolife-till-145-kronor-125-upprepar-kop-20261218"
 },
@@ -7213,7 +7211,7 @@
 "rating": "repeats",
 "target": "210 kr",
 "date": "2026-12-18",
-"summary": "Kepler Cheuvreux lowered its Gränges target to 210 kr from 225 kr but still says buy. The share is at 166 kr, 27% below the target.",
+"summary": "Kepler Cheuvreux lowered its Gränges target to 210 kr from 225 kr but still says buy. The share is at 163 kr, 29% below the target.",
 "source": "Placera (Finwire)",
 "url": "https://www.placera.se/telegram/granges-kepler-cheuvreux-sanker-riktkursen-for-granges-till-210-kronor-225-upprepar-kop-bn-20261218"
 },
@@ -9478,10 +9476,10 @@
 ],
 "since": "2026-12-15",
 "expires": "2026-12-29",
-"price": 385.6,
+"price": 386.5,
 "currency": "SEK",
 "avgTarget": 454.0,
-"upside": 17.7
+"upside": 17.5
 },
 {
 "name": "AstraZeneca",
@@ -9492,7 +9490,7 @@
 ],
 "since": "2026-12-16",
 "expires": "2026-12-24",
-"price": 1846.0,
+"price": 1844.0,
 "currency": "SEK"
 },
 {
@@ -9504,10 +9502,10 @@
 ],
 "since": "2026-12-16",
 "expires": "2026-12-24",
-"price": 350.5,
+"price": 351.5,
 "currency": "SEK",
 "avgTarget": 382.5,
-"upside": 9.1
+"upside": 8.8
 },
 {
 "name": "Beijer Ref B",
@@ -9519,10 +9517,10 @@
 ],
 "since": "2026-12-15",
 "expires": "2026-12-29",
-"price": 173.5,
+"price": 173.9,
 "currency": "SEK",
 "avgTarget": 196.67,
-"upside": 13.4
+"upside": 13.1
 },
 {
 "name": "Carlsberg B",
@@ -9547,10 +9545,10 @@
 ],
 "since": "2026-12-04",
 "expires": "2026-12-18",
-"price": 514.5,
+"price": 519.0,
 "currency": "SEK",
 "avgTarget": 562.5,
-"upside": 9.3
+"upside": 8.4
 },
 {
 "name": "HMS Networks",
@@ -9571,10 +9569,10 @@
 ],
 "since": "2026-12-18",
 "expires": "2027-01-01",
-"price": 43.06,
+"price": 44.64,
 "currency": "SEK",
 "avgTarget": 50.5,
-"upside": 17.3
+"upside": 13.1
 },
 {
 "name": "NCAB Group",
@@ -9585,10 +9583,10 @@
 ],
 "since": "2026-12-18",
 "expires": "2026-12-18",
-"price": 76.7,
+"price": 78.7,
 "currency": "SEK",
 "avgTarget": 100.0,
-"upside": 30.4
+"upside": 27.1
 },
 {
 "name": "Nordnet",
@@ -9599,10 +9597,10 @@
 ],
 "since": "2026-12-09",
 "expires": "2026-12-21",
-"price": 345.2,
+"price": 346.2,
 "currency": "SEK",
 "avgTarget": 406.0,
-"upside": 17.6
+"upside": 17.3
 },
 {
 "name": "Pandora",
@@ -9613,10 +9611,10 @@
 ],
 "since": "2026-12-14",
 "expires": "2026-12-22",
-"price": 900.4,
+"price": 901.4,
 "currency": "DKK",
 "avgTarget": 1150.0,
-"upside": 27.7
+"upside": 27.6
 },
 {
 "name": "Roblox",
@@ -9651,10 +9649,10 @@
 ],
 "since": "2026-12-17",
 "expires": "2026-12-30",
-"price": 86.38,
+"price": 87.08,
 "currency": "SEK",
 "avgTarget": 128.5,
-"upside": 48.8
+"upside": 47.6
 },
 {
 "name": "Sandvik",
@@ -9665,10 +9663,10 @@
 ],
 "since": "2026-12-17",
 "expires": "2026-12-29",
-"price": 340.4,
+"price": 341.5,
 "currency": "SEK",
 "avgTarget": 422.5,
-"upside": 24.1
+"upside": 23.7
 },
 {
 "name": "Swedbank A",
@@ -9680,10 +9678,10 @@
 ],
 "since": "2026-12-16",
 "expires": "2026-12-30",
-"price": 379.3,
+"price": 384.5,
 "currency": "SEK",
 "avgTarget": 467.0,
-"upside": 23.1
+"upside": 21.5
 },
 {
 "name": "Systemair",
@@ -9696,10 +9694,10 @@
 ],
 "since": "2026-12-14",
 "expires": "2026-12-28",
-"price": 79.2,
+"price": 79.4,
 "currency": "SEK",
 "avgTarget": 104.75,
-"upside": 32.3
+"upside": 31.9
 }
 ],
 "dropped": [
