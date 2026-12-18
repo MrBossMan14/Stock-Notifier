@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-18T08:01:42Z",
+"updated": "2026-12-18T08:06:31Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -7,15 +7,69 @@
 "realtid": "ok 10 from https://www.realtid.se/feed/",
 "affarsvarlden": "HTTPError: HTTP Error 404: Not Found (https://www.affarsvarlden.se/rss)",
 "borsvarlden": "HTTPError: HTTP Error 404: Not Found (https://borsvarlden.com/feed.xml)",
-"gnews-ratings": "HTTPError: HTTP Error 429: Too Many Requests (https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv)",
-"gnews-target": "ok 13 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-upgrade": "ok 10 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-ratings": "ok 9 from https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-target": "ok 14 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-upgrade": "ok 11 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-cover": "ok 10 from https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-market": "ok 33 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
-"yahoo": "ok 20"
+"yahoo": "ok 20",
+"fi-insiders": "ok 50",
+"fi-shorts": "ok 331"
 },
 "news": [
+{
+"id": "5f9ece701e11",
+"title": "Sverige ger ytterligare 715 miljoner kronor i militärt stöd till Ukraina",
+"url": "https://www.placera.se/telegram/sverige-ger-ytterligare-715-miljoner-kronor-i-militart-stod-till-ukraina-20261218",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-18T08:05:50Z",
+"seen": "2026-12-18T08:06:31Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {}
+},
+{
+"id": "82fac3837fc4",
+"title": "Telia köper norsk fiberoperatör för 382 miljoner norska kronor",
+"url": "https://www.placera.se/telegram/telia-company-telia-koper-norsk-fiberoperator-for-382-miljoner-norska-kronor-20261218",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-18T08:03:07Z",
+"seen": "2026-12-18T08:06:31Z",
+"companies": [
+"Telia",
+"Telia Company"
+],
+"kind": "news",
+"cause": "Deal or takeover",
+"effect": 0,
+"effects": {
+"Telia": 0,
+"Telia Company": 0
+}
+},
+{
+"id": "1acda2ea7e36",
+"title": "Afry tilldelas ramavtal för IT-konsulttjänster inom offentlig sektor",
+"url": "https://www.placera.se/telegram/afry-afry-tilldelas-ramavtal-for-it-konsulttjanster-inom-offentlig-sektor-20261218",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-18T08:01:35Z",
+"seen": "2026-12-18T08:06:31Z",
+"companies": [
+"AFRY"
+],
+"kind": "news",
+"cause": "New order",
+"effect": 1,
+"effects": {
+"AFRY": 1
+}
+},
 {
 "id": "da033c58bb45",
 "title": "Sinch utser Sofia Ohlander till finansdirektör",
@@ -1634,6 +1688,20 @@
 "effects": {
 "Netflix": 0
 }
+},
+{
+"id": "9babb6e717c7",
+"title": "Dagens rekar: DNB Carnegie skruvar upp förväntningarna på NCAB",
+"url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQcHpMUU9aYWJJWUl4XzlFZDI3NG8wZ3BNVDkwdDlIQ3hCcUpUaTZaSm94aXhUSnRZYUFtQkttYTBmZ3lLcWVPLUw1dW93ZzRLN1YtZGM1eE9JYVhURnV1d3lIU2hTbng5MnU4OE9rMjBiMEkwOXVRcFd1OVRNTG5PYnJn?oc=5",
+"source": "EFN",
+"sourceId": "gnews-target",
+"time": "2026-12-18T06:45:00Z",
+"seen": "2026-12-18T08:06:31Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {}
 },
 {
 "id": "bc354f9e1c33",
@@ -3805,6 +3873,24 @@
 "cause": "News",
 "effect": 0,
 "effects": {}
+},
+{
+"id": "fd438fc8b134",
+"title": "Skanska tar order på 16 miljarder kronor",
+"url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5ab1RFUEpzQkM4N1JSZTVhUHpraFFyVU1LSG5fLUU3MHhiZWlFcU1qZ1dqQmlHYWNqSjBMa0NDS2VzZVF1dXI1TnhJUEtVcF9jN21abGYxeVlNaVBpYjUxWVc0YUREUQ?oc=5",
+"source": "EFN",
+"sourceId": "gnews-market",
+"time": "2026-12-18T05:03:19Z",
+"seen": "2026-12-18T08:06:31Z",
+"companies": [
+"Skanska B"
+],
+"kind": "news",
+"cause": "New order",
+"effect": 1,
+"effects": {
+"Skanska B": 1
+}
 },
 {
 "id": "467d42277fec",
@@ -6899,99 +6985,6 @@
 "Verisure": 1,
 "Goldman Sachs": 1
 }
-},
-{
-"id": "749dbf9d54eb",
-"title": "Why Nvidia Stock Just Popped",
-"url": "https://www.fool.com/investing/2026/12/17/why-nvidia-stock-just-popped/?.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-17T15:56:59Z",
-"seen": "2026-12-17T16:14:23Z",
-"companies": [
-"Nvidia"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Nvidia": 0
-}
-},
-{
-"id": "3b0fdef93689",
-"title": "Goldman Sachs sänker riktkursen för Hexagon till 111 kronor (113), upprepar neutral",
-"url": "https://www.placera.se/telegram/hexagon-goldman-sachs-sanker-riktkursen-for-hexagon-till-111-kronor-113-upprepar-neutral-bn-20261217",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-17T15:56:22Z",
-"seen": "2026-12-17T16:04:14Z",
-"companies": [
-"Hexagon B",
-"Goldman Sachs"
-],
-"summary": "Goldman Sachs lowered its Hexagon target to 111 kr from 113 kr and still says neutral. The share is at 108 kr, 3% below the target.",
-"kind": "rating",
-"cause": "Analyst rating",
-"effect": -1,
-"effects": {
-"Hexagon B": -1,
-"Goldman Sachs": -1
-}
-},
-{
-"id": "4ce55c5c31db",
-"title": "LUTNICK RÄKNAR MED ÅTAL MOT ALICE HUANG \"MYCKET SNART\"",
-"url": "https://www.placera.se/telegram/nvidia-lutnick-raknar-med-atal-mot-alice-huang-mycket-snart-20261217",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-17T15:51:36Z",
-"seen": "2026-12-17T16:09:31Z",
-"companies": [
-"Nvidia"
-],
-"kind": "news",
-"cause": "Legal or probe",
-"effect": -1,
-"effects": {
-"Nvidia": -1
-}
-},
-{
-"id": "35fb7bf62d13",
-"title": "Nvidia vs. Broadcom: One Hits a 52-Week Low While the Other Sweeps All 5 AI Labs",
-"url": "https://247wallst.com/investing/2026/12/17/nvidia-vs-broadcom-one-hits-a-52-week-low-while-the-other-sweeps-all-5-ai-labs/?.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-17T15:51:16Z",
-"seen": "2026-12-17T16:04:14Z",
-"companies": [
-"Nvidia"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Nvidia": 0
-}
-},
-{
-"id": "54419af39bc6",
-"title": "Saab nära Globaleye-order från Nederländerna – Affärsvärlden",
-"url": "https://www.placera.se/telegram/saab-saab-nara-globaleye-order-fran-nederlanderna-affarsvarlden-20261217",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-17T15:50:43Z",
-"seen": "2026-12-17T16:04:14Z",
-"companies": [
-"Saab B"
-],
-"kind": "news",
-"cause": "New order",
-"effect": 1,
-"effects": {
-"Saab B": 1
-}
 }
 ],
 "ratings": [
@@ -9826,6 +9819,26 @@
 "status": "",
 "url": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Rapportsammanst%C3%A4llning/Index/A004E689-1?s%C3%B6kfunktion=Insyn",
 "name": "36"
+},
+{
+"id": "A004E6901",
+"published": "2026-12-18",
+"company": "Front Ventures AB (publ) (556935-4946)",
+"person": "Jonas Malmgren",
+"role": "CEO",
+"related": false,
+"kind": "Avyttring",
+"action": "sold",
+"instrument": "Front Ventures B",
+"type": "Aktie",
+"date": "2026-12-16",
+"volume": 1700.0,
+"price": 8.5,
+"currency": "SEK",
+"amount": 14450,
+"status": "",
+"url": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Rapportsammanst%C3%A4llning/Index/A004E690-1?s%C3%B6kfunktion=Insyn",
+"name": "Front Ventures (556935-4946)"
 },
 {
 "id": "A004E6852",
@@ -19969,18 +19982,18 @@
 }
 ],
 "shorts": {
+"Gapwaves": {
+"pct": 0.78,
+"date": "2026-12-17",
+"issuer": "Gapwaves AB",
+"prev": 0.71,
+"changed": "2026-12-18"
+},
 "Wihlborgs Fastigheter": {
 "pct": 2.69,
 "date": "2026-12-17",
 "issuer": "Wihlborgs Fastigheter AB",
 "prev": 2.59,
-"changed": "2026-12-18"
-},
-"Modern Times Mtg": {
-"pct": 3.37,
-"date": "2026-12-17",
-"issuer": "Modern Times Group MTG AB",
-"prev": 3.27,
 "changed": "2026-12-18"
 },
 "Maha Energy": {
@@ -20177,13 +20190,6 @@
 "date": "2026-12-11",
 "issuer": "Bonava AB (publ)",
 "prev": 2.16,
-"changed": "2026-12-17"
-},
-"Gapwaves": {
-"pct": 0.71,
-"date": "2026-12-16",
-"issuer": "Gapwaves AB",
-"prev": 0.85,
 "changed": "2026-12-17"
 },
 "Logistea B": {
@@ -20617,6 +20623,13 @@
 "issuer": "Aktiebolaget SKF",
 "prev": 8.09,
 "changed": "2026-12-17"
+},
+"Modern Times Mtg": {
+"pct": 3.27,
+"date": "2026-12-16",
+"issuer": "Modern Times Group MTG AB",
+"prev": 3.37,
+"changed": "2026-12-18"
 },
 "Vnv Global": {
 "pct": 0.59,
@@ -22184,6 +22197,22 @@
 }
 },
 "shortChanges": [
+{
+"id": "51610ea4bab6",
+"name": "Modern Times Mtg",
+"from": 3.37,
+"to": 3.27,
+"date": "2026-12-16",
+"seen": "2026-12-18T08:06:31Z"
+},
+{
+"id": "0de6791a0c5d",
+"name": "Gapwaves",
+"from": 0.71,
+"to": 0.78,
+"date": "2026-12-17",
+"seen": "2026-12-18T08:06:31Z"
+},
 {
 "id": "61763403b363",
 "name": "Wihlborgs Fastigheter",
@@ -24567,22 +24596,6 @@
 "to": 3.57,
 "date": "2026-12-10",
 "seen": "2026-12-17T09:10:32Z"
-},
-{
-"id": "82ce000643ea",
-"name": "Nibe Industrier",
-"from": 6.18,
-"to": 6.17,
-"date": "2026-12-15",
-"seen": "2026-12-17T09:10:32Z"
-},
-{
-"id": "988d91c70cdf",
-"name": "Xspray Pharma",
-"from": 1.36,
-"to": 1.24,
-"date": "2026-12-17",
-"seen": "2026-12-17T09:10:32Z"
 }
 ],
 "analystCounts": {
@@ -25217,6 +25230,6 @@
 "sell": 0
 }
 },
-"fiAt": "2026-12-18T07:51:50Z",
+"fiAt": "2026-12-18T08:06:31Z",
 "checked": "2026-12-18T08:00:00Z"
 }
