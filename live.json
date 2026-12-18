@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-18T17:06:04Z",
+"updated": "2026-12-18T17:10:59Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -9,9 +9,9 @@
 "borsvarlden": "HTTPError: HTTP Error 404: Not Found (https://borsvarlden.com/feed.xml)",
 "gnews-ratings": "ok 10 from https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-target": "HTTPError: HTTP Error 429: Too Many Requests (https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv)",
-"gnews-upgrade": "ok 9 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-upgrade": "ok 10 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-cover": "ok 10 from https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-market": "ok 39 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-market": "HTTPError: HTTP Error 429: Too Many Requests (https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv)",
 "placera-wire": "ok 50 from page",
 "yahoo": "ok 20"
 },
@@ -29,6 +29,42 @@
 "cause": "News",
 "effect": 0,
 "effects": {}
+},
+{
+"id": "3ec97657496d",
+"title": "ADL and JLens Welcome Microsoft Shareholders' Overwhelming Rejection of Two Israel-Related Human Rights Reporting Proposals",
+"url": "https://finance.yahoo.com/markets/stocks/articles/adl-jlens-welcome-microsoft-shareholders-170000868.html?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-18T17:00:00Z",
+"seen": "2026-12-18T17:10:59Z",
+"companies": [
+"Microsoft"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Microsoft": 0
+}
+},
+{
+"id": "289e19869fbf",
+"title": "UPPDRAG FRÅN TRAFIKVERKET VÄRT 10 MLN KR",
+"url": "https://www.placera.se/telegram/sibek-uppdrag-fran-trafikverket-vart-10-mln-kr-20261218",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-18T16:54:45Z",
+"seen": "2026-12-18T17:10:59Z",
+"companies": [
+"Sibek"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Sibek": 0
+}
 },
 {
 "id": "8dc3448c7978",
@@ -6907,66 +6943,6 @@
 "cause": "News",
 "effect": 0,
 "effects": {}
-},
-{
-"id": "d3ab7376d419",
-"title": "Ålandsbanken listar sina bästa aktiecase inför 2027 – ser uppsida på 18 procent i Norden",
-"url": "https://www.placera.se/telegram/volvo-alandsbanken-listar-sina-basta-aktiecase-infor-2027-ser-uppsida-pa-18-procent-i-norden-20261218",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-18T08:59:47Z",
-"seen": "2026-12-18T09:04:55Z",
-"companies": [
-"Autoliv SDB",
-"Munters",
-"Volvo A",
-"Schneider Electric",
-"Alphabet",
-"Alphabet Pref A",
-"Momentum Group",
-"Valmet",
-"flatexDEGIRO AG",
-"Hexpol B",
-"Thule",
-"Alphabet Pref B"
-],
-"kind": "news",
-"cause": "Analyst view",
-"effect": 0,
-"effects": {
-"Autoliv SDB": 0,
-"Munters": 0,
-"Volvo A": 0,
-"Schneider Electric": 0,
-"Alphabet": 0,
-"Alphabet Pref A": 0,
-"Momentum Group": 0,
-"Valmet": 0,
-"flatexDEGIRO AG": 0,
-"Hexpol B": 0,
-"Thule": 0,
-"Alphabet Pref B": 0
-}
-},
-{
-"id": "a5f5fea77121",
-"title": "Källor: JP Morgan siktar på kvantsäker kryptering till juli 2027",
-"url": "https://www.placera.se/telegram/jp-morgan-chase-co-kallor-jp-morgan-siktar-pa-kvantsaker-kryptering-till-juli-2027-reuters-20261218",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-18T08:54:29Z",
-"seen": "2026-12-18T09:00:02Z",
-"companies": [
-"JP Morgan Chase \\u0026 Co",
-"J P Morgan Chase \\u0026 Co MM Pref"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"JP Morgan Chase \\u0026 Co": 0,
-"J P Morgan Chase \\u0026 Co MM Pref": 0
-}
 }
 ],
 "ratings": [
@@ -9576,7 +9552,7 @@
 ],
 "since": "2026-12-11",
 "expires": "2026-12-25",
-"price": 185.25,
+"price": 185.17,
 "currency": "USD",
 "avgTarget": 220.0,
 "upside": 18.8
@@ -9591,10 +9567,10 @@
 ],
 "since": "2026-12-15",
 "expires": "2026-12-29",
-"price": 391.3,
+"price": 391.0,
 "currency": "SEK",
 "avgTarget": 454.0,
-"upside": 16.0
+"upside": 16.1
 },
 {
 "name": "AstraZeneca",
@@ -9605,7 +9581,7 @@
 ],
 "since": "2026-12-16",
 "expires": "2026-12-24",
-"price": 1842.0,
+"price": 1844.5,
 "currency": "SEK"
 },
 {
@@ -9617,10 +9593,10 @@
 ],
 "since": "2026-12-16",
 "expires": "2026-12-24",
-"price": 351.0,
+"price": 352.0,
 "currency": "SEK",
 "avgTarget": 382.5,
-"upside": 9.0
+"upside": 8.7
 },
 {
 "name": "Beijer Ref B",
@@ -9632,10 +9608,10 @@
 ],
 "since": "2026-12-15",
 "expires": "2026-12-29",
-"price": 174.7,
+"price": 174.5,
 "currency": "SEK",
 "avgTarget": 196.67,
-"upside": 12.6
+"upside": 12.7
 },
 {
 "name": "Carlsberg B",
@@ -9660,10 +9636,10 @@
 ],
 "since": "2026-12-04",
 "expires": "2026-12-18",
-"price": 527.0,
+"price": 525.5,
 "currency": "SEK",
 "avgTarget": 562.5,
-"upside": 6.7
+"upside": 7.0
 },
 {
 "name": "HMS Networks",
@@ -9684,10 +9660,10 @@
 ],
 "since": "2026-12-18",
 "expires": "2027-01-01",
-"price": 45.98,
+"price": 46.36,
 "currency": "SEK",
 "avgTarget": 50.5,
-"upside": 9.8
+"upside": 8.9
 },
 {
 "name": "NCAB Group",
@@ -9698,10 +9674,10 @@
 ],
 "since": "2026-12-18",
 "expires": "2026-12-18",
-"price": 77.2,
+"price": 77.6,
 "currency": "SEK",
 "avgTarget": 100.0,
-"upside": 29.5
+"upside": 28.9
 },
 {
 "name": "Nordnet",
@@ -9712,10 +9688,10 @@
 ],
 "since": "2026-12-09",
 "expires": "2026-12-21",
-"price": 348.0,
+"price": 349.0,
 "currency": "SEK",
 "avgTarget": 406.0,
-"upside": 16.7
+"upside": 16.3
 },
 {
 "name": "Pandora",
@@ -9740,10 +9716,10 @@
 ],
 "since": "2026-12-11",
 "expires": "2026-12-25",
-"price": 72.23,
+"price": 71.95,
 "currency": "USD",
 "avgTarget": 83.0,
-"upside": 14.9
+"upside": 15.4
 },
 {
 "name": "SKF Vertevo",
@@ -9764,10 +9740,10 @@
 ],
 "since": "2026-12-17",
 "expires": "2026-12-30",
-"price": 87.44,
+"price": 87.12,
 "currency": "SEK",
 "avgTarget": 128.5,
-"upside": 47.0
+"upside": 47.5
 },
 {
 "name": "Sandvik",
@@ -9778,10 +9754,10 @@
 ],
 "since": "2026-12-17",
 "expires": "2026-12-29",
-"price": 342.8,
+"price": 341.9,
 "currency": "SEK",
 "avgTarget": 422.5,
-"upside": 23.2
+"upside": 23.6
 },
 {
 "name": "Swedbank A",
@@ -9809,10 +9785,10 @@
 ],
 "since": "2026-12-14",
 "expires": "2026-12-28",
-"price": 79.2,
+"price": 79.5,
 "currency": "SEK",
 "avgTarget": 104.75,
-"upside": 32.3
+"upside": 31.8
 }
 ],
 "dropped": [
