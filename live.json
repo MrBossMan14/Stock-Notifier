@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-18T18:15:59Z",
+"updated": "2026-12-18T18:20:51Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -7,15 +7,33 @@
 "realtid": "ok 10 from https://www.realtid.se/feed/",
 "affarsvarlden": "HTTPError: HTTP Error 404: Not Found (https://www.affarsvarlden.se/rss)",
 "borsvarlden": "HTTPError: HTTP Error 404: Not Found (https://borsvarlden.com/feed.xml)",
-"gnews-ratings": "HTTPError: HTTP Error 429: Too Many Requests (https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv)",
+"gnews-ratings": "ok 10 from https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-target": "ok 10 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-upgrade": "ok 10 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-cover": "ok 10 from https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-market": "ok 38 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-market": "ok 39 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
 "yahoo": "ok 20"
 },
 "news": [
+{
+"id": "eebb6633b005",
+"title": "Letter raises questions about when Nvidia board decided to bring back Jensen Huang as CEO: Report",
+"url": "https://finance.yahoo.com/technology/article/letter-raises-questions-about-when-nvidia-board-decided-to-bring-back-jensen-huang-as-ceo-report-181307711.html?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-18T18:13:07Z",
+"seen": "2026-12-18T18:20:51Z",
+"companies": [
+"Nvidia"
+],
+"kind": "news",
+"cause": "Management change",
+"effect": 1,
+"effects": {
+"Nvidia": 1
+}
+},
 {
 "id": "571f41eeb9a5",
 "title": "Citi Cuts Microsoft Stock Target to $650 but Remains Bullish",
@@ -6243,6 +6261,20 @@
 "effects": {}
 },
 {
+"id": "df58c1c23812",
+"title": "SanDisk-aktien möter verkligheten efter sänkt riktkurs med 39 %",
+"url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOVm5qS2ZUNXJjOF9EU0g2VUhEVzRRU3liaEtEMElXZXdCNEZjbTdwQ18yMTl0YUdjRTVfczhUOWF5RnNKQzNIMGE5UmFfNU82RTlqNG9TaVpBZ0xIa0xIWC0yVWpzWGZZRUtSRWJqb2NYak5lR0M0VXRGV0VGcTZmV1pxRFZncVFYUnBjS1Nic2NuT3RzRjQ3azc0T056ZHA1cXc4c28yQjB2QllxT1NPaQ?oc=5",
+"source": "Invezz",
+"sourceId": "gnews-ratings",
+"time": "2026-12-18T10:18:26Z",
+"seen": "2026-12-18T18:20:51Z",
+"companies": [],
+"kind": "news",
+"cause": "Analyst view",
+"effect": -1,
+"effects": {}
+},
+{
 "id": "a5891725e946",
 "title": "Rheinmetall och Diehl får tyskt ramavtal för artilleriammunition värt flera miljarder euro",
 "url": "https://www.placera.se/telegram/rheinmetall-rheinmetall-och-diehl-far-tyskt-ramavtal-for-artilleriammunition-vart-flera-miljarder-euro-20261218",
@@ -6930,54 +6962,6 @@
 "effect": 0,
 "effects": {
 "Tesla": 0
-}
-},
-{
-"id": "bd14214197f8",
-"title": "MÅTTLIGA UPPGÅNGAR, NOVO UPP PÅ FDA-BESKED",
-"url": "https://www.placera.se/telegram/europaborser-mattliga-uppgangar-novo-upp-pa-fda-besked-20261218",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-18T09:35:44Z",
-"seen": "2026-12-18T09:52:30Z",
-"companies": [
-"STMicroelectronics N.V. ADR",
-"Infineon Technologies",
-"Stellantis",
-"ASML Holding",
-"Bayer",
-"STMicroelectronics",
-"ASML HOLDING"
-],
-"kind": "news",
-"cause": "Approval or launch",
-"effect": 1,
-"effects": {
-"STMicroelectronics N.V. ADR": 1,
-"Infineon Technologies": 1,
-"Stellantis": 1,
-"ASML Holding": 1,
-"Bayer": 1,
-"STMicroelectronics": 1,
-"ASML HOLDING": 1
-}
-},
-{
-"id": "b578fb1c4444",
-"title": "Vincis flygplatstrafik minskade med 1,7 procent i november",
-"url": "https://www.placera.se/telegram/vinci-vincis-flygplatstrafik-minskade-med-1-7-procent-i-november-20261218",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-18T09:32:46Z",
-"seen": "2026-12-18T09:37:26Z",
-"companies": [
-"Vinci"
-],
-"kind": "news",
-"cause": "News",
-"effect": -1,
-"effects": {
-"Vinci": -1
 }
 }
 ],
