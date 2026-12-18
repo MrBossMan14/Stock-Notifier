@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-18T07:51:50Z",
+"updated": "2026-12-18T07:56:52Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -8,16 +8,69 @@
 "affarsvarlden": "HTTPError: HTTP Error 404: Not Found (https://www.affarsvarlden.se/rss)",
 "borsvarlden": "HTTPError: HTTP Error 404: Not Found (https://borsvarlden.com/feed.xml)",
 "gnews-ratings": "ok 9 from https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-target": "ok 14 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-target": "ok 13 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-upgrade": "ok 10 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-cover": "ok 10 from https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-market": "ok 33 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-market": "ok 34 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
-"yahoo": "ok 20",
-"fi-insiders": "ok 50",
-"fi-shorts": "ok 331"
+"yahoo": "ok 20"
 },
 "news": [
+{
+"id": "792bab653b3f",
+"title": "SEB höjer riktkursen för Vitrolife till 145 kronor (125), upprepar köp",
+"url": "https://www.placera.se/telegram/vitrolife-seb-hojer-riktkursen-for-vitrolife-till-145-kronor-125-upprepar-kop-20261218",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-18T07:55:34Z",
+"seen": "2026-12-18T07:56:52Z",
+"companies": [
+"Vitrolife"
+],
+"summary": "SEB raised its Vitrolife target to 145 kr from 125 kr and still says buy. The share is at 129 kr, 13% below the target.",
+"kind": "rating",
+"cause": "Analyst rating",
+"effect": 1,
+"effects": {
+"Vitrolife": 1
+}
+},
+{
+"id": "07beb1536845",
+"title": "Deutsche Bank ser försiktig guidning från Heineken - sänker riktkursen",
+"url": "https://www.placera.se/telegram/heineken-deutsche-bank-ser-forsiktig-guidning-fran-heineken-sanker-riktkursen-20261218",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-18T07:54:22Z",
+"seen": "2026-12-18T07:56:52Z",
+"companies": [
+"Heineken"
+],
+"kind": "news",
+"cause": "Analyst view",
+"effect": -1,
+"effects": {
+"Heineken": 0
+}
+},
+{
+"id": "4725a23d5600",
+"title": "Aktiespararna ser övervägande nedsida i Fagerhult – rekommenderar sälj",
+"url": "https://www.placera.se/telegram/fagerhult-group-aktiespararna-ser-overvagande-nedsida-i-fagerhult-rekommenderar-salj-20261218",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-18T07:52:24Z",
+"seen": "2026-12-18T07:56:52Z",
+"companies": [
+"Fagerhult"
+],
+"kind": "news",
+"cause": "Analyst view",
+"effect": 0,
+"effects": {
+"Fagerhult": 0
+}
+},
 {
 "id": "f969c0e64b89",
 "title": "Wallenstam nära att halvera energianvändningen i sex bostadsfastigheter i Älta",
@@ -281,6 +334,32 @@
 "effects": {}
 },
 {
+"id": "4dec03e27fb6",
+"title": "VÄNTAS ÖPPNA OREGELBUNDET TROTS WALL STREETS RALLY",
+"url": "https://www.placera.se/telegram/borsen-vantas-oppna-oregelbundet-trots-wall-streets-rally-20261218",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-18T07:40:50Z",
+"seen": "2026-12-18T07:56:52Z",
+"companies": [
+"Skistar B",
+"Polygiene",
+"Truecaller B",
+"Nvidia",
+"Mycronic"
+],
+"kind": "news",
+"cause": "Share move",
+"effect": 1,
+"effects": {
+"Skistar B": 1,
+"Polygiene": 1,
+"Truecaller B": 1,
+"Nvidia": 1,
+"Mycronic": 1
+}
+},
+{
 "id": "8081c14f4203",
 "title": "Dzyne Technologies får amerikansk drönarförsvarsorder på 500 miljoner dollar",
 "url": "https://www.placera.se/telegram/dzyne-technologies-far-amerikansk-dronarforsvarsorder-pa-500-miljoner-dollar-20261218",
@@ -293,6 +372,38 @@
 "cause": "New order",
 "effect": 1,
 "effects": {}
+},
+{
+"id": "a401c46d9832",
+"title": "RÄKNAR MED LÄGRE TILLVÄXT OCH HÖGRE INFLATION",
+"url": "https://www.placera.se/telegram/frankrike-raknar-med-lagre-tillvaxt-och-hogre-inflation-centralbank-20261218",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-18T07:39:27Z",
+"seen": "2026-12-18T07:56:52Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {}
+},
+{
+"id": "4d0e4a15faa9",
+"title": "SB1 SÄNKER RIKTKURSEN TILL 155 KR (165)",
+"url": "https://www.placera.se/telegram/paradox-sb1-sanker-riktkursen-till-155-kr-165-20261218",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-18T07:37:09Z",
+"seen": "2026-12-18T07:56:52Z",
+"companies": [
+"Paradox Interactive"
+],
+"kind": "news",
+"cause": "Analyst view",
+"effect": -1,
+"effects": {
+"Paradox Interactive": -1
+}
 },
 {
 "id": "d6ab72ff7dcc",
@@ -371,6 +482,20 @@
 "effects": {
 "SCA B": -1
 }
+},
+{
+"id": "8234d4ebd670",
+"title": "Stockholmsbörsen går mot avvaktande start",
+"url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFA3UnBoa0VEaWhNdXczMUxnekRnZ1N0am1iRUhrUEQ3a1JGUWE3TzJsNDRZalM3OWJld2F5WFZrSHdIUThZaTVZeU9XaHl6MEpQZ0U4bE90aVhfaUd5a3cybzI0cEdpdjRJX0prZGJtSjV2RGw5?oc=5",
+"source": "Omni – Alla nyheter. Alla perspektiv.",
+"sourceId": "gnews-market",
+"time": "2026-12-18T07:35:53Z",
+"seen": "2026-12-18T07:56:52Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {}
 },
 {
 "id": "9de4ebccf0a6",
@@ -6871,120 +6996,6 @@
 "cause": "News",
 "effect": 0,
 "effects": {}
-},
-{
-"id": "71df9ac0e6f2",
-"title": "ING: Första räntesänkningen från Bank of England väntas i november 2027",
-"url": "https://www.placera.se/telegram/ing-forsta-rantesankningen-fran-bank-of-england-vantas-i-november-2027-20261217",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-17T15:43:11Z",
-"seen": "2026-12-17T16:04:14Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": -1,
-"effects": {}
-},
-{
-"id": "4d3793e2dbdf",
-"title": "Cathie Wood Hasn't Bought Nvidia Stock Since Nov. 9; When Will She Stop Selling?",
-"url": "https://www.fool.com/investing/2026/12/17/cathie-wood-hasn-t-bought-nvidia-stock-since-nov-9-when-will-she-stop-selling/?.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-17T15:37:02Z",
-"seen": "2026-12-17T16:04:14Z",
-"companies": [
-"Nvidia"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Nvidia": 0
-}
-},
-{
-"id": "b93e5f2ce7c4",
-"title": "Källa: Rysk raffinering på låga nivåer efter ukrainska drönarattacker",
-"url": "https://www.placera.se/telegram/kalla-rysk-raffinering-pa-laga-nivaer-efter-ukrainska-dronarattacker-reuters-20261217",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-17T15:37:01Z",
-"seen": "2026-12-17T15:37:35Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {}
-},
-{
-"id": "dc01e937f023",
-"title": "Google Quietly Owns 8.7% of This Beaten-Down Space Stock—Why I Can’t Stop Buying Planet Labs",
-"url": "https://247wallst.com/investing/2026/12/17/google-quietly-owns-8-7-of-this-beaten-down-space-stock-why-i-cant-stop-buying-planet-labs/?.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-17T15:37:01Z",
-"seen": "2026-12-17T16:04:14Z",
-"companies": [
-"Alphabet"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Alphabet": 0
-}
-},
-{
-"id": "e9b0f76dfee6",
-"title": "If the AI Boom Holds, 2028 Capex Gets “Revised to 2 Trillion,” per Sonu Varghese. Nvidia Needs That Case",
-"url": "https://www.tikr.com/blog/if-the-ai-boom-holds-2028-capex-gets-revised-to-2-trillion-per-sonu-varghese-nvidia-needs-that-case?ref=yahoofinance&tlnk=yf-261217-68hqxvpv&.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-17T15:36:48Z",
-"seen": "2026-12-17T16:04:14Z",
-"companies": [
-"Nvidia"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Nvidia": 0
-}
-},
-{
-"id": "05a20943b9d1",
-"title": "HACKARE KOM ÅT KUNDUPPGIFTER VIA BOKNINGSSYSTEM",
-"url": "https://www.placera.se/telegram/danske-bank-hackare-kom-at-kunduppgifter-via-bokningssystem-20261217",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-17T15:36:39Z",
-"seen": "2026-12-17T16:04:14Z",
-"companies": [
-"Danske Bank"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Danske Bank": 0
-}
-},
-{
-"id": "c7ddab380d3e",
-"title": "Mestadels stark prisutveckling bland basmetaller - kopparpriset stiger 2,9 procent",
-"url": "https://www.placera.se/telegram/mestadels-stark-prisutveckling-bland-basmetaller-kopparpriset-stiger-2-9-procent-20261217",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-17T15:36:02Z",
-"seen": "2026-12-17T15:37:35Z",
-"companies": [],
-"kind": "news",
-"cause": "Share move",
-"effect": 1,
-"effects": {}
 }
 ],
 "ratings": [
@@ -7272,6 +7283,21 @@
 "summary": "UBS lowered its Hexagon target to 110 kr from 111 kr and still says neutral. The share is at 108 kr, 2% below the target.",
 "source": "Placera (Finwire)",
 "url": "https://www.placera.se/telegram/hexagon-ubs-sanker-riktkursen-for-hexagon-till-110-kronor-111-upprepar-neutral-20261218"
+},
+{
+"id": "76ba3e52157b",
+"name": "Vitrolife",
+"symbol": "VITR.ST",
+"known": true,
+"firm": "SEB",
+"kind": "buy",
+"action": "target_up",
+"rating": "repeats",
+"target": "145 kr",
+"date": "2026-12-18",
+"summary": "SEB raised its Vitrolife target to 145 kr from 125 kr and still says buy. The share is at 129 kr, 13% below the target.",
+"source": "Placera (Finwire)",
+"url": "https://www.placera.se/telegram/vitrolife-seb-hojer-riktkursen-for-vitrolife-till-145-kronor-125-upprepar-kop-20261218"
 },
 {
 "id": "8077addb1771",
@@ -24852,6 +24878,11 @@
 "Tången Industrikapital": {
 "buy": 1,
 "hold": 1,
+"sell": 0
+},
+"Vitrolife": {
+"buy": 1,
+"hold": 0,
 "sell": 0
 },
 "LVMH": {
