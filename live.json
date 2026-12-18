@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-18T13:51:59Z",
+"updated": "2026-12-18T13:56:50Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -9,13 +9,71 @@
 "borsvarlden": "HTTPError: HTTP Error 404: Not Found (https://borsvarlden.com/feed.xml)",
 "gnews-ratings": "ok 11 from https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-target": "ok 12 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-upgrade": "ok 10 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-upgrade": "ok 9 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-cover": "ok 10 from https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-market": "ok 42 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-market": "ok 43 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
-"yahoo": "ok 20"
+"yahoo": "ok 20",
+"fi-insiders": "TimeoutError: The read operation timed out",
+"fi-shorts": "ok 331"
 },
 "news": [
+{
+"id": "256b33f99181",
+"title": "Wolters Kluwer förvärvar AI-bolaget Zeno för upp till 30 miljoner euro",
+"url": "https://www.placera.se/telegram/wolters-kluwer-wolters-kluwer-forvarvar-ai-bolaget-zeno-for-upp-till-30-miljoner-euro-20261218",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-18T13:55:39Z",
+"seen": "2026-12-18T13:56:50Z",
+"companies": [
+"Wolters Kluwer NV"
+],
+"kind": "news",
+"cause": "Deal or takeover",
+"effect": 0,
+"effects": {
+"Wolters Kluwer NV": 0
+}
+},
+{
+"id": "f68a528f1f6a",
+"title": "Studentbostäders styrelseledamot Annelie Netz ökar sitt aktieinnehav",
+"url": "https://www.placera.se/telegram/studentbostader-i-norden-studentbostaders-styrelseledamot-annelie-netz-okar-sitt-aktieinnehav-20261218",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-18T13:55:08Z",
+"seen": "2026-12-18T13:56:50Z",
+"companies": [
+"Studentbostäder i Norden"
+],
+"kind": "news",
+"cause": "News",
+"effect": 1,
+"effects": {
+"Studentbostäder i Norden": 1
+}
+},
+{
+"id": "d03ddc9eb814",
+"title": "Volvo Cars ser fortsatt negativ påverkan på bruttomarginalerna i fjärde kvartalet",
+"url": "https://www.placera.se/telegram/volvo-car-volvo-cars-ser-fortsatt-negativ-paverkan-pa-bruttomarginalerna-i-fjarde-kvartalet-20261218",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-18T13:54:14Z",
+"seen": "2026-12-18T13:56:50Z",
+"companies": [
+"Volvo A",
+"Volvo Car B"
+],
+"kind": "news",
+"cause": "Quarterly report",
+"effect": 0,
+"effects": {
+"Volvo A": 0,
+"Volvo Car B": 0
+}
+},
 {
 "id": "161063294750",
 "title": "Wall Street ser ut att inleda fredagshandeln nedåt när Micron tynger",
@@ -1141,6 +1199,20 @@
 "effects": {
 "Lyckegård": 1
 }
+},
+{
+"id": "bbb6f5be7572",
+"title": "Stockholmsbörsens uppgång tilltar",
+"url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOS2cxLUtxeDV2dTRGQUtlVngxMmJqb3pmNFFtR1psRDRVSWljU3pfaTROTTRqLTdIdUFMbHJ3NmNQeE1MVjVVby1wd1RtLXVVNHdBZFdLR1phVWk3MFg4VGN4QURDV0h3cWlqbDNWRUdYN21nSS1Jem5lemRYdVp2a3hNTDdCUTByUFk4NnFyZlA2Smx5?oc=5",
+"source": "Göteborgs-Posten",
+"sourceId": "gnews-market",
+"time": "2026-12-18T12:28:56Z",
+"seen": "2026-12-18T13:56:50Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": 1,
+"effects": {}
 },
 {
 "id": "7ebf7ac66db1",
@@ -6720,84 +6792,6 @@
 ],
 "summary": "Deutsche Bank raised its Bayer target to 66 EUR from 65 EUR and still says buy.",
 "kind": "rating"
-},
-{
-"id": "af52c37c1910",
-"title": "Metso får order värd 50 miljoner euro till litiumprojekt i Australien",
-"url": "https://www.placera.se/telegram/metso-metso-far-order-vard-50-miljoner-euro-till-litiumprojekt-i-australien-20261218",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-18T07:11:54Z",
-"seen": "2026-12-18T07:51:50Z",
-"companies": [
-"Metso",
-"Outotec Oyj"
-],
-"kind": "news",
-"cause": "New order",
-"effect": 1,
-"effects": {
-"Metso": 1,
-"Outotec Oyj": 1
-}
-},
-{
-"id": "9e15ed6ae9aa",
-"title": "Swedbank ingår riskdelningsavtal med EIB – möjliggör ny utlåning på nära 1 miljard euro",
-"url": "https://www.placera.se/telegram/swedbank-swedbank-ingar-riskdelningsavtal-med-eib-mojliggor-ny-utlaning-pa-nara-1-miljard-euro-20261218",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-18T07:10:40Z",
-"seen": "2026-12-18T07:51:50Z",
-"companies": [
-"Swedbank A"
-],
-"kind": "news",
-"cause": "New order",
-"effect": 1,
-"effects": {
-"Swedbank A": 1
-}
-},
-{
-"id": "9236a983f7cc",
-"title": "FÅR ORDER I USA VÄRDA 1-2 MLN EUR",
-"url": "https://www.placera.se/telegram/cavotec-far-order-i-usa-varda-1-2-mln-eur-20261218",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-18T07:09:56Z",
-"seen": "2026-12-18T07:51:50Z",
-"companies": [
-"Cavotec"
-],
-"kind": "news",
-"cause": "New order",
-"effect": 1,
-"effects": {
-"Cavotec": 1
-}
-},
-{
-"id": "7a69b6982bd8",
-"title": "Stora Enso inför två nya incitamentsprogram",
-"url": "https://www.placera.se/telegram/stora-enso-stora-enso-infor-tva-nya-incitamentsprogram-20261218",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-18T07:09:50Z",
-"seen": "2026-12-18T07:51:50Z",
-"companies": [
-"Stora Enso R",
-"Stora Enso R (Helsingfors)",
-"Stora Enso A (Helsingfors)"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Stora Enso R": 0,
-"Stora Enso R (Helsingfors)": 0,
-"Stora Enso A (Helsingfors)": 0
-}
 }
 ],
 "ratings": [
@@ -20440,6 +20434,27 @@
 }
 ],
 "shorts": {
+"Boliden": {
+"pct": 4.39,
+"date": "2026-12-17",
+"issuer": "Boliden AB",
+"prev": 4.38,
+"changed": "2026-12-18"
+},
+"Proact IT": {
+"pct": 0.18,
+"date": "2026-12-17",
+"issuer": "Proact IT Group AB",
+"prev": 0.2,
+"changed": "2026-12-18"
+},
+"Neobo Fastigheter": {
+"pct": 1.91,
+"date": "2026-12-17",
+"issuer": "Neobo Fastigheter AB (publ)",
+"prev": 2.01,
+"changed": "2026-12-18"
+},
 "Swedbank A": {
 "pct": 1.5,
 "date": "2026-12-17",
@@ -20452,6 +20467,13 @@
 "date": "2026-12-17",
 "issuer": "Securitas AB",
 "prev": 5.02,
+"changed": "2026-12-18"
+},
+"Ericsson B": {
+"pct": 2.09,
+"date": "2026-12-17",
+"issuer": "Telefonaktiebolaget LM Ericsson",
+"prev": 2.19,
 "changed": "2026-12-18"
 },
 "Raysearch Laboratories": {
@@ -20508,6 +20530,34 @@
 "date": "2026-12-17",
 "issuer": "CANTARGIA AB",
 "prev": 1.69,
+"changed": "2026-12-18"
+},
+"SKF B": {
+"pct": 8.01,
+"date": "2026-12-17",
+"issuer": "Aktiebolaget SKF",
+"prev": 8.0,
+"changed": "2026-12-18"
+},
+"AddLife B": {
+"pct": 0.41,
+"date": "2026-12-17",
+"issuer": "AddLife AB",
+"prev": 0.19,
+"changed": "2026-12-18"
+},
+"Epiroc B": {
+"pct": 1.99,
+"date": "2026-12-17",
+"issuer": "Epiroc Aktiebolag",
+"prev": 1.9,
+"changed": "2026-12-18"
+},
+"Camurus": {
+"pct": 2.94,
+"date": "2026-12-17",
+"issuer": "Camurus AB",
+"prev": 3.31,
 "changed": "2026-12-18"
 },
 "Getinge B": {
@@ -20594,13 +20644,6 @@
 "prev": 2.15,
 "changed": "2026-12-18"
 },
-"Ericsson B": {
-"pct": 2.19,
-"date": "2026-12-17",
-"issuer": "Telefonaktiebolaget LM Ericsson",
-"prev": 2.37,
-"changed": "2026-12-18"
-},
 "Intrum": {
 "pct": 10.89,
 "date": "2026-12-17",
@@ -20678,13 +20721,6 @@
 "prev": 0.54,
 "changed": "2026-12-18"
 },
-"Boliden": {
-"pct": 4.38,
-"date": "2026-12-17",
-"issuer": "Boliden AB",
-"prev": 4.49,
-"changed": "2026-12-18"
-},
 "Hacksaw": {
 "pct": 6.76,
 "date": "2026-12-17",
@@ -20732,13 +20768,6 @@
 "date": "2026-12-17",
 "issuer": "BONESUPPORT HOLDING AB",
 "prev": 3.22,
-"changed": "2026-12-18"
-},
-"SKF B": {
-"pct": 8.0,
-"date": "2026-12-17",
-"issuer": "Aktiebolaget SKF",
-"prev": 7.9,
 "changed": "2026-12-18"
 },
 "Elekta B": {
@@ -21320,13 +21349,6 @@
 "prev": 0.45,
 "changed": "2026-12-16"
 },
-"Epiroc B": {
-"pct": 1.9,
-"date": "2026-12-15",
-"issuer": "Epiroc Aktiebolag",
-"prev": 1.99,
-"changed": "2026-12-18"
-},
 "Invisio": {
 "pct": 6.82,
 "date": "2026-12-15",
@@ -21353,13 +21375,6 @@
 "date": "2026-12-15",
 "issuer": "Sdiptech AB (publ)",
 "prev": 0.89,
-"changed": "2026-12-16"
-},
-"Proact IT": {
-"pct": 0.2,
-"date": "2026-12-15",
-"issuer": "Proact IT Group AB",
-"prev": 0.19,
 "changed": "2026-12-16"
 },
 "Powercell Sweden": {
@@ -21689,13 +21704,6 @@
 "issuer": "Fagerhult Group AB",
 "prev": 0.3,
 "changed": "2026-12-14"
-},
-"Camurus": {
-"pct": 3.31,
-"date": "2026-12-10",
-"issuer": "Camurus AB",
-"prev": 2.94,
-"changed": "2026-12-18"
 },
 "Norion Bank": {
 "pct": 0.29,
@@ -22119,25 +22127,11 @@
 "prev": 0.41,
 "changed": "2026-12-14"
 },
-"AddLife B": {
-"pct": 0.19,
-"date": "2026-11-16",
-"issuer": "AddLife AB",
-"prev": 0.87,
-"changed": "2026-12-14"
-},
 "Alimak": {
 "pct": 1.01,
 "date": "2026-11-20",
 "issuer": "Alimak Group AB (publ)",
 "prev": 0.1,
-"changed": "2026-12-14"
-},
-"Neobo Fastigheter": {
-"pct": 2.01,
-"date": "2026-11-18",
-"issuer": "Neobo Fastigheter AB (publ)",
-"prev": 0.57,
 "changed": "2026-12-14"
 },
 "Heba Fastighets": {
@@ -22657,6 +22651,70 @@
 }
 },
 "shortChanges": [
+{
+"id": "c277afa8170e",
+"name": "Camurus",
+"from": 3.31,
+"to": 2.94,
+"date": "2026-12-17",
+"seen": "2026-12-18T13:56:50Z"
+},
+{
+"id": "2a01097a86bd",
+"name": "Epiroc B",
+"from": 1.9,
+"to": 1.99,
+"date": "2026-12-17",
+"seen": "2026-12-18T13:56:50Z"
+},
+{
+"id": "118ceca5ad22",
+"name": "AddLife B",
+"from": 0.19,
+"to": 0.41,
+"date": "2026-12-17",
+"seen": "2026-12-18T13:56:50Z"
+},
+{
+"id": "3e73bcbacb74",
+"name": "SKF B",
+"from": 8.0,
+"to": 8.01,
+"date": "2026-12-17",
+"seen": "2026-12-18T13:56:50Z"
+},
+{
+"id": "454318243e07",
+"name": "Ericsson B",
+"from": 2.19,
+"to": 2.09,
+"date": "2026-12-17",
+"seen": "2026-12-18T13:56:50Z"
+},
+{
+"id": "5315b2395623",
+"name": "Neobo Fastigheter",
+"from": 2.01,
+"to": 1.91,
+"date": "2026-12-17",
+"seen": "2026-12-18T13:56:50Z"
+},
+{
+"id": "fba2bf6bebf1",
+"name": "Proact IT",
+"from": 0.2,
+"to": 0.18,
+"date": "2026-12-17",
+"seen": "2026-12-18T13:56:50Z"
+},
+{
+"id": "c06725f61bdc",
+"name": "Boliden",
+"from": 4.38,
+"to": 4.39,
+"date": "2026-12-17",
+"seen": "2026-12-18T13:56:50Z"
+},
 {
 "id": "9e16fa246b88",
 "name": "Camurus",
@@ -24992,70 +25050,6 @@
 "to": 0.8,
 "date": "2026-12-16",
 "seen": "2026-12-17T13:30:01Z"
-},
-{
-"id": "c88e7b276002",
-"name": "Evolution",
-"from": 3.99,
-"to": 3.89,
-"date": "2026-12-16",
-"seen": "2026-12-17T13:30:01Z"
-},
-{
-"id": "ac62729c9753",
-"name": "Billerud",
-"from": 1.89,
-"to": 1.87,
-"date": "2026-12-16",
-"seen": "2026-12-17T13:30:01Z"
-},
-{
-"id": "2f40f1567312",
-"name": "Cibus Real Estate",
-"from": 11.81,
-"to": 11.91,
-"date": "2026-12-16",
-"seen": "2026-12-17T13:30:01Z"
-},
-{
-"id": "b75d00f81f5d",
-"name": "Studsvik",
-"from": 3.12,
-"to": 3.02,
-"date": "2026-12-08",
-"seen": "2026-12-17T13:30:01Z"
-},
-{
-"id": "a18f9755128c",
-"name": "Stora Enso R",
-"from": 0.37,
-"to": 0.27,
-"date": "2026-12-01",
-"seen": "2026-12-17T13:30:01Z"
-},
-{
-"id": "f1b35787bf3a",
-"name": "Intea Fastigheter",
-"from": 0.31,
-"to": 0.29,
-"date": "2026-12-16",
-"seen": "2026-12-17T13:30:01Z"
-},
-{
-"id": "4c16f15ae6e3",
-"name": "Noba Bank",
-"from": 0.24,
-"to": 0.31,
-"date": "2026-12-16",
-"seen": "2026-12-17T13:30:01Z"
-},
-{
-"id": "8fda90c94e3e",
-"name": "Verisure",
-"from": 2.04,
-"to": 1.85,
-"date": "2026-12-10",
-"seen": "2026-12-17T13:30:01Z"
 }
 ],
 "analystCounts": {
@@ -25705,6 +25699,6 @@
 "sell": 0
 }
 },
-"fiAt": "2026-12-18T13:41:03Z",
+"fiAt": "2026-12-18T13:56:50Z",
 "checked": "2026-12-18T13:00:00Z"
 }
