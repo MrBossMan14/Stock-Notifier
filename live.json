@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-18T06:48:01Z",
+"updated": "2026-12-18T06:52:52Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -7,15 +7,115 @@
 "realtid": "ok 10 from https://www.realtid.se/feed/",
 "affarsvarlden": "HTTPError: HTTP Error 404: Not Found (https://www.affarsvarlden.se/rss)",
 "borsvarlden": "HTTPError: HTTP Error 404: Not Found (https://borsvarlden.com/feed.xml)",
-"gnews-ratings": "ok 10 from https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-target": "ok 11 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-upgrade": "ok 9 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-ratings": "ok 9 from https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-target": "ok 15 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-upgrade": "ok 8 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-cover": "ok 10 from https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-market": "ok 38 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-market": "ok 37 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
-"yahoo": "ok 20"
+"yahoo": "ok 20",
+"fi-insiders": "ok 50",
+"fi-shorts": "ok 331"
 },
 "news": [
+{
+"id": "34217e4d6215",
+"title": "DNB Carnegie höjer riktkursen för Kone till 53 euro (50), upprepar behåll",
+"url": "https://www.placera.se/telegram/kone-dnb-carnegie-hojer-riktkursen-for-kone-till-53-euro-50-upprepar-behall-20261218",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-18T06:51:42Z",
+"seen": "2026-12-18T06:52:52Z",
+"companies": [
+"Kone"
+],
+"summary": "DNB Carnegie raised its Kone target to 53 EUR from 50 EUR and still says hold. The share is at 58.8 EUR, 10% above the target.",
+"kind": "rating",
+"cause": "Analyst rating",
+"effect": 1,
+"effects": {
+"Kone": 1
+}
+},
+{
+"id": "a543f95da68d",
+"title": "New York antar lag som begränsar Amazons kontroll över leveransföretag",
+"url": "https://www.placera.se/telegram/amazon-com-new-york-antar-lag-som-begransar-amazons-kontroll-over-leveransforetag-20261218",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-18T06:50:41Z",
+"seen": "2026-12-18T06:52:52Z",
+"companies": [
+"Amazon"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Amazon": 0
+}
+},
+{
+"id": "520d80a99358",
+"title": "CATL stämmer Pentagon efter svartlistning",
+"url": "https://www.placera.se/telegram/catl-stammer-pentagon-efter-svartlistning-20261218",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-18T06:49:24Z",
+"seen": "2026-12-18T06:52:52Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {}
+},
+{
+"id": "d0a469af9006",
+"title": "Pareto höjer riktkursen för Instalco – ser starkt 2027",
+"url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNU2VadWhZbDBzT3J3a1dua2gtX19ZRlRZVkphZ0ZpdFY5WlptZVZKTkRFVS1IOV9QWmV6ZDFxVllESGpxek40cG5wV0hjd3lUY3cteXB6YTdKSFJJdFZmQXF3a3l0VzYzVGRGRjA2V2VFMFlRT3ZtYXk1cFljakV3THJ0VDJGQ3hFSWZhY2ZB?oc=5",
+"source": "Börsvärlden",
+"sourceId": "gnews-target",
+"time": "2026-12-18T06:48:00Z",
+"seen": "2026-12-18T06:52:52Z",
+"companies": [
+"Instalco"
+],
+"kind": "news",
+"cause": "Analyst view",
+"effect": 1,
+"effects": {
+"Instalco": 1
+}
+},
+{
+"id": "1573f6883548",
+"title": "Oddo höjer riktkursen för Demant till 420 danska kronor (410), upprepar outperform",
+"url": "https://www.placera.se/telegram/demant-oddo-hojer-riktkursen-for-demant-till-420-danska-kronor-410-upprepar-outperform-bn-20261218",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-18T06:47:41Z",
+"seen": "2026-12-18T06:52:52Z",
+"companies": [
+"Demant"
+],
+"summary": "Oddo raised its Demant target to 420 DKK from 410 DKK and still says outperform.",
+"kind": "rating"
+},
+{
+"id": "4b4543c61586",
+"title": "Pareto upprepar behåll för Bravida – höjer riktkursen",
+"url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNa214NXZWUVBVTEZIbmZOQWtGeW5kLUZ3T2sxZFhVV1BOVGhuaTdzQXg1MmhFcjFydDllWHdZXzNnVmdSbGc5aU15YlpLNzJmamp3OHV0cnBORTNFYTBfVW9oWUZEaTdmR3oydzV0N3haeDRKaTdmWHM2VmQ5dEl0M0Zaa1J2dW5TaDY3RQ?oc=5",
+"source": "Börsvärlden",
+"sourceId": "gnews-target",
+"time": "2026-12-18T06:47:00Z",
+"seen": "2026-12-18T06:52:52Z",
+"companies": [
+"Bravida – höjer riktkursen",
+"Bravida"
+],
+"summary": "Pareto Securities repeats hold on Bravida – höjer riktkursen.",
+"kind": "rating"
+},
 {
 "id": "60295ee2094b",
 "title": "Meta planerar lansera AI-assistent för storföretag under första halvåret 2027 – The Information",
@@ -170,6 +270,44 @@
 "kind": "rating"
 },
 {
+"id": "979a35e4090a",
+"title": "HAR FÖRVÄRVAT 6 FASTIGHETER VÄRDA 276 MLN KR (R)",
+"url": "https://www.placera.se/telegram/emilshus-har-forvarvat-6-fastigheter-varda-276-mln-kr-r-20261218",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-18T06:37:51Z",
+"seen": "2026-12-18T06:52:52Z",
+"companies": [
+"Emilshus Pref",
+"Emilshus"
+],
+"kind": "news",
+"cause": "Deal or takeover",
+"effect": 0,
+"effects": {
+"Emilshus Pref": 0,
+"Emilshus": 0
+}
+},
+{
+"id": "c35e3ad758c9",
+"title": "SØREN VILBY ÅTERVÄNDER, BLIR STYRELSEORDFÖRANDE",
+"url": "https://www.placera.se/telegram/catena-media-soren-vilby-atervander-blir-styrelseordforande-20261218",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-18T06:37:39Z",
+"seen": "2026-12-18T06:52:52Z",
+"companies": [
+"Catena Media"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Catena Media": 0
+}
+},
+{
 "id": "183e4405aabd",
 "title": "Skanska tecknar hyresavtal med Actalos",
 "url": "https://www.placera.se/telegram/skanska-skanska-tecknar-hyresavtal-med-actalos-20261218",
@@ -186,6 +324,20 @@
 "effects": {
 "Skanska B": 1
 }
+},
+{
+"id": "e5df254c518a",
+"title": "PARETO HÖJER RIKTKURSEN TILL 51 KR (50)",
+"url": "https://www.placera.se/telegram/instalco-pareto-hojer-riktkursen-till-51-kr-50-20261218",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-18T06:35:32Z",
+"seen": "2026-12-18T06:52:52Z",
+"companies": [],
+"kind": "news",
+"cause": "Analyst view",
+"effect": 1,
+"effects": {}
 },
 {
 "id": "2ee57ab474cd",
@@ -227,17 +379,25 @@
 "sourceId": "placera-wire",
 "time": "2026-12-18T06:34:17Z",
 "seen": "2026-12-18T06:38:04Z",
-"companies": [
-"Emilshus Pref",
-"Emilshus"
-],
+"companies": [],
 "kind": "news",
 "cause": "Deal or takeover",
 "effect": 0,
-"effects": {
-"Emilshus Pref": 0,
-"Emilshus": 0
-}
+"effects": {}
+},
+{
+"id": "9ddc7e53d4bb",
+"title": "PARETO HÖJER RIKTKURSEN TILL 162 KR (160)",
+"url": "https://www.placera.se/telegram/bravida-pareto-hojer-riktkursen-till-162-kr-160-20261218",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-18T06:33:59Z",
+"seen": "2026-12-18T06:52:52Z",
+"companies": [],
+"kind": "news",
+"cause": "Analyst view",
+"effect": 1,
+"effects": {}
 },
 {
 "id": "314e1d84c6c4",
@@ -309,17 +469,11 @@
 "sourceId": "placera-wire",
 "time": "2026-12-18T06:32:59Z",
 "seen": "2026-12-18T06:48:01Z",
-"companies": [
-"Emilshus Pref",
-"Emilshus"
-],
+"companies": [],
 "kind": "news",
 "cause": "Deal or takeover",
 "effect": 0,
-"effects": {
-"Emilshus Pref": 0,
-"Emilshus": 0
-}
+"effects": {}
 },
 {
 "id": "bc81857d500c",
@@ -546,15 +700,11 @@
 "sourceId": "placera-wire",
 "time": "2026-12-18T06:21:31Z",
 "seen": "2026-12-18T06:38:04Z",
-"companies": [
-"Novo Nordisk B"
-],
+"companies": [],
 "kind": "news",
 "cause": "Approval or launch",
 "effect": 1,
-"effects": {
-"Novo Nordisk B": 1
-}
+"effects": {}
 },
 {
 "id": "8489c2f592c2",
@@ -600,15 +750,13 @@
 "time": "2026-12-18T06:19:49Z",
 "seen": "2026-12-18T06:38:04Z",
 "companies": [
-"Nordea",
-"Swedbank A"
+"Nordea"
 ],
 "kind": "news",
 "cause": "Analyst view",
 "effect": 1,
 "effects": {
-"Nordea": 1,
-"Swedbank A": 1
+"Nordea": 1
 }
 },
 {
@@ -722,15 +870,11 @@
 "sourceId": "placera-wire",
 "time": "2026-12-18T06:14:18Z",
 "seen": "2026-12-18T06:38:04Z",
-"companies": [
-"Instalco"
-],
+"companies": [],
 "kind": "news",
 "cause": "Analyst view",
 "effect": 1,
-"effects": {
-"Instalco": 1
-}
+"effects": {}
 },
 {
 "id": "2ce852e9d928",
@@ -847,6 +991,24 @@
 "effect": 1,
 "effects": {
 "Cellavision": 1
+}
+},
+{
+"id": "dfa020f07499",
+"title": "Skistar ökar omsättningen – ska investera 700 miljoner",
+"url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1sUzVFWXZHOWVLUGFyaUFNcmF0a0tNU0JoUmlRU29PVzdxdS1KeURPcFB2U2JUbGduTTZodGgtTEo4S3BwQXBsemdYYTlzNUFpa1FmTUg4UVo3TDlJcDRxWVduUXgzcjZRRFhnbFdpYWE0U2lDVVE?oc=5",
+"source": "EFN",
+"sourceId": "gnews-target",
+"time": "2026-12-18T06:09:04Z",
+"seen": "2026-12-18T06:52:52Z",
+"companies": [
+"Skistar B"
+],
+"kind": "news",
+"cause": "Quarterly report",
+"effect": 1,
+"effects": {
+"Skistar B": 1
 }
 },
 {
@@ -1001,6 +1163,20 @@
 "kind": "news",
 "cause": "News",
 "effect": 0,
+"effects": {}
+},
+{
+"id": "644dc1704558",
+"title": "FDA godkänner Novos nya fetmamedel",
+"url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE04VHB5dXBRWFVpQmFLS3R2QnN5dVBLUGVULTFhWkVaX1ZKRU8zX0RaU3VObXYzNU1zUzZxRWlUM3Y3YVN4QmtaYlc1T1JWaUNnU0dGTlhVUkdRcnY1TWc?oc=5",
+"source": "EFN",
+"sourceId": "gnews-target",
+"time": "2026-12-18T05:58:42Z",
+"seen": "2026-12-18T06:52:52Z",
+"companies": [],
+"kind": "news",
+"cause": "Approval or launch",
+"effect": 1,
 "effects": {}
 },
 {
@@ -6869,214 +7045,6 @@
 "cause": "News",
 "effect": 0,
 "effects": {}
-},
-{
-"id": "bf3cefd496e6",
-"title": "Sen. Scott Highlights Slew of Unanswered Questions From Nvidia Saga",
-"url": "https://finance.yahoo.com/video/sen-scott-highlights-slew-unanswered-141900188.html?.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-17T14:19:00Z",
-"seen": "2026-12-17T14:36:07Z",
-"companies": [
-"Nvidia"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Nvidia": 0
-}
-},
-{
-"id": "81bb3a76bc8c",
-"title": "Bernstein Warns Amazon Stock Could Face a 600-Basis-Point AWS Growth Hit by 2027",
-"url": "https://finance.yahoo.com/markets/stocks/articles/bernstein-warns-amazon-stock-could-141856257.html?.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-17T14:18:56Z",
-"seen": "2026-12-17T14:41:43Z",
-"companies": [
-"Amazon"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Amazon": 0
-}
-},
-{
-"id": "9c10b9d0a57b",
-"title": "Michael Burry Is Eyeing the ‘Other Side’ of Cathie Wood’s NVIDIA Sale, and the Stock Is Climbing 5%. Here’s What It Means for a 65-Year-Old With $250,000 in NVIDIA",
-"url": "https://247wallst.com/investing/2026/12/17/michael-burry-is-eyeing-the-other-side-of-cathie-woods-nvidia-sale-and-the-stock-is-climbing-5-heres-what-it-means-for-a-65-year-old-with-250000-in-nvidia/?.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-17T14:17:14Z",
-"seen": "2026-12-17T14:41:43Z",
-"companies": [
-"Nvidia"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Nvidia": 0
-}
-},
-{
-"id": "e7ee77125dcd",
-"title": "Anthropic Seeks $17 Billion Financing to Buy Nvidia Chips",
-"url": "https://finance.yahoo.com/technology/ai/articles/anthropic-seeks-17-billion-financing-141655378.html?.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-17T14:16:55Z",
-"seen": "2026-12-17T14:41:43Z",
-"companies": [
-"Nvidia"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Nvidia": 0
-}
-},
-{
-"id": "b1efb7e01779",
-"title": "Gullberg & Jansson utser ny vd för dotterbolag",
-"url": "https://www.placera.se/telegram/gullberg-jansson-gullberg-jansson-utser-ny-vd-for-dotterbolag-20261217",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-17T14:16:15Z",
-"seen": "2026-12-17T14:21:13Z",
-"companies": [
-"Gullberg \\u0026 Jansson"
-],
-"kind": "news",
-"cause": "Management change",
-"effect": 0,
-"effects": {
-"Gullberg \\u0026 Jansson": 0
-}
-},
-{
-"id": "e1e0eb3c4244",
-"title": "Vd i Rusta ökar aktieinnehavet",
-"url": "https://www.placera.se/telegram/rusta-vd-i-rusta-okar-aktieinnehavet-20261217",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-17T14:14:34Z",
-"seen": "2026-12-17T14:21:13Z",
-"companies": [
-"Rusta"
-],
-"kind": "news",
-"cause": "Management change",
-"effect": 1,
-"effects": {
-"Rusta": 1
-}
-},
-{
-"id": "904a8673528b",
-"title": "IREN Stock Surges Premarket – Neocloud Firm’s First Nvidia B300-Powered Managed AI Cloud Deployment Goes Live",
-"url": "https://stocktwits.com/news-articles/markets/equity/iren-stock-surges-premarket-neocloud-firm-s-first-nvidia-b300-powered-managed-ai-cloud-deployment-goes-live/cNdcSJXRa2i?.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-17T14:12:36Z",
-"seen": "2026-12-17T14:31:14Z",
-"companies": [
-"Nvidia"
-],
-"kind": "news",
-"cause": "Share move",
-"effect": 1,
-"effects": {
-"Nvidia": 0
-}
-},
-{
-"id": "89145ac77159",
-"title": "Folksam: Josef Halldelius blir ny vd för Tre Kronor",
-"url": "https://www.placera.se/telegram/folksam-josef-halldelius-blir-ny-vd-for-tre-kronor-20261217",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-17T14:11:37Z",
-"seen": "2026-12-17T14:21:13Z",
-"companies": [],
-"kind": "news",
-"cause": "Management change",
-"effect": 0,
-"effects": {}
-},
-{
-"id": "b5d5d9a0f77e",
-"title": "Burnham: Storbritannien ska ta ägarandelar i inhemska AI-bolag",
-"url": "https://www.placera.se/telegram/burnham-storbritannien-ska-ta-agarandelar-i-inhemska-ai-bolag-20261217",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-17T14:09:59Z",
-"seen": "2026-12-17T14:21:13Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {}
-},
-{
-"id": "17f6a82f6664",
-"title": "Microsoft (MSFT) Stock Looks Reasonable After A 44% Cash Flow Gap",
-"url": "https://finance.yahoo.com/markets/stocks/articles/microsoft-msft-stock-looks-reasonable-140835339.html?.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-17T14:08:35Z",
-"seen": "2026-12-17T14:31:14Z",
-"companies": [
-"Microsoft"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Microsoft": 0
-}
-},
-{
-"id": "3565be3a6f48",
-"title": "Palo Alto Networks förvärvar AI-säkerhetsbolaget Clutch Security",
-"url": "https://www.placera.se/telegram/palo-alto-networks-palo-alto-networks-forvarvar-ai-sakerhetsbolaget-clutch-security-20261217",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-17T14:08:13Z",
-"seen": "2026-12-17T14:21:13Z",
-"companies": [
-"Palo Alto Networks"
-],
-"kind": "news",
-"cause": "Deal or takeover",
-"effect": 0,
-"effects": {
-"Palo Alto Networks": 0
-}
-},
-{
-"id": "a1eebe7bb88c",
-"title": "Raytheon får Patriot-order värd 1,9 miljarder dollar från Tyskland",
-"url": "https://www.placera.se/telegram/rtx-corporation-raytheon-far-patriot-order-vard-1-9-miljarder-dollar-fran-tyskland-20261217",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-17T14:07:12Z",
-"seen": "2026-12-17T14:21:13Z",
-"companies": [
-"RTX Corporation"
-],
-"kind": "news",
-"cause": "New order",
-"effect": 1,
-"effects": {
-"RTX Corporation": 1
-}
 }
 ],
 "ratings": [
@@ -7289,6 +7257,21 @@
 "summary": "DNB Carnegie raised its Vimian target to 52 kr from 45 kr and still says buy.",
 "source": "Placera (Finwire)",
 "url": "https://www.placera.se/telegram/vimian-group-dnb-carnegie-hojer-riktkursen-for-vimian-till-52-kronor-45-upprepar-kop-20261218"
+},
+{
+"id": "aae371a8baae",
+"name": "Kone",
+"symbol": "KNEBV.HE",
+"known": true,
+"firm": "DNB Carnegie",
+"kind": "hold",
+"action": "target_up",
+"rating": "repeats",
+"target": "53 EUR",
+"date": "2026-12-18",
+"summary": "DNB Carnegie raised its Kone target to 53 EUR from 50 EUR and still says hold. The share is at 58.8 EUR, 10% above the target.",
+"source": "Placera (Finwire)",
+"url": "https://www.placera.se/telegram/kone-dnb-carnegie-hojer-riktkursen-for-kone-till-53-euro-50-upprepar-behall-20261218"
 },
 {
 "id": "8077addb1771",
@@ -24851,6 +24834,11 @@
 "hold": 0,
 "sell": 0
 },
+"Kone": {
+"buy": 0,
+"hold": 1,
+"sell": 1
+},
 "LVMH": {
 "buy": 0,
 "hold": 1,
@@ -25005,11 +24993,6 @@
 "buy": 0,
 "hold": 1,
 "sell": 0
-},
-"Kone": {
-"buy": 0,
-"hold": 0,
-"sell": 1
 },
 "Metso": {
 "buy": 0,
@@ -25202,6 +25185,6 @@
 "sell": 0
 }
 },
-"fiAt": "2026-12-18T06:38:04Z",
+"fiAt": "2026-12-18T06:52:52Z",
 "checked": "2026-12-18T06:00:00Z"
 }
