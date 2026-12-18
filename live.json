@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-18T14:31:13Z",
+"updated": "2026-12-18T14:36:29Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -7,17 +7,47 @@
 "realtid": "ok 10 from https://www.realtid.se/feed/",
 "affarsvarlden": "HTTPError: HTTP Error 404: Not Found (https://www.affarsvarlden.se/rss)",
 "borsvarlden": "HTTPError: HTTP Error 404: Not Found (https://borsvarlden.com/feed.xml)",
-"gnews-ratings": "HTTPError: HTTP Error 429: Too Many Requests (https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv)",
+"gnews-ratings": "ok 11 from https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-target": "ok 12 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-upgrade": "HTTPError: HTTP Error 429: Too Many Requests (https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv)",
+"gnews-upgrade": "ok 10 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-cover": "ok 10 from https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-market": "ok 42 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
-"yahoo": "ok 19",
-"fi-insiders": "TimeoutError: The read operation timed out",
-"fi-shorts": "ok 331"
+"yahoo": "ok 17"
 },
 "news": [
+{
+"id": "f89d88e7dedf",
+"title": "Saabs affärsområdeschef Carl-Johan Bergholm säljer aktier för 7,8 miljoner kronor",
+"url": "https://www.placera.se/telegram/saab-saabs-affarsomradeschef-carl-johan-bergholm-saljer-aktier-for-7-8-miljoner-kronor-20261218",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-18T14:35:30Z",
+"seen": "2026-12-18T14:36:29Z",
+"companies": [
+"Saab B"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Saab B": 0
+}
+},
+{
+"id": "4bc1852d3f90",
+"title": "Beyond Meat minskar personalstyrkan med 7 procent",
+"url": "https://www.placera.se/telegram/beyond-meat-minskar-personalstyrkan-med-7-procent-20261218",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-18T14:34:44Z",
+"seen": "2026-12-18T14:36:29Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": -1,
+"effects": {}
+},
 {
 "id": "89f259d095bf",
 "title": "Fed-chefen Williams ser behov av högre räntor",
@@ -45,6 +75,24 @@
 "cause": "News",
 "effect": 0,
 "effects": {}
+},
+{
+"id": "4224cd10ab84",
+"title": "Up 12% in a Day but Still 42% Off Its High, Is Nvidia Stock a Buy?",
+"url": "https://247wallst.com/investing/2026/12/18/up-12-in-a-day-but-still-42-off-its-high-is-nvidia-stock-a-buy/?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-18T14:22:10Z",
+"seen": "2026-12-18T14:36:29Z",
+"companies": [
+"Nvidia"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Nvidia": 0
+}
 },
 {
 "id": "abab2e15310f",
@@ -94,6 +142,24 @@
 "effect": 0,
 "effects": {
 "Microsoft": 0
+}
+},
+{
+"id": "933d0deb45b8",
+"title": "EXTRAUTDELNING KNAPPAST AKTUELL ENLIGT ANALYTIKERSAMTAL (NY)",
+"url": "https://www.placera.se/telegram/seb-extrautdelning-knappast-aktuell-enligt-analytikersamtal-ny-20261218",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-18T14:18:37Z",
+"seen": "2026-12-18T14:36:29Z",
+"companies": [
+"SEB A"
+],
+"kind": "news",
+"cause": "Analyst view",
+"effect": 0,
+"effects": {
+"SEB A": 0
 }
 },
 {
@@ -227,6 +293,24 @@
 "cause": "News",
 "effect": 0,
 "effects": {}
+},
+{
+"id": "b57a7bdec81d",
+"title": "Meta’s 2027 AI Plan Leaks in a Chris Cox Memo",
+"url": "https://247wallst.com/investing/2026/12/18/metas-2027-ai-plan-leaks-in-a-chris-cox-memo/?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-18T14:07:03Z",
+"seen": "2026-12-18T14:36:29Z",
+"companies": [
+"Meta"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Meta": 0
+}
 },
 {
 "id": "6177411d598e",
@@ -6736,80 +6820,6 @@
 "effect": 1,
 "effects": {
 "Maha Capital": 1
-}
-},
-{
-"id": "34539590c9d1",
-"title": "Ålänningar bakom bolag som tar steget in på Stockholmsbörsen",
-"url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOLS1nLWVLU1RPbVVSMTBNWFZ3b1JBeEZtbzVEcHpXQUZVaFg2NEpmYU9HNTU2SEZCR3RXSGxlZnhxY1N6czZ2dEt0dDMyNnc1T2txdXZPVGp2NnllNl90Q1E0NkxMbVltRlVYNDEyWE5sZHVXOVZjeFRyZFhQaTkyTzJVV3FUMjVlWkFxMTRFUXRzVWs?oc=5",
-"source": "Nya Åland",
-"sourceId": "gnews-market",
-"time": "2026-12-18T07:36:30Z",
-"seen": "2026-12-18T07:51:50Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {}
-},
-{
-"id": "a8342d2cd751",
-"title": "Analytikern: Insiders köper – tre aktier inför nyår",
-"url": "https://www.placera.se/analys/analytikern-insiders-koper-tre-aktier-infor-nyar-2026-12-18",
-"source": "Placera",
-"sourceId": "placera",
-"time": "2026-12-18T07:36:20Z",
-"seen": "2026-12-18T07:51:50Z",
-"companies": [],
-"kind": "news",
-"cause": "Analyst view",
-"effect": 0,
-"effects": {}
-},
-{
-"id": "5fd7c7f086a5",
-"title": "Analytikern: Köp de här tre nyårsraketerna",
-"url": "https://www.placera.se/analys/analytikern-insiders-koper-tre-aktier-infor-nyar-2026-12-18",
-"source": "Placera",
-"sourceId": "placera",
-"time": "2026-12-18T07:36:20Z",
-"seen": "2026-12-18T10:33:19Z",
-"companies": [],
-"kind": "news",
-"cause": "Analyst view",
-"effect": 0,
-"effects": {}
-},
-{
-"id": "ca31942d5365",
-"title": "Hemsö förvärvar två samhällsfastigheter i Tyskland",
-"url": "https://www.placera.se/telegram/hemso-forvarvar-tva-samhallsfastigheter-i-tyskland-20261218",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-18T07:36:06Z",
-"seen": "2026-12-18T07:51:50Z",
-"companies": [],
-"kind": "news",
-"cause": "Deal or takeover",
-"effect": 0,
-"effects": {}
-},
-{
-"id": "022c44aed6b5",
-"title": "SB1 SÄNKER RIKTKURSEN TILL 126 KR (148)",
-"url": "https://www.placera.se/telegram/sca-sb1-sanker-riktkursen-till-126-kr-148-20261218",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-18T07:36:02Z",
-"seen": "2026-12-18T07:51:50Z",
-"companies": [
-"SCA B"
-],
-"kind": "news",
-"cause": "Analyst view",
-"effect": -1,
-"effects": {
-"SCA B": -1
 }
 }
 ],
