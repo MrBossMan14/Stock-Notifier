@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-18T05:56:00Z",
+"updated": "2026-12-18T06:00:49Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -9,13 +9,105 @@
 "borsvarlden": "HTTPError: HTTP Error 404: Not Found (https://borsvarlden.com/feed.xml)",
 "gnews-ratings": "ok 9 from https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-target": "ok 10 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-upgrade": "ok 9 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-upgrade": "ok 8 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-cover": "ok 10 from https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-market": "ok 39 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-market": "HTTPError: HTTP Error 429: Too Many Requests (https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv)",
 "placera-wire": "ok 50 from page",
-"yahoo": "ok 20"
+"yahoo": "ok 20",
+"fi-insiders": "ok 50",
+"fi-shorts": "ok 331"
 },
 "news": [
+{
+"id": "7c5a6555e4db",
+"title": "USA viktiga bolag - Nvidia ökade 11,8 procent",
+"url": "https://www.placera.se/telegram/usa-viktiga-bolag-nvidia-okade-11-8-procent-20261218",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-18T05:58:39Z",
+"seen": "2026-12-18T06:00:49Z",
+"companies": [
+"Nvidia"
+],
+"kind": "news",
+"cause": "News",
+"effect": 1,
+"effects": {
+"Nvidia": 1
+}
+},
+{
+"id": "363e1c33115c",
+"title": "Mestadels uppåt på börserna i Asien, Nikkei 225-index stiger 1,1 procent",
+"url": "https://www.placera.se/telegram/mestadels-uppat-pa-borserna-i-asien-nikkei-225-index-stiger-1-1-procent-20261218",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-18T05:57:29Z",
+"seen": "2026-12-18T06:00:49Z",
+"companies": [],
+"kind": "news",
+"cause": "Share move",
+"effect": 1,
+"effects": {}
+},
+{
+"id": "4ca7f200e9ae",
+"title": "Nordiska aktier i Nordamerika - Ericsson sjönk 0,8 procent",
+"url": "https://www.placera.se/telegram/nordiska-aktier-i-nordamerika-ericsson-sjonk-0-8-procent-20261218",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-18T05:57:16Z",
+"seen": "2026-12-18T06:00:49Z",
+"companies": [
+"Ericsson B"
+],
+"kind": "news",
+"cause": "Share move",
+"effect": -1,
+"effects": {
+"Ericsson B": -1
+}
+},
+{
+"id": "01e6574bf314",
+"title": "Box utökar AI-samarbetet med Anthropic",
+"url": "https://www.placera.se/telegram/box-box-utokar-ai-samarbetet-med-anthropic-20261218",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-18T05:56:00Z",
+"seen": "2026-12-18T06:00:49Z",
+"companies": [
+"BOX",
+"Anthropic",
+"Anthropic PBC"
+],
+"kind": "news",
+"cause": "News",
+"effect": 1,
+"effects": {
+"BOX": 1,
+"Anthropic": 1,
+"Anthropic PBC": 1
+}
+},
+{
+"id": "1280a042657f",
+"title": "Block betalar ytterligare 764 miljoner dollar i uppgörelse efter brister i Cash App",
+"url": "https://www.placera.se/telegram/block-block-betalar-ytterligare-764-miljoner-dollar-i-uppgorelse-efter-brister-i-cash-app-20261218",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-18T05:55:09Z",
+"seen": "2026-12-18T06:00:49Z",
+"companies": [
+"Block"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Block": 0
+}
+},
 {
 "id": "4210d51dcaa6",
 "title": "Mikael Vilenius: AI-raset påminner om it-bubblan",
@@ -156,11 +248,17 @@
 "sourceId": "placera-wire",
 "time": "2026-12-18T05:44:34Z",
 "seen": "2026-12-18T05:46:09Z",
-"companies": [],
+"companies": [
+"Anthropic",
+"Anthropic PBC"
+],
 "kind": "news",
 "cause": "Approval or launch",
 "effect": 1,
-"effects": {}
+"effects": {
+"Anthropic": 1,
+"Anthropic PBC": 1
+}
 },
 {
 "id": "e0ba83f31054",
@@ -507,11 +605,15 @@
 "sourceId": "placera-wire",
 "time": "2026-12-18T05:19:37Z",
 "seen": "2026-12-18T05:31:27Z",
-"companies": [],
+"companies": [
+"Nike"
+],
 "kind": "news",
 "cause": "Quarterly report",
 "effect": -1,
-"effects": {}
+"effects": {
+"Nike": -1
+}
 },
 {
 "id": "a9b1f5afe445",
@@ -559,13 +661,15 @@
 "time": "2026-12-18T05:17:20Z",
 "seen": "2026-12-18T05:31:27Z",
 "companies": [
-"Micron"
+"Micron",
+"Micron Technology"
 ],
 "kind": "news",
 "cause": "Quarterly report",
 "effect": 0,
 "effects": {
-"Micron": 1
+"Micron": 1,
+"Micron Technology": 1
 }
 },
 {
@@ -590,11 +694,17 @@
 "sourceId": "placera-wire",
 "time": "2026-12-18T05:16:43Z",
 "seen": "2026-12-18T05:36:30Z",
-"companies": [],
+"companies": [
+"Anthropic",
+"Anthropic PBC"
+],
 "kind": "news",
 "cause": "Approval or launch",
 "effect": 1,
-"effects": {}
+"effects": {
+"Anthropic": 1,
+"Anthropic PBC": 1
+}
 },
 {
 "id": "112b266148b8",
@@ -667,8 +777,12 @@
 "Accenture",
 "Wells Fargo",
 "Moderna",
+"Anthropic",
 "ASML HOLDING",
+"AMD",
+"Anthropic PBC",
 "SpaceX",
+"Micron Technology",
 "ASML Holding",
 "Wells Fargo \\u0026 Co L Pref"
 ],
@@ -682,8 +796,12 @@
 "Accenture": 1,
 "Wells Fargo": 1,
 "Moderna": 1,
+"Anthropic": 1,
 "ASML HOLDING": 1,
+"AMD": 1,
+"Anthropic PBC": 1,
 "SpaceX": 1,
+"Micron Technology": 1,
 "ASML Holding": 1,
 "Wells Fargo \\u0026 Co L Pref": 1
 }
@@ -6914,84 +7032,6 @@
 "effect": 0,
 "effects": {
 "Kraft Heinz": 0
-}
-},
-{
-"id": "f9c226400435",
-"title": "ECB höjer räntan",
-"url": "https://www.placera.se/nyheter/ecb-hojer-rantan-2026-12-17",
-"source": "Placera",
-"sourceId": "placera",
-"time": "2026-12-17T13:18:43Z",
-"seen": "2026-12-17T13:30:01Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": 1,
-"effects": {}
-},
-{
-"id": "c1de6f9f7669",
-"title": "ECB höjer depositräntan som väntat till 2,75 procent (uppdatering)",
-"url": "https://www.placera.se/telegram/ecb-hojer-depositrantan-som-vantat-till-2-75-procent-uppdatering-20261217",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-17T13:18:31Z",
-"seen": "2026-12-17T13:30:01Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": 1,
-"effects": {}
-},
-{
-"id": "7c6976ec6d48",
-"title": "Bally's förvärv av Evoke slutförs",
-"url": "https://www.placera.se/telegram/bally-s-forvarv-av-evoke-slutfors-20261217",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-17T13:18:18Z",
-"seen": "2026-12-17T13:30:01Z",
-"companies": [],
-"kind": "news",
-"cause": "Deal or takeover",
-"effect": 0,
-"effects": {}
-},
-{
-"id": "ba3ad0bf1ce5",
-"title": "Amazon CEO Andy Jassy says Mamdani-backed delivery bill makes doing business in NYC ‘untenable’",
-"url": "https://nypost.com/2026/12/17/business/amazon-ceo-andy-jassy-says-mamdani-backed-delivery-bill-makes-doing-business-in-nyc-untenable/?.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-17T13:17:55Z",
-"seen": "2026-12-17T13:30:01Z",
-"companies": [
-"Amazon"
-],
-"kind": "news",
-"cause": "Management change",
-"effect": 0,
-"effects": {
-"Amazon": 0
-}
-},
-{
-"id": "89767f68bb1e",
-"title": "Saab får luftvärnsorder till Moldavien",
-"url": "https://www.placera.se/nyheter/saab-far-luftvarnsorder-till-moldavien-2026-12-17",
-"source": "Placera",
-"sourceId": "placera",
-"time": "2026-12-17T13:17:46Z",
-"seen": "2026-12-17T13:30:01Z",
-"companies": [
-"Saab B"
-],
-"kind": "news",
-"cause": "New order",
-"effect": 1,
-"effects": {
-"Saab B": 1
 }
 }
 ],
@@ -24943,6 +24983,6 @@
 "sell": 0
 }
 },
-"fiAt": "2026-12-18T05:46:09Z",
-"checked": "2026-12-18T05:00:00Z"
+"fiAt": "2026-12-18T06:00:49Z",
+"checked": "2026-12-18T06:00:00Z"
 }
