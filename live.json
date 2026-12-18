@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-18T03:00:31Z",
+"updated": "2026-12-18T03:05:21Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -9,11 +9,13 @@
 "borsvarlden": "HTTPError: HTTP Error 404: Not Found (https://borsvarlden.com/feed.xml)",
 "gnews-ratings": "ok 9 from https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-target": "ok 10 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-upgrade": "ok 9 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-upgrade": "ok 8 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-cover": "ok 10 from https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-market": "ok 40 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
-"yahoo": "ok 20"
+"yahoo": "ok 20",
+"fi-insiders": "ok 50",
+"fi-shorts": "ok 331"
 },
 "news": [
 {
@@ -104,6 +106,24 @@
 "effect": 0,
 "effects": {
 "Tesla": 0
+}
+},
+{
+"id": "276d20432fd9",
+"title": "Amazon-directed Delivery Act OK’d in NYC; rocky implementation road",
+"url": "https://finance.yahoo.com/small-business/articles/amazon-directed-delivery-act-ok-021931195.html?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-18T02:19:31Z",
+"seen": "2026-12-18T03:05:21Z",
+"companies": [
+"Amazon"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Amazon": 0
 }
 },
 {
@@ -753,7 +773,6 @@
 "Moderna",
 "Anthropic",
 "ASML HOLDING",
-"AMD",
 "Anthropic PBC",
 "SpaceX",
 "Micron Technology",
@@ -772,7 +791,6 @@
 "Moderna": 1,
 "Anthropic": 1,
 "ASML HOLDING": 1,
-"AMD": 1,
 "Anthropic PBC": 1,
 "SpaceX": 1,
 "Micron Technology": 1,
@@ -860,15 +878,11 @@
 "sourceId": "placera-wire",
 "time": "2026-12-17T21:02:43Z",
 "seen": "2026-12-17T21:22:32Z",
-"companies": [
-"AMD"
-],
+"companies": [],
 "kind": "news",
 "cause": "News",
 "effect": 0,
-"effects": {
-"AMD": 0
-}
+"effects": {}
 },
 {
 "id": "85b25735c107",
@@ -1378,15 +1392,11 @@
 "sourceId": "placera-wire",
 "time": "2026-12-17T19:13:20Z",
 "seen": "2026-12-17T19:34:35Z",
-"companies": [
-"Nvidia"
-],
+"companies": [],
 "kind": "news",
 "cause": "News",
 "effect": 0,
-"effects": {
-"Nvidia": 0
-}
+"effects": {}
 },
 {
 "id": "33e8bdbc17e7",
@@ -1455,31 +1465,13 @@
 "time": "2026-12-17T18:56:05Z",
 "seen": "2026-12-17T19:34:35Z",
 "companies": [
-"Nvidia",
-"Merck \\u0026 Co",
-"Broadcom",
-"SpaceX",
-"Accenture",
-"Wells Fargo",
-"ASML Holding",
-"Wells Fargo \\u0026 Co L Pref",
-"Moderna",
-"ASML HOLDING"
+"Nvidia"
 ],
 "kind": "news",
 "cause": "Share move",
 "effect": 1,
 "effects": {
-"Nvidia": 1,
-"Merck \\u0026 Co": 1,
-"Broadcom": 1,
-"SpaceX": 1,
-"Accenture": 1,
-"Wells Fargo": 1,
-"ASML Holding": 1,
-"Wells Fargo \\u0026 Co L Pref": 1,
-"Moderna": 1,
-"ASML HOLDING": 1
+"Nvidia": 1
 }
 },
 {
@@ -1652,17 +1644,11 @@
 "sourceId": "placera-wire",
 "time": "2026-12-17T18:16:52Z",
 "seen": "2026-12-17T18:38:35Z",
-"companies": [
-"Anthropic",
-"Anthropic PBC"
-],
+"companies": [],
 "kind": "news",
 "cause": "Approval or launch",
 "effect": 1,
-"effects": {
-"Anthropic": 1,
-"Anthropic PBC": 1
-}
+"effects": {}
 },
 {
 "id": "6a7b28fe0e52",
@@ -1872,15 +1858,11 @@
 "sourceId": "placera-wire",
 "time": "2026-12-17T17:31:57Z",
 "seen": "2026-12-17T17:58:58Z",
-"companies": [
-"Securitas B"
-],
+"companies": [],
 "kind": "news",
 "cause": "News",
 "effect": 0,
-"effects": {
-"Securitas B": 0
-}
+"effects": {}
 },
 {
 "id": "795c25fa60de",
@@ -2215,9 +2197,7 @@
 "companies": [
 "STMicroelectronics N.V. ADR",
 "Infineon Technologies",
-"ASML Holding",
-"STMicroelectronics",
-"ASML HOLDING"
+"STMicroelectronics"
 ],
 "kind": "news",
 "cause": "News",
@@ -2225,9 +2205,7 @@
 "effects": {
 "STMicroelectronics N.V. ADR": 1,
 "Infineon Technologies": 1,
-"ASML Holding": 1,
-"STMicroelectronics": 1,
-"ASML HOLDING": 1
+"STMicroelectronics": 1
 }
 },
 {
@@ -2717,15 +2695,11 @@
 "sourceId": "placera-wire",
 "time": "2026-12-17T15:51:36Z",
 "seen": "2026-12-17T16:09:31Z",
-"companies": [
-"Nvidia"
-],
+"companies": [],
 "kind": "news",
 "cause": "Legal or probe",
 "effect": -1,
-"effects": {
-"Nvidia": -1
-}
+"effects": {}
 },
 {
 "id": "35fb7bf62d13",
@@ -7016,20 +6990,6 @@
 "kind": "news",
 "cause": "News",
 "effect": 1,
-"effects": {}
-},
-{
-"id": "658626bec850",
-"title": "Bank of England lämnar styrräntan oväntat oförändrad på 4,00 procent",
-"url": "https://www.placera.se/telegram/bank-of-england-lamnar-styrrantan-ovantat-oforandrad-pa-4-00-procent-20261217",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-17T12:00:31Z",
-"seen": "2026-12-17T12:05:32Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": 0,
 "effects": {}
 }
 ],
@@ -19659,18 +19619,18 @@
 }
 ],
 "shorts": {
+"Hansa Biopharma": {
+"pct": 4.57,
+"date": "2026-12-16",
+"issuer": "Hansa Biopharma AB",
+"prev": 4.75,
+"changed": "2026-12-18"
+},
 "Ericsson B": {
 "pct": 2.4,
 "date": "2026-12-16",
 "issuer": "Telefonaktiebolaget LM Ericsson",
 "prev": 2.5,
-"changed": "2026-12-18"
-},
-"Assa Abloy B": {
-"pct": 0.85,
-"date": "2026-12-15",
-"issuer": "ASSA ABLOY AB",
-"prev": 0.95,
 "changed": "2026-12-18"
 },
 "Engcon B": {
@@ -20184,13 +20144,6 @@
 "prev": 3.61,
 "changed": "2026-12-17"
 },
-"Hansa Biopharma": {
-"pct": 4.75,
-"date": "2026-12-16",
-"issuer": "Hansa Biopharma AB",
-"prev": 4.63,
-"changed": "2026-12-17"
-},
 "Hufvudstaden A": {
 "pct": 2.15,
 "date": "2026-12-16",
@@ -20552,6 +20505,13 @@
 "issuer": "Instalco AB",
 "prev": 4.12,
 "changed": "2026-12-16"
+},
+"Assa Abloy B": {
+"pct": 0.95,
+"date": "2026-12-15",
+"issuer": "ASSA ABLOY AB",
+"prev": 0.85,
+"changed": "2026-12-18"
 },
 "Electrolux B": {
 "pct": 9.62,
@@ -21874,6 +21834,22 @@
 }
 },
 "shortChanges": [
+{
+"id": "afa85e6b3613",
+"name": "Assa Abloy B",
+"from": 0.85,
+"to": 0.95,
+"date": "2026-12-15",
+"seen": "2026-12-18T03:05:21Z"
+},
+{
+"id": "e283b6c9cc79",
+"name": "Hansa Biopharma",
+"from": 4.75,
+"to": 4.57,
+"date": "2026-12-16",
+"seen": "2026-12-18T03:05:21Z"
+},
 {
 "id": "7dc60dd0e881",
 "name": "SCA B",
@@ -24257,22 +24233,6 @@
 "to": 11.4,
 "date": "2026-12-15",
 "seen": "2026-12-17T07:48:51Z"
-},
-{
-"id": "b88a149cf6c5",
-"name": "Jm",
-"from": 11.4,
-"to": 11.29,
-"date": "2026-12-15",
-"seen": "2026-12-17T07:09:51Z"
-},
-{
-"id": "1fb33036f0df",
-"name": "Hanza",
-"from": 1.3,
-"to": 1.41,
-"date": "2026-12-16",
-"seen": "2026-12-17T06:55:02Z"
 }
 ],
 "analystCounts": {
@@ -24857,6 +24817,6 @@
 "sell": 0
 }
 },
-"fiAt": "2026-12-18T02:50:39Z",
+"fiAt": "2026-12-18T03:05:21Z",
 "checked": "2026-12-18T03:00:00Z"
 }
