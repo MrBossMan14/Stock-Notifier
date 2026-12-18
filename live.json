@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-18T15:33:14Z",
+"updated": "2026-12-18T15:38:06Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -9,13 +9,38 @@
 "borsvarlden": "HTTPError: HTTP Error 404: Not Found (https://borsvarlden.com/feed.xml)",
 "gnews-ratings": "ok 10 from https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-target": "ok 11 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-upgrade": "ok 10 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-upgrade": "ok 9 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-cover": "ok 10 from https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-market": "ok 40 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
-"yahoo": "ok 20"
+"yahoo": "ok 20",
+"fi-insiders": "TimeoutError: The read operation timed out",
+"fi-shorts": "ok 331"
 },
 "news": [
+{
+"id": "f5917fbdc329",
+"title": "Citi upprepar sälj för Volvo Cars med riktkurs 9 kronor – fortsatt svaga marknadsutsikter",
+"url": "https://www.placera.se/telegram/volvo-car-citi-upprepar-salj-for-volvo-cars-med-riktkurs-9-kronor-fortsatt-svaga-marknadsutsikter-20261218",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-18T15:34:00Z",
+"seen": "2026-12-18T15:38:06Z",
+"companies": [
+"Volvo Cars med riktkurs 9 kronor – fortsatt svaga marknadsutsikter",
+"Volvo A",
+"Volvo Car B"
+],
+"summary": "Citigroup repeats sell on Volvo Cars med riktkurs 9 kronor – fortsatt svaga marknadsutsikter, target 9 kr.",
+"kind": "rating",
+"cause": "Analyst rating",
+"effect": -1,
+"effects": {
+"Volvo Cars med riktkurs 9 kronor – fortsatt svaga marknadsutsikter": -1,
+"Volvo A": -1,
+"Volvo Car B": -1
+}
+},
 {
 "id": "dde0e96d7600",
 "title": "Micron faller på annars positiv Wall Street, S&P 500-index ökar 0,6 procent",
@@ -139,6 +164,20 @@
 }
 },
 {
+"id": "fae0bc16ef44",
+"title": "SMÅ RÄNTERÖRELSER, EURON ÅTER UNDER 1:07 MOT DOLLARN",
+"url": "https://www.placera.se/telegram/rantor-valutor-sma-ranterorelser-euron-ater-under-1-07-mot-dollarn-20261218",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-18T15:22:47Z",
+"seen": "2026-12-18T15:38:06Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {}
+},
+{
 "id": "60ce571abe96",
 "title": "Nvidia reportedly upping chip compliance controls amid smuggling scandal",
 "url": "https://finance.yahoo.com/technology/article/nvidia-reportedly-upping-chip-compliance-controls-amid-smuggling-scandal-152203156.html?.tsrc=rss",
@@ -154,6 +193,24 @@
 "effect": 0,
 "effects": {
 "Nvidia": 0
+}
+},
+{
+"id": "93d80a756d6a",
+"title": "VD KÖPT AKTIER FÖR 0,4 MLN KR",
+"url": "https://www.placera.se/telegram/trelleborg-vd-kopt-aktier-for-0-4-mln-kr-20261218",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-18T15:21:54Z",
+"seen": "2026-12-18T15:38:06Z",
+"companies": [
+"Trelleborg B"
+],
+"kind": "news",
+"cause": "Management change",
+"effect": 0,
+"effects": {
+"Trelleborg B": 0
 }
 },
 {
@@ -1890,6 +1947,24 @@
 "effect": 0,
 "effects": {
 "Handelsbanken A": 0
+}
+},
+{
+"id": "ce8c27fb6860",
+"title": "Netflix-aktien närmar sig ett dödskors när analytiker sänker riktkurserna för 2027",
+"url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOTFQ0eS1QemZOLWFLazFLNnRnU25YZlNMSWNWS0NKaHFLVnpibFJKdE93YmRzZVB4ZGxGcXpWODJJUWRrSUNSQ2hYRTdQamtsWU1XYnBHU0dfUVRldUltTFBIdkVqNU5Zb3o4Y1dyVDk3d01halViRFd0dDEzUDJCTGNxZWpvakNDaTFUYzB0MzdYcXlLa3pwRjJrSXlsX0RPQ3NWQ01uRGN0WFlsSHlEUmR5TWg4Ym9oYUd2VGRJdkhJQQ?oc=5",
+"source": "Invezz",
+"sourceId": "gnews-ratings",
+"time": "2026-12-18T13:18:29Z",
+"seen": "2026-12-18T15:38:06Z",
+"companies": [
+"Netflix"
+],
+"kind": "news",
+"cause": "Analyst view",
+"effect": -1,
+"effects": {
+"Netflix": -1
 }
 },
 {
@@ -6803,75 +6878,6 @@
 "effects": {
 "Telia Company": 0
 }
-},
-{
-"id": "cd32e23d4757",
-"title": "Fluicell planerar nya kommersiella satsningar inom screening och diagnostik",
-"url": "https://www.placera.se/telegram/fluicell-fluicell-planerar-nya-kommersiella-satsningar-inom-screening-och-diagnostik-20261218",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-18T08:14:56Z",
-"seen": "2026-12-18T08:16:23Z",
-"companies": [
-"Fluicell"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Fluicell": 0
-}
-},
-{
-"id": "6991fa1cd22f",
-"title": "Novo lyfter efter FDA-klartecken",
-"url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1RQ0Y1RU04czhtRVVzT25DWXA1ektkX3N1VzVrXzZyYVI3bFZLV0UwQnBOU0JFNndlSDhfZ3BMWjYzUzUxenhkTkJVLW5hSUFYSlNMZ3JUbUJiQ00?oc=5",
-"source": "EFN",
-"sourceId": "gnews-market",
-"time": "2026-12-18T08:14:50Z",
-"seen": "2026-12-18T08:16:23Z",
-"companies": [],
-"kind": "news",
-"cause": "Approval or launch",
-"effect": 1,
-"effects": {}
-},
-{
-"id": "799abd0bba02",
-"title": "Analytikerkonsensus inför dagens USA-rapporter",
-"url": "https://www.placera.se/telegram/winnebago-industries-analytikerkonsensus-infor-dagens-usa-rapporter-20261218",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-18T08:14:31Z",
-"seen": "2026-12-18T08:16:23Z",
-"companies": [
-"Winnebago Industries"
-],
-"kind": "news",
-"cause": "Analyst view",
-"effect": 0,
-"effects": {
-"Winnebago Industries": 0
-}
-},
-{
-"id": "1c069708fdfa",
-"title": "Kepler Cheuvreux sänker riktkursen för Gränges till 210 kronor (225), upprepar köp",
-"url": "https://www.placera.se/telegram/granges-kepler-cheuvreux-sanker-riktkursen-for-granges-till-210-kronor-225-upprepar-kop-bn-20261218",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-18T08:14:20Z",
-"seen": "2026-12-18T08:16:23Z",
-"companies": [
-"Gränges"
-],
-"summary": "Kepler Cheuvreux lowered its Gränges target to 210 kr from 225 kr but still says buy. The share is at 163 kr, 29% below the target.",
-"kind": "rating",
-"cause": "Analyst rating",
-"effect": -1,
-"effects": {
-"Gränges": -1
-}
 }
 ],
 "ratings": [
@@ -7219,6 +7225,21 @@
 "summary": "Oppenheimer upgraded Goldman Sachs to market perform (from underperform). The share is at 815 USD.",
 "source": "Placera (Finwire)",
 "url": "https://www.placera.se/telegram/goldman-sachs-group-oppenheimer-hojer-goldman-sachs-till-market-perform-underperform-bn-20261218"
+},
+{
+"id": "51ce0717f1d1",
+"name": "Volvo Cars med riktkurs 9 kronor – fortsatt svaga marknadsutsikter",
+"symbol": "",
+"known": false,
+"firm": "Citigroup",
+"kind": "sell",
+"action": "reiterate",
+"rating": "repeats",
+"target": "9 kr",
+"date": "2026-12-18",
+"summary": "Citigroup repeats sell on Volvo Cars med riktkurs 9 kronor – fortsatt svaga marknadsutsikter, target 9 kr.",
+"source": "Placera (Finwire)",
+"url": "https://www.placera.se/telegram/volvo-car-citi-upprepar-salj-for-volvo-cars-med-riktkurs-9-kronor-fortsatt-svaga-marknadsutsikter-20261218"
 },
 {
 "id": "8077addb1771",
@@ -20514,46 +20535,11 @@
 }
 ],
 "shorts": {
-"Raysearch Laboratories": {
-"pct": 6.79,
-"date": "2026-12-17",
-"issuer": "RaySearch Laboratories AB (publ)",
-"prev": 7.16,
-"changed": "2026-12-18"
-},
-"Plejd": {
-"pct": 2.41,
-"date": "2026-12-17",
-"issuer": "Plejd AB",
-"prev": 2.43,
-"changed": "2026-12-18"
-},
-"Medcap": {
-"pct": 0.21,
-"date": "2026-12-17",
-"issuer": "MedCap AB (publ)",
-"prev": 0.11,
-"changed": "2026-12-18"
-},
 "Intrum": {
 "pct": 10.99,
 "date": "2026-12-17",
 "issuer": "Intrum AB",
 "prev": 10.89,
-"changed": "2026-12-18"
-},
-"Beijer Ref B": {
-"pct": 7.55,
-"date": "2026-12-17",
-"issuer": "Beijer Ref AB (publ)",
-"prev": 7.7,
-"changed": "2026-12-18"
-},
-"Bonesupport": {
-"pct": 3.43,
-"date": "2026-12-17",
-"issuer": "BONESUPPORT HOLDING AB",
-"prev": 3.33,
 "changed": "2026-12-18"
 },
 "Dormy Corporation": {
@@ -20598,67 +20584,11 @@
 "prev": 6.78,
 "changed": "2026-12-18"
 },
-"Cynca Nordic": {
-"pct": 2.63,
-"date": "2026-12-16",
-"issuer": "Cynca Nordic AB (publ)",
-"prev": 2.94,
-"changed": "2026-12-18"
-},
-"Saab B": {
-"pct": 1.67,
-"date": "2026-12-17",
-"issuer": "SAAB Aktiebolag",
-"prev": 1.57,
-"changed": "2026-12-18"
-},
-"Avanza Bank": {
-"pct": 5.9,
-"date": "2026-12-17",
-"issuer": "Avanza Bank Holding AB",
-"prev": 5.69,
-"changed": "2026-12-18"
-},
-"Mips": {
-"pct": 9.26,
-"date": "2026-12-17",
-"issuer": "Mips AB",
-"prev": 9.25,
-"changed": "2026-12-18"
-},
-"Alligator Bioscience": {
-"pct": 1.23,
-"date": "2026-12-16",
-"issuer": "Alligator Bioscience AB",
-"prev": 1.72,
-"changed": "2026-12-18"
-},
-"Knowit": {
-"pct": 1.36,
-"date": "2026-12-17",
-"issuer": "Knowit Aktiebolag (publ)",
-"prev": 1.46,
-"changed": "2026-12-18"
-},
-"Atrium Ljungberg B": {
-"pct": 1.18,
-"date": "2026-12-17",
-"issuer": "Atrium Ljungberg AB",
-"prev": 1.29,
-"changed": "2026-12-18"
-},
 "Jm": {
 "pct": 11.59,
 "date": "2026-12-17",
 "issuer": "JM AB",
 "prev": 11.5,
-"changed": "2026-12-18"
-},
-"Tele2 B": {
-"pct": 2.27,
-"date": "2026-12-17",
-"issuer": "Tele2 AB",
-"prev": 2.16,
 "changed": "2026-12-18"
 },
 "Boliden": {
@@ -20703,11 +20633,32 @@
 "prev": 2.19,
 "changed": "2026-12-18"
 },
+"Raysearch Laboratories": {
+"pct": 6.79,
+"date": "2026-12-17",
+"issuer": "RaySearch Laboratories AB (publ)",
+"prev": 7.16,
+"changed": "2026-12-18"
+},
+"Beijer Ref B": {
+"pct": 7.7,
+"date": "2026-12-17",
+"issuer": "Beijer Ref AB (publ)",
+"prev": 7.55,
+"changed": "2026-12-18"
+},
 "Xspray Pharma": {
 "pct": 1.0,
 "date": "2026-12-17",
 "issuer": "Xspray Pharma AB (publ)",
 "prev": 1.06,
+"changed": "2026-12-18"
+},
+"Mips": {
+"pct": 9.25,
+"date": "2026-12-17",
+"issuer": "Mips AB",
+"prev": 9.26,
 "changed": "2026-12-18"
 },
 "Munters": {
@@ -20899,6 +20850,13 @@
 "prev": 4.3,
 "changed": "2026-12-18"
 },
+"Atrium Ljungberg B": {
+"pct": 1.29,
+"date": "2026-12-17",
+"issuer": "Atrium Ljungberg AB",
+"prev": 1.18,
+"changed": "2026-12-18"
+},
 "Cellavision": {
 "pct": 0.55,
 "date": "2026-12-17",
@@ -20946,6 +20904,13 @@
 "date": "2026-12-17",
 "issuer": "Oncopeptides AB",
 "prev": 2.15,
+"changed": "2026-12-18"
+},
+"Bonesupport": {
+"pct": 3.33,
+"date": "2026-12-17",
+"issuer": "BONESUPPORT HOLDING AB",
+"prev": 3.43,
 "changed": "2026-12-18"
 },
 "Elekta B": {
@@ -21179,6 +21144,13 @@
 "prev": 4.62,
 "changed": "2026-12-17"
 },
+"Avanza Bank": {
+"pct": 5.69,
+"date": "2026-12-17",
+"issuer": "Avanza Bank Holding AB",
+"prev": 5.9,
+"changed": "2026-12-18"
+},
 "Boule Diagnostics": {
 "pct": 1.08,
 "date": "2026-12-17",
@@ -21192,6 +21164,13 @@
 "issuer": "Coffee Stain Group AB",
 "prev": 1.79,
 "changed": "2026-12-17"
+},
+"Saab B": {
+"pct": 1.57,
+"date": "2026-12-15",
+"issuer": "SAAB Aktiebolag",
+"prev": 1.67,
+"changed": "2026-12-18"
 },
 "Ovzon": {
 "pct": 1.51,
@@ -21262,6 +21241,13 @@
 "issuer": "Dometic Group AB (publ)",
 "prev": 3.3,
 "changed": "2026-12-17"
+},
+"Alligator Bioscience": {
+"pct": 1.72,
+"date": "2026-12-16",
+"issuer": "Alligator Bioscience AB",
+"prev": 1.23,
+"changed": "2026-12-18"
 },
 "Cloetta B": {
 "pct": 0.1,
@@ -21410,6 +21396,13 @@
 "prev": 2.15,
 "changed": "2026-12-17"
 },
+"Cynca Nordic": {
+"pct": 2.94,
+"date": "2026-12-16",
+"issuer": "Cynca Nordic AB (publ)",
+"prev": 2.63,
+"changed": "2026-12-18"
+},
 "International Petroleum Corporation": {
 "pct": 1.28,
 "date": "2026-12-16",
@@ -21437,6 +21430,13 @@
 "issuer": "H & M Hennes & Mauritz AB",
 "prev": 4.56,
 "changed": "2026-12-17"
+},
+"Plejd": {
+"pct": 2.43,
+"date": "2026-12-16",
+"issuer": "Plejd AB",
+"prev": 2.41,
+"changed": "2026-12-18"
 },
 "Kdventures": {
 "pct": 0.1,
@@ -21610,6 +21610,13 @@
 "issuer": "Asker Healthcare Group AB",
 "prev": 4.31,
 "changed": "2026-12-16"
+},
+"Tele2 B": {
+"pct": 2.16,
+"date": "2026-12-15",
+"issuer": "Tele2 AB",
+"prev": 2.27,
+"changed": "2026-12-18"
 },
 "Instalco": {
 "pct": 4.22,
@@ -21891,6 +21898,13 @@
 "issuer": "Lifco AB (publ)",
 "prev": 0.68,
 "changed": "2026-12-14"
+},
+"Knowit": {
+"pct": 1.46,
+"date": "2026-12-09",
+"issuer": "Knowit Aktiebolag (publ)",
+"prev": 1.36,
+"changed": "2026-12-18"
 },
 "Terranet": {
 "pct": 0.42,
@@ -22339,6 +22353,13 @@
 "date": "2026-11-13",
 "issuer": "Röko AB (publ)"
 },
+"Medcap": {
+"pct": 0.11,
+"date": "2026-05-01",
+"issuer": "MedCap AB (publ)",
+"prev": 0.21,
+"changed": "2026-12-18"
+},
 "Pandox B": {
 "pct": 0.49,
 "date": "2026-03-04",
@@ -22737,6 +22758,102 @@
 }
 },
 "shortChanges": [
+{
+"id": "67113aa7ad95",
+"name": "Medcap",
+"from": 0.21,
+"to": 0.11,
+"date": "2026-05-01",
+"seen": "2026-12-18T15:38:06Z"
+},
+{
+"id": "f7e9fc050cb3",
+"name": "Knowit",
+"from": 1.36,
+"to": 1.46,
+"date": "2026-12-09",
+"seen": "2026-12-18T15:38:06Z"
+},
+{
+"id": "719706751246",
+"name": "Tele2 B",
+"from": 2.27,
+"to": 2.16,
+"date": "2026-12-15",
+"seen": "2026-12-18T15:38:06Z"
+},
+{
+"id": "47a0da8b5308",
+"name": "Plejd",
+"from": 2.41,
+"to": 2.43,
+"date": "2026-12-16",
+"seen": "2026-12-18T15:38:06Z"
+},
+{
+"id": "136b8da36d31",
+"name": "Cynca Nordic",
+"from": 2.63,
+"to": 2.94,
+"date": "2026-12-16",
+"seen": "2026-12-18T15:38:06Z"
+},
+{
+"id": "21271f423d98",
+"name": "Alligator Bioscience",
+"from": 1.23,
+"to": 1.72,
+"date": "2026-12-16",
+"seen": "2026-12-18T15:38:06Z"
+},
+{
+"id": "70ce292cf8dc",
+"name": "Saab B",
+"from": 1.67,
+"to": 1.57,
+"date": "2026-12-15",
+"seen": "2026-12-18T15:38:06Z"
+},
+{
+"id": "55e9eeb75ea4",
+"name": "Avanza Bank",
+"from": 5.9,
+"to": 5.69,
+"date": "2026-12-17",
+"seen": "2026-12-18T15:38:06Z"
+},
+{
+"id": "bceee972939a",
+"name": "Bonesupport",
+"from": 3.43,
+"to": 3.33,
+"date": "2026-12-17",
+"seen": "2026-12-18T15:38:06Z"
+},
+{
+"id": "88973cc04bb4",
+"name": "Atrium Ljungberg B",
+"from": 1.18,
+"to": 1.29,
+"date": "2026-12-17",
+"seen": "2026-12-18T15:38:06Z"
+},
+{
+"id": "aeb5ec35fcba",
+"name": "Mips",
+"from": 9.26,
+"to": 9.25,
+"date": "2026-12-17",
+"seen": "2026-12-18T15:38:06Z"
+},
+{
+"id": "96bdb09d73c8",
+"name": "Beijer Ref B",
+"from": 7.55,
+"to": 7.7,
+"date": "2026-12-17",
+"seen": "2026-12-18T15:38:06Z"
+},
 {
 "id": "a56b8c8d9bee",
 "name": "Knowit",
@@ -25040,102 +25157,6 @@
 "to": 1.74,
 "date": "2026-12-16",
 "seen": "2026-12-17T15:27:27Z"
-},
-{
-"id": "37001c3e350a",
-"name": "Hemnet",
-"from": 13.3,
-"to": 13.54,
-"date": "2026-12-16",
-"seen": "2026-12-17T15:27:27Z"
-},
-{
-"id": "e1f67bf76874",
-"name": "Gapwaves",
-"from": 0.85,
-"to": 0.71,
-"date": "2026-12-16",
-"seen": "2026-12-17T15:27:27Z"
-},
-{
-"id": "21ec2994fee9",
-"name": "Bonava",
-"from": 2.16,
-"to": 1.97,
-"date": "2026-12-11",
-"seen": "2026-12-17T15:27:27Z"
-},
-{
-"id": "fe0a9e7dfdfe",
-"name": "Xvivo Perfusion",
-"from": 9.32,
-"to": 9.34,
-"date": "2026-12-16",
-"seen": "2026-12-17T15:27:27Z"
-},
-{
-"id": "7b393f36c23c",
-"name": "Biogaia",
-"from": 0.39,
-"to": 0.49,
-"date": "2026-12-16",
-"seen": "2026-12-17T15:27:27Z"
-},
-{
-"id": "2057d10fedc8",
-"name": "Unibap Space Solutions",
-"from": 0.16,
-"to": 0.21,
-"date": "2026-12-16",
-"seen": "2026-12-17T15:27:27Z"
-},
-{
-"id": "2d78d43ea717",
-"name": "Immunovia",
-"from": 2.76,
-"to": 1.12,
-"date": "2026-12-16",
-"seen": "2026-12-17T15:27:27Z"
-},
-{
-"id": "d2d52fed4ec7",
-"name": "Avanza Bank",
-"from": 5.73,
-"to": 5.79,
-"date": "2026-12-16",
-"seen": "2026-12-17T15:27:27Z"
-},
-{
-"id": "1cef25c9f1f4",
-"name": "Note",
-"from": 4.62,
-"to": 4.67,
-"date": "2026-12-16",
-"seen": "2026-12-17T15:27:27Z"
-},
-{
-"id": "8502a0574de9",
-"name": "Raysearch Laboratories",
-"from": 7.61,
-"to": 7.11,
-"date": "2026-12-16",
-"seen": "2026-12-17T15:27:27Z"
-},
-{
-"id": "7629d3b65ca7",
-"name": "Ovzon",
-"from": 1.54,
-"to": 1.51,
-"date": "2026-12-16",
-"seen": "2026-12-17T15:27:27Z"
-},
-{
-"id": "70ce292cf8dc",
-"name": "Saab B",
-"from": 1.69,
-"to": 1.57,
-"date": "2026-12-15",
-"seen": "2026-12-17T15:27:27Z"
 }
 ],
 "analystCounts": {
@@ -25448,6 +25469,11 @@
 "buy": 0,
 "hold": 1,
 "sell": 0
+},
+"Volvo Cars med riktkurs 9 kronor – fortsatt svaga marknadsutsikter": {
+"buy": 0,
+"hold": 0,
+"sell": 1
 },
 "LVMH": {
 "buy": 0,
@@ -25785,6 +25811,6 @@
 "sell": 0
 }
 },
-"fiAt": "2026-12-18T15:22:47Z",
+"fiAt": "2026-12-18T15:38:06Z",
 "checked": "2026-12-18T15:00:00Z"
 }
