@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-18T04:52:35Z",
+"updated": "2026-12-18T05:02:28Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -7,17 +7,29 @@
 "realtid": "ok 10 from https://www.realtid.se/feed/",
 "affarsvarlden": "HTTPError: HTTP Error 404: Not Found (https://www.affarsvarlden.se/rss)",
 "borsvarlden": "HTTPError: HTTP Error 404: Not Found (https://borsvarlden.com/feed.xml)",
-"gnews-ratings": "ok 10 from https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-ratings": "ok 9 from https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-target": "ok 10 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-upgrade": "ok 9 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-upgrade": "ok 8 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-cover": "ok 10 from https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-market": "ok 38 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
-"yahoo": "ok 20",
-"fi-insiders": "ok 50",
-"fi-shorts": "ok 331"
+"yahoo": "ok 20"
 },
 "news": [
+{
+"id": "467d42277fec",
+"title": "S&P 500-indexet steg efter Stockholmsbörsens stängning på torsdagen",
+"url": "https://www.placera.se/telegram/s-p-500-indexet-steg-efter-stockholmsborsens-stangning-pa-torsdagen-20261218",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-18T05:01:23Z",
+"seen": "2026-12-18T05:02:28Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": -1,
+"effects": {}
+},
 {
 "id": "7b3a5aa628b3",
 "title": "HÖJER STYRRÄNTAN TILL 1,50%",
@@ -1089,6 +1101,7 @@
 "Moderna",
 "Anthropic",
 "ASML HOLDING",
+"AMD",
 "Anthropic PBC",
 "SpaceX",
 "Micron Technology",
@@ -1107,6 +1120,7 @@
 "Moderna": 1,
 "Anthropic": 1,
 "ASML HOLDING": 1,
+"AMD": 1,
 "Anthropic PBC": 1,
 "SpaceX": 1,
 "Micron Technology": 1,
@@ -1194,11 +1208,15 @@
 "sourceId": "placera-wire",
 "time": "2026-12-17T21:02:43Z",
 "seen": "2026-12-17T21:22:32Z",
-"companies": [],
+"companies": [
+"AMD"
+],
 "kind": "news",
 "cause": "News",
 "effect": 0,
-"effects": {}
+"effects": {
+"AMD": 0
+}
 },
 {
 "id": "85b25735c107",
@@ -1708,11 +1726,15 @@
 "sourceId": "placera-wire",
 "time": "2026-12-17T19:13:20Z",
 "seen": "2026-12-17T19:34:35Z",
-"companies": [],
+"companies": [
+"Nvidia"
+],
 "kind": "news",
 "cause": "News",
 "effect": 0,
-"effects": {}
+"effects": {
+"Nvidia": 0
+}
 },
 {
 "id": "33e8bdbc17e7",
@@ -1781,13 +1803,31 @@
 "time": "2026-12-17T18:56:05Z",
 "seen": "2026-12-17T19:34:35Z",
 "companies": [
-"Nvidia"
+"Nvidia",
+"Merck \\u0026 Co",
+"Broadcom",
+"SpaceX",
+"Accenture",
+"Wells Fargo",
+"ASML Holding",
+"Wells Fargo \\u0026 Co L Pref",
+"Moderna",
+"ASML HOLDING"
 ],
 "kind": "news",
 "cause": "Share move",
 "effect": 1,
 "effects": {
-"Nvidia": 1
+"Nvidia": 1,
+"Merck \\u0026 Co": 1,
+"Broadcom": 1,
+"SpaceX": 1,
+"Accenture": 1,
+"Wells Fargo": 1,
+"ASML Holding": 1,
+"Wells Fargo \\u0026 Co L Pref": 1,
+"Moderna": 1,
+"ASML HOLDING": 1
 }
 },
 {
@@ -1960,11 +2000,17 @@
 "sourceId": "placera-wire",
 "time": "2026-12-17T18:16:52Z",
 "seen": "2026-12-17T18:38:35Z",
-"companies": [],
+"companies": [
+"Anthropic",
+"Anthropic PBC"
+],
 "kind": "news",
 "cause": "Approval or launch",
 "effect": 1,
-"effects": {}
+"effects": {
+"Anthropic": 1,
+"Anthropic PBC": 1
+}
 },
 {
 "id": "6a7b28fe0e52",
@@ -2174,11 +2220,15 @@
 "sourceId": "placera-wire",
 "time": "2026-12-17T17:31:57Z",
 "seen": "2026-12-17T17:58:58Z",
-"companies": [],
+"companies": [
+"Securitas B"
+],
 "kind": "news",
 "cause": "News",
 "effect": 0,
-"effects": {}
+"effects": {
+"Securitas B": 0
+}
 },
 {
 "id": "795c25fa60de",
@@ -2527,7 +2577,9 @@
 "companies": [
 "STMicroelectronics N.V. ADR",
 "Infineon Technologies",
-"STMicroelectronics"
+"ASML Holding",
+"STMicroelectronics",
+"ASML HOLDING"
 ],
 "kind": "news",
 "cause": "News",
@@ -2535,7 +2587,9 @@
 "effects": {
 "STMicroelectronics N.V. ADR": 1,
 "Infineon Technologies": 1,
-"STMicroelectronics": 1
+"ASML Holding": 1,
+"STMicroelectronics": 1,
+"ASML HOLDING": 1
 }
 },
 {
@@ -3025,11 +3079,15 @@
 "sourceId": "placera-wire",
 "time": "2026-12-17T15:51:36Z",
 "seen": "2026-12-17T16:09:31Z",
-"companies": [],
+"companies": [
+"Nvidia"
+],
 "kind": "news",
 "cause": "Legal or probe",
 "effect": -1,
-"effects": {}
+"effects": {
+"Nvidia": -1
+}
 },
 {
 "id": "35fb7bf62d13",
@@ -6952,24 +7010,6 @@
 "effect": 0,
 "effects": {
 "BioInvent": 0
-}
-},
-{
-"id": "a7037dae13eb",
-"title": "Rejält lyft på Stockholmsbörsen – Skanska klättrar på miljardorder",
-"url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQc2JKQ1lLQm5zNjBXUnZIZ050ci15TFdaVmFHdm1Mb0tkczllZ0xlcUpWSWNPVUNWQlV6TXpiaVY2QW9ZZllJc2pyYVZPYmNXSmJRV1ZtTGpMeTRscWpwWDFtWlBVY1ZmcFIxcVRWVXRkQjd4OS13bWMyWTk3c1BBaVF5NFBuQQ?oc=5",
-"source": "EFN",
-"sourceId": "gnews-market",
-"time": "2026-12-17T12:28:15Z",
-"seen": "2026-12-17T14:51:49Z",
-"companies": [
-"Skanska B"
-],
-"kind": "news",
-"cause": "New order",
-"effect": 1,
-"effects": {
-"Skanska B": 1
 }
 }
 ],
@@ -24798,5 +24838,5 @@
 }
 },
 "fiAt": "2026-12-18T04:52:35Z",
-"checked": "2026-12-18T04:00:00Z"
+"checked": "2026-12-18T05:00:00Z"
 }
