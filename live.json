@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-18T13:47:04Z",
+"updated": "2026-12-18T13:51:59Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -9,13 +9,49 @@
 "borsvarlden": "HTTPError: HTTP Error 404: Not Found (https://borsvarlden.com/feed.xml)",
 "gnews-ratings": "ok 11 from https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-target": "ok 12 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-upgrade": "ok 9 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-upgrade": "ok 10 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-cover": "ok 10 from https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-market": "ok 42 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
 "yahoo": "ok 20"
 },
 "news": [
+{
+"id": "161063294750",
+"title": "Wall Street ser ut att inleda fredagshandeln nedåt när Micron tynger",
+"url": "https://www.placera.se/telegram/wall-street-ser-ut-att-inleda-fredagshandeln-nedat-nar-micron-tynger-20261218",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-18T13:49:47Z",
+"seen": "2026-12-18T13:51:59Z",
+"companies": [
+"Micron"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Micron": 0
+}
+},
+{
+"id": "b8a3ded83c57",
+"title": "Nvidia skärper kontrollen av molnkunders slutkunder",
+"url": "https://www.placera.se/telegram/nvidia-nvidia-skarper-kontrollen-av-molnkunders-slutkunder-20261218",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-18T13:47:04Z",
+"seen": "2026-12-18T13:51:59Z",
+"companies": [
+"Nvidia"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Nvidia": 0
+}
+},
 {
 "id": "7b959e65ff8f",
 "title": "General Motors ska tillverka robotkomponenter åt RTX",
@@ -94,6 +130,24 @@
 "sourceId": "placera-wire",
 "time": "2026-12-18T13:33:37Z",
 "seen": "2026-12-18T13:36:11Z",
+"companies": [
+"Ovzon"
+],
+"kind": "news",
+"cause": "New order",
+"effect": 1,
+"effects": {
+"Ovzon": 1
+}
+},
+{
+"id": "0b80f85e0314",
+"title": "FÅR ORDER VÄRD 296 MLN KR FRÅN BEFINTLIG KUND",
+"url": "https://www.placera.se/telegram/ovzon-far-order-vard-296-mln-kr-fran-befintlig-kund-20261218",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-18T13:33:12Z",
+"seen": "2026-12-18T13:51:59Z",
 "companies": [
 "Ovzon"
 ],
@@ -506,11 +560,17 @@
 "sourceId": "placera-wire",
 "time": "2026-12-18T13:13:13Z",
 "seen": "2026-12-18T13:26:09Z",
-"companies": [],
+"companies": [
+"Midsona A",
+"Midsona"
+],
 "kind": "news",
 "cause": "Dividend or buyback",
 "effect": 0,
-"effects": {}
+"effects": {
+"Midsona A": 0,
+"Midsona": 0
+}
 },
 {
 "id": "3c788e57aafb",
@@ -781,12 +841,14 @@
 "time": "2026-12-18T12:55:35Z",
 "seen": "2026-12-18T13:26:09Z",
 "companies": [
+"CVC CAPITAL",
 "Industria De Diseno Textil SA"
 ],
 "kind": "news",
 "cause": "News",
 "effect": 0,
 "effects": {
+"CVC CAPITAL": 0,
 "Industria De Diseno Textil SA": 0
 }
 },
@@ -948,11 +1010,15 @@
 "sourceId": "placera-wire",
 "time": "2026-12-18T12:38:33Z",
 "seen": "2026-12-18T13:26:09Z",
-"companies": [],
+"companies": [
+"Saab B"
+],
 "kind": "news",
 "cause": "New order",
 "effect": 1,
-"effects": {}
+"effects": {
+"Saab B": 1
+}
 },
 {
 "id": "51b808916a84",
@@ -1012,11 +1078,15 @@
 "sourceId": "placera-wire",
 "time": "2026-12-18T12:33:06Z",
 "seen": "2026-12-18T13:26:09Z",
-"companies": [],
+"companies": [
+"Saab B"
+],
 "kind": "news",
 "cause": "New order",
 "effect": 1,
-"effects": {}
+"effects": {
+"Saab B": 1
+}
 },
 {
 "id": "e2bbf2921079",
@@ -6727,60 +6797,6 @@
 "Stora Enso R": 0,
 "Stora Enso R (Helsingfors)": 0,
 "Stora Enso A (Helsingfors)": 0
-}
-},
-{
-"id": "154c2523fd04",
-"title": "SÄLJER RESTEN AV PENTLAND-PROJEKTET TILL CIP-FOND",
-"url": "https://www.placera.se/telegram/hexicon-saljer-resten-av-pentland-projektet-till-cip-fond-20261218",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-18T07:09:35Z",
-"seen": "2026-12-18T07:51:50Z",
-"companies": [
-"Hexicon"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Hexicon": 0
-}
-},
-{
-"id": "b9bdd0f37c29",
-"title": "RISKÖVERFÖRING TILL EIB FÖR BALTIKUMLÅN PÅ 800 MLN EUR",
-"url": "https://www.placera.se/telegram/swedbank-riskoverforing-till-eib-for-baltikumlan-pa-800-mln-eur-20261218",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-18T07:09:25Z",
-"seen": "2026-12-18T07:51:50Z",
-"companies": [
-"Swedbank A"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Swedbank A": 0
-}
-},
-{
-"id": "bd16a728f2a3",
-"title": "Cavotec får tre USA-ordrar värda upp till 2 miljoner euro",
-"url": "https://www.placera.se/telegram/cavotec-cavotec-far-tre-usa-ordrar-varda-upp-till-2-miljoner-euro-20261218",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-18T07:06:23Z",
-"seen": "2026-12-18T07:07:48Z",
-"companies": [
-"Cavotec"
-],
-"kind": "news",
-"cause": "New order",
-"effect": 1,
-"effects": {
-"Cavotec": 1
 }
 }
 ],
