@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-18T14:26:20Z",
+"updated": "2026-12-18T14:31:13Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -7,15 +7,31 @@
 "realtid": "ok 10 from https://www.realtid.se/feed/",
 "affarsvarlden": "HTTPError: HTTP Error 404: Not Found (https://www.affarsvarlden.se/rss)",
 "borsvarlden": "HTTPError: HTTP Error 404: Not Found (https://borsvarlden.com/feed.xml)",
-"gnews-ratings": "ok 11 from https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-ratings": "HTTPError: HTTP Error 429: Too Many Requests (https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv)",
 "gnews-target": "ok 12 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-upgrade": "ok 9 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-upgrade": "HTTPError: HTTP Error 429: Too Many Requests (https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv)",
 "gnews-cover": "ok 10 from https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-market": "ok 43 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-market": "ok 42 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
-"yahoo": "ok 19"
+"yahoo": "ok 19",
+"fi-insiders": "TimeoutError: The read operation timed out",
+"fi-shorts": "ok 331"
 },
 "news": [
+{
+"id": "89f259d095bf",
+"title": "Fed-chefen Williams ser behov av högre räntor",
+"url": "https://www.placera.se/telegram/fed-chefen-williams-ser-behov-av-hogre-rantor-cnbc-20261218",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-18T14:28:07Z",
+"seen": "2026-12-18T14:31:13Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {}
+},
 {
 "id": "cd7741bb1cab",
 "title": "Svenskens AI-jätte värd 2 500 miljarder – men tillväxten bromsar",
@@ -63,6 +79,24 @@
 }
 },
 {
+"id": "3c8e94720041",
+"title": "Global Data Governance Software Market Report 2026-2030 Featuring Analysis of Microsoft, IBM, Oracle, Databricks, Collibra and Other Key Players",
+"url": "https://finance.yahoo.com/technology/articles/global-data-governance-software-market-141900566.html?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-18T14:19:00Z",
+"seen": "2026-12-18T14:31:13Z",
+"companies": [
+"Microsoft"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Microsoft": 0
+}
+},
+{
 "id": "211f4977d2f7",
 "title": "DGH International beslutar om fortsatt drift – egna kapitalet återställt",
 "url": "https://www.placera.se/telegram/dgh-international-beslutar-om-fortsatt-drift-egna-kapitalet-aterstallt-20261218",
@@ -75,6 +109,56 @@
 "cause": "News",
 "effect": 0,
 "effects": {}
+},
+{
+"id": "6811d20c01c5",
+"title": "Nvidia Rallies 12%, but Huawei Targets 2M China AI Chips",
+"url": "https://www.benzinga.com/markets/prediction-markets/26/12/64288399/nvidia-huawei-china-ai-chips?utm_source=yahooFinance&utm_campaign=partner_feed&utm_medium=referral&.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-18T14:17:19Z",
+"seen": "2026-12-18T14:31:13Z",
+"companies": [
+"Nvidia"
+],
+"kind": "news",
+"cause": "Share move",
+"effect": 1,
+"effects": {
+"Nvidia": 1
+}
+},
+{
+"id": "743035577246",
+"title": "PARLAMENTET UTREDER FÖRBUD MOT AFD",
+"url": "https://www.placera.se/telegram/tyskland-parlamentet-utreder-forbud-mot-afd-20261218",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-18T14:12:58Z",
+"seen": "2026-12-18T14:31:13Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {}
+},
+{
+"id": "c5468dffd86d",
+"title": "FÅR ORDER VÄRD 4,5 MLN KR",
+"url": "https://www.placera.se/telegram/serstech-far-order-vard-4-5-mln-kr-20261218",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-18T14:11:10Z",
+"seen": "2026-12-18T14:31:13Z",
+"companies": [
+"Serstech"
+],
+"kind": "news",
+"cause": "New order",
+"effect": 1,
+"effects": {
+"Serstech": 1
+}
 },
 {
 "id": "322e45ae792e",
@@ -6727,86 +6811,6 @@
 "effects": {
 "SCA B": -1
 }
-},
-{
-"id": "8234d4ebd670",
-"title": "Stockholmsbörsen går mot avvaktande start",
-"url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFA3UnBoa0VEaWhNdXczMUxnekRnZ1N0am1iRUhrUEQ3a1JGUWE3TzJsNDRZalM3OWJld2F5WFZrSHdIUThZaTVZeU9XaHl6MEpQZ0U4bE90aVhfaUd5a3cybzI0cEdpdjRJX0prZGJtSjV2RGw5?oc=5",
-"source": "Omni – Alla nyheter. Alla perspektiv.",
-"sourceId": "gnews-market",
-"time": "2026-12-18T07:35:53Z",
-"seen": "2026-12-18T07:56:52Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {}
-},
-{
-"id": "390b9bdc11f4",
-"title": "Stockholmsbörsen stiger – nybakat fastighetsbolag rusar",
-"url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFA3UnBoa0VEaWhNdXczMUxnekRnZ1N0am1iRUhrUEQ3a1JGUWE3TzJsNDRZalM3OWJld2F5WFZrSHdIUThZaTVZeU9XaHl6MEpQZ0U4bE90aVhfaUd5a3cybzI0cEdpdjRJX0prZGJtSjV2RGw5?oc=5",
-"source": "Omni – Alla nyheter. Alla perspektiv.",
-"sourceId": "gnews-market",
-"time": "2026-12-18T07:35:53Z",
-"seen": "2026-12-18T11:27:50Z",
-"companies": [],
-"kind": "news",
-"cause": "Share move",
-"effect": 1,
-"effects": {}
-},
-{
-"id": "35e37a04b44c",
-"title": "Stockholmsbörsen stiger – banker i topp",
-"url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFA3UnBoa0VEaWhNdXczMUxnekRnZ1N0am1iRUhrUEQ3a1JGUWE3TzJsNDRZalM3OWJld2F5WFZrSHdIUThZaTVZeU9XaHl6MEpQZ0U4bE90aVhfaUd5a3cybzI0cEdpdjRJX0prZGJtSjV2RGw5?oc=5",
-"source": "Omni – Alla nyheter. Alla perspektiv.",
-"sourceId": "gnews-market",
-"time": "2026-12-18T07:35:53Z",
-"seen": "2026-12-18T13:41:03Z",
-"companies": [],
-"kind": "news",
-"cause": "Share move",
-"effect": 1,
-"effects": {}
-},
-{
-"id": "9de4ebccf0a6",
-"title": "DNB CARNEGIE HÖJER RIKTKURSEN TILL 52 KR (45)",
-"url": "https://www.placera.se/telegram/vimian-dnb-carnegie-hojer-riktkursen-till-52-kr-45-20261218",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-18T07:34:33Z",
-"seen": "2026-12-18T07:51:50Z",
-"companies": [
-"Vimian"
-],
-"kind": "news",
-"cause": "Analyst view",
-"effect": 1,
-"effects": {
-"Vimian": 1
-}
-},
-{
-"id": "61ee4e168a85",
-"title": "Fagerhults vd Bodil Sonesson lämnar med omedelbar verkan",
-"url": "https://www.placera.se/telegram/fagerhult-group-fagerhults-vd-bodil-sonesson-lamnar-med-omedelbar-verkan-20261218",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-18T07:34:25Z",
-"seen": "2026-12-18T07:51:50Z",
-"companies": [
-"Fagerhult",
-"Latour B"
-],
-"kind": "news",
-"cause": "Management change",
-"effect": 0,
-"effects": {
-"Fagerhult": 0,
-"Latour B": 0
-}
 }
 ],
 "ratings": [
@@ -9416,10 +9420,10 @@
 ],
 "since": "2026-12-15",
 "expires": "2026-12-29",
-"price": 389.3,
+"price": 390.3,
 "currency": "SEK",
 "avgTarget": 454.0,
-"upside": 16.6
+"upside": 16.3
 },
 {
 "name": "AstraZeneca",
@@ -9430,7 +9434,7 @@
 ],
 "since": "2026-12-16",
 "expires": "2026-12-24",
-"price": 1849.5,
+"price": 1857.0,
 "currency": "SEK"
 },
 {
@@ -9442,10 +9446,10 @@
 ],
 "since": "2026-12-16",
 "expires": "2026-12-24",
-"price": 348.5,
+"price": 349.5,
 "currency": "SEK",
 "avgTarget": 382.5,
-"upside": 9.8
+"upside": 9.4
 },
 {
 "name": "Beijer Ref B",
@@ -9457,10 +9461,10 @@
 ],
 "since": "2026-12-15",
 "expires": "2026-12-29",
-"price": 173.8,
+"price": 173.6,
 "currency": "SEK",
 "avgTarget": 196.67,
-"upside": 13.2
+"upside": 13.3
 },
 {
 "name": "Carlsberg B",
@@ -9471,10 +9475,10 @@
 ],
 "since": "2026-12-14",
 "expires": "2026-12-23",
-"price": 1022.5,
+"price": 1020.0,
 "currency": "DKK",
 "avgTarget": 1185.0,
-"upside": 15.9
+"upside": 16.2
 },
 {
 "name": "Clas Ohlson B",
@@ -9485,10 +9489,10 @@
 ],
 "since": "2026-12-04",
 "expires": "2026-12-18",
-"price": 519.0,
+"price": 521.0,
 "currency": "SEK",
 "avgTarget": 562.5,
-"upside": 8.4
+"upside": 8.0
 },
 {
 "name": "HMS Networks",
@@ -9509,10 +9513,10 @@
 ],
 "since": "2026-12-18",
 "expires": "2027-01-01",
-"price": 44.98,
+"price": 45.14,
 "currency": "SEK",
 "avgTarget": 50.5,
-"upside": 12.3
+"upside": 11.9
 },
 {
 "name": "NCAB Group",
@@ -9523,10 +9527,10 @@
 ],
 "since": "2026-12-18",
 "expires": "2026-12-18",
-"price": 77.4,
+"price": 77.6,
 "currency": "SEK",
 "avgTarget": 100.0,
-"upside": 29.2
+"upside": 28.9
 },
 {
 "name": "Nordnet",
@@ -9537,10 +9541,10 @@
 ],
 "since": "2026-12-09",
 "expires": "2026-12-21",
-"price": 347.2,
+"price": 346.4,
 "currency": "SEK",
 "avgTarget": 406.0,
-"upside": 16.9
+"upside": 17.2
 },
 {
 "name": "Pandora",
@@ -9551,10 +9555,10 @@
 ],
 "since": "2026-12-14",
 "expires": "2026-12-22",
-"price": 912.8,
+"price": 914.8,
 "currency": "DKK",
 "avgTarget": 1150.0,
-"upside": 26.0
+"upside": 25.7
 },
 {
 "name": "Roblox",
@@ -9589,10 +9593,10 @@
 ],
 "since": "2026-12-17",
 "expires": "2026-12-30",
-"price": 86.18,
+"price": 86.3,
 "currency": "SEK",
 "avgTarget": 128.5,
-"upside": 49.1
+"upside": 48.9
 },
 {
 "name": "Sandvik",
@@ -9618,7 +9622,7 @@
 ],
 "since": "2026-12-16",
 "expires": "2026-12-30",
-"price": 386.7,
+"price": 386.6,
 "currency": "SEK",
 "avgTarget": 467.0,
 "upside": 20.8
@@ -9634,10 +9638,10 @@
 ],
 "since": "2026-12-14",
 "expires": "2026-12-28",
-"price": 79.3,
+"price": 79.0,
 "currency": "SEK",
 "avgTarget": 104.75,
-"upside": 32.1
+"upside": 32.6
 }
 ],
 "dropped": [
@@ -20449,18 +20453,18 @@
 }
 ],
 "shorts": {
-"Saab B": {
-"pct": 1.67,
-"date": "2026-12-17",
-"issuer": "SAAB Aktiebolag",
-"prev": 1.57,
+"Dormy Corporation": {
+"pct": 0.69,
+"date": "2026-10-23",
+"issuer": "Dormy Corporation AB",
+"prev": 0.88,
 "changed": "2026-12-18"
 },
-"Avanza Bank": {
-"pct": 5.9,
+"Swedish Logistic Property": {
+"pct": 1.08,
 "date": "2026-12-17",
-"issuer": "Avanza Bank Holding AB",
-"prev": 5.69,
+"issuer": "Swedish Logistic Property AB",
+"prev": 0.98,
 "changed": "2026-12-18"
 },
 "Mips": {
@@ -21058,6 +21062,13 @@
 "prev": 4.62,
 "changed": "2026-12-17"
 },
+"Avanza Bank": {
+"pct": 5.69,
+"date": "2026-12-17",
+"issuer": "Avanza Bank Holding AB",
+"prev": 5.9,
+"changed": "2026-12-18"
+},
 "Boule Diagnostics": {
 "pct": 1.08,
 "date": "2026-12-17",
@@ -21071,6 +21082,13 @@
 "issuer": "Coffee Stain Group AB",
 "prev": 1.79,
 "changed": "2026-12-17"
+},
+"Saab B": {
+"pct": 1.57,
+"date": "2026-12-15",
+"issuer": "SAAB Aktiebolag",
+"prev": 1.67,
+"changed": "2026-12-18"
 },
 "Ovzon": {
 "pct": 1.51,
@@ -21355,13 +21373,6 @@
 "date": "2026-12-16",
 "issuer": "VNV Global AB (publ)",
 "prev": 0.49,
-"changed": "2026-12-16"
-},
-"Swedish Logistic Property": {
-"pct": 0.98,
-"date": "2026-12-16",
-"issuer": "Swedish Logistic Property AB",
-"prev": 0.87,
 "changed": "2026-12-16"
 },
 "Green Landscaping": {
@@ -22282,11 +22293,6 @@
 "date": "2026-11-04",
 "issuer": "Verve Group Media SE"
 },
-"Dormy Corporation": {
-"pct": 0.88,
-"date": "2026-11-02",
-"issuer": "Dormy Corporation AB"
-},
 "Garo": {
 "pct": 0.78,
 "date": "2026-10-22",
@@ -22666,6 +22672,38 @@
 }
 },
 "shortChanges": [
+{
+"id": "70ce292cf8dc",
+"name": "Saab B",
+"from": 1.67,
+"to": 1.57,
+"date": "2026-12-15",
+"seen": "2026-12-18T14:31:13Z"
+},
+{
+"id": "55e9eeb75ea4",
+"name": "Avanza Bank",
+"from": 5.9,
+"to": 5.69,
+"date": "2026-12-17",
+"seen": "2026-12-18T14:31:13Z"
+},
+{
+"id": "8e2443903e65",
+"name": "Swedish Logistic Property",
+"from": 0.98,
+"to": 1.08,
+"date": "2026-12-17",
+"seen": "2026-12-18T14:31:13Z"
+},
+{
+"id": "a677233b2a58",
+"name": "Dormy Corporation",
+"from": 0.88,
+"to": 0.69,
+"date": "2026-10-23",
+"seen": "2026-12-18T14:31:13Z"
+},
 {
 "id": "aa130806f681",
 "name": "Tele2 B",
@@ -25033,38 +25071,6 @@
 "to": 7.34,
 "date": "2026-12-16",
 "seen": "2026-12-17T13:30:01Z"
-},
-{
-"id": "2e777a50ddd1",
-"name": "Ericsson B",
-"from": 2.43,
-"to": 2.5,
-"date": "2026-12-16",
-"seen": "2026-12-17T13:30:01Z"
-},
-{
-"id": "6040437ce4e7",
-"name": "Nibe Industrier",
-"from": 6.18,
-"to": 6.27,
-"date": "2026-12-16",
-"seen": "2026-12-17T13:30:01Z"
-},
-{
-"id": "e0be2dd8786d",
-"name": "Corem Property",
-"from": 4.58,
-"to": 4.59,
-"date": "2026-12-16",
-"seen": "2026-12-17T13:30:01Z"
-},
-{
-"id": "8dddb19cdf87",
-"name": "Gapwaves",
-"from": 0.6,
-"to": 0.85,
-"date": "2026-12-16",
-"seen": "2026-12-17T13:30:01Z"
 }
 ],
 "analystCounts": {
@@ -25714,6 +25720,6 @@
 "sell": 0
 }
 },
-"fiAt": "2026-12-18T14:15:53Z",
+"fiAt": "2026-12-18T14:31:13Z",
 "checked": "2026-12-18T14:00:00Z"
 }
