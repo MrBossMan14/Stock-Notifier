@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-18T10:54:45Z",
+"updated": "2026-12-18T10:59:36Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -11,11 +11,25 @@
 "gnews-target": "ok 14 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-upgrade": "ok 11 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-cover": "ok 10 from https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-market": "ok 46 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-market": "ok 45 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
 "yahoo": "ok 20"
 },
 "news": [
+{
+"id": "504627f0debc",
+"title": "Brittisk bilproduktion föll 17,4 procent i november – lägsta novembernivån sedan 1952",
+"url": "https://www.placera.se/telegram/brittisk-bilproduktion-foll-17-4-procent-i-november-lagsta-novembernivan-sedan-1952-20261218",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-18T10:55:47Z",
+"seen": "2026-12-18T10:59:36Z",
+"companies": [],
+"kind": "news",
+"cause": "Share move",
+"effect": -1,
+"effects": {}
+},
 {
 "id": "02830b8518f8",
 "title": "Gentoo Media återbetalar obligationer om 91 miljoner euro",
@@ -33,6 +47,20 @@
 "effects": {
 "Gentoo Media": 0
 }
+},
+{
+"id": "eb446b8b2820",
+"title": "Bankägarens drag före budstarten – har grepp om 68 procent av Qliro",
+"url": "https://www.realtid.se/bors-finans/bank-fintech/bankagarens-drag-fore-budstarten-har-grepp-om-68-procent-av-qliro/",
+"source": "Realtid (Finwire)",
+"sourceId": "realtid",
+"time": "2026-12-18T10:52:41Z",
+"seen": "2026-12-18T10:59:36Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {}
 },
 {
 "id": "e345fc516919",
@@ -114,6 +142,20 @@
 "kind": "news",
 "cause": "News",
 "effect": 1,
+"effects": {}
+},
+{
+"id": "8f131d1a4424",
+"title": "HG KAN SÄLJA DEL AV NORSKA VISMA",
+"url": "https://www.placera.se/telegram/riskkapital-hg-kan-salja-del-av-norska-visma-ft-20261218",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-18T10:42:46Z",
+"seen": "2026-12-18T10:59:36Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": 0,
 "effects": {}
 },
 {
@@ -787,11 +829,15 @@
 "sourceId": "placera-wire",
 "time": "2026-12-18T10:03:14Z",
 "seen": "2026-12-18T10:07:32Z",
-"companies": [],
+"companies": [
+"Freja eID"
+],
 "kind": "news",
 "cause": "New order",
 "effect": 1,
-"effects": {}
+"effects": {
+"Freja eID": 1
+}
 },
 {
 "id": "edb99d16aae7",
@@ -995,11 +1041,15 @@
 "sourceId": "placera-wire",
 "time": "2026-12-18T09:49:39Z",
 "seen": "2026-12-18T10:07:32Z",
-"companies": [],
+"companies": [
+"OncoZenge"
+],
 "kind": "news",
 "cause": "News",
 "effect": 0,
-"effects": {}
+"effects": {
+"OncoZenge": 0
+}
 },
 {
 "id": "3536ea4c507a",
@@ -1380,6 +1430,24 @@
 "cause": "News",
 "effect": 0,
 "effects": {}
+},
+{
+"id": "2d0b5d1828e7",
+"title": "Ordförandeskifte i Catena Media – två lämnar styrelsen",
+"url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0wUHFZSUFjSzJsMXJLaVZrZDJYa0E2Z0ZCTXBoTk5GR0pkOTJ1ZWpObVdBM1A5NE5kZWNXd0FRTnpxLVZOSEpENWNZbW9vZFR0Y3BOcmZiQ013ZmlWYm5HQTdHWjJTMHdTMDFGYkRXTjRvU0ppMkE?oc=5",
+"source": "EFN",
+"sourceId": "gnews-market",
+"time": "2026-12-18T09:29:38Z",
+"seen": "2026-12-18T10:59:36Z",
+"companies": [
+"Catena"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Catena": 0
+}
 },
 {
 "id": "ff7a9ad6e573",
@@ -6694,62 +6762,6 @@
 "source": "Placera (Finwire)",
 "sourceId": "placera-wire",
 "time": "2026-12-18T05:06:38Z",
-"seen": "2026-12-18T05:07:19Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {}
-},
-{
-"id": "41f478ea560d",
-"title": "Henrik Mitelman: Förbered dig på ett dramatiskt börsår – precis som vanligt",
-"url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE8xVmM3OGpUejFKVXRtaWhJdnpIMS1VemtFM1RzekRtQUkzd3RwSzNlTUFlbFZESnBYbmY2akVkNXFQZ01hWEtpM2NCNzMxc3B0WnJ2b3B3a2xYcV9HbS1qSVpQNzRoWVBVQllfRXNlcGRVWndlMXVPSnVacw?oc=5",
-"source": "EFN",
-"sourceId": "gnews-market",
-"time": "2026-12-18T05:06:32Z",
-"seen": "2026-12-18T06:38:04Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {}
-},
-{
-"id": "d2216dbbf52a",
-"title": "Konsumentpriserna i Japan ökade som väntat i årstakt i november",
-"url": "https://www.placera.se/telegram/konsumentpriserna-i-japan-okade-som-vantat-i-arstakt-i-november-20261218",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-18T05:06:01Z",
-"seen": "2026-12-18T05:07:19Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": 1,
-"effects": {}
-},
-{
-"id": "16c8c2021445",
-"title": "Japan höjer styrräntan som väntat till 1,50 procent",
-"url": "https://www.placera.se/telegram/japan-hojer-styrrantan-som-vantat-till-1-50-procent-20261218",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-18T05:04:14Z",
-"seen": "2026-12-18T05:07:19Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": 1,
-"effects": {}
-},
-{
-"id": "2d3f6daa7c58",
-"title": "Mexiko lämnar styrräntan som väntat oförändrad vid 6,25 procent",
-"url": "https://www.placera.se/telegram/mexiko-lamnar-styrrantan-som-vantat-oforandrad-vid-6-25-procent-20261218",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-18T05:03:31Z",
 "seen": "2026-12-18T05:07:19Z",
 "companies": [],
 "kind": "news",
