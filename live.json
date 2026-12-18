@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-18T13:36:11Z",
+"updated": "2026-12-18T13:41:03Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -10,12 +10,28 @@
 "gnews-ratings": "ok 11 from https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-target": "ok 12 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-upgrade": "ok 9 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-cover": "ok 10 from https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-cover": "HTTPError: HTTP Error 429: Too Many Requests (https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv)",
 "gnews-market": "ok 42 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
-"yahoo": "ok 19"
+"yahoo": "ok 20",
+"fi-insiders": "ok 50",
+"fi-shorts": "ok 331"
 },
 "news": [
+{
+"id": "ecaa7430aec5",
+"title": "EU öppnar samtliga förhandlingsområden med Ukraina – kräver fortsatta reformer",
+"url": "https://www.placera.se/telegram/eu-oppnar-samtliga-forhandlingsomraden-med-ukraina-kraver-fortsatta-reformer-20261218",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-18T13:36:16Z",
+"seen": "2026-12-18T13:41:03Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {}
+},
 {
 "id": "fcb5d3d9390d",
 "title": "Ovzon får order värd 296 miljoner kronor från europeisk Natokund",
@@ -106,6 +122,24 @@
 "effect": 0,
 "effects": {
 "Epiroc B": 0
+}
+},
+{
+"id": "c8ce6c916be6",
+"title": "Immunovia’s CEO on the gap Galleri leaves open",
+"url": "https://www.placera.se/telegram/immunovia-immunovia-s-ceo-on-the-gap-galleri-leaves-open-20261218",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-18T13:24:09Z",
+"seen": "2026-12-18T13:41:03Z",
+"companies": [
+"Immunovia"
+],
+"kind": "news",
+"cause": "Management change",
+"effect": 0,
+"effects": {
+"Immunovia": 0
 }
 },
 {
@@ -376,6 +410,24 @@
 "effect": 0,
 "effects": {
 "Volvo Car B": 0
+}
+},
+{
+"id": "ae05450d801e",
+"title": "Amazon Stock: Can AWS Reach $1 Trillion In Time?",
+"url": "https://www.trefis.com/stock/amzn/articles/635994/amazon-stock-at-250-can-aws-reach-1-trillion/2026-12-18?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-18T13:14:41Z",
+"seen": "2026-12-18T13:41:03Z",
+"companies": [
+"Amazon"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Amazon": 0
 }
 },
 {
@@ -6065,6 +6117,20 @@
 "effects": {}
 },
 {
+"id": "35e37a04b44c",
+"title": "Stockholmsbörsen stiger – banker i topp",
+"url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFA3UnBoa0VEaWhNdXczMUxnekRnZ1N0am1iRUhrUEQ3a1JGUWE3TzJsNDRZalM3OWJld2F5WFZrSHdIUThZaTVZeU9XaHl6MEpQZ0U4bE90aVhfaUd5a3cybzI0cEdpdjRJX0prZGJtSjV2RGw5?oc=5",
+"source": "Omni – Alla nyheter. Alla perspektiv.",
+"sourceId": "gnews-market",
+"time": "2026-12-18T07:35:53Z",
+"seen": "2026-12-18T13:41:03Z",
+"companies": [],
+"kind": "news",
+"cause": "Share move",
+"effect": 1,
+"effects": {}
+},
+{
 "id": "9de4ebccf0a6",
 "title": "DNB CARNEGIE HÖJER RIKTKURSEN TILL 52 KR (45)",
 "url": "https://www.placera.se/telegram/vimian-dnb-carnegie-hojer-riktkursen-till-52-kr-45-20261218",
@@ -6737,78 +6803,6 @@
 "effect": 0,
 "effects": {
 "Pandox B": 0
-}
-},
-{
-"id": "7e9215c027ba",
-"title": "Truecaller förvärvar AI-agent för samtal",
-"url": "https://www.placera.se/telegram/truecaller-truecaller-forvarvar-ai-agent-for-samtal-20261218",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-18T07:04:42Z",
-"seen": "2026-12-18T07:07:48Z",
-"companies": [
-"Truecaller B"
-],
-"kind": "news",
-"cause": "Deal or takeover",
-"effect": 0,
-"effects": {
-"Truecaller B": 0
-}
-},
-{
-"id": "c7045a24bcd1",
-"title": "Något bättre bokningsläge för Skistar",
-"url": "https://www.realtid.se/bors-finans/nagot-battre-bokningslage-for-skistar/",
-"source": "Realtid (Finwire)",
-"sourceId": "realtid",
-"time": "2026-12-18T07:04:23Z",
-"seen": "2026-12-18T07:51:50Z",
-"companies": [
-"Skistar B"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Skistar B": 0
-}
-},
-{
-"id": "a8686d71ed4e",
-"title": "Mycronic får order värd 7-9 miljoner dollar från ny kund",
-"url": "https://www.placera.se/telegram/mycronic-mycronic-far-order-vard-7-9-miljoner-dollar-fran-ny-kund-20261218",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-18T07:04:00Z",
-"seen": "2026-12-18T07:07:48Z",
-"companies": [
-"Mycronic"
-],
-"kind": "news",
-"cause": "New order",
-"effect": 1,
-"effects": {
-"Mycronic": 1
-}
-},
-{
-"id": "66572c3c0cf3",
-"title": "JM produktionsstartar 85 bostäder i Göteborg",
-"url": "https://www.placera.se/telegram/jm-jm-produktionsstartar-85-bostader-i-goteborg-20261218",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-18T07:03:29Z",
-"seen": "2026-12-18T07:07:48Z",
-"companies": [
-"JM"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"JM": 0
 }
 }
 ],
@@ -9419,10 +9413,10 @@
 ],
 "since": "2026-12-15",
 "expires": "2026-12-29",
-"price": 389.7,
+"price": 389.3,
 "currency": "SEK",
 "avgTarget": 454.0,
-"upside": 16.5
+"upside": 16.6
 },
 {
 "name": "AstraZeneca",
@@ -9433,7 +9427,7 @@
 ],
 "since": "2026-12-16",
 "expires": "2026-12-24",
-"price": 1854.0,
+"price": 1849.5,
 "currency": "SEK"
 },
 {
@@ -9445,10 +9439,10 @@
 ],
 "since": "2026-12-16",
 "expires": "2026-12-24",
-"price": 351.0,
+"price": 348.5,
 "currency": "SEK",
 "avgTarget": 382.5,
-"upside": 9.0
+"upside": 9.8
 },
 {
 "name": "Beijer Ref B",
@@ -9460,10 +9454,10 @@
 ],
 "since": "2026-12-15",
 "expires": "2026-12-29",
-"price": 174.1,
+"price": 173.8,
 "currency": "SEK",
 "avgTarget": 196.67,
-"upside": 13.0
+"upside": 13.2
 },
 {
 "name": "Carlsberg B",
@@ -9474,10 +9468,10 @@
 ],
 "since": "2026-12-14",
 "expires": "2026-12-23",
-"price": 1024.5,
+"price": 1022.5,
 "currency": "DKK",
 "avgTarget": 1185.0,
-"upside": 15.7
+"upside": 15.9
 },
 {
 "name": "Clas Ohlson B",
@@ -9512,10 +9506,10 @@
 ],
 "since": "2026-12-18",
 "expires": "2027-01-01",
-"price": 44.88,
+"price": 44.98,
 "currency": "SEK",
 "avgTarget": 50.5,
-"upside": 12.5
+"upside": 12.3
 },
 {
 "name": "NCAB Group",
@@ -9526,10 +9520,10 @@
 ],
 "since": "2026-12-18",
 "expires": "2026-12-18",
-"price": 78.2,
+"price": 77.4,
 "currency": "SEK",
 "avgTarget": 100.0,
-"upside": 27.9
+"upside": 29.2
 },
 {
 "name": "Nordnet",
@@ -9540,10 +9534,10 @@
 ],
 "since": "2026-12-09",
 "expires": "2026-12-21",
-"price": 348.6,
+"price": 347.2,
 "currency": "SEK",
 "avgTarget": 406.0,
-"upside": 16.5
+"upside": 16.9
 },
 {
 "name": "Pandora",
@@ -9592,10 +9586,10 @@
 ],
 "since": "2026-12-17",
 "expires": "2026-12-30",
-"price": 86.74,
+"price": 86.18,
 "currency": "SEK",
 "avgTarget": 128.5,
-"upside": 48.1
+"upside": 49.1
 },
 {
 "name": "Sandvik",
@@ -9606,10 +9600,10 @@
 ],
 "since": "2026-12-17",
 "expires": "2026-12-29",
-"price": 341.8,
+"price": 340.5,
 "currency": "SEK",
 "avgTarget": 422.5,
-"upside": 23.6
+"upside": 24.1
 },
 {
 "name": "Swedbank A",
@@ -9621,10 +9615,10 @@
 ],
 "since": "2026-12-16",
 "expires": "2026-12-30",
-"price": 387.9,
+"price": 386.7,
 "currency": "SEK",
 "avgTarget": 467.0,
-"upside": 20.4
+"upside": 20.8
 },
 {
 "name": "Systemair",
@@ -9637,10 +9631,10 @@
 ],
 "since": "2026-12-14",
 "expires": "2026-12-28",
-"price": 79.1,
+"price": 79.3,
 "currency": "SEK",
 "avgTarget": 104.75,
-"upside": 32.4
+"upside": 32.1
 }
 ],
 "dropped": [
@@ -9670,6 +9664,26 @@
 }
 ],
 "insiders": [
+{
+"id": "A004E7111",
+"published": "2026-12-18",
+"company": "Mendus AB",
+"person": "Sven Arne Andreasson",
+"role": "chair",
+"related": false,
+"kind": "Förvärv",
+"action": "bought",
+"instrument": "Mendus AB",
+"type": "Aktie",
+"date": "2026-12-18",
+"volume": 31293.0,
+"price": 4.2242,
+"currency": "SEK",
+"amount": 132188,
+"status": "",
+"url": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Rapportsammanst%C3%A4llning/Index/A004E711-1?s%C3%B6kfunktion=Insyn",
+"name": "Mendus"
+},
 {
 "id": "A004E7061",
 "published": "2026-12-18",
@@ -20432,6 +20446,34 @@
 }
 ],
 "shorts": {
+"Swedbank A": {
+"pct": 1.5,
+"date": "2026-12-17",
+"issuer": "Swedbank AB",
+"prev": 1.39,
+"changed": "2026-12-18"
+},
+"Securitas B": {
+"pct": 5.04,
+"date": "2026-12-17",
+"issuer": "Securitas AB",
+"prev": 5.02,
+"changed": "2026-12-18"
+},
+"Raysearch Laboratories": {
+"pct": 6.79,
+"date": "2026-12-17",
+"issuer": "RaySearch Laboratories AB (publ)",
+"prev": 7.16,
+"changed": "2026-12-18"
+},
+"Beijer Ref B": {
+"pct": 7.7,
+"date": "2026-12-17",
+"issuer": "Beijer Ref AB (publ)",
+"prev": 7.59,
+"changed": "2026-12-18"
+},
 "Xspray Pharma": {
 "pct": 1.0,
 "date": "2026-12-17",
@@ -20467,18 +20509,11 @@
 "prev": 13.85,
 "changed": "2026-12-18"
 },
-"Epiroc B": {
-"pct": 1.99,
+"Cantargia": {
+"pct": 1.8,
 "date": "2026-12-17",
-"issuer": "Epiroc Aktiebolag",
-"prev": 1.9,
-"changed": "2026-12-18"
-},
-"Camurus": {
-"pct": 2.94,
-"date": "2026-12-17",
-"issuer": "Camurus AB",
-"prev": 3.31,
+"issuer": "CANTARGIA AB",
+"prev": 1.69,
 "changed": "2026-12-18"
 },
 "Getinge B": {
@@ -20691,25 +20726,11 @@
 "prev": 1.87,
 "changed": "2026-12-18"
 },
-"Raysearch Laboratories": {
-"pct": 7.16,
-"date": "2026-12-17",
-"issuer": "RaySearch Laboratories AB (publ)",
-"prev": 7.02,
-"changed": "2026-12-18"
-},
 "Oncopeptides": {
 "pct": 2.12,
 "date": "2026-12-17",
 "issuer": "Oncopeptides AB",
 "prev": 2.15,
-"changed": "2026-12-18"
-},
-"Cantargia": {
-"pct": 1.69,
-"date": "2026-12-17",
-"issuer": "CANTARGIA AB",
-"prev": 1.73,
 "changed": "2026-12-18"
 },
 "Bonesupport": {
@@ -21062,13 +21083,6 @@
 "prev": 3.3,
 "changed": "2026-12-17"
 },
-"Beijer Ref B": {
-"pct": 7.59,
-"date": "2026-12-16",
-"issuer": "Beijer Ref AB (publ)",
-"prev": 7.49,
-"changed": "2026-12-17"
-},
 "Alligator Bioscience": {
 "pct": 1.72,
 "date": "2026-12-16",
@@ -21312,6 +21326,13 @@
 "prev": 0.45,
 "changed": "2026-12-16"
 },
+"Epiroc B": {
+"pct": 1.9,
+"date": "2026-12-15",
+"issuer": "Epiroc Aktiebolag",
+"prev": 1.99,
+"changed": "2026-12-18"
+},
 "Invisio": {
 "pct": 6.82,
 "date": "2026-12-15",
@@ -21457,13 +21478,6 @@
 "date": "2023-05-10",
 "issuer": "IMPLANTICA AG",
 "prev": 0.2,
-"changed": "2026-12-16"
-},
-"Securitas B": {
-"pct": 5.02,
-"date": "2026-12-15",
-"issuer": "Securitas AB",
-"prev": 5.03,
 "changed": "2026-12-16"
 },
 "Asker Healthcare": {
@@ -21621,13 +21635,6 @@
 "prev": 5.67,
 "changed": "2026-12-14"
 },
-"Swedbank A": {
-"pct": 1.39,
-"date": "2026-12-11",
-"issuer": "Swedbank AB",
-"prev": 0.99,
-"changed": "2026-12-14"
-},
 "Sandvik": {
 "pct": 0.59,
 "date": "2026-12-11",
@@ -21688,6 +21695,13 @@
 "issuer": "Fagerhult Group AB",
 "prev": 0.3,
 "changed": "2026-12-14"
+},
+"Camurus": {
+"pct": 3.31,
+"date": "2026-12-10",
+"issuer": "Camurus AB",
+"prev": 2.94,
+"changed": "2026-12-18"
 },
 "Norion Bank": {
 "pct": 0.29,
@@ -22649,6 +22663,62 @@
 }
 },
 "shortChanges": [
+{
+"id": "9e16fa246b88",
+"name": "Camurus",
+"from": 2.94,
+"to": 3.31,
+"date": "2026-12-10",
+"seen": "2026-12-18T13:41:03Z"
+},
+{
+"id": "be1824f7a31c",
+"name": "Epiroc B",
+"from": 1.99,
+"to": 1.9,
+"date": "2026-12-15",
+"seen": "2026-12-18T13:41:03Z"
+},
+{
+"id": "59970c48e5cb",
+"name": "Cantargia",
+"from": 1.69,
+"to": 1.8,
+"date": "2026-12-17",
+"seen": "2026-12-18T13:41:03Z"
+},
+{
+"id": "96bdb09d73c8",
+"name": "Beijer Ref B",
+"from": 7.59,
+"to": 7.7,
+"date": "2026-12-17",
+"seen": "2026-12-18T13:41:03Z"
+},
+{
+"id": "2610621fd107",
+"name": "Raysearch Laboratories",
+"from": 7.16,
+"to": 6.79,
+"date": "2026-12-17",
+"seen": "2026-12-18T13:41:03Z"
+},
+{
+"id": "e8703727634f",
+"name": "Securitas B",
+"from": 5.02,
+"to": 5.04,
+"date": "2026-12-17",
+"seen": "2026-12-18T13:41:03Z"
+},
+{
+"id": "a6e7cf20d8dc",
+"name": "Swedbank A",
+"from": 1.39,
+"to": 1.5,
+"date": "2026-12-17",
+"seen": "2026-12-18T13:41:03Z"
+},
 {
 "id": "1412221c8892",
 "name": "Oncopeptides",
@@ -24992,62 +25062,6 @@
 "to": 1.85,
 "date": "2026-12-10",
 "seen": "2026-12-17T13:30:01Z"
-},
-{
-"id": "f2d0909aacd8",
-"name": "Smart Eye",
-"from": 3.93,
-"to": 3.83,
-"date": "2026-12-16",
-"seen": "2026-12-17T13:30:01Z"
-},
-{
-"id": "beaf3bf6c5b1",
-"name": "EQT",
-"from": 2.97,
-"to": 3.07,
-"date": "2026-12-16",
-"seen": "2026-12-17T13:30:01Z"
-},
-{
-"id": "3b1cc1c958cc",
-"name": "NCC B",
-"from": 0.4,
-"to": 0.21,
-"date": "2026-12-09",
-"seen": "2026-12-17T13:30:01Z"
-},
-{
-"id": "f68f366dddee",
-"name": "Holmen B",
-"from": 1.96,
-"to": 2.06,
-"date": "2026-12-16",
-"seen": "2026-12-17T13:30:01Z"
-},
-{
-"id": "8e3aa9e8aafa",
-"name": "Swedish Orphan Biovitrum",
-"from": 1.64,
-"to": 1.74,
-"date": "2026-12-16",
-"seen": "2026-12-17T13:30:01Z"
-},
-{
-"id": "99e47906949d",
-"name": "Getinge B",
-"from": 2.57,
-"to": 2.52,
-"date": "2026-12-16",
-"seen": "2026-12-17T13:30:01Z"
-},
-{
-"id": "3a7569077ea2",
-"name": "Elekta B",
-"from": 15.39,
-"to": 15.16,
-"date": "2026-12-16",
-"seen": "2026-12-17T13:30:01Z"
 }
 ],
 "analystCounts": {
@@ -25697,6 +25711,6 @@
 "sell": 0
 }
 },
-"fiAt": "2026-12-18T13:26:09Z",
+"fiAt": "2026-12-18T13:41:03Z",
 "checked": "2026-12-18T13:00:00Z"
 }
