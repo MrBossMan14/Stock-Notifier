@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-18T12:06:52Z",
+"updated": "2026-12-18T12:11:45Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -7,15 +7,33 @@
 "realtid": "ok 10 from https://www.realtid.se/feed/",
 "affarsvarlden": "HTTPError: HTTP Error 404: Not Found (https://www.affarsvarlden.se/rss)",
 "borsvarlden": "HTTPError: HTTP Error 404: Not Found (https://borsvarlden.com/feed.xml)",
-"gnews-ratings": "ok 11 from https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-ratings": "ok 12 from https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-target": "ok 14 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-upgrade": "HTTPError: HTTP Error 429: Too Many Requests (https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv)",
-"gnews-cover": "ok 9 from https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-market": "ok 42 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-upgrade": "ok 11 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-cover": "ok 10 from https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-market": "ok 43 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
-"yahoo": "ok 20"
+"yahoo": "ok 18"
 },
 "news": [
+{
+"id": "400402e6c372",
+"title": "Absolicon tillförs 84 000 kronor genom optionslösen",
+"url": "https://www.placera.se/telegram/absolicon-solar-collector-absolicon-tillfors-84-000-kronor-genom-optionslosen-20261218",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-18T12:08:57Z",
+"seen": "2026-12-18T12:11:45Z",
+"companies": [
+"Absolicon"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Absolicon": 0
+}
+},
 {
 "id": "fbf9847de436",
 "title": "KKR räknar med rekordhögt investeringsresultat i fjärde kvartalet",
@@ -75,6 +93,24 @@
 }
 },
 {
+"id": "8e5282891afd",
+"title": "Market Chatter: US Justice Department Sought to Question Senior Commerce Official Over Nvidia-China Probe",
+"url": "https://finance.yahoo.com/markets/stocks/articles/market-chatter-us-justice-department-120216326.html?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-18T12:02:16Z",
+"seen": "2026-12-18T12:11:45Z",
+"companies": [
+"Nvidia"
+],
+"kind": "news",
+"cause": "Legal or probe",
+"effect": -1,
+"effects": {
+"Nvidia": -1
+}
+},
+{
 "id": "3f320cdcb1b6",
 "title": "ABM Industries höjer utdelningen för 59:e året i rad",
 "url": "https://www.placera.se/telegram/abm-industries-abm-industries-hojer-utdelningen-for-59-e-aret-i-rad-20261218",
@@ -90,6 +126,24 @@
 "effect": 1,
 "effects": {
 "ABM Industries": 1
+}
+},
+{
+"id": "c8cb58d89c66",
+"title": "Amazon warns NYC shoppers of up to $5 more an order, but the City Council says a company-funded study points to 15 cents",
+"url": "https://finance.yahoo.com/economy/policy/articles/amazon-warns-nyc-shoppers-5-120000614.html?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-18T12:00:00Z",
+"seen": "2026-12-18T12:11:45Z",
+"companies": [
+"Amazon"
+],
+"kind": "news",
+"cause": "New order",
+"effect": 1,
+"effects": {
+"Amazon": 1
 }
 },
 {
@@ -111,6 +165,24 @@
 }
 },
 {
+"id": "7da30a397f74",
+"title": "Morgan Stanley Sees 54% Upside for Microsoft Stock in 2027",
+"url": "https://finance.yahoo.com/markets/stocks/articles/morgan-stanley-sees-54-upside-115840595.html?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-18T11:58:40Z",
+"seen": "2026-12-18T12:11:45Z",
+"companies": [
+"Microsoft"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Microsoft": 0
+}
+},
+{
 "id": "6b7e7bfc48c0",
 "title": "Sveriges råstålsproduktion ökade med 15,2 procent i november",
 "url": "https://www.placera.se/telegram/sveriges-rastalsproduktion-okade-med-15-2-procent-i-november-20261218",
@@ -123,6 +195,24 @@
 "cause": "News",
 "effect": 1,
 "effects": {}
+},
+{
+"id": "a74cef6b9756",
+"title": "BioVal update: Saniona’s SAN2668 valued at SEK 2.79B",
+"url": "https://www.placera.se/telegram/saniona-bioval-update-saniona-s-san2668-valued-at-sek-2-79b-20261218",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-18T11:54:34Z",
+"seen": "2026-12-18T12:11:45Z",
+"companies": [
+"Saniona"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Saniona": 0
+}
 },
 {
 "id": "a9933c12b2c1",
@@ -208,6 +298,24 @@
 "effect": 0,
 "effects": {
 "Apple": 0
+}
+},
+{
+"id": "def04b215e93",
+"title": "Reddit’s Google Deal Extension Opens Door To New AI Revenue Opportunities, Says Citi — Sees 85% Upside For RDDT Stock",
+"url": "https://stocktwits.com/news-articles/markets/equity/reddit-s-google-deal-extension-opens-door-to-new-ai-revenue-opportunities-says-citi-sees-85-upside-for-rddt-stock/cNddZXhRa5G?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-18T11:42:05Z",
+"seen": "2026-12-18T12:11:45Z",
+"companies": [
+"Alphabet"
+],
+"kind": "news",
+"cause": "Quarterly report",
+"effect": 0,
+"effects": {
+"Alphabet": 0
 }
 },
 {
@@ -400,15 +508,11 @@
 "sourceId": "placera-wire",
 "time": "2026-12-18T11:34:26Z",
 "seen": "2026-12-18T11:38:01Z",
-"companies": [
-"Sdiptech B"
-],
+"companies": [],
 "kind": "news",
 "cause": "News",
 "effect": 0,
-"effects": {
-"Sdiptech B": 0
-}
+"effects": {}
 },
 {
 "id": "424e18372235",
@@ -425,7 +529,6 @@
 "Dynavox Group",
 "Swedbank A",
 "SCA B",
-"Skistar B",
 "Volvo Car B",
 "NCAB Group",
 "Polygiene",
@@ -443,7 +546,6 @@
 "Dynavox Group": 0,
 "Swedbank A": 0,
 "SCA B": 0,
-"Skistar B": 0,
 "Volvo Car B": 0,
 "NCAB Group": 0,
 "Polygiene": 0,
@@ -704,15 +806,11 @@
 "sourceId": "placera-wire",
 "time": "2026-12-18T11:16:49Z",
 "seen": "2026-12-18T11:33:08Z",
-"companies": [
-"Volvo Car B"
-],
+"companies": [],
 "kind": "news",
 "cause": "News",
 "effect": 0,
-"effects": {
-"Volvo Car B": 0
-}
+"effects": {}
 },
 {
 "id": "abf41f72e310",
@@ -722,15 +820,11 @@
 "sourceId": "placera-wire",
 "time": "2026-12-18T11:16:36Z",
 "seen": "2026-12-18T11:33:08Z",
-"companies": [
-"Volvo Car B"
-],
+"companies": [],
 "kind": "news",
 "cause": "Deal or takeover",
 "effect": 0,
-"effects": {
-"Volvo Car B": 0
-}
+"effects": {}
 },
 {
 "id": "175ae7cffa04",
@@ -759,15 +853,13 @@
 "time": "2026-12-18T11:14:36Z",
 "seen": "2026-12-18T11:27:50Z",
 "companies": [
-"Volvo A",
-"Volvo Car B"
+"Volvo A"
 ],
 "kind": "news",
 "cause": "News",
 "effect": 0,
 "effects": {
-"Volvo A": 0,
-"Volvo Car B": 0
+"Volvo A": 0
 }
 },
 {
@@ -778,15 +870,11 @@
 "sourceId": "placera-wire",
 "time": "2026-12-18T11:13:26Z",
 "seen": "2026-12-18T11:33:08Z",
-"companies": [
-"Volvo Car B"
-],
+"companies": [],
 "kind": "news",
 "cause": "Deal or takeover",
 "effect": 0,
-"effects": {
-"Volvo Car B": 0
-}
+"effects": {}
 },
 {
 "id": "1c6fd7b0055e",
@@ -976,15 +1064,11 @@
 "sourceId": "placera-wire",
 "time": "2026-12-18T11:00:09Z",
 "seen": "2026-12-18T11:27:50Z",
-"companies": [
-"Alibaba Group"
-],
+"companies": [],
 "kind": "news",
 "cause": "News",
 "effect": 0,
-"effects": {
-"Alibaba Group": 0
-}
+"effects": {}
 },
 {
 "id": "504627f0debc",
@@ -6649,116 +6733,6 @@
 "effect": 0,
 "effects": {
 "Sweco B": 0
-}
-},
-{
-"id": "ddffe8d2f262",
-"title": "Micron rasar 7 procent i efterhandeln, Nvidia backar 3 procent",
-"url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPUjBqejNra3cxTzNkWmZib1BYY1kzQi1LV3B3VzJ3V2R6eE9WYTBUTHRjNUhuYlN6cFI3WnAyaVV2SlRfNE5BMFlvT0Z0cjE2YjZuMkFESmFzTnN5aE9JRl84YnJRMU00eWxOS1JNaWpyVXlpeDJ0SFhIVjFoUXBKS3hKZ3M1Y1pvZlZiTjk0ZE5DeDJ3ZVVyaw?oc=5",
-"source": "morgonbladet.se",
-"sourceId": "gnews-market",
-"time": "2026-12-18T06:06:44Z",
-"seen": "2026-12-18T08:39:53Z",
-"companies": [
-"Nvidia",
-"Micron"
-],
-"kind": "news",
-"cause": "Share move",
-"effect": -1,
-"effects": {
-"Nvidia": -1,
-"Micron": -1
-}
-},
-{
-"id": "c51683051387",
-"title": "Bekräftat: Netflix säkrar exklusiva VM-rättigheter i USA i miljardavtal",
-"url": "https://www.placera.se/telegram/netflix-bekraftat-netflix-sakrar-exklusiva-vm-rattigheter-i-usa-i-miljardavtal-20261218",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-18T06:05:58Z",
-"seen": "2026-12-18T06:38:04Z",
-"companies": [
-"Netflix"
-],
-"kind": "news",
-"cause": "New order",
-"effect": 1,
-"effects": {
-"Netflix": 1
-}
-},
-{
-"id": "23e3e3a54a37",
-"title": "RÖRELSERESULTATET BLEV -475 MLN KR 1 KV",
-"url": "https://www.placera.se/telegram/skistar-rorelseresultatet-blev-475-mln-kr-1-kv-20261218",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-18T06:04:13Z",
-"seen": "2026-12-18T06:38:04Z",
-"companies": [
-"Skistar B"
-],
-"kind": "news",
-"cause": "Quarterly report",
-"effect": 0,
-"effects": {
-"Skistar B": 0
-}
-},
-{
-"id": "8869fd2825f9",
-"title": "Nvidia uppges ha presenterat prisvillkor för ny affärsmodell inom molntjänster",
-"url": "https://www.placera.se/telegram/nvidia-nvidia-uppges-ha-presenterat-prisvillkor-for-ny-affarsmodell-inom-molntjanster-bn-20261218",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-18T06:03:54Z",
-"seen": "2026-12-18T06:38:04Z",
-"companies": [
-"Nvidia"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Nvidia": 0
-}
-},
-{
-"id": "6bf1bb159c06",
-"title": "SKA INVESTERA 700 MLN KR INFÖR NÄSTA VINTERSÄSONG",
-"url": "https://www.placera.se/telegram/skistar-ska-investera-700-mln-kr-infor-nasta-vintersasong-20261218",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-18T06:03:36Z",
-"seen": "2026-12-18T06:38:04Z",
-"companies": [
-"Skistar B"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Skistar B": 0
-}
-},
-{
-"id": "d49ebe831699",
-"title": "Skistar redovisar bättre rörelseresultat än väntat – bokningsläget upp 2 procent",
-"url": "https://www.placera.se/telegram/skistar-skistar-redovisar-battre-rorelseresultat-an-vantat-bokningslaget-upp-2-procent-20261218",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-18T06:03:19Z",
-"seen": "2026-12-18T06:38:04Z",
-"companies": [
-"Skistar B"
-],
-"kind": "news",
-"cause": "Quarterly report",
-"effect": 0,
-"effects": {
-"Skistar B": 0
 }
 }
 ],
