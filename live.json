@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-18T11:33:08Z",
+"updated": "2026-12-18T11:38:01Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -7,15 +7,65 @@
 "realtid": "ok 10 from https://www.realtid.se/feed/",
 "affarsvarlden": "HTTPError: HTTP Error 404: Not Found (https://www.affarsvarlden.se/rss)",
 "borsvarlden": "HTTPError: HTTP Error 404: Not Found (https://borsvarlden.com/feed.xml)",
-"gnews-ratings": "ok 11 from https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-ratings": "ok 12 from https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-target": "ok 14 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-upgrade": "ok 11 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-cover": "ok 10 from https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-market": "ok 42 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-market": "ok 43 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
 "yahoo": "ok 20"
 },
 "news": [
+{
+"id": "1659ca25fab6",
+"title": "Latour-bolagets VD petas på dagen: \"Får klä skott\"",
+"url": "https://www.placera.se/intervju/latour-bolagets-vd-petas-pa-dagen-far-kla-skott-2026-12-18",
+"source": "Placera",
+"sourceId": "placera",
+"time": "2026-12-18T11:36:58Z",
+"seen": "2026-12-18T11:38:01Z",
+"companies": [
+"Latour B"
+],
+"kind": "news",
+"cause": "Management change",
+"effect": 0,
+"effects": {
+"Latour B": 0
+}
+},
+{
+"id": "e6bda50eaa31",
+"title": "UBS sänker prognos för S&P 500 med hänvisning till AI-risker och ränteoro",
+"url": "https://www.placera.se/telegram/ubs-sanker-prognos-for-s-p-500-med-hanvisning-till-ai-risker-och-ranteoro-20261218",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-18T11:35:26Z",
+"seen": "2026-12-18T11:38:01Z",
+"companies": [],
+"kind": "news",
+"cause": "Outlook",
+"effect": -1,
+"effects": {}
+},
+{
+"id": "563292569022",
+"title": "Sdiptechs styrelseledamot Jakob Holm säljer aktier för drygt 0,6 miljoner kronor",
+"url": "https://www.placera.se/telegram/sdiptech-sdiptechs-styrelseledamot-jakob-holm-saljer-aktier-for-drygt-0-6-miljoner-kronor-20261218",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-18T11:34:26Z",
+"seen": "2026-12-18T11:38:01Z",
+"companies": [
+"Sdiptech B"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Sdiptech B": 0
+}
+},
 {
 "id": "035441dacad2",
 "title": "Oppenheimer höjer Wells Fargo till outperform (market perform), riktkurs 105 dollar",
@@ -6682,57 +6732,6 @@
 "cause": "News",
 "effect": 0,
 "effects": {}
-},
-{
-"id": "9e03711002cc",
-"title": "DNB Carnegie höjer riktkursen för Lagercrantz till 243 kronor (242), upprepar behåll",
-"url": "https://www.placera.se/telegram/lagercrantz-group-dnb-carnegie-hojer-riktkursen-for-lagercrantz-till-243-kronor-242-upprepar-behall-20261218",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-18T05:35:40Z",
-"seen": "2026-12-18T05:36:30Z",
-"companies": [
-"Lagercrantz B"
-],
-"summary": "DNB Carnegie raised its Lagercrantz target to 243 kr from 242 kr and still says hold. The share is at 236 kr, 3% below the target.",
-"kind": "rating",
-"cause": "Analyst rating",
-"effect": 1,
-"effects": {
-"Lagercrantz B": 1
-}
-},
-{
-"id": "4776ed5b7a5f",
-"title": "Japan höjer styrräntan som väntat till 1,50 procent (uppdatering)",
-"url": "https://www.placera.se/telegram/japan-hojer-styrrantan-som-vantat-till-1-50-procent-uppdatering-20261218",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-18T05:33:48Z",
-"seen": "2026-12-18T05:36:30Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": 1,
-"effects": {}
-},
-{
-"id": "285bcabdbe6f",
-"title": "Sanofi tecknar avtal med Cheplapharm värt 3 miljarder euro",
-"url": "https://www.placera.se/telegram/sanofi-sanofi-tecknar-avtal-med-cheplapharm-vart-3-miljarder-euro-20261218",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-18T05:32:07Z",
-"seen": "2026-12-18T05:36:30Z",
-"companies": [
-"Sanofi"
-],
-"kind": "news",
-"cause": "New order",
-"effect": 1,
-"effects": {
-"Sanofi": 1
-}
 }
 ],
 "ratings": [
