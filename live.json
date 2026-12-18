@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-18T11:53:02Z",
+"updated": "2026-12-18T11:57:53Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -8,14 +8,30 @@
 "affarsvarlden": "HTTPError: HTTP Error 404: Not Found (https://www.affarsvarlden.se/rss)",
 "borsvarlden": "HTTPError: HTTP Error 404: Not Found (https://borsvarlden.com/feed.xml)",
 "gnews-ratings": "ok 12 from https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-target": "ok 14 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-upgrade": "ok 11 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-target": "HTTPError: HTTP Error 429: Too Many Requests (https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv)",
+"gnews-upgrade": "ok 10 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-cover": "ok 9 from https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-market": "ok 43 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
-"yahoo": "ok 20"
+"yahoo": "ok 20",
+"fi-insiders": "TimeoutError: The read operation timed out",
+"fi-shorts": "ok 331"
 },
 "news": [
+{
+"id": "6b7e7bfc48c0",
+"title": "Sveriges råstålsproduktion ökade med 15,2 procent i november",
+"url": "https://www.placera.se/telegram/sveriges-rastalsproduktion-okade-med-15-2-procent-i-november-20261218",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-18T11:55:53Z",
+"seen": "2026-12-18T11:57:53Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": 1,
+"effects": {}
+},
 {
 "id": "5b8ef2d0c64b",
 "title": "Volvo Cars säljer fabriksinnehav till Geely för drygt 6 miljarder",
@@ -53,6 +69,24 @@
 }
 },
 {
+"id": "89f96f63575b",
+"title": "Nvidia shares jump nearly 12% as Lutnick says CEO Jensen Huang should not face charges",
+"url": "https://www.euronews.com/2026/12/18/nvidia-shares-jump-nearly-12-as-lutnick-says-ceo-jensen-huang-shouldnt-face-charges?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-18T11:40:26Z",
+"seen": "2026-12-18T11:57:53Z",
+"companies": [
+"Nvidia"
+],
+"kind": "news",
+"cause": "Management change",
+"effect": 1,
+"effects": {
+"Nvidia": 1
+}
+},
+{
 "id": "c14189308ac6",
 "title": "Ryssland lämnar styrräntan som väntat oförändrad vid 14,00 procent (uppdatering)",
 "url": "https://www.placera.se/telegram/ryssland-lamnar-styrrantan-som-vantat-oforandrad-vid-14-00-procent-uppdatering-20261218",
@@ -85,6 +119,24 @@
 }
 },
 {
+"id": "6952b5487496",
+"title": "LEDAMOT SÅLT AKTIER FÖR 0,6 MLN KR",
+"url": "https://www.placera.se/telegram/sdiptech-ledamot-salt-aktier-for-0-6-mln-kr-20261218",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-18T11:39:35Z",
+"seen": "2026-12-18T11:57:53Z",
+"companies": [
+"Sdiptech B"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Sdiptech B": 0
+}
+},
+{
 "id": "ef3576dfd6d2",
 "title": "DNB Carnegie ser stark efterfrågan för Skistar inför högsäsongen",
 "url": "https://www.placera.se/telegram/skistar-dnb-carnegie-ser-stark-efterfragan-for-skistar-infor-hogsasongen-20261218",
@@ -100,6 +152,24 @@
 "effect": 1,
 "effects": {
 "Skistar B": 1
+}
+},
+{
+"id": "d144ed095a58",
+"title": "Latest News In AI Chips - Boosting Vehicle AI Performance With Cerence And NVIDIA Technology",
+"url": "https://finance.yahoo.com/technology/ai/articles/latest-news-ai-chips-boosting-113733129.html?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-18T11:37:33Z",
+"seen": "2026-12-18T11:57:53Z",
+"companies": [
+"Nvidia"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Nvidia": 0
 }
 },
 {
@@ -6683,70 +6753,6 @@
 "effect": 1,
 "effects": {
 "Novo Nordisk B": 1
-}
-},
-{
-"id": "4210d51dcaa6",
-"title": "Mikael Vilenius: AI-raset påminner om it-bubblan",
-"url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9rN3M4amI4LW9IQWlmMnNMRDVjaHdZS3VxUnpEcGxFMXM4bUJfSGZtc1VUVHJidHh6eUZUeVdEa2d0bDFNbkthZUNJYWdacndOZW1odFBsb3RtZ2ZyOHVBQw?oc=5",
-"source": "DI",
-"sourceId": "gnews-market",
-"time": "2026-12-18T05:53:56Z",
-"seen": "2026-12-18T05:56:00Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {}
-},
-{
-"id": "cc80775b04a6",
-"title": "Proffsen ser jätteuppsida",
-"url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9rN3M4amI4LW9IQWlmMnNMRDVjaHdZS3VxUnpEcGxFMXM4bUJfSGZtc1VUVHJidHh6eUZUeVdEa2d0bDFNbkthZUNJYWdacndOZW1odFBsb3RtZ2ZyOHVBQw?oc=5",
-"source": "DI",
-"sourceId": "gnews-market",
-"time": "2026-12-18T05:53:56Z",
-"seen": "2026-12-18T06:38:04Z",
-"companies": [],
-"kind": "news",
-"cause": "Analyst view",
-"effect": 0,
-"effects": {}
-},
-{
-"id": "86bd20790166",
-"title": "FÖRVÄRVAR PORTFÖLJ TILL VÄRDE 486 MLN KR, ENL AVSIKTSAVTAL",
-"url": "https://www.placera.se/telegram/episurf-medical-forvarvar-portfolj-till-varde-486-mln-kr-enl-avsiktsavtal-20261218",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-18T05:53:01Z",
-"seen": "2026-12-18T06:38:04Z",
-"companies": [
-"Episurf Medical"
-],
-"kind": "news",
-"cause": "New order",
-"effect": 1,
-"effects": {
-"Episurf Medical": 1
-}
-},
-{
-"id": "bf99fe0f3741",
-"title": "Volkswagen satsar 800 miljoner dollar på Audi-produktion i USA",
-"url": "https://www.placera.se/telegram/volkswagen-satsar-800-miljoner-dollar-pa-audi-produktion-i-usa-20261218",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-18T05:51:43Z",
-"seen": "2026-12-18T05:56:00Z",
-"companies": [
-"Volkswagen"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Volkswagen": 0
 }
 }
 ],
@@ -20210,6 +20216,55 @@
 }
 ],
 "shorts": {
+"SCA B": {
+"pct": 8.25,
+"date": "2026-12-17",
+"issuer": "Svenska Cellulosa Aktiebolaget SCA",
+"prev": 8.15,
+"changed": "2026-12-18"
+},
+"Catena": {
+"pct": 3.2,
+"date": "2026-12-17",
+"issuer": "Catena AB",
+"prev": 3.3,
+"changed": "2026-12-18"
+},
+"Bioinvent International": {
+"pct": 4.31,
+"date": "2026-12-18",
+"issuer": "BioInvent International Aktiebolag",
+"prev": 4.18,
+"changed": "2026-12-18"
+},
+"New Wave": {
+"pct": 8.15,
+"date": "2026-12-17",
+"issuer": "New Wave Group AB",
+"prev": 8.18,
+"changed": "2026-12-18"
+},
+"Vitec Software": {
+"pct": 4.4,
+"date": "2026-12-17",
+"issuer": "Vitec Software Group AB (publ)",
+"prev": 4.3,
+"changed": "2026-12-18"
+},
+"Atrium Ljungberg B": {
+"pct": 1.29,
+"date": "2026-12-17",
+"issuer": "Atrium Ljungberg AB",
+"prev": 1.19,
+"changed": "2026-12-18"
+},
+"Jm": {
+"pct": 11.39,
+"date": "2026-12-17",
+"issuer": "JM AB",
+"prev": 11.3,
+"changed": "2026-12-18"
+},
 "Cellavision": {
 "pct": 0.55,
 "date": "2026-12-17",
@@ -20224,11 +20279,25 @@
 "prev": 4.49,
 "changed": "2026-12-18"
 },
+"Hacksaw": {
+"pct": 6.76,
+"date": "2026-12-17",
+"issuer": "Hacksaw AB",
+"prev": 6.86,
+"changed": "2026-12-18"
+},
 "Flat Capital": {
 "pct": 0.3,
 "date": "2026-12-01",
 "issuer": "Flat Capital AB (publ)",
 "prev": 0.4,
+"changed": "2026-12-18"
+},
+"Mildef": {
+"pct": 4.19,
+"date": "2026-12-17",
+"issuer": "MilDef Group AB",
+"prev": 4.28,
 "changed": "2026-12-18"
 },
 "Cibus Real Estate": {
@@ -20273,11 +20342,11 @@
 "prev": 1.73,
 "changed": "2026-12-18"
 },
-"Bioinvent International": {
-"pct": 4.18,
+"Bonesupport": {
+"pct": 3.33,
 "date": "2026-12-17",
-"issuer": "BioInvent International Aktiebolag",
-"prev": 3.87,
+"issuer": "BONESUPPORT HOLDING AB",
+"prev": 3.22,
 "changed": "2026-12-18"
 },
 "SKF B": {
@@ -20336,13 +20405,6 @@
 "prev": 4.29,
 "changed": "2026-12-18"
 },
-"Catena": {
-"pct": 3.3,
-"date": "2026-12-17",
-"issuer": "Catena AB",
-"prev": 3.2,
-"changed": "2026-12-18"
-},
 "Modern Times Mtg": {
 "pct": 3.39,
 "date": "2026-12-17",
@@ -20362,13 +20424,6 @@
 "date": "2026-12-17",
 "issuer": "Smart Eye Aktiebolag (publ)",
 "prev": 3.83,
-"changed": "2026-12-18"
-},
-"Hacksaw": {
-"pct": 6.86,
-"date": "2026-12-17",
-"issuer": "Hacksaw AB",
-"prev": 6.78,
 "changed": "2026-12-18"
 },
 "Hexatronic": {
@@ -20399,13 +20454,6 @@
 "prev": 3.93,
 "changed": "2026-12-18"
 },
-"SCA B": {
-"pct": 8.15,
-"date": "2026-12-17",
-"issuer": "Svenska Cellulosa Aktiebolaget SCA",
-"prev": 8.16,
-"changed": "2026-12-18"
-},
 "Stillfront": {
 "pct": 2.53,
 "date": "2026-12-17",
@@ -20432,13 +20480,6 @@
 "date": "2026-12-17",
 "issuer": "Telefonaktiebolaget LM Ericsson",
 "prev": 2.4,
-"changed": "2026-12-18"
-},
-"Bonesupport": {
-"pct": 3.22,
-"date": "2026-12-17",
-"issuer": "BONESUPPORT HOLDING AB",
-"prev": 3.1,
 "changed": "2026-12-18"
 },
 "Grangex": {
@@ -20518,13 +20559,6 @@
 "prev": 2.59,
 "changed": "2026-12-18"
 },
-"Jm": {
-"pct": 11.3,
-"date": "2026-12-17",
-"issuer": "JM AB",
-"prev": 11.2,
-"changed": "2026-12-18"
-},
 "Maha Energy": {
 "pct": 2.21,
 "date": "2026-12-17",
@@ -20558,13 +20592,6 @@
 "date": "2026-12-17",
 "issuer": "Sivers Semiconductors AB",
 "prev": 9.74,
-"changed": "2026-12-18"
-},
-"New Wave": {
-"pct": 8.18,
-"date": "2026-12-17",
-"issuer": "New Wave Group AB",
-"prev": 8.08,
 "changed": "2026-12-18"
 },
 "Inwido": {
@@ -20873,13 +20900,6 @@
 "date": "2026-12-16",
 "issuer": "Ambea AB ( publ )",
 "prev": 1.2,
-"changed": "2026-12-17"
-},
-"Vitec Software": {
-"pct": 4.3,
-"date": "2026-12-16",
-"issuer": "Vitec Software Group AB (publ)",
-"prev": 4.18,
 "changed": "2026-12-17"
 },
 "Kinnevik B": {
@@ -21223,13 +21243,6 @@
 "prev": 0.48,
 "changed": "2026-12-16"
 },
-"Mildef": {
-"pct": 4.28,
-"date": "2026-12-15",
-"issuer": "MilDef Group AB",
-"prev": 4.17,
-"changed": "2026-12-15"
-},
 "Minesto": {
 "pct": 4.3,
 "date": "2026-12-14",
@@ -21348,13 +21361,6 @@
 "date": "2026-11-30",
 "issuer": "Addnode Group Aktiebolag (publ)",
 "prev": 0.36,
-"changed": "2026-12-14"
-},
-"Atrium Ljungberg B": {
-"pct": 1.19,
-"date": "2026-12-11",
-"issuer": "Atrium Ljungberg AB",
-"prev": 0.98,
 "changed": "2026-12-14"
 },
 "Fabege": {
@@ -22425,6 +22431,86 @@
 }
 },
 "shortChanges": [
+{
+"id": "bceee972939a",
+"name": "Bonesupport",
+"from": 3.22,
+"to": 3.33,
+"date": "2026-12-17",
+"seen": "2026-12-18T11:57:53Z"
+},
+{
+"id": "b969c2782fa5",
+"name": "Mildef",
+"from": 4.28,
+"to": 4.19,
+"date": "2026-12-17",
+"seen": "2026-12-18T11:57:53Z"
+},
+{
+"id": "294d6a0f5efa",
+"name": "Hacksaw",
+"from": 6.86,
+"to": 6.76,
+"date": "2026-12-17",
+"seen": "2026-12-18T11:57:53Z"
+},
+{
+"id": "22007f080514",
+"name": "Jm",
+"from": 11.3,
+"to": 11.39,
+"date": "2026-12-17",
+"seen": "2026-12-18T11:57:53Z"
+},
+{
+"id": "88973cc04bb4",
+"name": "Atrium Ljungberg B",
+"from": 1.19,
+"to": 1.29,
+"date": "2026-12-17",
+"seen": "2026-12-18T11:57:53Z"
+},
+{
+"id": "cf11cdf954df",
+"name": "Vitec Software",
+"from": 4.3,
+"to": 4.4,
+"date": "2026-12-17",
+"seen": "2026-12-18T11:57:53Z"
+},
+{
+"id": "d2869d4dd5fa",
+"name": "New Wave",
+"from": 8.18,
+"to": 8.15,
+"date": "2026-12-17",
+"seen": "2026-12-18T11:57:53Z"
+},
+{
+"id": "7579e1d9793c",
+"name": "Bioinvent International",
+"from": 4.18,
+"to": 4.31,
+"date": "2026-12-18",
+"seen": "2026-12-18T11:57:53Z"
+},
+{
+"id": "9a39a44ee1cf",
+"name": "Catena",
+"from": 3.3,
+"to": 3.2,
+"date": "2026-12-17",
+"seen": "2026-12-18T11:57:53Z"
+},
+{
+"id": "7d606b250621",
+"name": "SCA B",
+"from": 8.15,
+"to": 8.25,
+"date": "2026-12-17",
+"seen": "2026-12-18T11:57:53Z"
+},
 {
 "id": "532cdfda091d",
 "name": "Cantargia",
@@ -24744,86 +24830,6 @@
 "to": 3.39,
 "date": "2026-12-16",
 "seen": "2026-12-17T12:15:19Z"
-},
-{
-"id": "44af68979aaf",
-"name": "Boliden",
-"from": 4.27,
-"to": 4.37,
-"date": "2026-12-16",
-"seen": "2026-12-17T12:15:19Z"
-},
-{
-"id": "72c830bcf29b",
-"name": "Boule Diagnostics",
-"from": 0.58,
-"to": 0.72,
-"date": "2026-12-16",
-"seen": "2026-12-17T12:15:19Z"
-},
-{
-"id": "7bfa38e33dcd",
-"name": "SBB B",
-"from": 13.68,
-"to": 13.77,
-"date": "2026-12-16",
-"seen": "2026-12-17T12:15:19Z"
-},
-{
-"id": "ee50d10f34b6",
-"name": "Hms Networks",
-"from": 0.81,
-"to": 0.8,
-"date": "2026-12-16",
-"seen": "2026-12-17T12:15:19Z"
-},
-{
-"id": "c88e7b276002",
-"name": "Evolution",
-"from": 3.99,
-"to": 3.89,
-"date": "2026-12-16",
-"seen": "2026-12-17T12:15:19Z"
-},
-{
-"id": "ac62729c9753",
-"name": "Billerud",
-"from": 1.89,
-"to": 1.87,
-"date": "2026-12-16",
-"seen": "2026-12-17T12:15:19Z"
-},
-{
-"id": "6d4b1b637e0e",
-"name": "Lime Technologies",
-"from": 0.99,
-"to": 1.09,
-"date": "2026-12-16",
-"seen": "2026-12-17T12:15:19Z"
-},
-{
-"id": "6a44be13a089",
-"name": "Truecaller B",
-"from": 7.72,
-"to": 7.82,
-"date": "2026-12-16",
-"seen": "2026-12-17T12:15:19Z"
-},
-{
-"id": "b75d00f81f5d",
-"name": "Studsvik",
-"from": 3.12,
-"to": 3.02,
-"date": "2026-12-08",
-"seen": "2026-12-17T12:15:19Z"
-},
-{
-"id": "a18f9755128c",
-"name": "Stora Enso R",
-"from": 0.37,
-"to": 0.27,
-"date": "2026-12-01",
-"seen": "2026-12-17T12:15:19Z"
 }
 ],
 "analystCounts": {
@@ -25473,6 +25479,6 @@
 "sell": 0
 }
 },
-"fiAt": "2026-12-18T11:42:53Z",
+"fiAt": "2026-12-18T11:57:53Z",
 "checked": "2026-12-18T11:00:00Z"
 }
