@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-18T08:16:23Z",
+"updated": "2026-12-18T08:21:11Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -7,15 +7,35 @@
 "realtid": "ok 10 from https://www.realtid.se/feed/",
 "affarsvarlden": "HTTPError: HTTP Error 404: Not Found (https://www.affarsvarlden.se/rss)",
 "borsvarlden": "HTTPError: HTTP Error 404: Not Found (https://borsvarlden.com/feed.xml)",
-"gnews-ratings": "ok 9 from https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-ratings": "ok 10 from https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-target": "ok 14 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-upgrade": "ok 11 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-cover": "ok 10 from https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-market": "ok 36 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
-"yahoo": "ok 20"
+"yahoo": "ok 20",
+"fi-insiders": "ok 50",
+"fi-shorts": "ok 331"
 },
 "news": [
+{
+"id": "2aaeffbe88ac",
+"title": "Prebona får ny order från distributör i Asien värd 175 000 kronor",
+"url": "https://www.placera.se/telegram/prebona-prebona-far-ny-order-fran-distributor-i-asien-vard-175-000-kronor-20261218",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-18T08:20:04Z",
+"seen": "2026-12-18T08:21:11Z",
+"companies": [
+"Prebona"
+],
+"kind": "news",
+"cause": "New order",
+"effect": 1,
+"effects": {
+"Prebona": 1
+}
+},
 {
 "id": "cd32e23d4757",
 "title": "Fluicell planerar nya kommersiella satsningar inom screening och diagnostik",
@@ -234,6 +254,20 @@
 "Telia": 0,
 "Telia Company": 0
 }
+},
+{
+"id": "c2b2a50bb417",
+"title": "LÄMPLIGT ATT FORTSÄTTA HÖJA RÄNTAN",
+"url": "https://www.placera.se/telegram/boj-lampligt-att-fortsatta-hoja-rantan-ueda-20261218",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-18T08:01:56Z",
+"seen": "2026-12-18T08:21:11Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": 1,
+"effects": {}
 },
 {
 "id": "1acda2ea7e36",
@@ -723,6 +757,20 @@
 "companies": [],
 "kind": "news",
 "cause": "News",
+"effect": 0,
+"effects": {}
+},
+{
+"id": "b2e70583d613",
+"title": "Fagerhults vd Bodil Sonesson får lämna",
+"url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE95Q21rUlZBMWxVMnlHVUFPamE1RHVjZlVCVmhZNFk4NHhpX18yZ2hTUmo5azBKaXdLaGI0WXVQNkRfUmRyZC1Idkh2OHFxR1VyNENjOHROZ0JhMk5PVkVyQWJiTQ?oc=5",
+"source": "EFN",
+"sourceId": "gnews-market",
+"time": "2026-12-18T07:38:53Z",
+"seen": "2026-12-18T08:21:11Z",
+"companies": [],
+"kind": "news",
+"cause": "Management change",
 "effect": 0,
 "effects": {}
 },
@@ -6919,56 +6967,6 @@
 "effects": {
 "Stellantis": 0
 }
-},
-{
-"id": "87ce3fa95088",
-"title": "Lundin-blankare får betala miljonavgift till FI",
-"url": "https://www.placera.se/nyheter/lundin-blankare-far-betala-miljonavgift-till-fi-2026-12-17",
-"source": "Placera",
-"sourceId": "placera",
-"time": "2026-12-17T16:21:04Z",
-"seen": "2026-12-17T16:24:31Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {}
-},
-{
-"id": "804944d02b9b",
-"title": "Anthropic May Throw Nvidia a $17 Billion Lifeline. Trump Could Toss It Another. There’s Still a Big Problem.",
-"url": "https://247wallst.com/investing/2026/12/17/anthropic-may-throw-nvidia-a-17-billion-lifeline-trump-could-toss-it-another-theres-still-a-big-problem/?.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-17T16:13:49Z",
-"seen": "2026-12-17T16:29:24Z",
-"companies": [
-"Nvidia"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Nvidia": 0
-}
-},
-{
-"id": "74de9fc46504",
-"title": "Blackrock Investment Management inte längre publik blankare i Coffee Stain Group",
-"url": "https://www.placera.se/telegram/coffee-stain-group-blackrock-investment-management-inte-langre-publik-blankare-i-coffee-stain-group-20261217",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-17T16:12:01Z",
-"seen": "2026-12-17T16:14:23Z",
-"companies": [
-"Coffee Stain"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Coffee Stain": 0
-}
 }
 ],
 "ratings": [
@@ -9800,6 +9798,46 @@
 ],
 "insiders": [
 {
+"id": "A004E6911",
+"published": "2026-12-18",
+"company": "Prolight Diagnostics",
+"person": "Fredrik Alpsten",
+"role": "chair",
+"related": false,
+"kind": "Förvärv",
+"action": "bought",
+"instrument": "Prolight Diagnostics",
+"type": "Aktie",
+"date": "2026-12-18",
+"volume": 7000.0,
+"price": 16.98,
+"currency": "SEK",
+"amount": 118860,
+"status": "",
+"url": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Rapportsammanst%C3%A4llning/Index/A004E691-1?s%C3%B6kfunktion=Insyn",
+"name": "Prolight Diagnostics"
+},
+{
+"id": "A004E6921",
+"published": "2026-12-18",
+"company": "Corem Property Group AB",
+"person": "Rutger Arnhult",
+"role": "CEO",
+"related": true,
+"kind": "Förvärv",
+"action": "bought",
+"instrument": "Corem Property Group AB ser. B",
+"type": "Aktie",
+"date": "2026-12-17",
+"volume": 100000.0,
+"price": 2.495,
+"currency": "SEK",
+"amount": 249500,
+"status": "",
+"url": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Rapportsammanst%C3%A4llning/Index/A004E692-1?s%C3%B6kfunktion=Insyn",
+"name": "Corem Property"
+},
+{
 "id": "A004E6891",
 "published": "2026-12-18",
 "company": "36 Group AB",
@@ -9818,6 +9856,26 @@
 "status": "",
 "url": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Rapportsammanst%C3%A4llning/Index/A004E689-1?s%C3%B6kfunktion=Insyn",
 "name": "36"
+},
+{
+"id": "A004E6921",
+"published": "2026-12-18",
+"company": "Corem Property Group AB",
+"person": "Rutger Arnhult",
+"role": "CEO",
+"related": true,
+"kind": "Förvärv",
+"action": "bought",
+"instrument": "Corem Property Group AB ser. B",
+"type": "Aktie",
+"date": "2026-12-16",
+"volume": 450000.0,
+"price": 2.55,
+"currency": "SEK",
+"amount": 1147500,
+"status": "",
+"url": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Rapportsammanst%C3%A4llning/Index/A004E692-1?s%C3%B6kfunktion=Insyn",
+"name": "Corem Property"
 },
 {
 "id": "A004E6901",
@@ -19981,11 +20039,11 @@
 }
 ],
 "shorts": {
-"Gapwaves": {
-"pct": 0.78,
+"Castellum": {
+"pct": 7.49,
 "date": "2026-12-17",
-"issuer": "Gapwaves AB",
-"prev": 0.71,
+"issuer": "Castellum Aktiebolag",
+"prev": 7.36,
 "changed": "2026-12-18"
 },
 "Wihlborgs Fastigheter": {
@@ -19993,6 +20051,13 @@
 "date": "2026-12-17",
 "issuer": "Wihlborgs Fastigheter AB",
 "prev": 2.59,
+"changed": "2026-12-18"
+},
+"Modern Times Mtg": {
+"pct": 3.37,
+"date": "2026-12-17",
+"issuer": "Modern Times Group MTG AB",
+"prev": 3.27,
 "changed": "2026-12-18"
 },
 "Maha Energy": {
@@ -20014,13 +20079,6 @@
 "date": "2026-12-17",
 "issuer": "Hemnet Group AB (publ)",
 "prev": 13.53,
-"changed": "2026-12-18"
-},
-"Castellum": {
-"pct": 7.36,
-"date": "2026-12-17",
-"issuer": "Castellum Aktiebolag",
-"prev": 7.34,
 "changed": "2026-12-18"
 },
 "Boliden": {
@@ -20190,6 +20248,13 @@
 "issuer": "Bonava AB (publ)",
 "prev": 2.16,
 "changed": "2026-12-17"
+},
+"Gapwaves": {
+"pct": 0.71,
+"date": "2026-12-16",
+"issuer": "Gapwaves AB",
+"prev": 0.78,
+"changed": "2026-12-18"
 },
 "Logistea B": {
 "pct": 1.74,
@@ -20622,13 +20687,6 @@
 "issuer": "Aktiebolaget SKF",
 "prev": 8.09,
 "changed": "2026-12-17"
-},
-"Modern Times Mtg": {
-"pct": 3.27,
-"date": "2026-12-16",
-"issuer": "Modern Times Group MTG AB",
-"prev": 3.37,
-"changed": "2026-12-18"
 },
 "Vnv Global": {
 "pct": 0.59,
@@ -22196,6 +22254,30 @@
 }
 },
 "shortChanges": [
+{
+"id": "e1f67bf76874",
+"name": "Gapwaves",
+"from": 0.78,
+"to": 0.71,
+"date": "2026-12-16",
+"seen": "2026-12-18T08:21:11Z"
+},
+{
+"id": "8bf2877815cc",
+"name": "Modern Times Mtg",
+"from": 3.27,
+"to": 3.37,
+"date": "2026-12-17",
+"seen": "2026-12-18T08:21:11Z"
+},
+{
+"id": "1560c8354f56",
+"name": "Castellum",
+"from": 7.36,
+"to": 7.49,
+"date": "2026-12-17",
+"seen": "2026-12-18T08:21:11Z"
+},
 {
 "id": "51610ea4bab6",
 "name": "Modern Times Mtg",
@@ -24571,30 +24653,6 @@
 "to": 4.62,
 "date": "2026-12-16",
 "seen": "2026-12-17T09:37:46Z"
-},
-{
-"id": "0cfd41ca4f66",
-"name": "Xspray Pharma",
-"from": 1.24,
-"to": 1.06,
-"date": "2026-12-17",
-"seen": "2026-12-17T09:37:46Z"
-},
-{
-"id": "cf799d5b6a36",
-"name": "Vitec Software",
-"from": 4.08,
-"to": 4.18,
-"date": "2026-12-16",
-"seen": "2026-12-17T09:37:46Z"
-},
-{
-"id": "9c49f2c49b7a",
-"name": "Balder B",
-"from": 3.67,
-"to": 3.57,
-"date": "2026-12-10",
-"seen": "2026-12-17T09:10:32Z"
 }
 ],
 "analystCounts": {
@@ -25234,6 +25292,6 @@
 "sell": 0
 }
 },
-"fiAt": "2026-12-18T08:06:31Z",
+"fiAt": "2026-12-18T08:21:11Z",
 "checked": "2026-12-18T08:00:00Z"
 }
