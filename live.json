@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-17T23:53:40Z",
+"updated": "2026-12-18T00:04:36Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -11,11 +11,9 @@
 "gnews-target": "ok 10 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-upgrade": "ok 8 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-cover": "ok 10 from https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-market": "ok 39 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-market": "ok 40 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
-"yahoo": "ok 19",
-"fi-insiders": "ok 50",
-"fi-shorts": "ok 331"
+"yahoo": "ok 19"
 },
 "news": [
 {
@@ -9285,27 +9283,25 @@
 "name": "Assa Abloy B",
 "symbol": "ASSA-B.ST",
 "firms": [
-"JP Morgan",
 "BNP Paribas",
 "Barclays",
 "Pareto Securities"
 ],
-"since": "2026-12-04",
+"since": "2026-12-15",
 "expires": "2026-12-29",
 "price": 385.6,
 "currency": "SEK",
-"avgTarget": 454.25,
-"upside": 17.8
+"avgTarget": 454.0,
+"upside": 17.7
 },
 {
 "name": "AstraZeneca",
 "symbol": "AZN.ST",
 "firms": [
-"JP Morgan",
 "HSBC",
 "Barclays"
 ],
-"since": "2026-12-10",
+"since": "2026-12-16",
 "expires": "2026-12-24",
 "price": 1846.0,
 "currency": "SEK"
@@ -9340,20 +9336,6 @@
 "upside": 13.4
 },
 {
-"name": "Camurus",
-"symbol": "CAMX.ST",
-"firms": [
-"Nordea",
-"SEB"
-],
-"since": "2026-12-15",
-"expires": "2026-12-17",
-"price": 824.0,
-"currency": "SEK",
-"avgTarget": 1080.0,
-"upside": 31.1
-},
-{
 "name": "Carlsberg B",
 "symbol": "CARL-B.CO",
 "firms": [
@@ -9371,7 +9353,6 @@
 "name": "Clas Ohlson B",
 "symbol": "CLAS-B.ST",
 "firms": [
-"DNB Carnegie",
 "SB1 Markets",
 "Handelsbanken"
 ],
@@ -9379,8 +9360,8 @@
 "expires": "2026-12-18",
 "price": 514.5,
 "currency": "SEK",
-"avgTarget": 565.0,
-"upside": 9.8
+"avgTarget": 562.5,
+"upside": 9.3
 },
 {
 "name": "HMS Networks",
@@ -9473,20 +9454,6 @@
 "upside": 24.1
 },
 {
-"name": "Spotify",
-"symbol": "SPOT",
-"firms": [
-"DNB Carnegie",
-"Stifel"
-],
-"since": "2026-12-08",
-"expires": "2026-12-17",
-"price": 582.15,
-"currency": "USD",
-"avgTarget": 740.0,
-"upside": 27.1
-},
-{
 "name": "Swedbank A",
 "symbol": "SWED-A.ST",
 "firms": [
@@ -9519,6 +9486,18 @@
 ],
 "dropped": [
 {
+"name": "Spotify",
+"date": "2026-12-18",
+"time": "2026-12-18T00:04:36Z",
+"why": "fewer than 2 banks say buy in the last 2 weeks"
+},
+{
+"name": "Camurus",
+"date": "2026-12-18",
+"time": "2026-12-18T00:04:36Z",
+"why": "fewer than 2 banks say buy in the last 2 weeks"
+},
+{
 "name": "Atlas Copco A",
 "date": "2026-12-17",
 "time": "2026-12-17T00:03:34Z",
@@ -9529,12 +9508,6 @@
 "date": "2026-12-15",
 "time": "2026-12-15T06:11:57Z",
 "why": "DNB Carnegie now says sell"
-},
-{
-"name": "Boliden",
-"date": "2026-12-14",
-"time": "2026-12-14T10:23:52Z",
-"why": "Bank of America now says sell"
 }
 ],
 "insiders": [
@@ -24318,7 +24291,7 @@
 "sell": 0
 },
 "Clas Ohlson B": {
-"buy": 3,
+"buy": 2,
 "hold": 1,
 "sell": 0
 },
@@ -24374,62 +24347,52 @@
 },
 "Alfa Laval": {
 "buy": 1,
-"hold": 3,
+"hold": 2,
 "sell": 0
 },
 "Assa Abloy B": {
-"buy": 4,
+"buy": 3,
 "hold": 2,
 "sell": 0
 },
 "AstraZeneca": {
-"buy": 3,
-"hold": 1,
-"sell": 0
-},
-"Axfood": {
-"buy": 0,
+"buy": 2,
 "hold": 1,
 "sell": 0
 },
 "Camurus": {
-"buy": 2,
+"buy": 1,
 "hold": 1,
 "sell": 0
 },
 "Electrolux B": {
 "buy": 1,
-"hold": 1,
+"hold": 0,
 "sell": 1
 },
 "Epiroc A": {
-"buy": 3,
+"buy": 2,
 "hold": 0,
 "sell": 1
 },
 "Sandvik": {
 "buy": 2,
-"hold": 2,
+"hold": 1,
 "sell": 0
 },
 "Spotify": {
-"buy": 2,
+"buy": 1,
 "hold": 1,
 "sell": 0
 },
 "SSAB A": {
 "buy": 2,
-"hold": 1,
+"hold": 0,
 "sell": 0
 },
 "Volvo Car B": {
 "buy": 0,
 "hold": 1,
-"sell": 1
-},
-"Prisjakt": {
-"buy": 1,
-"hold": 0,
 "sell": 0
 },
 "Atlas Copco A": {
@@ -24448,7 +24411,7 @@
 "sell": 1
 },
 "Volvo B": {
-"buy": 2,
+"buy": 1,
 "hold": 1,
 "sell": 1
 },
@@ -24457,30 +24420,10 @@
 "hold": 0,
 "sell": 0
 },
-"Telia": {
-"buy": 1,
-"hold": 0,
-"sell": 0
-},
-"Fabege": {
-"buy": 0,
-"hold": 0,
-"sell": 1
-},
-"Catena": {
-"buy": 1,
-"hold": 0,
-"sell": 0
-},
 "Elekta B": {
 "buy": 0,
 "hold": 0,
-"sell": 2
-},
-"Cinclus Pharma": {
-"buy": 1,
-"hold": 0,
-"sell": 0
+"sell": 1
 },
 "Munters": {
 "buy": 1,
@@ -24909,5 +24852,5 @@
 }
 },
 "fiAt": "2026-12-17T23:53:40Z",
-"checked": "2026-12-17T23:00:00Z"
+"checked": "2026-12-18T00:00:00Z"
 }
