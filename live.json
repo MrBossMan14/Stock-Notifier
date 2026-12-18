@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-18T03:05:21Z",
+"updated": "2026-12-18T03:35:50Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -18,6 +18,42 @@
 "fi-shorts": "ok 331"
 },
 "news": [
+{
+"id": "a6d13b175085",
+"title": "Dow Jones Futures Fall, Micron Tumbles After Nvidia Leads Nasdaq Surge",
+"url": "https://finance.yahoo.com/m/9fb619af-df1b-3b63-a8a9-e50c60331585/dow-jones-futures-fall%2C.html?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-18T03:34:36Z",
+"seen": "2026-12-18T03:35:50Z",
+"companies": [
+"Nvidia"
+],
+"kind": "news",
+"cause": "Share move",
+"effect": -1,
+"effects": {
+"Nvidia": -1
+}
+},
+{
+"id": "ec5aae0bee4b",
+"title": "BlackBerry Sees New Growth Beyond Cars – CEO Says ‘Stay Tuned’ On Nvidia, Qualcomm-Led Opportunities",
+"url": "https://stocktwits.com/news-articles/markets/equity/blackberry-qnx-ceo-nvidia-qualcomm-growth-industrial-automation/cNdd7AFRaP5?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-18T03:11:40Z",
+"seen": "2026-12-18T03:35:50Z",
+"companies": [
+"Nvidia"
+],
+"kind": "news",
+"cause": "Management change",
+"effect": 0,
+"effects": {
+"Nvidia": 0
+}
+},
 {
 "id": "796ecddf77bb",
 "title": "UBS sees a longer runway for Spotify, resets 12-month price target",
@@ -124,6 +160,24 @@
 "effect": 0,
 "effects": {
 "Amazon": 0
+}
+},
+{
+"id": "68e40c154bf9",
+"title": "Trump Says Howard Lutnick ‘Defended Himself Very Well’ At Nvidia Hearing, But Senators Aren’t Buying It: ‘Biden Ate Your Homework?’",
+"url": "https://finance.yahoo.com/markets/stocks/articles/trump-says-howard-lutnick-defended-020403638.html?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-18T02:04:03Z",
+"seen": "2026-12-18T03:35:50Z",
+"companies": [
+"Nvidia"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Nvidia": 0
 }
 },
 {
@@ -773,6 +827,7 @@
 "Moderna",
 "Anthropic",
 "ASML HOLDING",
+"AMD",
 "Anthropic PBC",
 "SpaceX",
 "Micron Technology",
@@ -791,6 +846,7 @@
 "Moderna": 1,
 "Anthropic": 1,
 "ASML HOLDING": 1,
+"AMD": 1,
 "Anthropic PBC": 1,
 "SpaceX": 1,
 "Micron Technology": 1,
@@ -878,11 +934,15 @@
 "sourceId": "placera-wire",
 "time": "2026-12-17T21:02:43Z",
 "seen": "2026-12-17T21:22:32Z",
-"companies": [],
+"companies": [
+"AMD"
+],
 "kind": "news",
 "cause": "News",
 "effect": 0,
-"effects": {}
+"effects": {
+"AMD": 0
+}
 },
 {
 "id": "85b25735c107",
@@ -1392,11 +1452,15 @@
 "sourceId": "placera-wire",
 "time": "2026-12-17T19:13:20Z",
 "seen": "2026-12-17T19:34:35Z",
-"companies": [],
+"companies": [
+"Nvidia"
+],
 "kind": "news",
 "cause": "News",
 "effect": 0,
-"effects": {}
+"effects": {
+"Nvidia": 0
+}
 },
 {
 "id": "33e8bdbc17e7",
@@ -1465,13 +1529,31 @@
 "time": "2026-12-17T18:56:05Z",
 "seen": "2026-12-17T19:34:35Z",
 "companies": [
-"Nvidia"
+"Nvidia",
+"Merck \\u0026 Co",
+"Broadcom",
+"SpaceX",
+"Accenture",
+"Wells Fargo",
+"ASML Holding",
+"Wells Fargo \\u0026 Co L Pref",
+"Moderna",
+"ASML HOLDING"
 ],
 "kind": "news",
 "cause": "Share move",
 "effect": 1,
 "effects": {
-"Nvidia": 1
+"Nvidia": 1,
+"Merck \\u0026 Co": 1,
+"Broadcom": 1,
+"SpaceX": 1,
+"Accenture": 1,
+"Wells Fargo": 1,
+"ASML Holding": 1,
+"Wells Fargo \\u0026 Co L Pref": 1,
+"Moderna": 1,
+"ASML HOLDING": 1
 }
 },
 {
@@ -1644,11 +1726,17 @@
 "sourceId": "placera-wire",
 "time": "2026-12-17T18:16:52Z",
 "seen": "2026-12-17T18:38:35Z",
-"companies": [],
+"companies": [
+"Anthropic",
+"Anthropic PBC"
+],
 "kind": "news",
 "cause": "Approval or launch",
 "effect": 1,
-"effects": {}
+"effects": {
+"Anthropic": 1,
+"Anthropic PBC": 1
+}
 },
 {
 "id": "6a7b28fe0e52",
@@ -1858,11 +1946,15 @@
 "sourceId": "placera-wire",
 "time": "2026-12-17T17:31:57Z",
 "seen": "2026-12-17T17:58:58Z",
-"companies": [],
+"companies": [
+"Securitas B"
+],
 "kind": "news",
 "cause": "News",
 "effect": 0,
-"effects": {}
+"effects": {
+"Securitas B": 0
+}
 },
 {
 "id": "795c25fa60de",
@@ -2197,7 +2289,9 @@
 "companies": [
 "STMicroelectronics N.V. ADR",
 "Infineon Technologies",
-"STMicroelectronics"
+"ASML Holding",
+"STMicroelectronics",
+"ASML HOLDING"
 ],
 "kind": "news",
 "cause": "News",
@@ -2205,7 +2299,9 @@
 "effects": {
 "STMicroelectronics N.V. ADR": 1,
 "Infineon Technologies": 1,
-"STMicroelectronics": 1
+"ASML Holding": 1,
+"STMicroelectronics": 1,
+"ASML HOLDING": 1
 }
 },
 {
@@ -2695,11 +2791,15 @@
 "sourceId": "placera-wire",
 "time": "2026-12-17T15:51:36Z",
 "seen": "2026-12-17T16:09:31Z",
-"companies": [],
+"companies": [
+"Nvidia"
+],
 "kind": "news",
 "cause": "Legal or probe",
 "effect": -1,
-"effects": {}
+"effects": {
+"Nvidia": -1
+}
 },
 {
 "id": "35fb7bf62d13",
@@ -6944,48 +7044,6 @@
 "sourceId": "gnews-market",
 "time": "2026-12-17T12:02:21Z",
 "seen": "2026-12-17T15:12:25Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": 1,
-"effects": {}
-},
-{
-"id": "fbe8caf758f9",
-"title": "Bessent övertygad om att dollarn förblir världens reservvaluta om 25 år",
-"url": "https://www.placera.se/telegram/bessent-overtygad-om-att-dollarn-forblir-varldens-reservvaluta-om-25-ar-20261217",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-17T12:01:14Z",
-"seen": "2026-12-17T12:05:32Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {}
-},
-{
-"id": "392c2a0d2b51",
-"title": "LÄMNAR STYRRÄNTA OFÖRÄNDRAD",
-"url": "https://www.placera.se/telegram/bank-of-england-lamnar-styrranta-oforandrad-20261217",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-17T12:00:36Z",
-"seen": "2026-12-17T12:20:35Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {}
-},
-{
-"id": "363ab0e55453",
-"title": "Detaljhandelsförsäljningen i Mexiko ökade mindre än väntat i årstakt i oktober",
-"url": "https://www.placera.se/telegram/detaljhandelsforsaljningen-i-mexiko-okade-mindre-an-vantat-i-arstakt-i-oktober-20261217",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-17T12:00:35Z",
-"seen": "2026-12-17T12:05:32Z",
 "companies": [],
 "kind": "news",
 "cause": "News",
@@ -24817,6 +24875,6 @@
 "sell": 0
 }
 },
-"fiAt": "2026-12-18T03:05:21Z",
+"fiAt": "2026-12-18T03:35:50Z",
 "checked": "2026-12-18T03:00:00Z"
 }
