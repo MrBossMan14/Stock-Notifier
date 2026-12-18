@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-18T00:45:01Z",
+"updated": "2026-12-18T00:54:40Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -13,7 +13,9 @@
 "gnews-cover": "ok 10 from https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-market": "ok 41 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
-"yahoo": "ok 18"
+"yahoo": "ok 18",
+"fi-insiders": "ok 50",
+"fi-shorts": "ok 331"
 },
 "news": [
 {
@@ -613,6 +615,7 @@
 "Moderna",
 "Anthropic",
 "ASML HOLDING",
+"AMD",
 "Anthropic PBC",
 "SpaceX",
 "Micron Technology",
@@ -631,6 +634,7 @@
 "Moderna": 1,
 "Anthropic": 1,
 "ASML HOLDING": 1,
+"AMD": 1,
 "Anthropic PBC": 1,
 "SpaceX": 1,
 "Micron Technology": 1,
@@ -718,11 +722,15 @@
 "sourceId": "placera-wire",
 "time": "2026-12-17T21:02:43Z",
 "seen": "2026-12-17T21:22:32Z",
-"companies": [],
+"companies": [
+"AMD"
+],
 "kind": "news",
 "cause": "News",
 "effect": 0,
-"effects": {}
+"effects": {
+"AMD": 0
+}
 },
 {
 "id": "85b25735c107",
@@ -1218,11 +1226,15 @@
 "sourceId": "placera-wire",
 "time": "2026-12-17T19:13:20Z",
 "seen": "2026-12-17T19:34:35Z",
-"companies": [],
+"companies": [
+"Nvidia"
+],
 "kind": "news",
 "cause": "News",
 "effect": 0,
-"effects": {}
+"effects": {
+"Nvidia": 0
+}
 },
 {
 "id": "33e8bdbc17e7",
@@ -1291,13 +1303,31 @@
 "time": "2026-12-17T18:56:05Z",
 "seen": "2026-12-17T19:34:35Z",
 "companies": [
-"Nvidia"
+"Nvidia",
+"Merck \\u0026 Co",
+"Broadcom",
+"SpaceX",
+"Accenture",
+"Wells Fargo",
+"ASML Holding",
+"Wells Fargo \\u0026 Co L Pref",
+"Moderna",
+"ASML HOLDING"
 ],
 "kind": "news",
 "cause": "Share move",
 "effect": 1,
 "effects": {
-"Nvidia": 1
+"Nvidia": 1,
+"Merck \\u0026 Co": 1,
+"Broadcom": 1,
+"SpaceX": 1,
+"Accenture": 1,
+"Wells Fargo": 1,
+"ASML Holding": 1,
+"Wells Fargo \\u0026 Co L Pref": 1,
+"Moderna": 1,
+"ASML HOLDING": 1
 }
 },
 {
@@ -1470,11 +1500,17 @@
 "sourceId": "placera-wire",
 "time": "2026-12-17T18:16:52Z",
 "seen": "2026-12-17T18:38:35Z",
-"companies": [],
+"companies": [
+"Anthropic",
+"Anthropic PBC"
+],
 "kind": "news",
 "cause": "Approval or launch",
 "effect": 1,
-"effects": {}
+"effects": {
+"Anthropic": 1,
+"Anthropic PBC": 1
+}
 },
 {
 "id": "6a7b28fe0e52",
@@ -1684,11 +1720,15 @@
 "sourceId": "placera-wire",
 "time": "2026-12-17T17:31:57Z",
 "seen": "2026-12-17T17:58:58Z",
-"companies": [],
+"companies": [
+"Securitas B"
+],
 "kind": "news",
 "cause": "News",
 "effect": 0,
-"effects": {}
+"effects": {
+"Securitas B": 0
+}
 },
 {
 "id": "795c25fa60de",
@@ -2023,7 +2063,9 @@
 "companies": [
 "STMicroelectronics N.V. ADR",
 "Infineon Technologies",
-"STMicroelectronics"
+"ASML Holding",
+"STMicroelectronics",
+"ASML HOLDING"
 ],
 "kind": "news",
 "cause": "News",
@@ -2031,7 +2073,9 @@
 "effects": {
 "STMicroelectronics N.V. ADR": 1,
 "Infineon Technologies": 1,
-"STMicroelectronics": 1
+"ASML Holding": 1,
+"STMicroelectronics": 1,
+"ASML HOLDING": 1
 }
 },
 {
@@ -2521,11 +2565,15 @@
 "sourceId": "placera-wire",
 "time": "2026-12-17T15:51:36Z",
 "seen": "2026-12-17T16:09:31Z",
-"companies": [],
+"companies": [
+"Nvidia"
+],
 "kind": "news",
 "cause": "Legal or probe",
 "effect": -1,
-"effects": {}
+"effects": {
+"Nvidia": -1
+}
 },
 {
 "id": "35fb7bf62d13",
@@ -19643,13 +19691,6 @@
 "prev": 7.11,
 "changed": "2026-12-17"
 },
-"SCA B": {
-"pct": 8.13,
-"date": "2026-12-17",
-"issuer": "Svenska Cellulosa Aktiebolaget SCA",
-"prev": 8.24,
-"changed": "2026-12-18"
-},
 "Avanza Bank": {
 "pct": 5.69,
 "date": "2026-12-17",
@@ -20431,6 +20472,13 @@
 "issuer": "IRLAB Therapeutics AB",
 "prev": 0.24,
 "changed": "2026-12-16"
+},
+"SCA B": {
+"pct": 8.24,
+"date": "2026-12-15",
+"issuer": "Svenska Cellulosa Aktiebolaget SCA",
+"prev": 8.13,
+"changed": "2026-12-18"
 },
 "Grangex": {
 "pct": 1.09,
@@ -21830,6 +21878,14 @@
 }
 },
 "shortChanges": [
+{
+"id": "c31ef7dbb65c",
+"name": "SCA B",
+"from": 8.13,
+"to": 8.24,
+"date": "2026-12-15",
+"seen": "2026-12-18T00:54:40Z"
+},
 {
 "id": "7dc60dd0e881",
 "name": "SCA B",
@@ -24221,14 +24277,6 @@
 "to": 0.78,
 "date": "2026-12-16",
 "seen": "2026-12-16T23:12:45Z"
-},
-{
-"id": "89cf30bca0e0",
-"name": "Seatwirl",
-"from": 0.78,
-"to": 0.45,
-"date": "2026-12-15",
-"seen": "2026-12-16T22:33:49Z"
 }
 ],
 "analystCounts": {
@@ -24813,6 +24861,6 @@
 "sell": 0
 }
 },
-"fiAt": "2026-12-18T00:40:01Z",
+"fiAt": "2026-12-18T00:54:40Z",
 "checked": "2026-12-18T00:00:00Z"
 }
