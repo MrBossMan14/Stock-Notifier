@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-18T18:20:51Z",
+"updated": "2026-12-18T18:25:40Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -7,15 +7,35 @@
 "realtid": "ok 10 from https://www.realtid.se/feed/",
 "affarsvarlden": "HTTPError: HTTP Error 404: Not Found (https://www.affarsvarlden.se/rss)",
 "borsvarlden": "HTTPError: HTTP Error 404: Not Found (https://borsvarlden.com/feed.xml)",
-"gnews-ratings": "ok 10 from https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-ratings": "ok 11 from https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-target": "ok 10 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-upgrade": "ok 10 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-cover": "ok 10 from https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-market": "ok 39 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-market": "ok 38 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
-"yahoo": "ok 20"
+"yahoo": "ok 19",
+"fi-insiders": "ok 50",
+"fi-shorts": "ok 331"
 },
 "news": [
+{
+"id": "32f6b835cc9c",
+"title": "Microsoft’s $9.7B AI Partner Clears a Texas Power Hurdle, but It Still Needs to Find $6B",
+"url": "https://www.benzinga.com/markets/prediction-markets/26/12/64309110/iren-texas-data-center-financing?utm_source=yahooFinance&utm_campaign=partner_feed&utm_medium=referral&.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-18T18:13:58Z",
+"seen": "2026-12-18T18:25:40Z",
+"companies": [
+"Microsoft"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Microsoft": 0
+}
+},
 {
 "id": "eebb6633b005",
 "title": "Letter raises questions about when Nvidia board decided to bring back Jensen Huang as CEO: Report",
@@ -6809,6 +6829,20 @@
 }
 },
 {
+"id": "3c524e3d678e",
+"title": "Rallyt mattas av i natt: ”Det är så volatilt”",
+"url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBCSVVLOGE0NHBWYmFLaEVXeHVEbElJaE1wajE2eVcyMG16VjhqdkVRLV9uOEhoM0hvNmpRSzlvWTkySFhpUHcxRFJ0bGNuQlZkQmp1OFdtbDN0R081dF8wb2pMdENzRUJy?oc=5",
+"source": "EFN",
+"sourceId": "gnews-market",
+"time": "2026-12-18T09:43:19Z",
+"seen": "2026-12-18T18:25:40Z",
+"companies": [],
+"kind": "news",
+"cause": "Share move",
+"effect": 1,
+"effects": {}
+},
+{
 "id": "2f90d3d07841",
 "title": "Nexans minskar nyemissionen efter ny ägarinvestering",
 "url": "https://www.placera.se/telegram/nexans-nexans-minskar-nyemissionen-efter-ny-agarinvestering-20261218",
@@ -6931,38 +6965,6 @@
 "cause": "News",
 "effect": 0,
 "effects": {}
-},
-{
-"id": "4338c41da1eb",
-"title": "18 aktier har hittills i dag noterat nytt 52-veckorshögsta på Stockholmsbörsen",
-"url": "https://www.placera.se/telegram/18-aktier-har-hittills-i-dag-noterat-nytt-52-veckorshogsta-pa-stockholmsborsen-20261218",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-18T09:37:54Z",
-"seen": "2026-12-18T09:42:44Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {}
-},
-{
-"id": "963b7abf6512",
-"title": "Tesla pausar robottaxitjänst i Round Rock efter olycka",
-"url": "https://www.placera.se/telegram/tesla-tesla-pausar-robottaxitjanst-i-round-rock-efter-olycka-20261218",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-18T09:36:43Z",
-"seen": "2026-12-18T09:37:26Z",
-"companies": [
-"Tesla"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Tesla": 0
-}
 }
 ],
 "ratings": [
@@ -26196,6 +26198,6 @@
 "sell": 0
 }
 },
-"fiAt": "2026-12-18T18:10:58Z",
+"fiAt": "2026-12-18T18:25:40Z",
 "checked": "2026-12-18T18:00:00Z"
 }
