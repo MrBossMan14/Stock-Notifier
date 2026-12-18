@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-18T19:45:46Z",
+"updated": "2026-12-18T19:50:34Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -11,9 +11,11 @@
 "gnews-target": "ok 12 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-upgrade": "ok 10 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-cover": "ok 10 from https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-market": "ok 35 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-market": "ok 33 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
-"yahoo": "ok 19"
+"yahoo": "ok 20",
+"fi-insiders": "ok 50",
+"fi-shorts": "ok 331"
 },
 "news": [
 {
@@ -32,6 +34,24 @@
 "effect": 0,
 "effects": {
 "Nvidia": 0
+}
+},
+{
+"id": "1631ea433c92",
+"title": "Own Amazon? Its Anthropic Profit Isn't Cash",
+"url": "https://www.trefis.com/stock/amzn/articles/636861/own-amazon-its-anthropic-profit-isn-t-cash/2026-12-18?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-18T19:21:34Z",
+"seen": "2026-12-18T19:50:34Z",
+"companies": [
+"Amazon"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Amazon": 0
 }
 },
 {
@@ -144,6 +164,24 @@
 "Nike": 0,
 "Intel": 0,
 "Nvidia": 0
+}
+},
+{
+"id": "939d13fd84dd",
+"title": "3 AI Stocks Leading the Market Rebound (META, APP, ANET)",
+"url": "https://finance.yahoo.com/markets/stocks/articles/3-ai-stocks-leading-market-183300042.html?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-18T18:33:00Z",
+"seen": "2026-12-18T19:50:34Z",
+"companies": [
+"Meta"
+],
+"kind": "news",
+"cause": "News",
+"effect": 1,
+"effects": {
+"Meta": 1
 }
 },
 {
@@ -1370,11 +1408,15 @@
 "sourceId": "placera-wire",
 "time": "2026-12-18T15:59:45Z",
 "seen": "2026-12-18T16:00:46Z",
-"companies": [],
+"companies": [
+"Skolon"
+],
 "kind": "news",
 "cause": "Deal or takeover",
 "effect": 0,
-"effects": {}
+"effects": {
+"Skolon": 0
+}
 },
 {
 "id": "6dd4e8e1f1cc",
@@ -1578,7 +1620,8 @@
 "seen": "2026-12-18T15:38:06Z",
 "companies": [
 "Volvo Cars med riktkurs 9 kronor – fortsatt svaga marknadsutsikter",
-"Volvo A"
+"Volvo A",
+"Volvo Car B"
 ],
 "summary": "Citigroup repeats sell on Volvo Cars med riktkurs 9 kronor – fortsatt svaga marknadsutsikter, target 9 kr.",
 "kind": "rating",
@@ -1586,7 +1629,8 @@
 "effect": -1,
 "effects": {
 "Volvo Cars med riktkurs 9 kronor – fortsatt svaga marknadsutsikter": -1,
-"Volvo A": -1
+"Volvo A": -1,
+"Volvo Car B": -1
 }
 },
 {
@@ -1769,11 +1813,15 @@
 "sourceId": "placera-wire",
 "time": "2026-12-18T15:21:54Z",
 "seen": "2026-12-18T15:38:06Z",
-"companies": [],
+"companies": [
+"Trelleborg B"
+],
 "kind": "news",
 "cause": "Management change",
 "effect": 0,
-"effects": {}
+"effects": {
+"Trelleborg B": 0
+}
 },
 {
 "id": "c4827c1e064a",
@@ -1884,13 +1932,15 @@
 "time": "2026-12-18T15:04:38Z",
 "seen": "2026-12-18T15:07:44Z",
 "companies": [
-"Swedbank A"
+"Swedbank A",
+"Skolon"
 ],
 "kind": "news",
 "cause": "News",
 "effect": 0,
 "effects": {
-"Swedbank A": 0
+"Swedbank A": 0,
+"Skolon": 0
 }
 },
 {
@@ -1904,6 +1954,9 @@
 "companies": [
 "Micron",
 "Broadcom",
+"Nike",
+"Intel",
+"Nvidia",
 "AMD"
 ],
 "kind": "news",
@@ -1912,6 +1965,9 @@
 "effects": {
 "Micron": 0,
 "Broadcom": 0,
+"Nike": 0,
+"Intel": 0,
+"Nvidia": 0,
 "AMD": 0
 }
 },
@@ -1983,11 +2039,15 @@
 "sourceId": "placera-wire",
 "time": "2026-12-18T15:01:40Z",
 "seen": "2026-12-18T15:17:54Z",
-"companies": [],
+"companies": [
+"Verisure"
+],
 "kind": "news",
 "cause": "News",
 "effect": 0,
-"effects": {}
+"effects": {
+"Verisure": 0
+}
 },
 {
 "id": "e4e5d96cb498",
@@ -2043,11 +2103,15 @@
 "sourceId": "placera-wire",
 "time": "2026-12-18T14:59:10Z",
 "seen": "2026-12-18T15:17:54Z",
-"companies": [],
+"companies": [
+"Verisure"
+],
 "kind": "news",
 "cause": "News",
 "effect": 0,
-"effects": {}
+"effects": {
+"Verisure": 0
+}
 },
 {
 "id": "9b6ec7bfab6a",
@@ -2075,11 +2139,15 @@
 "sourceId": "placera-wire",
 "time": "2026-12-18T14:57:49Z",
 "seen": "2026-12-18T15:07:44Z",
-"companies": [],
+"companies": [
+"Verisure"
+],
 "kind": "news",
 "cause": "News",
 "effect": 0,
-"effects": {}
+"effects": {
+"Verisure": 0
+}
 },
 {
 "id": "c43d5e94b1c4",
@@ -2217,11 +2285,15 @@
 "sourceId": "placera-wire",
 "time": "2026-12-18T14:49:58Z",
 "seen": "2026-12-18T15:07:44Z",
-"companies": [],
+"companies": [
+"Micropos Medical"
+],
 "kind": "news",
 "cause": "News",
 "effect": 0,
-"effects": {}
+"effects": {
+"Micropos Medical": 0
+}
 },
 {
 "id": "5670dd7e444e",
@@ -6930,38 +7002,6 @@
 "kind": "news",
 "cause": "Share move",
 "effect": -1,
-"effects": {}
-},
-{
-"id": "36c48c535855",
-"title": "‘I bet £7,000 on the Nvidia honeypot scandal’",
-"url": "https://uk.finance.yahoo.com/news/bet-7-000-nvidia-honeypot-100000613.html?.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-18T10:00:00Z",
-"seen": "2026-12-18T10:33:19Z",
-"companies": [
-"Nvidia"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Nvidia": 0
-}
-},
-{
-"id": "9babb6e717c7",
-"title": "Dagens rekar: DNB Carnegie skruvar upp förväntningarna på NCAB",
-"url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQcHpMUU9aYWJJWUl4XzlFZDI3NG8wZ3BNVDkwdDlIQ3hCcUpUaTZaSm94aXhUSnRZYUFtQkttYTBmZ3lLcWVPLUw1dW93ZzRLN1YtZGM1eE9JYVhURnV1d3lIU2hTbng5MnU4OE9rMjBiMEkwOXVRcFd1OVRNTG5PYnJn?oc=5",
-"source": "EFN",
-"sourceId": "gnews-ratings",
-"time": "2026-12-18T09:57:44Z",
-"seen": "2026-12-18T13:31:18Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": 0,
 "effects": {}
 }
 ],
@@ -26196,6 +26236,6 @@
 "sell": 0
 }
 },
-"fiAt": "2026-12-18T19:35:56Z",
+"fiAt": "2026-12-18T19:50:34Z",
 "checked": "2026-12-18T19:00:00Z"
 }
