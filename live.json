@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-18T14:15:53Z",
+"updated": "2026-12-18T14:21:27Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -9,15 +9,27 @@
 "borsvarlden": "HTTPError: HTTP Error 404: Not Found (https://borsvarlden.com/feed.xml)",
 "gnews-ratings": "ok 11 from https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-target": "ok 12 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-upgrade": "HTTPError: HTTP Error 429: Too Many Requests (https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv)",
-"gnews-cover": "ok 9 from https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-market": "ok 43 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-upgrade": "ok 10 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-cover": "ok 10 from https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-market": "ok 41 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
-"yahoo": "ok 19",
-"fi-insiders": "TimeoutError: The read operation timed out",
-"fi-shorts": "ok 331"
+"yahoo": "ok 19"
 },
 "news": [
+{
+"id": "211f4977d2f7",
+"title": "DGH International beslutar om fortsatt drift – egna kapitalet återställt",
+"url": "https://www.placera.se/telegram/dgh-international-beslutar-om-fortsatt-drift-egna-kapitalet-aterstallt-20261218",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-18T14:17:36Z",
+"seen": "2026-12-18T14:21:27Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {}
+},
 {
 "id": "322e45ae792e",
 "title": "Spermosens tillförs 3,2 miljoner kronor från teckningsoptioner och garantiåtagande",
@@ -88,6 +100,34 @@
 "effect": 1,
 "effects": {
 "Apple": 1
+}
+},
+{
+"id": "df324877b05f",
+"title": "VÄNTAS SJUNKA EFTER TORSDAGSRALLY, MICRON BACKAR",
+"url": "https://www.placera.se/telegram/new-york-vantas-sjunka-efter-torsdagsrally-micron-backar-20261218",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-18T14:01:18Z",
+"seen": "2026-12-18T14:21:27Z",
+"companies": [
+"Micron",
+"Broadcom",
+"Nike",
+"Intel",
+"Nvidia",
+"AMD"
+],
+"kind": "news",
+"cause": "Share move",
+"effect": -1,
+"effects": {
+"Micron": -1,
+"Broadcom": -1,
+"Nike": -1,
+"Intel": -1,
+"Nvidia": -1,
+"AMD": -1
 }
 },
 {
@@ -1563,6 +1603,20 @@
 "effects": {
 "Volvo A": 0
 }
+},
+{
+"id": "df2b1a46f271",
+"title": "Dynavox faller efter vd:ns ord: ”Rör sig väldigt långsamt”",
+"url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFAzX29KYlJZalUxRmVmbE5aa0lON3lyLUlPT0Vrd0dMTUxIVUFOTy1pNWxhSXUySXhGZEpmdEhUOHhFZV9CTmhEUXJTYmxFYVlOX3Z1TENqVFpXMHF2Y216ajdqXzhKSGQyMk1ObW82dWc1SnY5VENpNg?oc=5",
+"source": "EFN",
+"sourceId": "gnews-market",
+"time": "2026-12-18T12:22:30Z",
+"seen": "2026-12-18T14:21:27Z",
+"companies": [],
+"kind": "news",
+"cause": "Management change",
+"effect": -1,
+"effects": {}
 },
 {
 "id": "f7b45c3f10f3",
@@ -6751,52 +6805,6 @@
 "source": "Placera (Finwire)",
 "sourceId": "placera-wire",
 "time": "2026-12-18T07:27:05Z",
-"seen": "2026-12-18T07:51:50Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {}
-},
-{
-"id": "c3b2cdd456ff",
-"title": "Riksgälden bedömer Klarna som systemviktig bank",
-"url": "https://www.placera.se/nyheter/riksgalden-bedomer-klarna-som-systemviktig-bank-2026-12-18",
-"source": "Placera",
-"sourceId": "placera",
-"time": "2026-12-18T07:26:34Z",
-"seen": "2026-12-18T07:51:50Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {}
-},
-{
-"id": "e0ddb2e0b395",
-"title": "Opsy tecknar tilläggsavtal med SEB Pension & Försäkring",
-"url": "https://www.placera.se/telegram/opsy-holding-opsy-tecknar-tillaggsavtal-med-seb-pension-forsakring-20261218",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-18T07:25:14Z",
-"seen": "2026-12-18T07:51:50Z",
-"companies": [
-"Opsy Holding"
-],
-"kind": "news",
-"cause": "New order",
-"effect": 1,
-"effects": {
-"Opsy Holding": 1
-}
-},
-{
-"id": "d924e241e29b",
-"title": "Uppgifter: Iran uppges ha attackerat minst åtta oljetankfartyg på ett dygn",
-"url": "https://www.placera.se/telegram/uppgifter-iran-uppges-ha-attackerat-minst-atta-oljetankfartyg-pa-ett-dygn-reuters-20261218",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-18T07:23:58Z",
 "seen": "2026-12-18T07:51:50Z",
 "companies": [],
 "kind": "news",
