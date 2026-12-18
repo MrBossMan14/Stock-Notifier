@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-18T07:56:52Z",
+"updated": "2026-12-18T08:01:42Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -7,15 +7,61 @@
 "realtid": "ok 10 from https://www.realtid.se/feed/",
 "affarsvarlden": "HTTPError: HTTP Error 404: Not Found (https://www.affarsvarlden.se/rss)",
 "borsvarlden": "HTTPError: HTTP Error 404: Not Found (https://borsvarlden.com/feed.xml)",
-"gnews-ratings": "ok 9 from https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-ratings": "HTTPError: HTTP Error 429: Too Many Requests (https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv)",
 "gnews-target": "ok 13 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-upgrade": "ok 10 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-cover": "ok 10 from https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-market": "ok 34 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-market": "ok 33 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
 "yahoo": "ok 20"
 },
 "news": [
+{
+"id": "da033c58bb45",
+"title": "Sinch utser Sofia Ohlander till finansdirektör",
+"url": "https://www.placera.se/telegram/sinch-sinch-utser-sofia-ohlander-till-finansdirektor-20261218",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-18T08:00:39Z",
+"seen": "2026-12-18T08:01:42Z",
+"companies": [
+"Sinch"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Sinch": 0
+}
+},
+{
+"id": "e1dcc71f359b",
+"title": "Frankrikes centralbank sänker tillväxtprognoser och höjer inflationsutsikterna",
+"url": "https://www.placera.se/telegram/frankrikes-centralbank-sanker-tillvaxtprognoser-och-hojer-inflationsutsikterna-20261218",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-18T07:59:33Z",
+"seen": "2026-12-18T08:01:42Z",
+"companies": [],
+"kind": "news",
+"cause": "Outlook",
+"effect": 0,
+"effects": {}
+},
+{
+"id": "cd2c3c19bd0f",
+"title": "Zelenskyj uppges ha gett upp försöken att övertyga Trump – oroar europeiska allierade",
+"url": "https://www.placera.se/telegram/zelenskyj-uppges-ha-gett-upp-forsoken-att-overtyga-trump-oroar-europeiska-allierade-politico-20261218",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-18T07:57:24Z",
+"seen": "2026-12-18T08:01:42Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {}
+},
 {
 "id": "792bab653b3f",
 "title": "SEB höjer riktkursen för Vitrolife till 145 kronor (125), upprepar köp",
@@ -289,6 +335,24 @@
 "effect": -1,
 "effects": {
 "Hexagon B": -1
+}
+},
+{
+"id": "a1fa281e1fb2",
+"title": "MELLANÅRSVALET I USA INNEBÄR EJ STOR SKILLNAD 2027",
+"url": "https://www.placera.se/telegram/dynavox-mellanarsvalet-i-usa-innebar-ej-stor-skillnad-2027-vd-20261218",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-18T07:43:55Z",
+"seen": "2026-12-18T08:01:42Z",
+"companies": [
+"Dynavox Group"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Dynavox Group": 0
 }
 },
 {
@@ -6928,74 +6992,6 @@
 "effects": {
 "Saab B": 1
 }
-},
-{
-"id": "5ee65de66ee9",
-"title": "Sen. Kennedy presses Lutnick on China's reliance on Nvidia chips",
-"url": "https://finance.yahoo.com/video/sen-kennedy-presses-lutnick-on-chinas-reliance-on-nvidia-chips-154854063.html?.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-17T15:48:54Z",
-"seen": "2026-12-17T16:04:14Z",
-"companies": [
-"Nvidia"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Nvidia": 0
-}
-},
-{
-"id": "81e051012419",
-"title": "Google Promised $1.2 Trillion. Can It Walk Away?",
-"url": "https://www.trefis.com/stock/googl/articles/635987/google-promised-1-2-trillion-can-it-walk-away/2026-12-17?.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-17T15:48:14Z",
-"seen": "2026-12-17T16:14:23Z",
-"companies": [
-"Alphabet"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Alphabet": 0
-}
-},
-{
-"id": "24743c8468c8",
-"title": "Tesla’s Energy Business Could Become a Much Bigger Part of Its Valuation",
-"url": "https://247wallst.com/investing/2026/12/17/teslas-energy-business-could-become-a-much-bigger-part-of-its-valuation/?.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-17T15:47:42Z",
-"seen": "2026-12-17T16:04:14Z",
-"companies": [
-"Tesla"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Tesla": 0
-}
-},
-{
-"id": "863ecb9b19bf",
-"title": "Inflationen har kommit av sig i Europa – ingen ränterusning i sikte",
-"url": "https://www.realtid.se/bors-finans/makro/inflationen-har-kommit-av-sig-i-europa-ingen-ranterusning-i-sikte/",
-"source": "Realtid (Finwire)",
-"sourceId": "realtid",
-"time": "2026-12-17T15:45:48Z",
-"seen": "2026-12-17T16:04:14Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {}
 }
 ],
 "ratings": [
@@ -25222,5 +25218,5 @@
 }
 },
 "fiAt": "2026-12-18T07:51:50Z",
-"checked": "2026-12-18T07:00:00Z"
+"checked": "2026-12-18T08:00:00Z"
 }
