@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-18T21:11:45Z",
+"updated": "2026-12-18T21:16:51Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -7,17 +7,69 @@
 "realtid": "ok 10 from https://www.realtid.se/feed/",
 "affarsvarlden": "HTTPError: HTTP Error 404: Not Found (https://www.affarsvarlden.se/rss)",
 "borsvarlden": "HTTPError: HTTP Error 404: Not Found (https://borsvarlden.com/feed.xml)",
-"gnews-ratings": "ok 12 from https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-ratings": "HTTPError: HTTP Error 429: Too Many Requests (https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv)",
 "gnews-target": "ok 12 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-upgrade": "ok 10 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-cover": "ok 10 from https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-market": "ok 31 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
-"yahoo": "ok 19",
-"fi-insiders": "ok 50",
-"fi-shorts": "ok 331"
+"yahoo": "ok 19"
 },
 "news": [
+{
+"id": "a7d155014533",
+"title": "Michael Burry sees new risk for Nvidia and Oracle stock",
+"url": "https://www.thestreet.com/investing/stocks/michael-burry-sees-new-risk-for-nvidia-and-oracle-stock?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-18T21:07:00Z",
+"seen": "2026-12-18T21:16:51Z",
+"companies": [
+"Nvidia"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Nvidia": 0
+}
+},
+{
+"id": "999e7c47dc1a",
+"title": "Mobile Security Software Market Forecast to Grow from $12.70 Billion (2025) to $44.37 Billion by 2034, Profiling Microsoft, Palo Alto Networks, CrowdStrike & 7 Other Key Players",
+"url": "https://finance.yahoo.com/technology/articles/mobile-security-software-market-forecast-210300486.html?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-18T21:03:00Z",
+"seen": "2026-12-18T21:16:51Z",
+"companies": [
+"Microsoft"
+],
+"kind": "news",
+"cause": "Outlook",
+"effect": 0,
+"effects": {
+"Microsoft": 0
+}
+},
+{
+"id": "0f01d858d72b",
+"title": "Nvidia’s Board Talked With Trump Administration Before Reinstating Jensen Huang as CEO",
+"url": "https://firstformoney.com/nvidias-board-talked-with-trump-administration-before-reinstating-jensen-huang-as-ceo/?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-18T20:58:00Z",
+"seen": "2026-12-18T21:16:51Z",
+"companies": [
+"Nvidia"
+],
+"kind": "news",
+"cause": "Management change",
+"effect": 0,
+"effects": {
+"Nvidia": 0
+}
+},
 {
 "id": "9aa29b76c64f",
 "title": "Streaming Data Processing System Software Market Forecast to Grow from $9.54 Billion (2026) to $16.04 Billion by 2030, Profiling Microsoft, Amazon Web Services, Google & 22 Other Key Players",
@@ -1588,11 +1640,15 @@
 "sourceId": "placera-wire",
 "time": "2026-12-18T15:59:45Z",
 "seen": "2026-12-18T16:00:46Z",
-"companies": [],
+"companies": [
+"Skolon"
+],
 "kind": "news",
 "cause": "Deal or takeover",
 "effect": 0,
-"effects": {}
+"effects": {
+"Skolon": 0
+}
 },
 {
 "id": "6dd4e8e1f1cc",
@@ -1796,7 +1852,8 @@
 "seen": "2026-12-18T15:38:06Z",
 "companies": [
 "Volvo Cars med riktkurs 9 kronor – fortsatt svaga marknadsutsikter",
-"Volvo A"
+"Volvo A",
+"Volvo Car B"
 ],
 "summary": "Citigroup repeats sell on Volvo Cars med riktkurs 9 kronor – fortsatt svaga marknadsutsikter, target 9 kr.",
 "kind": "rating",
@@ -1804,7 +1861,8 @@
 "effect": -1,
 "effects": {
 "Volvo Cars med riktkurs 9 kronor – fortsatt svaga marknadsutsikter": -1,
-"Volvo A": -1
+"Volvo A": -1,
+"Volvo Car B": -1
 }
 },
 {
@@ -1987,11 +2045,15 @@
 "sourceId": "placera-wire",
 "time": "2026-12-18T15:21:54Z",
 "seen": "2026-12-18T15:38:06Z",
-"companies": [],
+"companies": [
+"Trelleborg B"
+],
 "kind": "news",
 "cause": "Management change",
 "effect": 0,
-"effects": {}
+"effects": {
+"Trelleborg B": 0
+}
 },
 {
 "id": "c4827c1e064a",
@@ -2102,13 +2164,15 @@
 "time": "2026-12-18T15:04:38Z",
 "seen": "2026-12-18T15:07:44Z",
 "companies": [
-"Swedbank A"
+"Swedbank A",
+"Skolon"
 ],
 "kind": "news",
 "cause": "News",
 "effect": 0,
 "effects": {
-"Swedbank A": 0
+"Swedbank A": 0,
+"Skolon": 0
 }
 },
 {
@@ -2122,6 +2186,9 @@
 "companies": [
 "Micron",
 "Broadcom",
+"Nike",
+"Intel",
+"Nvidia",
 "AMD"
 ],
 "kind": "news",
@@ -2130,6 +2197,9 @@
 "effects": {
 "Micron": 0,
 "Broadcom": 0,
+"Nike": 0,
+"Intel": 0,
+"Nvidia": 0,
 "AMD": 0
 }
 },
@@ -2201,11 +2271,15 @@
 "sourceId": "placera-wire",
 "time": "2026-12-18T15:01:40Z",
 "seen": "2026-12-18T15:17:54Z",
-"companies": [],
+"companies": [
+"Verisure"
+],
 "kind": "news",
 "cause": "News",
 "effect": 0,
-"effects": {}
+"effects": {
+"Verisure": 0
+}
 },
 {
 "id": "e4e5d96cb498",
@@ -2261,11 +2335,15 @@
 "sourceId": "placera-wire",
 "time": "2026-12-18T14:59:10Z",
 "seen": "2026-12-18T15:17:54Z",
-"companies": [],
+"companies": [
+"Verisure"
+],
 "kind": "news",
 "cause": "News",
 "effect": 0,
-"effects": {}
+"effects": {
+"Verisure": 0
+}
 },
 {
 "id": "9b6ec7bfab6a",
@@ -2293,11 +2371,15 @@
 "sourceId": "placera-wire",
 "time": "2026-12-18T14:57:49Z",
 "seen": "2026-12-18T15:07:44Z",
-"companies": [],
+"companies": [
+"Verisure"
+],
 "kind": "news",
 "cause": "News",
 "effect": 0,
-"effects": {}
+"effects": {
+"Verisure": 0
+}
 },
 {
 "id": "c43d5e94b1c4",
@@ -6942,56 +7024,6 @@
 "Nvidia": 0,
 "Alphabet Pref A": 0,
 "Apple": 0
-}
-},
-{
-"id": "45dd04db2aae",
-"title": "KLASSNING GER NYA KAPITALKRAV, BANKEN VÄNTAR MED KOMMENTAR",
-"url": "https://www.placera.se/telegram/noba-klassning-ger-nya-kapitalkrav-banken-vantar-med-kommentar-20261218",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-18T10:14:04Z",
-"seen": "2026-12-18T10:33:19Z",
-"companies": [
-"NOBA"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"NOBA": 0
-}
-},
-{
-"id": "ea25ba713f08",
-"title": "Bundesbank ser uthållig återhämtning i tysk ekonomi – inflationen förblir förhöjd",
-"url": "https://www.placera.se/telegram/bundesbank-ser-uthallig-aterhamtning-i-tysk-ekonomi-inflationen-forblir-forhojd-20261218",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-18T10:13:04Z",
-"seen": "2026-12-18T10:33:19Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": 1,
-"effects": {}
-},
-{
-"id": "ce892aa92c48",
-"title": "Michael Burry Calls Nvidia “a Contrarian Value Play.” He Just Swapped His Last Puts for Calls",
-"url": "https://www.tikr.com/blog/michael-burry-calls-nvidia-a-contrarian-value-play-he-just-swapped-his-last-puts-for-calls?ref=yahoofinance&tlnk=yf-261218-8mqxphq7&.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-18T10:10:44Z",
-"seen": "2026-12-18T10:48:57Z",
-"companies": [
-"Nvidia"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Nvidia": 0
 }
 }
 ],
