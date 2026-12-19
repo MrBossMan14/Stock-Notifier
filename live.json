@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-18T23:54:59Z",
+"updated": "2026-12-19T00:00:07Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -9,13 +9,11 @@
 "borsvarlden": "HTTPError: HTTP Error 404: Not Found (https://borsvarlden.com/feed.xml)",
 "gnews-ratings": "ok 14 from https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-target": "ok 12 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-upgrade": "ok 9 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-upgrade": "ok 10 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-cover": "ok 10 from https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-market": "ok 27 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
-"yahoo": "ok 19",
-"fi-insiders": "ok 50",
-"fi-shorts": "ok 331"
+"yahoo": "ok 19"
 },
 "news": [
 {
@@ -768,14 +766,20 @@
 "seen": "2026-12-18T18:48:42Z",
 "companies": [
 "Micron",
-"Intel"
+"CrowdStrike Holdings",
+"Nike",
+"Intel",
+"Nvidia"
 ],
 "kind": "news",
 "cause": "Share move",
 "effect": 0,
 "effects": {
 "Micron": 0,
-"Intel": 0
+"CrowdStrike Holdings": 0,
+"Nike": 0,
+"Intel": 0,
+"Nvidia": 0
 }
 },
 {
@@ -2020,11 +2024,15 @@
 "sourceId": "placera-wire",
 "time": "2026-12-18T15:59:45Z",
 "seen": "2026-12-18T16:00:46Z",
-"companies": [],
+"companies": [
+"Skolon"
+],
 "kind": "news",
 "cause": "Deal or takeover",
 "effect": 0,
-"effects": {}
+"effects": {
+"Skolon": 0
+}
 },
 {
 "id": "6dd4e8e1f1cc",
@@ -2228,7 +2236,8 @@
 "seen": "2026-12-18T15:38:06Z",
 "companies": [
 "Volvo Cars med riktkurs 9 kronor – fortsatt svaga marknadsutsikter",
-"Volvo A"
+"Volvo A",
+"Volvo Car B"
 ],
 "summary": "Citigroup repeats sell on Volvo Cars med riktkurs 9 kronor – fortsatt svaga marknadsutsikter, target 9 kr.",
 "kind": "rating",
@@ -2236,7 +2245,8 @@
 "effect": -1,
 "effects": {
 "Volvo Cars med riktkurs 9 kronor – fortsatt svaga marknadsutsikter": -1,
-"Volvo A": -1
+"Volvo A": -1,
+"Volvo Car B": -1
 }
 },
 {
@@ -2419,11 +2429,15 @@
 "sourceId": "placera-wire",
 "time": "2026-12-18T15:21:54Z",
 "seen": "2026-12-18T15:38:06Z",
-"companies": [],
+"companies": [
+"Trelleborg B"
+],
 "kind": "news",
 "cause": "Management change",
 "effect": 0,
-"effects": {}
+"effects": {
+"Trelleborg B": 0
+}
 },
 {
 "id": "c4827c1e064a",
@@ -2534,13 +2548,15 @@
 "time": "2026-12-18T15:04:38Z",
 "seen": "2026-12-18T15:07:44Z",
 "companies": [
-"Swedbank A"
+"Swedbank A",
+"Skolon"
 ],
 "kind": "news",
 "cause": "News",
 "effect": 0,
 "effects": {
-"Swedbank A": 0
+"Swedbank A": 0,
+"Skolon": 0
 }
 },
 {
@@ -2554,6 +2570,9 @@
 "companies": [
 "Micron",
 "Broadcom",
+"Nike",
+"Intel",
+"Nvidia",
 "AMD"
 ],
 "kind": "news",
@@ -2562,6 +2581,9 @@
 "effects": {
 "Micron": 0,
 "Broadcom": 0,
+"Nike": 0,
+"Intel": 0,
+"Nvidia": 0,
 "AMD": 0
 }
 },
@@ -2633,11 +2655,15 @@
 "sourceId": "placera-wire",
 "time": "2026-12-18T15:01:40Z",
 "seen": "2026-12-18T15:17:54Z",
-"companies": [],
+"companies": [
+"Verisure"
+],
 "kind": "news",
 "cause": "News",
 "effect": 0,
-"effects": {}
+"effects": {
+"Verisure": 0
+}
 },
 {
 "id": "e4e5d96cb498",
@@ -2693,11 +2719,15 @@
 "sourceId": "placera-wire",
 "time": "2026-12-18T14:59:10Z",
 "seen": "2026-12-18T15:17:54Z",
-"companies": [],
+"companies": [
+"Verisure"
+],
 "kind": "news",
 "cause": "News",
 "effect": 0,
-"effects": {}
+"effects": {
+"Verisure": 0
+}
 },
 {
 "id": "9b6ec7bfab6a",
@@ -2725,11 +2755,15 @@
 "sourceId": "placera-wire",
 "time": "2026-12-18T14:57:49Z",
 "seen": "2026-12-18T15:07:44Z",
-"companies": [],
+"companies": [
+"Verisure"
+],
 "kind": "news",
 "cause": "News",
 "effect": 0,
-"effects": {}
+"effects": {
+"Verisure": 0
+}
 },
 {
 "id": "c43d5e94b1c4",
@@ -9605,16 +9639,15 @@
 "name": "Assa Abloy B",
 "symbol": "ASSA-B.ST",
 "firms": [
-"BNP Paribas",
 "Barclays",
 "Pareto Securities"
 ],
-"since": "2026-12-15",
+"since": "2026-12-17",
 "expires": "2026-12-29",
 "price": 391.0,
 "currency": "SEK",
-"avgTarget": 454.0,
-"upside": 16.1
+"avgTarget": 453.5,
+"upside": 16.0
 },
 {
 "name": "AstraZeneca",
@@ -9672,20 +9705,6 @@
 "upside": 15.2
 },
 {
-"name": "Clas Ohlson B",
-"symbol": "CLAS-B.ST",
-"firms": [
-"SB1 Markets",
-"Handelsbanken"
-],
-"since": "2026-12-04",
-"expires": "2026-12-18",
-"price": 525.5,
-"currency": "SEK",
-"avgTarget": 562.5,
-"upside": 7.0
-},
-{
 "name": "HMS Networks",
 "symbol": "",
 "firms": [
@@ -9708,20 +9727,6 @@
 "currency": "SEK",
 "avgTarget": 50.5,
 "upside": 8.9
-},
-{
-"name": "NCAB Group",
-"symbol": "NCAB.ST",
-"firms": [
-"SB1 Markets",
-"DNB Carnegie"
-],
-"since": "2026-12-18",
-"expires": "2026-12-18",
-"price": 77.6,
-"currency": "SEK",
-"avgTarget": 100.0,
-"upside": 28.9
 },
 {
 "name": "Nordnet",
@@ -9807,16 +9812,15 @@
 "name": "Swedbank A",
 "symbol": "SWED-A.ST",
 "firms": [
-"Barclays",
 "SEB",
 "Nordea"
 ],
-"since": "2026-12-16",
+"since": "2026-12-18",
 "expires": "2026-12-30",
 "price": 387.9,
 "currency": "SEK",
-"avgTarget": 467.0,
-"upside": 20.4
+"avgTarget": 467.5,
+"upside": 20.5
 },
 {
 "name": "Systemair",
@@ -9837,6 +9841,18 @@
 ],
 "dropped": [
 {
+"name": "NCAB Group",
+"date": "2026-12-19",
+"time": "2026-12-19T00:00:07Z",
+"why": "fewer than 2 banks say buy in the last 2 weeks"
+},
+{
+"name": "Clas Ohlson B",
+"date": "2026-12-19",
+"time": "2026-12-19T00:00:07Z",
+"why": "fewer than 2 banks say buy in the last 2 weeks"
+},
+{
 "name": "Spotify",
 "date": "2026-12-18",
 "time": "2026-12-18T00:04:36Z",
@@ -9853,12 +9869,6 @@
 "date": "2026-12-17",
 "time": "2026-12-17T00:03:34Z",
 "why": "fewer than 2 banks say buy in the last 2 weeks"
-},
-{
-"name": "Volvo B",
-"date": "2026-12-15",
-"time": "2026-12-15T06:11:57Z",
-"why": "DNB Carnegie now says sell"
 }
 ],
 "insiders": [
@@ -25689,43 +25699,28 @@
 "hold": 3,
 "sell": 0
 },
-"Clas Ohlson B": {
-"buy": 2,
-"hold": 1,
-"sell": 0
-},
 "H&M B": {
 "buy": 0,
 "hold": 0,
-"sell": 3
-},
-"Truecaller B": {
-"buy": 1,
-"hold": 0,
-"sell": 0
+"sell": 2
 },
 "NCAB Group": {
-"buy": 2,
+"buy": 1,
 "hold": 0,
 "sell": 0
 },
 "Verisure": {
 "buy": 1,
-"hold": 2,
-"sell": 0
-},
-"Proact IT": {
-"buy": 1,
-"hold": 0,
+"hold": 1,
 "sell": 0
 },
 "Handelsbanken A": {
 "buy": 0,
-"hold": 1,
+"hold": 0,
 "sell": 1
 },
 "Swedbank A": {
-"buy": 3,
+"buy": 2,
 "hold": 0,
 "sell": 0
 },
@@ -25736,21 +25731,21 @@
 },
 "Securitas B": {
 "buy": 1,
-"hold": 1,
+"hold": 0,
 "sell": 1
 },
 "Hemnet": {
 "buy": 0,
-"hold": 2,
+"hold": 1,
 "sell": 1
 },
 "Alfa Laval": {
 "buy": 1,
-"hold": 2,
+"hold": 1,
 "sell": 0
 },
 "Assa Abloy B": {
-"buy": 3,
+"buy": 2,
 "hold": 2,
 "sell": 0
 },
@@ -25770,13 +25765,13 @@
 "sell": 1
 },
 "Epiroc A": {
-"buy": 2,
+"buy": 1,
 "hold": 0,
 "sell": 1
 },
 "Sandvik": {
 "buy": 2,
-"hold": 1,
+"hold": 0,
 "sell": 0
 },
 "Spotify": {
@@ -25794,30 +25789,20 @@
 "hold": 1,
 "sell": 0
 },
-"Atlas Copco A": {
-"buy": 1,
-"hold": 0,
-"sell": 0
-},
 "Traton": {
 "buy": 1,
-"hold": 1,
+"hold": 0,
 "sell": 0
 },
 "SKF B": {
 "buy": 1,
 "hold": 0,
-"sell": 1
+"sell": 0
 },
 "Volvo B": {
-"buy": 1,
+"buy": 0,
 "hold": 1,
 "sell": 1
-},
-"Alimak Group": {
-"buy": 1,
-"hold": 0,
-"sell": 0
 },
 "Elekta B": {
 "buy": 0,
@@ -26321,5 +26306,5 @@
 }
 },
 "fiAt": "2026-12-18T23:54:59Z",
-"checked": "2026-12-18T23:00:00Z"
+"checked": "2026-12-19T00:00:00Z"
 }
