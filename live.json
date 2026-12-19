@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-19T02:47:13Z",
+"updated": "2026-12-19T03:02:00Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -9,15 +9,33 @@
 "borsvarlden": "HTTPError: HTTP Error 404: Not Found (https://borsvarlden.com/feed.xml)",
 "gnews-ratings": "ok 14 from https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-target": "ok 11 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-upgrade": "ok 10 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-upgrade": "ok 9 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-cover": "ok 10 from https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-market": "ok 25 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
-"yahoo": "ok 11",
+"yahoo": "ok 12",
 "fi-insiders": "ok 50",
 "fi-shorts": "ok 331"
 },
 "news": [
+{
+"id": "cd8bf792c89b",
+"title": "Dow Jones Futures: Market Has Best 3 Days Since April 2025; CrowdStrike, Tesla, SpaceX Among 17 Buys",
+"url": "https://finance.yahoo.com/m/1bf633b0-01d8-34d0-bb8b-ab2c3d19cc98/dow-jones-futures%3A-market-has.html?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-19T02:49:45Z",
+"seen": "2026-12-19T03:02:00Z",
+"companies": [
+"Tesla"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Tesla": 0
+}
+},
 {
 "id": "26801d77a694",
 "title": "Prediction: This Is What a $1,000 Investment in Nvidia Stock Will Be Worth by 2030",
@@ -912,14 +930,20 @@
 "seen": "2026-12-18T18:48:42Z",
 "companies": [
 "Micron",
-"Intel"
+"CrowdStrike Holdings",
+"Nike",
+"Intel",
+"Nvidia"
 ],
 "kind": "news",
 "cause": "Share move",
 "effect": 0,
 "effects": {
 "Micron": 0,
-"Intel": 0
+"CrowdStrike Holdings": 0,
+"Nike": 0,
+"Intel": 0,
+"Nvidia": 0
 }
 },
 {
@@ -2164,11 +2188,15 @@
 "sourceId": "placera-wire",
 "time": "2026-12-18T15:59:45Z",
 "seen": "2026-12-18T16:00:46Z",
-"companies": [],
+"companies": [
+"Skolon"
+],
 "kind": "news",
 "cause": "Deal or takeover",
 "effect": 0,
-"effects": {}
+"effects": {
+"Skolon": 0
+}
 },
 {
 "id": "6dd4e8e1f1cc",
@@ -2372,7 +2400,8 @@
 "seen": "2026-12-18T15:38:06Z",
 "companies": [
 "Volvo Cars med riktkurs 9 kronor – fortsatt svaga marknadsutsikter",
-"Volvo A"
+"Volvo A",
+"Volvo Car B"
 ],
 "summary": "Citigroup repeats sell on Volvo Cars med riktkurs 9 kronor – fortsatt svaga marknadsutsikter, target 9 kr.",
 "kind": "rating",
@@ -2380,7 +2409,8 @@
 "effect": -1,
 "effects": {
 "Volvo Cars med riktkurs 9 kronor – fortsatt svaga marknadsutsikter": -1,
-"Volvo A": -1
+"Volvo A": -1,
+"Volvo Car B": -1
 }
 },
 {
@@ -2563,11 +2593,15 @@
 "sourceId": "placera-wire",
 "time": "2026-12-18T15:21:54Z",
 "seen": "2026-12-18T15:38:06Z",
-"companies": [],
+"companies": [
+"Trelleborg B"
+],
 "kind": "news",
 "cause": "Management change",
 "effect": 0,
-"effects": {}
+"effects": {
+"Trelleborg B": 0
+}
 },
 {
 "id": "c4827c1e064a",
@@ -2678,13 +2712,15 @@
 "time": "2026-12-18T15:04:38Z",
 "seen": "2026-12-18T15:07:44Z",
 "companies": [
-"Swedbank A"
+"Swedbank A",
+"Skolon"
 ],
 "kind": "news",
 "cause": "News",
 "effect": 0,
 "effects": {
-"Swedbank A": 0
+"Swedbank A": 0,
+"Skolon": 0
 }
 },
 {
@@ -2698,6 +2734,9 @@
 "companies": [
 "Micron",
 "Broadcom",
+"Nike",
+"Intel",
+"Nvidia",
 "AMD"
 ],
 "kind": "news",
@@ -2706,6 +2745,9 @@
 "effects": {
 "Micron": 0,
 "Broadcom": 0,
+"Nike": 0,
+"Intel": 0,
+"Nvidia": 0,
 "AMD": 0
 }
 },
@@ -2777,11 +2819,15 @@
 "sourceId": "placera-wire",
 "time": "2026-12-18T15:01:40Z",
 "seen": "2026-12-18T15:17:54Z",
-"companies": [],
+"companies": [
+"Verisure"
+],
 "kind": "news",
 "cause": "News",
 "effect": 0,
-"effects": {}
+"effects": {
+"Verisure": 0
+}
 },
 {
 "id": "e4e5d96cb498",
@@ -2837,11 +2883,15 @@
 "sourceId": "placera-wire",
 "time": "2026-12-18T14:59:10Z",
 "seen": "2026-12-18T15:17:54Z",
-"companies": [],
+"companies": [
+"Verisure"
+],
 "kind": "news",
 "cause": "News",
 "effect": 0,
-"effects": {}
+"effects": {
+"Verisure": 0
+}
 },
 {
 "id": "9b6ec7bfab6a",
@@ -2869,11 +2919,15 @@
 "sourceId": "placera-wire",
 "time": "2026-12-18T14:57:49Z",
 "seen": "2026-12-18T15:07:44Z",
-"companies": [],
+"companies": [
+"Verisure"
+],
 "kind": "news",
 "cause": "News",
 "effect": 0,
-"effects": {}
+"effects": {
+"Verisure": 0
+}
 },
 {
 "id": "c43d5e94b1c4",
@@ -6992,20 +7046,6 @@
 "effects": {
 "Apple": 0
 }
-},
-{
-"id": "84359a37d3e7",
-"title": "Japan planerar höjd bolagsskatt för att finansiera ökade försvarsutgifter – Reuters",
-"url": "https://www.placera.se/telegram/japan-planerar-hojd-bolagsskatt-for-att-finansiera-okade-forsvarsutgifter-reuters-20261218",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-18T10:40:52Z",
-"seen": "2026-12-18T10:44:06Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": 1,
-"effects": {}
 }
 ],
 "ratings": [
@@ -26330,6 +26370,6 @@
 "sell": 0
 }
 },
-"fiAt": "2026-12-19T02:47:13Z",
-"checked": "2026-12-19T02:00:00Z"
+"fiAt": "2026-12-19T03:02:00Z",
+"checked": "2026-12-19T03:00:00Z"
 }
