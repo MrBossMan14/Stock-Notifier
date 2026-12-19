@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-19T06:08:59Z",
+"updated": "2026-12-19T06:13:53Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -13,7 +13,9 @@
 "gnews-cover": "ok 10 from https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-market": "ok 25 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
-"yahoo": "ok 19"
+"yahoo": "ok 19",
+"fi-insiders": "ok 50",
+"fi-shorts": "ok 331"
 },
 "news": [
 {
@@ -1391,6 +1393,20 @@
 "effects": {
 "Alphabet": 0
 }
+},
+{
+"id": "fe36a67b350d",
+"title": "Börsen i dag: Arbetslösheten kommer på fredagen – därför spelar den roll för din ränta",
+"url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE16T3pjYlBIRW94eHZ5N3FpanNlbm00cnhYRjA3U2xMd3E1ZmdqNTFFQkc2NlU3aG1xYkJ4eVMyZlNmdlJ6YnB2bUNkZUE4STNSV0ROT3V4YzRJbnZQUzNV?oc=5",
+"source": "Finanstid",
+"sourceId": "gnews-market",
+"time": "2026-12-18T18:07:57Z",
+"seen": "2026-12-19T06:13:53Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {}
 },
 {
 "id": "ff26dce36847",
@@ -6996,24 +7012,6 @@
 "cause": "Share move",
 "effect": -1,
 "effects": {}
-},
-{
-"id": "02830b8518f8",
-"title": "Gentoo Media återbetalar obligationer om 91 miljoner euro",
-"url": "https://www.placera.se/telegram/gentoo-media-gentoo-media-aterbetalar-obligationer-om-91-miljoner-euro-20261218",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-18T10:53:50Z",
-"seen": "2026-12-18T10:54:45Z",
-"companies": [
-"Gentoo Media"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Gentoo Media": 0
-}
 }
 ],
 "ratings": [
@@ -21087,6 +21085,13 @@
 }
 ],
 "shorts": {
+"Sivers Semiconductors": {
+"pct": 9.76,
+"date": "2026-12-18",
+"issuer": "Sivers Semiconductors AB",
+"prev": 9.58,
+"changed": "2026-12-19"
+},
 "Telia": {
 "pct": 0.69,
 "date": "2026-12-17",
@@ -21401,13 +21406,6 @@
 "issuer": "Haypp Group AB (publ)",
 "prev": 3.39,
 "changed": "2026-12-18"
-},
-"Sivers Semiconductors": {
-"pct": 9.58,
-"date": "2026-12-17",
-"issuer": "Sivers Semiconductors AB",
-"prev": 9.76,
-"changed": "2026-12-19"
 },
 "Lime Technologies": {
 "pct": 0.99,
@@ -23310,6 +23308,14 @@
 }
 },
 "shortChanges": [
+{
+"id": "ce1ab8ca466b",
+"name": "Sivers Semiconductors",
+"from": 9.58,
+"to": 9.76,
+"date": "2026-12-18",
+"seen": "2026-12-19T06:13:53Z"
+},
 {
 "id": "5fffd9d4373e",
 "name": "Sivers Semiconductors",
@@ -25701,14 +25707,6 @@
 "to": 8.13,
 "date": "2026-12-17",
 "seen": "2026-12-18T02:50:39Z"
-},
-{
-"id": "3d0557a27fee",
-"name": "Ericsson B",
-"from": 2.5,
-"to": 2.4,
-"date": "2026-12-16",
-"seen": "2026-12-18T02:50:39Z"
 }
 ],
 "analystCounts": {
@@ -26338,6 +26336,6 @@
 "sell": 0
 }
 },
-"fiAt": "2026-12-19T05:58:57Z",
+"fiAt": "2026-12-19T06:13:53Z",
 "checked": "2026-12-19T06:00:00Z"
 }
