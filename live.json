@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-20T10:41:03Z",
+"updated": "2026-12-20T10:45:54Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -9,11 +9,13 @@
 "borsvarlden": "HTTPError: HTTP Error 404: Not Found (https://borsvarlden.com/feed.xml)",
 "gnews-ratings": "ok 6 from https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-target": "ok 2 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-upgrade": "empty https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-upgrade": "HTTPError: HTTP Error 429: Too Many Requests (https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv)",
 "gnews-cover": "ok 2 from https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-market": "ok 10 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-market": "ok 11 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
-"yahoo": "ok 18"
+"yahoo": "ok 18",
+"fi-insiders": "ok 50",
+"fi-shorts": "ok 331"
 },
 "news": [
 {
@@ -2866,20 +2868,14 @@
 "seen": "2026-12-18T18:48:42Z",
 "companies": [
 "Micron",
-"CrowdStrike Holdings",
-"Nike",
-"Intel",
-"Nvidia"
+"Intel"
 ],
 "kind": "news",
 "cause": "Share move",
 "effect": 0,
 "effects": {
 "Micron": 0,
-"CrowdStrike Holdings": 0,
-"Nike": 0,
-"Intel": 0,
-"Nvidia": 0
+"Intel": 0
 }
 },
 {
@@ -4170,15 +4166,11 @@
 "sourceId": "placera-wire",
 "time": "2026-12-18T15:59:45Z",
 "seen": "2026-12-18T16:00:46Z",
-"companies": [
-"Skolon"
-],
+"companies": [],
 "kind": "news",
 "cause": "Deal or takeover",
 "effect": 0,
-"effects": {
-"Skolon": 0
-}
+"effects": {}
 },
 {
 "id": "6dd4e8e1f1cc",
@@ -4382,8 +4374,7 @@
 "seen": "2026-12-18T15:38:06Z",
 "companies": [
 "Volvo Cars med riktkurs 9 kronor – fortsatt svaga marknadsutsikter",
-"Volvo A",
-"Volvo Car B"
+"Volvo A"
 ],
 "summary": "Citigroup repeats sell on Volvo Cars med riktkurs 9 kronor – fortsatt svaga marknadsutsikter, target 9 kr.",
 "kind": "rating",
@@ -4391,8 +4382,7 @@
 "effect": -1,
 "effects": {
 "Volvo Cars med riktkurs 9 kronor – fortsatt svaga marknadsutsikter": -1,
-"Volvo A": -1,
-"Volvo Car B": -1
+"Volvo A": -1
 }
 },
 {
@@ -4575,15 +4565,11 @@
 "sourceId": "placera-wire",
 "time": "2026-12-18T15:21:54Z",
 "seen": "2026-12-18T15:38:06Z",
-"companies": [
-"Trelleborg B"
-],
+"companies": [],
 "kind": "news",
 "cause": "Management change",
 "effect": 0,
-"effects": {
-"Trelleborg B": 0
-}
+"effects": {}
 },
 {
 "id": "c4827c1e064a",
@@ -4694,15 +4680,13 @@
 "time": "2026-12-18T15:04:38Z",
 "seen": "2026-12-18T15:07:44Z",
 "companies": [
-"Swedbank A",
-"Skolon"
+"Swedbank A"
 ],
 "kind": "news",
 "cause": "News",
 "effect": 0,
 "effects": {
-"Swedbank A": 0,
-"Skolon": 0
+"Swedbank A": 0
 }
 },
 {
@@ -4716,9 +4700,6 @@
 "companies": [
 "Micron",
 "Broadcom",
-"Nike",
-"Intel",
-"Nvidia",
 "AMD"
 ],
 "kind": "news",
@@ -4727,9 +4708,6 @@
 "effects": {
 "Micron": 0,
 "Broadcom": 0,
-"Nike": 0,
-"Intel": 0,
-"Nvidia": 0,
 "AMD": 0
 }
 },
@@ -4801,15 +4779,11 @@
 "sourceId": "placera-wire",
 "time": "2026-12-18T15:01:40Z",
 "seen": "2026-12-18T15:17:54Z",
-"companies": [
-"Verisure"
-],
+"companies": [],
 "kind": "news",
 "cause": "News",
 "effect": 0,
-"effects": {
-"Verisure": 0
-}
+"effects": {}
 },
 {
 "id": "e4e5d96cb498",
@@ -4865,15 +4839,11 @@
 "sourceId": "placera-wire",
 "time": "2026-12-18T14:59:10Z",
 "seen": "2026-12-18T15:17:54Z",
-"companies": [
-"Verisure"
-],
+"companies": [],
 "kind": "news",
 "cause": "News",
 "effect": 0,
-"effects": {
-"Verisure": 0
-}
+"effects": {}
 },
 {
 "id": "9b6ec7bfab6a",
@@ -4901,15 +4871,11 @@
 "sourceId": "placera-wire",
 "time": "2026-12-18T14:57:49Z",
 "seen": "2026-12-18T15:07:44Z",
-"companies": [
-"Verisure"
-],
+"companies": [],
 "kind": "news",
 "cause": "News",
 "effect": 0,
-"effects": {
-"Verisure": 0
-}
+"effects": {}
 },
 {
 "id": "c43d5e94b1c4",
@@ -9885,6 +9851,46 @@
 }
 ],
 "insiders": [
+{
+"id": "A004E7331",
+"published": "2026-12-20",
+"company": "Front Ventures AB (publ) (556935-4946)",
+"person": "Jonas Malmgren",
+"role": "CEO",
+"related": false,
+"kind": "Avyttring",
+"action": "sold",
+"instrument": "Front Ventures B",
+"type": "Aktie",
+"date": "2026-12-18",
+"volume": 1762.0,
+"price": 8.5,
+"currency": "SEK",
+"amount": 14977,
+"status": "",
+"url": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Rapportsammanst%C3%A4llning/Index/A004E733-1?s%C3%B6kfunktion=Insyn",
+"name": "Front Ventures (556935-4946)"
+},
+{
+"id": "A004E7331",
+"published": "2026-12-20",
+"company": "Front Ventures AB (publ) (556935-4946)",
+"person": "Jonas Malmgren",
+"role": "CEO",
+"related": false,
+"kind": "Avyttring",
+"action": "sold",
+"instrument": "Front Ventures B",
+"type": "Aktie",
+"date": "2026-12-18",
+"volume": 5681.0,
+"price": 8.456805,
+"currency": "SEK",
+"amount": 48043,
+"status": "",
+"url": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Rapportsammanst%C3%A4llning/Index/A004E733-1?s%C3%B6kfunktion=Insyn",
+"name": "Front Ventures (556935-4946)"
+},
 {
 "id": "A004E7321",
 "published": "2026-12-20",
@@ -26458,6 +26464,6 @@
 "sell": 0
 }
 },
-"fiAt": "2026-12-20T10:30:18Z",
+"fiAt": "2026-12-20T10:45:54Z",
 "checked": "2026-12-20T10:00:00Z"
 }
