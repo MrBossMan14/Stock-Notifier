@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-20T15:09:06Z",
+"updated": "2026-12-20T15:28:23Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -13,7 +13,7 @@
 "gnews-cover": "empty https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-market": "ok 10 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
-"yahoo": "ok 20",
+"yahoo": "ok 19",
 "fi-insiders": "ok 50",
 "fi-shorts": "ok 331"
 },
@@ -31,6 +31,24 @@
 "cause": "News",
 "effect": 1,
 "effects": {}
+},
+{
+"id": "7d43d65447aa",
+"title": "Tesla Stock Jumped 13% in a Week. At 432 Times Earnings, Time to Take Profits?",
+"url": "https://247wallst.com/investing/2026/12/20/tesla-stock-jumped-13-in-a-week-at-432-times-earnings-time-to-take-profits/?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-20T14:52:39Z",
+"seen": "2026-12-20T15:28:23Z",
+"companies": [
+"Tesla"
+],
+"kind": "news",
+"cause": "Quarterly report",
+"effect": 1,
+"effects": {
+"Tesla": 1
+}
 },
 {
 "id": "d99b678ed080",
@@ -6998,24 +7016,6 @@
 "cause": "News",
 "effect": 0,
 "effects": {}
-},
-{
-"id": "5a6802479750",
-"title": "Nvidia and AMD Shares Fall on Micron Warning On Data Center Limits",
-"url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-amd-shares-fall-micron-131553244.html?.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-18T13:15:53Z",
-"seen": "2026-12-18T13:36:11Z",
-"companies": [
-"Nvidia"
-],
-"kind": "news",
-"cause": "Share move",
-"effect": -1,
-"effects": {
-"Nvidia": -1
-}
 }
 ],
 "ratings": [
@@ -21249,6 +21249,27 @@
 }
 ],
 "shorts": {
+"Elon": {
+"pct": 0.3,
+"date": "2026-12-18",
+"issuer": "Elon AB (publ)",
+"prev": 0.23,
+"changed": "2026-12-20"
+},
+"Swedencare": {
+"pct": 1.44,
+"date": "2026-12-18",
+"issuer": "Swedencare AB (publ)",
+"prev": 1.45,
+"changed": "2026-12-20"
+},
+"Mildef": {
+"pct": 4.17,
+"date": "2026-12-18",
+"issuer": "MilDef Group AB",
+"prev": 4.19,
+"changed": "2026-12-20"
+},
 "Elekta B": {
 "pct": 15.16,
 "date": "2026-12-19",
@@ -21688,13 +21709,6 @@
 "date": "2026-12-01",
 "issuer": "Flat Capital AB (publ)",
 "prev": 0.4,
-"changed": "2026-12-18"
-},
-"Mildef": {
-"pct": 4.19,
-"date": "2026-12-17",
-"issuer": "MilDef Group AB",
-"prev": 4.28,
 "changed": "2026-12-18"
 },
 "Cibus Real Estate": {
@@ -22276,13 +22290,6 @@
 "prev": 3.73,
 "changed": "2026-12-16"
 },
-"Swedencare": {
-"pct": 1.45,
-"date": "2026-12-15",
-"issuer": "Swedencare AB (publ)",
-"prev": 1.55,
-"changed": "2026-12-16"
-},
 "Platzer Fastigheter": {
 "pct": 0.39,
 "date": "2026-12-08",
@@ -22365,13 +22372,6 @@
 "date": "2026-12-14",
 "issuer": "Minesto AB",
 "prev": 4.19,
-"changed": "2026-12-15"
-},
-"Elon": {
-"pct": 0.23,
-"date": "2026-12-14",
-"issuer": "Elon AB (publ)",
-"prev": 0.12,
 "changed": "2026-12-15"
 },
 "Sprint Bioscience": {
@@ -23472,6 +23472,30 @@
 }
 },
 "shortChanges": [
+{
+"id": "a5e8810d66cd",
+"name": "Mildef",
+"from": 4.19,
+"to": 4.17,
+"date": "2026-12-18",
+"seen": "2026-12-20T15:28:23Z"
+},
+{
+"id": "f29cdeda9ffb",
+"name": "Swedencare",
+"from": 1.45,
+"to": 1.44,
+"date": "2026-12-18",
+"seen": "2026-12-20T15:28:23Z"
+},
+{
+"id": "bc7fb2b3b021",
+"name": "Elon",
+"from": 0.23,
+"to": 0.3,
+"date": "2026-12-18",
+"seen": "2026-12-20T15:28:23Z"
+},
 {
 "id": "b8d1338b4259",
 "name": "Elekta B",
@@ -25847,30 +25871,6 @@
 "to": 0.78,
 "date": "2026-12-17",
 "seen": "2026-12-18T08:06:31Z"
-},
-{
-"id": "61763403b363",
-"name": "Wihlborgs Fastigheter",
-"from": 2.59,
-"to": 2.69,
-"date": "2026-12-17",
-"seen": "2026-12-18T07:51:50Z"
-},
-{
-"id": "8bf2877815cc",
-"name": "Modern Times Mtg",
-"from": 3.27,
-"to": 3.37,
-"date": "2026-12-17",
-"seen": "2026-12-18T07:07:48Z"
-},
-{
-"id": "0dc9720f5c17",
-"name": "Sivers Semiconductors",
-"from": 9.74,
-"to": 9.88,
-"date": "2026-12-17",
-"seen": "2026-12-18T05:07:19Z"
 }
 ],
 "analystCounts": {
@@ -26500,6 +26500,6 @@
 "sell": 0
 }
 },
-"fiAt": "2026-12-20T15:09:06Z",
+"fiAt": "2026-12-20T15:28:23Z",
 "checked": "2026-12-20T15:00:00Z"
 }
