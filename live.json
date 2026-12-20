@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-20T16:26:44Z",
+"updated": "2026-12-20T17:22:58Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -7,17 +7,31 @@
 "realtid": "ok 10 from https://www.realtid.se/feed/",
 "affarsvarlden": "HTTPError: HTTP Error 404: Not Found (https://www.affarsvarlden.se/rss)",
 "borsvarlden": "HTTPError: HTTP Error 404: Not Found (https://borsvarlden.com/feed.xml)",
-"gnews-ratings": "ok 1 from https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-ratings": "empty https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-target": "ok 2 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-upgrade": "empty https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-cover": "empty https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-market": "HTTPError: HTTP Error 429: Too Many Requests (https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv)",
+"gnews-market": "ok 12 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
 "yahoo": "ok 19",
 "fi-insiders": "ok 50",
 "fi-shorts": "ok 331"
 },
 "news": [
+{
+"id": "152f38a91dd2",
+"title": "Experterna ser tomterally i sikte: ”Kraft i börsen”",
+"url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9XOVVFUWF2VW82azVwZ19WZk9PWGZXYXhrdVpSbHdDalhiMG1GZzhSWFpEMjlnQTdBTUNmVlp6MTYzaFBRYTNsQ0VRYlRCM2d2OEN4TWdFdm91UFNuWmdLTk9vdVMtLS1zTzBrMmk4SWI?oc=5",
+"source": "EFN",
+"sourceId": "gnews-market",
+"time": "2026-12-20T17:03:45Z",
+"seen": "2026-12-20T17:22:58Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {}
+},
 {
 "id": "0347b8a8253e",
 "title": "Opinion: “What YouTube Did to Netflix, Meta May Do to YouTube,” per Scott Galloway. That’s a Big Risk for Alphabet",
@@ -56,6 +70,24 @@
 "effects": {
 "Amazon": 0,
 "Alphabet": 0
+}
+},
+{
+"id": "954a7076d2e4",
+"title": "Berkshire Hathaway’s Delta Air Lines Stake Now Tops 10%",
+"url": "https://finance.yahoo.com/m/1a31ddf8-d8f8-3670-823e-87a9444bb75e/berkshire-hathaway%E2%80%99s-delta.html?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-20T15:29:00Z",
+"seen": "2026-12-20T17:22:58Z",
+"companies": [
+"Berkshire Hathaway B"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Berkshire Hathaway B": 0
 }
 },
 {
@@ -427,6 +459,20 @@
 "effects": {
 "Apple": 0
 }
+},
+{
+"id": "567b3c2439a9",
+"title": "Bitcoin rusade – men kvanthotet närmar sig",
+"url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9fbzBSd3BGdkVQencxOEpQUWxHRkZ4STBGMElIekVFSGRpMWloT093S0NqRkxNM0NvXzd6OWhDaHhuTVRUcWtJQ0RWVFRNbXdRa0paaHN0SUt0SXR4T29ZY0lmSU5Ndw?oc=5",
+"source": "EFN",
+"sourceId": "gnews-market",
+"time": "2026-12-20T11:03:23Z",
+"seen": "2026-12-20T17:22:58Z",
+"companies": [],
+"kind": "news",
+"cause": "Share move",
+"effect": 1,
+"effects": {}
 },
 {
 "id": "4d272ae788fd",
@@ -3406,14 +3452,20 @@
 "seen": "2026-12-18T18:48:42Z",
 "companies": [
 "Micron",
-"Intel"
+"CrowdStrike Holdings",
+"Nike",
+"Intel",
+"Nvidia"
 ],
 "kind": "news",
 "cause": "Share move",
 "effect": 0,
 "effects": {
 "Micron": 0,
-"Intel": 0
+"CrowdStrike Holdings": 0,
+"Nike": 0,
+"Intel": 0,
+"Nvidia": 0
 }
 },
 {
@@ -4704,11 +4756,15 @@
 "sourceId": "placera-wire",
 "time": "2026-12-18T15:59:45Z",
 "seen": "2026-12-18T16:00:46Z",
-"companies": [],
+"companies": [
+"Skolon"
+],
 "kind": "news",
 "cause": "Deal or takeover",
 "effect": 0,
-"effects": {}
+"effects": {
+"Skolon": 0
+}
 },
 {
 "id": "6dd4e8e1f1cc",
@@ -4912,7 +4968,8 @@
 "seen": "2026-12-18T15:38:06Z",
 "companies": [
 "Volvo Cars med riktkurs 9 kronor – fortsatt svaga marknadsutsikter",
-"Volvo A"
+"Volvo A",
+"Volvo Car B"
 ],
 "summary": "Citigroup repeats sell on Volvo Cars med riktkurs 9 kronor – fortsatt svaga marknadsutsikter, target 9 kr.",
 "kind": "rating",
@@ -4920,7 +4977,8 @@
 "effect": -1,
 "effects": {
 "Volvo Cars med riktkurs 9 kronor – fortsatt svaga marknadsutsikter": -1,
-"Volvo A": -1
+"Volvo A": -1,
+"Volvo Car B": -1
 }
 },
 {
@@ -5103,11 +5161,15 @@
 "sourceId": "placera-wire",
 "time": "2026-12-18T15:21:54Z",
 "seen": "2026-12-18T15:38:06Z",
-"companies": [],
+"companies": [
+"Trelleborg B"
+],
 "kind": "news",
 "cause": "Management change",
 "effect": 0,
-"effects": {}
+"effects": {
+"Trelleborg B": 0
+}
 },
 {
 "id": "c4827c1e064a",
@@ -5218,13 +5280,15 @@
 "time": "2026-12-18T15:04:38Z",
 "seen": "2026-12-18T15:07:44Z",
 "companies": [
-"Swedbank A"
+"Swedbank A",
+"Skolon"
 ],
 "kind": "news",
 "cause": "News",
 "effect": 0,
 "effects": {
-"Swedbank A": 0
+"Swedbank A": 0,
+"Skolon": 0
 }
 },
 {
@@ -5238,6 +5302,9 @@
 "companies": [
 "Micron",
 "Broadcom",
+"Nike",
+"Intel",
+"Nvidia",
 "AMD"
 ],
 "kind": "news",
@@ -5246,6 +5313,9 @@
 "effects": {
 "Micron": 0,
 "Broadcom": 0,
+"Nike": 0,
+"Intel": 0,
+"Nvidia": 0,
 "AMD": 0
 }
 },
@@ -5317,11 +5387,15 @@
 "sourceId": "placera-wire",
 "time": "2026-12-18T15:01:40Z",
 "seen": "2026-12-18T15:17:54Z",
-"companies": [],
+"companies": [
+"Verisure"
+],
 "kind": "news",
 "cause": "News",
 "effect": 0,
-"effects": {}
+"effects": {
+"Verisure": 0
+}
 },
 {
 "id": "e4e5d96cb498",
@@ -5377,11 +5451,15 @@
 "sourceId": "placera-wire",
 "time": "2026-12-18T14:59:10Z",
 "seen": "2026-12-18T15:17:54Z",
-"companies": [],
+"companies": [
+"Verisure"
+],
 "kind": "news",
 "cause": "News",
 "effect": 0,
-"effects": {}
+"effects": {
+"Verisure": 0
+}
 },
 {
 "id": "9b6ec7bfab6a",
@@ -5409,11 +5487,15 @@
 "sourceId": "placera-wire",
 "time": "2026-12-18T14:57:49Z",
 "seen": "2026-12-18T15:07:44Z",
-"companies": [],
+"companies": [
+"Verisure"
+],
 "kind": "news",
 "cause": "News",
 "effect": 0,
-"effects": {}
+"effects": {
+"Verisure": 0
+}
 },
 {
 "id": "c43d5e94b1c4",
@@ -6940,56 +7022,6 @@
 "effects": {
 "Handelsbanken A": 0
 }
-},
-{
-"id": "ce8c27fb6860",
-"title": "Netflix-aktien närmar sig ett dödskors när analytiker sänker riktkurserna för 2027",
-"url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOTFQ0eS1QemZOLWFLazFLNnRnU25YZlNMSWNWS0NKaHFLVnpibFJKdE93YmRzZVB4ZGxGcXpWODJJUWRrSUNSQ2hYRTdQamtsWU1XYnBHU0dfUVRldUltTFBIdkVqNU5Zb3o4Y1dyVDk3d01halViRFd0dDEzUDJCTGNxZWpvakNDaTFUYzB0MzdYcXlLa3pwRjJrSXlsX0RPQ3NWQ01uRGN0WFlsSHlEUmR5TWg4Ym9oYUd2VGRJdkhJQQ?oc=5",
-"source": "Invezz",
-"sourceId": "gnews-ratings",
-"time": "2026-12-18T13:18:29Z",
-"seen": "2026-12-18T15:38:06Z",
-"companies": [
-"Netflix"
-],
-"kind": "news",
-"cause": "Analyst view",
-"effect": -1,
-"effects": {
-"Netflix": -1
-}
-},
-{
-"id": "5022b1ba92bb",
-"title": "Spotify Falls 10% From Its High. UBS Sees 25% Upside",
-"url": "https://www.tikr.com/blog/spotify-falls-10-from-its-high-ubs-sees-25-upside?ref=yahoofinance&tlnk=yf-261218-gm6m66hj&.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-18T13:17:41Z",
-"seen": "2026-12-18T13:36:11Z",
-"companies": [
-"Spotify"
-],
-"kind": "news",
-"cause": "Share move",
-"effect": -1,
-"effects": {
-"Spotify": -1
-}
-},
-{
-"id": "c14e3cfbdd35",
-"title": "Amerikanska förhandeln: Crowdstrike bland de största vinnarna av Nasdaq 100-aktierna",
-"url": "https://www.placera.se/telegram/amerikanska-forhandeln-crowdstrike-bland-de-storsta-vinnarna-av-nasdaq-100-aktierna-20261218",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-18T13:17:15Z",
-"seen": "2026-12-18T13:26:09Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {}
 }
 ],
 "ratings": [
@@ -26474,6 +26506,6 @@
 "sell": 0
 }
 },
-"fiAt": "2026-12-20T16:26:44Z",
-"checked": "2026-12-20T16:00:00Z"
+"fiAt": "2026-12-20T17:22:58Z",
+"checked": "2026-12-20T17:00:00Z"
 }
