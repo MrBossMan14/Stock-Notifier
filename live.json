@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-20T12:01:02Z",
+"updated": "2026-12-20T12:01:51Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -8,16 +8,50 @@
 "affarsvarlden": "HTTPError: HTTP Error 404: Not Found (https://www.affarsvarlden.se/rss)",
 "borsvarlden": "HTTPError: HTTP Error 404: Not Found (https://borsvarlden.com/feed.xml)",
 "gnews-ratings": "ok 5 from https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-target": "HTTPError: HTTP Error 429: Too Many Requests (https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv)",
+"gnews-target": "ok 2 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-upgrade": "empty https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-cover": "HTTPError: HTTP Error 429: Too Many Requests (https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv)",
+"gnews-cover": "ok 2 from https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-market": "ok 10 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
-"yahoo": "ok 19",
-"fi-insiders": "ok 50",
-"fi-shorts": "ok 331"
+"yahoo": "ok 19"
 },
 "news": [
+{
+"id": "e86953949cbd",
+"title": "Oracle Has Just Delivered Incredible News for Nvidia Investors, Making the AI Stock a No-Brainer Buy",
+"url": "https://www.fool.com/investing/2026/12/20/oracle-has-just-delivered-incredible-news-for-nvidia-investors-making-the-ai-stock-a-no-brainer-buy/?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-20T11:56:01Z",
+"seen": "2026-12-20T12:01:51Z",
+"companies": [
+"Nvidia"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Nvidia": 0
+}
+},
+{
+"id": "b3ef6e67f10e",
+"title": "Berkshire Hathaway Doesn't Own This Dividend Stock, but It Has the Qualities Warren Buffett Looked For",
+"url": "https://www.fool.com/investing/2026/12/20/berkshire-hathaway-doesnt-own-this-dividend-stock-but-it-has-the-qualities-warren-buffett-looked-for/?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-20T11:49:01Z",
+"seen": "2026-12-20T12:01:51Z",
+"companies": [
+"Berkshire Hathaway B"
+],
+"kind": "news",
+"cause": "Dividend or buyback",
+"effect": 0,
+"effects": {
+"Berkshire Hathaway B": 0
+}
+},
 {
 "id": "106bee8df24f",
 "title": "Cathie Wood Just Sold Nvidia and Bought This Chip Stock. Should You Follow Her Lead?",
@@ -3050,20 +3084,14 @@
 "seen": "2026-12-18T18:48:42Z",
 "companies": [
 "Micron",
-"CrowdStrike Holdings",
-"Nike",
-"Intel",
-"Nvidia"
+"Intel"
 ],
 "kind": "news",
 "cause": "Share move",
 "effect": 0,
 "effects": {
 "Micron": 0,
-"CrowdStrike Holdings": 0,
-"Nike": 0,
-"Intel": 0,
-"Nvidia": 0
+"Intel": 0
 }
 },
 {
@@ -4354,15 +4382,11 @@
 "sourceId": "placera-wire",
 "time": "2026-12-18T15:59:45Z",
 "seen": "2026-12-18T16:00:46Z",
-"companies": [
-"Skolon"
-],
+"companies": [],
 "kind": "news",
 "cause": "Deal or takeover",
 "effect": 0,
-"effects": {
-"Skolon": 0
-}
+"effects": {}
 },
 {
 "id": "6dd4e8e1f1cc",
@@ -4566,8 +4590,7 @@
 "seen": "2026-12-18T15:38:06Z",
 "companies": [
 "Volvo Cars med riktkurs 9 kronor – fortsatt svaga marknadsutsikter",
-"Volvo A",
-"Volvo Car B"
+"Volvo A"
 ],
 "summary": "Citigroup repeats sell on Volvo Cars med riktkurs 9 kronor – fortsatt svaga marknadsutsikter, target 9 kr.",
 "kind": "rating",
@@ -4575,8 +4598,7 @@
 "effect": -1,
 "effects": {
 "Volvo Cars med riktkurs 9 kronor – fortsatt svaga marknadsutsikter": -1,
-"Volvo A": -1,
-"Volvo Car B": -1
+"Volvo A": -1
 }
 },
 {
@@ -4759,15 +4781,11 @@
 "sourceId": "placera-wire",
 "time": "2026-12-18T15:21:54Z",
 "seen": "2026-12-18T15:38:06Z",
-"companies": [
-"Trelleborg B"
-],
+"companies": [],
 "kind": "news",
 "cause": "Management change",
 "effect": 0,
-"effects": {
-"Trelleborg B": 0
-}
+"effects": {}
 },
 {
 "id": "c4827c1e064a",
@@ -4878,15 +4896,13 @@
 "time": "2026-12-18T15:04:38Z",
 "seen": "2026-12-18T15:07:44Z",
 "companies": [
-"Swedbank A",
-"Skolon"
+"Swedbank A"
 ],
 "kind": "news",
 "cause": "News",
 "effect": 0,
 "effects": {
-"Swedbank A": 0,
-"Skolon": 0
+"Swedbank A": 0
 }
 },
 {
@@ -4900,9 +4916,6 @@
 "companies": [
 "Micron",
 "Broadcom",
-"Nike",
-"Intel",
-"Nvidia",
 "AMD"
 ],
 "kind": "news",
@@ -4911,9 +4924,6 @@
 "effects": {
 "Micron": 0,
 "Broadcom": 0,
-"Nike": 0,
-"Intel": 0,
-"Nvidia": 0,
 "AMD": 0
 }
 },
@@ -4985,15 +4995,11 @@
 "sourceId": "placera-wire",
 "time": "2026-12-18T15:01:40Z",
 "seen": "2026-12-18T15:17:54Z",
-"companies": [
-"Verisure"
-],
+"companies": [],
 "kind": "news",
 "cause": "News",
 "effect": 0,
-"effects": {
-"Verisure": 0
-}
+"effects": {}
 },
 {
 "id": "e4e5d96cb498",
@@ -5049,15 +5055,11 @@
 "sourceId": "placera-wire",
 "time": "2026-12-18T14:59:10Z",
 "seen": "2026-12-18T15:17:54Z",
-"companies": [
-"Verisure"
-],
+"companies": [],
 "kind": "news",
 "cause": "News",
 "effect": 0,
-"effects": {
-"Verisure": 0
-}
+"effects": {}
 },
 {
 "id": "9b6ec7bfab6a",
@@ -5085,15 +5087,11 @@
 "sourceId": "placera-wire",
 "time": "2026-12-18T14:57:49Z",
 "seen": "2026-12-18T15:07:44Z",
-"companies": [
-"Verisure"
-],
+"companies": [],
 "kind": "news",
 "cause": "News",
 "effect": 0,
-"effects": {
-"Verisure": 0
-}
+"effects": {}
 },
 {
 "id": "c43d5e94b1c4",
@@ -7018,40 +7016,6 @@
 "effects": {
 "Bravida": 0
 }
-},
-{
-"id": "f12a23a36e9b",
-"title": "Källor: CVC är nära att lägga bud på Verisure",
-"url": "https://www.placera.se/telegram/verisure-kallor-cvc-ar-nara-att-lagga-bud-pa-verisure-reuters-20261218",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-18T13:06:03Z",
-"seen": "2026-12-18T13:26:09Z",
-"companies": [
-"Verisure",
-"CVC CAPITAL"
-],
-"kind": "news",
-"cause": "Deal or takeover",
-"effect": 0,
-"effects": {
-"Verisure": 0,
-"CVC CAPITAL": 0
-}
-},
-{
-"id": "17e407d2162b",
-"title": "Baltic Dry Index backade med 0,03 procent på fredagen",
-"url": "https://www.placera.se/telegram/baltic-dry-index-backade-med-0-03-procent-pa-fredagen-20261218",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-18T13:04:59Z",
-"seen": "2026-12-18T13:26:09Z",
-"companies": [],
-"kind": "news",
-"cause": "Share move",
-"effect": -1,
-"effects": {}
 }
 ],
 "ratings": [
