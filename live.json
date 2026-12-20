@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-20T10:31:20Z",
+"updated": "2026-12-20T10:41:03Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -8,14 +8,34 @@
 "affarsvarlden": "HTTPError: HTTP Error 404: Not Found (https://www.affarsvarlden.se/rss)",
 "borsvarlden": "HTTPError: HTTP Error 404: Not Found (https://borsvarlden.com/feed.xml)",
 "gnews-ratings": "ok 6 from https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-target": "ok 3 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-upgrade": "HTTPError: HTTP Error 429: Too Many Requests (https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv)",
+"gnews-target": "ok 2 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-upgrade": "empty https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-cover": "ok 2 from https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-market": "ok 10 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
 "yahoo": "ok 18"
 },
 "news": [
+{
+"id": "1bfbb2772784",
+"title": "SpaceX Tried to Buy Tesla and Failed. Jeff Bezos Has a Better Idea for Amazon and Blue Origin.",
+"url": "https://www.fool.com/investing/2026/12/20/spacex-buy-tesla-failed-jeff-bezos-better-idea-amazon-blue-origin/?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-20T10:25:01Z",
+"seen": "2026-12-20T10:41:03Z",
+"companies": [
+"Amazon",
+"Tesla"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Amazon": 0,
+"Tesla": 0
+}
+},
 {
 "id": "1f9283adac6d",
 "title": "Analys: Svenska vinnarna i AI-boomen – här är uppsidan störst",
@@ -115,6 +135,24 @@
 "cause": "News",
 "effect": 0,
 "effects": {}
+},
+{
+"id": "28cadf8d9678",
+"title": "Tesla’s Robotaxi Lead Could Go the Way of EVs: “Now Everyone Offers One,” Warns Gary Black",
+"url": "https://www.tikr.com/blog/teslas-robotaxi-lead-could-go-the-way-of-evs-now-everyone-offers-one-warns-gary-black?ref=yahoofinance&tlnk=yf-261220-hjh7hpr9&.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-20T07:59:09Z",
+"seen": "2026-12-20T10:41:03Z",
+"companies": [
+"Tesla"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Tesla": 0
+}
 },
 {
 "id": "78dde1fba1d9",
@@ -6996,42 +7034,6 @@
 "cause": "News",
 "effect": 0,
 "effects": {}
-},
-{
-"id": "187a52493178",
-"title": "Saab säljer fler Gripen till Brasilien – aktien stiger",
-"url": "https://www.placera.se/nyheter/saabs-miljardorder-brasilien-bestaller-ytterligare-16-gripen-e-2026-12-18",
-"source": "Placera",
-"sourceId": "placera",
-"time": "2026-12-18T12:43:22Z",
-"seen": "2026-12-18T13:26:09Z",
-"companies": [
-"Saab B"
-],
-"kind": "news",
-"cause": "Share move",
-"effect": 1,
-"effects": {
-"Saab B": 0
-}
-},
-{
-"id": "acc32cfb5991",
-"title": "Saab säljer fler Gripen till Brasilien",
-"url": "https://www.placera.se/nyheter/saabs-miljardorder-brasilien-bestaller-ytterligare-16-gripen-e-2026-12-18",
-"source": "Placera",
-"sourceId": "placera",
-"time": "2026-12-18T12:43:22Z",
-"seen": "2026-12-18T14:46:14Z",
-"companies": [
-"Saab B"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Saab B": 0
-}
 }
 ],
 "ratings": [
