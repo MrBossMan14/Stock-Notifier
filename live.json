@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-20T20:16:29Z",
+"updated": "2026-12-20T20:21:34Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -7,17 +7,29 @@
 "realtid": "ok 10 from https://www.realtid.se/feed/",
 "affarsvarlden": "HTTPError: HTTP Error 404: Not Found (https://www.affarsvarlden.se/rss)",
 "borsvarlden": "HTTPError: HTTP Error 404: Not Found (https://borsvarlden.com/feed.xml)",
-"gnews-ratings": "empty https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-ratings": "ok 1 from https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-target": "ok 1 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-upgrade": "empty https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-cover": "empty https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-market": "ok 11 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
-"yahoo": "ok 19",
-"fi-insiders": "ok 50",
-"fi-shorts": "ok 331"
+"yahoo": "ok 19"
 },
 "news": [
+{
+"id": "4c402638e08f",
+"title": "Iranska attacker driver oljefartyg till Indien",
+"url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBVdVQxNUtFcDY4ZG1EelBfMkVyRm9QVXMtVzFyR2tOSGZvU3VreWZHSUFLdUlQZHJmMm1ZYV82VF9VeF9qYVR4Zk1fc1E3WkJYbG1nUTlEYVVNRl9UU1lJZ1cyN2pDZWU2LUVqclJR?oc=5",
+"source": "EFN",
+"sourceId": "gnews-market",
+"time": "2026-12-20T19:28:29Z",
+"seen": "2026-12-20T20:21:34Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {}
+},
 {
 "id": "955b1d205394",
 "title": "Berkshire Hathaway makes another move on airline stock down 15%",
@@ -2121,6 +2133,20 @@
 "effects": {
 "Nvidia": 0
 }
+},
+{
+"id": "513f2dac1195",
+"title": "Bitcoin går mot bottenår – prognoserna kapas",
+"url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBOY3pKeXdVNC16YnJJaUxoNThJbGh1bDQ5dFJDWnBZdXNxTkY0MjdDT1E3cWNHaWN5d0ZLaHBINklKeURRQW5OWjZsR21tdjZJeTZmUDNfSUk3b2YwTWYtZGp1VWV6enB5?oc=5",
+"source": "EFN",
+"sourceId": "gnews-ratings",
+"time": "2026-12-19T12:53:51Z",
+"seen": "2026-12-20T20:21:34Z",
+"companies": [],
+"kind": "news",
+"cause": "Outlook",
+"effect": 0,
+"effects": {}
 },
 {
 "id": "8e9f99557b0e",
@@ -6982,38 +7008,6 @@
 "effects": {
 "Nvidia": 1
 }
-},
-{
-"id": "00e8d98b7b52",
-"title": "Uppgifter: CVC nära bud på Verisure",
-"url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9pM2VxUjNnNzRyUW91ZkNwTXNUd1g2TmdtTkw3blhpeXQ1RXdEY3pRVkhjamtnRXg4Wk90SzdsQW1RVmQxTFRhc09YMTBVdlJWUFgtWWpQaFZwQ3VMcVZZQkRQd2N6bTZrRzVCdnJwX2NSNUxSVWJKSFNhbw?oc=5",
-"source": "Affärsvärlden",
-"sourceId": "gnews-market",
-"time": "2026-12-18T13:32:05Z",
-"seen": "2026-12-18T19:35:56Z",
-"companies": [
-"Verisure"
-],
-"kind": "news",
-"cause": "Deal or takeover",
-"effect": 0,
-"effects": {
-"Verisure": 0
-}
-},
-{
-"id": "3b6f724ec714",
-"title": "BYTESBALANS -361,4 MDR USD 3 KV",
-"url": "https://www.placera.se/telegram/usa-bytesbalans-361-4-mdr-usd-3-kv-20261218",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-18T13:31:26Z",
-"seen": "2026-12-18T13:47:04Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {}
 }
 ],
 "ratings": [
