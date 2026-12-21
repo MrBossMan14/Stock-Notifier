@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-21T14:42:22Z",
+"updated": "2026-12-21T14:47:40Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -11,13 +11,29 @@
 "gnews-target": "ok 5 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-upgrade": "ok 9 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-cover": "empty https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-market": "ok 21 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-market": "ok 20 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
-"yahoo": "ok 20",
-"fi-insiders": "TimeoutError: The read operation timed out",
-"fi-shorts": "ok 413"
+"yahoo": "ok 20"
 },
 "news": [
+{
+"id": "047afb511b10",
+"title": "Amazon tar hjälp av drönarrivalen – vill leverera på 30 minuter",
+"url": "https://www.realtid.se/bors-finans/amazon-tar-hjalp-av-dronarrivalen-vill-leverera-pa-30-minuter/",
+"source": "Realtid (Finwire)",
+"sourceId": "realtid",
+"time": "2026-12-21T14:42:50Z",
+"seen": "2026-12-21T14:47:40Z",
+"companies": [
+"Amazon"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Amazon": 0
+}
+},
 {
 "id": "75f7387e4524",
 "title": "SEB upprepar behåll för Hexagon - värderingen begränsar den kortsiktiga uppsidan",
@@ -91,6 +107,24 @@
 "effect": 1,
 "effects": {
 "Alphabet": 1
+}
+},
+{
+"id": "d75c6999af76",
+"title": "AKTIEN STIGER EFTER ÖVERBELASTNINGSATTACKEN MOT BANK-ID",
+"url": "https://www.placera.se/telegram/freja-eid-aktien-stiger-efter-overbelastningsattacken-mot-bank-id-20261221",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-21T14:30:56Z",
+"seen": "2026-12-21T14:47:40Z",
+"companies": [
+"Freja eID"
+],
+"kind": "news",
+"cause": "Share move",
+"effect": 1,
+"effects": {
+"Freja eID": 1
 }
 },
 {
@@ -6826,39 +6860,6 @@
 "effects": {
 "Alleima": 1
 }
-},
-{
-"id": "ab9556eda664",
-"title": "SEB sänker riktkursen för Hansa Biopharma till 110 kronor (150), upprepar köp",
-"url": "https://www.placera.se/telegram/hansa-biopharma-seb-sanker-riktkursen-for-hansa-biopharma-till-110-kronor-150-upprepar-kop-20261221",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-21T06:49:14Z",
-"seen": "2026-12-21T06:59:22Z",
-"companies": [
-"Hansa Biopharma"
-],
-"summary": "SEB lowered its Hansa Biopharma target to 110 kr from 150 kr but still says buy. The share is at 30.0 kr, 266% below the target.",
-"kind": "rating",
-"cause": "Analyst rating",
-"effect": -1,
-"effects": {
-"Hansa Biopharma": -1
-}
-},
-{
-"id": "5469f3b24672",
-"title": "Börsen idag: Öppning uppåt väntas",
-"url": "https://www.placera.se/telegram/borsen-idag-borsen-idag-oppning-uppat-vantas-20261221",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-21T06:48:30Z",
-"seen": "2026-12-21T07:04:30Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {}
 }
 ],
 "ratings": [
