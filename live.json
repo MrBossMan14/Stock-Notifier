@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-21T12:10:04Z",
+"updated": "2026-12-21T12:15:38Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -7,17 +7,90 @@
 "realtid": "ok 10 from https://www.realtid.se/feed/",
 "affarsvarlden": "HTTPError: HTTP Error 404: Not Found (https://www.affarsvarlden.se/rss)",
 "borsvarlden": "HTTPError: HTTP Error 404: Not Found (https://borsvarlden.com/feed.xml)",
-"gnews-ratings": "ok 10 from https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-ratings": "HTTPError: HTTP Error 429: Too Many Requests (https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv)",
 "gnews-target": "ok 6 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-upgrade": "ok 10 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-cover": "empty https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-market": "ok 23 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-market": "ok 24 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
-"yahoo": "ok 20",
-"fi-insiders": "TimeoutError: The read operation timed out",
-"fi-shorts": "ok 331"
+"yahoo": "ok 20"
 },
 "news": [
+{
+"id": "820887b91a88",
+"title": "Virogates har skickat komplettering till FDA",
+"url": "https://www.placera.se/telegram/virogates-virogates-har-skickat-komplettering-till-fda-20261221",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-21T12:14:15Z",
+"seen": "2026-12-21T12:15:38Z",
+"companies": [
+"Swedish Orphan Biovitrum",
+"Virogates"
+],
+"kind": "news",
+"cause": "Approval or launch",
+"effect": 1,
+"effects": {
+"Swedish Orphan Biovitrum": 1,
+"Virogates": 1
+}
+},
+{
+"id": "c01c4e0cc82d",
+"title": "Börsen inleder veckan på plus – Saab lyfter",
+"url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPbWJRUThFQ2tjcnBodDB6bTdzaUQyS0pzUlpNU3JUdFZHak9wLWhQVHVhbmVoUTdOSFl5a0JkWERIUU1ka1ZMc3ZCSi1XUF9FWjlKMVJ5a0ZWaW1xR0pma1VrXzBueHp5TnBBY3dlYVhIdmNkRjhJMGtIT3EzeHZIN3cyZTF5TXMzN1BYUg?oc=5",
+"source": "Västerbotten | Folkbladet",
+"sourceId": "gnews-market",
+"time": "2026-12-21T12:13:51Z",
+"seen": "2026-12-21T12:15:38Z",
+"companies": [
+"Saab B"
+],
+"kind": "news",
+"cause": "Share move",
+"effect": 1,
+"effects": {
+"Saab B": 1
+}
+},
+{
+"id": "407989b6257a",
+"title": "Indexo stiger 3,8 procent i premiärhandeln på First North",
+"url": "https://www.placera.se/telegram/indexo-indexo-stiger-3-8-procent-i-premiarhandeln-pa-first-north-20261221",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-21T12:13:18Z",
+"seen": "2026-12-21T12:15:38Z",
+"companies": [
+"Indexo"
+],
+"kind": "news",
+"cause": "Share move",
+"effect": 1,
+"effects": {
+"Indexo": 1
+}
+},
+{
+"id": "015fa06efd40",
+"title": "DNB Carnegie sänker riktkursen för Dustin till 1,75 kronor (1,90), upprepar behåll",
+"url": "https://www.placera.se/telegram/dustin-group-dnb-carnegie-sanker-riktkursen-for-dustin-till-1-75-kronor-1-90-upprepar-behall-20261221",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-21T12:10:43Z",
+"seen": "2026-12-21T12:15:38Z",
+"companies": [
+"Dustin"
+],
+"summary": "DNB Carnegie lowered its Dustin target to 1.75 kr from 1.90 kr and still says hold.",
+"kind": "rating",
+"cause": "Analyst rating",
+"effect": -1,
+"effects": {
+"Dustin": -1
+}
+},
 {
 "id": "fa461169d92c",
 "title": "FIS utser Peter Walker till ny finanschef",
@@ -84,6 +157,24 @@
 "Ericsson B": 0,
 "Emilshus Pref": 0,
 "Emilshus": 0
+}
+},
+{
+"id": "962c0b0fa7da",
+"title": "GRUNDEN FÖR HANDELSSTOPPET ÄNDRAS",
+"url": "https://www.placera.se/telegram/svea-mining-grunden-for-handelsstoppet-andras-20261221",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-21T11:57:23Z",
+"seen": "2026-12-21T12:15:38Z",
+"companies": [
+"Svea Mining"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Svea Mining": 0
 }
 },
 {
@@ -5076,7 +5167,7 @@
 "companies": [
 "Hansa Biopharma"
 ],
-"summary": "SEB lowered its Hansa Biopharma target to 110 kr from 150 kr but still says buy. The share is at 29.8 kr, 270% below the target.",
+"summary": "SEB lowered its Hansa Biopharma target to 110 kr from 150 kr but still says buy. The share is at 29.5 kr, 273% below the target.",
 "kind": "rating",
 "cause": "Analyst rating",
 "effect": -1,
@@ -6698,76 +6789,6 @@
 "cause": "News",
 "effect": 0,
 "effects": {}
-},
-{
-"id": "cb6699dfd8b4",
-"title": "PM I FOKUS 21-30 DECEMBER",
-"url": "https://www.placera.se/telegram/pm-i-fokus-21-30-december-20261221",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-21T04:31:35Z",
-"seen": "2026-12-21T04:51:00Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {}
-},
-{
-"id": "27edfd4ce678",
-"title": "PM I FOKUS MÅNDAG 21 DECEMBER",
-"url": "https://www.placera.se/telegram/pm-i-fokus-mandag-21-december-20261221",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-21T04:31:23Z",
-"seen": "2026-12-21T05:10:56Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {}
-},
-{
-"id": "4b7aef5c4805",
-"title": "PM SVERIGEPROGNOSER OCH UTFALL",
-"url": "https://www.placera.se/telegram/pm-sverigeprognoser-och-utfall-20261221",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-21T04:31:01Z",
-"seen": "2026-12-21T04:51:00Z",
-"companies": [],
-"kind": "news",
-"cause": "Outlook",
-"effect": 0,
-"effects": {}
-},
-{
-"id": "ea3028354c5b",
-"title": "PM PROGNOSER RIKSBANKENS STYRRÄNTA",
-"url": "https://www.placera.se/telegram/pm-prognoser-riksbankens-styrranta-20261221",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-21T04:30:50Z",
-"seen": "2026-12-21T04:51:00Z",
-"companies": [],
-"kind": "news",
-"cause": "Outlook",
-"effect": 0,
-"effects": {}
-},
-{
-"id": "736d436b1c98",
-"title": "PM STYRRÄNTOR OCH STATSLÅNERÄNTA",
-"url": "https://www.placera.se/telegram/pm-styrrantor-och-statslaneranta-20261221",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-21T04:30:39Z",
-"seen": "2026-12-21T04:51:00Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {}
 }
 ],
 "ratings": [
@@ -6917,7 +6938,7 @@
 "rating": "repeats",
 "target": "110 kr",
 "date": "2026-12-21",
-"summary": "SEB lowered its Hansa Biopharma target to 110 kr from 150 kr but still says buy. The share is at 29.8 kr, 270% below the target.",
+"summary": "SEB lowered its Hansa Biopharma target to 110 kr from 150 kr but still says buy. The share is at 29.5 kr, 273% below the target.",
 "source": "Placera (Finwire)",
 "url": "https://www.placera.se/telegram/hansa-biopharma-seb-sanker-riktkursen-for-hansa-biopharma-till-110-kronor-150-upprepar-kop-20261221"
 },
@@ -6965,6 +6986,21 @@
 "summary": "William Blair cut Hansa Biopharma to market perform (from outperform). The share is at 29.8 kr.",
 "source": "Placera (Finwire)",
 "url": "https://www.placera.se/telegram/hansa-biopharma-william-blair-sanker-hansa-biopharma-till-market-perform-outperform-bn-20261221"
+},
+{
+"id": "730a5ece77d5",
+"name": "Dustin",
+"symbol": "",
+"known": false,
+"firm": "DNB Carnegie",
+"kind": "hold",
+"action": "target_down",
+"rating": "repeats",
+"target": "1.75 kr",
+"date": "2026-12-21",
+"summary": "DNB Carnegie lowered its Dustin target to 1.75 kr from 1.90 kr and still says hold.",
+"source": "Placera (Finwire)",
+"url": "https://www.placera.se/telegram/dustin-group-dnb-carnegie-sanker-riktkursen-for-dustin-till-1-75-kronor-1-90-upprepar-behall-20261221"
 },
 {
 "id": "b26e7f73daec",
@@ -9556,10 +9592,10 @@
 ],
 "since": "2026-12-17",
 "expires": "2026-12-29",
-"price": 393.7,
+"price": 394.5,
 "currency": "SEK",
 "avgTarget": 453.5,
-"upside": 15.2
+"upside": 15.0
 },
 {
 "name": "AstraZeneca",
@@ -9570,7 +9606,7 @@
 ],
 "since": "2026-12-16",
 "expires": "2026-12-24",
-"price": 1822.5,
+"price": 1832.5,
 "currency": "SEK"
 },
 {
@@ -9583,10 +9619,10 @@
 ],
 "since": "2026-12-16",
 "expires": "2026-12-30",
-"price": 356.5,
+"price": 357.5,
 "currency": "SEK",
 "avgTarget": 386.67,
-"upside": 8.5
+"upside": 8.2
 },
 {
 "name": "Beijer Ref B",
@@ -9598,10 +9634,10 @@
 ],
 "since": "2026-12-15",
 "expires": "2026-12-29",
-"price": 174.4,
+"price": 174.8,
 "currency": "SEK",
 "avgTarget": 196.67,
-"upside": 12.8
+"upside": 12.5
 },
 {
 "name": "Carlsberg B",
@@ -9612,10 +9648,10 @@
 ],
 "since": "2026-12-14",
 "expires": "2026-12-23",
-"price": 1019.5,
+"price": 1022.5,
 "currency": "DKK",
 "avgTarget": 1185.0,
-"upside": 16.2
+"upside": 15.9
 },
 {
 "name": "HMS Networks",
@@ -9636,10 +9672,10 @@
 ],
 "since": "2026-12-18",
 "expires": "2027-01-01",
-"price": 45.46,
+"price": 45.42,
 "currency": "SEK",
 "avgTarget": 50.5,
-"upside": 11.1
+"upside": 11.2
 },
 {
 "name": "Nordnet",
@@ -9650,10 +9686,10 @@
 ],
 "since": "2026-12-09",
 "expires": "2026-12-21",
-"price": 351.2,
+"price": 351.6,
 "currency": "SEK",
 "avgTarget": 406.0,
-"upside": 15.6
+"upside": 15.5
 },
 {
 "name": "Pandora",
@@ -9664,10 +9700,10 @@
 ],
 "since": "2026-12-14",
 "expires": "2026-12-22",
-"price": 906.2,
+"price": 896.8,
 "currency": "DKK",
 "avgTarget": 1150.0,
-"upside": 26.9
+"upside": 28.2
 },
 {
 "name": "Roblox",
@@ -9703,7 +9739,7 @@
 ],
 "since": "2026-12-17",
 "expires": "2026-12-31",
-"price": 91.02,
+"price": 91.0,
 "currency": "SEK",
 "avgTarget": 125.67,
 "upside": 38.1
@@ -9717,10 +9753,10 @@
 ],
 "since": "2026-12-17",
 "expires": "2026-12-29",
-"price": 344.6,
+"price": 344.8,
 "currency": "SEK",
 "avgTarget": 422.5,
-"upside": 22.6
+"upside": 22.5
 },
 {
 "name": "Swedbank A",
@@ -9731,10 +9767,10 @@
 ],
 "since": "2026-12-18",
 "expires": "2026-12-30",
-"price": 388.8,
+"price": 389.3,
 "currency": "SEK",
 "avgTarget": 467.5,
-"upside": 20.2
+"upside": 20.1
 },
 {
 "name": "Systemair",
@@ -26454,6 +26490,11 @@
 "hold": 2,
 "sell": 0
 },
+"Dustin": {
+"buy": 1,
+"hold": 2,
+"sell": 0
+},
 "Ambea": {
 "buy": 1,
 "hold": 0,
@@ -26576,11 +26617,6 @@
 },
 "Raysearch": {
 "buy": 0,
-"hold": 1,
-"sell": 0
-},
-"Dustin": {
-"buy": 1,
 "hold": 1,
 "sell": 0
 },
