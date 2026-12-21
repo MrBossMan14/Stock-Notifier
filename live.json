@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-21T08:49:17Z",
+"updated": "2026-12-21T08:54:10Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -11,11 +11,71 @@
 "gnews-target": "ok 6 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-upgrade": "ok 10 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-cover": "empty https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-market": "ok 21 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-market": "ok 22 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
-"yahoo": "ok 20"
+"yahoo": "ok 20",
+"fi-insiders": "TimeoutError: The read operation timed out",
+"fi-shorts": "ok 331"
 },
 "news": [
+{
+"id": "de63efc228ad",
+"title": "Nvidia återinsatte Huang efter klartecken från Trumpadministrationen",
+"url": "https://www.placera.se/telegram/nvidia-nvidia-aterinsatte-huang-efter-klartecken-fran-trumpadministrationen-reuters-20261221",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-21T08:51:46Z",
+"seen": "2026-12-21T08:54:10Z",
+"companies": [
+"Nvidia"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Nvidia": 0
+}
+},
+{
+"id": "399b3c489fe6",
+"title": "Espiria 90 ökade 2,1 procent i november - köpte tillbaka Boliden och Sandvik",
+"url": "https://www.placera.se/telegram/espiria-90-a-espiria-90-okade-2-1-procent-i-november-kopte-tillbaka-boliden-och-sandvik-20261221",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-21T08:51:00Z",
+"seen": "2026-12-21T08:54:10Z",
+"companies": [
+"Boliden",
+"Sandvik",
+"Espiria 90 A"
+],
+"kind": "news",
+"cause": "News",
+"effect": 1,
+"effects": {
+"Boliden": 0,
+"Sandvik": 0,
+"Espiria 90 A": 1
+}
+},
+{
+"id": "345555e8b053",
+"title": "Jefferies ser positivt på Camurus tillverkarbyte trots nytt FDA-bakslag - köp",
+"url": "https://www.placera.se/telegram/camurus-jefferies-ser-positivt-pa-camurus-tillverkarbyte-trots-nytt-fda-bakslag-kop-20261221",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-21T08:49:47Z",
+"seen": "2026-12-21T08:54:10Z",
+"companies": [
+"Camurus"
+],
+"kind": "news",
+"cause": "Approval or launch",
+"effect": 1,
+"effects": {
+"Camurus": 1
+}
+},
 {
 "id": "43c865c8affd",
 "title": "Nordea höjer riktkursen för Trelleborg - ser tvåsiffrig vinsttillväxt 2027",
@@ -87,6 +147,38 @@
 }
 },
 {
+"id": "fe73de0c538c",
+"title": "PERSONALCHEF SÅLT AKTIER FÖR 14,2 MLN KR (NY)",
+"url": "https://www.placera.se/telegram/saab-personalchef-salt-aktier-for-14-2-mln-kr-ny-20261221",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-21T08:38:23Z",
+"seen": "2026-12-21T08:54:10Z",
+"companies": [
+"Saab B"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Saab B": 0
+}
+},
+{
+"id": "a38794a3dd7a",
+"title": "STORA EMISSIONER ATT VÄNTA UNDER 2027",
+"url": "https://www.placera.se/telegram/rantor-stora-emissioner-att-vanta-under-2027-20261221",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-21T08:36:03Z",
+"seen": "2026-12-21T08:54:10Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {}
+},
+{
 "id": "6ef5f8e1293f",
 "title": "Getinge stöttar CCRM Nordic inom cell- och genterapi",
 "url": "https://www.placera.se/telegram/getinge-getinge-stottar-ccrm-nordic-inom-cell-och-genterapi-20261221",
@@ -103,6 +195,20 @@
 "effects": {
 "Getinge B": 0
 }
+},
+{
+"id": "772fd5d5ac65",
+"title": "SENATEN ANTAR LAGFÖRSLAG OM EXPORTKONTROLLER AV AI-CHIP TILL KINA",
+"url": "https://www.placera.se/telegram/usa-senaten-antar-lagforslag-om-exportkontroller-av-ai-chip-till-kina-20261221",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-21T08:34:32Z",
+"seen": "2026-12-21T08:54:10Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {}
 },
 {
 "id": "2e4232047d07",
@@ -6684,104 +6790,6 @@
 "sourceId": "placera",
 "time": "2026-12-19T06:00:00Z",
 "seen": "2026-12-19T06:04:06Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {}
-},
-{
-"id": "3888120718b9",
-"title": "AI-miljarder lyfter affärsåret mot rekord – men uppköpsjättar backar",
-"url": "https://www.realtid.se/bors-finans/ai-miljarder-lyfter-affarsaret-mot-rekord-men-uppkopsjattar-backar/",
-"source": "Realtid (Finwire)",
-"sourceId": "realtid",
-"time": "2026-12-19T06:00:00Z",
-"seen": "2026-12-19T06:08:59Z",
-"companies": [],
-"kind": "news",
-"cause": "Deal or takeover",
-"effect": 1,
-"effects": {}
-},
-{
-"id": "1af1fc744b67",
-"title": "Westfield bekräftar: AI-data om besökarna används i hyresförhandlingar",
-"url": "https://www.realtid.se/it-tech/du-har-ratt-att-invanda-mot-westfields-ai-kameror-men-gar-det/",
-"source": "Realtid (Finwire)",
-"sourceId": "realtid",
-"time": "2026-12-19T06:00:00Z",
-"seen": "2026-12-19T06:49:07Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": 1,
-"effects": {}
-},
-{
-"id": "b58bc9489b34",
-"title": "Jensen Huang Isn’t the Only Problem For Nvidia Right Now. Here’s the Bigger Risk to Its 2027 Financial Results.",
-"url": "https://www.fool.com/investing/2026/12/19/jensen-huang-isnt-the-only-problem-for-nvidia-right-now-here-s-the-bigger-risk-to-its-2027-financial-results/?.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-19T05:20:02Z",
-"seen": "2026-12-19T05:58:57Z",
-"companies": [
-"Nvidia"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Nvidia": 0
-}
-},
-{
-"id": "73e0fe144248",
-"title": "Citi Cut Its Microsoft Target, but Still Sees 44% Upside. Here’s How",
-"url": "https://www.tikr.com/blog/citi-cut-its-microsoft-target-but-still-sees-44-upside-heres-how?ref=yahoofinance&tlnk=yf-261219-hpx46fxr&.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-19T05:19:17Z",
-"seen": "2026-12-19T09:31:54Z",
-"companies": [
-"Microsoft"
-],
-"kind": "news",
-"cause": "News",
-"effect": -1,
-"effects": {
-"Microsoft": -1
-}
-},
-{
-"id": "7e8ea4c26166",
-"title": "Elon Musk's $500 million Nvidia chip claim still hangs over Tesla",
-"url": "https://www.thestreet.com/investing/stocks/elon-musk-500-million-nvidia-chip-claim-still-hangs-over-tesla?.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-19T04:17:00Z",
-"seen": "2026-12-19T04:27:44Z",
-"companies": [
-"Nvidia",
-"Tesla"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Nvidia": 0,
-"Tesla": 0
-}
-},
-{
-"id": "0a74e207d6c5",
-"title": "Lyxiga lounger och business class – flygbolag går all in på rika resenärer",
-"url": "https://www.realtid.se/perfectweekend/lyxiga-lounger-och-business-class-flygbolag-gar-all-in-pa-rika-resenarer/",
-"source": "Realtid (Finwire)",
-"sourceId": "realtid",
-"time": "2026-12-19T04:11:00Z",
-"seen": "2026-12-19T04:18:02Z",
 "companies": [],
 "kind": "news",
 "cause": "News",
@@ -21356,18 +21364,18 @@
 }
 ],
 "shorts": {
-"Orrön Energy": {
-"pct": 2.22,
-"date": "2026-12-03",
-"issuer": "Orrön Energy AB",
-"prev": 2.32,
+"Assa Abloy B": {
+"pct": 0.86,
+"date": "2026-12-18",
+"issuer": "ASSA ABLOY AB",
+"prev": 0.85,
 "changed": "2026-12-21"
 },
-"Freemelt": {
-"pct": 0.95,
+"Vitrolife": {
+"pct": 1.08,
 "date": "2026-12-18",
-"issuer": "Freemelt Holding AB (publ)",
-"prev": 1.32,
+"issuer": "Vitrolife AB",
+"prev": 1.03,
 "changed": "2026-12-21"
 },
 "New Wave": {
@@ -21453,6 +21461,13 @@
 "issuer": "Elekta AB (publ)",
 "prev": 15.26,
 "changed": "2026-12-19"
+},
+"Freemelt": {
+"pct": 1.32,
+"date": "2026-12-18",
+"issuer": "Freemelt Holding AB (publ)",
+"prev": 0.95,
+"changed": "2026-12-21"
 },
 "Sivers Semiconductors": {
 "pct": 9.76,
@@ -21881,6 +21896,13 @@
 "prev": 0.27,
 "changed": "2026-12-18"
 },
+"Orrön Energy": {
+"pct": 2.32,
+"date": "2026-12-03",
+"issuer": "Orrön Energy AB",
+"prev": 2.22,
+"changed": "2026-12-21"
+},
 "Essity B": {
 "pct": 4.33,
 "date": "2026-12-17",
@@ -21958,13 +21980,6 @@
 "prev": 1.61,
 "changed": "2026-12-18"
 },
-"Vitrolife": {
-"pct": 1.03,
-"date": "2026-12-17",
-"issuer": "Vitrolife AB",
-"prev": 0.87,
-"changed": "2026-12-18"
-},
 "Paradox Interactive": {
 "pct": 1.92,
 "date": "2026-12-17",
@@ -22026,13 +22041,6 @@
 "date": "2026-12-16",
 "issuer": "Hansa Biopharma AB",
 "prev": 4.75,
-"changed": "2026-12-18"
-},
-"Assa Abloy B": {
-"pct": 0.85,
-"date": "2026-12-15",
-"issuer": "ASSA ABLOY AB",
-"prev": 0.95,
 "changed": "2026-12-18"
 },
 "Engcon B": {
@@ -23581,6 +23589,38 @@
 }
 },
 "shortChanges": [
+{
+"id": "1b89316ea2c8",
+"name": "Orrön Energy",
+"from": 2.22,
+"to": 2.32,
+"date": "2026-12-03",
+"seen": "2026-12-21T08:54:10Z"
+},
+{
+"id": "0ca603d95494",
+"name": "Freemelt",
+"from": 0.95,
+"to": 1.32,
+"date": "2026-12-18",
+"seen": "2026-12-21T08:54:10Z"
+},
+{
+"id": "dde5a82002a6",
+"name": "Vitrolife",
+"from": 1.03,
+"to": 1.08,
+"date": "2026-12-18",
+"seen": "2026-12-21T08:54:10Z"
+},
+{
+"id": "d1b5447f3abe",
+"name": "Assa Abloy B",
+"from": 0.85,
+"to": 0.86,
+"date": "2026-12-18",
+"seen": "2026-12-21T08:54:10Z"
+},
 {
 "id": "1aafd263cb3f",
 "name": "Freemelt",
@@ -25948,38 +25988,6 @@
 "to": 9.34,
 "date": "2026-12-16",
 "seen": "2026-12-18T09:37:26Z"
-},
-{
-"id": "8bf2877815cc",
-"name": "Modern Times Mtg",
-"from": 3.27,
-"to": 3.37,
-"date": "2026-12-17",
-"seen": "2026-12-18T09:37:26Z"
-},
-{
-"id": "61763403b363",
-"name": "Wihlborgs Fastigheter",
-"from": 2.59,
-"to": 2.69,
-"date": "2026-12-17",
-"seen": "2026-12-18T09:37:26Z"
-},
-{
-"id": "37ac86a83263",
-"name": "Grangex",
-"from": 1.09,
-"to": 1.32,
-"date": "2026-12-18",
-"seen": "2026-12-18T09:37:26Z"
-},
-{
-"id": "f0a0dd0c5a7d",
-"name": "Bonesupport",
-"from": 3.1,
-"to": 3.22,
-"date": "2026-12-17",
-"seen": "2026-12-18T09:37:26Z"
 }
 ],
 "analystCounts": {
@@ -26619,6 +26627,6 @@
 "sell": 0
 }
 },
-"fiAt": "2026-12-21T08:38:46Z",
+"fiAt": "2026-12-21T08:54:10Z",
 "checked": "2026-12-21T08:00:00Z"
 }
