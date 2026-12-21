@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-21T15:53:52Z",
+"updated": "2026-12-21T15:59:25Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -11,13 +11,25 @@
 "gnews-target": "ok 6 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-upgrade": "ok 9 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-cover": "empty https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-market": "ok 24 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-market": "ok 25 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
-"yahoo": "ok 20",
-"fi-insiders": "TimeoutError: The read operation timed out",
-"fi-shorts": "ok 413"
+"yahoo": "ok 20"
 },
 "news": [
+{
+"id": "ca0e3470d219",
+"title": "Morgan Stanley ser attraktivt ingångsläge på PE-marknaden 2027",
+"url": "https://www.placera.se/telegram/morgan-stanley-ser-attraktivt-ingangslage-pa-pe-marknaden-2027-20261221",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-21T15:54:51Z",
+"seen": "2026-12-21T15:59:25Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {}
+},
 {
 "id": "1ad062725d47",
 "title": "Talmannen Andreas Norlén är tillbaka i tjänst",
@@ -115,6 +127,24 @@
 "cause": "Share move",
 "effect": -1,
 "effects": {}
+},
+{
+"id": "c4af53f28e85",
+"title": "Microsoft boss warns AI cyberattacks risk imposing a ‘permanent tax on the world’",
+"url": "https://www.proactiveinvestors.com/companies/news/1103911/microsoft-boss-warns-ai-cyberattacks-risk-imposing-a-permanent-tax-on-the-world-1103911.html?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-21T15:34:00Z",
+"seen": "2026-12-21T15:59:25Z",
+"companies": [
+"Microsoft"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Microsoft": 0
+}
 },
 {
 "id": "2e666302e2d1",
@@ -252,11 +282,15 @@
 "sourceId": "placera-wire",
 "time": "2026-12-21T15:21:03Z",
 "seen": "2026-12-21T15:38:49Z",
-"companies": [],
+"companies": [
+"JM"
+],
 "kind": "news",
 "cause": "News",
 "effect": 0,
-"effects": {}
+"effects": {
+"JM": 0
+}
 },
 {
 "id": "24b2a8395f50",
@@ -551,11 +585,13 @@
 "Broadcom",
 "Berkshire Hathaway B",
 "Microsoft",
+"Anthropic",
 "Delta Air Lines",
 "Nvidia",
 "Alphabet Pref A",
 "Alphabet",
 "AMD",
+"Anthropic PBC",
 "Alphabet Pref B"
 ],
 "kind": "news",
@@ -566,11 +602,13 @@
 "Broadcom": 0,
 "Berkshire Hathaway B": 0,
 "Microsoft": 0,
+"Anthropic": 0,
 "Delta Air Lines": 0,
 "Nvidia": 0,
 "Alphabet Pref A": 0,
 "Alphabet": 0,
 "AMD": 0,
+"Anthropic PBC": 0,
 "Alphabet Pref B": 0
 }
 },
@@ -1311,11 +1349,27 @@
 "sourceId": "placera-wire",
 "time": "2026-12-21T13:54:46Z",
 "seen": "2026-12-21T14:42:22Z",
-"companies": [],
+"companies": [
+"Broadcom",
+"Berkshire Hathaway B",
+"Anthropic",
+"Delta Air Lines",
+"Nvidia",
+"AMD",
+"Anthropic PBC"
+],
 "kind": "news",
 "cause": "News",
 "effect": 1,
-"effects": {}
+"effects": {
+"Broadcom": 1,
+"Berkshire Hathaway B": 1,
+"Anthropic": 1,
+"Delta Air Lines": 1,
+"Nvidia": 1,
+"AMD": 1,
+"Anthropic PBC": 1
+}
 },
 {
 "id": "d884981d21cf",
@@ -1411,11 +1465,15 @@
 "sourceId": "placera-wire",
 "time": "2026-12-21T13:44:38Z",
 "seen": "2026-12-21T14:03:47Z",
-"companies": [],
+"companies": [
+"Byggpartner"
+],
 "kind": "news",
 "cause": "New order",
 "effect": 1,
-"effects": {}
+"effects": {
+"Byggpartner": 1
+}
 },
 {
 "id": "6d01010d9500",
@@ -6837,46 +6895,6 @@
 "effect": 1,
 "effects": {
 "Camurus": 1
-}
-},
-{
-"id": "3e445cc4414b",
-"title": "Microsoft, Amazon, and Google Renting AI Power to China? Former Biden Official Chris McGuire Says ‘They Still Do’",
-"url": "https://finance.yahoo.com/technology/ai/articles/microsoft-amazon-google-renting-ai-073038263.html?.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-21T07:30:38Z",
-"seen": "2026-12-21T08:44:24Z",
-"companies": [
-"Microsoft",
-"Amazon",
-"Alphabet"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Microsoft": 0,
-"Amazon": 0,
-"Alphabet": 0
-}
-},
-{
-"id": "6461cfbd06d9",
-"title": "Demokraterna intensifierar granskningen av Spacex – Axios",
-"url": "https://www.placera.se/telegram/spacex-demokraterna-intensifierar-granskningen-av-spacex-axios-20261221",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-21T07:29:27Z",
-"seen": "2026-12-21T08:23:45Z",
-"companies": [
-"SpaceX"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"SpaceX": 0
 }
 }
 ],
