@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-21T10:40:46Z",
+"updated": "2026-12-21T10:46:04Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -8,16 +8,60 @@
 "affarsvarlden": "HTTPError: HTTP Error 404: Not Found (https://www.affarsvarlden.se/rss)",
 "borsvarlden": "HTTPError: HTTP Error 404: Not Found (https://borsvarlden.com/feed.xml)",
 "gnews-ratings": "ok 10 from https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-target": "ok 6 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-target": "HTTPError: HTTP Error 429: Too Many Requests (https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv)",
 "gnews-upgrade": "ok 10 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-cover": "empty https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-market": "HTTPError: HTTP Error 429: Too Many Requests (https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv)",
+"gnews-market": "ok 21 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
-"yahoo": "ok 20",
-"fi-insiders": "TimeoutError: The read operation timed out",
-"fi-shorts": "ok 331"
+"yahoo": "ok 20"
 },
 "news": [
+{
+"id": "c64eae54c363",
+"title": "Datacenterbolag stäms av investerare efter kursras på 42 procent",
+"url": "https://www.placera.se/telegram/datacenterbolag-stams-av-investerare-efter-kursras-pa-42-procent-20261221",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-21T10:44:52Z",
+"seen": "2026-12-21T10:46:04Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {}
+},
+{
+"id": "91914736fb3a",
+"title": "Frankrike siktar på överenskommelse om EU:s budget i januari",
+"url": "https://www.placera.se/telegram/frankrike-siktar-pa-overenskommelse-om-eu-s-budget-i-januari-bn-20261221",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-21T10:43:34Z",
+"seen": "2026-12-21T10:46:04Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {}
+},
+{
+"id": "c679a67940e4",
+"title": "Raysearch blir av med publik blankare",
+"url": "https://www.placera.se/telegram/raysearch-laboratories-raysearch-blir-av-med-publik-blankare-20261221",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-21T10:41:28Z",
+"seen": "2026-12-21T10:46:04Z",
+"companies": [
+"Raysearch"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Raysearch": 0
+}
+},
 {
 "id": "b8a23fb254ab",
 "title": "William Blair sänker Hansa Biopharma till market perform (outperform)",
@@ -3500,6 +3544,20 @@
 }
 },
 {
+"id": "3340f0b6797e",
+"title": "Stockholmsbörsen stiger i inledningen – verkstad i topp",
+"url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE43eDBELVFSTWc5eHFPVTg2dzAyblhoOEMzdTJic0hDNHlyZTBDMFBuV2ppZG5RMk82NkJKazBka2V5QUhlMm0yWC1XSFBxSFM2cm5mRWxnOXU4QWdNWTRta0QxaWRidEhGbFl6cFpFRHZiVVh0?oc=5",
+"source": "Omni – Alla nyheter. Alla perspektiv.",
+"sourceId": "gnews-market",
+"time": "2026-12-21T07:05:43Z",
+"seen": "2026-12-21T10:46:04Z",
+"companies": [],
+"kind": "news",
+"cause": "Share move",
+"effect": 1,
+"effects": {}
+},
+{
 "id": "a4cab6d3cd60",
 "title": "FDA BEGÄR KOMPLETTERING FÖR USA-ANSÖKAN AV CERAMANT V",
 "url": "https://www.placera.se/telegram/bonesupport-fda-begar-komplettering-for-usa-ansokan-av-ceramant-v-20261221",
@@ -6206,6 +6264,20 @@
 "effects": {}
 },
 {
+"id": "994ca6b464c4",
+"title": "Svolders tidigare vd om marknaden: ”Underbetyg mot investerare”",
+"url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNQ056NjJKQVFWMWtNeWsyNDQ4ckpTVEFGaTEtV2ozd0NfRjhsdDJjOVdONFZPalVQUGVSMVdaZER2aXdqaVhZb0NuSWIzVUhPLU9mZTdEQmk1NmxoTFEyeDkwNGlFbFJzUXpoZFA3Ry03eXNCY0xhSE1yQTFueWdWMQ?oc=5",
+"source": "EFN",
+"sourceId": "gnews-market",
+"time": "2026-12-20T14:58:55Z",
+"seen": "2026-12-21T10:46:04Z",
+"companies": [],
+"kind": "news",
+"cause": "Management change",
+"effect": 0,
+"effects": {}
+},
+{
 "id": "7d43d65447aa",
 "title": "Tesla Stock Jumped 13% in a Week. At 432 Times Earnings, Time to Take Profits?",
 "url": "https://247wallst.com/investing/2026/12/20/tesla-stock-jumped-13-in-a-week-at-432-times-earnings-time-to-take-profits/?.tsrc=rss",
@@ -6696,92 +6768,6 @@
 ],
 "kind": "news",
 "cause": "News",
-"effect": 0,
-"effects": {
-"Nvidia": 0
-}
-},
-{
-"id": "d3de40420628",
-"title": "Nvidia, AMD, Arm Are Betting Big On This $200 Billion AI Chip Opportunity, Says Beth Kindig: ‘Wall Street Is Panicking’",
-"url": "https://stocktwits.com/news-articles/markets/equity/nvidia-amd-arm-betting-big-200-billion-ai-chip-opportunity-beth-kindig/cNdBHEnRadW?.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-20T08:16:03Z",
-"seen": "2026-12-20T08:33:13Z",
-"companies": [
-"Nvidia"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Nvidia": 0
-}
-},
-{
-"id": "21119b9ddd2f",
-"title": "Opinion: AI Will Be “30, 40% of IT Budgets,” per Dan Ives. Microsoft Collects; Salesforce Has to Fight",
-"url": "https://www.tikr.com/blog/opinion-ai-will-be-30-40-of-it-budgets-per-dan-ives-microsoft-collects-salesforce-has-to-fight?ref=yahoofinance&tlnk=yf-261220-r465m5vv&.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-20T08:09:25Z",
-"seen": "2026-12-20T11:00:42Z",
-"companies": [
-"Microsoft"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Microsoft": 0
-}
-},
-{
-"id": "e7cb9d1cecf0",
-"title": "Stilla öppning väntas på Stockholmsbörsen",
-"url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPd1BLR05zQ3V2SlB1a2VWeFd4YTlBX18wRkNrSk1JNzI2bXVQbE1wbTZENVRJREViZUoxZTRRSkxSMWNjVEMwOEMzY001Qm5MVW16WHZaUTVRVWtPYUZqVzlBZURRWFRjaGhXOUQzbWxSaEF2OHRyZzJjTzBQa3IzSWdVaWQ5VWcyTFNxQW5WbThLejFZdDZZNG54VXhpQ1E?oc=5",
-"source": "TV4 Nyheterna",
-"sourceId": "gnews-market",
-"time": "2026-12-20T08:08:46Z",
-"seen": "2026-12-20T10:01:17Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {}
-},
-{
-"id": "4bbd0b588b59",
-"title": "Anthropic Spends 76% of Its Compute on Training, Google Just 40%, per Morgan Stanley. That’s Great News for Alphabet",
-"url": "https://www.tikr.com/blog/anthropic-spends-76-of-its-compute-on-training-google-just-40-per-morgan-stanley-thats-great-news-for-alphabet?ref=yahoofinance&tlnk=yf-261220-8cp94h7r&.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-20T08:03:17Z",
-"seen": "2026-12-20T11:00:42Z",
-"companies": [
-"Alphabet"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Alphabet": 0
-}
-},
-{
-"id": "8a847c72d0e1",
-"title": "Nvidia Is Trading “Closer to Meme Stocks” Than a Megacap. Its Earnings Estimates Aren’t",
-"url": "https://www.tikr.com/blog/nvidia-is-trading-closer-to-meme-stocks-than-a-megacap-its-earnings-estimates-arent?ref=yahoofinance&tlnk=yf-261220-9mmc5x24&.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-20T08:02:00Z",
-"seen": "2026-12-20T11:00:42Z",
-"companies": [
-"Nvidia"
-],
-"kind": "news",
-"cause": "Quarterly report",
 "effect": 0,
 "effects": {
 "Nvidia": 0
