@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-21T20:25:02Z",
+"updated": "2026-12-21T20:29:54Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -13,9 +13,27 @@
 "gnews-cover": "empty https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-market": "ok 24 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
-"yahoo": "ok 17"
+"yahoo": "ok 18"
 },
 "news": [
+{
+"id": "bb98f3e33b08",
+"title": "What Could Apple (AAPL) Opening iPhone Replies to Rival Watches Mean in Japan?",
+"url": "https://finance.yahoo.com/technology/articles/could-apple-aapl-opening-iphone-200627610.html?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-21T20:06:27Z",
+"seen": "2026-12-21T20:29:54Z",
+"companies": [
+"Apple"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Apple": 0
+}
+},
 {
 "id": "76fd52465be7",
 "title": "Nvidia CEO Jensen Huang apologizes again, says he's 'all in' with year-end message to employees",
@@ -47,6 +65,24 @@
 "cause": "News",
 "effect": 0,
 "effects": {}
+},
+{
+"id": "42506a5e6e63",
+"title": "Tesla (TSLA) Is Under Texas Safety Review After Cybercab Crash",
+"url": "https://finance.yahoo.com/markets/stocks/articles/tesla-tsla-under-texas-safety-200548402.html?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-21T20:05:48Z",
+"seen": "2026-12-21T20:29:54Z",
+"companies": [
+"Tesla"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Tesla": 0
+}
 },
 {
 "id": "1fa1769fdce8",
@@ -1505,11 +1541,15 @@
 "sourceId": "placera-wire",
 "time": "2026-12-21T16:25:30Z",
 "seen": "2026-12-21T16:36:29Z",
-"companies": [],
+"companies": [
+"Egetis Therapeutics"
+],
 "kind": "news",
 "cause": "Deal or takeover",
 "effect": 0,
-"effects": {}
+"effects": {
+"Egetis Therapeutics": 0
+}
 },
 {
 "id": "af6d5fcaa470",
@@ -1791,11 +1831,17 @@
 "sourceId": "placera-wire",
 "time": "2026-12-21T15:35:14Z",
 "seen": "2026-12-21T15:38:49Z",
-"companies": [],
+"companies": [
+"Anthropic",
+"Anthropic PBC"
+],
 "kind": "news",
 "cause": "Share move",
 "effect": -1,
-"effects": {}
+"effects": {
+"Anthropic": -1,
+"Anthropic PBC": -1
+}
 },
 {
 "id": "be063edb48d9",
@@ -1983,11 +2029,15 @@
 "sourceId": "placera-wire",
 "time": "2026-12-21T15:21:03Z",
 "seen": "2026-12-21T15:38:49Z",
-"companies": [],
+"companies": [
+"JM"
+],
 "kind": "news",
 "cause": "News",
 "effect": 0,
-"effects": {}
+"effects": {
+"JM": 0
+}
 },
 {
 "id": "24b2a8395f50",
@@ -2278,21 +2328,35 @@
 "time": "2026-12-21T14:55:16Z",
 "seen": "2026-12-21T15:12:19Z",
 "companies": [
+"Meta Platforms",
 "Broadcom",
 "Berkshire Hathaway B",
+"Microsoft",
+"Anthropic",
 "Delta Air Lines",
 "Nvidia",
-"AMD"
+"Alphabet Pref A",
+"Alphabet",
+"AMD",
+"Anthropic PBC",
+"Alphabet Pref B"
 ],
 "kind": "news",
 "cause": "News",
 "effect": 0,
 "effects": {
+"Meta Platforms": 0,
 "Broadcom": 0,
 "Berkshire Hathaway B": 0,
+"Microsoft": 0,
+"Anthropic": 0,
 "Delta Air Lines": 0,
 "Nvidia": 0,
-"AMD": 0
+"Alphabet Pref A": 0,
+"Alphabet": 0,
+"AMD": 0,
+"Anthropic PBC": 0,
+"Alphabet Pref B": 0
 }
 },
 {
@@ -2674,11 +2738,15 @@
 "sourceId": "placera-wire",
 "time": "2026-12-21T14:30:56Z",
 "seen": "2026-12-21T14:47:40Z",
-"companies": [],
+"companies": [
+"Freja eID"
+],
 "kind": "news",
 "cause": "Share move",
 "effect": 1,
-"effects": {}
+"effects": {
+"Freja eID": 1
+}
 },
 {
 "id": "30ef32b2e582",
@@ -2848,11 +2916,15 @@
 "sourceId": "placera-wire",
 "time": "2026-12-21T14:12:02Z",
 "seen": "2026-12-21T14:42:22Z",
-"companies": [],
+"companies": [
+"Bonesupport"
+],
 "kind": "news",
 "cause": "Approval or launch",
 "effect": 1,
-"effects": {}
+"effects": {
+"Bonesupport": 1
+}
 },
 {
 "id": "076777927f67",
@@ -6964,38 +7036,6 @@
 "effects": {
 "Alphabet": 1,
 "Meta": 1
-}
-},
-{
-"id": "87356c9bed81",
-"title": "Grönland förberedde sig på att USA kunde föra bort regeringschefen – DR",
-"url": "https://www.placera.se/telegram/gronland-forberedde-sig-pa-att-usa-kunde-fora-bort-regeringschefen-dr-20261221",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-21T09:03:02Z",
-"seen": "2026-12-21T09:29:37Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {}
-},
-{
-"id": "a4ef15871a5d",
-"title": "Apple Stock in 10 Years: Here's the Price I Think It Reaches",
-"url": "https://www.fool.com/investing/2026/12/21/apple-stock-in-10-years-here-s-the-price-i-think-it-reaches/?.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-21T09:01:01Z",
-"seen": "2026-12-21T09:29:37Z",
-"companies": [
-"Apple"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Apple": 0
 }
 }
 ],
