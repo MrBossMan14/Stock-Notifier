@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-21T10:25:17Z",
+"updated": "2026-12-21T10:30:57Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -7,17 +7,49 @@
 "realtid": "ok 10 from https://www.realtid.se/feed/",
 "affarsvarlden": "HTTPError: HTTP Error 404: Not Found (https://www.affarsvarlden.se/rss)",
 "borsvarlden": "HTTPError: HTTP Error 404: Not Found (https://borsvarlden.com/feed.xml)",
-"gnews-ratings": "ok 9 from https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-ratings": "ok 10 from https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-target": "ok 6 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-upgrade": "ok 10 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-upgrade": "HTTPError: HTTP Error 429: Too Many Requests (https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv)",
 "gnews-cover": "empty https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-market": "ok 21 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
-"yahoo": "ok 19",
-"fi-insiders": "TimeoutError: The read operation timed out",
-"fi-shorts": "ok 331"
+"yahoo": "ok 19"
 },
 "news": [
+{
+"id": "f0f83e7f0290",
+"title": "Kristersson: Inget beslut om statligt ägande i Stegra",
+"url": "https://www.placera.se/telegram/kristersson-inget-beslut-om-statligt-agande-i-stegra-di-20261221",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-21T10:30:00Z",
+"seen": "2026-12-21T10:30:57Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {}
+},
+{
+"id": "f2fdc8aecfe3",
+"title": "Amazon, Vistra och X-energy i samarbete om nytt kärnkraftsprojekt i USA",
+"url": "https://www.placera.se/telegram/amazon-com-amazon-vistra-och-x-energy-i-samarbete-om-nytt-karnkraftsprojekt-i-usa-20261221",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-21T10:27:49Z",
+"seen": "2026-12-21T10:30:57Z",
+"companies": [
+"Amazon",
+"Vistra"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Amazon": 0,
+"Vistra": 0
+}
+},
 {
 "id": "2f27da703e51",
 "title": "Rheinmetall utser Philipp E. Müller till ny finanschef",
@@ -87,6 +119,24 @@
 }
 },
 {
+"id": "b6247a83cad0",
+"title": "KAN INGÅ AVTAL MED FMV EFTER ATT AVTALSSPÄRR LÖPT UT",
+"url": "https://www.placera.se/telegram/argo-defence-kan-inga-avtal-med-fmv-efter-att-avtalssparr-lopt-ut-20261221",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-21T10:15:43Z",
+"seen": "2026-12-21T10:30:57Z",
+"companies": [
+"Argo Defence Group"
+],
+"kind": "news",
+"cause": "New order",
+"effect": 1,
+"effects": {
+"Argo Defence Group": 1
+}
+},
+{
 "id": "710e0ee335b7",
 "title": "SBB köper aktier i Public Property Invest",
 "url": "https://www.placera.se/nyheter/sbb-koper-aktier-i-public-property-invest-2026-12-21",
@@ -108,6 +158,20 @@
 "sourceId": "placera",
 "time": "2026-12-21T10:15:03Z",
 "seen": "2026-12-21T10:25:17Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {}
+},
+{
+"id": "5c4d7e318519",
+"title": "BNP VÄNTAS ÖKA 4,5-4,6% NÄSTA ÅR",
+"url": "https://www.placera.se/telegram/kina-bnp-vantas-oka-4-5-4-6-nasta-ar-cass-20261221",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-21T10:13:01Z",
+"seen": "2026-12-21T10:30:57Z",
 "companies": [],
 "kind": "news",
 "cause": "News",
@@ -149,6 +213,24 @@
 }
 },
 {
+"id": "b42ac6571007",
+"title": "FÖRVÄRVAR SPANSKT BOLAG INOM PROCESSOPTIMERING",
+"url": "https://www.placera.se/telegram/sintercast-forvarvar-spanskt-bolag-inom-processoptimering-20261221",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-21T10:11:12Z",
+"seen": "2026-12-21T10:30:57Z",
+"companies": [
+"Sintercast"
+],
+"kind": "news",
+"cause": "Deal or takeover",
+"effect": 0,
+"effects": {
+"Sintercast": 0
+}
+},
+{
 "id": "f1dd2a67a1a6",
 "title": "FÖRESLÅR FÖRETRÄDESEMISSION 6,2 MLN KR",
 "url": "https://www.placera.se/telegram/nfo-drives-foreslar-foretradesemission-6-2-mln-kr-20261221",
@@ -156,15 +238,11 @@
 "sourceId": "placera-wire",
 "time": "2026-12-21T10:07:39Z",
 "seen": "2026-12-21T10:25:17Z",
-"companies": [
-"NFO Drives"
-],
+"companies": [],
 "kind": "news",
 "cause": "News",
 "effect": 0,
-"effects": {
-"NFO Drives": 0
-}
+"effects": {}
 },
 {
 "id": "835c32ae018a",
@@ -210,15 +288,11 @@
 "sourceId": "placera-wire",
 "time": "2026-12-21T10:03:35Z",
 "seen": "2026-12-21T10:25:17Z",
-"companies": [
-"Sintercast"
-],
+"companies": [],
 "kind": "news",
 "cause": "Deal or takeover",
 "effect": 0,
-"effects": {
-"Sintercast": 0
-}
+"effects": {}
 },
 {
 "id": "8bbbe9dff103",
@@ -448,15 +522,11 @@
 "sourceId": "placera-wire",
 "time": "2026-12-21T09:46:51Z",
 "seen": "2026-12-21T10:25:17Z",
-"companies": [
-"Bonesupport"
-],
+"companies": [],
 "kind": "news",
 "cause": "Outlook",
 "effect": 0,
-"effects": {
-"Bonesupport": 0
-}
+"effects": {}
 },
 {
 "id": "2f8b80ab515c",
@@ -728,15 +798,11 @@
 "sourceId": "placera-wire",
 "time": "2026-12-21T09:31:53Z",
 "seen": "2026-12-21T09:34:57Z",
-"companies": [
-"Bonesupport"
-],
+"companies": [],
 "kind": "news",
 "cause": "Approval or launch",
 "effect": 1,
-"effects": {
-"Bonesupport": 1
-}
+"effects": {}
 },
 {
 "id": "70c696215898",
@@ -800,15 +866,11 @@
 "sourceId": "placera-wire",
 "time": "2026-12-21T09:31:00Z",
 "seen": "2026-12-21T09:34:57Z",
-"companies": [
-"Espiria SDG Solutions A"
-],
+"companies": [],
 "kind": "news",
 "cause": "Share move",
 "effect": 1,
-"effects": {
-"Espiria SDG Solutions A": 1
-}
+"effects": {}
 },
 {
 "id": "3d24f830a775",
@@ -826,7 +888,6 @@
 "Novartis",
 "ASML Holding",
 "STMicroelectronics",
-"Rheinmetall",
 "Carlsberg B",
 "ASML HOLDING"
 ],
@@ -841,7 +902,6 @@
 "Novartis": 0,
 "ASML Holding": 0,
 "STMicroelectronics": 0,
-"Rheinmetall": 0,
 "Carlsberg B": 0,
 "ASML HOLDING": 0
 }
@@ -918,15 +978,11 @@
 "sourceId": "placera-wire",
 "time": "2026-12-21T09:23:57Z",
 "seen": "2026-12-21T09:39:50Z",
-"companies": [
-"Bonesupport"
-],
+"companies": [],
 "kind": "news",
 "cause": "News",
 "effect": 0,
-"effects": {
-"Bonesupport": 0
-}
+"effects": {}
 },
 {
 "id": "1c8934ef1505",
@@ -982,15 +1038,11 @@
 "sourceId": "placera-wire",
 "time": "2026-12-21T09:21:00Z",
 "seen": "2026-12-21T09:29:37Z",
-"companies": [
-"Espiria Sweden Small Cap A"
-],
+"companies": [],
 "kind": "news",
 "cause": "News",
 "effect": 1,
-"effects": {
-"Espiria Sweden Small Cap A": 1
-}
+"effects": {}
 },
 {
 "id": "17d7da78baa5",
@@ -1935,17 +1987,11 @@
 "sourceId": "placera-wire",
 "time": "2026-12-21T08:26:14Z",
 "seen": "2026-12-21T08:29:01Z",
-"companies": [
-"Paradox Interactive",
-"Spiltan"
-],
+"companies": [],
 "kind": "news",
 "cause": "News",
 "effect": 0,
-"effects": {
-"Paradox Interactive": 0,
-"Spiltan": 0
-}
+"effects": {}
 },
 {
 "id": "741c30d718ca",
@@ -3737,7 +3783,7 @@
 "companies": [
 "Hansa Biopharma"
 ],
-"summary": "SEB lowered its Hansa Biopharma target to 110 kr from 150 kr but still says buy. The share is at 29.8 kr, 269% below the target.",
+"summary": "SEB lowered its Hansa Biopharma target to 110 kr from 150 kr but still says buy. The share is at 30.5 kr, 261% below the target.",
 "kind": "rating",
 "cause": "Analyst rating",
 "effect": -1,
@@ -6707,84 +6753,6 @@
 "effects": {
 "Microsoft": 0
 }
-},
-{
-"id": "cfa819ba1a16",
-"title": "Nvidia's Jensen Huang Is '90%' Safe As CEO After Congressional Testimony, Says Dan Ives, But Warns 'Knives Will Be Sharper'",
-"url": "https://stocktwits.com/news-articles/markets/equity/nvidia-jensen-huang-90-safe-ceo-after-testimony-dan-ives/cNdBAYRRada?.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-20T06:05:48Z",
-"seen": "2026-12-20T06:27:52Z",
-"companies": [
-"Nvidia"
-],
-"kind": "news",
-"cause": "Management change",
-"effect": 0,
-"effects": {
-"Nvidia": 0
-}
-},
-{
-"id": "27ddfab97ae7",
-"title": "Nelly: Upplagt för revansch",
-"url": "https://www.placera.se/analys/nelly-upplagt-for-revansch-2026-12-20",
-"source": "Placera",
-"sourceId": "placera",
-"time": "2026-12-20T06:00:00Z",
-"seen": "2026-12-20T06:03:13Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {}
-},
-{
-"id": "df332faa949e",
-"title": "Tyst varsel: Så försvinner jobben utan att någon sägs upp",
-"url": "https://www.realtid.se/karriar-ledarskap/tyst-varsel-sa-forsvinner-jobben-utan-att-nagon-sags-upp/",
-"source": "Realtid (Finwire)",
-"sourceId": "realtid",
-"time": "2026-12-20T06:00:00Z",
-"seen": "2026-12-20T06:08:08Z",
-"companies": [],
-"kind": "news",
-"cause": "Cost cuts",
-"effect": 1,
-"effects": {}
-},
-{
-"id": "c6c97ae6f884",
-"title": "Efter avknoppningen – banken ser stor rabatt i kullagerjätten",
-"url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQeUl1X2VjWng4WFNGblVLTWoyU2paQlRhMDhGcjVjNFN3M19ucTVpZThJVl8wcHprUm5lS2tRUXFPa0JSQTF2dDBkODd3SFN4Q00zT3lESTZzR0Z0eHB5TmRTUUpvSzVmVmFOVGlLZW1saXFsQUh6YnRMWS1CVTFUZ0Q2aWVySy1VWjN1eGJMRW5keVBvYmFxY0NuS3M?oc=5",
-"source": "Börskollen",
-"sourceId": "gnews-market",
-"time": "2026-12-20T06:00:00Z",
-"seen": "2026-12-20T06:13:02Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {}
-},
-{
-"id": "edc058365880",
-"title": "Prediction: Where SpaceX Stock Goes After the Tesla Merger Decision",
-"url": "https://www.fool.com/investing/2026/12/20/prediction-where-spacex-stock-goes-after-the-tesla-merger-decision/?.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-20T05:50:02Z",
-"seen": "2026-12-20T06:08:08Z",
-"companies": [
-"Tesla"
-],
-"kind": "news",
-"cause": "Deal or takeover",
-"effect": 0,
-"effects": {
-"Tesla": 0
-}
 }
 ],
 "ratings": [
@@ -6934,7 +6902,7 @@
 "rating": "repeats",
 "target": "110 kr",
 "date": "2026-12-21",
-"summary": "SEB lowered its Hansa Biopharma target to 110 kr from 150 kr but still says buy. The share is at 29.8 kr, 269% below the target.",
+"summary": "SEB lowered its Hansa Biopharma target to 110 kr from 150 kr but still says buy. The share is at 30.5 kr, 261% below the target.",
 "source": "Placera (Finwire)",
 "url": "https://www.placera.se/telegram/hansa-biopharma-seb-sanker-riktkursen-for-hansa-biopharma-till-110-kronor-150-upprepar-kop-20261221"
 },
@@ -9588,10 +9556,10 @@
 ],
 "since": "2026-12-17",
 "expires": "2026-12-29",
-"price": 391.5,
+"price": 392.9,
 "currency": "SEK",
 "avgTarget": 453.5,
-"upside": 15.8
+"upside": 15.4
 },
 {
 "name": "AstraZeneca",
@@ -9602,7 +9570,7 @@
 ],
 "since": "2026-12-16",
 "expires": "2026-12-24",
-"price": 1821.0,
+"price": 1826.0,
 "currency": "SEK"
 },
 {
@@ -9615,10 +9583,10 @@
 ],
 "since": "2026-12-16",
 "expires": "2026-12-30",
-"price": 363.0,
+"price": 358.0,
 "currency": "SEK",
 "avgTarget": 386.67,
-"upside": 6.5
+"upside": 8.0
 },
 {
 "name": "Beijer Ref B",
@@ -9630,10 +9598,10 @@
 ],
 "since": "2026-12-15",
 "expires": "2026-12-29",
-"price": 173.2,
+"price": 174.0,
 "currency": "SEK",
 "avgTarget": 196.67,
-"upside": 13.5
+"upside": 13.0
 },
 {
 "name": "Carlsberg B",
@@ -9644,10 +9612,10 @@
 ],
 "since": "2026-12-14",
 "expires": "2026-12-23",
-"price": 1019.0,
+"price": 1020.0,
 "currency": "DKK",
 "avgTarget": 1185.0,
-"upside": 16.3
+"upside": 16.2
 },
 {
 "name": "HMS Networks",
@@ -9668,10 +9636,10 @@
 ],
 "since": "2026-12-18",
 "expires": "2027-01-01",
-"price": 45.38,
+"price": 45.58,
 "currency": "SEK",
 "avgTarget": 50.5,
-"upside": 11.3
+"upside": 10.8
 },
 {
 "name": "Nordnet",
@@ -9682,10 +9650,10 @@
 ],
 "since": "2026-12-09",
 "expires": "2026-12-21",
-"price": 348.8,
+"price": 351.0,
 "currency": "SEK",
 "avgTarget": 406.0,
-"upside": 16.4
+"upside": 15.7
 },
 {
 "name": "Pandora",
@@ -9696,10 +9664,10 @@
 ],
 "since": "2026-12-14",
 "expires": "2026-12-22",
-"price": 913.4,
+"price": 908.6,
 "currency": "DKK",
 "avgTarget": 1150.0,
-"upside": 25.9
+"upside": 26.6
 },
 {
 "name": "Roblox",
@@ -9735,10 +9703,10 @@
 ],
 "since": "2026-12-17",
 "expires": "2026-12-31",
-"price": 90.68,
+"price": 91.3,
 "currency": "SEK",
 "avgTarget": 125.67,
-"upside": 38.6
+"upside": 37.6
 },
 {
 "name": "Sandvik",
@@ -9749,10 +9717,10 @@
 ],
 "since": "2026-12-17",
 "expires": "2026-12-29",
-"price": 345.0,
+"price": 345.3,
 "currency": "SEK",
 "avgTarget": 422.5,
-"upside": 22.5
+"upside": 22.4
 },
 {
 "name": "Swedbank A",
@@ -9763,10 +9731,10 @@
 ],
 "since": "2026-12-18",
 "expires": "2026-12-30",
-"price": 387.5,
+"price": 388.7,
 "currency": "SEK",
 "avgTarget": 467.5,
-"upside": 20.6
+"upside": 20.3
 },
 {
 "name": "Systemair",
@@ -9779,10 +9747,10 @@
 ],
 "since": "2026-12-14",
 "expires": "2026-12-28",
-"price": 79.8,
+"price": 80.0,
 "currency": "SEK",
 "avgTarget": 104.75,
-"upside": 31.3
+"upside": 30.9
 }
 ],
 "dropped": [
