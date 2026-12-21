@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-21T08:44:24Z",
+"updated": "2026-12-21T08:49:17Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -7,15 +7,35 @@
 "realtid": "ok 10 from https://www.realtid.se/feed/",
 "affarsvarlden": "HTTPError: HTTP Error 404: Not Found (https://www.affarsvarlden.se/rss)",
 "borsvarlden": "HTTPError: HTTP Error 404: Not Found (https://borsvarlden.com/feed.xml)",
-"gnews-ratings": "ok 10 from https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-ratings": "ok 9 from https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-target": "ok 6 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-upgrade": "ok 10 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-cover": "empty https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-market": "ok 22 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-market": "ok 21 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
 "yahoo": "ok 20"
 },
 "news": [
+{
+"id": "43c865c8affd",
+"title": "Nordea höjer riktkursen för Trelleborg - ser tvåsiffrig vinsttillväxt 2027",
+"url": "https://www.placera.se/telegram/trelleborg-nordea-hojer-riktkursen-for-trelleborg-ser-tvasiffrig-vinsttillvaxt-2027-20261221",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-21T08:45:28Z",
+"seen": "2026-12-21T08:49:17Z",
+"companies": [
+"Nordea",
+"Trelleborg B"
+],
+"kind": "news",
+"cause": "Analyst view",
+"effect": 1,
+"effects": {
+"Nordea": 1,
+"Trelleborg B": 1
+}
+},
 {
 "id": "e07260429952",
 "title": "Wallenbergs AI-miljoner i fara – svenska Selma riskerar kraftig försening",
@@ -83,6 +103,20 @@
 "effects": {
 "Getinge B": 0
 }
+},
+{
+"id": "2e4232047d07",
+"title": "Börsen idag: Grön öppning i Stockholm – bud på larmjätten",
+"url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQLTk5VWpGMExzcFQ4NHptcEdaSUE2RXBqdF8waFBhSDZrRTI2U1ZkLVZ1bmFYZjlmR0hYQUdobzFGUDNzUkR0TEdKNElaNTFKRlllMjVJY1dTRlgxdlEtU1Qzby11T1Q2VzNKZ2lwMXdYU0lfSWdpd2xwQVZXSG1QUVNRTVJ5QWE1WXlBWmlkVE5HaURrTWc?oc=5",
+"source": "Börskollen",
+"sourceId": "gnews-upgrade",
+"time": "2026-12-21T08:34:00Z",
+"seen": "2026-12-21T08:49:17Z",
+"companies": [],
+"kind": "news",
+"cause": "Deal or takeover",
+"effect": 0,
+"effects": {}
 },
 {
 "id": "74cffaa2c4bd",
@@ -234,6 +268,24 @@
 "effect": 0,
 "effects": {
 "Micropos Medical": 0
+}
+},
+{
+"id": "f74025853076",
+"title": "PERSONALCHEF SÅLT AKTIER FÖR 14,2 MLN KR",
+"url": "https://www.placera.se/telegram/saab-personalchef-salt-aktier-for-14-2-mln-kr-20261221",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-21T08:29:09Z",
+"seen": "2026-12-21T08:49:17Z",
+"companies": [
+"Saab B"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Saab B": 0
 }
 },
 {
@@ -6735,60 +6787,6 @@
 "cause": "News",
 "effect": 0,
 "effects": {}
-},
-{
-"id": "39a949278e15",
-"title": "Not Robotaxis. Not Energy. The Business Elon Musk Says Will Be 80% of Tesla's Revenue Doesn't Have a Single Paying Customer Yet.",
-"url": "https://www.fool.com/investing/2026/12/18/not-robotaxis-not-energy-the-business-elon-musk-says-will-be-80-of-teslas-revenue-doesnt-have-a-single-paying-customer-yet/?.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-19T03:35:02Z",
-"seen": "2026-12-19T03:49:04Z",
-"companies": [
-"Tesla"
-],
-"kind": "news",
-"cause": "Quarterly report",
-"effect": 0,
-"effects": {
-"Tesla": 0
-}
-},
-{
-"id": "3f3afdf477f8",
-"title": "1 Major Red Flag for Apple Investors in 2027",
-"url": "https://www.fool.com/investing/2026/12/18/1-major-red-flag-for-apple-investors-in-2027/?.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-19T03:00:02Z",
-"seen": "2026-12-19T03:29:27Z",
-"companies": [
-"Apple"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Apple": 0
-}
-},
-{
-"id": "cd8bf792c89b",
-"title": "Dow Jones Futures: Market Has Best 3 Days Since April 2025; CrowdStrike, Tesla, SpaceX Among 17 Buys",
-"url": "https://finance.yahoo.com/m/1bf633b0-01d8-34d0-bb8b-ab2c3d19cc98/dow-jones-futures%3A-market-has.html?.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-19T02:49:45Z",
-"seen": "2026-12-19T03:02:00Z",
-"companies": [
-"Tesla"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Tesla": 0
-}
 }
 ],
 "ratings": [
