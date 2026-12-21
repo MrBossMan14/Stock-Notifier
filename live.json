@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-21T12:35:51Z",
+"updated": "2026-12-21T12:40:44Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -10,12 +10,52 @@
 "gnews-ratings": "ok 10 from https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-target": "ok 6 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-upgrade": "ok 9 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-cover": "HTTPError: HTTP Error 429: Too Many Requests (https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv)",
-"gnews-market": "HTTPError: HTTP Error 429: Too Many Requests (https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv)",
+"gnews-cover": "empty https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-market": "ok 23 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
-"yahoo": "ok 20"
+"yahoo": "ok 20",
+"fi-insiders": "TimeoutError: The read operation timed out",
+"fi-shorts": "ok 331"
 },
 "news": [
+{
+"id": "ff9cffeedf81",
+"title": "Millennium Capital inte längre publik blankare i Sivers",
+"url": "https://www.placera.se/telegram/sivers-semiconductors-millennium-capital-inte-langre-publik-blankare-i-sivers-20261221",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-21T12:39:43Z",
+"seen": "2026-12-21T12:40:44Z",
+"companies": [
+"Sivers Semiconductors"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Sivers Semiconductors": 0
+}
+},
+{
+"id": "387e6505aae0",
+"title": "Goldsky inleder ekonomisk studie av Barseleprojektet",
+"url": "https://www.placera.se/telegram/goldsky-resources-goldsky-inleder-ekonomisk-studie-av-barseleprojektet-20261221",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-21T12:39:15Z",
+"seen": "2026-12-21T12:40:44Z",
+"companies": [
+"Goldsky Resources (CA)",
+"Goldsky Resources "
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Goldsky Resources (CA)": 0,
+"Goldsky Resources ": 0
+}
+},
 {
 "id": "0a38f94c6144",
 "title": "Razzia mot Svea Mining",
@@ -29,6 +69,24 @@
 "cause": "News",
 "effect": 0,
 "effects": {}
+},
+{
+"id": "3a97e3a93f06",
+"title": "NowVertical Partners with Google Cloud to Launch Atalaya, an AI-Powered Fraud and Collusion Intelligence Solution",
+"url": "https://finance.yahoo.com/technology/ai/articles/nowvertical-partners-google-cloud-launch-123000047.html?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-21T12:30:00Z",
+"seen": "2026-12-21T12:40:44Z",
+"companies": [
+"Alphabet"
+],
+"kind": "news",
+"cause": "Approval or launch",
+"effect": 1,
+"effects": {
+"Alphabet": 1
+}
 },
 {
 "id": "aab52dbe3887",
@@ -158,6 +216,24 @@
 "effects": {
 "Swedish Orphan Biovitrum": 1,
 "Virogates": 1
+}
+},
+{
+"id": "cc35172ac251",
+"title": "Google's Gemini Push Takes an Unexpected Turn",
+"url": "https://finance.yahoo.com/technology/ai/articles/googles-gemini-push-takes-unexpected-121355259.html?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-21T12:13:55Z",
+"seen": "2026-12-21T12:40:44Z",
+"companies": [
+"Alphabet"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Alphabet": 0
 }
 },
 {
@@ -321,15 +397,11 @@
 "sourceId": "placera-wire",
 "time": "2026-12-21T12:02:53Z",
 "seen": "2026-12-21T12:10:04Z",
-"companies": [
-"Svea Mining"
-],
+"companies": [],
 "kind": "news",
 "cause": "News",
 "effect": 0,
-"effects": {
-"Svea Mining": 0
-}
+"effects": {}
 },
 {
 "id": "9899a484e993",
@@ -397,15 +469,11 @@
 "sourceId": "placera-wire",
 "time": "2026-12-21T11:57:23Z",
 "seen": "2026-12-21T12:15:38Z",
-"companies": [
-"Svea Mining"
-],
+"companies": [],
 "kind": "news",
 "cause": "News",
 "effect": 0,
-"effects": {
-"Svea Mining": 0
-}
+"effects": {}
 },
 {
 "id": "da3acc9f4331",
@@ -761,15 +829,11 @@
 "sourceId": "placera-wire",
 "time": "2026-12-21T11:33:49Z",
 "seen": "2026-12-21T11:36:40Z",
-"companies": [
-"Sivers Semiconductors"
-],
+"companies": [],
 "kind": "news",
 "cause": "News",
 "effect": 0,
-"effects": {
-"Sivers Semiconductors": 0
-}
+"effects": {}
 },
 {
 "id": "26f9a71820e1",
@@ -871,15 +935,11 @@
 "sourceId": "placera-wire",
 "time": "2026-12-21T11:23:33Z",
 "seen": "2026-12-21T11:41:33Z",
-"companies": [
-"Svea Mining"
-],
+"companies": [],
 "kind": "news",
 "cause": "News",
 "effect": 0,
-"effects": {
-"Svea Mining": 0
-}
+"effects": {}
 },
 {
 "id": "1c7237c368d2",
@@ -939,15 +999,11 @@
 "sourceId": "placera-wire",
 "time": "2026-12-21T11:17:55Z",
 "seen": "2026-12-21T11:36:40Z",
-"companies": [
-"Svea Mining"
-],
+"companies": [],
 "kind": "news",
 "cause": "News",
 "effect": 0,
-"effects": {
-"Svea Mining": 0
-}
+"effects": {}
 },
 {
 "id": "4b3a1b8411bb",
@@ -989,15 +1045,11 @@
 "sourceId": "placera-wire",
 "time": "2026-12-21T11:13:33Z",
 "seen": "2026-12-21T11:15:13Z",
-"companies": [
-"Linjemontage"
-],
+"companies": [],
 "kind": "news",
 "cause": "New order",
 "effect": 1,
-"effects": {
-"Linjemontage": 1
-}
+"effects": {}
 },
 {
 "id": "1694fb1c185f",
@@ -1050,15 +1102,12 @@
 "time": "2026-12-21T11:10:05Z",
 "seen": "2026-12-21T11:25:45Z",
 "companies": [
-"Hansa Biopharma",
-"Bonesupport",
 "Fagerhult",
 "SKF B",
 "Evolution",
 "Scandi Standard",
 "Volvo A",
 "SCA B",
-"Camurus",
 "Atlas Copco A",
 "Saab B",
 "Volvo Car B",
@@ -1070,15 +1119,12 @@
 "cause": "News",
 "effect": 1,
 "effects": {
-"Hansa Biopharma": 1,
-"Bonesupport": 1,
 "Fagerhult": 1,
 "SKF B": 1,
 "Evolution": 1,
 "Scandi Standard": 1,
 "Volvo A": 1,
 "SCA B": 1,
-"Camurus": 1,
 "Atlas Copco A": 1,
 "Saab B": 1,
 "Volvo Car B": 1,
@@ -6738,72 +6784,6 @@
 "effects": {
 "Camurus": 1
 }
-},
-{
-"id": "88047502b0f4",
-"title": "FRAMTIDSTRON INOM HANDELN MINSKAR",
-"url": "https://www.placera.se/telegram/svensk-handel-framtidstron-inom-handeln-minskar-20261221",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-21T05:05:00Z",
-"seen": "2026-12-21T05:20:41Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": -1,
-"effects": {}
-},
-{
-"id": "80f22990303a",
-"title": "Pareto Securities sänker Autoliv till behåll (köp), riktkurs 1 275 kronor (1 300)",
-"url": "https://www.placera.se/telegram/autoliv-pareto-securities-sanker-autoliv-till-behall-kop-riktkurs-1-275-kronor-1-300-20261221",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-21T05:04:32Z",
-"seen": "2026-12-21T05:05:51Z",
-"companies": [
-"Autoliv SDB"
-],
-"summary": "Pareto Securities cut Autoliv to hold (from buy), target 1 275 kr (was 1 300 kr). The share is at 1 209 kr, 5% below the target.",
-"kind": "rating",
-"cause": "Analyst rating",
-"effect": -1,
-"effects": {
-"Autoliv SDB": -1
-}
-},
-{
-"id": "f18f7ce42e08",
-"title": "SEB höjer riktkursen för Assa Abloy till 400 kronor (388), upprepar behåll",
-"url": "https://www.placera.se/telegram/assa-abloy-seb-hojer-riktkursen-for-assa-abloy-till-400-kronor-388-upprepar-behall-20261221",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-21T05:03:55Z",
-"seen": "2026-12-21T05:05:51Z",
-"companies": [
-"Assa Abloy B"
-],
-"summary": "SEB raised its Assa Abloy target to 400 kr from 388 kr and still says hold. The share is at 391 kr, 2% below the target.",
-"kind": "rating",
-"cause": "Analyst rating",
-"effect": 1,
-"effects": {
-"Assa Abloy B": 1
-}
-},
-{
-"id": "63d214c2db4f",
-"title": "Börsens skilda världar – fiaskoår för knattarna",
-"url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5uMFNWR1RPY1JkamU2QW5IU29VWEk0OGhobUIzTlhlV000QWVkNzVJdlRfMGZBdjhReHRaSm1uSEZtTkxqMjV4TkRkWEFaWW9mVlRtLUU0eDNQdkhFSEY4Vk5XbGx5ekpkRk5Lbw?oc=5",
-"source": "EFN",
-"sourceId": "gnews-market",
-"time": "2026-12-21T05:03:31Z",
-"seen": "2026-12-21T05:05:51Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {}
 }
 ],
 "ratings": [
@@ -21653,6 +21633,34 @@
 }
 ],
 "shorts": {
+"Ovzon": {
+"pct": 1.62,
+"date": "2026-12-18",
+"issuer": "Ovzon AB (publ)",
+"prev": 1.51,
+"changed": "2026-12-21"
+},
+"Minesto": {
+"pct": 4.41,
+"date": "2026-12-21",
+"issuer": "Minesto AB",
+"prev": 4.3,
+"changed": "2026-12-21"
+},
+"Synact Pharma": {
+"pct": 1.38,
+"date": "2026-12-18",
+"issuer": "SynAct Pharma AB",
+"prev": 1.28,
+"changed": "2026-12-21"
+},
+"Dynavox": {
+"pct": 6.94,
+"date": "2026-12-18",
+"issuer": "Dynavox Group AB",
+"prev": 7.04,
+"changed": "2026-12-21"
+},
 "Sivers Semiconductors": {
 "pct": 9.54,
 "date": "2026-12-18",
@@ -21777,13 +21785,6 @@
 "date": "2026-12-17",
 "issuer": "engcon AB",
 "prev": 4.93,
-"changed": "2026-12-21"
-},
-"Dynavox": {
-"pct": 7.04,
-"date": "2026-12-18",
-"issuer": "Dynavox Group AB",
-"prev": 6.94,
 "changed": "2026-12-21"
 },
 "Mips": {
@@ -22416,13 +22417,6 @@
 "prev": 1.79,
 "changed": "2026-12-17"
 },
-"Ovzon": {
-"pct": 1.51,
-"date": "2026-12-16",
-"issuer": "Ovzon AB (publ)",
-"prev": 1.54,
-"changed": "2026-12-17"
-},
 "Immunovia": {
 "pct": 1.12,
 "date": "2026-12-16",
@@ -22799,13 +22793,6 @@
 "prev": 0.48,
 "changed": "2026-12-16"
 },
-"Minesto": {
-"pct": 4.3,
-"date": "2026-12-14",
-"issuer": "Minesto AB",
-"prev": 4.19,
-"changed": "2026-12-15"
-},
 "Sprint Bioscience": {
 "pct": 0.12,
 "date": "2026-12-14",
@@ -22830,13 +22817,6 @@
 "date": "2026-12-14",
 "issuer": "Altra Fastigheter AB",
 "prev": 2.48,
-"changed": "2026-12-15"
-},
-"Synact Pharma": {
-"pct": 1.28,
-"date": "2026-12-14",
-"issuer": "SynAct Pharma AB",
-"prev": 1.39,
 "changed": "2026-12-15"
 },
 "Nelly": {
@@ -23878,6 +23858,38 @@
 }
 },
 "shortChanges": [
+{
+"id": "09867fe8038f",
+"name": "Dynavox",
+"from": 7.04,
+"to": 6.94,
+"date": "2026-12-18",
+"seen": "2026-12-21T12:40:44Z"
+},
+{
+"id": "87cc417def5b",
+"name": "Synact Pharma",
+"from": 1.28,
+"to": 1.38,
+"date": "2026-12-18",
+"seen": "2026-12-21T12:40:44Z"
+},
+{
+"id": "090160fef876",
+"name": "Minesto",
+"from": 4.3,
+"to": 4.41,
+"date": "2026-12-21",
+"seen": "2026-12-21T12:40:44Z"
+},
+{
+"id": "6cb79efe3fad",
+"name": "Ovzon",
+"from": 1.51,
+"to": 1.62,
+"date": "2026-12-18",
+"seen": "2026-12-21T12:40:44Z"
+},
 {
 "id": "2c7340e6f34a",
 "name": "Scandic Hotels",
@@ -26245,38 +26257,6 @@
 "to": 2.94,
 "date": "2026-12-17",
 "seen": "2026-12-18T13:56:50Z"
-},
-{
-"id": "2a01097a86bd",
-"name": "Epiroc B",
-"from": 1.9,
-"to": 1.99,
-"date": "2026-12-17",
-"seen": "2026-12-18T13:56:50Z"
-},
-{
-"id": "118ceca5ad22",
-"name": "AddLife B",
-"from": 0.19,
-"to": 0.41,
-"date": "2026-12-17",
-"seen": "2026-12-18T13:56:50Z"
-},
-{
-"id": "3e73bcbacb74",
-"name": "SKF B",
-"from": 8.0,
-"to": 8.01,
-"date": "2026-12-17",
-"seen": "2026-12-18T13:56:50Z"
-},
-{
-"id": "454318243e07",
-"name": "Ericsson B",
-"from": 2.19,
-"to": 2.09,
-"date": "2026-12-17",
-"seen": "2026-12-18T13:56:50Z"
 }
 ],
 "analystCounts": {
@@ -26911,6 +26891,6 @@
 "sell": 1
 }
 },
-"fiAt": "2026-12-21T12:25:22Z",
+"fiAt": "2026-12-21T12:40:44Z",
 "checked": "2026-12-21T12:00:00Z"
 }
