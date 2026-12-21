@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-21T11:15:13Z",
+"updated": "2026-12-21T11:20:51Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -7,17 +7,29 @@
 "realtid": "ok 10 from https://www.realtid.se/feed/",
 "affarsvarlden": "HTTPError: HTTP Error 404: Not Found (https://www.affarsvarlden.se/rss)",
 "borsvarlden": "HTTPError: HTTP Error 404: Not Found (https://borsvarlden.com/feed.xml)",
-"gnews-ratings": "ok 10 from https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-ratings": "HTTPError: HTTP Error 429: Too Many Requests (https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv)",
 "gnews-target": "ok 6 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-upgrade": "ok 9 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-upgrade": "ok 10 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-cover": "empty https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-market": "ok 22 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-market": "ok 21 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
-"yahoo": "ok 18",
-"fi-insiders": "TimeoutError: The read operation timed out",
-"fi-shorts": "ok 331"
+"yahoo": "ok 18"
 },
 "news": [
+{
+"id": "ea50fd9556cd",
+"title": "USA uppges lägga reform av bankernas likviditetskrav på is – Reuters",
+"url": "https://www.placera.se/telegram/usa-uppges-lagga-reform-av-bankernas-likviditetskrav-pa-is-reuters-20261221",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-21T11:15:08Z",
+"seen": "2026-12-21T11:20:51Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {}
+},
 {
 "id": "4639a9a708e8",
 "title": "Linjemontage får två ordrar värda totalt 214 miljoner kronor",
@@ -90,6 +102,34 @@
 "kind": "news",
 "cause": "News",
 "effect": -1,
+"effects": {}
+},
+{
+"id": "eb7380c10b45",
+"title": "IKEM VILL SE TYDLIGARE KRAV MELLAN LÖN OCH PRESTATION",
+"url": "https://www.placera.se/telegram/loneavtal-ikem-vill-se-tydligare-krav-mellan-lon-och-prestation-20261221",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-21T11:05:10Z",
+"seen": "2026-12-21T11:20:51Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {}
+},
+{
+"id": "72b5ce590a4f",
+"title": "ANTALET ARBETSLÖSA STEG V 51",
+"url": "https://www.placera.se/telegram/af-antalet-arbetslosa-steg-v-51-20261221",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-21T11:03:38Z",
+"seen": "2026-12-21T11:20:51Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": 0,
 "effects": {}
 },
 {
@@ -379,7 +419,7 @@
 "companies": [
 "Hansa Biopharma"
 ],
-"summary": "William Blair cut Hansa Biopharma to market perform (from outperform). The share is at 30.5 kr.",
+"summary": "William Blair cut Hansa Biopharma to market perform (from outperform). The share is at 29.8 kr.",
 "kind": "rating",
 "cause": "Analyst rating",
 "effect": -1,
@@ -404,6 +444,20 @@
 "effects": {
 "Beijer Ref B": 0
 }
+},
+{
+"id": "74abf5213992",
+"title": "Kursfall på Stockholmsbörsen - så ska du tänka som småsparare",
+"url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQYnk0OUhQU2hKcXhUbmhQNlZPRmFIZC1oOXRNTXpZWTVYZzZwczZVMjFBaU82OG1sUlVUSk02NW5vRGtzc05yOFhyalFWN2lNTG8tbXd6eEwtRlVmNXZBYWNBZG5HZ0c3dmY2RERZVmtVbmNuU25CYXVBTzNtUUgydm5GVG5OZ1JqbHRnb3NoaEVuYjdGcXZzOXZVWVU0UHNkM1BPMFF1N2JneUhR?oc=5",
+"source": "TV4 Nyheterna",
+"sourceId": "gnews-market",
+"time": "2026-12-21T10:33:13Z",
+"seen": "2026-12-21T11:20:51Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {}
 },
 {
 "id": "c287878b503d",
@@ -4296,7 +4350,7 @@
 "companies": [
 "Hansa Biopharma"
 ],
-"summary": "SEB lowered its Hansa Biopharma target to 110 kr from 150 kr but still says buy. The share is at 30.5 kr, 261% below the target.",
+"summary": "SEB lowered its Hansa Biopharma target to 110 kr from 150 kr but still says buy. The share is at 29.8 kr, 270% below the target.",
 "kind": "rating",
 "cause": "Analyst rating",
 "effect": -1,
@@ -6040,6 +6094,20 @@
 }
 },
 {
+"id": "83f4d3ac8d4b",
+"title": "Stockholmsbörsen öppnar veckan på plus",
+"url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNR3JqQUJ6OGo4M3FLUkVCTVRCeHJ5bU84ZkJqZmNDSFlGUHF4S19zMzM1Y3MwenplNmZ1aXQwN1JUNG0wTHozRVlqbWV4dDUwQmU1bDVZVndqQXVzRTRtSmhINFJKNVliOUtLdWFhTW1BQ19weVIxR3llaF9ucnM0Ri1xWnRSQmtxc19IOGRkUEJ6NDdvTld0WmtIUFM?oc=5",
+"source": "Börskollen",
+"sourceId": "gnews-market",
+"time": "2026-12-21T03:45:00Z",
+"seen": "2026-12-21T11:20:51Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {}
+},
+{
 "id": "e307fec95b4d",
 "title": "Nvidia’s Chips Rental Model Could Offer ‘Substantially More Attractive Economics,’ Bernstein Says – As AI Export Rules Face House Test On Monday",
 "url": "https://stocktwits.com/news-articles/markets/equity/nvidia-s-chips-rental-model-could-offer-substantially-more-attractive-economics-bernstein-says-as-ai-export-rules-face-house-test-on-monday/cNdfuYSRadM?.tsrc=rss",
@@ -6648,92 +6716,6 @@
 "effects": {
 "Nvidia": 0
 }
-},
-{
-"id": "eb04eb14753f",
-"title": "Chip Stocks’ Squeeze “Smacks of a Bear Market Rally,” per Goldman’s Trading Desk. So Where Does That Leave Nvidia?",
-"url": "https://www.tikr.com/blog/chip-stocks-squeeze-smacks-of-a-bear-market-rally-per-goldmans-trading-desk-so-where-does-that-leave-nvidia?ref=yahoofinance&tlnk=yf-261220-6qh9qw52&.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-20T14:37:47Z",
-"seen": "2026-12-20T14:59:23Z",
-"companies": [
-"Nvidia"
-],
-"kind": "news",
-"cause": "Share move",
-"effect": 1,
-"effects": {
-"Nvidia": 1
-}
-},
-{
-"id": "c8a36bdc718f",
-"title": "5 köpråd inför slutspurten – här ser analytikerna läge",
-"url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOaEMxQ19XWGo2aHViSDFpcFltS09oOXlwY29HRkFJVHR3VkhlQmE4cGZ1Vl9ibmxIM1RJT3ltYlQyenltS3BneHFGSm96R1VJMV9jbFNqUEVHZFFlVmVfR3NuREowQVJhbnlyTVpIQ2VXTmIzZExDUUxraVg0VkxLR2R3M1NVNDc4MXl0WDV6WGlCNEE?oc=5",
-"source": "Börskollen",
-"sourceId": "gnews-target",
-"time": "2026-12-20T14:31:00Z",
-"seen": "2026-12-20T14:39:30Z",
-"companies": [],
-"kind": "news",
-"cause": "Analyst view",
-"effect": 0,
-"effects": {}
-},
-{
-"id": "65b590940244",
-"title": "Waymo and Uber “Might Even Join Forces and Merge,” Predicts Jason Calacanis. Alphabet Needs a Fix for Its Robotaxi Gap",
-"url": "https://www.tikr.com/blog/waymo-and-uber-might-even-join-forces-and-merge-predicts-jason-calacanis-alphabet-needs-a-fix-for-its-robotaxi-gap?ref=yahoofinance&tlnk=yf-261220-25mcxvcv&.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-20T14:21:36Z",
-"seen": "2026-12-20T14:49:25Z",
-"companies": [
-"Alphabet"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Alphabet": 0
-}
-},
-{
-"id": "54312ac3878c",
-"title": "Nvidia Wiped Out $2.8 Trillion in Value. Here Are the 3 Things That Must Happen for the Stock to Bounce Back.",
-"url": "https://www.fool.com/investing/2026/12/20/nvidia-wiped-out-2-8-trillion-in-value-here-are-the-3-things-that-must-happen-for-the-stock-to-bounce-back/?.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-20T14:05:01Z",
-"seen": "2026-12-20T14:39:30Z",
-"companies": [
-"Nvidia"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Nvidia": 0
-}
-},
-{
-"id": "698f2dbc2080",
-"title": "Bill Ackman Calls Stocks “Stupid Cheap” Yet Passed on Nvidia. So Are Its Margins Safe?",
-"url": "https://www.tikr.com/blog/bill-ackman-calls-stocks-stupid-cheap-yet-passed-on-nvidia-so-are-its-margins-safe?ref=yahoofinance&tlnk=yf-261220-jg336m53&.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-20T13:53:12Z",
-"seen": "2026-12-20T14:39:30Z",
-"companies": [
-"Nvidia"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Nvidia": 0
-}
 }
 ],
 "ratings": [
@@ -6883,7 +6865,7 @@
 "rating": "repeats",
 "target": "110 kr",
 "date": "2026-12-21",
-"summary": "SEB lowered its Hansa Biopharma target to 110 kr from 150 kr but still says buy. The share is at 30.5 kr, 261% below the target.",
+"summary": "SEB lowered its Hansa Biopharma target to 110 kr from 150 kr but still says buy. The share is at 29.8 kr, 270% below the target.",
 "source": "Placera (Finwire)",
 "url": "https://www.placera.se/telegram/hansa-biopharma-seb-sanker-riktkursen-for-hansa-biopharma-till-110-kronor-150-upprepar-kop-20261221"
 },
@@ -6928,7 +6910,7 @@
 "rating": "downgrade",
 "target": "",
 "date": "2026-12-21",
-"summary": "William Blair cut Hansa Biopharma to market perform (from outperform). The share is at 30.5 kr.",
+"summary": "William Blair cut Hansa Biopharma to market perform (from outperform). The share is at 29.8 kr.",
 "source": "Placera (Finwire)",
 "url": "https://www.placera.se/telegram/hansa-biopharma-william-blair-sanker-hansa-biopharma-till-market-perform-outperform-bn-20261221"
 },
@@ -9552,10 +9534,10 @@
 ],
 "since": "2026-12-17",
 "expires": "2026-12-29",
-"price": 392.9,
+"price": 393.7,
 "currency": "SEK",
 "avgTarget": 453.5,
-"upside": 15.4
+"upside": 15.2
 },
 {
 "name": "AstraZeneca",
@@ -9566,7 +9548,7 @@
 ],
 "since": "2026-12-16",
 "expires": "2026-12-24",
-"price": 1826.0,
+"price": 1822.5,
 "currency": "SEK"
 },
 {
@@ -9579,10 +9561,10 @@
 ],
 "since": "2026-12-16",
 "expires": "2026-12-30",
-"price": 358.0,
+"price": 356.5,
 "currency": "SEK",
 "avgTarget": 386.67,
-"upside": 8.0
+"upside": 8.5
 },
 {
 "name": "Beijer Ref B",
@@ -9594,10 +9576,10 @@
 ],
 "since": "2026-12-15",
 "expires": "2026-12-29",
-"price": 174.0,
+"price": 174.4,
 "currency": "SEK",
 "avgTarget": 196.67,
-"upside": 13.0
+"upside": 12.8
 },
 {
 "name": "Carlsberg B",
@@ -9608,7 +9590,7 @@
 ],
 "since": "2026-12-14",
 "expires": "2026-12-23",
-"price": 1020.0,
+"price": 1019.5,
 "currency": "DKK",
 "avgTarget": 1185.0,
 "upside": 16.2
@@ -9632,10 +9614,10 @@
 ],
 "since": "2026-12-18",
 "expires": "2027-01-01",
-"price": 45.58,
+"price": 45.46,
 "currency": "SEK",
 "avgTarget": 50.5,
-"upside": 10.8
+"upside": 11.1
 },
 {
 "name": "Nordnet",
@@ -9646,10 +9628,10 @@
 ],
 "since": "2026-12-09",
 "expires": "2026-12-21",
-"price": 351.0,
+"price": 351.2,
 "currency": "SEK",
 "avgTarget": 406.0,
-"upside": 15.7
+"upside": 15.6
 },
 {
 "name": "Pandora",
@@ -9660,10 +9642,10 @@
 ],
 "since": "2026-12-14",
 "expires": "2026-12-22",
-"price": 908.6,
+"price": 906.2,
 "currency": "DKK",
 "avgTarget": 1150.0,
-"upside": 26.6
+"upside": 26.9
 },
 {
 "name": "Roblox",
@@ -9699,10 +9681,10 @@
 ],
 "since": "2026-12-17",
 "expires": "2026-12-31",
-"price": 91.3,
+"price": 91.02,
 "currency": "SEK",
 "avgTarget": 125.67,
-"upside": 37.6
+"upside": 38.1
 },
 {
 "name": "Sandvik",
@@ -9713,10 +9695,10 @@
 ],
 "since": "2026-12-17",
 "expires": "2026-12-29",
-"price": 345.3,
+"price": 344.6,
 "currency": "SEK",
 "avgTarget": 422.5,
-"upside": 22.4
+"upside": 22.6
 },
 {
 "name": "Swedbank A",
@@ -9727,10 +9709,10 @@
 ],
 "since": "2026-12-18",
 "expires": "2026-12-30",
-"price": 388.7,
+"price": 388.8,
 "currency": "SEK",
 "avgTarget": 467.5,
-"upside": 20.3
+"upside": 20.2
 },
 {
 "name": "Systemair",
@@ -9743,10 +9725,10 @@
 ],
 "since": "2026-12-14",
 "expires": "2026-12-28",
-"price": 80.0,
+"price": 79.8,
 "currency": "SEK",
 "avgTarget": 104.75,
-"upside": 30.9
+"upside": 31.3
 }
 ],
 "dropped": [
