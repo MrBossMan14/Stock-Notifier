@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-21T05:05:51Z",
+"updated": "2026-12-21T05:10:56Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -10,14 +10,58 @@
 "gnews-ratings": "ok 2 from https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-target": "ok 1 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-upgrade": "empty https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-cover": "empty https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-market": "ok 12 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-cover": "HTTPError: HTTP Error 429: Too Many Requests (https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv)",
+"gnews-market": "ok 13 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
-"yahoo": "ok 19",
-"fi-insiders": "ok 50",
-"fi-shorts": "ok 331"
+"yahoo": "ok 19"
 },
 "news": [
+{
+"id": "187083f93b0b",
+"title": "Uppgifter: Ryssland bakom explosionen i Serbien",
+"url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9ZNEI5UW1yMm5aOFJaYVE2ZHp0NUVFY1R0S2pWLUZMa1lFZ2FUY1FicUttajJVazBKUzljalF6blRJLUhjZVVfbGVlVDNSWjRBeGZTNjdPWGN4dFMxNmxoTmlQTlM4STZqRkc5Ulh3?oc=5",
+"source": "EFN",
+"sourceId": "gnews-market",
+"time": "2026-12-21T05:09:20Z",
+"seen": "2026-12-21T05:10:56Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {}
+},
+{
+"id": "78fb4fbfbfa4",
+"title": "Källor: USA pekar ut rysk underrättelsetjänst bakom fabriksexplosioner i Serbien – NYT",
+"url": "https://www.placera.se/telegram/kallor-usa-pekar-ut-rysk-underrattelsetjanst-bakom-fabriksexplosioner-i-serbien-nyt-20261221",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-21T05:08:38Z",
+"seen": "2026-12-21T05:10:56Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {}
+},
+{
+"id": "00efada7376c",
+"title": "Camurus får CRL från FDA för CAM2029 – lämnar snart in uppdaterad ansökan",
+"url": "https://www.placera.se/telegram/camurus-camurus-far-crl-fran-fda-for-cam2029-lamnar-snart-in-uppdaterad-ansokan-20261221",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-21T05:07:03Z",
+"seen": "2026-12-21T05:10:56Z",
+"companies": [
+"Camurus"
+],
+"kind": "news",
+"cause": "Approval or launch",
+"effect": 1,
+"effects": {
+"Camurus": 1
+}
+},
 {
 "id": "80f22990303a",
 "title": "Pareto Securities sänker Autoliv till behåll (köp), riktkurs 1 275 kronor (1 300)",
@@ -89,6 +133,24 @@
 "effects": {
 "Norion Bank": -1,
 "Norion": -1
+}
+},
+{
+"id": "5b2fd41b25d2",
+"title": "Nvidia stock faces an $80 billion question",
+"url": "https://www.thestreet.com/investing/stocks/nvidia-stock-faces-an-80-billion-question?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-21T05:03:00Z",
+"seen": "2026-12-21T05:10:56Z",
+"companies": [
+"Nvidia"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Nvidia": 0
 }
 },
 {
@@ -305,6 +367,20 @@
 "sourceId": "placera-wire",
 "time": "2026-12-21T04:31:35Z",
 "seen": "2026-12-21T04:51:00Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {}
+},
+{
+"id": "27edfd4ce678",
+"title": "PM I FOKUS MÅNDAG 21 DECEMBER",
+"url": "https://www.placera.se/telegram/pm-i-fokus-mandag-21-december-20261221",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-21T04:31:23Z",
+"seen": "2026-12-21T05:10:56Z",
 "companies": [],
 "kind": "news",
 "cause": "News",
@@ -6866,88 +6942,6 @@
 "effect": 0,
 "effects": {
 "SEB A": 0
-}
-},
-{
-"id": "211f4977d2f7",
-"title": "DGH International beslutar om fortsatt drift – egna kapitalet återställt",
-"url": "https://www.placera.se/telegram/dgh-international-beslutar-om-fortsatt-drift-egna-kapitalet-aterstallt-20261218",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-18T14:17:36Z",
-"seen": "2026-12-18T14:21:27Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {}
-},
-{
-"id": "6811d20c01c5",
-"title": "Nvidia Rallies 12%, but Huawei Targets 2M China AI Chips",
-"url": "https://www.benzinga.com/markets/prediction-markets/26/12/64288399/nvidia-huawei-china-ai-chips?utm_source=yahooFinance&utm_campaign=partner_feed&utm_medium=referral&.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-18T14:17:19Z",
-"seen": "2026-12-18T14:31:13Z",
-"companies": [
-"Nvidia"
-],
-"kind": "news",
-"cause": "Share move",
-"effect": 1,
-"effects": {
-"Nvidia": 1
-}
-},
-{
-"id": "743035577246",
-"title": "PARLAMENTET UTREDER FÖRBUD MOT AFD",
-"url": "https://www.placera.se/telegram/tyskland-parlamentet-utreder-forbud-mot-afd-20261218",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-18T14:12:58Z",
-"seen": "2026-12-18T14:31:13Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {}
-},
-{
-"id": "c5468dffd86d",
-"title": "FÅR ORDER VÄRD 4,5 MLN KR",
-"url": "https://www.placera.se/telegram/serstech-far-order-vard-4-5-mln-kr-20261218",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-18T14:11:10Z",
-"seen": "2026-12-18T14:31:13Z",
-"companies": [
-"Serstech"
-],
-"kind": "news",
-"cause": "New order",
-"effect": 1,
-"effects": {
-"Serstech": 1
-}
-},
-{
-"id": "322e45ae792e",
-"title": "Spermosens tillförs 3,2 miljoner kronor från teckningsoptioner och garantiåtagande",
-"url": "https://www.placera.se/telegram/spermosens-spermosens-tillfors-3-2-miljoner-kronor-fran-teckningsoptioner-och-garantiatagande-20261218",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-18T14:09:54Z",
-"seen": "2026-12-18T14:15:53Z",
-"companies": [
-"Spermosens"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Spermosens": 0
 }
 }
 ],
