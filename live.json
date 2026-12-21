@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-21T08:33:54Z",
+"updated": "2026-12-21T08:38:46Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -13,9 +13,29 @@
 "gnews-cover": "empty https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-market": "ok 21 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
-"yahoo": "ok 20"
+"yahoo": "ok 20",
+"fi-insiders": "ok 50",
+"fi-shorts": "ok 331"
 },
 "news": [
+{
+"id": "6ef5f8e1293f",
+"title": "Getinge stöttar CCRM Nordic inom cell- och genterapi",
+"url": "https://www.placera.se/telegram/getinge-getinge-stottar-ccrm-nordic-inom-cell-och-genterapi-20261221",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-21T08:34:42Z",
+"seen": "2026-12-21T08:38:46Z",
+"companies": [
+"Getinge B"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Getinge B": 0
+}
+},
 {
 "id": "74cffaa2c4bd",
 "title": "Adam Ian Lundin köper 1 miljon aktier i Lucara Diamond",
@@ -1312,6 +1332,20 @@
 "sourceId": "placera-wire",
 "time": "2026-12-21T07:21:51Z",
 "seen": "2026-12-21T08:23:45Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {}
+},
+{
+"id": "66cdb4917533",
+"title": "Stockholmsbörsen väntas öppna svagt upp efter tre uppgångsdagar på Wall Street",
+"url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOQ0NHZW03OFlFRzB6XzA1OEdIOVhlU0ItNUR5aXRvTUlaVkFRR09lQ2dyaWJiTW1NdFpWaWNyMHZjWXZvTU9rSGRhN3NpMThqWWVIemFRVzdhRWprdlB1bEx0LW1QMjdkN2wyMDdoNVZnQkdpSkVZUGlfcFc1djZ2M295OFBOSjhJRE0zemNabmdBTFdac2JMUzZKZHkwR1lZOU16Ml85b0RBdTBISnpn?oc=5",
+"source": "https://morgonbladet.se/",
+"sourceId": "gnews-market",
+"time": "2026-12-21T07:20:43Z",
+"seen": "2026-12-21T08:38:46Z",
 "companies": [],
 "kind": "news",
 "cause": "News",
@@ -6738,42 +6772,6 @@
 "sourceId": "yahoo",
 "time": "2026-12-19T00:49:00Z",
 "seen": "2026-12-19T01:44:20Z",
-"companies": [
-"Nvidia"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Nvidia": 0
-}
-},
-{
-"id": "af61976516f3",
-"title": "Tim Cook Calls It ‘A Proud Milestone’ as Apple Starts Assembling Mac Minis in Houston Under Its $600 Billion U.S. Commitment",
-"url": "https://247wallst.com/investing/2026/12/18/tim-cook-calls-it-a-proud-milestone-as-apple-starts-assembling-mac-minis-in-houston-under-its-600-billion-u-s-commitment/?.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-19T00:34:06Z",
-"seen": "2026-12-19T01:44:20Z",
-"companies": [
-"Apple"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Apple": 0
-}
-},
-{
-"id": "61c906e020f6",
-"title": "Why does Nvidia matter? It's a pillar of the AI industry, Wall Street and the US economy",
-"url": "https://finance.yahoo.com/technology/ai/articles/why-does-nvidia-matter-pillar-002933011.html?.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-19T00:29:33Z",
-"seen": "2026-12-19T05:12:34Z",
 "companies": [
 "Nvidia"
 ],
@@ -21352,6 +21350,20 @@
 }
 ],
 "shorts": {
+"Orrön Energy": {
+"pct": 2.22,
+"date": "2026-12-03",
+"issuer": "Orrön Energy AB",
+"prev": 2.32,
+"changed": "2026-12-21"
+},
+"Freemelt": {
+"pct": 0.95,
+"date": "2026-12-18",
+"issuer": "Freemelt Holding AB (publ)",
+"prev": 1.32,
+"changed": "2026-12-21"
+},
 "New Wave": {
 "pct": 8.15,
 "date": "2026-12-18",
@@ -21434,13 +21446,6 @@
 "date": "2026-12-19",
 "issuer": "Elekta AB (publ)",
 "prev": 15.26,
-"changed": "2026-12-19"
-},
-"Freemelt": {
-"pct": 1.32,
-"date": "2026-12-18",
-"issuer": "Freemelt Holding AB (publ)",
-"prev": 1.42,
 "changed": "2026-12-19"
 },
 "Sivers Semiconductors": {
@@ -21868,13 +21873,6 @@
 "date": "2026-04-01",
 "issuer": "Stora Enso ser. R",
 "prev": 0.27,
-"changed": "2026-12-18"
-},
-"Orrön Energy": {
-"pct": 2.32,
-"date": "2026-12-03",
-"issuer": "Orrön Energy AB",
-"prev": 2.42,
 "changed": "2026-12-18"
 },
 "Essity B": {
@@ -23577,6 +23575,22 @@
 }
 },
 "shortChanges": [
+{
+"id": "1aafd263cb3f",
+"name": "Freemelt",
+"from": 1.32,
+"to": 0.95,
+"date": "2026-12-18",
+"seen": "2026-12-21T08:38:46Z"
+},
+{
+"id": "4f6748c80534",
+"name": "Orrön Energy",
+"from": 2.32,
+"to": 2.22,
+"date": "2026-12-03",
+"seen": "2026-12-21T08:38:46Z"
+},
 {
 "id": "06bb5bed734a",
 "name": "New Wave",
@@ -25960,22 +25974,6 @@
 "to": 3.22,
 "date": "2026-12-17",
 "seen": "2026-12-18T09:37:26Z"
-},
-{
-"id": "eb8599a2cbf2",
-"name": "Raysearch Laboratories",
-"from": 7.12,
-"to": 7.02,
-"date": "2026-12-17",
-"seen": "2026-12-18T09:37:26Z"
-},
-{
-"id": "5f462a4a4d95",
-"name": "Vitrolife",
-"from": 1.03,
-"to": 0.87,
-"date": "2026-12-07",
-"seen": "2026-12-18T09:09:49Z"
 }
 ],
 "analystCounts": {
@@ -26615,6 +26613,6 @@
 "sell": 0
 }
 },
-"fiAt": "2026-12-21T08:23:45Z",
+"fiAt": "2026-12-21T08:38:46Z",
 "checked": "2026-12-21T08:00:00Z"
 }
