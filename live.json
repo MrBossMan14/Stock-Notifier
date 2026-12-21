@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-21T22:19:23Z",
+"updated": "2026-12-21T22:29:11Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -13,11 +13,27 @@
 "gnews-cover": "empty https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-market": "ok 21 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
-"yahoo": "ok 20",
-"fi-insiders": "ok 50",
-"fi-shorts": "ok 331"
+"yahoo": "ok 20"
 },
 "news": [
+{
+"id": "894b86fa1a44",
+"title": "Microsoft CEO blasts AI labs for creating a cybersecurity crises —then cashing in on it",
+"url": "https://finance.yahoo.com/technology/ai/articles/microsoft-ceo-blasts-ai-labs-215548637.html?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-21T21:55:48Z",
+"seen": "2026-12-21T22:29:11Z",
+"companies": [
+"Microsoft"
+],
+"kind": "news",
+"cause": "Management change",
+"effect": 0,
+"effects": {
+"Microsoft": 0
+}
+},
 {
 "id": "845d3f72c53b",
 "title": "From $1,000 to More Than $12,000 in a Decade: Apple’s Run Continues, With Shares Up More Than 20% in 2026",
@@ -1086,11 +1102,31 @@
 "sourceId": "placera-wire",
 "time": "2026-12-21T18:26:18Z",
 "seen": "2026-12-21T19:19:11Z",
-"companies": [],
+"companies": [
+"Amazon",
+"Meta Platforms",
+"Microsoft",
+"Anthropic",
+"Palantir Technologies",
+"Alphabet",
+"Alphabet Pref B",
+"Alphabet Pref A",
+"Anthropic PBC"
+],
 "kind": "news",
 "cause": "Share move",
 "effect": 0,
-"effects": {}
+"effects": {
+"Amazon": 0,
+"Meta Platforms": 0,
+"Microsoft": 0,
+"Anthropic": 0,
+"Palantir Technologies": 0,
+"Alphabet": 0,
+"Alphabet Pref B": 0,
+"Alphabet Pref A": 0,
+"Anthropic PBC": 0
+}
 },
 {
 "id": "e7e3e2b4faf2",
@@ -2029,11 +2065,15 @@
 "sourceId": "placera-wire",
 "time": "2026-12-21T16:25:30Z",
 "seen": "2026-12-21T16:36:29Z",
-"companies": [],
+"companies": [
+"Egetis Therapeutics"
+],
 "kind": "news",
 "cause": "Deal or takeover",
 "effect": 0,
-"effects": {}
+"effects": {
+"Egetis Therapeutics": 0
+}
 },
 {
 "id": "af6d5fcaa470",
@@ -2329,11 +2369,17 @@
 "sourceId": "placera-wire",
 "time": "2026-12-21T15:35:14Z",
 "seen": "2026-12-21T15:38:49Z",
-"companies": [],
+"companies": [
+"Anthropic",
+"Anthropic PBC"
+],
 "kind": "news",
 "cause": "Share move",
 "effect": -1,
-"effects": {}
+"effects": {
+"Anthropic": -1,
+"Anthropic PBC": -1
+}
 },
 {
 "id": "be063edb48d9",
@@ -2521,11 +2567,15 @@
 "sourceId": "placera-wire",
 "time": "2026-12-21T15:21:03Z",
 "seen": "2026-12-21T15:38:49Z",
-"companies": [],
+"companies": [
+"JM"
+],
 "kind": "news",
 "cause": "News",
 "effect": 0,
-"effects": {}
+"effects": {
+"JM": 0
+}
 },
 {
 "id": "24b2a8395f50",
@@ -2816,19 +2866,35 @@
 "time": "2026-12-21T14:55:16Z",
 "seen": "2026-12-21T15:12:19Z",
 "companies": [
+"Meta Platforms",
+"Broadcom",
 "Berkshire Hathaway B",
+"Microsoft",
+"Anthropic",
 "Delta Air Lines",
 "Nvidia",
-"AMD"
+"Alphabet Pref A",
+"Alphabet",
+"AMD",
+"Anthropic PBC",
+"Alphabet Pref B"
 ],
 "kind": "news",
 "cause": "News",
 "effect": 0,
 "effects": {
+"Meta Platforms": 0,
+"Broadcom": 0,
 "Berkshire Hathaway B": 0,
+"Microsoft": 0,
+"Anthropic": 0,
 "Delta Air Lines": 0,
 "Nvidia": 0,
-"AMD": 0
+"Alphabet Pref A": 0,
+"Alphabet": 0,
+"AMD": 0,
+"Anthropic PBC": 0,
+"Alphabet Pref B": 0
 }
 },
 {
@@ -3210,11 +3276,15 @@
 "sourceId": "placera-wire",
 "time": "2026-12-21T14:30:56Z",
 "seen": "2026-12-21T14:47:40Z",
-"companies": [],
+"companies": [
+"Freja eID"
+],
 "kind": "news",
 "cause": "Share move",
 "effect": 1,
-"effects": {}
+"effects": {
+"Freja eID": 1
+}
 },
 {
 "id": "30ef32b2e582",
@@ -6998,24 +7068,6 @@
 "effect": 0,
 "effects": {
 "Verisure": 0
-}
-},
-{
-"id": "2386dd081888",
-"title": "FÖRTYDLIGAR ATT SAMTAL FUNGERAR EFTER IT-ANGREPP",
-"url": "https://www.placera.se/telegram/sonetel-fortydligar-att-samtal-fungerar-efter-it-angrepp-20261221",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-21T09:28:26Z",
-"seen": "2026-12-21T09:44:43Z",
-"companies": [
-"Sonetel"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Sonetel": 0
 }
 }
 ],
