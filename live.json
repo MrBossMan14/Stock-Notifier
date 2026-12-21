@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-21T15:38:49Z",
+"updated": "2026-12-21T15:44:05Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -7,17 +7,29 @@
 "realtid": "ok 10 from https://www.realtid.se/feed/",
 "affarsvarlden": "HTTPError: HTTP Error 404: Not Found (https://www.affarsvarlden.se/rss)",
 "borsvarlden": "HTTPError: HTTP Error 404: Not Found (https://borsvarlden.com/feed.xml)",
-"gnews-ratings": "ok 8 from https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-ratings": "ok 9 from https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-target": "ok 6 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-upgrade": "ok 9 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-cover": "empty https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-market": "ok 23 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-market": "ok 22 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
-"yahoo": "ok 20",
-"fi-insiders": "TimeoutError: The read operation timed out",
-"fi-shorts": "ok 413"
+"yahoo": "ok 20"
 },
 "news": [
+{
+"id": "1ad062725d47",
+"title": "Talmannen Andreas Norlén är tillbaka i tjänst",
+"url": "https://www.placera.se/telegram/talmannen-andreas-norlen-ar-tillbaka-i-tjanst-20261221",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-21T15:39:48Z",
+"seen": "2026-12-21T15:44:05Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {}
+},
 {
 "id": "bc03ba0878c8",
 "title": "Anthropics aktie faller rejält samtidigt som aktien tar plats i Nasdaq 100-index",
@@ -107,6 +119,20 @@
 }
 },
 {
+"id": "6c76ec0491fd",
+"title": "RÄNTOR UPP, USA-TIOÅRINGEN ÅTER ÖVER 5%",
+"url": "https://www.placera.se/telegram/rantor-valutor-rantor-upp-usa-tioaringen-ater-over-5-20261221",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-21T15:24:27Z",
+"seen": "2026-12-21T15:44:05Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {}
+},
+{
 "id": "284f7b3d2b0e",
 "title": "Office Productivity Applications Market Forecast to Grow from $59.7 Billion (2026) to $92.64 Billion by 2030, Profiling Microsoft, Google, Apple & 17 Other Key Players",
 "url": "https://finance.yahoo.com/technology/articles/office-productivity-applications-market-forecast-152400986.html?.tsrc=rss",
@@ -156,11 +182,15 @@
 "sourceId": "placera-wire",
 "time": "2026-12-21T15:21:03Z",
 "seen": "2026-12-21T15:38:49Z",
-"companies": [],
+"companies": [
+"JM"
+],
 "kind": "news",
 "cause": "News",
 "effect": 0,
-"effects": {}
+"effects": {
+"JM": 0
+}
 },
 {
 "id": "24b2a8395f50",
@@ -455,11 +485,13 @@
 "Broadcom",
 "Berkshire Hathaway B",
 "Microsoft",
+"Anthropic",
 "Delta Air Lines",
 "Nvidia",
 "Alphabet Pref A",
 "Alphabet",
 "AMD",
+"Anthropic PBC",
 "Alphabet Pref B"
 ],
 "kind": "news",
@@ -470,11 +502,13 @@
 "Broadcom": 0,
 "Berkshire Hathaway B": 0,
 "Microsoft": 0,
+"Anthropic": 0,
 "Delta Air Lines": 0,
 "Nvidia": 0,
 "Alphabet Pref A": 0,
 "Alphabet": 0,
 "AMD": 0,
+"Anthropic PBC": 0,
 "Alphabet Pref B": 0
 }
 },
@@ -1215,11 +1249,27 @@
 "sourceId": "placera-wire",
 "time": "2026-12-21T13:54:46Z",
 "seen": "2026-12-21T14:42:22Z",
-"companies": [],
+"companies": [
+"Broadcom",
+"Berkshire Hathaway B",
+"Anthropic",
+"Delta Air Lines",
+"Nvidia",
+"AMD",
+"Anthropic PBC"
+],
 "kind": "news",
 "cause": "News",
 "effect": 1,
-"effects": {}
+"effects": {
+"Broadcom": 1,
+"Berkshire Hathaway B": 1,
+"Anthropic": 1,
+"Delta Air Lines": 1,
+"Nvidia": 1,
+"AMD": 1,
+"Anthropic PBC": 1
+}
 },
 {
 "id": "d884981d21cf",
@@ -1315,11 +1365,15 @@
 "sourceId": "placera-wire",
 "time": "2026-12-21T13:44:38Z",
 "seen": "2026-12-21T14:03:47Z",
-"companies": [],
+"companies": [
+"Byggpartner"
+],
 "kind": "news",
 "cause": "New order",
 "effect": 1,
-"effects": {}
+"effects": {
+"Byggpartner": 1
+}
 },
 {
 "id": "6d01010d9500",
@@ -1979,6 +2033,24 @@
 "effect": 0,
 "effects": {
 "Nvidia": 0
+}
+},
+{
+"id": "f4e15f86929c",
+"title": "Pareto slopar köpråd på Autoliv – här är dagens rekar",
+"url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFA3SzhqUGZ6Y1dITDJzMVVwLXl3MmJFTE1MNXRiQXc5Yk5OZmt3LWc3dDlfc0xyUkd5NkhjM1VhdDBtaFlKcFZpTGYyTmVrOGlSMTZtTHJKU3RHck1mTE52SEpMRHpxbUMzNThvcGZvVENoZmZ5?oc=5",
+"source": "EFN",
+"sourceId": "gnews-ratings",
+"time": "2026-12-21T12:43:32Z",
+"seen": "2026-12-21T15:44:05Z",
+"companies": [
+"Autoliv SDB"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Autoliv SDB": 0
 }
 },
 {
@@ -6832,52 +6904,6 @@
 "effects": {
 "Verisure": 0
 }
-},
-{
-"id": "a707f71e0146",
-"title": "SVAG SLUTMARKNAD, SÄNKTA ESTIMAT INFÖR RAPPORT",
-"url": "https://www.placera.se/telegram/autoliv-svag-slutmarknad-sankta-estimat-infor-rapport-pareto-20261221",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-21T07:24:50Z",
-"seen": "2026-12-21T08:23:45Z",
-"companies": [
-"Autoliv SDB"
-],
-"kind": "news",
-"cause": "Quarterly report",
-"effect": -1,
-"effects": {
-"Autoliv SDB": -1
-}
-},
-{
-"id": "9381b5b36d94",
-"title": "Stora politiska skillnader inom Demokraterna – CNBC-undersökning",
-"url": "https://www.placera.se/telegram/stora-politiska-skillnader-inom-demokraterna-cnbc-undersokning-20261221",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-21T07:23:49Z",
-"seen": "2026-12-21T07:29:03Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {}
-},
-{
-"id": "ed054029d819",
-"title": "KENNEDY STÖTTAR VANCE SOM PRESIDENTKANDIDAT, RUBIO TVEKAR",
-"url": "https://www.placera.se/telegram/usa-kennedy-stottar-vance-som-presidentkandidat-rubio-tvekar-20261221",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-21T07:21:51Z",
-"seen": "2026-12-21T08:23:45Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {}
 }
 ],
 "ratings": [
