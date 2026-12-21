@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-21T13:58:55Z",
+"updated": "2026-12-21T14:03:47Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -11,11 +11,83 @@
 "gnews-target": "ok 6 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-upgrade": "ok 10 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-cover": "empty https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-market": "ok 21 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-market": "ok 19 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
-"yahoo": "ok 17"
+"yahoo": "ok 17",
+"fi-insiders": "TimeoutError: The read operation timed out",
+"fi-shorts": "ok 413"
 },
 "news": [
+{
+"id": "4fb85cebfcba",
+"title": "Affärsvärlden ger ett neutralt råd för Proact efter norskt förvärv",
+"url": "https://www.placera.se/telegram/proact-it-group-affarsvarlden-ger-ett-neutralt-rad-for-proact-efter-norskt-forvarv-20261221",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-21T14:02:19Z",
+"seen": "2026-12-21T14:03:47Z",
+"companies": [
+"Proact IT"
+],
+"kind": "news",
+"cause": "Deal or takeover",
+"effect": 0,
+"effects": {
+"Proact IT": 0
+}
+},
+{
+"id": "fbf590792528",
+"title": "Kalender tisdag 22 december",
+"url": "https://www.placera.se/telegram/kalender-tisdag-22-december-20261221",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-21T14:01:01Z",
+"seen": "2026-12-21T14:03:47Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {}
+},
+{
+"id": "13449577aadc",
+"title": "Robeco Smart Materials Fund minskade 6,13 procent i november - Samsung Electro-Mechanics och Corning föll trots stark efterfrågan",
+"url": "https://www.placera.se/telegram/robeco-smart-materials-d-eur-robeco-smart-materials-fund-minskade-6-13-procent-i-november-samsung-electro-mechanics-och-corning-foll-trots-stark-efterfragan-20261221",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-21T14:01:00Z",
+"seen": "2026-12-21T14:03:47Z",
+"companies": [
+"Robeco Smart Materials D EUR"
+],
+"kind": "news",
+"cause": "Share move",
+"effect": -1,
+"effects": {
+"Robeco Smart Materials D EUR": -1
+}
+},
+{
+"id": "716b3c8ab29d",
+"title": "Futures rise as Nvidia and Alphabet fuel Tech rally",
+"url": "https://finance.yahoo.com/video/futures-rise-as-nvidia-and-alphabet-fuel-tech-rally-135543929.html?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-21T13:55:43Z",
+"seen": "2026-12-21T14:03:47Z",
+"companies": [
+"Nvidia",
+"Alphabet"
+],
+"kind": "news",
+"cause": "Share move",
+"effect": 1,
+"effects": {
+"Nvidia": 1,
+"Alphabet": 1
+}
+},
 {
 "id": "d884981d21cf",
 "title": "Gentoo Medias vd Jonas Warrer ökar sitt aktieinnehav",
@@ -103,6 +175,24 @@
 }
 },
 {
+"id": "c6faff7bd848",
+"title": "FÅR ORDER VÄRD 280 MLN KR PÅ SKOLBYGGE I GÖTEBORG",
+"url": "https://www.placera.se/telegram/byggpartner-far-order-vard-280-mln-kr-pa-skolbygge-i-goteborg-20261221",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-21T13:44:38Z",
+"seen": "2026-12-21T14:03:47Z",
+"companies": [
+"Byggpartner"
+],
+"kind": "news",
+"cause": "New order",
+"effect": 1,
+"effects": {
+"Byggpartner": 1
+}
+},
+{
 "id": "6d01010d9500",
 "title": "Chicago Fed index lägre än väntat i november",
 "url": "https://www.placera.se/telegram/chicago-fed-index-lagre-an-vantat-i-november-20261221",
@@ -156,6 +246,20 @@
 "kind": "news",
 "cause": "News",
 "effect": 0,
+"effects": {}
+},
+{
+"id": "07b857e846b1",
+"title": "Genomgång: Aktierna som slagit rekord 2026",
+"url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1LRlRINE5ndDUxX1pudHpLWUUwTm1YUExSSGR5VWhJRFdFamloa216aWFYa3gtRWw4akY2dFUwMUoxQzhueTZPamhXcDRSbk9IdkdLMEwzalBYTWJUVjdDdlhlbzk0cFE?oc=5",
+"source": "EFN",
+"sourceId": "gnews-market",
+"time": "2026-12-21T13:38:32Z",
+"seen": "2026-12-21T14:03:47Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": 1,
 "effects": {}
 },
 {
@@ -644,6 +748,24 @@
 "effect": 1,
 "effects": {
 "Moberg Pharma": 1
+}
+},
+{
+"id": "b59486b86555",
+"title": "Analytiker tror på rekordsäsong för Skistar",
+"url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBsd2RUMkhqcGNSdmgtQXdmWWhaR2NZbTYwSzJLYjh2Z0UwOERXVFZaNlF6Znlyc2I0azhlOHU5WktoSXF3NWU2MFAxWW1fRENQczdycjNMTUNzOURycVpvdGtSMkdDd2V2VzM2TXJ5VGctQVNyUVE?oc=5",
+"source": "DI",
+"sourceId": "gnews-ratings",
+"time": "2026-12-21T12:55:48Z",
+"seen": "2026-12-21T14:03:47Z",
+"companies": [
+"Skistar B"
+],
+"kind": "news",
+"cause": "Analyst view",
+"effect": 1,
+"effects": {
+"Skistar B": 1
 }
 },
 {
@@ -6681,116 +6803,6 @@
 "sourceId": "gnews-upgrade",
 "time": "2026-12-21T06:23:00Z",
 "seen": "2026-12-21T06:59:22Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {}
-},
-{
-"id": "3a0c4172d698",
-"title": "Nscale drabbat av byggnadskollaps vid datacenterprojekt för Anthropic – FT",
-"url": "https://www.placera.se/telegram/aker-nscale-drabbat-av-byggnadskollaps-vid-datacenterprojekt-for-anthropic-ft-20261221",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-21T06:22:09Z",
-"seen": "2026-12-21T06:59:22Z",
-"companies": [
-"Aker BP"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Aker BP": 0
-}
-},
-{
-"id": "e6da1191bd89",
-"title": "Fem saker att ha koll på innan börsen öppnar",
-"url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5CU2VRVF96YTJUMkFBVlBIYUlqQ3dvdlpPUHlSbnFJT01OQmdhaFk0UFMySDRYWXprUHhuV3pVODVBODFHbjFZUk5ieUFTR0dYQ1UzUlBiZkNIVWxka3h4RTMxak1VYnlkWWZpdUVaR0t2WVlfRHZjSGkyVlNmaGs?oc=5",
-"source": "DI",
-"sourceId": "gnews-market",
-"time": "2026-12-21T06:17:07Z",
-"seen": "2026-12-21T06:20:17Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {}
-},
-{
-"id": "3b409703ba59",
-"title": "USA svartlistar 47 aktörer efter misstänkt smuggling av AI-chip till Kina",
-"url": "https://www.placera.se/telegram/usa-svartlistar-47-aktorer-efter-misstankt-smuggling-av-ai-chip-till-kina-20261221",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-21T06:17:04Z",
-"seen": "2026-12-21T06:20:17Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {}
-},
-{
-"id": "56d1d4c576ac",
-"title": "PM NYHETER I KORTHET LÖRDAG-MÅNDAG 19-21 DECEMBER",
-"url": "https://www.placera.se/telegram/pm-nyheter-i-korthet-lordag-mandag-19-21-december-20261221",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-21T06:16:37Z",
-"seen": "2026-12-21T06:59:22Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {}
-},
-{
-"id": "848017816291",
-"title": "GODA FÖRUTSÄTTNINGAR FÖR HÖGRE TILLVÄXT FRAMÖVER, KÖP",
-"url": "https://www.placera.se/telegram/thule-goda-forutsattningar-for-hogre-tillvaxt-framover-kop-di-20261221",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-21T06:16:17Z",
-"seen": "2026-12-21T06:59:22Z",
-"companies": [
-"Thule"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Thule": 0
-}
-},
-{
-"id": "2feee5e9a8e7",
-"title": "Novartis når inte primärt effektmått i fas 3-studie med ianalumab",
-"url": "https://www.placera.se/telegram/novartis-novartis-nar-inte-primart-effektmatt-i-fas-3-studie-med-ianalumab-20261221",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-21T06:13:28Z",
-"seen": "2026-12-21T06:15:27Z",
-"companies": [
-"Novartis"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Novartis": 0
-}
-},
-{
-"id": "5b653d220051",
-"title": "OpenAI stoppar AI-experiment efter att agenter börjat följa egna mål",
-"url": "https://www.placera.se/telegram/openai-stoppar-ai-experiment-efter-att-agenter-borjat-folja-egna-mal-20261221",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-21T06:09:44Z",
-"seen": "2026-12-21T06:10:39Z",
 "companies": [],
 "kind": "news",
 "cause": "News",
@@ -27361,6 +27373,6 @@
 "sell": 1
 }
 },
-"fiAt": "2026-12-21T13:48:14Z",
-"checked": "2026-12-21T13:00:00Z"
+"fiAt": "2026-12-21T14:03:47Z",
+"checked": "2026-12-21T14:00:00Z"
 }
