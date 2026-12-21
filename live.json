@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-21T12:30:59Z",
+"updated": "2026-12-21T12:35:51Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -10,8 +10,8 @@
 "gnews-ratings": "ok 10 from https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-target": "ok 6 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-upgrade": "ok 9 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-cover": "empty https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-market": "ok 22 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-cover": "HTTPError: HTTP Error 429: Too Many Requests (https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv)",
+"gnews-market": "HTTPError: HTTP Error 429: Too Many Requests (https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv)",
 "placera-wire": "ok 50 from page",
 "yahoo": "ok 20"
 },
@@ -89,6 +89,42 @@
 "cause": "Share move",
 "effect": -1,
 "effects": {}
+},
+{
+"id": "49f76e0affd9",
+"title": "There's More to Nvidia Than Just Its Numbers, and That's the Real Problem",
+"url": "https://www.fool.com/investing/2026/12/21/theres-more-to-nvidia-than-just-its-numbers-and-thats-the-real-problem/?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-21T12:21:01Z",
+"seen": "2026-12-21T12:35:51Z",
+"companies": [
+"Nvidia"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Nvidia": 0
+}
+},
+{
+"id": "2c046c07c9c6",
+"title": "Apple lawsuit: How to claim part of $250m iPhone 16 settlement",
+"url": "https://www.independent.co.uk/tech/apple-lawsuit-iphone-settlement-claim-form-b3106204.html?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-21T12:20:17Z",
+"seen": "2026-12-21T12:35:51Z",
+"companies": [
+"Apple"
+],
+"kind": "news",
+"cause": "Legal or probe",
+"effect": -1,
+"effects": {
+"Apple": -1
+}
 },
 {
 "id": "ad7b8316ff7a",
@@ -6768,43 +6804,6 @@
 "cause": "News",
 "effect": 0,
 "effects": {}
-},
-{
-"id": "b9c4019e74b7",
-"title": "SEB sänker riktkursen för Norion Bank till 83 kronor (86), upprepar köp",
-"url": "https://www.placera.se/telegram/norion-bank-seb-sanker-riktkursen-for-norion-bank-till-83-kronor-86-upprepar-kop-20261221",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-21T05:03:13Z",
-"seen": "2026-12-21T05:05:51Z",
-"companies": [
-"Norion Bank"
-],
-"summary": "SEB lowered its Norion Bank target to 83 kr from 86 kr but still says buy.",
-"kind": "rating",
-"cause": "Analyst rating",
-"effect": -1,
-"effects": {
-"Norion Bank": -1
-}
-},
-{
-"id": "5b2fd41b25d2",
-"title": "Nvidia stock faces an $80 billion question",
-"url": "https://www.thestreet.com/investing/stocks/nvidia-stock-faces-an-80-billion-question?.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-21T05:03:00Z",
-"seen": "2026-12-21T05:10:56Z",
-"companies": [
-"Nvidia"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Nvidia": 0
-}
 }
 ],
 "ratings": [
