@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-21T12:25:22Z",
+"updated": "2026-12-21T12:30:59Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -9,15 +9,59 @@
 "borsvarlden": "HTTPError: HTTP Error 404: Not Found (https://borsvarlden.com/feed.xml)",
 "gnews-ratings": "ok 10 from https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-target": "ok 6 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-upgrade": "ok 10 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-upgrade": "ok 9 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-cover": "empty https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-market": "ok 24 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-market": "ok 22 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
-"yahoo": "ok 20",
-"fi-insiders": "TimeoutError: The read operation timed out",
-"fi-shorts": "ok 331"
+"yahoo": "ok 20"
 },
 "news": [
+{
+"id": "0a38f94c6144",
+"title": "Razzia mot Svea Mining",
+"url": "https://www.placera.se/nyheter/razzia-mot-svea-mining-2026-12-21",
+"source": "Placera",
+"sourceId": "placera",
+"time": "2026-12-21T12:30:00Z",
+"seen": "2026-12-21T12:30:59Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {}
+},
+{
+"id": "aab52dbe3887",
+"title": "FDA godkänner Lohypto mot högt blodtryck",
+"url": "https://www.placera.se/telegram/fda-godkanner-lohypto-mot-hogt-blodtryck-20261221",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-21T12:25:10Z",
+"seen": "2026-12-21T12:30:59Z",
+"companies": [],
+"kind": "news",
+"cause": "Approval or launch",
+"effect": 1,
+"effects": {}
+},
+{
+"id": "3bfaa5a84838",
+"title": "EBM har genomfört en razzia mot Svea Mining",
+"url": "https://www.placera.se/telegram/svea-mining-ebm-har-genomfort-en-razzia-mot-svea-mining-expressen-20261221",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-21T12:25:09Z",
+"seen": "2026-12-21T12:30:59Z",
+"companies": [
+"Svea Mining"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Svea Mining": 0
+}
+},
 {
 "id": "4748db18b0e7",
 "title": "Just nu Bonesupport faller på stigande på Stockholmsbörs",
@@ -44,6 +88,20 @@
 "kind": "news",
 "cause": "Share move",
 "effect": -1,
+"effects": {}
+},
+{
+"id": "ad7b8316ff7a",
+"title": "INDUSTRIARBETSGIVARNA KRÄVER TYDLIG NEDVÄXLING (NY)",
+"url": "https://www.placera.se/telegram/loneavtal-industriarbetsgivarna-kraver-tydlig-nedvaxling-ny-20261221",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-21T12:14:37Z",
+"seen": "2026-12-21T12:30:59Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": 0,
 "effects": {}
 },
 {
@@ -119,6 +177,42 @@
 "effect": -1,
 "effects": {
 "Dustin": -1
+}
+},
+{
+"id": "946df96b138e",
+"title": "What Must Be True To Buy Tesla Stock Now?",
+"url": "https://www.trefis.com/stock/tsla/articles/637036/what-must-be-true-to-buy-tesla-stock-now/2026-12-21?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-21T12:10:15Z",
+"seen": "2026-12-21T12:30:59Z",
+"companies": [
+"Tesla"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Tesla": 0
+}
+},
+{
+"id": "83f5c2af9a95",
+"title": "XE Stock Rockets As X-Energy Partners With Vistra, Amazon On 960MW Nuclear Project",
+"url": "https://stocktwits.com/news-articles/markets/equity/xe-stock-rockets-after-x-energy-teams-up-with-vistra-amazon-for-960-mw-smr-nuclear-project-in-pennsylvania/cNdQIKLRa3M?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-21T12:06:48Z",
+"seen": "2026-12-21T12:30:59Z",
+"companies": [
+"Amazon"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Amazon": 0
 }
 },
 {
@@ -5232,6 +5326,20 @@
 }
 },
 {
+"id": "3b52badfe6f5",
+"title": "Börserna stiger i Asien och i USA:s natthandel",
+"url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBVT0puSGZ5MFZrX21HVV9WRmNHMkk3ZFM1ZElueEdJQnIzOGFXSmgtNVV0ZjYxSmUzdURWZzYxOFcyZzR4VllXdEx6STNhOThCYVdvTzlsR1BqYmdLZUk4MlY3Y0lCMllydG52NXFrM3NYRTc3eDcxeGlpcw?oc=5",
+"source": "Omni – Alla nyheter. Alla perspektiv.",
+"sourceId": "gnews-market",
+"time": "2026-12-21T06:53:33Z",
+"seen": "2026-12-21T12:30:59Z",
+"companies": [],
+"kind": "news",
+"cause": "Share move",
+"effect": 1,
+"effects": {}
+},
+{
 "id": "ff752f65cf7a",
 "title": "Nordea höjer riktkursen för Trelleborg till 530 kronor (520), upprepar köp",
 "url": "https://www.placera.se/telegram/trelleborg-nordea-hojer-riktkursen-for-trelleborg-till-530-kronor-520-upprepar-kop-20261221",
@@ -6696,124 +6804,6 @@
 "effect": 0,
 "effects": {
 "Nvidia": 0
-}
-},
-{
-"id": "c4c2c92a5c74",
-"title": "SEB höjer riktkursen för Trelleborg till 500 kronor (480), upprepar behåll",
-"url": "https://www.placera.se/telegram/trelleborg-seb-hojer-riktkursen-for-trelleborg-till-500-kronor-480-upprepar-behall-20261221",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-21T05:02:43Z",
-"seen": "2026-12-21T05:05:51Z",
-"companies": [
-"Trelleborg B"
-],
-"summary": "SEB raised its Trelleborg target to 500 kr from 480 kr and still says hold. The share is at 470 kr, 6% below the target.",
-"kind": "rating",
-"cause": "Analyst rating",
-"effect": 1,
-"effects": {
-"Trelleborg B": 1
-}
-},
-{
-"id": "f50b7442b34f",
-"title": "Morgan Stanley höjer riktkursen för SSAB till 120 kronor (119), upprepar övervikt",
-"url": "https://www.placera.se/telegram/ssab-morgan-stanley-hojer-riktkursen-for-ssab-till-120-kronor-119-upprepar-overvikt-bn-20261221",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-21T05:02:19Z",
-"seen": "2026-12-21T05:05:51Z",
-"companies": [
-"SSAB B"
-],
-"summary": "Morgan Stanley raised its SSAB target to 120 kr from 119 kr and still says overweight. The share is at 88.6 kr, 36% below the target.",
-"kind": "rating",
-"cause": "Analyst rating",
-"effect": 1,
-"effects": {
-"SSAB B": 1
-}
-},
-{
-"id": "bb65d6f5421b",
-"title": "Avarda Banks vd Joakim Jansson avgår",
-"url": "https://www.placera.se/telegram/avarda-bank-avarda-banks-vd-joakim-jansson-avgar-20261221",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-21T05:01:48Z",
-"seen": "2026-12-21T05:05:51Z",
-"companies": [
-"Avarda Bank"
-],
-"kind": "news",
-"cause": "Management change",
-"effect": -1,
-"effects": {
-"Avarda Bank": -1
-}
-},
-{
-"id": "5e03c6139ad9",
-"title": "Kalender måndag 21 december",
-"url": "https://www.placera.se/telegram/kalender-mandag-21-december-20261221",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-21T05:01:00Z",
-"seen": "2026-12-21T05:05:51Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {}
-},
-{
-"id": "a915795c3dd5",
-"title": "Kina lämnade som väntat ettåriga benchmarkräntan oförändrad vid 3,00 procent",
-"url": "https://www.placera.se/telegram/kina-lamnade-som-vantat-ettariga-benchmarkrantan-oforandrad-vid-3-00-procent-20261221",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-21T04:58:34Z",
-"seen": "2026-12-21T05:01:00Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {}
-},
-{
-"id": "6a9be8b296f6",
-"title": "Sydkoreas export ökade med 83,5 procent under de första 20 dagarna i december",
-"url": "https://www.placera.se/telegram/sydkoreas-export-okade-med-83-5-procent-under-de-forsta-20-dagarna-i-december-20261221",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-21T04:57:58Z",
-"seen": "2026-12-21T05:01:00Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": 1,
-"effects": {}
-},
-{
-"id": "777761a5fbcb",
-"title": "Verisure bekräftar icke-bindande budförslag från CVC",
-"url": "https://www.placera.se/telegram/verisure-verisure-bekraftar-icke-bindande-budforslag-fran-cvc-20261221",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-21T04:57:21Z",
-"seen": "2026-12-21T05:01:00Z",
-"companies": [
-"Verisure",
-"CVC CAPITAL"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Verisure": 0,
-"CVC CAPITAL": 0
 }
 }
 ],
