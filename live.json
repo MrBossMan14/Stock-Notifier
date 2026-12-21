@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-21T10:35:52Z",
+"updated": "2026-12-21T10:40:46Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -10,12 +10,51 @@
 "gnews-ratings": "ok 10 from https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-target": "ok 6 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-upgrade": "ok 10 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-cover": "HTTPError: HTTP Error 429: Too Many Requests (https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv)",
-"gnews-market": "ok 21 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-cover": "empty https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-market": "HTTPError: HTTP Error 429: Too Many Requests (https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv)",
 "placera-wire": "ok 50 from page",
-"yahoo": "ok 20"
+"yahoo": "ok 20",
+"fi-insiders": "TimeoutError: The read operation timed out",
+"fi-shorts": "ok 331"
 },
 "news": [
+{
+"id": "b8a23fb254ab",
+"title": "William Blair sänker Hansa Biopharma till market perform (outperform)",
+"url": "https://www.placera.se/telegram/hansa-biopharma-william-blair-sanker-hansa-biopharma-till-market-perform-outperform-bn-20261221",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-21T10:37:38Z",
+"seen": "2026-12-21T10:40:46Z",
+"companies": [
+"Hansa Biopharma"
+],
+"summary": "William Blair cut Hansa Biopharma to market perform (from outperform). The share is at 30.5 kr.",
+"kind": "rating",
+"cause": "Analyst rating",
+"effect": -1,
+"effects": {
+"Hansa Biopharma": -1
+}
+},
+{
+"id": "f4599fb97bbb",
+"title": "Björn Rosengren föreslås bli ny styrelseordförande i Beijer Ref",
+"url": "https://www.placera.se/telegram/beijer-ref-bjorn-rosengren-foreslas-bli-ny-styrelseordforande-i-beijer-ref-20261221",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-21T10:35:36Z",
+"seen": "2026-12-21T10:40:46Z",
+"companies": [
+"Beijer Ref B"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Beijer Ref B": 0
+}
+},
 {
 "id": "f4e0fdfb0479",
 "title": "SCA har fått en ny publik blankare",
@@ -6747,42 +6786,6 @@
 "effects": {
 "Nvidia": 0
 }
-},
-{
-"id": "d1bc86d0913c",
-"title": "Anthropic Joins the Nasdaq-100 Monday After “So Much Front-Running.” Tesla’s 2020 Index Debut Is the Warning",
-"url": "https://www.tikr.com/blog/anthropic-joins-the-nasdaq-100-monday-after-so-much-front-running-teslas-2020-index-debut-is-the-warning?ref=yahoofinance&tlnk=yf-261220-x5gx685f&.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-20T08:01:06Z",
-"seen": "2026-12-20T10:51:00Z",
-"companies": [
-"Tesla"
-],
-"kind": "news",
-"cause": "News",
-"effect": -1,
-"effects": {
-"Tesla": -1
-}
-},
-{
-"id": "28cadf8d9678",
-"title": "Tesla’s Robotaxi Lead Could Go the Way of EVs: “Now Everyone Offers One,” Warns Gary Black",
-"url": "https://www.tikr.com/blog/teslas-robotaxi-lead-could-go-the-way-of-evs-now-everyone-offers-one-warns-gary-black?ref=yahoofinance&tlnk=yf-261220-hjh7hpr9&.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-20T07:59:09Z",
-"seen": "2026-12-20T10:41:03Z",
-"companies": [
-"Tesla"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Tesla": 0
-}
 }
 ],
 "ratings": [
@@ -6965,6 +6968,21 @@
 "summary": "Kepler Cheuvreux cut Fagerhult to hold (from buy), target 12 kr.",
 "source": "Placera (Finwire)",
 "url": "https://www.placera.se/telegram/fagerhult-group-kepler-cheuvreux-sanker-fagerhult-till-behall-kop-riktkurs-12-kronor-bn-20261221"
+},
+{
+"id": "1766d2d01ea9",
+"name": "Hansa Biopharma",
+"symbol": "HNSA.ST",
+"known": true,
+"firm": "William Blair",
+"kind": "hold",
+"action": "downgrade",
+"rating": "downgrade",
+"target": "",
+"date": "2026-12-21",
+"summary": "William Blair cut Hansa Biopharma to market perform (from outperform). The share is at 30.5 kr.",
+"source": "Placera (Finwire)",
+"url": "https://www.placera.se/telegram/hansa-biopharma-william-blair-sanker-hansa-biopharma-till-market-perform-outperform-bn-20261221"
 },
 {
 "id": "b26e7f73daec",
@@ -21352,6 +21370,34 @@
 }
 ],
 "shorts": {
+"Bravida": {
+"pct": 2.37,
+"date": "2026-12-18",
+"issuer": "Bravida Holding AB",
+"prev": 2.48,
+"changed": "2026-12-21"
+},
+"Cantargia": {
+"pct": 1.81,
+"date": "2026-12-18",
+"issuer": "CANTARGIA AB",
+"prev": 1.8,
+"changed": "2026-12-21"
+},
+"Invisio": {
+"pct": 6.92,
+"date": "2026-12-18",
+"issuer": "INVISIO AB",
+"prev": 6.82,
+"changed": "2026-12-21"
+},
+"Scandic Hotels": {
+"pct": 2.62,
+"date": "2026-12-18",
+"issuer": "Scandic Hotels Group AB",
+"prev": 2.72,
+"changed": "2026-12-21"
+},
 "Instalco": {
 "pct": 4.12,
 "date": "2026-12-15",
@@ -21364,6 +21410,13 @@
 "date": "2026-12-17",
 "issuer": "Aktiebolaget Electrolux",
 "prev": 9.53,
+"changed": "2026-12-21"
+},
+"SCA B": {
+"pct": 8.48,
+"date": "2026-12-18",
+"issuer": "Svenska Cellulosa Aktiebolaget SCA",
+"prev": 8.38,
 "changed": "2026-12-21"
 },
 "Volvo Car B": {
@@ -21385,6 +21438,13 @@
 "date": "2026-12-18",
 "issuer": "RaySearch Laboratories AB (publ)",
 "prev": 6.61,
+"changed": "2026-12-21"
+},
+"Elekta B": {
+"pct": 15.0,
+"date": "2026-12-19",
+"issuer": "Elekta AB (publ)",
+"prev": 15.16,
 "changed": "2026-12-21"
 },
 "Skf Vertevo": {
@@ -21436,6 +21496,13 @@
 "prev": 1.98,
 "changed": "2026-12-21"
 },
+"Betsson B": {
+"pct": 2.36,
+"date": "2026-12-18",
+"issuer": "Betsson AB",
+"prev": 2.26,
+"changed": "2026-12-21"
+},
 "Wallenstam B": {
 "pct": 3.72,
 "date": "2026-12-18",
@@ -21450,13 +21517,6 @@
 "prev": 12.09,
 "changed": "2026-12-21"
 },
-"SCA B": {
-"pct": 8.38,
-"date": "2026-12-18",
-"issuer": "Svenska Cellulosa Aktiebolaget SCA",
-"prev": 8.25,
-"changed": "2026-12-21"
-},
 "Assa Abloy B": {
 "pct": 0.86,
 "date": "2026-12-18",
@@ -21464,11 +21524,32 @@
 "prev": 0.85,
 "changed": "2026-12-21"
 },
+"Orrön Energy": {
+"pct": 2.22,
+"date": "2026-12-03",
+"issuer": "Orrön Energy AB",
+"prev": 2.32,
+"changed": "2026-12-21"
+},
+"Boliden": {
+"pct": 4.49,
+"date": "2026-12-18",
+"issuer": "Boliden AB",
+"prev": 4.39,
+"changed": "2026-12-21"
+},
 "Vitrolife": {
 "pct": 1.08,
 "date": "2026-12-18",
 "issuer": "Vitrolife AB",
 "prev": 1.03,
+"changed": "2026-12-21"
+},
+"Freemelt": {
+"pct": 0.95,
+"date": "2026-12-18",
+"issuer": "Freemelt Holding AB (publ)",
+"prev": 1.32,
 "changed": "2026-12-21"
 },
 "New Wave": {
@@ -21519,20 +21600,6 @@
 "issuer": "MilDef Group AB",
 "prev": 4.19,
 "changed": "2026-12-20"
-},
-"Elekta B": {
-"pct": 15.16,
-"date": "2026-12-19",
-"issuer": "Elekta AB (publ)",
-"prev": 15.26,
-"changed": "2026-12-19"
-},
-"Freemelt": {
-"pct": 1.32,
-"date": "2026-12-18",
-"issuer": "Freemelt Holding AB (publ)",
-"prev": 0.95,
-"changed": "2026-12-21"
 },
 "Sivers Semiconductors": {
 "pct": 9.76,
@@ -21688,13 +21755,6 @@
 "prev": 2.16,
 "changed": "2026-12-18"
 },
-"Boliden": {
-"pct": 4.39,
-"date": "2026-12-17",
-"issuer": "Boliden AB",
-"prev": 4.38,
-"changed": "2026-12-18"
-},
 "Proact IT": {
 "pct": 0.18,
 "date": "2026-12-17",
@@ -21749,13 +21809,6 @@
 "date": "2026-12-17",
 "issuer": "Samhällsbyggnadsbolaget i Norden AB",
 "prev": 13.85,
-"changed": "2026-12-18"
-},
-"Cantargia": {
-"pct": 1.8,
-"date": "2026-12-17",
-"issuer": "CANTARGIA AB",
-"prev": 1.69,
 "changed": "2026-12-18"
 },
 "AddLife B": {
@@ -21918,13 +21971,6 @@
 "issuer": "Stora Enso ser. R",
 "prev": 0.27,
 "changed": "2026-12-18"
-},
-"Orrön Energy": {
-"pct": 2.32,
-"date": "2026-12-03",
-"issuer": "Orrön Energy AB",
-"prev": 2.22,
-"changed": "2026-12-21"
 },
 "Essity B": {
 "pct": 4.33,
@@ -22234,13 +22280,6 @@
 "prev": 0.81,
 "changed": "2026-12-17"
 },
-"Bravida": {
-"pct": 2.48,
-"date": "2026-12-16",
-"issuer": "Bravida Holding AB",
-"prev": 2.5,
-"changed": "2026-12-17"
-},
 "Skistar B": {
 "pct": 0.73,
 "date": "2026-12-16",
@@ -22349,13 +22388,6 @@
 "date": "2026-12-16",
 "issuer": "SeaTwirl AB (publ)",
 "prev": 0.45,
-"changed": "2026-12-16"
-},
-"Invisio": {
-"pct": 6.82,
-"date": "2026-12-15",
-"issuer": "INVISIO AB",
-"prev": 6.84,
 "changed": "2026-12-16"
 },
 "Guldbrev": {
@@ -22611,13 +22643,6 @@
 "prev": 2.49,
 "changed": "2026-12-14"
 },
-"Betsson B": {
-"pct": 2.26,
-"date": "2026-12-11",
-"issuer": "Betsson AB",
-"prev": 2.17,
-"changed": "2026-12-14"
-},
 "L E Lundbergföretagen": {
 "pct": 0.4,
 "date": "2026-12-11",
@@ -22635,13 +22660,6 @@
 "date": "2026-12-09",
 "issuer": "Duni AB",
 "prev": 0.2,
-"changed": "2026-12-14"
-},
-"Scandic Hotels": {
-"pct": 2.72,
-"date": "2026-12-11",
-"issuer": "Scandic Hotels Group AB",
-"prev": 9.8,
 "changed": "2026-12-14"
 },
 "Enad Global 7": {
@@ -23577,6 +23595,86 @@
 }
 },
 "shortChanges": [
+{
+"id": "1aafd263cb3f",
+"name": "Freemelt",
+"from": 1.32,
+"to": 0.95,
+"date": "2026-12-18",
+"seen": "2026-12-21T10:40:46Z"
+},
+{
+"id": "6810daaea422",
+"name": "Boliden",
+"from": 4.39,
+"to": 4.49,
+"date": "2026-12-18",
+"seen": "2026-12-21T10:40:46Z"
+},
+{
+"id": "4f6748c80534",
+"name": "Orrön Energy",
+"from": 2.32,
+"to": 2.22,
+"date": "2026-12-03",
+"seen": "2026-12-21T10:40:46Z"
+},
+{
+"id": "b5699766d3ed",
+"name": "Betsson B",
+"from": 2.26,
+"to": 2.36,
+"date": "2026-12-18",
+"seen": "2026-12-21T10:40:46Z"
+},
+{
+"id": "ffdeaf44d30f",
+"name": "Elekta B",
+"from": 15.16,
+"to": 15.0,
+"date": "2026-12-19",
+"seen": "2026-12-21T10:40:46Z"
+},
+{
+"id": "377dd36a1bc5",
+"name": "SCA B",
+"from": 8.38,
+"to": 8.48,
+"date": "2026-12-18",
+"seen": "2026-12-21T10:40:46Z"
+},
+{
+"id": "5bd539d2c2e7",
+"name": "Scandic Hotels",
+"from": 2.72,
+"to": 2.62,
+"date": "2026-12-18",
+"seen": "2026-12-21T10:40:46Z"
+},
+{
+"id": "617971d58610",
+"name": "Invisio",
+"from": 6.82,
+"to": 6.92,
+"date": "2026-12-18",
+"seen": "2026-12-21T10:40:46Z"
+},
+{
+"id": "033e630efb0a",
+"name": "Cantargia",
+"from": 1.8,
+"to": 1.81,
+"date": "2026-12-18",
+"seen": "2026-12-21T10:40:46Z"
+},
+{
+"id": "d3647ca1fa3f",
+"name": "Bravida",
+"from": 2.48,
+"to": 2.37,
+"date": "2026-12-18",
+"seen": "2026-12-21T10:40:46Z"
+},
 {
 "id": "a4caa4806174",
 "name": "Raysearch Laboratories",
@@ -25896,86 +25994,6 @@
 "to": 6.86,
 "date": "2026-12-17",
 "seen": "2026-12-18T10:48:57Z"
-},
-{
-"id": "1b89316ea2c8",
-"name": "Orrön Energy",
-"from": 2.42,
-"to": 2.32,
-"date": "2026-12-03",
-"seen": "2026-12-18T10:48:57Z"
-},
-{
-"id": "230a79e9e1c3",
-"name": "Meko",
-"from": 2.01,
-"to": 2.12,
-"date": "2026-12-17",
-"seen": "2026-12-18T10:48:57Z"
-},
-{
-"id": "5f462a4a4d95",
-"name": "Vitrolife",
-"from": 1.03,
-"to": 0.87,
-"date": "2026-12-07",
-"seen": "2026-12-18T10:33:19Z"
-},
-{
-"id": "7fd41e5c1b8e",
-"name": "Lagercrantz B",
-"from": 1.5,
-"to": 1.61,
-"date": "2026-12-11",
-"seen": "2026-12-18T10:33:19Z"
-},
-{
-"id": "97aae5a0eb00",
-"name": "Bonesupport",
-"from": 3.22,
-"to": 3.1,
-"date": "2026-12-14",
-"seen": "2026-12-18T10:33:19Z"
-},
-{
-"id": "634da7ed0550",
-"name": "Paradox Interactive",
-"from": 1.92,
-"to": 1.77,
-"date": "2026-12-14",
-"seen": "2026-12-18T10:33:19Z"
-},
-{
-"id": "90b1afb4acdb",
-"name": "Wihlborgs Fastigheter",
-"from": 2.69,
-"to": 2.59,
-"date": "2026-12-15",
-"seen": "2026-12-18T10:33:19Z"
-},
-{
-"id": "e1f67bf76874",
-"name": "Gapwaves",
-"from": 0.78,
-"to": 0.71,
-"date": "2026-12-16",
-"seen": "2026-12-18T10:33:19Z"
-},
-{
-"id": "4bcb0e7a625b",
-"name": "Xvivo Perfusion",
-"from": 9.34,
-"to": 9.24,
-"date": "2026-12-16",
-"seen": "2026-12-18T10:33:19Z"
-},
-{
-"id": "fadab70a8cca",
-"name": "Mips",
-"from": 9.53,
-"to": 9.43,
-"date": "2026-12-17",
-"seen": "2026-12-18T10:33:19Z"
 }
 ],
 "analystCounts": {
@@ -26116,7 +26134,7 @@
 },
 "Hansa Biopharma": {
 "buy": 1,
-"hold": 1,
+"hold": 2,
 "sell": 0
 },
 "Sinch": {
@@ -26615,6 +26633,6 @@
 "sell": 0
 }
 },
-"fiAt": "2026-12-21T10:25:17Z",
+"fiAt": "2026-12-21T10:40:46Z",
 "checked": "2026-12-21T10:00:00Z"
 }
