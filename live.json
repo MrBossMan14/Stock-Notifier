@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-21T23:01:29Z",
+"updated": "2026-12-21T23:16:09Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -7,17 +7,31 @@
 "realtid": "ok 10 from https://www.realtid.se/feed/",
 "affarsvarlden": "HTTPError: HTTP Error 404: Not Found (https://www.affarsvarlden.se/rss)",
 "borsvarlden": "HTTPError: HTTP Error 404: Not Found (https://borsvarlden.com/feed.xml)",
-"gnews-ratings": "ok 9 from https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-target": "HTTPError: HTTP Error 429: Too Many Requests (https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv)",
-"gnews-upgrade": "ok 9 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-ratings": "HTTPError: HTTP Error 429: Too Many Requests (https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv)",
+"gnews-target": "ok 6 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-upgrade": "HTTPError: HTTP Error 429: Too Many Requests (https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv)",
 "gnews-cover": "empty https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-market": "HTTPError: HTTP Error 429: Too Many Requests (https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv)",
+"gnews-market": "ok 23 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
 "yahoo": "ok 19",
 "fi-insiders": "ok 50",
 "fi-shorts": "ok 331"
 },
 "news": [
+{
+"id": "bb08d7f1e4d2",
+"title": "SAS sjätte bäst i världen – men näst sämst när det är jul",
+"url": "https://www.realtid.se/perfectweekend/sas-sjatte-bast-i-varlden-men-nast-samst-nar-det-ar-jul/",
+"source": "Realtid (Finwire)",
+"sourceId": "realtid",
+"time": "2026-12-21T23:16:00Z",
+"seen": "2026-12-21T23:16:09Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {}
+},
 {
 "id": "26a7fe1faa97",
 "title": "Stock Market Today, Dec. 21: Google Parent Alphabet Rises on Praise for Gemini Helium AI Model",
@@ -1122,31 +1136,11 @@
 "sourceId": "placera-wire",
 "time": "2026-12-21T18:26:18Z",
 "seen": "2026-12-21T19:19:11Z",
-"companies": [
-"Amazon",
-"Meta Platforms",
-"Microsoft",
-"Anthropic",
-"Palantir Technologies",
-"Alphabet",
-"Alphabet Pref B",
-"Alphabet Pref A",
-"Anthropic PBC"
-],
+"companies": [],
 "kind": "news",
 "cause": "Share move",
 "effect": 0,
-"effects": {
-"Amazon": 0,
-"Meta Platforms": 0,
-"Microsoft": 0,
-"Anthropic": 0,
-"Palantir Technologies": 0,
-"Alphabet": 0,
-"Alphabet Pref B": 0,
-"Alphabet Pref A": 0,
-"Anthropic PBC": 0
-}
+"effects": {}
 },
 {
 "id": "e7e3e2b4faf2",
@@ -2085,15 +2079,11 @@
 "sourceId": "placera-wire",
 "time": "2026-12-21T16:25:30Z",
 "seen": "2026-12-21T16:36:29Z",
-"companies": [
-"Egetis Therapeutics"
-],
+"companies": [],
 "kind": "news",
 "cause": "Deal or takeover",
 "effect": 0,
-"effects": {
-"Egetis Therapeutics": 0
-}
+"effects": {}
 },
 {
 "id": "af6d5fcaa470",
@@ -2389,17 +2379,11 @@
 "sourceId": "placera-wire",
 "time": "2026-12-21T15:35:14Z",
 "seen": "2026-12-21T15:38:49Z",
-"companies": [
-"Anthropic",
-"Anthropic PBC"
-],
+"companies": [],
 "kind": "news",
 "cause": "Share move",
 "effect": -1,
-"effects": {
-"Anthropic": -1,
-"Anthropic PBC": -1
-}
+"effects": {}
 },
 {
 "id": "be063edb48d9",
@@ -2587,15 +2571,11 @@
 "sourceId": "placera-wire",
 "time": "2026-12-21T15:21:03Z",
 "seen": "2026-12-21T15:38:49Z",
-"companies": [
-"JM"
-],
+"companies": [],
 "kind": "news",
 "cause": "News",
 "effect": 0,
-"effects": {
-"JM": 0
-}
+"effects": {}
 },
 {
 "id": "24b2a8395f50",
@@ -2886,35 +2866,19 @@
 "time": "2026-12-21T14:55:16Z",
 "seen": "2026-12-21T15:12:19Z",
 "companies": [
-"Meta Platforms",
-"Broadcom",
 "Berkshire Hathaway B",
-"Microsoft",
-"Anthropic",
 "Delta Air Lines",
 "Nvidia",
-"Alphabet Pref A",
-"Alphabet",
-"AMD",
-"Anthropic PBC",
-"Alphabet Pref B"
+"AMD"
 ],
 "kind": "news",
 "cause": "News",
 "effect": 0,
 "effects": {
-"Meta Platforms": 0,
-"Broadcom": 0,
 "Berkshire Hathaway B": 0,
-"Microsoft": 0,
-"Anthropic": 0,
 "Delta Air Lines": 0,
 "Nvidia": 0,
-"Alphabet Pref A": 0,
-"Alphabet": 0,
-"AMD": 0,
-"Anthropic PBC": 0,
-"Alphabet Pref B": 0
+"AMD": 0
 }
 },
 {
@@ -3296,15 +3260,11 @@
 "sourceId": "placera-wire",
 "time": "2026-12-21T14:30:56Z",
 "seen": "2026-12-21T14:47:40Z",
-"companies": [
-"Freja eID"
-],
+"companies": [],
 "kind": "news",
 "cause": "Share move",
 "effect": 1,
-"effects": {
-"Freja eID": 1
-}
+"effects": {}
 },
 {
 "id": "30ef32b2e582",
@@ -7057,20 +7017,6 @@
 "Carlsberg B": 0,
 "ASML HOLDING": 0
 }
-},
-{
-"id": "0c980a3f92b2",
-"title": "Kepler sänker Fagerhult – nytt fall i aktien",
-"url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9BN0RrM251ZTVfUUQ5YTEyWjVQVVU4Sng5bWUtQ1I2TjVoM1NaT0JGWDFLTWwtMWlfMUZadS1ES2hXQXVoaFlmdm16dXUyY2prang1STI1LV8yR0NJV1ExdXp0QXRiaU5V?oc=5",
-"source": "EFN",
-"sourceId": "gnews-ratings",
-"time": "2026-12-21T09:29:12Z",
-"seen": "2026-12-21T09:29:37Z",
-"companies": [],
-"kind": "news",
-"cause": "Share move",
-"effect": -1,
-"effects": {}
 }
 ],
 "ratings": [
@@ -27330,6 +27276,6 @@
 "sell": 1
 }
 },
-"fiAt": "2026-12-21T23:01:29Z",
+"fiAt": "2026-12-21T23:16:09Z",
 "checked": "2026-12-21T23:00:00Z"
 }
