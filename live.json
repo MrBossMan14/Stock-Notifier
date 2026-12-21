@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-21T10:30:57Z",
+"updated": "2026-12-21T10:35:52Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -9,13 +9,31 @@
 "borsvarlden": "HTTPError: HTTP Error 404: Not Found (https://borsvarlden.com/feed.xml)",
 "gnews-ratings": "ok 10 from https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-target": "ok 6 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-upgrade": "HTTPError: HTTP Error 429: Too Many Requests (https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv)",
-"gnews-cover": "empty https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-upgrade": "ok 10 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-cover": "HTTPError: HTTP Error 429: Too Many Requests (https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv)",
 "gnews-market": "ok 21 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
-"yahoo": "ok 19"
+"yahoo": "ok 20"
 },
 "news": [
+{
+"id": "f4e0fdfb0479",
+"title": "SCA har fått en ny publik blankare",
+"url": "https://www.placera.se/telegram/sca-sca-har-fatt-en-ny-publik-blankare-20261221",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-21T10:32:02Z",
+"seen": "2026-12-21T10:35:52Z",
+"companies": [
+"SCA B"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"SCA B": 0
+}
+},
 {
 "id": "f0f83e7f0290",
 "title": "Kristersson: Inget beslut om statligt ägande i Stegra",
@@ -49,6 +67,20 @@
 "Amazon": 0,
 "Vistra": 0
 }
+},
+{
+"id": "252da502ce45",
+"title": "Advokatbyrå missade kontroller av 100 investerare – nu varnas den",
+"url": "https://www.realtid.se/juridik/advokatbyra-missade-kontroller-av-100-investerare-nu-varnas-den/",
+"source": "Realtid (Finwire)",
+"sourceId": "realtid",
+"time": "2026-12-21T10:25:44Z",
+"seen": "2026-12-21T10:35:52Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {}
 },
 {
 "id": "2f27da703e51",
@@ -238,11 +270,15 @@
 "sourceId": "placera-wire",
 "time": "2026-12-21T10:07:39Z",
 "seen": "2026-12-21T10:25:17Z",
-"companies": [],
+"companies": [
+"NFO Drives"
+],
 "kind": "news",
 "cause": "News",
 "effect": 0,
-"effects": {}
+"effects": {
+"NFO Drives": 0
+}
 },
 {
 "id": "835c32ae018a",
@@ -288,11 +324,15 @@
 "sourceId": "placera-wire",
 "time": "2026-12-21T10:03:35Z",
 "seen": "2026-12-21T10:25:17Z",
-"companies": [],
+"companies": [
+"Sintercast"
+],
 "kind": "news",
 "cause": "Deal or takeover",
 "effect": 0,
-"effects": {}
+"effects": {
+"Sintercast": 0
+}
 },
 {
 "id": "8bbbe9dff103",
@@ -522,11 +562,15 @@
 "sourceId": "placera-wire",
 "time": "2026-12-21T09:46:51Z",
 "seen": "2026-12-21T10:25:17Z",
-"companies": [],
+"companies": [
+"Bonesupport"
+],
 "kind": "news",
 "cause": "Outlook",
 "effect": 0,
-"effects": {}
+"effects": {
+"Bonesupport": 0
+}
 },
 {
 "id": "2f8b80ab515c",
@@ -798,11 +842,15 @@
 "sourceId": "placera-wire",
 "time": "2026-12-21T09:31:53Z",
 "seen": "2026-12-21T09:34:57Z",
-"companies": [],
+"companies": [
+"Bonesupport"
+],
 "kind": "news",
 "cause": "Approval or launch",
 "effect": 1,
-"effects": {}
+"effects": {
+"Bonesupport": 1
+}
 },
 {
 "id": "70c696215898",
@@ -866,11 +914,15 @@
 "sourceId": "placera-wire",
 "time": "2026-12-21T09:31:00Z",
 "seen": "2026-12-21T09:34:57Z",
-"companies": [],
+"companies": [
+"Espiria SDG Solutions A"
+],
 "kind": "news",
 "cause": "Share move",
 "effect": 1,
-"effects": {}
+"effects": {
+"Espiria SDG Solutions A": 1
+}
 },
 {
 "id": "3d24f830a775",
@@ -888,6 +940,7 @@
 "Novartis",
 "ASML Holding",
 "STMicroelectronics",
+"Rheinmetall",
 "Carlsberg B",
 "ASML HOLDING"
 ],
@@ -902,6 +955,7 @@
 "Novartis": 0,
 "ASML Holding": 0,
 "STMicroelectronics": 0,
+"Rheinmetall": 0,
 "Carlsberg B": 0,
 "ASML HOLDING": 0
 }
@@ -978,11 +1032,15 @@
 "sourceId": "placera-wire",
 "time": "2026-12-21T09:23:57Z",
 "seen": "2026-12-21T09:39:50Z",
-"companies": [],
+"companies": [
+"Bonesupport"
+],
 "kind": "news",
 "cause": "News",
 "effect": 0,
-"effects": {}
+"effects": {
+"Bonesupport": 0
+}
 },
 {
 "id": "1c8934ef1505",
@@ -1038,11 +1096,15 @@
 "sourceId": "placera-wire",
 "time": "2026-12-21T09:21:00Z",
 "seen": "2026-12-21T09:29:37Z",
-"companies": [],
+"companies": [
+"Espiria Sweden Small Cap A"
+],
 "kind": "news",
 "cause": "News",
 "effect": 1,
-"effects": {}
+"effects": {
+"Espiria Sweden Small Cap A": 1
+}
 },
 {
 "id": "17d7da78baa5",
@@ -1078,6 +1140,24 @@
 "effect": 1,
 "effects": {
 "Miris Holding": 1
+}
+},
+{
+"id": "26a4f05b2f83",
+"title": "The Zacks Analyst Blog Highlights Taiwan Semiconductor, Berkshire Hathaway, AstraZeneca, CSB and Vaso",
+"url": "https://finance.yahoo.com/markets/stocks/articles/zacks-analyst-blog-highlights-taiwan-092000990.html?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-21T09:20:00Z",
+"seen": "2026-12-21T10:35:52Z",
+"companies": [
+"Berkshire Hathaway B"
+],
+"kind": "news",
+"cause": "Analyst view",
+"effect": 0,
+"effects": {
+"Berkshire Hathaway B": 0
 }
 },
 {
@@ -3689,7 +3769,7 @@
 "companies": [
 "Autoliv SDB"
 ],
-"summary": "Pareto Securities cut Autoliv to hold. The share is at 1 211 kr.",
+"summary": "Pareto Securities cut Autoliv to hold. The share is at 1 214 kr.",
 "kind": "rating",
 "cause": "Analyst rating",
 "effect": -1,
@@ -6703,56 +6783,6 @@
 "effects": {
 "Tesla": 0
 }
-},
-{
-"id": "78dde1fba1d9",
-"title": "Roaring Kitty Posts “Long $TSLA.” Tesla’s Robotaxi Safety Record Now Has to Back Him Up",
-"url": "https://www.tikr.com/blog/roaring-kitty-posts-long-tsla-teslas-robotaxi-safety-record-now-has-to-back-him-up?ref=yahoofinance&tlnk=yf-261220-x58g53pg&.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-20T07:55:01Z",
-"seen": "2026-12-20T10:31:20Z",
-"companies": [
-"Tesla"
-],
-"kind": "news",
-"cause": "News",
-"effect": 1,
-"effects": {
-"Tesla": 1
-}
-},
-{
-"id": "994ca6b464c4",
-"title": "Svolders tidigare vd om marknaden: ”Underbetyg mot investerare”",
-"url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNQ056NjJKQVFWMWtNeWsyNDQ4ckpTVEFGaTEtV2ozd0NfRjhsdDJjOVdONFZPalVQUGVSMVdaZER2aXdqaVhZb0NuSWIzVUhPLU9mZTdEQmk1NmxoTFEyeDkwNGlFbFJzUXpoZFA3Ry03eXNCY0xhSE1yQTFueWdWMQ?oc=5",
-"source": "EFN",
-"sourceId": "gnews-market",
-"time": "2026-12-20T07:03:23Z",
-"seen": "2026-12-20T07:07:09Z",
-"companies": [],
-"kind": "news",
-"cause": "Management change",
-"effect": 0,
-"effects": {}
-},
-{
-"id": "ea9f5d5baf92",
-"title": "Microsoft and National Grid at odds over UK data centre rules",
-"url": "https://uk.finance.yahoo.com/news/microsoft-national-grid-odds-over-063000940.html?.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-20T06:30:00Z",
-"seen": "2026-12-20T06:42:39Z",
-"companies": [
-"Microsoft"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Microsoft": 0
-}
 }
 ],
 "ratings": [
@@ -6767,7 +6797,7 @@
 "rating": "downgrade",
 "target": "",
 "date": "2026-12-21",
-"summary": "Pareto Securities cut Autoliv to hold. The share is at 1 211 kr.",
+"summary": "Pareto Securities cut Autoliv to hold. The share is at 1 214 kr.",
 "source": "Placera (Finwire)",
 "url": "https://www.placera.se/telegram/autoliv-pareto-sanker-autoliv-till-behall-svag-slutmarknad-tynger-20261221"
 },
