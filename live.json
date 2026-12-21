@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-21T06:00:50Z",
+"updated": "2026-12-21T06:05:39Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -11,11 +11,63 @@
 "gnews-target": "ok 2 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-upgrade": "empty https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-cover": "empty https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-market": "HTTPError: HTTP Error 429: Too Many Requests (https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv)",
+"gnews-market": "ok 14 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
-"yahoo": "ok 19"
+"yahoo": "ok 19",
+"fi-insiders": "ok 50",
+"fi-shorts": "ok 331"
 },
 "news": [
+{
+"id": "5d5ad4517210",
+"title": "Neobo säljer tre fastigheter för 88 miljoner",
+"url": "https://www.placera.se/telegram/neobo-fastigheter-neobo-saljer-tre-fastigheter-for-88-miljoner-20261221",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-21T06:04:41Z",
+"seen": "2026-12-21T06:05:39Z",
+"companies": [
+"Neobo"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Neobo": 0
+}
+},
+{
+"id": "33115185c824",
+"title": "USA:s justitiedepartement ville förhöra handelstopp om misstänkt Nvidia-smuggling",
+"url": "https://www.placera.se/telegram/nvidia-usa-s-justitiedepartement-ville-forhora-handelstopp-om-misstankt-nvidia-smuggling-20261221",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-21T06:01:43Z",
+"seen": "2026-12-21T06:05:39Z",
+"companies": [
+"Nvidia"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Nvidia": 0
+}
+},
+{
+"id": "6e078aa36f1a",
+"title": "Producentpriserna i Estland ökade i årstakt i november",
+"url": "https://www.placera.se/telegram/producentpriserna-i-estland-okade-i-arstakt-i-november-20261221",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-21T06:00:13Z",
+"seen": "2026-12-21T06:05:39Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": 1,
+"effects": {}
+},
 {
 "id": "2cda01ba0767",
 "title": "Tydliga uppgångar i Asien under morgonen",
@@ -6926,52 +6978,6 @@
 "kind": "news",
 "cause": "News",
 "effect": 0,
-"effects": {}
-},
-{
-"id": "3e416e9a3217",
-"title": "HANDELSSTOPPAD (NY)",
-"url": "https://www.placera.se/telegram/verisure-handelsstoppad-ny-20261218",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-18T15:01:40Z",
-"seen": "2026-12-18T15:17:54Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {}
-},
-{
-"id": "e4e5d96cb498",
-"title": "Bofa ser fortsatt motvind för Nike – upprepar underperform",
-"url": "https://www.placera.se/telegram/nike-bofa-ser-fortsatt-motvind-for-nike-upprepar-underperform-20261218",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-18T15:01:27Z",
-"seen": "2026-12-18T15:07:44Z",
-"companies": [
-"Nike"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Nike": 0
-}
-},
-{
-"id": "e2564c0d76d6",
-"title": "LEDANDE INDIKATORER SJÖNK 0,5% I NOVEMBER",
-"url": "https://www.placera.se/telegram/usa-ledande-indikatorer-sjonk-0-5-i-november-20261218",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-18T15:00:56Z",
-"seen": "2026-12-18T15:17:54Z",
-"companies": [],
-"kind": "news",
-"cause": "Share move",
-"effect": -1,
 "effects": {}
 }
 ],
@@ -26640,6 +26646,6 @@
 "sell": 0
 }
 },
-"fiAt": "2026-12-21T05:50:59Z",
+"fiAt": "2026-12-21T06:05:39Z",
 "checked": "2026-12-21T06:00:00Z"
 }
