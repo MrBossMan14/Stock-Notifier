@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-21T15:48:59Z",
+"updated": "2026-12-21T15:53:52Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -11,9 +11,11 @@
 "gnews-target": "ok 6 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-upgrade": "ok 9 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-cover": "empty https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-market": "ok 23 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-market": "ok 24 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
-"yahoo": "ok 20"
+"yahoo": "ok 20",
+"fi-insiders": "TimeoutError: The read operation timed out",
+"fi-shorts": "ok 413"
 },
 "news": [
 {
@@ -28,6 +30,20 @@
 "kind": "news",
 "cause": "News",
 "effect": 0,
+"effects": {}
+},
+{
+"id": "1d2b05266a28",
+"title": "GASPRIS FALLER TILL FYRAMÅNADERSLÄGSTA",
+"url": "https://www.placera.se/telegram/energi-gaspris-faller-till-fyramanaderslagsta-20261221",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-21T15:38:46Z",
+"seen": "2026-12-21T15:53:52Z",
+"companies": [],
+"kind": "news",
+"cause": "Share move",
+"effect": -1,
 "effects": {}
 },
 {
@@ -66,6 +82,24 @@
 "effects": {
 "Anthropic": -1,
 "Anthropic PBC": -1
+}
+},
+{
+"id": "be063edb48d9",
+"title": "Nvidia Stock Fell 50% in 10 Weeks. Here’s How Long It Could Take to Recover, According to History.",
+"url": "https://www.fool.com/investing/2026/12/21/nvidia-stock-fell-50-how-long-it-could-take-to-recover-history/?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-21T15:35:01Z",
+"seen": "2026-12-21T15:53:52Z",
+"companies": [
+"Nvidia"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Nvidia": 0
 }
 },
 {
@@ -218,15 +252,11 @@
 "sourceId": "placera-wire",
 "time": "2026-12-21T15:21:03Z",
 "seen": "2026-12-21T15:38:49Z",
-"companies": [
-"JM"
-],
+"companies": [],
 "kind": "news",
 "cause": "News",
 "effect": 0,
-"effects": {
-"JM": 0
-}
+"effects": {}
 },
 {
 "id": "24b2a8395f50",
@@ -521,13 +551,11 @@
 "Broadcom",
 "Berkshire Hathaway B",
 "Microsoft",
-"Anthropic",
 "Delta Air Lines",
 "Nvidia",
 "Alphabet Pref A",
 "Alphabet",
 "AMD",
-"Anthropic PBC",
 "Alphabet Pref B"
 ],
 "kind": "news",
@@ -538,13 +566,11 @@
 "Broadcom": 0,
 "Berkshire Hathaway B": 0,
 "Microsoft": 0,
-"Anthropic": 0,
 "Delta Air Lines": 0,
 "Nvidia": 0,
 "Alphabet Pref A": 0,
 "Alphabet": 0,
 "AMD": 0,
-"Anthropic PBC": 0,
 "Alphabet Pref B": 0
 }
 },
@@ -1285,27 +1311,11 @@
 "sourceId": "placera-wire",
 "time": "2026-12-21T13:54:46Z",
 "seen": "2026-12-21T14:42:22Z",
-"companies": [
-"Broadcom",
-"Berkshire Hathaway B",
-"Anthropic",
-"Delta Air Lines",
-"Nvidia",
-"AMD",
-"Anthropic PBC"
-],
+"companies": [],
 "kind": "news",
 "cause": "News",
 "effect": 1,
-"effects": {
-"Broadcom": 1,
-"Berkshire Hathaway B": 1,
-"Anthropic": 1,
-"Delta Air Lines": 1,
-"Nvidia": 1,
-"AMD": 1,
-"Anthropic PBC": 1
-}
+"effects": {}
 },
 {
 "id": "d884981d21cf",
@@ -1401,15 +1411,11 @@
 "sourceId": "placera-wire",
 "time": "2026-12-21T13:44:38Z",
 "seen": "2026-12-21T14:03:47Z",
-"companies": [
-"Byggpartner"
-],
+"companies": [],
 "kind": "news",
 "cause": "New order",
 "effect": 1,
-"effects": {
-"Byggpartner": 1
-}
+"effects": {}
 },
 {
 "id": "6d01010d9500",
@@ -6872,38 +6878,6 @@
 "effects": {
 "SpaceX": 0
 }
-},
-{
-"id": "12cfc1b90b68",
-"title": "Handelsstoppet i Verisure hävt",
-"url": "https://www.placera.se/telegram/verisure-handelsstoppet-i-verisure-havt-20261221",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-21T07:27:47Z",
-"seen": "2026-12-21T07:29:03Z",
-"companies": [
-"Verisure"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Verisure": 0
-}
-},
-{
-"id": "9d79a193ea2c",
-"title": "ALTRIA HÖJER BUDFÖRSLAG PÅ IMPERIAL BRANDS",
-"url": "https://www.placera.se/telegram/tobak-altria-hojer-budforslag-pa-imperial-brands-20261221",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-21T07:27:06Z",
-"seen": "2026-12-21T08:23:45Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": 1,
-"effects": {}
 }
 ],
 "ratings": [
@@ -27504,6 +27478,6 @@
 "sell": 1
 }
 },
-"fiAt": "2026-12-21T15:38:49Z",
+"fiAt": "2026-12-21T15:53:52Z",
 "checked": "2026-12-21T15:00:00Z"
 }
