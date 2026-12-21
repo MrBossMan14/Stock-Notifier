@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-21T06:15:27Z",
+"updated": "2026-12-21T06:20:17Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -7,15 +7,45 @@
 "realtid": "ok 10 from https://www.realtid.se/feed/",
 "affarsvarlden": "HTTPError: HTTP Error 404: Not Found (https://www.affarsvarlden.se/rss)",
 "borsvarlden": "HTTPError: HTTP Error 404: Not Found (https://borsvarlden.com/feed.xml)",
-"gnews-ratings": "ok 1 from https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-ratings": "ok 2 from https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-target": "ok 2 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-upgrade": "empty https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-cover": "empty https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-market": "ok 14 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-market": "ok 15 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
-"yahoo": "ok 19"
+"yahoo": "ok 19",
+"fi-insiders": "ok 50",
+"fi-shorts": "ok 331"
 },
 "news": [
+{
+"id": "e6da1191bd89",
+"title": "Fem saker att ha koll på innan börsen öppnar",
+"url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5CU2VRVF96YTJUMkFBVlBIYUlqQ3dvdlpPUHlSbnFJT01OQmdhaFk0UFMySDRYWXprUHhuV3pVODVBODFHbjFZUk5ieUFTR0dYQ1UzUlBiZkNIVWxka3h4RTMxak1VYnlkWWZpdUVaR0t2WVlfRHZjSGkyVlNmaGs?oc=5",
+"source": "DI",
+"sourceId": "gnews-market",
+"time": "2026-12-21T06:17:07Z",
+"seen": "2026-12-21T06:20:17Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {}
+},
+{
+"id": "3b409703ba59",
+"title": "USA svartlistar 47 aktörer efter misstänkt smuggling av AI-chip till Kina",
+"url": "https://www.placera.se/telegram/usa-svartlistar-47-aktorer-efter-misstankt-smuggling-av-ai-chip-till-kina-20261221",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-21T06:17:04Z",
+"seen": "2026-12-21T06:20:17Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {}
+},
 {
 "id": "2feee5e9a8e7",
 "title": "Novartis når inte primärt effektmått i fas 3-studie med ianalumab",
@@ -70,6 +100,42 @@
 "sourceId": "placera-wire",
 "time": "2026-12-21T06:04:41Z",
 "seen": "2026-12-21T06:05:39Z",
+"companies": [
+"Neobo"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Neobo": 0
+}
+},
+{
+"id": "cff3d879b761",
+"title": "Cereno halverar emissionen och förlänger lånet från Fenja",
+"url": "https://www.placera.se/telegram/cereno-scientific-cereno-halverar-emissionen-och-forlanger-lanet-fran-fenja-20261221",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-21T06:04:10Z",
+"seen": "2026-12-21T06:20:17Z",
+"companies": [
+"Cereno Scientific"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Cereno Scientific": 0
+}
+},
+{
+"id": "7c77f81ae0a2",
+"title": "SÄLJER TRE FASTIGHETER FÖR 88 MLN KR",
+"url": "https://www.placera.se/telegram/neobo-saljer-tre-fastigheter-for-88-mln-kr-20261221",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-21T06:02:28Z",
+"seen": "2026-12-21T06:20:17Z",
 "companies": [
 "Neobo"
 ],
@@ -6903,70 +6969,6 @@
 "effects": {
 "Nvidia": 1
 }
-},
-{
-"id": "bb7a101dbc21",
-"title": "Rheinmetall planerar nytt amerikanskt varv för fregatter",
-"url": "https://www.placera.se/telegram/rheinmetall-rheinmetall-planerar-nytt-amerikanskt-varv-for-fregatter-20261218",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-18T15:18:13Z",
-"seen": "2026-12-18T15:22:47Z",
-"companies": [
-"Rheinmetall"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Rheinmetall": 0
-}
-},
-{
-"id": "b31ef1c18a9f",
-"title": "Källor: USA:s justitiedepartement ville förhöra handelsdepartementets exportchef om Nvidia-smuggling",
-"url": "https://www.placera.se/telegram/nvidia-kallor-usa-s-justitiedepartement-ville-forhora-handelsdepartementets-exportchef-om-nvidia-smuggling-reuters-20261218",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-18T15:16:47Z",
-"seen": "2026-12-18T15:17:54Z",
-"companies": [
-"Nvidia"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Nvidia": 0
-}
-},
-{
-"id": "4d560a0261c5",
-"title": "PM RÄNTOR/VALUTOR KL 16.15",
-"url": "https://www.placera.se/telegram/pm-rantor-valutor-kl-16-15-20261218",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-18T15:15:04Z",
-"seen": "2026-12-18T15:33:14Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {}
-},
-{
-"id": "78a8c6fe0d89",
-"title": "Svenska jätten på rekordnivå – marknaden håller andan",
-"url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1pMGhrZFp5SXlWUmZKQmlSUGkzbXVtSE5BZmdVUDZIekxNTFlLa000bGd1OG5YejhIOEJZUjhCQTRrZmhMUXdkbU82akRpcWt3VTdWQ2JIMFA2MDI2bFVOTU1HOW16Yl9QOW5VRGpOZGRFLXQ4?oc=5",
-"source": "EFN",
-"sourceId": "gnews-market",
-"time": "2026-12-18T15:08:19Z",
-"seen": "2026-12-18T18:38:44Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": 1,
-"effects": {}
 }
 ],
 "ratings": [
@@ -26634,6 +26636,6 @@
 "sell": 0
 }
 },
-"fiAt": "2026-12-21T06:05:39Z",
+"fiAt": "2026-12-21T06:20:17Z",
 "checked": "2026-12-21T06:00:00Z"
 }
