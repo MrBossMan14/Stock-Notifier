@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-21T23:21:08Z",
+"updated": "2026-12-21T23:25:57Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -8,8 +8,8 @@
 "affarsvarlden": "HTTPError: HTTP Error 404: Not Found (https://www.affarsvarlden.se/rss)",
 "borsvarlden": "HTTPError: HTTP Error 404: Not Found (https://borsvarlden.com/feed.xml)",
 "gnews-ratings": "ok 9 from https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-target": "ok 6 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-upgrade": "ok 10 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-target": "HTTPError: HTTP Error 429: Too Many Requests (https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv)",
+"gnews-upgrade": "HTTPError: HTTP Error 429: Too Many Requests (https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv)",
 "gnews-cover": "empty https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-market": "ok 22 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
@@ -56,6 +56,24 @@
 "sourceId": "yahoo",
 "time": "2026-12-21T21:55:48Z",
 "seen": "2026-12-21T22:29:11Z",
+"companies": [
+"Microsoft"
+],
+"kind": "news",
+"cause": "Management change",
+"effect": 0,
+"effects": {
+"Microsoft": 0
+}
+},
+{
+"id": "5fccd07c5c96",
+"title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
+"url": "https://finance.yahoo.com/technology/ai/articles/microsoft-ceo-blasts-ai-labs-215548637.html?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-21T21:55:48Z",
+"seen": "2026-12-21T23:25:57Z",
 "companies": [
 "Microsoft"
 ],
@@ -6981,20 +6999,6 @@
 "effects": {
 "Broadcom": 0
 }
-},
-{
-"id": "937996054877",
-"title": "Espiria Hållbar Framtid ökade 1,3 procent i november - hälsovårdsaktier lyfte medan Alstom föll",
-"url": "https://www.placera.se/telegram/espiria-hallbar-framtid-a-espiria-hallbar-framtid-okade-1-3-procent-i-november-halsovardsaktier-lyfte-medan-alstom-foll-20261221",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-21T09:31:00Z",
-"seen": "2026-12-21T09:34:57Z",
-"companies": [],
-"kind": "news",
-"cause": "Share move",
-"effect": 1,
-"effects": {}
 }
 ],
 "ratings": [
