@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-22T11:32:03Z",
+"updated": "2026-12-22T11:38:01Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -11,13 +11,61 @@
 "gnews-target": "ok 10 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-upgrade": "ok 10 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-cover": "empty https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-market": "ok 34 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-market": "ok 30 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
-"yahoo": "ok 20",
-"fi-insiders": "TimeoutError: The read operation timed out",
-"fi-shorts": "ok 331"
+"yahoo": "ok 20"
 },
 "news": [
+{
+"id": "ea01a10e609a",
+"title": "Oracles datacentersatsning sårbar för OpenAI:s finansiering",
+"url": "https://www.placera.se/telegram/oracle-oracles-datacentersatsning-sarbar-for-openai-s-finansiering-wsj-20261222",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-22T11:36:45Z",
+"seen": "2026-12-22T11:38:01Z",
+"companies": [
+"Oracle"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Oracle": 0
+}
+},
+{
+"id": "838a5ca5064b",
+"title": "Ourlivings Boappa passerar 11 miljoner kronor i ARR och 2 400 kunder",
+"url": "https://www.placera.se/telegram/ourliving-ourlivings-boappa-passerar-11-miljoner-kronor-i-arr-och-2-400-kunder-20261222",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-22T11:33:18Z",
+"seen": "2026-12-22T11:38:01Z",
+"companies": [
+"Compare-IT"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Compare-IT": 0
+}
+},
+{
+"id": "d63da4f74010",
+"title": "Business Sweden-chef ser försvarssektorn som attraktiv för teknikstartups",
+"url": "https://www.placera.se/telegram/business-sweden-chef-ser-forsvarssektorn-som-attraktiv-for-teknikstartups-bn-20261222",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-22T11:32:14Z",
+"seen": "2026-12-22T11:38:01Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {}
+},
 {
 "id": "44d6aaee05ea",
 "title": "Latour tar klivet in på gruvutrustning",
@@ -165,6 +213,38 @@
 "cause": "News",
 "effect": 0,
 "effects": {}
+},
+{
+"id": "ac95d4494b32",
+"title": "Jackpott för Carl Bennet – läkemedelsbolag landar licensavtal",
+"url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQeElnY2FsMXlVSEZiQ1FkbTVFalNndmR2ZFl4bGU5R2d3MUxoZ1pleVQ2NElwNFdUQ3BFdmt2TTdoUmE4Sk41WDd3UDg5N0FXUi1qRU5BdExmZk1LZk55N3RfeDVURjJwc2c3d1RqZDVQbUJodHdPTXBzZHlzREsxeg?oc=5",
+"source": "EFN",
+"sourceId": "gnews-market",
+"time": "2026-12-22T11:23:34Z",
+"seen": "2026-12-22T11:38:01Z",
+"companies": [],
+"kind": "news",
+"cause": "New order",
+"effect": 1,
+"effects": {}
+},
+{
+"id": "db2bad34573a",
+"title": "FÅR ORDER VÄRD 7,4 MLN KR",
+"url": "https://www.placera.se/telegram/safe-at-sea-far-order-vard-7-4-mln-kr-20261222",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-22T11:18:01Z",
+"seen": "2026-12-22T11:38:01Z",
+"companies": [
+"Safe at Sea"
+],
+"kind": "news",
+"cause": "New order",
+"effect": 1,
+"effects": {
+"Safe at Sea": 1
+}
 },
 {
 "id": "bc917febdf80",
@@ -6629,92 +6709,6 @@
 "effect": 0,
 "effects": {
 "Nvidia": 0
-}
-},
-{
-"id": "f895dcd6e78e",
-"title": "Michael Burry Exits Nvidia Completely In Less Than A Week, Re-Shorts Palantir Over ‘Laughable’ Valuation",
-"url": "https://stocktwits.com/news-articles/markets/equity/michael-burry-exits-nvidia-completely-in-less-than-a-week-re-shorts-palantir-over-laughable-valuation/cNdQ8NDRaEl?.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-21T23:26:49Z",
-"seen": "2026-12-21T23:57:50Z",
-"companies": [
-"Nvidia"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Nvidia": 0
-}
-},
-{
-"id": "c432114d4d8f",
-"title": "With Services Growth Slowing, Apple Is Capping Free Siri AI Usage to Push iCloud+ Upgrades. Will It Pay Off?",
-"url": "https://www.fool.com/investing/2026/12/21/with-services-growth-slowing-apple-is-capping-free-siri-ai-usage-to-push-icloud-upgrades-will-it-pay-off/?.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-21T23:20:02Z",
-"seen": "2026-12-21T23:30:47Z",
-"companies": [
-"Apple"
-],
-"kind": "news",
-"cause": "News",
-"effect": 1,
-"effects": {
-"Apple": 1
-}
-},
-{
-"id": "bb08d7f1e4d2",
-"title": "SAS sjätte bäst i världen – men näst sämst när det är jul",
-"url": "https://www.realtid.se/perfectweekend/sas-sjatte-bast-i-varlden-men-nast-samst-nar-det-ar-jul/",
-"source": "Realtid (Finwire)",
-"sourceId": "realtid",
-"time": "2026-12-21T23:16:00Z",
-"seen": "2026-12-21T23:16:09Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {}
-},
-{
-"id": "26a7fe1faa97",
-"title": "Stock Market Today, Dec. 21: Google Parent Alphabet Rises on Praise for Gemini Helium AI Model",
-"url": "https://www.fool.com/coverage/stock-market-today/2026/12/21/stock-market-today-dec-21-google-parent-alphabet-rises-on-praise-for-gemini-helium-ai-model/?.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-21T22:20:15Z",
-"seen": "2026-12-21T23:01:29Z",
-"companies": [
-"Alphabet"
-],
-"kind": "news",
-"cause": "News",
-"effect": 1,
-"effects": {
-"Alphabet": 1
-}
-},
-{
-"id": "894b86fa1a44",
-"title": "Microsoft CEO blasts AI labs for creating a cybersecurity crises —then cashing in on it",
-"url": "https://finance.yahoo.com/technology/ai/articles/microsoft-ceo-blasts-ai-labs-215548637.html?.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-21T21:55:48Z",
-"seen": "2026-12-21T22:29:11Z",
-"companies": [
-"Microsoft"
-],
-"kind": "news",
-"cause": "Management change",
-"effect": 0,
-"effects": {
-"Microsoft": 0
 }
 }
 ],
