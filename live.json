@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-22T15:48:24Z",
+"updated": "2026-12-22T15:53:13Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -11,9 +11,11 @@
 "gnews-target": "ok 8 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-upgrade": "ok 10 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-cover": "empty https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-market": "ok 35 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-market": "ok 33 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
-"yahoo": "ok 19"
+"yahoo": "ok 19",
+"fi-insiders": "TimeoutError: The read operation timed out",
+"fi-shorts": "ok 330"
 },
 "news": [
 {
@@ -55,6 +57,24 @@
 }
 },
 {
+"id": "c8e445e33321",
+"title": "Mitch Gould Brings His Own Brand to the Amazon Category He Helped Build",
+"url": "https://finance.yahoo.com/healthcare/articles/mitch-gould-brings-own-brand-154000898.html?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-22T15:40:00Z",
+"seen": "2026-12-22T15:53:13Z",
+"companies": [
+"Amazon"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Amazon": 0
+}
+},
+{
 "id": "ca126c7f0933",
 "title": "New York-börserna faller under press från halvledaraktier",
 "url": "https://www.placera.se/telegram/new-york-borserna-faller-under-press-fran-halvledaraktier-20261222",
@@ -67,6 +87,24 @@
 "cause": "Share move",
 "effect": -1,
 "effects": {}
+},
+{
+"id": "23c069ba13cc",
+"title": "DOTTERBOLAG FÅR ORDER I TOTALENTREPRENAD VÄRD DRYGT 81 MLN KR",
+"url": "https://www.placera.se/telegram/vimab-dotterbolag-far-order-i-totalentreprenad-vard-drygt-81-mln-kr-20261222",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-22T15:35:17Z",
+"seen": "2026-12-22T15:53:13Z",
+"companies": [
+"Vimab Group"
+],
+"kind": "news",
+"cause": "New order",
+"effect": 1,
+"effects": {
+"Vimab Group": 1
+}
 },
 {
 "id": "b8be1a4fa3b5",
@@ -6817,38 +6855,6 @@
 "cause": "News",
 "effect": 0,
 "effects": {}
-},
-{
-"id": "e6da1191bd89",
-"title": "Fem saker att ha koll på innan börsen öppnar",
-"url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBpd1FKQnJLT0plRDRRZ1E5aGRVemR6QS1FTVk4dTdWSHlmM0Y5cjdub0trSHVrS0Rkei01Z1pyUHVqbTA2NzZSc2Z5MXA3YndSOUFWaUJNS2RxLWVKTWtIVzhaY2RMY1JRY2tYazlPM3g1dGZTX1NGQzlPVFByLUE?oc=5",
-"source": "DI",
-"sourceId": "gnews-market",
-"time": "2026-12-22T07:12:24Z",
-"seen": "2026-12-22T07:15:18Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {}
-},
-{
-"id": "8a38910f754a",
-"title": "Sleep Cycles budkommitté avråder från Audiowells budpliktsbud",
-"url": "https://www.placera.se/telegram/sleep-cycle-sleep-cycles-budkommitte-avrader-fran-audiowells-budpliktsbud-20261222",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-22T07:12:21Z",
-"seen": "2026-12-22T07:15:18Z",
-"companies": [
-"Sleep Cycle"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Sleep Cycle": 0
-}
 }
 ],
 "ratings": [
@@ -21946,6 +21952,20 @@
 }
 ],
 "shorts": {
+"Vicore Pharma": {
+"pct": 6.64,
+"date": "2026-12-21",
+"issuer": "Vicore Pharma Holding AB",
+"prev": 6.62,
+"changed": "2026-12-22"
+},
+"Tobii": {
+"pct": 4.13,
+"date": "2026-12-21",
+"issuer": "Tobii AB",
+"prev": 4.03,
+"changed": "2026-12-22"
+},
 "Sdiptech B": {
 "pct": 0.89,
 "date": "2026-12-21",
@@ -22310,13 +22330,6 @@
 "prev": 1.95,
 "changed": "2026-12-22"
 },
-"Tobii": {
-"pct": 4.03,
-"date": "2026-12-21",
-"issuer": "Tobii AB",
-"prev": 3.93,
-"changed": "2026-12-22"
-},
 "SSAB B": {
 "pct": 2.86,
 "date": "2026-12-21",
@@ -22385,13 +22398,6 @@
 "date": "2026-12-21",
 "issuer": "Swedish Logistic Property AB",
 "prev": 1.08,
-"changed": "2026-12-22"
-},
-"Vicore Pharma": {
-"pct": 6.62,
-"date": "2026-12-21",
-"issuer": "Vicore Pharma Holding AB",
-"prev": 6.52,
 "changed": "2026-12-22"
 },
 "Gruvaktiebolaget Viscaria": {
@@ -24118,6 +24124,22 @@
 }
 },
 "shortChanges": [
+{
+"id": "55c68b76f48f",
+"name": "Tobii",
+"from": 4.03,
+"to": 4.13,
+"date": "2026-12-21",
+"seen": "2026-12-22T15:53:13Z"
+},
+{
+"id": "2ea6bb980231",
+"name": "Vicore Pharma",
+"from": 6.62,
+"to": 6.64,
+"date": "2026-12-21",
+"seen": "2026-12-22T15:53:13Z"
+},
 {
 "id": "68615920333b",
 "name": "Freemelt",
@@ -26501,22 +26523,6 @@
 "to": 0.1,
 "date": "2026-09-09",
 "seen": "2026-12-21T20:05:06Z"
-},
-{
-"id": "a698aa86929d",
-"name": "Investmentaktiebolaget Latour",
-"from": 0.39,
-"to": 0.1,
-"date": "2026-07-13",
-"seen": "2026-12-21T20:05:06Z"
-},
-{
-"id": "66f4afcd2aff",
-"name": "Axichem",
-"from": 0.19,
-"to": 0.23,
-"date": "2026-04-08",
-"seen": "2026-12-21T20:05:06Z"
 }
 ],
 "analystCounts": {
@@ -27141,6 +27147,6 @@
 "sell": 0
 }
 },
-"fiAt": "2026-12-22T15:37:27Z",
+"fiAt": "2026-12-22T15:53:13Z",
 "checked": "2026-12-22T15:00:00Z"
 }
