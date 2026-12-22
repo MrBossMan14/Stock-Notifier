@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-22T15:11:18Z",
+"updated": "2026-12-22T15:37:27Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -7,17 +7,235 @@
 "realtid": "ok 10 from https://www.realtid.se/feed/",
 "affarsvarlden": "HTTPError: HTTP Error 404: Not Found (https://www.affarsvarlden.se/rss)",
 "borsvarlden": "HTTPError: HTTP Error 404: Not Found (https://borsvarlden.com/feed.xml)",
-"gnews-ratings": "ok 10 from https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-ratings": "ok 9 from https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-target": "ok 8 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-upgrade": "ok 10 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-cover": "empty https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-market": "ok 37 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-market": "ok 34 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
-"yahoo": "ok 19",
-"fi-insiders": "ok 50",
-"fi-shorts": "ok 331"
+"yahoo": "ok 20",
+"fi-insiders": "TimeoutError: The read operation timed out",
+"fi-shorts": "ok 330"
 },
 "news": [
+{
+"id": "b4e86d89d97c",
+"title": "Försökte skydda sig mot börsnedgång – förlorade 115 miljarder",
+"url": "https://www.realtid.se/bors-finans/forsokte-skydda-sig-mot-borsnedgang-forlorade-115-miljarder/",
+"source": "Realtid (Finwire)",
+"sourceId": "realtid",
+"time": "2026-12-22T15:32:00Z",
+"seen": "2026-12-22T15:37:27Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": -1,
+"effects": {}
+},
+{
+"id": "3f739f8c70c6",
+"title": "USA viktiga bolag klockan 16.15 - AMD faller 7,7 procent",
+"url": "https://www.placera.se/telegram/usa-viktiga-bolag-klockan-16-15-amd-faller-7-7-procent-20261222",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-22T15:31:42Z",
+"seen": "2026-12-22T15:37:27Z",
+"companies": [],
+"kind": "news",
+"cause": "Share move",
+"effect": -1,
+"effects": {}
+},
+{
+"id": "72fde5f896c7",
+"title": "Bitcoin går mot sämsta kvartalet sedan 2022",
+"url": "https://www.placera.se/telegram/bitcoin-gar-mot-samsta-kvartalet-sedan-2022-20261222",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-22T15:27:33Z",
+"seen": "2026-12-22T15:37:27Z",
+"companies": [],
+"kind": "news",
+"cause": "Quarterly report",
+"effect": 0,
+"effects": {}
+},
+{
+"id": "c557d19d5de8",
+"title": "Xbox drabbat av driftstörningar",
+"url": "https://www.placera.se/telegram/microsoft-xbox-drabbat-av-driftstorningar-20261222",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-22T15:26:12Z",
+"seen": "2026-12-22T15:37:27Z",
+"companies": [
+"Microsoft"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Microsoft": 0
+}
+},
+{
+"id": "2af1ba7b120f",
+"title": "Chubb köper Centralamerikas största privata försäkringsgrupp för 1,2 miljarder dollar",
+"url": "https://www.placera.se/telegram/chubb-chubb-koper-centralamerikas-storsta-privata-forsakringsgrupp-for-1-2-miljarder-dollar-20261222",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-22T15:25:49Z",
+"seen": "2026-12-22T15:37:27Z",
+"companies": [
+"Chubb"
+],
+"kind": "news",
+"cause": "Deal or takeover",
+"effect": 0,
+"effects": {
+"Chubb": 0
+}
+},
+{
+"id": "879c00dcc595",
+"title": "Wendy's köper 163 restauranger från Meritage",
+"url": "https://www.placera.se/telegram/wendy-s-wendy-s-koper-163-restauranger-fran-meritage-20261222",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-22T15:22:30Z",
+"seen": "2026-12-22T15:37:27Z",
+"companies": [
+"Wendys"
+],
+"kind": "news",
+"cause": "Deal or takeover",
+"effect": 0,
+"effects": {
+"Wendys": 0
+}
+},
+{
+"id": "fe1119c8a8ca",
+"title": "Tesla’s EU Registrations Soar 141% In November, But Piper Sandler Cuts Q4 Delivery Forecast On China Weakness",
+"url": "https://stocktwits.com/news-articles/markets/equity/tesla-eu-registrations-soar-in-november-but-piper-sandler-cuts-q4-delivery-forecast-on-china-weakness/cNdhjMWRaIb?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-22T15:21:40Z",
+"seen": "2026-12-22T15:37:27Z",
+"companies": [
+"Tesla"
+],
+"kind": "news",
+"cause": "Quarterly report",
+"effect": -1,
+"effects": {
+"Tesla": -1
+}
+},
+{
+"id": "9d7853e54646",
+"title": "Meta Stock Has Jumped 11% in 7 Trading Days as Regulators Target Its Big AI Bet. Should You Buy Now or Wait?",
+"url": "https://www.fool.com/investing/2026/12/22/meta-stock-has-jumped-11-in-7-trading-days-as-regulators-target-its-big-ai-bet-should-you-buy-now-or-wait/?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-22T15:16:33Z",
+"seen": "2026-12-22T15:37:27Z",
+"companies": [
+"Meta"
+],
+"kind": "news",
+"cause": "Share move",
+"effect": 1,
+"effects": {
+"Meta": 1
+}
+},
+{
+"id": "4d560a0261c5",
+"title": "PM RÄNTOR/VALUTOR KL 16.15",
+"url": "https://www.placera.se/telegram/pm-rantor-valutor-kl-16-15-20261222",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-22T15:15:15Z",
+"seen": "2026-12-22T15:37:27Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {}
+},
+{
+"id": "b11342e0e796",
+"title": "Storpost på 1,77 procent av aktierna i Meko mäklad",
+"url": "https://www.placera.se/telegram/meko-storpost-pa-1-77-procent-av-aktierna-i-meko-maklad-20261222",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-22T15:12:22Z",
+"seen": "2026-12-22T15:37:27Z",
+"companies": [
+"MEKO"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"MEKO": 0
+}
+},
+{
+"id": "80f3272e0c2f",
+"title": "FÅR FÖRETAGSBOT PÅ 5 MLN KR I MÅL OM ARBETSMILJÖBROTT",
+"url": "https://www.placera.se/telegram/ncc-far-foretagsbot-pa-5-mln-kr-i-mal-om-arbetsmiljobrott-20261222",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-22T15:11:00Z",
+"seen": "2026-12-22T15:37:27Z",
+"companies": [
+"NCC B"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"NCC B": 0
+}
+},
+{
+"id": "7f0de33a2de4",
+"title": "Trim Or Add To Your Meta Position Now?",
+"url": "https://www.trefis.com/stock/meta/articles/637484/trim-or-add-to-your-meta-position-now/2026-12-22?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-22T15:10:24Z",
+"seen": "2026-12-22T15:37:27Z",
+"companies": [
+"Meta"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Meta": 0
+}
+},
+{
+"id": "b371f67d64ed",
+"title": "Mobile Energy Storage Systems Market Forecast to Grow from $30.67 Billion (2026) to $56.65 Billion by 2030, Profiling Tesla, BYD, EcoFlow & 17 Other Key Players",
+"url": "https://finance.yahoo.com/energy/articles/mobile-energy-storage-systems-market-151000212.html?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-22T15:10:00Z",
+"seen": "2026-12-22T15:37:27Z",
+"companies": [
+"Tesla"
+],
+"kind": "news",
+"cause": "Outlook",
+"effect": 0,
+"effects": {
+"Tesla": 0
+}
+},
 {
 "id": "6fe5dcc99149",
 "title": "W5 Solutions får följdorder värd cirka 45 miljoner kronor",
@@ -37,6 +255,42 @@
 }
 },
 {
+"id": "fc88083437e5",
+"title": "Jensen Huang’s Year-End Letter Promises Nvidia “Computing in Space.” Here’s What Else He Said",
+"url": "https://247wallst.com/investing/2026/12/22/jensen-huangs-year-end-letter-promises-nvidia-computing-in-space-heres-what-else-he-said/?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-22T15:08:51Z",
+"seen": "2026-12-22T15:37:27Z",
+"companies": [
+"Nvidia"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Nvidia": 0
+}
+},
+{
+"id": "1e1743881024",
+"title": "Energy Storage Systems Market Forecast to Grow from $266.84 Billion (2025) to $533.93 Billion by 2035, Profiling Tesla, CATL, BYD & Other Key Players",
+"url": "https://finance.yahoo.com/energy/articles/energy-storage-systems-market-forecast-150700735.html?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-22T15:07:00Z",
+"seen": "2026-12-22T15:37:27Z",
+"companies": [
+"Tesla"
+],
+"kind": "news",
+"cause": "Outlook",
+"effect": 0,
+"effects": {
+"Tesla": 0
+}
+},
+{
 "id": "eb9c7e8f04fb",
 "title": "Bolagsverket utser ny revisor i Fastator",
 "url": "https://www.placera.se/telegram/fastator-bolagsverket-utser-ny-revisor-i-fastator-20261222",
@@ -52,6 +306,24 @@
 "effect": 0,
 "effects": {
 "Fastator": 0
+}
+},
+{
+"id": "37a01ecbae17",
+"title": "Jensen Huang is \"all in.\" But has Nvidia stock already peaked?",
+"url": "https://finance.yahoo.com/markets/stocks/articles/jensen-huang-nvidia-stock-already-150555213.html?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-22T15:05:55Z",
+"seen": "2026-12-22T15:37:27Z",
+"companies": [
+"Nvidia"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Nvidia": 0
 }
 },
 {
@@ -91,6 +363,24 @@
 }
 },
 {
+"id": "5c32f18a4c83",
+"title": "FÖLJDORDER I POWER VÄRD 45 MLN KR",
+"url": "https://www.placera.se/telegram/w5-solutions-foljdorder-i-power-vard-45-mln-kr-20261222",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-22T15:04:01Z",
+"seen": "2026-12-22T15:37:27Z",
+"companies": [
+"W5 Solutions"
+],
+"kind": "news",
+"cause": "New order",
+"effect": 1,
+"effects": {
+"W5 Solutions": 1
+}
+},
+{
 "id": "96df9ce78bd0",
 "title": "Morgan Stanley Sends Bullish Message for Tesla and SpaceX Investors",
 "url": "https://finance.yahoo.com/markets/stocks/articles/morgan-stanley-sends-bullish-message-150205977.html?.tsrc=rss",
@@ -107,6 +397,20 @@
 "effects": {
 "Tesla": 0
 }
+},
+{
+"id": "4ad2932d1b93",
+"title": "RICHMOND FED INDEX STEG I DECEMBER",
+"url": "https://www.placera.se/telegram/usa-richmond-fed-index-steg-i-december-20261222",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-22T15:01:09Z",
+"seen": "2026-12-22T15:37:27Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {}
 },
 {
 "id": "29f4bc1945eb",
@@ -134,6 +438,20 @@
 "kind": "news",
 "cause": "News",
 "effect": 0,
+"effects": {}
+},
+{
+"id": "f151d1cce913",
+"title": "HUSHÅLLSFÖRTROENDE SJÖNK TILL 92,2 I DECEMBER",
+"url": "https://www.placera.se/telegram/usa-hushallsfortroende-sjonk-till-92-2-i-december-20261222",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-22T15:00:44Z",
+"seen": "2026-12-22T15:37:27Z",
+"companies": [],
+"kind": "news",
+"cause": "Share move",
+"effect": -1,
 "effects": {}
 },
 {
@@ -977,15 +1295,11 @@
 "sourceId": "placera",
 "time": "2026-12-22T13:47:27Z",
 "seen": "2026-12-22T13:50:33Z",
-"companies": [
-"Studsvik"
-],
+"companies": [],
 "kind": "news",
 "cause": "News",
 "effect": 0,
-"effects": {
-"Studsvik": 0
-}
+"effects": {}
 },
 {
 "id": "e35eeb9968ca",
@@ -5171,6 +5485,20 @@
 }
 },
 {
+"id": "daf05bbf91ac",
+"title": "Stockholmsbörsen fortsätter uppåt",
+"url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFAya0NTd2dtWVZLR1RFZVhiclFJRDVIZ0VEbUZ1VGViWGRLNVBkZzRGcmFLWHZiRnNJNmdOUVdiVS13MGxYVlltTlZaeUlUX3I2U2pGU19rVEdWT1RzekFubmxn?oc=5",
+"source": "Svenska Dagbladet",
+"sourceId": "gnews-market",
+"time": "2026-12-22T08:12:17Z",
+"seen": "2026-12-22T15:37:27Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {}
+},
+{
 "id": "7999727425ea",
 "title": "AI-UTVECKLING KAN ORSAKA \"DUBBELSMÄLL\"",
 "url": "https://www.placera.se/telegram/storbritannien-ai-utveckling-kan-orsaka-dubbelsmall-tankesmedja-20261222",
@@ -6523,308 +6851,6 @@
 "effects": {
 "Swedbank A": 0
 }
-},
-{
-"id": "2a543e9bfd8f",
-"title": "Detaljhandelsförsäljningen i Danmark ökade i årstakt i november (uppdatering)",
-"url": "https://www.placera.se/telegram/detaljhandelsforsaljningen-i-danmark-okade-i-arstakt-i-november-uppdatering-20261222",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-22T07:04:19Z",
-"seen": "2026-12-22T07:05:35Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": 1,
-"effects": {}
-},
-{
-"id": "34bc26160c43",
-"title": "Barometerindikatorn i Sverige ökade i december",
-"url": "https://www.placera.se/telegram/barometerindikatorn-i-sverige-okade-i-december-20261222",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-22T07:04:15Z",
-"seen": "2026-12-22T07:05:35Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": 1,
-"effects": {}
-},
-{
-"id": "26b9801c9436",
-"title": "Hushållskonsumtionen i Sverige ökade i årstakt i november (uppdatering)",
-"url": "https://www.placera.se/telegram/hushallskonsumtionen-i-sverige-okade-i-arstakt-i-november-uppdatering-20261222",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-22T07:03:47Z",
-"seen": "2026-12-22T07:05:35Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": 1,
-"effects": {}
-},
-{
-"id": "32ee5af65e9a",
-"title": "Lönerna ökade 3,0 procent i oktober – Medlingsinstitutet",
-"url": "https://www.placera.se/telegram/lonerna-okade-3-0-procent-i-oktober-medlingsinstitutet-20261222",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-22T07:03:28Z",
-"seen": "2026-12-22T07:05:35Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": 1,
-"effects": {}
-},
-{
-"id": "038552e6be4e",
-"title": "Medivir utlicensierar läkemedelskandidat för 397,5 miljoner dollar",
-"url": "https://www.placera.se/telegram/medivir-medivir-utlicensierar-lakemedelskandidat-for-397-5-miljoner-dollar-20261222",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-22T07:03:23Z",
-"seen": "2026-12-22T07:05:35Z",
-"companies": [
-"Medivir"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Medivir": 0
-}
-},
-{
-"id": "5c9a2439153d",
-"title": "Detaljhandelsförsäljningen i Sverige ökade i årstakt i november (uppdatering)",
-"url": "https://www.placera.se/telegram/detaljhandelsforsaljningen-i-sverige-okade-i-arstakt-i-november-uppdatering-20261222",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-22T07:03:04Z",
-"seen": "2026-12-22T07:05:35Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": 1,
-"effects": {}
-},
-{
-"id": "d116b1704dc8",
-"title": "Nvidias VD i julbrevet: Ska jobba hårt för att återvinna förtroendet",
-"url": "https://www.placera.se/nyheter/nvidias-vd-i-julbrevet-ska-jobba-hart-for-att-atervinna-fortroendet-2026-12-22",
-"source": "Placera",
-"sourceId": "placera",
-"time": "2026-12-22T07:03:03Z",
-"seen": "2026-12-22T07:05:35Z",
-"companies": [],
-"kind": "news",
-"cause": "Management change",
-"effect": 0,
-"effects": {}
-},
-{
-"id": "6d0d32b9dfb1",
-"title": "Storbritanniens BNP reviderades ned till 1,8 procent i årstakt i tredje kvartalet, från 1,9",
-"url": "https://www.placera.se/telegram/storbritanniens-bnp-reviderades-ned-till-1-8-procent-i-arstakt-i-tredje-kvartalet-fran-1-9-20261222",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-22T07:01:12Z",
-"seen": "2026-12-22T07:05:35Z",
-"companies": [],
-"kind": "news",
-"cause": "Quarterly report",
-"effect": 0,
-"effects": {}
-},
-{
-"id": "9e54be7dbbf5",
-"title": "Danmarks BNP reviderades upp till 3,3 procent i årstakt i tredje kvartalet, från 3,2",
-"url": "https://www.placera.se/telegram/danmarks-bnp-reviderades-upp-till-3-3-procent-i-arstakt-i-tredje-kvartalet-fran-3-2-20261222",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-22T07:01:09Z",
-"seen": "2026-12-22T07:05:35Z",
-"companies": [],
-"kind": "news",
-"cause": "Quarterly report",
-"effect": 0,
-"effects": {}
-},
-{
-"id": "fb189c5a6c17",
-"title": "Detaljhandelsförsäljningen i Danmark ökade i årstakt i november",
-"url": "https://www.placera.se/telegram/detaljhandelsforsaljningen-i-danmark-okade-i-arstakt-i-november-20261222",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-22T07:00:46Z",
-"seen": "2026-12-22T07:05:35Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": 1,
-"effects": {}
-},
-{
-"id": "6cc059fa2b43",
-"title": "Detaljhandelsförsäljningen i Sverige ökade i årstakt i november",
-"url": "https://www.placera.se/telegram/detaljhandelsforsaljningen-i-sverige-okade-i-arstakt-i-november-20261222",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-22T07:00:35Z",
-"seen": "2026-12-22T07:05:35Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": 1,
-"effects": {}
-},
-{
-"id": "573d0dc8d61f",
-"title": "Hushållskonsumtionen i Sverige ökade i årstakt i november",
-"url": "https://www.placera.se/telegram/hushallskonsumtionen-i-sverige-okade-i-arstakt-i-november-20261222",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-22T07:00:32Z",
-"seen": "2026-12-22T07:05:35Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": 1,
-"effects": {}
-},
-{
-"id": "a18f7aceb94b",
-"title": "Open AI lanserar nytt program – för vissa",
-"url": "https://www.realtid.se/tt-nyhet/open-ai-lanserar-nytt-program-for-vissa/",
-"source": "Realtid (Finwire)",
-"sourceId": "realtid",
-"time": "2026-12-22T07:00:07Z",
-"seen": "2026-12-22T07:05:35Z",
-"companies": [],
-"kind": "news",
-"cause": "Approval or launch",
-"effect": 1,
-"effects": {}
-},
-{
-"id": "58207ab30436",
-"title": "FASTSTÄLLDA EPA27-REGLER GER TYDLIGHET",
-"url": "https://www.placera.se/telegram/lastbilar-faststallda-epa27-regler-ger-tydlighet-citi-20261222",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-22T06:59:12Z",
-"seen": "2026-12-22T07:15:18Z",
-"companies": [
-"Traton",
-"Volvo A"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Traton": 0,
-"Volvo A": 0
-}
-},
-{
-"id": "f793d524e83c",
-"title": "Stockholmsbörsen väntas öppna på små plus trots oro över chipregler",
-"url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPLUlGa1RwNzdWVzQ2M3FQMmtPbWZ1Q09kSzFWU2FndzVFelR3YVpBbkY1N2J0eS1GeFJhTVM1UWlJR3llTzNuMWNiNk9tNkZfZjFqWXRyRmNVd05DalhzT3pyOWxVeVJUVVlicW1ZaGgxaXFrc1ZoeVFvampkUlA2aXJIRGlpY0tRcFBUZjAtQmY5NzhVYWxLM2FsVE9QMGRX?oc=5",
-"source": "https://morgonbladet.se/",
-"sourceId": "gnews-market",
-"time": "2026-12-22T06:58:54Z",
-"seen": "2026-12-22T09:40:44Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": -1,
-"effects": {}
-},
-{
-"id": "9ef293a7a3e5",
-"title": "Nvidias vd lovar att återvinna medarbetarnas förtroende efter turbulensen",
-"url": "https://www.placera.se/telegram/nvidia-nvidias-vd-lovar-att-atervinna-medarbetarnas-fortroende-efter-turbulensen-20261222",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-22T06:57:23Z",
-"seen": "2026-12-22T07:00:32Z",
-"companies": [
-"Nvidia"
-],
-"kind": "news",
-"cause": "Management change",
-"effect": 0,
-"effects": {
-"Nvidia": 0
-}
-},
-{
-"id": "b3caec1f7e42",
-"title": "SEB EQUITIES SÄNKER SIN RIKTKURS TILL 110 KR (150)",
-"url": "https://www.placera.se/telegram/hansa-biopharma-seb-equities-sanker-sin-riktkurs-till-110-kr-150-20261222",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-22T06:55:41Z",
-"seen": "2026-12-22T07:15:18Z",
-"companies": [
-"Hansa Biopharma"
-],
-"kind": "news",
-"cause": "Analyst view",
-"effect": -1,
-"effects": {
-"Hansa Biopharma": -1
-}
-},
-{
-"id": "9b7ecbd6ef0b",
-"title": "USA:s senat godkänner skärpta exportkontroller för AI-chip till Kina",
-"url": "https://www.placera.se/telegram/usa-s-senat-godkanner-skarpta-exportkontroller-for-ai-chip-till-kina-20261222",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-22T06:55:14Z",
-"seen": "2026-12-22T07:00:32Z",
-"companies": [],
-"kind": "news",
-"cause": "Approval or launch",
-"effect": 1,
-"effects": {}
-},
-{
-"id": "915249431fb9",
-"title": "Lutnick: Kinas grepp om kritiska mineraler begränsar USA:s handlingsutrymme",
-"url": "https://www.placera.se/telegram/lutnick-kinas-grepp-om-kritiska-mineraler-begransar-usa-s-handlingsutrymme-wsj-20261222",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-22T06:54:23Z",
-"seen": "2026-12-22T06:55:40Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {}
-},
-{
-"id": "819e250ffeb6",
-"title": "Shift4 lägger uppköpsbud på Westpay på 2 kronor per aktie, budpremie 124 procent",
-"url": "https://www.placera.se/telegram/westpay-shift4-lagger-uppkopsbud-pa-westpay-pa-2-kronor-per-aktie-budpremie-124-procent-20261222",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-22T06:50:59Z",
-"seen": "2026-12-22T06:55:40Z",
-"companies": [
-"Westpay"
-],
-"kind": "news",
-"cause": "Deal or takeover",
-"effect": 0,
-"effects": {
-"Westpay": 0
-}
 }
 ],
 "ratings": [
@@ -6914,7 +6940,7 @@
 "rating": "repeats",
 "target": "332 kr",
 "date": "2026-12-22",
-"summary": "SEB lowered its EQT target to 332 kr from 369 kr but still says buy. The share is at 296 kr, 12% below the target.",
+"summary": "SEB lowered its EQT target to 332 kr from 369 kr but still says buy. The share is at 297 kr, 12% below the target.",
 "source": "Aktiellt",
 "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE82cllIb19EaDdWcXBxa0hHLUczR01hQmctM3RJUjJDS2k5MnFWWXZtaEVya3I1LWUxOHNhcjBJTkctSVhmTUVpaFNBUS1kbG1ISE44R0xrMFJTdlpkWnhV?oc=5"
 },
@@ -6929,7 +6955,7 @@
 "rating": "upgrade",
 "target": "394 kr",
 "date": "2026-12-22",
-"summary": "SEB upgraded Addtech to buy (from hold), target 394 kr (was 340 kr). The share is at 350 kr, 12% below the target.",
+"summary": "SEB upgraded Addtech to buy (from hold), target 394 kr (was 340 kr). The share is at 352 kr, 12% below the target.",
 "source": "Aktiellt",
 "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBjR1pBRThhM205enFLWnhDUnVpcGdLMm9wc1F0YkRyUWdhMnB2RlhhVTVoVkZJU1A2MGFhOFQwZlg2WXM3UXhPemVVMENJbFIwWjBwZTQ3bDJBeVZfUzJN?oc=5"
 },
@@ -9750,10 +9776,10 @@
 ],
 "since": "2026-12-21",
 "expires": "2027-01-04",
-"price": 350.4,
+"price": 352.4,
 "currency": "SEK",
 "avgTarget": 405.67,
-"upside": 15.8
+"upside": 15.1
 },
 {
 "name": "Airbnb",
@@ -9764,10 +9790,10 @@
 ],
 "since": "2026-12-11",
 "expires": "2026-12-25",
-"price": 185.24,
+"price": 183.79,
 "currency": "USD",
 "avgTarget": 220.0,
-"upside": 18.8
+"upside": 19.7
 },
 {
 "name": "Assa Abloy B",
@@ -9778,10 +9804,10 @@
 ],
 "since": "2026-12-17",
 "expires": "2026-12-29",
-"price": 395.8,
+"price": 397.4,
 "currency": "SEK",
 "avgTarget": 453.5,
-"upside": 14.6
+"upside": 14.1
 },
 {
 "name": "AstraZeneca",
@@ -9792,7 +9818,7 @@
 ],
 "since": "2026-12-16",
 "expires": "2026-12-24",
-"price": 1831.5,
+"price": 1842.0,
 "currency": "SEK"
 },
 {
@@ -9805,10 +9831,10 @@
 ],
 "since": "2026-12-16",
 "expires": "2026-12-30",
-"price": 361.5,
+"price": 360.5,
 "currency": "SEK",
 "avgTarget": 386.67,
-"upside": 7.0
+"upside": 7.3
 },
 {
 "name": "Beijer Ref B",
@@ -9820,10 +9846,10 @@
 ],
 "since": "2026-12-15",
 "expires": "2026-12-29",
-"price": 177.2,
+"price": 177.7,
 "currency": "SEK",
 "avgTarget": 196.67,
-"upside": 11.0
+"upside": 10.7
 },
 {
 "name": "Carlsberg B",
@@ -9834,10 +9860,10 @@
 ],
 "since": "2026-12-14",
 "expires": "2026-12-23",
-"price": 1017.5,
+"price": 1018.5,
 "currency": "DKK",
 "avgTarget": 1185.0,
-"upside": 16.5
+"upside": 16.3
 },
 {
 "name": "HMS Networks",
@@ -9858,10 +9884,10 @@
 ],
 "since": "2026-12-18",
 "expires": "2027-01-01",
-"price": 46.34,
+"price": 46.48,
 "currency": "SEK",
 "avgTarget": 50.5,
-"upside": 9.0
+"upside": 8.6
 },
 {
 "name": "OEM International",
@@ -9882,10 +9908,10 @@
 ],
 "since": "2026-12-11",
 "expires": "2026-12-25",
-"price": 76.71,
+"price": 77.61,
 "currency": "USD",
 "avgTarget": 83.0,
-"upside": 8.2
+"upside": 6.9
 },
 {
 "name": "SSAB A",
@@ -9897,10 +9923,10 @@
 ],
 "since": "2026-12-17",
 "expires": "2026-12-31",
-"price": 94.3,
+"price": 94.8,
 "currency": "SEK",
 "avgTarget": 125.67,
-"upside": 33.3
+"upside": 32.6
 },
 {
 "name": "Sandvik",
@@ -9911,10 +9937,10 @@
 ],
 "since": "2026-12-17",
 "expires": "2026-12-29",
-"price": 344.7,
+"price": 345.9,
 "currency": "SEK",
 "avgTarget": 422.5,
-"upside": 22.6
+"upside": 22.1
 },
 {
 "name": "Swedbank A",
@@ -9925,10 +9951,10 @@
 ],
 "since": "2026-12-18",
 "expires": "2026-12-30",
-"price": 393.0,
+"price": 394.1,
 "currency": "SEK",
 "avgTarget": 467.5,
-"upside": 19.0
+"upside": 18.6
 },
 {
 "name": "Systemair",
@@ -21922,6 +21948,27 @@
 }
 ],
 "shorts": {
+"Sdiptech B": {
+"pct": 0.89,
+"date": "2026-12-21",
+"issuer": "Sdiptech AB (publ)",
+"prev": 0.79,
+"changed": "2026-12-22"
+},
+"SBB B": {
+"pct": 13.53,
+"date": "2026-12-21",
+"issuer": "Samhällsbyggnadsbolaget i Norden AB",
+"prev": 13.52,
+"changed": "2026-12-22"
+},
+"Freemelt": {
+"pct": 0.63,
+"date": "2026-12-14",
+"issuer": "Freemelt Holding AB (publ)",
+"prev": 0.83,
+"changed": "2026-12-22"
+},
 "Minesto": {
 "pct": 5.06,
 "date": "2026-12-21",
@@ -21934,13 +21981,6 @@
 "date": "2026-12-21",
 "issuer": "BONESUPPORT HOLDING AB",
 "prev": 3.67,
-"changed": "2026-12-22"
-},
-"Freemelt": {
-"pct": 0.83,
-"date": "2026-12-18",
-"issuer": "Freemelt Holding AB (publ)",
-"prev": 0.95,
 "changed": "2026-12-22"
 },
 "Neobo Fastigheter": {
@@ -22109,13 +22149,6 @@
 "date": "2026-12-21",
 "issuer": "Addtech AB",
 "prev": 2.51,
-"changed": "2026-12-22"
-},
-"SBB B": {
-"pct": 13.52,
-"date": "2026-12-21",
-"issuer": "Samhällsbyggnadsbolaget i Norden AB",
-"prev": 13.71,
 "changed": "2026-12-22"
 },
 "Boliden": {
@@ -23101,13 +23134,6 @@
 "prev": 0.19,
 "changed": "2026-12-21"
 },
-"Sdiptech B": {
-"pct": 0.79,
-"date": "2026-12-15",
-"issuer": "Sdiptech AB (publ)",
-"prev": 1.95,
-"changed": "2026-12-21"
-},
 "Fasadgruppen": {
 "pct": 1.09,
 "date": "2026-12-15",
@@ -23751,13 +23777,6 @@
 "prev": 1.59,
 "changed": "2026-12-21"
 },
-"Axichem": {
-"pct": 0.23,
-"date": "2026-04-08",
-"issuer": "aXichem AB (publ)",
-"prev": 0.19,
-"changed": "2026-12-21"
-},
 "Nordic Iron Ore": {
 "pct": 0.31,
 "date": "2026-10-02",
@@ -24101,6 +24120,30 @@
 }
 },
 "shortChanges": [
+{
+"id": "68615920333b",
+"name": "Freemelt",
+"from": 0.83,
+"to": 0.63,
+"date": "2026-12-14",
+"seen": "2026-12-22T15:37:27Z"
+},
+{
+"id": "59f7f7406866",
+"name": "SBB B",
+"from": 13.52,
+"to": 13.53,
+"date": "2026-12-21",
+"seen": "2026-12-22T15:37:27Z"
+},
+{
+"id": "50de5ae35f24",
+"name": "Sdiptech B",
+"from": 0.79,
+"to": 0.89,
+"date": "2026-12-21",
+"seen": "2026-12-22T15:37:27Z"
+},
 {
 "id": "5a4ef1f84701",
 "name": "Fasadgruppen",
@@ -26476,30 +26519,6 @@
 "to": 0.23,
 "date": "2026-04-08",
 "seen": "2026-12-21T20:05:06Z"
-},
-{
-"id": "27f4af331584",
-"name": "Peab B",
-"from": 1.59,
-"to": 0.11,
-"date": "2020-04-13",
-"seen": "2026-12-21T20:05:06Z"
-},
-{
-"id": "12b279e6964d",
-"name": "Garo",
-"from": 0.69,
-"to": 0.78,
-"date": "2026-10-22",
-"seen": "2026-12-21T20:05:06Z"
-},
-{
-"id": "087f350089ed",
-"name": "Rottneros",
-"from": 0.19,
-"to": 0.1,
-"date": "2026-11-06",
-"seen": "2026-12-21T20:05:06Z"
 }
 ],
 "analystCounts": {
@@ -27124,6 +27143,6 @@
 "sell": 0
 }
 },
-"fiAt": "2026-12-22T15:11:18Z",
+"fiAt": "2026-12-22T15:37:27Z",
 "checked": "2026-12-22T15:00:00Z"
 }
