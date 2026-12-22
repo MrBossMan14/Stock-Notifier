@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-22T13:56:37Z",
+"updated": "2026-12-22T14:01:29Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -8,14 +8,28 @@
 "affarsvarlden": "HTTPError: HTTP Error 404: Not Found (https://www.affarsvarlden.se/rss)",
 "borsvarlden": "HTTPError: HTTP Error 404: Not Found (https://borsvarlden.com/feed.xml)",
 "gnews-ratings": "ok 8 from https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-target": "ok 9 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-target": "HTTPError: HTTP Error 429: Too Many Requests (https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv)",
 "gnews-upgrade": "ok 10 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-cover": "empty https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-market": "ok 35 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-market": "HTTPError: HTTP Error 429: Too Many Requests (https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv)",
 "placera-wire": "ok 50 from page",
 "yahoo": "ok 19"
 },
 "news": [
+{
+"id": "e0a06fd7c26d",
+"title": "Kalender onsdag 23 december",
+"url": "https://www.placera.se/telegram/kalender-onsdag-23-december-20261222",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-22T14:01:00Z",
+"seen": "2026-12-22T14:01:29Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {}
+},
 {
 "id": "e29e41590f19",
 "title": "Amerikanska detaljhandeln (Redbook) steg 11,6 procent i årstakt senaste rapportveckan",
@@ -29,6 +43,24 @@
 "cause": "Quarterly report",
 "effect": 0,
 "effects": {}
+},
+{
+"id": "1ec7be1dded8",
+"title": "Nvidia stock sinks, leading the chip sector lower as export bill heads to Trump's desk",
+"url": "https://finance.yahoo.com/markets/article/nvidia-stock-leads-chip-sector-lower-as-house-passes-export-bill-135500219.html?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-22T13:55:00Z",
+"seen": "2026-12-22T14:01:29Z",
+"companies": [
+"Nvidia"
+],
+"kind": "news",
+"cause": "News",
+"effect": -1,
+"effects": {
+"Nvidia": -1
+}
 },
 {
 "id": "9d8055317027",
@@ -163,6 +195,34 @@
 "Handelsbanken A": 0,
 "Cellavision": 0
 }
+},
+{
+"id": "8654ccb3f473",
+"title": "PM I FOKUS ONSDAG 23 DECEMBER",
+"url": "https://www.placera.se/telegram/pm-i-fokus-onsdag-23-december-20261222",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-22T13:41:33Z",
+"seen": "2026-12-22T14:01:29Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {}
+},
+{
+"id": "04ba58e955aa",
+"title": "PM I FOKUS 22 DECEMBER-5 JANUARI",
+"url": "https://www.placera.se/telegram/pm-i-fokus-22-december-5-januari-20261222",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-22T13:41:16Z",
+"seen": "2026-12-22T14:01:29Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {}
 },
 {
 "id": "aeb3e9a2c1b1",
@@ -6698,70 +6758,6 @@
 "effects": {
 "Skanska B": 0
 }
-},
-{
-"id": "28327dda29b1",
-"title": "SÄLJER FASTIGHETER FÖR 270 MLN KR, KÖPER FÖR 555 MLN KR",
-"url": "https://www.placera.se/telegram/altra-fastigheter-saljer-fastigheter-for-270-mln-kr-koper-for-555-mln-kr-20261222",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-22T06:03:59Z",
-"seen": "2026-12-22T06:45:42Z",
-"companies": [
-"Altra Fastigheter"
-],
-"kind": "news",
-"cause": "Deal or takeover",
-"effect": 0,
-"effects": {
-"Altra Fastigheter": 0
-}
-},
-{
-"id": "28e9a2dc48e9",
-"title": "Sivers Semiconductors får första order från WT Microelectronics värd 5,8 miljoner dollar",
-"url": "https://www.placera.se/telegram/sivers-semiconductors-sivers-semiconductors-far-forsta-order-fran-wt-microelectronics-vard-5-8-miljoner-dollar-20261222",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-22T06:03:55Z",
-"seen": "2026-12-22T06:05:13Z",
-"companies": [
-"Sivers Semiconductors"
-],
-"kind": "news",
-"cause": "New order",
-"effect": 1,
-"effects": {
-"Sivers Semiconductors": 1
-}
-},
-{
-"id": "874c093c0cf9",
-"title": "ANTHROPIC SER SJÄLVUTVECKLANDE AI INOM SEX MÅNADER",
-"url": "https://www.placera.se/telegram/ai-anthropic-ser-sjalvutvecklande-ai-inom-sex-manader-ft-20261222",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-22T06:03:21Z",
-"seen": "2026-12-22T06:45:42Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {}
-},
-{
-"id": "3ae199e0e1d5",
-"title": "Producentpriserna i Finland ökade i årstakt i november",
-"url": "https://www.placera.se/telegram/producentpriserna-i-finland-okade-i-arstakt-i-november-20261222",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-22T06:00:35Z",
-"seen": "2026-12-22T06:05:13Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": 1,
-"effects": {}
 }
 ],
 "ratings": [
@@ -26960,5 +26956,5 @@
 }
 },
 "fiAt": "2026-12-22T13:50:33Z",
-"checked": "2026-12-22T13:00:00Z"
+"checked": "2026-12-22T14:00:00Z"
 }
