@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-22T09:05:21Z",
+"updated": "2026-12-22T09:10:13Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -7,15 +7,51 @@
 "realtid": "ok 10 from https://www.realtid.se/feed/",
 "affarsvarlden": "HTTPError: HTTP Error 404: Not Found (https://www.affarsvarlden.se/rss)",
 "borsvarlden": "HTTPError: HTTP Error 404: Not Found (https://borsvarlden.com/feed.xml)",
-"gnews-ratings": "ok 9 from https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-target": "ok 7 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-ratings": "ok 8 from https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-target": "ok 8 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-upgrade": "ok 10 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-cover": "empty https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-market": "ok 29 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-market": "ok 28 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
-"yahoo": "ok 19"
+"yahoo": "ok 18"
 },
 "news": [
+{
+"id": "a3e74e221fa2",
+"title": "Micron-aktien pressas igen när analytiker sänker riktkursen med 300 dollar",
+"url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPX09CZ01sVXFzWUk5eE1NU2dHY1cwZVBncHhIN0RkN0NtNWpmSVhoN28yUEZkbThTZzVuYWRrdlZmTnNqOHh2aTFLU1hyWFFKQXJNNFFxZV9QMFBoRDFDNU1yOThTTXRVc1ROQzFwcEtKSUdSbGU1c01WaThPdWpYRWMxa3ZVbXlaM2x3Ukg5NXdTQTA1ZEEwWEd6ajFBejdUcWZWU08zMGh3ZE5aN3Q1MXVVQk1yVHc?oc=5",
+"source": "Invezz",
+"sourceId": "gnews-ratings",
+"time": "2026-12-22T09:07:28Z",
+"seen": "2026-12-22T09:10:13Z",
+"companies": [
+"Micron"
+],
+"kind": "news",
+"cause": "Analyst view",
+"effect": -1,
+"effects": {
+"Micron": -1
+}
+},
+{
+"id": "29a28e4dcf65",
+"title": "Svevik Industris vd och finanschef utnyttjar optioner för att teckna aktier",
+"url": "https://www.placera.se/telegram/svevik-industri-svevik-industris-vd-och-finanschef-utnyttjar-optioner-for-att-teckna-aktier-20261222",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-22T09:06:25Z",
+"seen": "2026-12-22T09:10:13Z",
+"companies": [
+"Svevik Industri"
+],
+"kind": "news",
+"cause": "Management change",
+"effect": 0,
+"effects": {
+"Svevik Industri": 0
+}
+},
 {
 "id": "1fb1a0bdbbb7",
 "title": "Producentpriserna i Italien ökade i årstakt i november",
@@ -81,6 +117,20 @@
 "effects": {}
 },
 {
+"id": "6b6129451bb4",
+"title": "ECB varnar bankkunder för fler avbrott: ”Måste vänja sig”",
+"url": "https://www.realtid.se/bors-finans/bank-fintech/ecb-varnar-bankkunder-for-fler-avbrott-maste-vanja-sig/",
+"source": "Realtid (Finwire)",
+"sourceId": "realtid",
+"time": "2026-12-22T08:58:41Z",
+"seen": "2026-12-22T09:10:13Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": -1,
+"effects": {}
+},
+{
 "id": "7698aaf40d65",
 "title": "Radiant World pekar ut Glencore i misstänkt miljardbedrägeri – BN",
 "url": "https://www.placera.se/telegram/glencore-radiant-world-pekar-ut-glencore-i-misstankt-miljardbedrageri-bn-20261222",
@@ -97,6 +147,34 @@
 "effects": {
 "Glencore plc": 0
 }
+},
+{
+"id": "06c5e07a7e62",
+"title": "KRÄVER NY EUROPEISK SÄKERHETSORDNING FÖR GARANTIER TILL UKRAINA",
+"url": "https://www.placera.se/telegram/usa-kraver-ny-europeisk-sakerhetsordning-for-garantier-till-ukraina-20261222",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-22T08:52:21Z",
+"seen": "2026-12-22T09:10:13Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {}
+},
+{
+"id": "d41975060e18",
+"title": "MINSKAD SANNOLIKHET FÖR HÖJNING I NÄRTID",
+"url": "https://www.placera.se/telegram/rb-minskad-sannolikhet-for-hojning-i-nartid-bunge-20261222",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-22T08:50:13Z",
+"seen": "2026-12-22T09:10:13Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": 1,
+"effects": {}
 },
 {
 "id": "4fe5ed2e12ad",
@@ -1060,15 +1138,13 @@
 "time": "2026-12-22T07:52:00Z",
 "seen": "2026-12-22T07:56:03Z",
 "companies": [
-"Volvo A",
-"Volvo Car B"
+"Volvo A"
 ],
 "kind": "news",
 "cause": "Analyst view",
 "effect": -1,
 "effects": {
-"Volvo A": 0,
-"Volvo Car B": 0
+"Volvo A": 0
 }
 },
 {
@@ -6776,92 +6852,6 @@
 "effect": 0,
 "effects": {
 "Egetis Therapeutics": 0
-}
-},
-{
-"id": "af6d5fcaa470",
-"title": "Amazon opens storefront to AI assistant Instinct in notable strategic shift",
-"url": "https://finance.yahoo.com/technology/ai/articles/amazon-opens-storefront-ai-assistant-161827088.html?.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-21T16:18:27Z",
-"seen": "2026-12-21T16:36:29Z",
-"companies": [
-"Amazon"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Amazon": 0
-}
-},
-{
-"id": "e8b88c2a8f93",
-"title": "Lagercrantz förvärvar norsk automationsleverantör",
-"url": "https://www.placera.se/telegram/lagercrantz-group-lagercrantz-forvarvar-norsk-automationsleverantor-20261221",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-21T16:17:19Z",
-"seen": "2026-12-21T16:36:29Z",
-"companies": [
-"Lagercrantz B"
-],
-"kind": "news",
-"cause": "Deal or takeover",
-"effect": 0,
-"effects": {
-"Lagercrantz B": 0
-}
-},
-{
-"id": "7593f4cf9326",
-"title": "Västerländska lyxmärken får stryk i Kina – inhemska märken ökar",
-"url": "https://www.realtid.se/bors-finans/vasterlandska-lyxmarken-far-stryk-i-kina-inhemska-marken-okar/",
-"source": "Realtid (Finwire)",
-"sourceId": "realtid",
-"time": "2026-12-21T16:17:00Z",
-"seen": "2026-12-21T16:36:29Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": 1,
-"effects": {}
-},
-{
-"id": "57c0ae393a0f",
-"title": "Sony drar tillbaka förslag om att köpa Tamron",
-"url": "https://www.placera.se/telegram/sony-drar-tillbaka-forslag-om-att-kopa-tamron-nikkei-20261221",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-21T16:12:33Z",
-"seen": "2026-12-21T16:36:29Z",
-"companies": [
-"Sony"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Sony": 0
-}
-},
-{
-"id": "c32f1beb3e7c",
-"title": "Amazon's $300 Billion Anthropic Stake Now Swings Its Profit",
-"url": "https://www.trefis.com/stock/amzn/articles/637132/amazon-s-300-billion-anthropic-stake-now-swings-its-profit/2026-12-21?.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-21T16:10:04Z",
-"seen": "2026-12-21T16:36:29Z",
-"companies": [
-"Amazon"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Amazon": 0
 }
 }
 ],
