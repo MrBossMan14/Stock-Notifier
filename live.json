@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-22T21:45:54Z",
+"updated": "2026-12-22T21:55:38Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -11,9 +11,11 @@
 "gnews-target": "ok 8 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-upgrade": "ok 9 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-cover": "ok 1 from https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-market": "HTTPError: HTTP Error 429: Too Many Requests (https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv)",
+"gnews-market": "ok 33 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
-"yahoo": "ok 20"
+"yahoo": "ok 20",
+"fi-insiders": "ok 50",
+"fi-shorts": "ok 328"
 },
 "news": [
 {
@@ -845,13 +847,43 @@
 "time": "2026-12-22T18:37:07Z",
 "seen": "2026-12-22T18:54:47Z",
 "companies": [
-"Qualcomm"
+"Meta Platforms",
+"Merck \\u0026 Co",
+"Microsoft",
+"Chevron",
+"Qualcomm",
+"Nvidia",
+"Alphabet",
+"Alphabet Pref A",
+"AMD",
+"Walmart",
+"Chevron Corp.",
+"Amazon",
+"Apple",
+"Arm Holdings",
+"Alphabet Pref B",
+"Intel"
 ],
 "kind": "news",
 "cause": "News",
 "effect": 0,
 "effects": {
-"Qualcomm": 0
+"Meta Platforms": 0,
+"Merck \\u0026 Co": 0,
+"Microsoft": 0,
+"Chevron": 0,
+"Qualcomm": 0,
+"Nvidia": 0,
+"Alphabet": 0,
+"Alphabet Pref A": 0,
+"AMD": 0,
+"Walmart": 0,
+"Chevron Corp.": 0,
+"Amazon": 0,
+"Apple": 0,
+"Arm Holdings": 0,
+"Alphabet Pref B": 0,
+"Intel": 0
 }
 },
 {
@@ -1026,11 +1058,15 @@
 "sourceId": "placera-wire",
 "time": "2026-12-22T17:52:46Z",
 "seen": "2026-12-22T18:34:46Z",
-"companies": [],
+"companies": [
+"Nibe B"
+],
 "kind": "news",
 "cause": "Management change",
 "effect": 0,
-"effects": {}
+"effects": {
+"Nibe B": 0
+}
 },
 {
 "id": "d934409ffb7e",
@@ -1250,11 +1286,15 @@
 "sourceId": "placera-wire",
 "time": "2026-12-22T17:19:08Z",
 "seen": "2026-12-22T17:39:03Z",
-"companies": [],
+"companies": [
+"Nvidia"
+],
 "kind": "news",
 "cause": "Outlook",
 "effect": -1,
-"effects": {}
+"effects": {
+"Nvidia": -1
+}
 },
 {
 "id": "9b736c846fa1",
@@ -1300,11 +1340,15 @@
 "sourceId": "placera-wire",
 "time": "2026-12-22T17:16:30Z",
 "seen": "2026-12-22T17:33:54Z",
-"companies": [],
+"companies": [
+"Nvidia"
+],
 "kind": "news",
 "cause": "Outlook",
 "effect": -1,
-"effects": {}
+"effects": {
+"Nvidia": -1
+}
 },
 {
 "id": "f2dda801f76c",
@@ -1632,10 +1676,12 @@
 "STMicroelectronics N.V. ADR",
 "BMW",
 "Infineon Technologies",
+"ASML Holding",
 "Deutsche Bank",
 "Societe Generale",
 "Stellantis",
 "STMicroelectronics",
+"ASML HOLDING",
 "Mercedes-Benz"
 ],
 "kind": "news",
@@ -1645,10 +1691,12 @@
 "STMicroelectronics N.V. ADR": -1,
 "BMW": -1,
 "Infineon Technologies": -1,
+"ASML Holding": -1,
 "Deutsche Bank": -1,
 "Societe Generale": -1,
 "Stellantis": -1,
 "STMicroelectronics": -1,
+"ASML HOLDING": -1,
 "Mercedes-Benz": -1
 }
 },
@@ -1935,6 +1983,8 @@
 "seen": "2026-12-22T16:38:25Z",
 "companies": [
 "Alphabet",
+"Alphabet Pref B",
+"Alphabet Pref A",
 "General Motors"
 ],
 "kind": "news",
@@ -1942,6 +1992,8 @@
 "effect": 0,
 "effects": {
 "Alphabet": 0,
+"Alphabet Pref B": 0,
+"Alphabet Pref A": 0,
 "General Motors": 0
 }
 },
@@ -2391,11 +2443,15 @@
 "sourceId": "placera-wire",
 "time": "2026-12-22T15:26:12Z",
 "seen": "2026-12-22T15:37:27Z",
-"companies": [],
+"companies": [
+"Microsoft"
+],
 "kind": "news",
 "cause": "News",
 "effect": 0,
-"effects": {}
+"effects": {
+"Microsoft": 0
+}
 },
 {
 "id": "2af1ba7b120f",
@@ -2735,11 +2791,15 @@
 "sourceId": "placera-wire",
 "time": "2026-12-22T15:04:01Z",
 "seen": "2026-12-22T15:37:27Z",
-"companies": [],
+"companies": [
+"W5 Solutions"
+],
 "kind": "news",
 "cause": "New order",
 "effect": 1,
-"effects": {}
+"effects": {
+"W5 Solutions": 1
+}
 },
 {
 "id": "f5e9c08469ec",
@@ -24162,11 +24222,6 @@
 "prev": 0.14,
 "changed": "2026-12-21"
 },
-"Isr Immune System Regulation": {
-"pct": 0.43,
-"date": "2022-08-29",
-"issuer": "ISR Immune System Regulation Holding AB (publ)"
-},
 "Kancera": {
 "pct": 0.19,
 "date": "2021-03-03",
@@ -27371,6 +27426,6 @@
 "sell": 0
 }
 },
-"fiAt": "2026-12-22T21:40:50Z",
+"fiAt": "2026-12-22T21:55:38Z",
 "checked": "2026-12-22T21:00:00Z"
 }
