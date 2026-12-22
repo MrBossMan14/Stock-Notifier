@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-22T09:40:44Z",
+"updated": "2026-12-22T09:46:12Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -13,11 +13,23 @@
 "gnews-cover": "empty https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-market": "ok 29 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
-"yahoo": "ok 18",
-"fi-insiders": "ok 50",
-"fi-shorts": "ok 331"
+"yahoo": "ok 18"
 },
 "news": [
+{
+"id": "d7aa967c9252",
+"title": "Antalet pågående inkassoärenden minskar för tredje månaden i rad",
+"url": "https://www.placera.se/telegram/antalet-pagaende-inkassoarenden-minskar-for-tredje-manaden-i-rad-svensk-inkasso-20261222",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-22T09:43:43Z",
+"seen": "2026-12-22T09:46:12Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": -1,
+"effects": {}
+},
 {
 "id": "2f00c753effd",
 "title": "Safran förvärvar Triumph Geared Solutions för 570 miljoner dollar",
@@ -177,6 +189,20 @@
 "effects": {
 "Amphenol": 0
 }
+},
+{
+"id": "423270fb5d12",
+"title": "BITCOIN MOT VÄRSTA KVARTALET PÅ FYRA ÅR",
+"url": "https://www.placera.se/telegram/kryptovalutor-bitcoin-mot-varsta-kvartalet-pa-fyra-ar-20261222",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-22T09:30:29Z",
+"seen": "2026-12-22T09:46:12Z",
+"companies": [],
+"kind": "news",
+"cause": "Quarterly report",
+"effect": 0,
+"effects": {}
 },
 {
 "id": "cf0cec6266c4",
@@ -606,11 +632,17 @@
 "sourceId": "placera-wire",
 "time": "2026-12-22T09:06:16Z",
 "seen": "2026-12-22T09:40:44Z",
-"companies": [],
+"companies": [
+"ASML Holding",
+"ASML HOLDING"
+],
 "kind": "news",
 "cause": "News",
 "effect": 0,
-"effects": {}
+"effects": {
+"ASML Holding": 0,
+"ASML HOLDING": 0
+}
 },
 {
 "id": "1fb1a0bdbbb7",
@@ -634,11 +666,15 @@
 "sourceId": "placera-wire",
 "time": "2026-12-22T09:02:09Z",
 "seen": "2026-12-22T09:05:21Z",
-"companies": [],
+"companies": [
+"BMW"
+],
 "kind": "news",
 "cause": "News",
 "effect": 0,
-"effects": {}
+"effects": {
+"BMW": 0
+}
 },
 {
 "id": "463e193a20d7",
@@ -847,9 +883,11 @@
 "AstraZeneca",
 "Purefun Group",
 "Volvo A",
+"ASML HOLDING",
 "Sivers Semiconductors",
 "Medivir",
-"Viscaria"
+"Viscaria",
+"ASML Holding"
 ],
 "kind": "news",
 "cause": "New order",
@@ -863,9 +901,11 @@
 "AstraZeneca": 1,
 "Purefun Group": 1,
 "Volvo A": 1,
+"ASML HOLDING": 1,
 "Sivers Semiconductors": 1,
 "Medivir": 1,
-"Viscaria": 1
+"Viscaria": 1,
+"ASML Holding": 1
 }
 },
 {
@@ -1029,14 +1069,32 @@
 "time": "2026-12-22T08:35:02Z",
 "seen": "2026-12-22T08:45:13Z",
 "companies": [
-"ASML"
+"ASML",
+"ASML Holding",
+"ASML HOLDING"
 ],
 "kind": "news",
 "cause": "News",
 "effect": -1,
 "effects": {
-"ASML": -1
+"ASML": -1,
+"ASML Holding": -1,
+"ASML HOLDING": -1
 }
+},
+{
+"id": "2309cb0d7033",
+"title": "Tomterallyt är mer än en börsmyt: ”Slår slumpen”",
+"url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBORUlLemVyRUs4OGtQSHNTYllLYkoyU3k3ZUZDS1hMOW41UnhNbG1kRXdUOXVXb29CMWUzR01ieGpLaTB2UFdiYTRlSU9GV0FoeTJ0R1pQUXlkY0l1NTFXMHFZdTVZWTkxeGJNWg?oc=5",
+"source": "EFN",
+"sourceId": "gnews-market",
+"time": "2026-12-22T08:33:33Z",
+"seen": "2026-12-22T09:46:12Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": -1,
+"effects": {}
 },
 {
 "id": "474561ad0f1a",
@@ -4479,7 +4537,7 @@
 "companies": [
 "EQT"
 ],
-"summary": "SEB lowered its EQT target to 332 kr from 369 kr but still says buy. The share is at 299 kr, 11% below the target.",
+"summary": "SEB lowered its EQT target to 332 kr from 369 kr but still says buy. The share is at 298 kr, 11% below the target.",
 "kind": "rating",
 "cause": "Analyst rating",
 "effect": -1,
@@ -4530,7 +4588,7 @@
 "companies": [
 "Addtech B"
 ],
-"summary": "SEB upgraded Addtech to buy (from hold), target 394 kr (was 340 kr). The share is at 351 kr, 12% below the target.",
+"summary": "SEB upgraded Addtech to buy (from hold), target 394 kr (was 340 kr). The share is at 352 kr, 12% below the target.",
 "kind": "rating",
 "cause": "Analyst rating",
 "effect": 1,
@@ -5430,6 +5488,24 @@
 "effects": {}
 },
 {
+"id": "c65e51482ef0",
+"title": "Stockholmsbörsen på plus – Saab i topp",
+"url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1YWkFSZy1QZHpDaXZOVnNHMlI5b3N1ano4c2tDa3Q2bDZfUUl6NGFiTDFSTVNPcFI3TFFiTUJZRy1wdnRGc0ZfRk5TVnVCSkYwTlZIUzBQMjhRcHB4YUxtWg?oc=5",
+"source": "EFN",
+"sourceId": "gnews-market",
+"time": "2026-12-21T21:43:32Z",
+"seen": "2026-12-22T09:46:12Z",
+"companies": [
+"Saab B"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Saab B": 0
+}
+},
+{
 "id": "e40624740222",
 "title": "AI-RELATERAD UPPLÅNING VÄNTAS ÖKA KRAFTIGT 2027 – JPMORGAN",
 "url": "https://www.placera.se/telegram/krediter-ai-relaterad-upplaning-vantas-oka-kraftigt-2027-jpmorgan-20261221",
@@ -6108,6 +6184,24 @@
 }
 },
 {
+"id": "472df84cb292",
+"title": "Saab vinnare när Stockholmsbörsen lyfte",
+"url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBma1VIS3ptR2FzRE40SnlqZUVFVnRqTGJsTUQ0M19PMDFka3BnRjFpcGhfR09sT0JLZWxKM3R6RThpcTJHdXlsczJjcFBBYlNINy1fNHVaRnJ3dmhTLWw2TkxfcGYwMmZaQWppaFFJV01KNVRxdWFtUV9KcGJDNjg?oc=5",
+"source": "Västerbottens-Kuriren",
+"sourceId": "gnews-market",
+"time": "2026-12-21T19:26:27Z",
+"seen": "2026-12-22T09:46:12Z",
+"companies": [
+"Saab B"
+],
+"kind": "news",
+"cause": "News",
+"effect": 1,
+"effects": {
+"Saab B": 1
+}
+},
+{
 "id": "29bed8ed8feb",
 "title": "RBC Names Meta a 2027 Best Idea as Meta Stock Rises 3%",
 "url": "https://finance.yahoo.com/markets/stocks/articles/rbc-names-meta-2027-best-192626312.html?.tsrc=rss",
@@ -6676,94 +6770,6 @@
 "cause": "Approval or launch",
 "effect": 1,
 "effects": {}
-},
-{
-"id": "04f50f8afc25",
-"title": "Dubai tvingas in flyga in julgranar – kriget gör allt dyrare",
-"url": "https://www.realtid.se/bors-finans/dubai-tvingas-in-flyga-in-julgranar-kriget-gor-allt-dyrare/",
-"source": "Realtid (Finwire)",
-"sourceId": "realtid",
-"time": "2026-12-21T17:39:00Z",
-"seen": "2026-12-21T17:50:12Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {}
-},
-{
-"id": "784c266e4d51",
-"title": "Microsoft Stock Investors Get Blunt Warning on AI Boom's Cost",
-"url": "https://finance.yahoo.com/technology/ai/articles/microsoft-stock-investors-blunt-warning-173858931.html?.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-21T17:38:58Z",
-"seen": "2026-12-21T18:10:23Z",
-"companies": [
-"Microsoft"
-],
-"kind": "news",
-"cause": "News",
-"effect": -1,
-"effects": {
-"Microsoft": -1
-}
-},
-{
-"id": "f2565276a7e5",
-"title": "Stock Market Midday, Dec. 21: Markets Edge Higher, Google's Gemini Helium Lifts Alphabet",
-"url": "https://www.fool.com/coverage/stock-market-today/2026/12/21/stock-market-midday-dec-21-markets-edge-higher-google-s-gemini-helium-lifts-alphabet/?.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-21T17:38:49Z",
-"seen": "2026-12-21T18:00:02Z",
-"companies": [
-"Alphabet"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Alphabet": 0
-}
-},
-{
-"id": "fda4bb50bfec",
-"title": "Will Microsoft Stock Recover? Its Bounces Say Wait",
-"url": "https://www.trefis.com/stock/msft/articles/637165/will-microsoft-stock-recover-its-bounces-say-wait/2026-12-21?.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-21T17:30:18Z",
-"seen": "2026-12-21T17:50:12Z",
-"companies": [
-"Microsoft"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Microsoft": 0
-}
-},
-{
-"id": "35ea09a62ac8",
-"title": "Nvidia Rose 1%, but Amazon’s 20-Year Nuclear Power Deal Sent Vistra Stock Up 6%",
-"url": "https://247wallst.com/investing/2026/12/21/nvidia-rose-1-but-amazons-20-year-nuclear-power-deal-sent-vistra-stock-up-6/?.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-21T17:30:00Z",
-"seen": "2026-12-21T17:50:12Z",
-"companies": [
-"Nvidia",
-"Amazon"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Nvidia": 0,
-"Amazon": 0
-}
 }
 ],
 "ratings": [
@@ -6853,7 +6859,7 @@
 "rating": "repeats",
 "target": "332 kr",
 "date": "2026-12-22",
-"summary": "SEB lowered its EQT target to 332 kr from 369 kr but still says buy. The share is at 299 kr, 11% below the target.",
+"summary": "SEB lowered its EQT target to 332 kr from 369 kr but still says buy. The share is at 298 kr, 11% below the target.",
 "source": "Placera (Finwire)",
 "url": "https://www.placera.se/telegram/eqt-seb-sanker-riktkursen-for-eqt-till-332-kronor-369-upprepar-kop-20261222"
 },
@@ -6868,7 +6874,7 @@
 "rating": "upgrade",
 "target": "394 kr",
 "date": "2026-12-22",
-"summary": "SEB upgraded Addtech to buy (from hold), target 394 kr (was 340 kr). The share is at 351 kr, 12% below the target.",
+"summary": "SEB upgraded Addtech to buy (from hold), target 394 kr (was 340 kr). The share is at 352 kr, 12% below the target.",
 "source": "Placera (Finwire)",
 "url": "https://www.placera.se/telegram/addtech-seb-hojer-addtech-till-kop-behall-riktkurs-394-kronor-340-20261222"
 },
@@ -6898,7 +6904,7 @@
 "rating": "downgrade",
 "target": "",
 "date": "2026-12-21",
-"summary": "Pareto Securities cut Autoliv to hold. The share is at 1 238 kr.",
+"summary": "Pareto Securities cut Autoliv to hold. The share is at 1 242 kr.",
 "source": "Börsvärlden",
 "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOcjNVcjE5WXlpZENzbjhOSDZKanUxQmZSTFNsaHB3WjhjLWc1MFJMWjdXUHpNNDFqcmc5UVpVVTlwVWc2OTJBUEpqYzdITTlnNlFqbHFGSDNIRVh3b1lvVVJSaXljVUdOWGpDU3JIZG5TVWdLWWxXOU81ejBMX3dfdzdXUmhFS3NqMHRLa01CRlZSWUZt?oc=5"
 },
@@ -9704,10 +9710,10 @@
 ],
 "since": "2026-12-21",
 "expires": "2027-01-04",
-"price": 351.0,
+"price": 351.8,
 "currency": "SEK",
 "avgTarget": 405.67,
-"upside": 15.6
+"upside": 15.3
 },
 {
 "name": "Airbnb",
@@ -9732,10 +9738,10 @@
 ],
 "since": "2026-12-17",
 "expires": "2026-12-29",
-"price": 396.4,
+"price": 396.8,
 "currency": "SEK",
 "avgTarget": 453.5,
-"upside": 14.4
+"upside": 14.3
 },
 {
 "name": "AstraZeneca",
@@ -9746,7 +9752,7 @@
 ],
 "since": "2026-12-16",
 "expires": "2026-12-24",
-"price": 1828.0,
+"price": 1822.5,
 "currency": "SEK"
 },
 {
@@ -9788,10 +9794,10 @@
 ],
 "since": "2026-12-14",
 "expires": "2026-12-23",
-"price": 1024.0,
+"price": 1023.0,
 "currency": "DKK",
 "avgTarget": 1185.0,
-"upside": 15.7
+"upside": 15.8
 },
 {
 "name": "HMS Networks",
@@ -9812,10 +9818,10 @@
 ],
 "since": "2026-12-18",
 "expires": "2027-01-01",
-"price": 46.28,
+"price": 46.68,
 "currency": "SEK",
 "avgTarget": 50.5,
-"upside": 9.1
+"upside": 8.2
 },
 {
 "name": "OEM International",
@@ -9836,10 +9842,10 @@
 ],
 "since": "2026-12-14",
 "expires": "2026-12-22",
-"price": 897.6,
+"price": 892.8,
 "currency": "DKK",
 "avgTarget": 1150.0,
-"upside": 28.1
+"upside": 28.8
 },
 {
 "name": "Roblox",
@@ -9875,10 +9881,10 @@
 ],
 "since": "2026-12-17",
 "expires": "2026-12-31",
-"price": 93.92,
+"price": 94.44,
 "currency": "SEK",
 "avgTarget": 125.67,
-"upside": 33.8
+"upside": 33.1
 },
 {
 "name": "Sandvik",
@@ -9889,10 +9895,10 @@
 ],
 "since": "2026-12-17",
 "expires": "2026-12-29",
-"price": 345.2,
+"price": 345.9,
 "currency": "SEK",
 "avgTarget": 422.5,
-"upside": 22.4
+"upside": 22.1
 },
 {
 "name": "Swedbank A",
@@ -9903,10 +9909,10 @@
 ],
 "since": "2026-12-18",
 "expires": "2026-12-30",
-"price": 395.8,
+"price": 395.1,
 "currency": "SEK",
 "avgTarget": 467.5,
-"upside": 18.1
+"upside": 18.3
 },
 {
 "name": "Systemair",
@@ -9919,10 +9925,10 @@
 ],
 "since": "2026-12-14",
 "expires": "2026-12-28",
-"price": 79.6,
+"price": 79.7,
 "currency": "SEK",
 "avgTarget": 104.75,
-"upside": 31.6
+"upside": 31.4
 }
 ],
 "dropped": [
