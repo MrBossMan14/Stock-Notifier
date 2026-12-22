@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-22T17:33:54Z",
+"updated": "2026-12-22T17:39:03Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -13,9 +13,7 @@
 "gnews-cover": "ok 1 from https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-market": "ok 35 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
-"yahoo": "ok 18",
-"fi-insiders": "ok 50",
-"fi-shorts": "ok 330"
+"yahoo": "ok 18"
 },
 "news": [
 {
@@ -49,6 +47,24 @@
 "cause": "News",
 "effect": 1,
 "effects": {}
+},
+{
+"id": "58293874d99c",
+"title": "S&P SÄNKER KREDITBETYGET TILL AA-, NEGATIVA UTSIKTER (R)",
+"url": "https://www.placera.se/telegram/nvidia-s-p-sanker-kreditbetyget-till-aa-negativa-utsikter-r-20261222",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-22T17:19:08Z",
+"seen": "2026-12-22T17:39:03Z",
+"companies": [
+"Nvidia"
+],
+"kind": "news",
+"cause": "Outlook",
+"effect": -1,
+"effects": {
+"Nvidia": -1
+}
 },
 {
 "id": "9b736c846fa1",
@@ -416,10 +432,12 @@
 "STMicroelectronics N.V. ADR",
 "BMW",
 "Infineon Technologies",
+"ASML Holding",
 "Deutsche Bank",
 "Societe Generale",
 "Stellantis",
 "STMicroelectronics",
+"ASML HOLDING",
 "Mercedes-Benz"
 ],
 "kind": "news",
@@ -429,10 +447,12 @@
 "STMicroelectronics N.V. ADR": -1,
 "BMW": -1,
 "Infineon Technologies": -1,
+"ASML Holding": -1,
 "Deutsche Bank": -1,
 "Societe Generale": -1,
 "Stellantis": -1,
 "STMicroelectronics": -1,
+"ASML HOLDING": -1,
 "Mercedes-Benz": -1
 }
 },
@@ -1527,11 +1547,15 @@
 "sourceId": "placera-wire",
 "time": "2026-12-22T15:04:01Z",
 "seen": "2026-12-22T15:37:27Z",
-"companies": [],
+"companies": [
+"W5 Solutions"
+],
 "kind": "news",
 "cause": "New order",
 "effect": 1,
-"effects": {}
+"effects": {
+"W5 Solutions": 1
+}
 },
 {
 "id": "f5e9c08469ec",
@@ -1686,6 +1710,7 @@
 "Arm Holdings",
 "Qualcomm",
 "Intel",
+"Nvidia",
 "AMD"
 ],
 "kind": "news",
@@ -1697,6 +1722,7 @@
 "Arm Holdings": -1,
 "Qualcomm": -1,
 "Intel": -1,
+"Nvidia": -1,
 "AMD": -1
 }
 },
@@ -1940,11 +1966,15 @@
 "sourceId": "placera-wire",
 "time": "2026-12-22T14:16:00Z",
 "seen": "2026-12-22T14:21:04Z",
-"companies": [],
+"companies": [
+"Westpay"
+],
 "kind": "news",
 "cause": "News",
 "effect": 0,
-"effects": {}
+"effects": {
+"Westpay": 0
+}
 },
 {
 "id": "d5daaebe4f6f",
@@ -6917,24 +6947,6 @@
 "cause": "News",
 "effect": 0,
 "effects": {}
-},
-{
-"id": "ba56636b8454",
-"title": "SEB höjer Addtech till köp och ser utrymme för snabbare vinsttillväxt",
-"url": "https://www.placera.se/telegram/addtech-seb-hojer-addtech-till-kop-och-ser-utrymme-for-snabbare-vinsttillvaxt-20261222",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-22T08:01:55Z",
-"seen": "2026-12-22T08:06:01Z",
-"companies": [
-"Addtech B"
-],
-"kind": "news",
-"cause": "News",
-"effect": 1,
-"effects": {
-"Addtech B": 1
-}
 }
 ],
 "ratings": [
