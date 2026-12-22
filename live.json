@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-22T16:48:18Z",
+"updated": "2026-12-22T16:53:08Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -9,13 +9,47 @@
 "borsvarlden": "HTTPError: HTTP Error 404: Not Found (https://borsvarlden.com/feed.xml)",
 "gnews-ratings": "ok 9 from https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-target": "ok 8 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-upgrade": "ok 9 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-upgrade": "ok 10 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-cover": "empty https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-market": "ok 33 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-market": "ok 34 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
-"yahoo": "ok 18"
+"yahoo": "ok 19",
+"fi-insiders": "ok 50",
+"fi-shorts": "ok 330"
 },
 "news": [
+{
+"id": "f81c019799fe",
+"title": "Börsen idag: SKF Vertevo steg 5,2 procent – OMXS30 upp 0,48 procent",
+"url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE81NVlDRHIwaFhyV1Z2TDYxc3UyNWxhaEtlXzV5RERRVDNlX1liTXVDZmF0MEhNVDZmNGZZaGVWR21NcDJ6Rjl5RUJqVW84MFdpRlh1b043ODdyVllsWmc?oc=5",
+"source": "Finanstid",
+"sourceId": "gnews-market",
+"time": "2026-12-22T16:49:30Z",
+"seen": "2026-12-22T16:53:08Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {}
+},
+{
+"id": "94f8c1e3c651",
+"title": "Microsoft’s (MSFT) Sharp Surge Validates the Scale of AI Investments",
+"url": "https://finance.yahoo.com/technology/ai/articles/microsoft-msft-sharp-surge-validates-164541743.html?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-22T16:45:41Z",
+"seen": "2026-12-22T16:53:08Z",
+"companies": [
+"Microsoft"
+],
+"kind": "news",
+"cause": "Share move",
+"effect": 1,
+"effects": {
+"Microsoft": 1
+}
+},
 {
 "id": "b0bc52c91019",
 "title": "Stockholmsbörsen stängde i positivt territorium igen – Medivir och Westpay kursvinnare",
@@ -29,6 +63,24 @@
 "cause": "News",
 "effect": 0,
 "effects": {}
+},
+{
+"id": "bdbf96514bef",
+"title": "MEDDELAR AVSIKT OM RIKTAD EMSSION OM 70 MLN KR",
+"url": "https://www.placera.se/telegram/tagmaster-meddelar-avsikt-om-riktad-emssion-om-70-mln-kr-20261222",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-22T16:37:40Z",
+"seen": "2026-12-22T16:53:08Z",
+"companies": [
+"Tagmaster"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Tagmaster": 0
+}
 },
 {
 "id": "d6a88e86d905",
@@ -71,6 +123,78 @@
 "cause": "Share move",
 "effect": 1,
 "effects": {}
+},
+{
+"id": "e6f10d3c89a9",
+"title": "AVSLUTADE HÖGRE, VOLVO OCH ADDTECH STEG, OMXS30 0,5%",
+"url": "https://www.placera.se/telegram/borsen-avslutade-hogre-volvo-och-addtech-steg-omxs30-0-5-20261222",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-22T16:33:44Z",
+"seen": "2026-12-22T16:53:08Z",
+"companies": [
+"Volvo A",
+"Addtech B",
+"Westpay",
+"Boozt",
+"AstraZeneca",
+"Purefun Group",
+"ASML HOLDING",
+"Powercell",
+"Medivir",
+"Viscaria",
+"ASML Holding",
+"MilDef Group"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Volvo A": 0,
+"Addtech B": 0,
+"Westpay": 0,
+"Boozt": 0,
+"AstraZeneca": 0,
+"Purefun Group": 0,
+"ASML HOLDING": 0,
+"Powercell": 0,
+"Medivir": 0,
+"Viscaria": 0,
+"ASML Holding": 0,
+"MilDef Group": 0
+}
+},
+{
+"id": "40aea598939e",
+"title": "TROTSADE AI-FROSSA PÅ PLUSSTÄNGNING, STOXX 600 +0,6%",
+"url": "https://www.placera.se/telegram/europaborser-trotsade-ai-frossa-pa-plusstangning-stoxx-600-0-6-20261222",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-22T16:33:05Z",
+"seen": "2026-12-22T16:53:08Z",
+"companies": [
+"STMicroelectronics N.V. ADR",
+"BMW",
+"Infineon Technologies",
+"Deutsche Bank",
+"Societe Generale",
+"Stellantis",
+"STMicroelectronics",
+"Mercedes-Benz"
+],
+"kind": "news",
+"cause": "News",
+"effect": -1,
+"effects": {
+"STMicroelectronics N.V. ADR": -1,
+"BMW": -1,
+"Infineon Technologies": -1,
+"Deutsche Bank": -1,
+"Societe Generale": -1,
+"Stellantis": -1,
+"STMicroelectronics": -1,
+"Mercedes-Benz": -1
+}
 },
 {
 "id": "c731280045fa",
@@ -148,6 +272,24 @@
 "TORM A": 0,
 "Mowi": 0,
 "Elisa Oyj": 0
+}
+},
+{
+"id": "a934cc36575f",
+"title": "Nvidia Through VOO: About $108,000 Per $2 Million",
+"url": "https://www.trefis.com/stock/voo/articles/637348/2-million-in-voo-holds-116-000-of-nvidia-keep-your-own-shares/2026-12-22?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-22T16:30:25Z",
+"seen": "2026-12-22T16:53:08Z",
+"companies": [
+"Nvidia"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Nvidia": 0
 }
 },
 {
@@ -1131,15 +1273,11 @@
 "sourceId": "placera-wire",
 "time": "2026-12-22T15:04:01Z",
 "seen": "2026-12-22T15:37:27Z",
-"companies": [
-"W5 Solutions"
-],
+"companies": [],
 "kind": "news",
 "cause": "New order",
 "effect": 1,
-"effects": {
-"W5 Solutions": 1
-}
+"effects": {}
 },
 {
 "id": "f5e9c08469ec",
@@ -1550,15 +1688,11 @@
 "sourceId": "placera-wire",
 "time": "2026-12-22T14:16:00Z",
 "seen": "2026-12-22T14:21:04Z",
-"companies": [
-"Westpay"
-],
+"companies": [],
 "kind": "news",
 "cause": "News",
 "effect": 0,
-"effects": {
-"Westpay": 0
-}
+"effects": {}
 },
 {
 "id": "d5daaebe4f6f",
@@ -1604,15 +1738,11 @@
 "sourceId": "placera-wire",
 "time": "2026-12-22T14:12:08Z",
 "seen": "2026-12-22T14:16:13Z",
-"companies": [
-"Fastator"
-],
+"companies": [],
 "kind": "news",
 "cause": "Approval or launch",
 "effect": 1,
-"effects": {
-"Fastator": 1
-}
+"effects": {}
 },
 {
 "id": "cd1100223de1",
@@ -6790,125 +6920,6 @@
 "effect": 0,
 "effects": {
 "APR Technologies": 0
-}
-},
-{
-"id": "7733f24b46a1",
-"title": "FÅR ORDER FRÅN BEFINTLIG KUND VÄRD 122.000 USD",
-"url": "https://www.placera.se/telegram/biovica-far-order-fran-befintlig-kund-vard-122-000-usd-20261222",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-22T07:43:15Z",
-"seen": "2026-12-22T08:01:08Z",
-"companies": [
-"Biovica International"
-],
-"kind": "news",
-"cause": "New order",
-"effect": 1,
-"effects": {
-"Biovica International": 1
-}
-},
-{
-"id": "1417703c15d8",
-"title": "SB1 Markets höjer riktkursen för Hexpol till 97 kronor (95), upprepar neutral",
-"url": "https://www.placera.se/telegram/hexpol-sb1-markets-hojer-riktkursen-for-hexpol-till-97-kronor-95-upprepar-neutral-20261222",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-22T07:42:44Z",
-"seen": "2026-12-22T07:56:03Z",
-"companies": [
-"Hexpol B"
-],
-"summary": "SB1 Markets raised its Hexpol target to 97 kr from 95 kr and still says neutral. The share is at 93.7 kr, 4% below the target.",
-"kind": "rating",
-"cause": "Analyst rating",
-"effect": 1,
-"effects": {
-"Hexpol B": 1
-}
-},
-{
-"id": "81cc1261d8ad",
-"title": "GÅR MOT ÖPPNING NÅGOT UPPÅT",
-"url": "https://www.placera.se/telegram/borsen-gar-mot-oppning-nagot-uppat-20261222",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-22T07:41:26Z",
-"seen": "2026-12-22T08:01:08Z",
-"companies": [
-"Westpay",
-"Addtech B",
-"Boozt",
-"Sivers Semiconductors",
-"Viscaria",
-"SKF B",
-"Purefun Group",
-"Altra Fastigheter"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Westpay": 0,
-"Addtech B": 0,
-"Boozt": 0,
-"Sivers Semiconductors": 0,
-"Viscaria": 0,
-"SKF B": 0,
-"Purefun Group": 0,
-"Altra Fastigheter": 0
-}
-},
-{
-"id": "a509a60e59d8",
-"title": "Boeing uppger att motorproblem är avgörande för certifieringen av 777X",
-"url": "https://www.placera.se/telegram/boeing-boeing-uppger-att-motorproblem-ar-avgorande-for-certifieringen-av-777x-20261222",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-22T07:39:32Z",
-"seen": "2026-12-22T07:56:03Z",
-"companies": [
-"Boeing"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Boeing": 0
-}
-},
-{
-"id": "32b666d3131a",
-"title": "JM bygger 63 bostadsrätter i Lund",
-"url": "https://www.placera.se/nyheter/jm-bygger-63-bostadsratter-i-lund-2026-12-22",
-"source": "Placera",
-"sourceId": "placera",
-"time": "2026-12-22T07:38:01Z",
-"seen": "2026-12-22T07:56:03Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {}
-},
-{
-"id": "343d9d5af8f3",
-"title": "PRESENTERAR PROGNOS FÖR SEGMENTET MYSAFETY FÖR 2027",
-"url": "https://www.placera.se/telegram/mysafety-presenterar-prognos-for-segmentet-mysafety-for-2027-20261222",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-22T07:37:59Z",
-"seen": "2026-12-22T07:56:03Z",
-"companies": [
-"Mysafety"
-],
-"kind": "news",
-"cause": "Outlook",
-"effect": 0,
-"effects": {
-"Mysafety": 0
 }
 }
 ],
@@ -22062,6 +22073,13 @@
 }
 ],
 "shorts": {
+"Grangex": {
+"pct": 2.62,
+"date": "2026-12-22",
+"issuer": "GRANGEX AB (publ)",
+"prev": 2.13,
+"changed": "2026-12-22"
+},
 "Boule Diagnostics": {
 "pct": 1.83,
 "date": "2026-12-22",
@@ -22375,13 +22393,6 @@
 "date": "2026-12-21",
 "issuer": "Better Collective A/S",
 "prev": 2.86,
-"changed": "2026-12-22"
-},
-"Grangex": {
-"pct": 2.13,
-"date": "2026-12-21",
-"issuer": "GRANGEX AB (publ)",
-"prev": 1.93,
 "changed": "2026-12-22"
 },
 "Lime Technologies": {
@@ -24234,6 +24245,14 @@
 }
 },
 "shortChanges": [
+{
+"id": "fece980e5a77",
+"name": "Grangex",
+"from": 2.13,
+"to": 2.62,
+"date": "2026-12-22",
+"seen": "2026-12-22T16:53:08Z"
+},
 {
 "id": "73bda8b1fb6b",
 "name": "Munters",
@@ -26625,14 +26644,6 @@
 "to": 0.19,
 "date": "2021-02-26",
 "seen": "2026-12-21T20:05:06Z"
-},
-{
-"id": "ecf39bf6076e",
-"name": "Impact Coatings",
-"from": 0.33,
-"to": 0.19,
-"date": "2026-06-05",
-"seen": "2026-12-21T20:05:06Z"
 }
 ],
 "analystCounts": {
@@ -27262,6 +27273,6 @@
 "sell": 0
 }
 },
-"fiAt": "2026-12-22T16:38:25Z",
+"fiAt": "2026-12-22T16:53:08Z",
 "checked": "2026-12-22T16:00:00Z"
 }
