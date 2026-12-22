@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-22T02:17:29Z",
+"updated": "2026-12-22T02:22:19Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -13,7 +13,9 @@
 "gnews-cover": "empty https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-market": "ok 25 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
-"yahoo": "ok 20"
+"yahoo": "ok 20",
+"fi-insiders": "ok 50",
+"fi-shorts": "ok 331"
 },
 "news": [
 {
@@ -1298,11 +1300,31 @@
 "sourceId": "placera-wire",
 "time": "2026-12-21T18:26:18Z",
 "seen": "2026-12-21T19:19:11Z",
-"companies": [],
+"companies": [
+"Amazon",
+"Meta Platforms",
+"Microsoft",
+"Anthropic",
+"Palantir Technologies",
+"Alphabet",
+"Alphabet Pref B",
+"Alphabet Pref A",
+"Anthropic PBC"
+],
 "kind": "news",
 "cause": "Share move",
 "effect": 0,
-"effects": {}
+"effects": {
+"Amazon": 0,
+"Meta Platforms": 0,
+"Microsoft": 0,
+"Anthropic": 0,
+"Palantir Technologies": 0,
+"Alphabet": 0,
+"Alphabet Pref B": 0,
+"Alphabet Pref A": 0,
+"Anthropic PBC": 0
+}
 },
 {
 "id": "e7e3e2b4faf2",
@@ -1602,6 +1624,24 @@
 "effect": 0,
 "effects": {
 "Nvidia": 0
+}
+},
+{
+"id": "8cd242623b19",
+"title": "Handeln i Verisure återupptagen – aktien stängde på 12 euro",
+"url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE12QnJkcEZPaWhvWXRPXzRjeFFoWElyR3lEQlg4bG8zX0FOLWw5RkJXWHpJNGFsRkNfUGk2T2dxRTZoTzBEZHVuSGkyZ213SGoxcGdZVmNRLXZOYWdGUE9IU21JaG5pWlBaU19RUXljZ3phcDdwMXo1YVF4WDY?oc=5",
+"source": "HurBra.se",
+"sourceId": "gnews-market",
+"time": "2026-12-21T17:24:48Z",
+"seen": "2026-12-22T02:22:19Z",
+"companies": [
+"Verisure"
+],
+"kind": "news",
+"cause": "News",
+"effect": -1,
+"effects": {
+"Verisure": 0
 }
 },
 {
@@ -2241,11 +2281,15 @@
 "sourceId": "placera-wire",
 "time": "2026-12-21T16:25:30Z",
 "seen": "2026-12-21T16:36:29Z",
-"companies": [],
+"companies": [
+"Egetis Therapeutics"
+],
 "kind": "news",
 "cause": "Deal or takeover",
 "effect": 0,
-"effects": {}
+"effects": {
+"Egetis Therapeutics": 0
+}
 },
 {
 "id": "af6d5fcaa470",
@@ -2541,11 +2585,17 @@
 "sourceId": "placera-wire",
 "time": "2026-12-21T15:35:14Z",
 "seen": "2026-12-21T15:38:49Z",
-"companies": [],
+"companies": [
+"Anthropic",
+"Anthropic PBC"
+],
 "kind": "news",
 "cause": "Share move",
 "effect": -1,
-"effects": {}
+"effects": {
+"Anthropic": -1,
+"Anthropic PBC": -1
+}
 },
 {
 "id": "be063edb48d9",
@@ -2733,11 +2783,15 @@
 "sourceId": "placera-wire",
 "time": "2026-12-21T15:21:03Z",
 "seen": "2026-12-21T15:38:49Z",
-"companies": [],
+"companies": [
+"JM"
+],
 "kind": "news",
 "cause": "News",
 "effect": 0,
-"effects": {}
+"effects": {
+"JM": 0
+}
 },
 {
 "id": "24b2a8395f50",
@@ -3042,19 +3096,35 @@
 "time": "2026-12-21T14:55:16Z",
 "seen": "2026-12-21T15:12:19Z",
 "companies": [
+"Meta Platforms",
+"Broadcom",
 "Berkshire Hathaway B",
+"Microsoft",
+"Anthropic",
 "Delta Air Lines",
 "Nvidia",
-"AMD"
+"Alphabet Pref A",
+"Alphabet",
+"AMD",
+"Anthropic PBC",
+"Alphabet Pref B"
 ],
 "kind": "news",
 "cause": "News",
 "effect": 0,
 "effects": {
+"Meta Platforms": 0,
+"Broadcom": 0,
 "Berkshire Hathaway B": 0,
+"Microsoft": 0,
+"Anthropic": 0,
 "Delta Air Lines": 0,
 "Nvidia": 0,
-"AMD": 0
+"Alphabet Pref A": 0,
+"Alphabet": 0,
+"AMD": 0,
+"Anthropic PBC": 0,
+"Alphabet Pref B": 0
 }
 },
 {
@@ -3450,11 +3520,15 @@
 "sourceId": "placera-wire",
 "time": "2026-12-21T14:30:56Z",
 "seen": "2026-12-21T14:47:40Z",
-"companies": [],
+"companies": [
+"Freja eID"
+],
 "kind": "news",
 "cause": "Share move",
 "effect": 1,
-"effects": {}
+"effects": {
+"Freja eID": 1
+}
 },
 {
 "id": "30ef32b2e582",
@@ -6995,20 +7069,6 @@
 "effects": {
 "Finserve Chelverton Global Tech Fund A": 1
 }
-},
-{
-"id": "9029b4f78474",
-"title": "16 aktier har hittills i dag noterat nytt 52-veckorshögsta på Stockholmsbörsen",
-"url": "https://www.placera.se/telegram/16-aktier-har-hittills-i-dag-noterat-nytt-52-veckorshogsta-pa-stockholmsborsen-20261221",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-21T09:34:19Z",
-"seen": "2026-12-21T09:39:50Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {}
 }
 ],
 "ratings": [
@@ -21602,6 +21662,13 @@
 }
 ],
 "shorts": {
+"Elekta B": {
+"pct": 14.83,
+"date": "2026-12-22",
+"issuer": "Elekta AB (publ)",
+"prev": 14.96,
+"changed": "2026-12-22"
+},
 "Raysearch Laboratories": {
 "pct": 6.47,
 "date": "2026-12-21",
@@ -21962,13 +22029,6 @@
 "issuer": "Modern Times Group MTG AB",
 "prev": 1.74,
 "changed": "2026-12-21"
-},
-"Elekta B": {
-"pct": 14.96,
-"date": "2026-12-19",
-"issuer": "Elekta AB (publ)",
-"prev": 14.83,
-"changed": "2026-12-22"
 },
 "Camurus": {
 "pct": 2.97,
@@ -23755,6 +23815,14 @@
 }
 },
 "shortChanges": [
+{
+"id": "1a523e59b2d1",
+"name": "Elekta B",
+"from": 14.96,
+"to": 14.83,
+"date": "2026-12-22",
+"seen": "2026-12-22T02:22:19Z"
+},
 {
 "id": "4f9e12ac99b9",
 "name": "Elekta B",
@@ -26146,14 +26214,6 @@
 "to": 0.99,
 "date": "2023-04-25",
 "seen": "2026-12-21T19:33:54Z"
-},
-{
-"id": "5c70daea584c",
-"name": "Stora Enso R",
-"from": 0.17,
-"to": 0.1,
-"date": "2023-04-27",
-"seen": "2026-12-21T19:33:54Z"
 }
 ],
 "analystCounts": {
@@ -26748,6 +26808,6 @@
 "sell": 1
 }
 },
-"fiAt": "2026-12-22T02:07:39Z",
+"fiAt": "2026-12-22T02:22:19Z",
 "checked": "2026-12-22T02:00:00Z"
 }
