@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-22T08:06:01Z",
+"updated": "2026-12-22T08:10:52Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -7,15 +7,91 @@
 "realtid": "ok 10 from https://www.realtid.se/feed/",
 "affarsvarlden": "HTTPError: HTTP Error 404: Not Found (https://www.affarsvarlden.se/rss)",
 "borsvarlden": "HTTPError: HTTP Error 404: Not Found (https://borsvarlden.com/feed.xml)",
-"gnews-ratings": "ok 8 from https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-ratings": "ok 9 from https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-target": "HTTPError: HTTP Error 429: Too Many Requests (https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv)",
-"gnews-upgrade": "ok 10 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-cover": "empty https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-upgrade": "ok 9 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-cover": "HTTPError: HTTP Error 429: Too Many Requests (https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv)",
 "gnews-market": "ok 28 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
-"yahoo": "ok 19"
+"yahoo": "ok 19",
+"fi-insiders": "TimeoutError: The read operation timed out",
+"fi-shorts": "ok 331"
 },
 "news": [
+{
+"id": "295e49ddfbfa",
+"title": "Stockholmsbörsen väntas inleda uppåt, Medivir tecknar licensavtal (FinWire Smallcap)",
+"url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9PYzJBX0dqMU1kT2JXejBVNk5EYk80SzE5QWJ6WG1lR19ISjV4alRUNm96TnVoQXUtUzJSbGZJVklpYUtkaDdEd0x4RkJYUl8wLWZyU1JNT1lZUVFwSzVR?oc=5",
+"source": "Aktiellt",
+"sourceId": "gnews-market",
+"time": "2026-12-22T08:10:10Z",
+"seen": "2026-12-22T08:10:52Z",
+"companies": [],
+"kind": "news",
+"cause": "New order",
+"effect": 1,
+"effects": {}
+},
+{
+"id": "74fb28fe7a7d",
+"title": "Stockholmsbörsen inleder uppåt – rally i läkemedelsbolag",
+"url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE84LVdEaXVCWVN1M3BsZURYcXRfNEstTkFuaEhmTGtudUxEY3lWc0x0c0sta255Vm0zLUdvZjZLbzhsQk05M2UxZTNadmgwWmZtX1FVMl9sUjltVVlFeVA1ZFU4dHRTRjBaNzFmSDVMSHlXVEtidlh5Rg?oc=5",
+"source": "EFN",
+"sourceId": "gnews-market",
+"time": "2026-12-22T08:09:40Z",
+"seen": "2026-12-22T08:10:52Z",
+"companies": [],
+"kind": "news",
+"cause": "Share move",
+"effect": 1,
+"effects": {}
+},
+{
+"id": "1ce514473966",
+"title": "DNB Carnegie höjer Boozt till köp och höjer riktkursen",
+"url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQeVBvMy0xMkVodGV1OGZITGF4eUNLeFVNVW9fcEVxc1p2a1hJanNPNXZiNVFwLVV3eml5bGt4MnlhbkZTY2tWU2NYcURyMkR4Um5ic3VDMGZGdzJSX3lwNS14aTdJYlRqNE9sQWhsdjFuNUMxOHZIWUxnbTQ5Nnd5SWVsSVNRMXp6REQ4RVhqNEU?oc=5",
+"source": "Börsvärlden",
+"sourceId": "gnews-upgrade",
+"time": "2026-12-22T08:07:00Z",
+"seen": "2026-12-22T08:10:52Z",
+"companies": [
+"Boozt"
+],
+"kind": "news",
+"cause": "Analyst view",
+"effect": 1,
+"effects": {
+"Boozt": 1
+}
+},
+{
+"id": "cd960d73e731",
+"title": "Barometerindikatorn i Danmark minskade i december (uppdatering)",
+"url": "https://www.placera.se/telegram/barometerindikatorn-i-danmark-minskade-i-december-uppdatering-20261222",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-22T08:06:34Z",
+"seen": "2026-12-22T08:10:52Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": -1,
+"effects": {}
+},
+{
+"id": "3b4677d9745c",
+"title": "Missade datum i anbudet – nu vinner Easypark i högsta instans",
+"url": "https://www.realtid.se/juridik/missade-datum-i-anbudet-nu-vinner-easypark-i-hogsta-instans/",
+"source": "Realtid (Finwire)",
+"sourceId": "realtid",
+"time": "2026-12-22T08:05:02Z",
+"seen": "2026-12-22T08:10:52Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": 1,
+"effects": {}
+},
 {
 "id": "3e1db47fc2ec",
 "title": "Danske Bank höjer riktkursen för Konecranes till 38 euro (36), upprepar köp",
@@ -84,6 +160,20 @@
 "effects": {
 "Xtranet": 1
 }
+},
+{
+"id": "f6f29a37ca02",
+"title": "Europas tio bästa nyårsfester – en ligger 40 minuter från Malmö",
+"url": "https://www.realtid.se/perfectweekend/europas-tio-basta-nyarsfester-en-ligger-40-minuter-fran-malmo/",
+"source": "Realtid (Finwire)",
+"sourceId": "realtid",
+"time": "2026-12-22T08:02:11Z",
+"seen": "2026-12-22T08:10:52Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {}
 },
 {
 "id": "ba56636b8454",
@@ -6795,116 +6885,6 @@
 "cause": "News",
 "effect": 0,
 "effects": {}
-},
-{
-"id": "f4e15f86929c",
-"title": "Pareto slopar köpråd på Autoliv – här är dagens rekar",
-"url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFA3SzhqUGZ6Y1dITDJzMVVwLXl3MmJFTE1MNXRiQXc5Yk5OZmt3LWc3dDlfc0xyUkd5NkhjM1VhdDBtaFlKcFZpTGYyTmVrOGlSMTZtTHJKU3RHck1mTE52SEpMRHpxbUMzNThvcGZvVENoZmZ5?oc=5",
-"source": "EFN",
-"sourceId": "gnews-ratings",
-"time": "2026-12-21T14:53:02Z",
-"seen": "2026-12-22T07:10:27Z",
-"companies": [
-"Autoliv SDB"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Autoliv SDB": 0
-}
-},
-{
-"id": "6cfbbd1fc262",
-"title": "Berkshire Hathaway Stock Fell Less Than the Nasdaq in Every Correction Since 1992. History Says It Usually Lags the Rebound.",
-"url": "https://www.fool.com/investing/2026/12/21/berkshire-hathaway-stock-fell-less-than-the-nasdaq-in-every-correction-since-1992-history-says-it-usually-lags-the-rebound/?.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-21T14:53:01Z",
-"seen": "2026-12-21T15:12:19Z",
-"companies": [
-"Berkshire Hathaway B"
-],
-"kind": "news",
-"cause": "News",
-"effect": 1,
-"effects": {
-"Berkshire Hathaway B": 1
-}
-},
-{
-"id": "be25f669a921",
-"title": "Trustworthy Artificial Intelligence Market Forecast to Grow from $3.33 Billion (2026) to $9.98 Billion by 2030, Profiling Microsoft, IBM, Anthropic & 17 Other Key Players",
-"url": "https://finance.yahoo.com/technology/ai/articles/trustworthy-artificial-intelligence-market-forecast-145300217.html?.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-21T14:53:00Z",
-"seen": "2026-12-21T15:07:26Z",
-"companies": [
-"Microsoft"
-],
-"kind": "news",
-"cause": "Outlook",
-"effect": 0,
-"effects": {
-"Microsoft": 0
-}
-},
-{
-"id": "750c0bfc022d",
-"title": "Address Autocomplete AI Market Forecast to Grow from $1.79 Billion (2026) to $3.1 Billion by 2030, Profiling Google, Microsoft, Experian & 21 Other Key Players",
-"url": "https://finance.yahoo.com/technology/ai/articles/address-autocomplete-ai-market-forecast-145100805.html?.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-21T14:51:00Z",
-"seen": "2026-12-21T15:07:26Z",
-"companies": [
-"Microsoft",
-"Alphabet"
-],
-"kind": "news",
-"cause": "Outlook",
-"effect": 0,
-"effects": {
-"Microsoft": 0,
-"Alphabet": 0
-}
-},
-{
-"id": "91c680a05a32",
-"title": "Gilead utnyttjar option och köper cancerprogram för 80 miljoner dollar",
-"url": "https://www.placera.se/telegram/gilead-sciences-gilead-utnyttjar-option-och-koper-cancerprogram-for-80-miljoner-dollar-20261221",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-21T14:50:16Z",
-"seen": "2026-12-21T14:52:32Z",
-"companies": [
-"Gilead Sciences"
-],
-"kind": "news",
-"cause": "Deal or takeover",
-"effect": 0,
-"effects": {
-"Gilead Sciences": 0
-}
-},
-{
-"id": "756e86c46b20",
-"title": "AI in Workplace Automation Market Forecast to Grow from $332.50 Billion (2026) to $932.86 Billion by 2030, Profiling Microsoft, ServiceNow, UiPath & 27 Other Key Players",
-"url": "https://finance.yahoo.com/technology/ai/articles/ai-workplace-automation-market-forecast-145000744.html?.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-21T14:50:00Z",
-"seen": "2026-12-21T14:57:24Z",
-"companies": [
-"Microsoft"
-],
-"kind": "news",
-"cause": "Outlook",
-"effect": 0,
-"effects": {
-"Microsoft": 0
-}
 }
 ],
 "ratings": [
@@ -21689,6 +21669,20 @@
 }
 ],
 "shorts": {
+"Terranet": {
+"pct": 0.97,
+"date": "2026-12-21",
+"issuer": "Terranet Holding AB",
+"prev": 0.53,
+"changed": "2026-12-22"
+},
+"Munters": {
+"pct": 7.51,
+"date": "2026-12-21",
+"issuer": "Munters Group AB",
+"prev": 7.6,
+"changed": "2026-12-22"
+},
 "Dynavox": {
 "pct": 6.92,
 "date": "2026-12-21",
@@ -22202,13 +22196,6 @@
 "prev": 0.58,
 "changed": "2026-12-21"
 },
-"Terranet": {
-"pct": 0.53,
-"date": "2026-12-21",
-"issuer": "Terranet Holding AB",
-"prev": 0.48,
-"changed": "2026-12-21"
-},
 "Smart Eye": {
 "pct": 3.83,
 "date": "2026-12-18",
@@ -22464,13 +22451,6 @@
 "date": "2026-12-17",
 "issuer": "Telefonaktiebolaget LM Ericsson",
 "prev": 3.36,
-"changed": "2026-12-21"
-},
-"Munters": {
-"pct": 7.6,
-"date": "2026-12-17",
-"issuer": "Munters Group AB",
-"prev": 0.58,
 "changed": "2026-12-21"
 },
 "Irlab Therapeutics": {
@@ -23846,6 +23826,22 @@
 }
 },
 "shortChanges": [
+{
+"id": "443b7c414dc8",
+"name": "Munters",
+"from": 7.6,
+"to": 7.51,
+"date": "2026-12-21",
+"seen": "2026-12-22T08:10:52Z"
+},
+{
+"id": "a71211cbbf2f",
+"name": "Terranet",
+"from": 0.53,
+"to": 0.97,
+"date": "2026-12-21",
+"seen": "2026-12-22T08:10:52Z"
+},
 {
 "id": "08359caebae7",
 "name": "Billerud",
@@ -26229,22 +26225,6 @@
 "to": 0.29,
 "date": "2022-09-23",
 "seen": "2026-12-21T19:33:54Z"
-},
-{
-"id": "70a9b72b8a67",
-"name": "Irisity",
-"from": 0.1,
-"to": 0.57,
-"date": "2022-09-26",
-"seen": "2026-12-21T19:33:54Z"
-},
-{
-"id": "72aa3da8a138",
-"name": "Kancera",
-"from": 0.19,
-"to": 0.33,
-"date": "2022-12-06",
-"seen": "2026-12-21T19:33:54Z"
 }
 ],
 "analystCounts": {
@@ -26854,6 +26834,6 @@
 "sell": 0
 }
 },
-"fiAt": "2026-12-22T07:56:03Z",
+"fiAt": "2026-12-22T08:10:52Z",
 "checked": "2026-12-22T08:00:00Z"
 }
