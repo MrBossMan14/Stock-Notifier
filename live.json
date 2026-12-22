@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-22T06:45:42Z",
+"updated": "2026-12-22T06:50:47Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -7,17 +7,47 @@
 "realtid": "ok 10 from https://www.realtid.se/feed/",
 "affarsvarlden": "HTTPError: HTTP Error 404: Not Found (https://www.affarsvarlden.se/rss)",
 "borsvarlden": "HTTPError: HTTP Error 404: Not Found (https://borsvarlden.com/feed.xml)",
-"gnews-ratings": "ok 9 from https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-ratings": "HTTPError: HTTP Error 429: Too Many Requests (https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv)",
 "gnews-target": "ok 6 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-upgrade": "ok 10 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-cover": "empty https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-cover": "HTTPError: HTTP Error 429: Too Many Requests (https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv)",
 "gnews-market": "HTTPError: HTTP Error 429: Too Many Requests (https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv)",
 "placera-wire": "ok 50 from page",
-"yahoo": "ok 18",
-"fi-insiders": "ok 50",
-"fi-shorts": "ok 331"
+"yahoo": "ok 18"
 },
 "news": [
+{
+"id": "07c0dbed2812",
+"title": "AQ Groups finanschef säljer aktier",
+"url": "https://www.placera.se/nyheter/aq-groups-finanschef-saljer-aktier-2026-12-22",
+"source": "Placera",
+"sourceId": "placera",
+"time": "2026-12-22T06:49:28Z",
+"seen": "2026-12-22T06:50:47Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {}
+},
+{
+"id": "f3ded99ffb23",
+"title": "Intel uppges ha säkrat köpåtaganden för AI-chip i Kina för miljarder",
+"url": "https://www.placera.se/telegram/intel-intel-uppges-ha-sakrat-kopataganden-for-ai-chip-i-kina-for-miljarder-reuters-20261222",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-22T06:48:05Z",
+"seen": "2026-12-22T06:50:47Z",
+"companies": [
+"Intel"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Intel": 0
+}
+},
 {
 "id": "8efbcf62258c",
 "title": "H&M gör sig av med Syre",
@@ -153,6 +183,38 @@
 "cause": "New order",
 "effect": 1,
 "effects": {}
+},
+{
+"id": "79055af61941",
+"title": "PM NYHETER I KORTHET TISDAG 22 DECEMBER",
+"url": "https://www.placera.se/telegram/pm-nyheter-i-korthet-tisdag-22-december-20261222",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-22T06:33:38Z",
+"seen": "2026-12-22T06:50:47Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {}
+},
+{
+"id": "7345d889edc4",
+"title": "KÖPER BOLAG I INDIEN MED OMSÄTTNING 100 MLN KR",
+"url": "https://www.placera.se/telegram/skf-koper-bolag-i-indien-med-omsattning-100-mln-kr-20261222",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-22T06:32:30Z",
+"seen": "2026-12-22T06:50:47Z",
+"companies": [
+"SKF B"
+],
+"kind": "news",
+"cause": "Quarterly report",
+"effect": 0,
+"effects": {
+"SKF B": 0
+}
 },
 {
 "id": "ed35de44e27e",
@@ -6896,80 +6958,6 @@
 "cause": "News",
 "effect": 0,
 "effects": {}
-},
-{
-"id": "820887b91a88",
-"title": "Virogates har skickat komplettering till FDA",
-"url": "https://www.placera.se/telegram/virogates-virogates-har-skickat-komplettering-till-fda-20261221",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-21T12:14:15Z",
-"seen": "2026-12-21T12:15:38Z",
-"companies": [
-"Swedish Orphan Biovitrum",
-"Virogates"
-],
-"kind": "news",
-"cause": "Approval or launch",
-"effect": 1,
-"effects": {
-"Swedish Orphan Biovitrum": 1,
-"Virogates": 1
-}
-},
-{
-"id": "cc35172ac251",
-"title": "Google's Gemini Push Takes an Unexpected Turn",
-"url": "https://finance.yahoo.com/technology/ai/articles/googles-gemini-push-takes-unexpected-121355259.html?.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-21T12:13:55Z",
-"seen": "2026-12-21T12:40:44Z",
-"companies": [
-"Alphabet"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Alphabet": 0
-}
-},
-{
-"id": "c01c4e0cc82d",
-"title": "Börsen inleder veckan på plus – Saab lyfter",
-"url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPbWJRUThFQ2tjcnBodDB6bTdzaUQyS0pzUlpNU3JUdFZHak9wLWhQVHVhbmVoUTdOSFl5a0JkWERIUU1ka1ZMc3ZCSi1XUF9FWjlKMVJ5a0ZWaW1xR0pma1VrXzBueHp5TnBBY3dlYVhIdmNkRjhJMGtIT3EzeHZIN3cyZTF5TXMzN1BYUg?oc=5",
-"source": "Västerbotten | Folkbladet",
-"sourceId": "gnews-market",
-"time": "2026-12-21T12:13:51Z",
-"seen": "2026-12-21T12:15:38Z",
-"companies": [
-"Saab B"
-],
-"kind": "news",
-"cause": "Share move",
-"effect": 1,
-"effects": {
-"Saab B": 1
-}
-},
-{
-"id": "407989b6257a",
-"title": "Indexo stiger 3,8 procent i premiärhandeln på First North",
-"url": "https://www.placera.se/telegram/indexo-indexo-stiger-3-8-procent-i-premiarhandeln-pa-first-north-20261221",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-21T12:13:18Z",
-"seen": "2026-12-21T12:15:38Z",
-"companies": [
-"Indexo"
-],
-"kind": "news",
-"cause": "Share move",
-"effect": 1,
-"effects": {
-"Indexo": 1
-}
 }
 ],
 "ratings": [
