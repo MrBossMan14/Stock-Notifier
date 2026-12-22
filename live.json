@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-22T05:05:14Z",
+"updated": "2026-12-22T05:10:06Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -13,9 +13,64 @@
 "gnews-cover": "empty https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-market": "ok 27 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
-"yahoo": "ok 19"
+"yahoo": "ok 19",
+"fi-insiders": "ok 50",
+"fi-shorts": "ok 331"
 },
 "news": [
+{
+"id": "daba2273524d",
+"title": "Viscaria tecknar långsiktigt leveransavtal med Boliden",
+"url": "https://www.placera.se/telegram/viscaria-viscaria-tecknar-langsiktigt-leveransavtal-med-boliden-20261222",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-22T05:06:57Z",
+"seen": "2026-12-22T05:10:06Z",
+"companies": [
+"Boliden",
+"Viscaria"
+],
+"kind": "news",
+"cause": "New order",
+"effect": 1,
+"effects": {
+"Boliden": 1,
+"Viscaria": 1
+}
+},
+{
+"id": "c8ee39e65db5",
+"title": "Bilförsäljningen i EU ökade med 7,8 procent i november – ACEA",
+"url": "https://www.placera.se/telegram/bilforsaljningen-i-eu-okade-med-7-8-procent-i-november-acea-20261222",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-22T05:06:15Z",
+"seen": "2026-12-22T05:10:06Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": 1,
+"effects": {}
+},
+{
+"id": "94fe5c7937fb",
+"title": "Pareto Securities höjer riktkursen för Trelleborg till 485 kronor (475), upprepar behåll",
+"url": "https://www.placera.se/telegram/trelleborg-pareto-securities-hojer-riktkursen-for-trelleborg-till-485-kronor-475-upprepar-behall-20261222",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-22T05:04:49Z",
+"seen": "2026-12-22T05:10:06Z",
+"companies": [
+"Trelleborg B"
+],
+"summary": "Pareto Securities raised its Trelleborg target to 485 kr from 475 kr and still says hold. The share is at 483 kr.",
+"kind": "rating",
+"cause": "Analyst rating",
+"effect": 1,
+"effects": {
+"Trelleborg B": 1
+}
+},
 {
 "id": "e7c7dd172074",
 "title": "Producentpriserna i Sydkorea ökade i årstakt i november",
@@ -1678,11 +1733,31 @@
 "sourceId": "placera-wire",
 "time": "2026-12-21T18:26:18Z",
 "seen": "2026-12-21T19:19:11Z",
-"companies": [],
+"companies": [
+"Amazon",
+"Meta Platforms",
+"Microsoft",
+"Anthropic",
+"Palantir Technologies",
+"Alphabet",
+"Alphabet Pref B",
+"Alphabet Pref A",
+"Anthropic PBC"
+],
 "kind": "news",
 "cause": "Share move",
 "effect": 0,
-"effects": {}
+"effects": {
+"Amazon": 0,
+"Meta Platforms": 0,
+"Microsoft": 0,
+"Anthropic": 0,
+"Palantir Technologies": 0,
+"Alphabet": 0,
+"Alphabet Pref B": 0,
+"Alphabet Pref A": 0,
+"Anthropic PBC": 0
+}
 },
 {
 "id": "e7e3e2b4faf2",
@@ -2639,11 +2714,15 @@
 "sourceId": "placera-wire",
 "time": "2026-12-21T16:25:30Z",
 "seen": "2026-12-21T16:36:29Z",
-"companies": [],
+"companies": [
+"Egetis Therapeutics"
+],
 "kind": "news",
 "cause": "Deal or takeover",
 "effect": 0,
-"effects": {}
+"effects": {
+"Egetis Therapeutics": 0
+}
 },
 {
 "id": "af6d5fcaa470",
@@ -2939,11 +3018,17 @@
 "sourceId": "placera-wire",
 "time": "2026-12-21T15:35:14Z",
 "seen": "2026-12-21T15:38:49Z",
-"companies": [],
+"companies": [
+"Anthropic",
+"Anthropic PBC"
+],
 "kind": "news",
 "cause": "Share move",
 "effect": -1,
-"effects": {}
+"effects": {
+"Anthropic": -1,
+"Anthropic PBC": -1
+}
 },
 {
 "id": "be063edb48d9",
@@ -6865,61 +6950,24 @@
 "cause": "News",
 "effect": 0,
 "effects": {}
-},
-{
-"id": "3ab34800d41c",
-"title": "Australien spår att exportvärdet för järnmalm faller med en fjärdedel",
-"url": "https://www.placera.se/telegram/australien-spar-att-exportvardet-for-jarnmalm-faller-med-en-fjardedel-20261221",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-21T10:12:42Z",
-"seen": "2026-12-21T10:25:17Z",
-"companies": [],
-"kind": "news",
-"cause": "Share move",
-"effect": -1,
-"effects": {}
-},
-{
-"id": "bbabe22cf26e",
-"title": "Huvudägaren SBB köper aktier i Public Property Invest för 13 miljoner kronor",
-"url": "https://www.placera.se/telegram/huvudagaren-sbb-koper-aktier-i-public-property-invest-for-13-miljoner-kronor-20261221",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-21T10:12:06Z",
-"seen": "2026-12-21T10:25:17Z",
-"companies": [
-"Public Property Invest",
-"SBB B"
-],
-"kind": "news",
-"cause": "Deal or takeover",
-"effect": 0,
-"effects": {
-"Public Property Invest": 0,
-"SBB B": 0
-}
-},
-{
-"id": "b42ac6571007",
-"title": "FÖRVÄRVAR SPANSKT BOLAG INOM PROCESSOPTIMERING",
-"url": "https://www.placera.se/telegram/sintercast-forvarvar-spanskt-bolag-inom-processoptimering-20261221",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-21T10:11:12Z",
-"seen": "2026-12-21T10:30:57Z",
-"companies": [
-"Sintercast"
-],
-"kind": "news",
-"cause": "Deal or takeover",
-"effect": 0,
-"effects": {
-"Sintercast": 0
-}
 }
 ],
 "ratings": [
+{
+"id": "83e91e790c29",
+"name": "Trelleborg B",
+"symbol": "TREL-B.ST",
+"known": true,
+"firm": "Pareto Securities",
+"kind": "hold",
+"action": "target_up",
+"rating": "repeats",
+"target": "485 kr",
+"date": "2026-12-22",
+"summary": "Pareto Securities raised its Trelleborg target to 485 kr from 475 kr and still says hold. The share is at 483 kr.",
+"source": "Placera (Finwire)",
+"url": "https://www.placera.se/telegram/trelleborg-pareto-securities-hojer-riktkursen-for-trelleborg-till-485-kronor-475-upprepar-behall-20261222"
+},
 {
 "id": "63558b7f2bd7",
 "name": "Autoliv SDB",
@@ -21510,13 +21558,6 @@
 }
 ],
 "shorts": {
-"Beijer Ref B": {
-"pct": 7.75,
-"date": "2026-12-21",
-"issuer": "Beijer Ref AB (publ)",
-"prev": 7.65,
-"changed": "2026-12-22"
-},
 "Epiroc B": {
 "pct": 2.2,
 "date": "2026-12-21",
@@ -21667,6 +21708,13 @@
 "issuer": "ASSA ABLOY AB",
 "prev": 1.37,
 "changed": "2026-12-21"
+},
+"Beijer Ref B": {
+"pct": 7.65,
+"date": "2026-12-18",
+"issuer": "Beijer Ref AB (publ)",
+"prev": 7.75,
+"changed": "2026-12-22"
 },
 "Hansa Biopharma": {
 "pct": 4.67,
@@ -23663,6 +23711,14 @@
 }
 },
 "shortChanges": [
+{
+"id": "52f3fafab8ad",
+"name": "Beijer Ref B",
+"from": 7.75,
+"to": 7.65,
+"date": "2026-12-18",
+"seen": "2026-12-22T05:10:06Z"
+},
 {
 "id": "c230166f171e",
 "name": "Beijer Ref B",
@@ -26054,14 +26110,6 @@
 "to": 0.68,
 "date": "2023-02-03",
 "seen": "2026-12-21T19:33:54Z"
-},
-{
-"id": "2cb3cff1a599",
-"name": "Addnode",
-"from": 2.49,
-"to": 0.36,
-"date": "2023-02-15",
-"seen": "2026-12-21T19:33:54Z"
 }
 ],
 "analystCounts": {
@@ -26220,12 +26268,12 @@
 "hold": 1,
 "sell": 0
 },
-"Norion Bank": {
+"Trelleborg B": {
 "buy": 1,
-"hold": 1,
+"hold": 2,
 "sell": 0
 },
-"Trelleborg B": {
+"Norion Bank": {
 "buy": 1,
 "hold": 1,
 "sell": 0
@@ -26656,6 +26704,6 @@
 "sell": 1
 }
 },
-"fiAt": "2026-12-22T04:55:25Z",
+"fiAt": "2026-12-22T05:10:06Z",
 "checked": "2026-12-22T05:00:00Z"
 }
