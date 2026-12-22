@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-22T17:58:50Z",
+"updated": "2026-12-22T18:03:43Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -11,9 +11,11 @@
 "gnews-target": "ok 8 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-upgrade": "ok 9 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-cover": "ok 1 from https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-market": "ok 35 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-market": "ok 36 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
-"yahoo": "ok 18"
+"yahoo": "ok 19",
+"fi-insiders": "ok 50",
+"fi-shorts": "ok 329"
 },
 "news": [
 {
@@ -63,6 +65,24 @@
 }
 },
 {
+"id": "8a8ba0dd6988",
+"title": "Amazon inks agreements to support new nuclear development at Pennsylvania facility",
+"url": "https://www.esgdive.com/news/amazon-vistra-x-energy-agreement-ppa-new-nuclear-development-beaver-valley-pa/886592/?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-22T17:48:00Z",
+"seen": "2026-12-22T18:03:43Z",
+"companies": [
+"Amazon"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Amazon": 0
+}
+},
+{
 "id": "e8cfcf80a671",
 "title": "S&P cuts Nvidia credit rating, slaps negative outlook amid governance concerns",
 "url": "https://finance.yahoo.com/markets/stocks/articles/p-cuts-nvidia-credit-rating-174553261.html?.tsrc=rss",
@@ -75,6 +95,24 @@
 ],
 "kind": "news",
 "cause": "Outlook",
+"effect": -1,
+"effects": {
+"Nvidia": -1
+}
+},
+{
+"id": "9561a49a7774",
+"title": "Nvidia and AMD Slide as Congress Tightens AI Chip Export Rules",
+"url": "https://finance.yahoo.com/technology/ai/articles/nvidia-amd-slide-congress-tightens-174533321.html?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-22T17:45:33Z",
+"seen": "2026-12-22T18:03:43Z",
+"companies": [
+"Nvidia"
+],
+"kind": "news",
+"cause": "Share move",
 "effect": -1,
 "effects": {
 "Nvidia": -1
@@ -280,15 +318,11 @@
 "sourceId": "placera-wire",
 "time": "2026-12-22T17:16:30Z",
 "seen": "2026-12-22T17:33:54Z",
-"companies": [
-"Nvidia"
-],
+"companies": [],
 "kind": "news",
 "cause": "Outlook",
 "effect": -1,
-"effects": {
-"Nvidia": -1
-}
+"effects": {}
 },
 {
 "id": "f2dda801f76c",
@@ -424,6 +458,20 @@
 "kind": "news",
 "cause": "News",
 "effect": 0,
+"effects": {}
+},
+{
+"id": "8f53ad0a1625",
+"title": "AI-jättar faller i New York – uppåt i Stockholm",
+"url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5ydnhYaHQ2MUJnNTltdUpYbmZxUC0tMXFXSmpxbDhTQk1vS2dYeDQwQ3FGRG8zdktxTk1KM2h1TmJCR3lYZHJ2aW1oZkNsdkRuYU9pbElUT3B4Q3VzRGloblg3M3dqVDlMWS1jOHJrVDhGeDM3MTNnLXRtSQ?oc=5",
+"source": "Aftonbladet",
+"sourceId": "gnews-market",
+"time": "2026-12-22T16:47:01Z",
+"seen": "2026-12-22T18:03:43Z",
+"companies": [],
+"kind": "news",
+"cause": "Share move",
+"effect": -1,
 "effects": {}
 },
 {
@@ -602,12 +650,10 @@
 "STMicroelectronics N.V. ADR",
 "BMW",
 "Infineon Technologies",
-"ASML Holding",
 "Deutsche Bank",
 "Societe Generale",
 "Stellantis",
 "STMicroelectronics",
-"ASML HOLDING",
 "Mercedes-Benz"
 ],
 "kind": "news",
@@ -617,12 +663,10 @@
 "STMicroelectronics N.V. ADR": -1,
 "BMW": -1,
 "Infineon Technologies": -1,
-"ASML Holding": -1,
 "Deutsche Bank": -1,
 "Societe Generale": -1,
 "Stellantis": -1,
 "STMicroelectronics": -1,
-"ASML HOLDING": -1,
 "Mercedes-Benz": -1
 }
 },
@@ -1717,15 +1761,11 @@
 "sourceId": "placera-wire",
 "time": "2026-12-22T15:04:01Z",
 "seen": "2026-12-22T15:37:27Z",
-"companies": [
-"W5 Solutions"
-],
+"companies": [],
 "kind": "news",
 "cause": "New order",
 "effect": 1,
-"effects": {
-"W5 Solutions": 1
-}
+"effects": {}
 },
 {
 "id": "f5e9c08469ec",
@@ -1880,7 +1920,6 @@
 "Arm Holdings",
 "Qualcomm",
 "Intel",
-"Nvidia",
 "AMD"
 ],
 "kind": "news",
@@ -1892,7 +1931,6 @@
 "Arm Holdings": -1,
 "Qualcomm": -1,
 "Intel": -1,
-"Nvidia": -1,
 "AMD": -1
 }
 },
@@ -2136,15 +2174,11 @@
 "sourceId": "placera-wire",
 "time": "2026-12-22T14:16:00Z",
 "seen": "2026-12-22T14:21:04Z",
-"companies": [
-"Westpay"
-],
+"companies": [],
 "kind": "news",
 "cause": "News",
 "effect": 0,
-"effects": {
-"Westpay": 0
-}
+"effects": {}
 },
 {
 "id": "d5daaebe4f6f",
@@ -6917,48 +6951,6 @@
 "kind": "news",
 "cause": "News",
 "effect": 0,
-"effects": {}
-},
-{
-"id": "dcee9a7c9557",
-"title": "Erdogan varnar för motåtgärder om Turkiet utesluts från EU:s industriregler",
-"url": "https://www.placera.se/telegram/erdogan-varnar-for-motatgarder-om-turkiet-utesluts-fran-eu-s-industriregler-20261222",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-22T08:10:30Z",
-"seen": "2026-12-22T08:16:25Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": -1,
-"effects": {}
-},
-{
-"id": "295e49ddfbfa",
-"title": "Stockholmsbörsen väntas inleda uppåt, Medivir tecknar licensavtal (FinWire Smallcap)",
-"url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9PYzJBX0dqMU1kT2JXejBVNk5EYk80SzE5QWJ6WG1lR19ISjV4alRUNm96TnVoQXUtUzJSbGZJVklpYUtkaDdEd0x4RkJYUl8wLWZyU1JNT1lZUVFwSzVR?oc=5",
-"source": "Aktiellt",
-"sourceId": "gnews-market",
-"time": "2026-12-22T08:10:10Z",
-"seen": "2026-12-22T08:10:52Z",
-"companies": [],
-"kind": "news",
-"cause": "New order",
-"effect": 1,
-"effects": {}
-},
-{
-"id": "74fb28fe7a7d",
-"title": "Stockholmsbörsen inleder uppåt – rally i läkemedelsbolag",
-"url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE84LVdEaXVCWVN1M3BsZURYcXRfNEstTkFuaEhmTGtudUxEY3lWc0x0c0sta255Vm0zLUdvZjZLbzhsQk05M2UxZTNadmgwWmZtX1FVMl9sUjltVVlFeVA1ZFU4dHRTRjBaNzFmSDVMSHlXVEtidlh5Rg?oc=5",
-"source": "EFN",
-"sourceId": "gnews-market",
-"time": "2026-12-22T08:09:40Z",
-"seen": "2026-12-22T08:10:52Z",
-"companies": [],
-"kind": "news",
-"cause": "Share move",
-"effect": 1,
 "effects": {}
 }
 ],
@@ -24118,11 +24110,6 @@
 "prev": 0.14,
 "changed": "2026-12-21"
 },
-"Isr Immune System Regulation": {
-"pct": 0.43,
-"date": "2022-08-29",
-"issuer": "ISR Immune System Regulation Holding AB (publ)"
-},
 "Kancera": {
 "pct": 0.19,
 "date": "2021-03-03",
@@ -27332,6 +27319,6 @@
 "sell": 0
 }
 },
-"fiAt": "2026-12-22T17:48:51Z",
-"checked": "2026-12-22T17:00:00Z"
+"fiAt": "2026-12-22T18:03:43Z",
+"checked": "2026-12-22T18:00:00Z"
 }
