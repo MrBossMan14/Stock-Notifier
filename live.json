@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-22T06:55:40Z",
+"updated": "2026-12-22T07:00:32Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -11,11 +11,45 @@
 "gnews-target": "ok 6 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-upgrade": "ok 10 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-cover": "empty https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-market": "HTTPError: HTTP Error 429: Too Many Requests (https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv)",
+"gnews-market": "ok 30 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
-"yahoo": "ok 18"
+"yahoo": "ok 18",
+"fi-insiders": "ok 50",
+"fi-shorts": "ok 331"
 },
 "news": [
+{
+"id": "9ef293a7a3e5",
+"title": "Nvidias vd lovar att återvinna medarbetarnas förtroende efter turbulensen",
+"url": "https://www.placera.se/telegram/nvidia-nvidias-vd-lovar-att-atervinna-medarbetarnas-fortroende-efter-turbulensen-20261222",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-22T06:57:23Z",
+"seen": "2026-12-22T07:00:32Z",
+"companies": [
+"Nvidia"
+],
+"kind": "news",
+"cause": "Management change",
+"effect": 0,
+"effects": {
+"Nvidia": 0
+}
+},
+{
+"id": "9b7ecbd6ef0b",
+"title": "USA:s senat godkänner skärpta exportkontroller för AI-chip till Kina",
+"url": "https://www.placera.se/telegram/usa-s-senat-godkanner-skarpta-exportkontroller-for-ai-chip-till-kina-20261222",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-22T06:55:14Z",
+"seen": "2026-12-22T07:00:32Z",
+"companies": [],
+"kind": "news",
+"cause": "Approval or launch",
+"effect": 1,
+"effects": {}
+},
 {
 "id": "915249431fb9",
 "title": "Lutnick: Kinas grepp om kritiska mineraler begränsar USA:s handlingsutrymme",
@@ -111,6 +145,34 @@
 "effects": {
 "Skanska B": 0
 }
+},
+{
+"id": "764c23c51b5d",
+"title": "BRENT-OLJAN NED NÅGOT TILL 90 USD",
+"url": "https://www.placera.se/telegram/ravaror-brent-oljan-ned-nagot-till-90-usd-tabell-20261222",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-22T06:42:14Z",
+"seen": "2026-12-22T07:00:32Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {}
+},
+{
+"id": "d80f707fdafb",
+"title": "Börsen idag: Positiv öppning väntas",
+"url": "https://www.placera.se/telegram/borsen-idag-borsen-idag-positiv-oppning-vantas-20261222",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-22T06:41:00Z",
+"seen": "2026-12-22T07:00:32Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": 1,
+"effects": {}
 },
 {
 "id": "409246816a99",
@@ -791,6 +853,24 @@
 "cause": "News",
 "effect": 0,
 "effects": {}
+},
+{
+"id": "789a6301cb9a",
+"title": "Stockholmsbörsen är fortsatt övervärderad: bara Elekta är undervärderad",
+"url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQankxNE9hVE5QbzNPVjd3eEdhOGtPSDU0emFKTEhneGZlSUFNZ1EyanE3QU9lb0pFX1YyYzd4QmNNR1EyWlI3Z1B3Rno4blpQTXJUOHM5X1Z3ODByaklmeFcybjcxZW5CYnJpeWhicW5RdVJQdGlXbFRJTHc0ZWgtTVA4MjdmNndVczFHaG5hY3FrMDZwWVcyOGxLYTIzYklaVmpaSDF2b3k?oc=5",
+"source": "Morningstar",
+"sourceId": "gnews-market",
+"time": "2026-12-22T06:00:00Z",
+"seen": "2026-12-22T07:00:32Z",
+"companies": [
+"Elekta B"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Elekta B": 0
+}
 },
 {
 "id": "8ee9560f8e39",
@@ -2370,6 +2450,20 @@
 "effects": {
 "Nvidia": 0
 }
+},
+{
+"id": "dd3a35627166",
+"title": "Stockholmsbörsen klättrar – Fagerhult vänder ner",
+"url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5CSW1KaU5pLXhnSHhad0JDZWVvY0ZTdWxiRnNudGF4dE1oVHRxTHQ4QXVZYzFzbXkzeHduci0wTXQwcng2bHh4cEl2M2VxT3NHREMweU1POU5EVVk?oc=5",
+"source": "EFN",
+"sourceId": "gnews-market",
+"time": "2026-12-21T21:33:14Z",
+"seen": "2026-12-22T07:00:32Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {}
 },
 {
 "id": "202f0c552e9d",
@@ -6862,102 +6956,6 @@
 "cause": "News",
 "effect": 0,
 "effects": {}
-},
-{
-"id": "3a97e3a93f06",
-"title": "NowVertical Partners with Google Cloud to Launch Atalaya, an AI-Powered Fraud and Collusion Intelligence Solution",
-"url": "https://finance.yahoo.com/technology/ai/articles/nowvertical-partners-google-cloud-launch-123000047.html?.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-21T12:30:00Z",
-"seen": "2026-12-21T12:40:44Z",
-"companies": [
-"Alphabet"
-],
-"kind": "news",
-"cause": "Approval or launch",
-"effect": 1,
-"effects": {
-"Alphabet": 1
-}
-},
-{
-"id": "aab52dbe3887",
-"title": "FDA godkänner Lohypto mot högt blodtryck",
-"url": "https://www.placera.se/telegram/fda-godkanner-lohypto-mot-hogt-blodtryck-20261221",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-21T12:25:10Z",
-"seen": "2026-12-21T12:30:59Z",
-"companies": [],
-"kind": "news",
-"cause": "Approval or launch",
-"effect": 1,
-"effects": {}
-},
-{
-"id": "3bfaa5a84838",
-"title": "EBM har genomfört en razzia mot Svea Mining",
-"url": "https://www.placera.se/telegram/svea-mining-ebm-har-genomfort-en-razzia-mot-svea-mining-expressen-20261221",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-21T12:25:09Z",
-"seen": "2026-12-21T12:30:59Z",
-"companies": [
-"Svea Mining"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Svea Mining": 0
-}
-},
-{
-"id": "4748db18b0e7",
-"title": "Just nu Bonesupport faller på stigande på Stockholmsbörs",
-"url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQWGNxLVo4ODhINjl2QURkVlhjR3JFNGZ2alpQajJscmx5cUZnVjhOMlhzLWs5eDFxYldBdGZzSjlVRGkxdS1mZklOLWt5ZTItX1FMZ25NNGo1RW4yQXc2aWc2TGhsZGF2S1poXzFFWlExZ1hDaHNlZWNkSWZRT1dmRk56QnRwSmhsYVlfV01ZampZWG4x?oc=5",
-"source": "Placera.se",
-"sourceId": "gnews-market",
-"time": "2026-12-21T12:24:51Z",
-"seen": "2026-12-21T12:25:22Z",
-"companies": [],
-"kind": "news",
-"cause": "Share move",
-"effect": -1,
-"effects": {}
-},
-{
-"id": "cca11196228b",
-"title": "Bonesupport faller på stigande på Stockholmsbörs",
-"url": "https://www.placera.se/nyheter/bonesupport-faller-pa-stigande-pa-stockholmsbors-2026-12-21",
-"source": "Placera",
-"sourceId": "placera",
-"time": "2026-12-21T12:22:24Z",
-"seen": "2026-12-21T12:25:22Z",
-"companies": [],
-"kind": "news",
-"cause": "Share move",
-"effect": -1,
-"effects": {}
-},
-{
-"id": "49f76e0affd9",
-"title": "There's More to Nvidia Than Just Its Numbers, and That's the Real Problem",
-"url": "https://www.fool.com/investing/2026/12/21/theres-more-to-nvidia-than-just-its-numbers-and-thats-the-real-problem/?.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-21T12:21:01Z",
-"seen": "2026-12-21T12:35:51Z",
-"companies": [
-"Nvidia"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Nvidia": 0
-}
 }
 ],
 "ratings": [
@@ -10164,6 +10162,26 @@
 "status": "Historik",
 "url": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Rapportsammanst%C3%A4llning/Index/A004E761-2?s%C3%B6kfunktion=Insyn",
 "name": "Bioinvent International"
+},
+{
+"id": "A004E7661",
+"published": "2026-12-22",
+"company": "AcuCort AB",
+"person": "Jan Poulsen",
+"role": "board member",
+"related": true,
+"kind": "Förvärv",
+"action": "bought",
+"instrument": "AcuCort",
+"type": "Aktie",
+"date": "2026-12-18",
+"volume": 100000.0,
+"price": 0.2314,
+"currency": "SEK",
+"amount": 23140,
+"status": "",
+"url": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Rapportsammanst%C3%A4llning/Index/A004E766-1?s%C3%B6kfunktion=Insyn",
+"name": "Acucort"
 },
 {
 "id": "A004E7641",
@@ -26843,6 +26861,6 @@
 "sell": 0
 }
 },
-"fiAt": "2026-12-22T06:45:42Z",
-"checked": "2026-12-22T06:00:00Z"
+"fiAt": "2026-12-22T07:00:32Z",
+"checked": "2026-12-22T07:00:00Z"
 }
