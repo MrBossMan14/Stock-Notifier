@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-22T13:01:16Z",
+"updated": "2026-12-22T13:06:17Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -11,11 +11,47 @@
 "gnews-target": "ok 9 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-upgrade": "ok 10 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-cover": "empty https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-market": "ok 36 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-market": "HTTPError: HTTP Error 429: Too Many Requests (https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv)",
 "placera-wire": "ok 50 from page",
 "yahoo": "ok 20"
 },
 "news": [
+{
+"id": "1455bda93dc0",
+"title": "Image Systems får order värd knappt 5,4 miljoner kronor",
+"url": "https://www.placera.se/telegram/image-systems-image-systems-far-order-vard-knappt-5-4-miljoner-kronor-20261222",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-22T13:02:05Z",
+"seen": "2026-12-22T13:06:17Z",
+"companies": [
+"Image Systems"
+],
+"kind": "news",
+"cause": "New order",
+"effect": 1,
+"effects": {
+"Image Systems": 1
+}
+},
+{
+"id": "ab86b5d5b746",
+"title": "DNB CARNEGIE HAR HÖJT RIKTKURSEN TILL 140 KR (120)",
+"url": "https://www.placera.se/telegram/storytel-dnb-carnegie-har-hojt-riktkursen-till-140-kr-120-20261222",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-22T12:50:18Z",
+"seen": "2026-12-22T13:06:17Z",
+"companies": [
+"Storytel B"
+],
+"kind": "news",
+"cause": "Analyst view",
+"effect": 1,
+"effects": {
+"Storytel B": 1
+}
+},
 {
 "id": "6dcaf2456dfb",
 "title": "Meta Is Up 18% in a Month and Has 55 Buy Ratings With Just One Sell. Here’s What Wall Street Expects",
@@ -6701,43 +6737,6 @@
 "cause": "Quarterly report",
 "effect": 1,
 "effects": {}
-},
-{
-"id": "4657c9254bf6",
-"title": "PARETO HÖJER RIKTKURSEN TILL 485 KR (475) (OMS)",
-"url": "https://www.placera.se/telegram/trelleborg-pareto-hojer-riktkursen-till-485-kr-475-oms-20261222",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-22T05:12:14Z",
-"seen": "2026-12-22T05:40:06Z",
-"companies": [
-"Trelleborg B"
-],
-"kind": "news",
-"cause": "Analyst view",
-"effect": 1,
-"effects": {
-"Trelleborg B": 1
-}
-},
-{
-"id": "f9161278208c",
-"title": "SEB höjer Addtech till köp (behåll), riktkurs 394 kronor (340)",
-"url": "https://www.placera.se/telegram/addtech-seb-hojer-addtech-till-kop-behall-riktkurs-394-kronor-340-20261222",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-22T05:11:58Z",
-"seen": "2026-12-22T05:40:06Z",
-"companies": [
-"Addtech B"
-],
-"summary": "SEB upgraded Addtech to buy (from hold), target 394 kr (was 340 kr). The share is at 349 kr, 13% below the target.",
-"kind": "rating",
-"cause": "Analyst rating",
-"effect": 1,
-"effects": {
-"Addtech B": 1
-}
 }
 ],
 "ratings": [
