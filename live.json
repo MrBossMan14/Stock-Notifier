@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-22T14:45:35Z",
+"updated": "2026-12-22T14:55:21Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -11,11 +11,41 @@
 "gnews-target": "ok 8 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-upgrade": "ok 10 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-cover": "empty https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-market": "ok 35 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-market": "ok 34 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
-"yahoo": "ok 19"
+"yahoo": "ok 20",
+"fi-insiders": "ok 50",
+"fi-shorts": "ok 331"
 },
 "news": [
+{
+"id": "c99c07d200b3",
+"title": "Spanien förlänger bankskatten med ytterligare ett år",
+"url": "https://www.placera.se/telegram/banco-santander-spanien-forlanger-bankskatten-med-ytterligare-ett-ar-20261222",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-22T14:49:51Z",
+"seen": "2026-12-22T14:55:21Z",
+"companies": [
+"Banco Bilbao Vizcaya Argentaria ADR",
+"Banco Santander SA",
+"Banco Santander Chile ADR",
+"Banco Santander ADR",
+"Banco Santander Brasil ADR",
+"Banco Bilbao Vizcaya Argentaria S.A."
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Banco Bilbao Vizcaya Argentaria ADR": 0,
+"Banco Santander SA": 0,
+"Banco Santander Chile ADR": 0,
+"Banco Santander ADR": 0,
+"Banco Santander Brasil ADR": 0,
+"Banco Bilbao Vizcaya Argentaria S.A.": 0
+}
+},
 {
 "id": "38c4caf70836",
 "title": "Miljardären Len Blavatnik köper in sig i CNBC:s moderbolag – BN",
@@ -50,6 +80,24 @@
 "effect": 0,
 "effects": {
 "JM": 0
+}
+},
+{
+"id": "650627268296",
+"title": "Is Nvidia Stock a Buy After Its 18% Rebound From a 19-Month Low?",
+"url": "https://www.fool.com/investing/2026/12/22/is-nvidia-stock-a-buy-after-its-18-rebound-from-a-19-month-low/?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-22T14:37:01Z",
+"seen": "2026-12-22T14:55:21Z",
+"companies": [
+"Nvidia"
+],
+"kind": "news",
+"cause": "News",
+"effect": 1,
+"effects": {
+"Nvidia": 1
 }
 },
 {
@@ -6743,40 +6791,6 @@
 "kind": "news",
 "cause": "Approval or launch",
 "effect": 1,
-"effects": {}
-},
-{
-"id": "599216585edd",
-"title": "Anthropic lanserar AI-modellerna Claude Opus 5.6 och Sonnet 5.6",
-"url": "https://www.placera.se/telegram/anthropic-anthropic-lanserar-ai-modellerna-claude-opus-5-6-och-sonnet-5-6-20261222",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-22T06:38:58Z",
-"seen": "2026-12-22T06:45:42Z",
-"companies": [
-"Anthropic",
-"Anthropic PBC"
-],
-"kind": "news",
-"cause": "Approval or launch",
-"effect": 1,
-"effects": {
-"Anthropic": 1,
-"Anthropic PBC": 1
-}
-},
-{
-"id": "daf05bbf91ac",
-"title": "Stockholmsbörsen fortsätter uppåt",
-"url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9yX2N2enpfWk5xS3lES2VrRzNYc0pGbUdMU1NLUmRGeUJ0ckVPRzdOb0Q5U1JhVXlqV1ByNjRLdG5qM0tpdWkzOW9RTjZZYjR2YUVrM042Y0V4V0FSdGNRRHFDUDRIX0xPVFp1MzB1SThOOVNaazdv?oc=5",
-"source": "Västerbottens-Kuriren",
-"sourceId": "gnews-market",
-"time": "2026-12-22T06:37:35Z",
-"seen": "2026-12-22T08:16:25Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": 0,
 "effects": {}
 }
 ],
@@ -21848,32 +21862,18 @@
 "prev": 2.99,
 "changed": "2026-12-22"
 },
-"Cellavision": {
-"pct": 0.55,
-"date": "2026-12-17",
-"issuer": "CellaVision AB",
-"prev": 0.65,
-"changed": "2026-12-22"
-},
-"Powercell Sweden": {
-"pct": 4.54,
+"Fasadgruppen": {
+"pct": 1.11,
 "date": "2026-12-21",
-"issuer": "Powercell Sweden AB (publ)",
-"prev": 4.65,
+"issuer": "Fasadgruppen Group AB (publ)",
+"prev": 1.09,
 "changed": "2026-12-22"
 },
-"Thule": {
-"pct": 4.27,
-"date": "2026-12-16",
-"issuer": "Thule Group AB",
-"prev": 4.46,
-"changed": "2026-12-22"
-},
-"Evolution": {
-"pct": 3.9,
+"Munters": {
+"pct": 7.6,
 "date": "2026-12-21",
-"issuer": "Evolution AB (publ)",
-"prev": 3.89,
+"issuer": "Munters Group AB",
+"prev": 7.51,
 "changed": "2026-12-22"
 },
 "Jm": {
@@ -21881,20 +21881,6 @@
 "date": "2026-12-21",
 "issuer": "JM AB",
 "prev": 11.7,
-"changed": "2026-12-22"
-},
-"Haypp": {
-"pct": 3.5,
-"date": "2026-12-21",
-"issuer": "Haypp Group AB (publ)",
-"prev": 3.4,
-"changed": "2026-12-22"
-},
-"Saab B": {
-"pct": 1.47,
-"date": "2026-12-15",
-"issuer": "SAAB Aktiebolag",
-"prev": 1.57,
 "changed": "2026-12-22"
 },
 "Invisio": {
@@ -21916,20 +21902,6 @@
 "date": "2026-12-21",
 "issuer": "Verisure plc",
 "prev": 1.66,
-"changed": "2026-12-22"
-},
-"Gomspace": {
-"pct": 0.88,
-"date": "2026-12-02",
-"issuer": "GomSpace Group AB",
-"prev": 1.07,
-"changed": "2026-12-22"
-},
-"Mips": {
-"pct": 9.07,
-"date": "2026-12-21",
-"issuer": "Mips AB",
-"prev": 9.26,
 "changed": "2026-12-22"
 },
 "New Wave": {
@@ -22035,6 +22007,13 @@
 "date": "2026-12-21",
 "issuer": "Avanza Bank Holding AB",
 "prev": 5.93,
+"changed": "2026-12-22"
+},
+"Mips": {
+"pct": 9.26,
+"date": "2026-12-21",
+"issuer": "Mips AB",
+"prev": 9.07,
 "changed": "2026-12-22"
 },
 "Hansa Biopharma": {
@@ -22261,6 +22240,13 @@
 "prev": 1.14,
 "changed": "2026-12-22"
 },
+"Saab B": {
+"pct": 1.57,
+"date": "2026-12-17",
+"issuer": "SAAB Aktiebolag",
+"prev": 1.47,
+"changed": "2026-12-22"
+},
 "Ovzon": {
 "pct": 1.6,
 "date": "2026-12-21",
@@ -22294,13 +22280,6 @@
 "date": "2026-12-21",
 "issuer": "Terranet Holding AB",
 "prev": 0.53,
-"changed": "2026-12-22"
-},
-"Munters": {
-"pct": 7.51,
-"date": "2026-12-21",
-"issuer": "Munters Group AB",
-"prev": 7.6,
 "changed": "2026-12-22"
 },
 "Dynavox": {
@@ -22372,6 +22351,13 @@
 "issuer": "Acconeer AB",
 "prev": 0.46,
 "changed": "2026-12-21"
+},
+"Powercell Sweden": {
+"pct": 4.65,
+"date": "2026-12-21",
+"issuer": "Powercell Sweden AB (publ)",
+"prev": 4.54,
+"changed": "2026-12-22"
 },
 "Asker Healthcare": {
 "pct": 4.03,
@@ -22547,6 +22533,13 @@
 "issuer": "Modern Times Group MTG AB",
 "prev": 1.74,
 "changed": "2026-12-21"
+},
+"Cellavision": {
+"pct": 0.65,
+"date": "2026-12-18",
+"issuer": "CellaVision AB",
+"prev": 0.55,
+"changed": "2026-12-22"
 },
 "Minesto": {
 "pct": 4.41,
@@ -22756,6 +22749,13 @@
 "prev": 0.19,
 "changed": "2026-12-21"
 },
+"Haypp": {
+"pct": 3.4,
+"date": "2026-12-17",
+"issuer": "Haypp Group AB (publ)",
+"prev": 3.5,
+"changed": "2026-12-22"
+},
 "Alfa Laval": {
 "pct": 0.9,
 "date": "2026-12-17",
@@ -22864,6 +22864,13 @@
 "prev": 0.55,
 "changed": "2026-12-21"
 },
+"Thule": {
+"pct": 4.46,
+"date": "2026-12-16",
+"issuer": "Thule Group AB",
+"prev": 4.27,
+"changed": "2026-12-22"
+},
 "Cloetta B": {
 "pct": 0.1,
 "date": "2026-12-10",
@@ -22915,6 +22922,13 @@
 "issuer": "Truecaller AB",
 "prev": 8.11,
 "changed": "2026-12-21"
+},
+"Evolution": {
+"pct": 3.89,
+"date": "2026-12-16",
+"issuer": "Evolution AB (publ)",
+"prev": 3.9,
+"changed": "2026-12-22"
 },
 "Hms Networks": {
 "pct": 0.8,
@@ -23004,13 +23018,6 @@
 "date": "2026-12-15",
 "issuer": "Sdiptech AB (publ)",
 "prev": 1.95,
-"changed": "2026-12-21"
-},
-"Fasadgruppen": {
-"pct": 1.09,
-"date": "2026-12-15",
-"issuer": "Fasadgruppen Group AB (publ)",
-"prev": 0.21,
 "changed": "2026-12-21"
 },
 "Itab": {
@@ -23408,6 +23415,13 @@
 "issuer": "Acast AB (publ)",
 "prev": 0.19,
 "changed": "2026-12-21"
+},
+"Gomspace": {
+"pct": 1.07,
+"date": "2026-12-02",
+"issuer": "GomSpace Group AB",
+"prev": 0.88,
+"changed": "2026-12-22"
 },
 "Volati": {
 "pct": 0.2,
@@ -23999,6 +24013,86 @@
 }
 },
 "shortChanges": [
+{
+"id": "2128244ddfd4",
+"name": "Gomspace",
+"from": 0.88,
+"to": 1.07,
+"date": "2026-12-02",
+"seen": "2026-12-22T14:55:21Z"
+},
+{
+"id": "c88e7b276002",
+"name": "Evolution",
+"from": 3.9,
+"to": 3.89,
+"date": "2026-12-16",
+"seen": "2026-12-22T14:55:21Z"
+},
+{
+"id": "f42481f37536",
+"name": "Thule",
+"from": 4.27,
+"to": 4.46,
+"date": "2026-12-16",
+"seen": "2026-12-22T14:55:21Z"
+},
+{
+"id": "422361117b61",
+"name": "Haypp",
+"from": 3.5,
+"to": 3.4,
+"date": "2026-12-17",
+"seen": "2026-12-22T14:55:21Z"
+},
+{
+"id": "a8783f406b0a",
+"name": "Cellavision",
+"from": 0.55,
+"to": 0.65,
+"date": "2026-12-18",
+"seen": "2026-12-22T14:55:21Z"
+},
+{
+"id": "ccf1f8a4366d",
+"name": "Powercell Sweden",
+"from": 4.54,
+"to": 4.65,
+"date": "2026-12-21",
+"seen": "2026-12-22T14:55:21Z"
+},
+{
+"id": "db9fa8b3a0ec",
+"name": "Saab B",
+"from": 1.47,
+"to": 1.57,
+"date": "2026-12-17",
+"seen": "2026-12-22T14:55:21Z"
+},
+{
+"id": "53ffda5f01a4",
+"name": "Mips",
+"from": 9.07,
+"to": 9.26,
+"date": "2026-12-21",
+"seen": "2026-12-22T14:55:21Z"
+},
+{
+"id": "73bda8b1fb6b",
+"name": "Munters",
+"from": 7.51,
+"to": 7.6,
+"date": "2026-12-21",
+"seen": "2026-12-22T14:55:21Z"
+},
+{
+"id": "6692b9b3c133",
+"name": "Fasadgruppen",
+"from": 1.09,
+"to": 1.11,
+"date": "2026-12-21",
+"seen": "2026-12-22T14:55:21Z"
+},
 {
 "id": "bf4fcddc4336",
 "name": "New Wave",
@@ -26318,86 +26412,6 @@
 "to": 0.55,
 "date": "2026-11-24",
 "seen": "2026-12-21T20:05:06Z"
-},
-{
-"id": "d2dcdf166645",
-"name": "Net Insight",
-"from": 0.1,
-"to": 0.97,
-"date": "2026-11-25",
-"seen": "2026-12-21T20:05:06Z"
-},
-{
-"id": "3849dd369373",
-"name": "Alimak",
-"from": 0.1,
-"to": 1.01,
-"date": "2026-11-20",
-"seen": "2026-12-21T20:05:06Z"
-},
-{
-"id": "1eb6af81ce6c",
-"name": "Aq",
-"from": 0.41,
-"to": 0.61,
-"date": "2026-11-26",
-"seen": "2026-12-21T20:05:06Z"
-},
-{
-"id": "7e3673b4eb95",
-"name": "Loomis",
-"from": 2.15,
-"to": 0.83,
-"date": "2026-11-06",
-"seen": "2026-12-21T20:05:06Z"
-},
-{
-"id": "d568af42f3ae",
-"name": "BioArctic B",
-"from": 2.25,
-"to": 1.48,
-"date": "2026-11-26",
-"seen": "2026-12-21T20:05:06Z"
-},
-{
-"id": "5f73fc65256a",
-"name": "Ratos B",
-"from": 1.45,
-"to": 0.3,
-"date": "2026-06-02",
-"seen": "2026-12-21T20:05:06Z"
-},
-{
-"id": "1a588b0514d0",
-"name": "Bufab",
-"from": 0.36,
-"to": 0.72,
-"date": "2026-12-01",
-"seen": "2026-12-21T20:05:06Z"
-},
-{
-"id": "aa9020c8fa7e",
-"name": "B3 Consulting",
-"from": 0.1,
-"to": 0.19,
-"date": "2026-12-01",
-"seen": "2026-12-21T20:05:06Z"
-},
-{
-"id": "b76e8db9e6aa",
-"name": "AFRY",
-"from": 0.19,
-"to": 0.49,
-"date": "2026-12-02",
-"seen": "2026-12-21T20:05:06Z"
-},
-{
-"id": "6e365818d196",
-"name": "Clas Ohlson B",
-"from": 1.86,
-"to": 1.45,
-"date": "2026-12-02",
-"seen": "2026-12-21T20:05:06Z"
 }
 ],
 "analystCounts": {
@@ -27017,6 +27031,6 @@
 "sell": 0
 }
 },
-"fiAt": "2026-12-22T14:39:44Z",
+"fiAt": "2026-12-22T14:55:21Z",
 "checked": "2026-12-22T14:00:00Z"
 }
