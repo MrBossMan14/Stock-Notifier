@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-22T09:46:12Z",
+"updated": "2026-12-22T09:51:04Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -7,15 +7,63 @@
 "realtid": "ok 10 from https://www.realtid.se/feed/",
 "affarsvarlden": "HTTPError: HTTP Error 404: Not Found (https://www.affarsvarlden.se/rss)",
 "borsvarlden": "HTTPError: HTTP Error 404: Not Found (https://borsvarlden.com/feed.xml)",
-"gnews-ratings": "ok 8 from https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-ratings": "HTTPError: HTTP Error 429: Too Many Requests (https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv)",
 "gnews-target": "ok 9 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-upgrade": "ok 9 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-cover": "empty https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-market": "ok 29 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-market": "ok 30 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
-"yahoo": "ok 18"
+"yahoo": "ok 19"
 },
 "news": [
+{
+"id": "041d41066c81",
+"title": "Saab bekräftar deltagande i Ukrainas Patriotutmanare Freyja",
+"url": "https://www.placera.se/telegram/saab-saab-bekraftar-deltagande-i-ukrainas-patriotutmanare-freyja-nordic-defense-watch-20261222",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-22T09:48:45Z",
+"seen": "2026-12-22T09:51:04Z",
+"companies": [
+"Saab B",
+"Kongsberg Gruppen"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Saab B": 0,
+"Kongsberg Gruppen": 0
+}
+},
+{
+"id": "14f10601c858",
+"title": "FN utser för första gången en kvinna till tillförordnad generalsekreterare",
+"url": "https://www.placera.se/telegram/fn-utser-for-forsta-gangen-en-kvinna-till-tillforordnad-generalsekreterare-20261222",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-22T09:46:48Z",
+"seen": "2026-12-22T09:51:04Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {}
+},
+{
+"id": "4fcd995b4319",
+"title": "Global råstålsproduktion minskade med 2,4 procent på årsbasis i november",
+"url": "https://www.placera.se/telegram/global-rastalsproduktion-minskade-med-2-4-procent-pa-arsbasis-i-november-20261222",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-22T09:46:14Z",
+"seen": "2026-12-22T09:51:04Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": -1,
+"effects": {}
+},
 {
 "id": "d7aa967c9252",
 "title": "Antalet pågående inkassoärenden minskar för tredje månaden i rad",
@@ -6720,56 +6768,6 @@
 "effects": {
 "Tesla": 1
 }
-},
-{
-"id": "a58c13f009da",
-"title": "Underweight Position in Microsoft (MSFT) Detracted as Shares Re-Rate on Strong Cloud Outlook",
-"url": "https://finance.yahoo.com/markets/stocks/articles/underweight-position-microsoft-msft-detracted-174644672.html?.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-21T17:46:44Z",
-"seen": "2026-12-21T17:55:07Z",
-"companies": [
-"Microsoft"
-],
-"kind": "news",
-"cause": "Outlook",
-"effect": 1,
-"effects": {
-"Microsoft": 1
-}
-},
-{
-"id": "49e94eb5f16c",
-"title": "Alphabet Stock Jumps as Google Unleashes New Gemini AI Model",
-"url": "https://finance.yahoo.com/technology/ai/articles/alphabet-stock-jumps-google-unleashes-174211016.html?.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-21T17:42:11Z",
-"seen": "2026-12-21T18:10:23Z",
-"companies": [
-"Alphabet"
-],
-"kind": "news",
-"cause": "Share move",
-"effect": 1,
-"effects": {
-"Alphabet": 1
-}
-},
-{
-"id": "07c8351229d9",
-"title": "FDA-bakslag sänker läkemedelsduon – börsen lyfter",
-"url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBJcG9SZ3BWNGhCaEEwTUI1bkdYaUhuaVdDX3ZxV0RZM0puc1M0U0RNTmN6LVBhUU5JU2JEWExfSFlCQ0FPSWp5QlVvaDd5RjZ6Wmp4Q2xWdmVtWUJRWEF5R0lJY0E?oc=5",
-"source": "EFN",
-"sourceId": "gnews-market",
-"time": "2026-12-21T17:41:45Z",
-"seen": "2026-12-21T21:08:00Z",
-"companies": [],
-"kind": "news",
-"cause": "Approval or launch",
-"effect": 1,
-"effects": {}
 }
 ],
 "ratings": [
