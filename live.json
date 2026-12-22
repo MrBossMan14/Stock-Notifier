@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-22T13:06:17Z",
+"updated": "2026-12-22T13:11:13Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -9,13 +9,57 @@
 "borsvarlden": "HTTPError: HTTP Error 404: Not Found (https://borsvarlden.com/feed.xml)",
 "gnews-ratings": "ok 8 from https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-target": "ok 9 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-upgrade": "ok 10 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-upgrade": "ok 9 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-cover": "empty https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-market": "HTTPError: HTTP Error 429: Too Many Requests (https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv)",
+"gnews-market": "ok 36 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
-"yahoo": "ok 20"
+"yahoo": "ok 20",
+"fi-insiders": "ok 50",
+"fi-shorts": "ok 331"
 },
 "news": [
+{
+"id": "c2a0f0d8a49b",
+"title": "Amerikanska förhandeln: Gilead Sciences stiger mest bland Nasdaq 100-aktierna",
+"url": "https://www.placera.se/telegram/amerikanska-forhandeln-gilead-sciences-stiger-mest-bland-nasdaq-100-aktierna-20261222",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-22T13:07:48Z",
+"seen": "2026-12-22T13:11:13Z",
+"companies": [],
+"kind": "news",
+"cause": "Share move",
+"effect": 1,
+"effects": {}
+},
+{
+"id": "a8db552341f7",
+"title": "Amerikanska förhandeln: Gilead Sciences stiger mest bland S&P 500-aktierna",
+"url": "https://www.placera.se/telegram/amerikanska-forhandeln-gilead-sciences-stiger-mest-bland-s-p-500-aktierna-20261222",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-22T13:06:40Z",
+"seen": "2026-12-22T13:11:13Z",
+"companies": [],
+"kind": "news",
+"cause": "Share move",
+"effect": 1,
+"effects": {}
+},
+{
+"id": "061f2c5cf31e",
+"title": "Baltic Dry Index steg med 0,8 procent på tisdagen",
+"url": "https://www.placera.se/telegram/baltic-dry-index-steg-med-0-8-procent-pa-tisdagen-20261222",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-22T13:05:18Z",
+"seen": "2026-12-22T13:11:13Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {}
+},
 {
 "id": "1455bda93dc0",
 "title": "Image Systems får order värd knappt 5,4 miljoner kronor",
@@ -32,6 +76,78 @@
 "effect": 1,
 "effects": {
 "Image Systems": 1
+}
+},
+{
+"id": "21c28f5eb54e",
+"title": "The Lesser-Known Berkshire Hathaway Dividend Stocks Most Investors Overlook",
+"url": "https://247wallst.com/investing/2026/12/22/the-lesser-known-berkshire-hathaway-dividend-stocks-most-investors-overlook/?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-22T13:00:52Z",
+"seen": "2026-12-22T13:11:13Z",
+"companies": [
+"Berkshire Hathaway B"
+],
+"kind": "news",
+"cause": "Dividend or buyback",
+"effect": 0,
+"effects": {
+"Berkshire Hathaway B": 0
+}
+},
+{
+"id": "2107b0bd6459",
+"title": "Aptiv Expands NVIDIA Collaboration with Global Channel Program and Broader Commercial Linux Support for Jetson",
+"url": "https://finance.yahoo.com/technology/ai/articles/aptiv-expands-nvidia-collaboration-global-130000082.html?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-22T13:00:00Z",
+"seen": "2026-12-22T13:11:13Z",
+"companies": [
+"Nvidia"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Nvidia": 0
+}
+},
+{
+"id": "294c4a3e5648",
+"title": "SÄLJER FASTIGHET I UPPSALA FÖR 55 MLN KR (R)",
+"url": "https://www.placera.se/telegram/jm-saljer-fastighet-i-uppsala-for-55-mln-kr-r-20261222",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-22T12:53:30Z",
+"seen": "2026-12-22T13:11:13Z",
+"companies": [
+"JM"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"JM": 0
+}
+},
+{
+"id": "de7280d73096",
+"title": "‘I Let You Down,’ Jensen Huang Just Told Nvidia Employees. The Same Day, Investors Got a Warning From Washington. The First 5 Times Chip Export Rules Tightened, the Stock Was Higher a Year Later",
+"url": "https://247wallst.com/investing/2026/12/22/i-let-you-down-jensen-huang-just-told-nvidia-employees-the-same-day-investors-got-a-warning-from-washington-the-first-5-times-chip-export-rules-tightened-the-stock-was-higher-a-year-later/?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-22T12:52:00Z",
+"seen": "2026-12-22T13:11:13Z",
+"companies": [
+"Nvidia"
+],
+"kind": "news",
+"cause": "News",
+"effect": -1,
+"effects": {
+"Nvidia": -1
 }
 },
 {
@@ -6184,6 +6300,25 @@
 }
 },
 {
+"id": "f9161278208c",
+"title": "SEB höjer Addtech till köp (behåll), riktkurs 394 kronor (340)",
+"url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBjR1pBRThhM205enFLWnhDUnVpcGdLMm9wc1F0YkRyUWdhMnB2RlhhVTVoVkZJU1A2MGFhOFQwZlg2WXM3UXhPemVVMENJbFIwWjBwZTQ3bDJBeVZfUzJN?oc=5",
+"source": "Aktiellt",
+"sourceId": "gnews-ratings",
+"time": "2026-12-22T05:55:10Z",
+"seen": "2026-12-22T13:11:13Z",
+"companies": [
+"Addtech B"
+],
+"summary": "SEB upgraded Addtech to buy (from hold), target 394 kr (was 340 kr). The share is at 349 kr, 13% below the target.",
+"kind": "rating",
+"cause": "Analyst rating",
+"effect": 1,
+"effects": {
+"Addtech B": 1
+}
+},
+{
 "id": "1ee08e24307a",
 "title": "Förvaltningschefen letar nästa kursraket: \"Det är för billigt\"",
 "url": "https://www.placera.se/intervju/forvaltningschefen-letar-nasta-kursraket-det-ar-for-billigt-2026-12-22",
@@ -6599,144 +6734,6 @@
 "effects": {
 "Sotkamo Silver": -1
 }
-},
-{
-"id": "2c22824e6998",
-"title": "Kinas trumfkort mot USA i chipstriden",
-"url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9zMV9kTlpDd0JDTmdEbllfVThEOFdZc09xR1FCUWd2S1VUN2FRdVFTbE9Tc2o2RFdMNExPRDctblc2endObTZtbUU5S0RJMk81SDdMU1dUZ2xmZFlGZzN6RmFB?oc=5",
-"source": "EFN",
-"sourceId": "gnews-market",
-"time": "2026-12-22T05:14:23Z",
-"seen": "2026-12-22T11:32:03Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {}
-},
-{
-"id": "84c34c3e3d92",
-"title": "92% ACCEPTERAT BUDET, FÖRKLARAS OVILLKORAT (OMS)",
-"url": "https://www.placera.se/telegram/egetis-therapeutics-92-accepterat-budet-forklaras-ovillkorat-oms-20261222",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-22T05:14:19Z",
-"seen": "2026-12-22T05:40:06Z",
-"companies": [
-"Egetis Therapeutics"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Egetis Therapeutics": 0
-}
-},
-{
-"id": "1bc0ae6707e9",
-"title": "DNB Carnegie sänker riktkursen för OEM International till 208 kronor (210), upprepar köp",
-"url": "https://www.placera.se/telegram/oem-international-dnb-carnegie-sanker-riktkursen-for-oem-international-till-208-kronor-210-upprepar-kop-20261222",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-22T05:14:05Z",
-"seen": "2026-12-22T05:40:06Z",
-"companies": [
-"OEM International"
-],
-"summary": "DNB Carnegie lowered its OEM International target to 208 kr from 210 kr but still says buy.",
-"kind": "rating",
-"cause": "Analyst rating",
-"effect": -1,
-"effects": {
-"OEM International": -1
-}
-},
-{
-"id": "f628bde57110",
-"title": "S&P 500-index visade liten förändring efter Stockholmsbörsens stängning",
-"url": "https://www.placera.se/telegram/s-p-500-index-visade-liten-forandring-efter-stockholmsborsens-stangning-20261222",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-22T05:13:49Z",
-"seen": "2026-12-22T05:40:06Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": -1,
-"effects": {}
-},
-{
-"id": "91a2cac2cb43",
-"title": "DNB Carnegie höjer Boozt till köp (behåll), riktkurs 210 kronor (170)",
-"url": "https://www.placera.se/telegram/boozt-dnb-carnegie-hojer-boozt-till-kop-behall-riktkurs-210-kronor-170-20261222",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-22T05:13:41Z",
-"seen": "2026-12-22T05:40:06Z",
-"companies": [
-"Boozt"
-],
-"summary": "DNB Carnegie upgraded Boozt to buy (from hold), target 210 kr (was 170 kr). The share is at 174 kr, 21% below the target.",
-"kind": "rating",
-"cause": "Analyst rating",
-"effect": 1,
-"effects": {
-"Boozt": 1
-}
-},
-{
-"id": "88dad921f972",
-"title": "SEB sänker riktkursen för Volvo Cars till 9,5 kronor (11), upprepar behåll",
-"url": "https://www.placera.se/telegram/volvo-car-seb-sanker-riktkursen-for-volvo-cars-till-9-5-kronor-11-upprepar-behall-20261222",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-22T05:13:10Z",
-"seen": "2026-12-22T05:40:06Z",
-"companies": [
-"Volvo A",
-"Volvo Car B"
-],
-"summary": "SEB lowered its Volvo Car target to 9.50 kr from 11 kr and still says hold. The share is at 9.2 kr, 4% below the target.",
-"kind": "rating",
-"cause": "Analyst rating",
-"effect": -1,
-"effects": {
-"Volvo A": -1,
-"Volvo Car B": -1
-}
-},
-{
-"id": "76d71bd716c4",
-"title": "SEB sänker riktkursen för EQT till 332 kronor (369), upprepar köp",
-"url": "https://www.placera.se/telegram/eqt-seb-sanker-riktkursen-for-eqt-till-332-kronor-369-upprepar-kop-20261222",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-22T05:12:35Z",
-"seen": "2026-12-22T05:40:06Z",
-"companies": [
-"EQT"
-],
-"summary": "SEB lowered its EQT target to 332 kr from 369 kr but still says buy. The share is at 296 kr, 12% below the target.",
-"kind": "rating",
-"cause": "Analyst rating",
-"effect": -1,
-"effects": {
-"EQT": -1
-}
-},
-{
-"id": "c9192227deec",
-"title": "E-handelns omsättning i Sverige ökade med 2 procent i november – Svensk Handel",
-"url": "https://www.placera.se/telegram/e-handelns-omsattning-i-sverige-okade-med-2-procent-i-november-svensk-handel-20261222",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-22T05:12:16Z",
-"seen": "2026-12-22T05:40:06Z",
-"companies": [],
-"kind": "news",
-"cause": "Quarterly report",
-"effect": 1,
-"effects": {}
 }
 ],
 "ratings": [
@@ -6842,8 +6839,8 @@
 "target": "394 kr",
 "date": "2026-12-22",
 "summary": "SEB upgraded Addtech to buy (from hold), target 394 kr (was 340 kr). The share is at 349 kr, 13% below the target.",
-"source": "Placera (Finwire)",
-"url": "https://www.placera.se/telegram/addtech-seb-hojer-addtech-till-kop-behall-riktkurs-394-kronor-340-20261222"
+"source": "Aktiellt",
+"url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBjR1pBRThhM205enFLWnhDUnVpcGdLMm9wc1F0YkRyUWdhMnB2RlhhVTVoVkZJU1A2MGFhOFQwZlg2WXM3UXhPemVVMENJbFIwWjBwZTQ3bDJBeVZfUzJN?oc=5"
 },
 {
 "id": "bb7623b6cefa",
@@ -9878,6 +9875,26 @@
 ],
 "insiders": [
 {
+"id": "A004E7771",
+"published": "2026-12-22",
+"company": "Kinda Brave Entertainment Group AB",
+"person": "Hans Gunnar Henning Isoz",
+"role": "board member",
+"related": false,
+"kind": "Teckning",
+"action": "subscribed for",
+"instrument": "Kinda Brave",
+"type": "Aktie",
+"date": "2026-12-22",
+"volume": 1017094.0,
+"price": 2.7,
+"currency": "SEK",
+"amount": 2746154,
+"status": "",
+"url": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Rapportsammanst%C3%A4llning/Index/A004E777-1?s%C3%B6kfunktion=Insyn",
+"name": "Kinda Brave Entertainment"
+},
+{
 "id": "A004E7731",
 "published": "2026-12-22",
 "company": "SkiStar AB",
@@ -10156,6 +10173,46 @@
 "status": "",
 "url": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Rapportsammanst%C3%A4llning/Index/A004E766-1?s%C3%B6kfunktion=Insyn",
 "name": "Acucort"
+},
+{
+"id": "A004E7761",
+"published": "2026-12-22",
+"company": "Qben Infra AB",
+"person": "Kristian Lundkvist",
+"role": "board member",
+"related": true,
+"kind": "Förvärv",
+"action": "bought",
+"instrument": "Forward contract on shares in Qben Infra AB",
+"type": "Terminer",
+"date": "2026-12-16",
+"volume": 1900000.0,
+"price": 12.8883,
+"currency": "SEK",
+"amount": 24487770,
+"status": "",
+"url": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Rapportsammanst%C3%A4llning/Index/A004E776-1?s%C3%B6kfunktion=Insyn",
+"name": "Qben Infra"
+},
+{
+"id": "A004E7761",
+"published": "2026-12-22",
+"company": "Qben Infra AB",
+"person": "Kristian Lundkvist",
+"role": "board member",
+"related": true,
+"kind": "Avyttring",
+"action": "sold",
+"instrument": "Forward contract on shares in Qben Infra AB",
+"type": "Terminer",
+"date": "2026-12-16",
+"volume": 1900000.0,
+"price": 12.75,
+"currency": "SEK",
+"amount": 24225000,
+"status": "",
+"url": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Rapportsammanst%C3%A4llning/Index/A004E776-1?s%C3%B6kfunktion=Insyn",
+"name": "Qben Infra"
 },
 {
 "id": "A004E7641",
@@ -21679,6 +21736,13 @@
 }
 ],
 "shorts": {
+"Yubico": {
+"pct": 2.16,
+"date": "2026-12-21",
+"issuer": "Yubico AB",
+"prev": 2.06,
+"changed": "2026-12-22"
+},
 "Wallenstam B": {
 "pct": 3.62,
 "date": "2026-12-21",
@@ -21740,13 +21804,6 @@
 "date": "2026-12-21",
 "issuer": "Boliden AB",
 "prev": 4.57,
-"changed": "2026-12-22"
-},
-"Yubico": {
-"pct": 2.06,
-"date": "2026-12-21",
-"issuer": "Yubico AB",
-"prev": 2.16,
 "changed": "2026-12-22"
 },
 "Karnov": {
@@ -23852,6 +23909,14 @@
 }
 },
 "shortChanges": [
+{
+"id": "c84ef2dfdddb",
+"name": "Yubico",
+"from": 2.06,
+"to": 2.16,
+"date": "2026-12-21",
+"seen": "2026-12-22T13:11:13Z"
+},
 {
 "id": "c6c6d6592d02",
 "name": "Instalco",
@@ -26243,14 +26308,6 @@
 "to": 0.93,
 "date": "2026-12-10",
 "seen": "2026-12-21T20:05:06Z"
-},
-{
-"id": "b7f9ac825254",
-"name": "Enad Global 7",
-"from": 0.2,
-"to": 0.87,
-"date": "2026-12-10",
-"seen": "2026-12-21T20:05:06Z"
 }
 ],
 "analystCounts": {
@@ -26870,6 +26927,6 @@
 "sell": 0
 }
 },
-"fiAt": "2026-12-22T12:56:01Z",
+"fiAt": "2026-12-22T13:11:13Z",
 "checked": "2026-12-22T13:00:00Z"
 }
