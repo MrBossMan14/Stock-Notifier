@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-22T22:34:10Z",
+"updated": "2026-12-22T22:59:01Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -9,13 +9,33 @@
 "borsvarlden": "HTTPError: HTTP Error 404: Not Found (https://borsvarlden.com/feed.xml)",
 "gnews-ratings": "ok 9 from https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-target": "ok 8 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-upgrade": "ok 10 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-upgrade": "ok 9 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-cover": "ok 1 from https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-market": "ok 33 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-market": "ok 32 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
-"yahoo": "ok 19"
+"yahoo": "ok 18",
+"fi-insiders": "ok 50",
+"fi-shorts": "ok 328"
 },
 "news": [
+{
+"id": "9c0776967f82",
+"title": "Stock Market Today, Dec. 22: Nvidia Slides After Congress Passes Tighter Chip-Export Rules",
+"url": "https://www.fool.com/coverage/stock-market-today/2026/12/22/stock-market-today-dec-22-nvidia-slides-after-congress-passes-tighter-chip-export-rules/?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-22T22:40:02Z",
+"seen": "2026-12-22T22:59:01Z",
+"companies": [
+"Nvidia"
+],
+"kind": "news",
+"cause": "Share move",
+"effect": -1,
+"effects": {
+"Nvidia": -1
+}
+},
 {
 "id": "1f7c6f42520b",
 "title": "Why Apple Remains Matt Maley’s Favorite Big Tech Stock",
@@ -154,6 +174,24 @@
 "effect": 0,
 "effects": {
 "Tesla": 0
+}
+},
+{
+"id": "00c3b1d58ef4",
+"title": "Why the Market Dipped But Meta Platforms (META) Gained Today",
+"url": "https://finance.yahoo.com/markets/stocks/articles/why-market-dipped-meta-platforms-214504189.html?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-22T21:45:04Z",
+"seen": "2026-12-22T22:59:01Z",
+"companies": [
+"Meta"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Meta": 0
 }
 },
 {
@@ -985,43 +1023,13 @@
 "time": "2026-12-22T18:37:07Z",
 "seen": "2026-12-22T18:54:47Z",
 "companies": [
-"Meta Platforms",
-"Merck \\u0026 Co",
-"Microsoft",
-"Chevron",
-"Qualcomm",
-"Nvidia",
-"Alphabet",
-"Alphabet Pref A",
-"AMD",
-"Walmart",
-"Chevron Corp.",
-"Amazon",
-"Apple",
-"Arm Holdings",
-"Alphabet Pref B",
-"Intel"
+"Qualcomm"
 ],
 "kind": "news",
 "cause": "News",
 "effect": 0,
 "effects": {
-"Meta Platforms": 0,
-"Merck \\u0026 Co": 0,
-"Microsoft": 0,
-"Chevron": 0,
-"Qualcomm": 0,
-"Nvidia": 0,
-"Alphabet": 0,
-"Alphabet Pref A": 0,
-"AMD": 0,
-"Walmart": 0,
-"Chevron Corp.": 0,
-"Amazon": 0,
-"Apple": 0,
-"Arm Holdings": 0,
-"Alphabet Pref B": 0,
-"Intel": 0
+"Qualcomm": 0
 }
 },
 {
@@ -1196,15 +1204,11 @@
 "sourceId": "placera-wire",
 "time": "2026-12-22T17:52:46Z",
 "seen": "2026-12-22T18:34:46Z",
-"companies": [
-"Nibe B"
-],
+"companies": [],
 "kind": "news",
 "cause": "Management change",
 "effect": 0,
-"effects": {
-"Nibe B": 0
-}
+"effects": {}
 },
 {
 "id": "d934409ffb7e",
@@ -1424,15 +1428,11 @@
 "sourceId": "placera-wire",
 "time": "2026-12-22T17:19:08Z",
 "seen": "2026-12-22T17:39:03Z",
-"companies": [
-"Nvidia"
-],
+"companies": [],
 "kind": "news",
 "cause": "Outlook",
 "effect": -1,
-"effects": {
-"Nvidia": -1
-}
+"effects": {}
 },
 {
 "id": "9b736c846fa1",
@@ -1478,15 +1478,11 @@
 "sourceId": "placera-wire",
 "time": "2026-12-22T17:16:30Z",
 "seen": "2026-12-22T17:33:54Z",
-"companies": [
-"Nvidia"
-],
+"companies": [],
 "kind": "news",
 "cause": "Outlook",
 "effect": -1,
-"effects": {
-"Nvidia": -1
-}
+"effects": {}
 },
 {
 "id": "f2dda801f76c",
@@ -1794,7 +1790,6 @@
 "ASML HOLDING",
 "Powercell",
 "Medivir",
-"Viscaria",
 "ASML Holding",
 "MilDef Group"
 ],
@@ -1811,7 +1806,6 @@
 "ASML HOLDING": 0,
 "Powercell": 0,
 "Medivir": 0,
-"Viscaria": 0,
 "ASML Holding": 0,
 "MilDef Group": 0
 }
@@ -1828,12 +1822,10 @@
 "STMicroelectronics N.V. ADR",
 "BMW",
 "Infineon Technologies",
-"ASML Holding",
 "Deutsche Bank",
 "Societe Generale",
 "Stellantis",
 "STMicroelectronics",
-"ASML HOLDING",
 "Mercedes-Benz"
 ],
 "kind": "news",
@@ -1843,12 +1835,10 @@
 "STMicroelectronics N.V. ADR": -1,
 "BMW": -1,
 "Infineon Technologies": -1,
-"ASML Holding": -1,
 "Deutsche Bank": -1,
 "Societe Generale": -1,
 "Stellantis": -1,
 "STMicroelectronics": -1,
-"ASML HOLDING": -1,
 "Mercedes-Benz": -1
 }
 },
@@ -2135,8 +2125,6 @@
 "seen": "2026-12-22T16:38:25Z",
 "companies": [
 "Alphabet",
-"Alphabet Pref B",
-"Alphabet Pref A",
 "General Motors"
 ],
 "kind": "news",
@@ -2144,8 +2132,6 @@
 "effect": 0,
 "effects": {
 "Alphabet": 0,
-"Alphabet Pref B": 0,
-"Alphabet Pref A": 0,
 "General Motors": 0
 }
 },
@@ -2595,15 +2581,11 @@
 "sourceId": "placera-wire",
 "time": "2026-12-22T15:26:12Z",
 "seen": "2026-12-22T15:37:27Z",
-"companies": [
-"Microsoft"
-],
+"companies": [],
 "kind": "news",
 "cause": "News",
 "effect": 0,
-"effects": {
-"Microsoft": 0
-}
+"effects": {}
 },
 {
 "id": "2af1ba7b120f",
@@ -7018,42 +7000,6 @@
 "effects": {
 "Gjensidige Forsikring": 0
 }
-},
-{
-"id": "604b11fed7fe",
-"title": "STÄMMA BESLUTAT OM ÄNDRING AV BOLAGSORDNING",
-"url": "https://www.placera.se/telegram/cereno-scientific-stamma-beslutat-om-andring-av-bolagsordning-20261222",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-22T09:24:38Z",
-"seen": "2026-12-22T09:40:44Z",
-"companies": [
-"Cereno Scientific"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Cereno Scientific": 0
-}
-},
-{
-"id": "35aa710209f0",
-"title": "Tyska regeringen välkomnar överenskommelse om Commerzbanks ledning",
-"url": "https://www.placera.se/telegram/commerzbank-tyska-regeringen-valkomnar-overenskommelse-om-commerzbanks-ledning-20261222",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-22T09:23:01Z",
-"seen": "2026-12-22T09:40:44Z",
-"companies": [
-"Commerzbank"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Commerzbank": 0
-}
 }
 ],
 "ratings": [
@@ -10225,6 +10171,26 @@
 ],
 "insiders": [
 {
+"id": "A004E7941",
+"published": "2026-12-22",
+"company": "Corem Property Group AB",
+"person": "Rutger Arnhult",
+"role": "CEO",
+"related": true,
+"kind": "Förvärv",
+"action": "bought",
+"instrument": "Corem Property Group AB ser. B",
+"type": "Aktie",
+"date": "2026-12-22",
+"volume": 238123.0,
+"price": 2.4911,
+"currency": "SEK",
+"amount": 593188,
+"status": "",
+"url": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Rapportsammanst%C3%A4llning/Index/A004E794-1?s%C3%B6kfunktion=Insyn",
+"name": "Corem Property"
+},
+{
 "id": "A004E7921",
 "published": "2026-12-22",
 "company": "Svevik Industri AB",
@@ -10525,6 +10491,26 @@
 "name": "Blincvision"
 },
 {
+"id": "A004E7941",
+"published": "2026-12-22",
+"company": "Corem Property Group AB",
+"person": "Rutger Arnhult",
+"role": "CEO",
+"related": true,
+"kind": "Förvärv",
+"action": "bought",
+"instrument": "Corem Property Group AB ser. B",
+"type": "Aktie",
+"date": "2026-12-21",
+"volume": 430536.0,
+"price": 2.4601,
+"currency": "SEK",
+"amount": 1059162,
+"status": "",
+"url": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Rapportsammanst%C3%A4llning/Index/A004E794-1?s%C3%B6kfunktion=Insyn",
+"name": "Corem Property"
+},
+{
 "id": "A004E7891",
 "published": "2026-12-22",
 "company": "Svolder Aktiebolag",
@@ -10783,6 +10769,26 @@
 "status": "Historik",
 "url": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Rapportsammanst%C3%A4llning/Index/A004E761-2?s%C3%B6kfunktion=Insyn",
 "name": "Bioinvent International"
+},
+{
+"id": "A004E7941",
+"published": "2026-12-22",
+"company": "Corem Property Group AB",
+"person": "Rutger Arnhult",
+"role": "CEO",
+"related": true,
+"kind": "Förvärv",
+"action": "bought",
+"instrument": "Corem Property Group AB ser. B",
+"type": "Aktie",
+"date": "2026-12-18",
+"volume": 375000.0,
+"price": 2.5161,
+"currency": "SEK",
+"amount": 943537,
+"status": "",
+"url": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Rapportsammanst%C3%A4llning/Index/A004E794-1?s%C3%B6kfunktion=Insyn",
+"name": "Corem Property"
 },
 {
 "id": "A004E7891",
@@ -22163,76 +22169,9 @@
 "status": "",
 "url": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Rapportsammanst%C3%A4llning/Index/A004E407-1?s%C3%B6kfunktion=Insyn",
 "name": "Nolato"
-},
-{
-"id": "A004E4081",
-"published": "2026-12-08",
-"company": "Nolato AB",
-"person": "Claes Åkerblom",
-"role": "senior executive",
-"related": false,
-"kind": "Tilldelning",
-"action": "was given",
-"instrument": "Nolato AB ser. B",
-"type": "Köpoption",
-"date": "2026-12-08",
-"volume": 1300.0,
-"price": 4.49,
-"currency": "SEK",
-"amount": 5837,
-"status": "",
-"url": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Rapportsammanst%C3%A4llning/Index/A004E408-1?s%C3%B6kfunktion=Insyn",
-"name": "Nolato"
-},
-{
-"id": "A004E4091",
-"published": "2026-12-08",
-"company": "Nolato AB",
-"person": "Claes Åkerblom",
-"role": "senior executive",
-"related": false,
-"kind": "Tilldelning",
-"action": "was given",
-"instrument": "Nolato AB ser. B",
-"type": "Köpoption",
-"date": "2026-12-08",
-"volume": 133000.0,
-"price": 4.49,
-"currency": "SEK",
-"amount": 597170,
-"status": "",
-"url": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Rapportsammanst%C3%A4llning/Index/A004E409-1?s%C3%B6kfunktion=Insyn",
-"name": "Nolato"
-},
-{
-"id": "A004E4111",
-"published": "2026-12-08",
-"company": "IDL Diagnostics AB",
-"person": "Gustav Sten",
-"role": "CEO",
-"related": false,
-"kind": "Förvärv",
-"action": "bought",
-"instrument": "IDL Diagnostics AB",
-"type": "Aktie",
-"date": "2026-12-08",
-"volume": 300000.0,
-"price": 0.269,
-"currency": "SEK",
-"amount": 80700,
-"status": "",
-"url": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Rapportsammanst%C3%A4llning/Index/A004E411-1?s%C3%B6kfunktion=Insyn",
-"name": "Idl Diagnostics"
 }
 ],
 "shorts": {
-"Embracer B": {
-"pct": 7.1,
-"date": "2026-12-22",
-"issuer": "Embracer Group AB",
-"prev": 7.2,
-"changed": "2026-12-22"
-},
 "SCA B": {
 "pct": 8.45,
 "date": "2026-12-22",
@@ -22953,6 +22892,13 @@
 "issuer": "Dometic Group AB (publ)",
 "prev": 4.15,
 "changed": "2026-12-21"
+},
+"Embracer B": {
+"pct": 7.2,
+"date": "2026-12-18",
+"issuer": "Embracer Group AB",
+"prev": 7.1,
+"changed": "2026-12-22"
 },
 "Arjo B": {
 "pct": 0.78,
@@ -24388,6 +24334,14 @@
 }
 },
 "shortChanges": [
+{
+"id": "b94450a1ba90",
+"name": "Embracer B",
+"from": 7.1,
+"to": 7.2,
+"date": "2026-12-18",
+"seen": "2026-12-22T22:59:01Z"
+},
 {
 "id": "e51285de6c71",
 "name": "Embracer B",
@@ -26779,14 +26733,6 @@
 "to": 1.04,
 "date": "2024-01-24",
 "seen": "2026-12-21T20:05:06Z"
-},
-{
-"id": "5ab65290dac7",
-"name": "Saltx Technology",
-"from": 0.39,
-"to": 0.2,
-"date": "2026-03-23",
-"seen": "2026-12-21T20:05:06Z"
 }
 ],
 "analystCounts": {
@@ -27416,6 +27362,6 @@
 "sell": 0
 }
 },
-"fiAt": "2026-12-22T22:24:21Z",
+"fiAt": "2026-12-22T22:59:01Z",
 "checked": "2026-12-22T22:00:00Z"
 }
