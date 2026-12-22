@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-22T11:57:36Z",
+"updated": "2026-12-22T12:02:26Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -7,15 +7,35 @@
 "realtid": "ok 10 from https://www.realtid.se/feed/",
 "affarsvarlden": "HTTPError: HTTP Error 404: Not Found (https://www.affarsvarlden.se/rss)",
 "borsvarlden": "HTTPError: HTTP Error 404: Not Found (https://borsvarlden.com/feed.xml)",
-"gnews-ratings": "ok 8 from https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-ratings": "ok 9 from https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-target": "ok 9 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-upgrade": "ok 10 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-upgrade": "ok 9 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-cover": "empty https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-market": "ok 35 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-market": "ok 36 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
-"yahoo": "ok 18"
+"yahoo": "ok 18",
+"fi-insiders": "TimeoutError: The read operation timed out",
+"fi-shorts": "ok 331"
 },
 "news": [
+{
+"id": "c3e6c6ae91b9",
+"title": "Einride säkrar finansiering på över 20 miljoner dollar med stöd av kundavtal",
+"url": "https://www.placera.se/telegram/einride-einride-sakrar-finansiering-pa-over-20-miljoner-dollar-med-stod-av-kundavtal-20261222",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-22T11:58:26Z",
+"seen": "2026-12-22T12:02:26Z",
+"companies": [
+"Einride AB ADR"
+],
+"kind": "news",
+"cause": "New order",
+"effect": 1,
+"effects": {
+"Einride AB ADR": 1
+}
+},
 {
 "id": "019af4071be7",
 "title": "Uppgången på Stockholmsbörsen något avmattad vid lunch, Medivir rusar på avtal",
@@ -571,7 +591,7 @@
 "companies": [
 "Boliden"
 ],
-"summary": "Morgan Stanley lowered its Boliden target to 523 kr from 530 kr and still says equal weight. The share is at 444 kr, 18% below the target.",
+"summary": "Morgan Stanley lowered its Boliden target to 523 kr from 530 kr and still says equal weight. The share is at 443 kr, 18% below the target.",
 "kind": "rating",
 "cause": "Analyst rating",
 "effect": -1,
@@ -6186,7 +6206,7 @@
 "companies": [
 "Addtech B"
 ],
-"summary": "SEB upgraded Addtech to buy (from hold), target 394 kr (was 340 kr). The share is at 350 kr, 12% below the target.",
+"summary": "SEB upgraded Addtech to buy (from hold), target 394 kr (was 340 kr). The share is at 350 kr, 13% below the target.",
 "kind": "rating",
 "cause": "Analyst rating",
 "effect": 1,
@@ -6696,20 +6716,6 @@
 "cause": "Outlook",
 "effect": 0,
 "effects": {}
-},
-{
-"id": "ea3028354c5b",
-"title": "PM PROGNOSER RIKSBANKENS STYRRÄNTA",
-"url": "https://www.placera.se/telegram/pm-prognoser-riksbankens-styrranta-20261222",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-22T04:30:35Z",
-"seen": "2026-12-22T04:45:46Z",
-"companies": [],
-"kind": "news",
-"cause": "Outlook",
-"effect": 0,
-"effects": {}
 }
 ],
 "ratings": [
@@ -6814,7 +6820,7 @@
 "rating": "upgrade",
 "target": "394 kr",
 "date": "2026-12-22",
-"summary": "SEB upgraded Addtech to buy (from hold), target 394 kr (was 340 kr). The share is at 350 kr, 12% below the target.",
+"summary": "SEB upgraded Addtech to buy (from hold), target 394 kr (was 340 kr). The share is at 350 kr, 13% below the target.",
 "source": "Placera (Finwire)",
 "url": "https://www.placera.se/telegram/addtech-seb-hojer-addtech-till-kop-behall-riktkurs-394-kronor-340-20261222"
 },
@@ -6859,7 +6865,7 @@
 "rating": "repeats",
 "target": "523 kr",
 "date": "2026-12-22",
-"summary": "Morgan Stanley lowered its Boliden target to 523 kr from 530 kr and still says equal weight. The share is at 444 kr, 18% below the target.",
+"summary": "Morgan Stanley lowered its Boliden target to 523 kr from 530 kr and still says equal weight. The share is at 443 kr, 18% below the target.",
 "source": "Placera (Finwire)",
 "url": "https://www.placera.se/telegram/boliden-morgan-stanley-sanker-riktkursen-for-boliden-till-523-kronor-530-upprepar-jamvikt-bn-20261222"
 },
@@ -6874,7 +6880,7 @@
 "rating": "downgrade",
 "target": "",
 "date": "2026-12-21",
-"summary": "Pareto Securities cut Autoliv to hold. The share is at 1 240 kr.",
+"summary": "Pareto Securities cut Autoliv to hold. The share is at 1 238 kr.",
 "source": "Börsvärlden",
 "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOcjNVcjE5WXlpZENzbjhOSDZKanUxQmZSTFNsaHB3WjhjLWc1MFJMWjdXUHpNNDFqcmc5UVpVVTlwVWc2OTJBUEpqYzdITTlnNlFqbHFGSDNIRVh3b1lvVVJSaXljVUdOWGpDU3JIZG5TVWdLWWxXOU81ejBMX3dfdzdXUmhFS3NqMHRLa01CRlZSWUZt?oc=5"
 },
@@ -9592,81 +9598,6 @@
 "summary": "DNB Carnegie raised its Indutrade target to 270 kr from 260 kr and still says hold. The share is at 270 kr.",
 "source": "Placera (Finwire)",
 "url": "https://www.placera.se/telegram/indutrade-dnb-carnegie-hojer-riktkursen-for-indutrade-till-270-kronor-260-upprepar-behall-20261209"
-},
-{
-"id": "a70ab402417c",
-"name": "SKF Vertevo",
-"symbol": "",
-"known": false,
-"firm": "Pareto Securities",
-"kind": "buy",
-"action": "initiate",
-"rating": "new coverage",
-"target": "80 kr",
-"date": "2026-12-08",
-"summary": "Pareto Securities started covering SKF Vertevo with buy, target 80 kr.",
-"source": "Börsvärlden",
-"url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNWGxmWXlQanlDTjBHVWxKclAyeUtMbnNTXzJYREpjb3p5LXRTX3AxOEpLUWdxcEZZODUxSE83YjQ0TkljQmV0Q0IydlpzOUZnODZPT3dyNlhJSjNrYzR1QmpDNzNPdnhNdUN4NDdFMTNzRlIwcUx6UmdXd3pSQXNXNWY2a2lvQzJzVG1heFNmS2RMZEhjamR1dkZZWFF3U0xCbVM1dmRuTWlVdms?oc=5"
-},
-{
-"id": "69f9389dc49d",
-"name": "H&M B",
-"symbol": "HM-B.ST",
-"known": true,
-"firm": "Citigroup",
-"kind": "sell",
-"action": "downgrade",
-"rating": "downgrade",
-"target": "",
-"date": "2026-12-08",
-"summary": "Citigroup cut H&M to sell. The share is at 174 kr.",
-"source": "Affärsvärlden",
-"url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1wS1pHT2xsdFlaRG4tNWIzdjdTbVQzZE5Zd2FJaGJ5Mmx0aTRtdUIzY3pmV1dpNHVCZmwxRjRCSTRIUURVOHkyN2JkbFJoTk40M2lxVlBxOTVDWkUxbW5TdVB1UHRRRnE1c2FocGhYRQ?oc=5"
-},
-{
-"id": "91c2b28019c2",
-"name": "Rusta",
-"symbol": "",
-"known": false,
-"firm": "DNB Carnegie",
-"kind": "hold",
-"action": "target_up",
-"rating": "repeats",
-"target": "90 kr",
-"date": "2026-12-08",
-"summary": "DNB Carnegie raised its Rusta target to 90 kr from 85 kr and still says hold.",
-"source": "Placera (Finwire)",
-"url": "https://www.placera.se/telegram/rusta-dnb-carnegie-hojer-riktkursen-for-rusta-till-90-kronor-85-upprepar-behall-20261208"
-},
-{
-"id": "49c44cd0ed3c",
-"name": "Tesla",
-"symbol": "TSLA",
-"known": true,
-"firm": "BNP Paribas",
-"kind": "sell",
-"action": "downgrade",
-"rating": "downgrade",
-"target": "268 USD",
-"date": "2026-12-08",
-"summary": "BNP Paribas cut Tesla to underperform (from neutral), target 268 USD. The share is at 368 USD, 27% above the target.",
-"source": "Placera (Finwire)",
-"url": "https://www.placera.se/telegram/tesla-bnp-paribas-sanker-tesla-till-underperform-neutral-riktkurs-268-dollar-20261208"
-},
-{
-"id": "9ff9e8b85fc1",
-"name": "Pandora",
-"symbol": "PNDORA.CO",
-"known": true,
-"firm": "SEB",
-"kind": "buy",
-"action": "target_up",
-"rating": "repeats",
-"target": "1 300 DKK",
-"date": "2026-12-08",
-"summary": "SEB raised its Pandora target to 1 300 DKK from 1 100 DKK and still says buy. The share is at 906 DKK, 44% below the target.",
-"source": "Aktiellt",
-"url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1SX3M3QXJ5RTA2Y3B4SW5FaVNYMURoNnowelh1OHVEMXIzUXpwT2c2a1VqRXc0YVBQMVFoaU5DMVRuZzdzT0N6cVEzdVl2RFV3SGM2ZmZESGNGeWpwZTg0?oc=5"
 }
 ],
 "highly": [
@@ -9680,10 +9611,10 @@
 ],
 "since": "2026-12-21",
 "expires": "2027-01-04",
-"price": 350.4,
+"price": 350.0,
 "currency": "SEK",
 "avgTarget": 405.67,
-"upside": 15.8
+"upside": 15.9
 },
 {
 "name": "Airbnb",
@@ -9708,10 +9639,10 @@
 ],
 "since": "2026-12-17",
 "expires": "2026-12-29",
-"price": 396.1,
+"price": 395.3,
 "currency": "SEK",
 "avgTarget": 453.5,
-"upside": 14.5
+"upside": 14.7
 },
 {
 "name": "AstraZeneca",
@@ -9735,10 +9666,10 @@
 ],
 "since": "2026-12-16",
 "expires": "2026-12-30",
-"price": 360.0,
+"price": 358.5,
 "currency": "SEK",
 "avgTarget": 386.67,
-"upside": 7.4
+"upside": 7.9
 },
 {
 "name": "Beijer Ref B",
@@ -9750,10 +9681,10 @@
 ],
 "since": "2026-12-15",
 "expires": "2026-12-29",
-"price": 176.7,
+"price": 176.2,
 "currency": "SEK",
 "avgTarget": 196.67,
-"upside": 11.3
+"upside": 11.6
 },
 {
 "name": "Carlsberg B",
@@ -9764,10 +9695,10 @@
 ],
 "since": "2026-12-14",
 "expires": "2026-12-23",
-"price": 1022.0,
+"price": 1020.5,
 "currency": "DKK",
 "avgTarget": 1185.0,
-"upside": 15.9
+"upside": 16.1
 },
 {
 "name": "HMS Networks",
@@ -9788,10 +9719,10 @@
 ],
 "since": "2026-12-18",
 "expires": "2027-01-01",
-"price": 46.64,
+"price": 46.58,
 "currency": "SEK",
 "avgTarget": 50.5,
-"upside": 8.3
+"upside": 8.4
 },
 {
 "name": "OEM International",
@@ -9802,20 +9733,6 @@
 ],
 "since": "2026-12-22",
 "expires": "2026-12-23"
-},
-{
-"name": "Pandora",
-"symbol": "PNDORA.CO",
-"firms": [
-"SEB",
-"Bank of America"
-],
-"since": "2026-12-14",
-"expires": "2026-12-22",
-"price": 897.6,
-"currency": "DKK",
-"avgTarget": 1150.0,
-"upside": 28.1
 },
 {
 "name": "Roblox",
@@ -9832,16 +9749,6 @@
 "upside": 6.3
 },
 {
-"name": "SKF Vertevo",
-"symbol": "",
-"firms": [
-"Pareto Securities",
-"SB1 Markets"
-],
-"since": "2026-12-10",
-"expires": "2026-12-22"
-},
-{
 "name": "SSAB A",
 "symbol": "SSAB-A.ST",
 "firms": [
@@ -9851,10 +9758,10 @@
 ],
 "since": "2026-12-17",
 "expires": "2026-12-31",
-"price": 94.84,
+"price": 94.66,
 "currency": "SEK",
 "avgTarget": 125.67,
-"upside": 32.5
+"upside": 32.8
 },
 {
 "name": "Sandvik",
@@ -9865,10 +9772,10 @@
 ],
 "since": "2026-12-17",
 "expires": "2026-12-29",
-"price": 344.8,
+"price": 344.2,
 "currency": "SEK",
 "avgTarget": 422.5,
-"upside": 22.5
+"upside": 22.7
 },
 {
 "name": "Swedbank A",
@@ -9902,6 +9809,18 @@
 }
 ],
 "dropped": [
+{
+"name": "SKF Vertevo",
+"date": "2026-12-22",
+"time": "2026-12-22T12:02:26Z",
+"why": "fewer than 2 banks say buy in the last 2 weeks"
+},
+{
+"name": "Pandora",
+"date": "2026-12-22",
+"time": "2026-12-22T12:02:26Z",
+"why": "fewer than 2 banks say buy in the last 2 weeks"
+},
 {
 "name": "Nordnet",
 "date": "2026-12-22",
@@ -21724,6 +21643,20 @@
 }
 ],
 "shorts": {
+"Mips": {
+"pct": 9.26,
+"date": "2026-12-21",
+"issuer": "Mips AB",
+"prev": 9.15,
+"changed": "2026-12-22"
+},
+"Hansa Biopharma": {
+"pct": 4.8,
+"date": "2026-12-21",
+"issuer": "Hansa Biopharma AB",
+"prev": 4.94,
+"changed": "2026-12-22"
+},
 "Invisio": {
 "pct": 6.5,
 "date": "2026-12-21",
@@ -21766,6 +21699,13 @@
 "prev": 4.67,
 "changed": "2026-12-22"
 },
+"Better Collective A/s": {
+"pct": 2.96,
+"date": "2026-12-21",
+"issuer": "Better Collective A/S",
+"prev": 2.86,
+"changed": "2026-12-22"
+},
 "Skf Vertevo": {
 "pct": 2.99,
 "date": "2026-12-21",
@@ -21799,13 +21739,6 @@
 "date": "2026-12-21",
 "issuer": "Wihlborgs Fastigheter AB",
 "prev": 2.92,
-"changed": "2026-12-22"
-},
-"Hansa Biopharma": {
-"pct": 4.94,
-"date": "2026-12-21",
-"issuer": "Hansa Biopharma AB",
-"prev": 4.85,
 "changed": "2026-12-22"
 },
 "Bonesupport": {
@@ -21850,6 +21783,13 @@
 "prev": 3.6,
 "changed": "2026-12-22"
 },
+"Oncopeptides": {
+"pct": 1.94,
+"date": "2026-12-09",
+"issuer": "Oncopeptides AB",
+"prev": 2.12,
+"changed": "2026-12-22"
+},
 "Cantargia": {
 "pct": 1.76,
 "date": "2026-12-21",
@@ -21869,6 +21809,13 @@
 "date": "2026-12-21",
 "issuer": "Hemnet Group AB (publ)",
 "prev": 13.46,
+"changed": "2026-12-22"
+},
+"Addtech B": {
+"pct": 2.51,
+"date": "2026-12-21",
+"issuer": "Addtech AB",
+"prev": 2.42,
 "changed": "2026-12-22"
 },
 "Storskogen": {
@@ -21932,6 +21879,13 @@
 "date": "2026-12-14",
 "issuer": "Systemair Aktiebolag",
 "prev": 0.2,
+"changed": "2026-12-22"
+},
+"Immunovia": {
+"pct": 1.08,
+"date": "2026-12-21",
+"issuer": "Immunovia AB (publ)",
+"prev": 1.22,
 "changed": "2026-12-22"
 },
 "Heba Fastighets": {
@@ -22107,13 +22061,6 @@
 "date": "2026-12-17",
 "issuer": "MEKO AB",
 "prev": 2.12,
-"changed": "2026-12-22"
-},
-"Immunovia": {
-"pct": 1.22,
-"date": "2026-12-21",
-"issuer": "Immunovia AB (publ)",
-"prev": 1.08,
 "changed": "2026-12-22"
 },
 "Elekta B": {
@@ -22427,13 +22374,6 @@
 "prev": 0.4,
 "changed": "2026-12-21"
 },
-"Mips": {
-"pct": 9.15,
-"date": "2026-12-18",
-"issuer": "Mips AB",
-"prev": 11.75,
-"changed": "2026-12-21"
-},
 "Scandic Hotels": {
 "pct": 2.62,
 "date": "2026-12-18",
@@ -22618,13 +22558,6 @@
 "issuer": "Flat Capital AB (publ)",
 "prev": 0.49,
 "changed": "2026-12-21"
-},
-"Oncopeptides": {
-"pct": 2.12,
-"date": "2026-12-17",
-"issuer": "Oncopeptides AB",
-"prev": 1.94,
-"changed": "2026-12-22"
 },
 "Stora Enso R": {
 "pct": 0.17,
@@ -22966,13 +22899,6 @@
 "date": "2026-12-14",
 "issuer": "Meren Energy Inc."
 },
-"Addtech B": {
-"pct": 2.42,
-"date": "2026-12-14",
-"issuer": "Addtech AB",
-"prev": 2.51,
-"changed": "2026-12-22"
-},
 "G5 Entertainment": {
 "pct": 0.49,
 "date": "2026-12-01",
@@ -23060,13 +22986,6 @@
 "pct": 0.21,
 "date": "2026-12-04",
 "issuer": "Svedbergs Group AB"
-},
-"Better Collective A/s": {
-"pct": 2.86,
-"date": "2026-12-10",
-"issuer": "Better Collective A/S",
-"prev": 2.96,
-"changed": "2026-12-22"
 },
 "Alvotech": {
 "pct": 1.95,
@@ -23897,6 +23816,54 @@
 }
 },
 "shortChanges": [
+{
+"id": "2b43e27356d7",
+"name": "Immunovia",
+"from": 1.22,
+"to": 1.08,
+"date": "2026-12-21",
+"seen": "2026-12-22T12:02:26Z"
+},
+{
+"id": "eeaa58e4f0c6",
+"name": "Addtech B",
+"from": 2.42,
+"to": 2.51,
+"date": "2026-12-21",
+"seen": "2026-12-22T12:02:26Z"
+},
+{
+"id": "38b270e745f0",
+"name": "Oncopeptides",
+"from": 2.12,
+"to": 1.94,
+"date": "2026-12-09",
+"seen": "2026-12-22T12:02:26Z"
+},
+{
+"id": "cb84a7790fe3",
+"name": "Better Collective A/s",
+"from": 2.86,
+"to": 2.96,
+"date": "2026-12-21",
+"seen": "2026-12-22T12:02:26Z"
+},
+{
+"id": "9986521b5f68",
+"name": "Hansa Biopharma",
+"from": 4.94,
+"to": 4.8,
+"date": "2026-12-21",
+"seen": "2026-12-22T12:02:26Z"
+},
+{
+"id": "53ffda5f01a4",
+"name": "Mips",
+"from": 9.15,
+"to": 9.26,
+"date": "2026-12-21",
+"seen": "2026-12-22T12:02:26Z"
+},
 {
 "id": "f59ef99d60e9",
 "name": "Better Collective A/s",
@@ -26248,54 +26215,6 @@
 "to": 0.8,
 "date": "2026-12-16",
 "seen": "2026-12-21T20:05:06Z"
-},
-{
-"id": "c88e7b276002",
-"name": "Evolution",
-"from": 1.28,
-"to": 3.89,
-"date": "2026-12-16",
-"seen": "2026-12-21T20:05:06Z"
-},
-{
-"id": "6a44be13a089",
-"name": "Truecaller B",
-"from": 8.11,
-"to": 7.82,
-"date": "2026-12-16",
-"seen": "2026-12-21T20:05:06Z"
-},
-{
-"id": "beaf3bf6c5b1",
-"name": "EQT",
-"from": 1.01,
-"to": 3.07,
-"date": "2026-12-16",
-"seen": "2026-12-21T20:05:06Z"
-},
-{
-"id": "3b1cc1c958cc",
-"name": "NCC B",
-"from": 1.29,
-"to": 0.21,
-"date": "2026-12-09",
-"seen": "2026-12-21T20:05:06Z"
-},
-{
-"id": "f68f366dddee",
-"name": "Holmen B",
-"from": 2.6,
-"to": 2.06,
-"date": "2026-12-16",
-"seen": "2026-12-21T20:05:06Z"
-},
-{
-"id": "8e3aa9e8aafa",
-"name": "Swedish Orphan Biovitrum",
-"from": 3.06,
-"to": 1.74,
-"date": "2026-12-16",
-"seen": "2026-12-21T20:05:06Z"
 }
 ],
 "analystCounts": {
@@ -26560,7 +26479,7 @@
 "sell": 0
 },
 "Pandora": {
-"buy": 2,
+"buy": 1,
 "hold": 2,
 "sell": 0
 },
@@ -26826,7 +26745,7 @@
 },
 "Rusta": {
 "buy": 1,
-"hold": 3,
+"hold": 2,
 "sell": 0
 },
 "Airbnb": {
@@ -26837,7 +26756,7 @@
 "Tesla": {
 "buy": 0,
 "hold": 1,
-"sell": 1
+"sell": 0
 },
 "Uber": {
 "buy": 0,
@@ -26885,7 +26804,7 @@
 "sell": 0
 },
 "SKF Vertevo": {
-"buy": 2,
+"buy": 1,
 "hold": 0,
 "sell": 0
 },
@@ -26910,6 +26829,6 @@
 "sell": 0
 }
 },
-"fiAt": "2026-12-22T11:47:40Z",
-"checked": "2026-12-22T11:00:00Z"
+"fiAt": "2026-12-22T12:02:26Z",
+"checked": "2026-12-22T12:00:00Z"
 }
