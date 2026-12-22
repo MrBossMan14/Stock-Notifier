@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-22T14:01:29Z",
+"updated": "2026-12-22T14:06:19Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -8,14 +8,54 @@
 "affarsvarlden": "HTTPError: HTTP Error 404: Not Found (https://www.affarsvarlden.se/rss)",
 "borsvarlden": "HTTPError: HTTP Error 404: Not Found (https://borsvarlden.com/feed.xml)",
 "gnews-ratings": "ok 8 from https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-target": "HTTPError: HTTP Error 429: Too Many Requests (https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv)",
+"gnews-target": "ok 9 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-upgrade": "ok 10 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-cover": "empty https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-market": "HTTPError: HTTP Error 429: Too Many Requests (https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv)",
+"gnews-market": "ok 36 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
-"yahoo": "ok 19"
+"yahoo": "ok 19",
+"fi-insiders": "ok 50",
+"fi-shorts": "ok 331"
 },
 "news": [
+{
+"id": "91eaa5a39184",
+"title": "Duroc förvärvar finska Prodmac",
+"url": "https://www.placera.se/telegram/duroc-duroc-forvarvar-finska-prodmac-20261222",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-22T14:05:33Z",
+"seen": "2026-12-22T14:06:19Z",
+"companies": [
+"Duroc"
+],
+"kind": "news",
+"cause": "Deal or takeover",
+"effect": 0,
+"effects": {
+"Duroc": 0
+}
+},
+{
+"id": "2b1db384a76f",
+"title": "Balder och Peab avslutar joint venture-samarbete",
+"url": "https://www.placera.se/telegram/balder-balder-och-peab-avslutar-joint-venture-samarbete-20261222",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-22T14:03:52Z",
+"seen": "2026-12-22T14:06:19Z",
+"companies": [
+"Balder B",
+"Peab B"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Balder B": 0,
+"Peab B": 0
+}
+},
 {
 "id": "e0a06fd7c26d",
 "title": "Kalender onsdag 23 december",
@@ -110,6 +150,24 @@
 "effect": 0,
 "effects": {
 "SSAB B": 0
+}
+},
+{
+"id": "7e6ab26ce43d",
+"title": "ERHÅLLIT ORDER VÄRD 6 MLN KR",
+"url": "https://www.placera.se/telegram/front-ventures-erhallit-order-vard-6-mln-kr-20261222",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-22T13:48:35Z",
+"seen": "2026-12-22T14:06:19Z",
+"companies": [
+"Front Ventures B"
+],
+"kind": "news",
+"cause": "New order",
+"effect": 1,
+"effects": {
+"Front Ventures B": 1
 }
 },
 {
@@ -6704,60 +6762,6 @@
 "cause": "News",
 "effect": 1,
 "effects": {}
-},
-{
-"id": "1ed41a96b388",
-"title": "Skanska investerar 730 miljoner kronor i kontorsprojekt i Stockholm",
-"url": "https://www.placera.se/telegram/skanska-skanska-investerar-730-miljoner-kronor-i-kontorsprojekt-i-stockholm-20261222",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-22T06:05:35Z",
-"seen": "2026-12-22T06:10:07Z",
-"companies": [
-"Skanska B"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Skanska B": 0
-}
-},
-{
-"id": "e6a1e7bf54b4",
-"title": "Altra Fastigheter genomför flera fastighetsaffärer - resultateffekt minus 11 miljoner",
-"url": "https://www.placera.se/telegram/altra-fastigheter-altra-fastigheter-genomfor-flera-fastighetsaffarer-resultateffekt-minus-11-miljoner-20261222",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-22T06:05:02Z",
-"seen": "2026-12-22T06:10:07Z",
-"companies": [
-"Altra Fastigheter"
-],
-"kind": "news",
-"cause": "Quarterly report",
-"effect": 0,
-"effects": {
-"Altra Fastigheter": 0
-}
-},
-{
-"id": "ba8612bc329a",
-"title": "INVESTERAR 730 MLN KR I KONTORSPROJEKT STOCKHOLM",
-"url": "https://www.placera.se/telegram/skanska-investerar-730-mln-kr-i-kontorsprojekt-stockholm-20261222",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-22T06:04:06Z",
-"seen": "2026-12-22T06:45:42Z",
-"companies": [
-"Skanska B"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Skanska B": 0
-}
 }
 ],
 "ratings": [
@@ -9977,6 +9981,46 @@
 "status": "",
 "url": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Rapportsammanst%C3%A4llning/Index/A004E770-1?s%C3%B6kfunktion=Insyn",
 "name": "Blincvision"
+},
+{
+"id": "A004E7781",
+"published": "2026-12-22",
+"company": "Prostatype Genomics AB",
+"person": "Håkan Englund",
+"role": "board member",
+"related": false,
+"kind": "Lösen minskning",
+"action": "exercised options and sold",
+"instrument": "Prostatype Genomics AB TO7",
+"type": "Teckningsoption",
+"date": "2026-12-21",
+"volume": 11403936.0,
+"price": 16006.0,
+"currency": "SEK",
+"amount": 182531399616,
+"status": "",
+"url": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Rapportsammanst%C3%A4llning/Index/A004E778-1?s%C3%B6kfunktion=Insyn",
+"name": "Prostatype Genomics"
+},
+{
+"id": "A004E7791",
+"published": "2026-12-22",
+"company": "Prostatype Genomics AB",
+"person": "Håkan Englund",
+"role": "board member",
+"related": false,
+"kind": "Lösen ökning",
+"action": "exercised options for",
+"instrument": "Prostatype Genomics AB interimaktie",
+"type": "Interimsaktie",
+"date": "2026-12-21",
+"volume": 11403936.0,
+"price": 0.1,
+"currency": "SEK",
+"amount": 1140394,
+"status": "",
+"url": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Rapportsammanst%C3%A4llning/Index/A004E779-1?s%C3%B6kfunktion=Insyn",
+"name": "Prostatype Genomics"
 },
 {
 "id": "A004E7751",
@@ -21760,6 +21804,41 @@
 }
 ],
 "shorts": {
+"Munters": {
+"pct": 7.6,
+"date": "2026-12-21",
+"issuer": "Munters Group AB",
+"prev": 7.51,
+"changed": "2026-12-22"
+},
+"Cellavision": {
+"pct": 0.55,
+"date": "2026-12-17",
+"issuer": "CellaVision AB",
+"prev": 0.65,
+"changed": "2026-12-22"
+},
+"Powercell Sweden": {
+"pct": 4.54,
+"date": "2026-12-21",
+"issuer": "Powercell Sweden AB (publ)",
+"prev": 4.65,
+"changed": "2026-12-22"
+},
+"Thule": {
+"pct": 4.27,
+"date": "2026-12-16",
+"issuer": "Thule Group AB",
+"prev": 4.46,
+"changed": "2026-12-22"
+},
+"Evolution": {
+"pct": 3.9,
+"date": "2026-12-21",
+"issuer": "Evolution AB (publ)",
+"prev": 3.89,
+"changed": "2026-12-22"
+},
 "Jm": {
 "pct": 11.68,
 "date": "2026-12-21",
@@ -22194,13 +22273,6 @@
 "prev": 0.53,
 "changed": "2026-12-22"
 },
-"Munters": {
-"pct": 7.51,
-"date": "2026-12-21",
-"issuer": "Munters Group AB",
-"prev": 7.6,
-"changed": "2026-12-22"
-},
 "Dynavox": {
 "pct": 6.92,
 "date": "2026-12-21",
@@ -22269,13 +22341,6 @@
 "date": "2026-12-21",
 "issuer": "Acconeer AB",
 "prev": 0.46,
-"changed": "2026-12-21"
-},
-"Powercell Sweden": {
-"pct": 4.65,
-"date": "2026-12-21",
-"issuer": "Powercell Sweden AB (publ)",
-"prev": 8.51,
 "changed": "2026-12-21"
 },
 "Asker Healthcare": {
@@ -22451,13 +22516,6 @@
 "date": "2026-12-17",
 "issuer": "Modern Times Group MTG AB",
 "prev": 1.74,
-"changed": "2026-12-21"
-},
-"Cellavision": {
-"pct": 0.65,
-"date": "2026-12-18",
-"issuer": "CellaVision AB",
-"prev": 1.63,
 "changed": "2026-12-21"
 },
 "Minesto": {
@@ -22788,13 +22846,6 @@
 "prev": 0.55,
 "changed": "2026-12-21"
 },
-"Thule": {
-"pct": 4.46,
-"date": "2026-12-16",
-"issuer": "Thule Group AB",
-"prev": 5.68,
-"changed": "2026-12-21"
-},
 "Cloetta B": {
 "pct": 0.1,
 "date": "2026-12-10",
@@ -22845,13 +22896,6 @@
 "date": "2026-12-16",
 "issuer": "Truecaller AB",
 "prev": 8.11,
-"changed": "2026-12-21"
-},
-"Evolution": {
-"pct": 3.89,
-"date": "2026-12-16",
-"issuer": "Evolution AB (publ)",
-"prev": 1.28,
 "changed": "2026-12-21"
 },
 "Hms Networks": {
@@ -23937,6 +23981,46 @@
 }
 },
 "shortChanges": [
+{
+"id": "0a5da1d192ac",
+"name": "Evolution",
+"from": 3.89,
+"to": 3.9,
+"date": "2026-12-21",
+"seen": "2026-12-22T14:06:19Z"
+},
+{
+"id": "523490cda2b1",
+"name": "Thule",
+"from": 4.46,
+"to": 4.27,
+"date": "2026-12-16",
+"seen": "2026-12-22T14:06:19Z"
+},
+{
+"id": "317698a3e78c",
+"name": "Powercell Sweden",
+"from": 4.65,
+"to": 4.54,
+"date": "2026-12-21",
+"seen": "2026-12-22T14:06:19Z"
+},
+{
+"id": "e77952a599d0",
+"name": "Cellavision",
+"from": 0.65,
+"to": 0.55,
+"date": "2026-12-17",
+"seen": "2026-12-22T14:06:19Z"
+},
+{
+"id": "73bda8b1fb6b",
+"name": "Munters",
+"from": 7.51,
+"to": 7.6,
+"date": "2026-12-21",
+"seen": "2026-12-22T14:06:19Z"
+},
 {
 "id": "750fc902875f",
 "name": "Tele2 B",
@@ -26296,46 +26380,6 @@
 "to": 0.1,
 "date": "2026-12-07",
 "seen": "2026-12-21T20:05:06Z"
-},
-{
-"id": "faf7ac497656",
-"name": "Investor B",
-"from": 0.1,
-"to": 0.15,
-"date": "2026-01-02",
-"seen": "2026-12-21T20:05:06Z"
-},
-{
-"id": "48d6116a7cfc",
-"name": "Sectra B",
-"from": 0.88,
-"to": 0.58,
-"date": "2026-09-28",
-"seen": "2026-12-21T20:05:06Z"
-},
-{
-"id": "7e1d5652fae8",
-"name": "Axfood",
-"from": 1.85,
-"to": 3.62,
-"date": "2026-11-18",
-"seen": "2026-12-21T20:05:06Z"
-},
-{
-"id": "a84349e6eb20",
-"name": "Viaplay B",
-"from": 11.88,
-"to": 0.21,
-"date": "2026-11-24",
-"seen": "2026-12-21T20:05:06Z"
-},
-{
-"id": "6e2caf4f1910",
-"name": "Atlas Copco A",
-"from": 0.9,
-"to": 0.7,
-"date": "2026-11-16",
-"seen": "2026-12-21T20:05:06Z"
 }
 ],
 "analystCounts": {
@@ -26955,6 +26999,6 @@
 "sell": 0
 }
 },
-"fiAt": "2026-12-22T13:50:33Z",
+"fiAt": "2026-12-22T14:06:19Z",
 "checked": "2026-12-22T14:00:00Z"
 }
