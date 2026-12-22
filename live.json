@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-22T06:50:47Z",
+"updated": "2026-12-22T06:55:40Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -7,15 +7,47 @@
 "realtid": "ok 10 from https://www.realtid.se/feed/",
 "affarsvarlden": "HTTPError: HTTP Error 404: Not Found (https://www.affarsvarlden.se/rss)",
 "borsvarlden": "HTTPError: HTTP Error 404: Not Found (https://borsvarlden.com/feed.xml)",
-"gnews-ratings": "HTTPError: HTTP Error 429: Too Many Requests (https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv)",
+"gnews-ratings": "ok 9 from https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-target": "ok 6 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-upgrade": "ok 10 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-cover": "HTTPError: HTTP Error 429: Too Many Requests (https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv)",
+"gnews-cover": "empty https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-market": "HTTPError: HTTP Error 429: Too Many Requests (https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv)",
 "placera-wire": "ok 50 from page",
 "yahoo": "ok 18"
 },
 "news": [
+{
+"id": "915249431fb9",
+"title": "Lutnick: Kinas grepp om kritiska mineraler begränsar USA:s handlingsutrymme",
+"url": "https://www.placera.se/telegram/lutnick-kinas-grepp-om-kritiska-mineraler-begransar-usa-s-handlingsutrymme-wsj-20261222",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-22T06:54:23Z",
+"seen": "2026-12-22T06:55:40Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {}
+},
+{
+"id": "819e250ffeb6",
+"title": "Shift4 lägger uppköpsbud på Westpay på 2 kronor per aktie, budpremie 124 procent",
+"url": "https://www.placera.se/telegram/westpay-shift4-lagger-uppkopsbud-pa-westpay-pa-2-kronor-per-aktie-budpremie-124-procent-20261222",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-22T06:50:59Z",
+"seen": "2026-12-22T06:55:40Z",
+"companies": [
+"Westpay"
+],
+"kind": "news",
+"cause": "Deal or takeover",
+"effect": 0,
+"effects": {
+"Westpay": 0
+}
+},
 {
 "id": "07c0dbed2812",
 "title": "AQ Groups finanschef säljer aktier",
@@ -6926,38 +6958,6 @@
 "effects": {
 "Nvidia": 0
 }
-},
-{
-"id": "2c046c07c9c6",
-"title": "Apple lawsuit: How to claim part of $250m iPhone 16 settlement",
-"url": "https://www.independent.co.uk/tech/apple-lawsuit-iphone-settlement-claim-form-b3106204.html?.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-21T12:20:17Z",
-"seen": "2026-12-21T12:35:51Z",
-"companies": [
-"Apple"
-],
-"kind": "news",
-"cause": "Legal or probe",
-"effect": -1,
-"effects": {
-"Apple": -1
-}
-},
-{
-"id": "ad7b8316ff7a",
-"title": "INDUSTRIARBETSGIVARNA KRÄVER TYDLIG NEDVÄXLING (NY)",
-"url": "https://www.placera.se/telegram/loneavtal-industriarbetsgivarna-kraver-tydlig-nedvaxling-ny-20261221",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-21T12:14:37Z",
-"seen": "2026-12-21T12:30:59Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {}
 }
 ],
 "ratings": [
