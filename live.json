@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-22T08:10:52Z",
+"updated": "2026-12-22T08:16:25Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -8,16 +8,48 @@
 "affarsvarlden": "HTTPError: HTTP Error 404: Not Found (https://www.affarsvarlden.se/rss)",
 "borsvarlden": "HTTPError: HTTP Error 404: Not Found (https://borsvarlden.com/feed.xml)",
 "gnews-ratings": "ok 9 from https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-target": "HTTPError: HTTP Error 429: Too Many Requests (https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv)",
+"gnews-target": "ok 7 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-upgrade": "ok 9 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-cover": "HTTPError: HTTP Error 429: Too Many Requests (https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv)",
+"gnews-cover": "empty https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-market": "ok 28 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
-"yahoo": "ok 19",
-"fi-insiders": "TimeoutError: The read operation timed out",
-"fi-shorts": "ok 331"
+"yahoo": "ok 18"
 },
 "news": [
+{
+"id": "ea20c066c8ab",
+"title": "SAP i exklusiva förvärvssamtal med AI-bolaget Pigment",
+"url": "https://www.placera.se/telegram/sap-sap-i-exklusiva-forvarvssamtal-med-ai-bolaget-pigment-20261222",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-22T08:15:56Z",
+"seen": "2026-12-22T08:16:25Z",
+"companies": [
+"SAP ADR",
+"SAP"
+],
+"kind": "news",
+"cause": "Deal or takeover",
+"effect": 0,
+"effects": {
+"SAP ADR": 0,
+"SAP": 0
+}
+},
+{
+"id": "dcee9a7c9557",
+"title": "Erdogan varnar för motåtgärder om Turkiet utesluts från EU:s industriregler",
+"url": "https://www.placera.se/telegram/erdogan-varnar-for-motatgarder-om-turkiet-utesluts-fran-eu-s-industriregler-20261222",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-22T08:10:30Z",
+"seen": "2026-12-22T08:16:25Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": -1,
+"effects": {}
+},
 {
 "id": "295e49ddfbfa",
 "title": "Stockholmsbörsen väntas inleda uppåt, Medivir tecknar licensavtal (FinWire Smallcap)",
@@ -223,6 +255,24 @@
 "effect": 0,
 "effects": {
 "SLP": 0
+}
+},
+{
+"id": "250cbd4b8794",
+"title": "FÅR ORDER VÄRD 4,3 MLN KR",
+"url": "https://www.placera.se/telegram/exalt-far-order-vard-4-3-mln-kr-20261222",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-22T07:57:54Z",
+"seen": "2026-12-22T08:16:25Z",
+"companies": [
+"Xtranet"
+],
+"kind": "news",
+"cause": "New order",
+"effect": 1,
+"effects": {
+"Xtranet": 1
 }
 },
 {
@@ -1767,6 +1817,20 @@
 "Anthropic": 1,
 "Anthropic PBC": 1
 }
+},
+{
+"id": "daf05bbf91ac",
+"title": "Stockholmsbörsen fortsätter uppåt",
+"url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9yX2N2enpfWk5xS3lES2VrRzNYc0pGbUdMU1NLUmRGeUJ0ckVPRzdOb0Q5U1JhVXlqV1ByNjRLdG5qM0tpdWkzOW9RTjZZYjR2YUVrM042Y0V4V0FSdGNRRHFDUDRIX0xPVFp1MzB1SThOOVNaazdv?oc=5",
+"source": "Västerbottens-Kuriren",
+"sourceId": "gnews-market",
+"time": "2026-12-22T06:37:35Z",
+"seen": "2026-12-22T08:16:25Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {}
 },
 {
 "id": "95d2c5051b00",
@@ -6809,82 +6873,6 @@
 "effects": {
 "Nvidia": 0
 }
-},
-{
-"id": "8f9496bfad57",
-"title": "MAG-7 DRAGLOK PÅ GRÖN ÖPPNING, S&P 500 +0,5%",
-"url": "https://www.placera.se/telegram/new-york-mag-7-draglok-pa-gron-oppning-s-p-500-0-5-20261221",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-21T14:55:16Z",
-"seen": "2026-12-21T15:12:19Z",
-"companies": [
-"Berkshire Hathaway B",
-"Delta Air Lines",
-"Nvidia",
-"AMD"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Berkshire Hathaway B": 0,
-"Delta Air Lines": 0,
-"Nvidia": 0,
-"AMD": 0
-}
-},
-{
-"id": "2b41f5f84432",
-"title": "Embodied AI Market Forecast to Grow from $3.02 Billion (2025) to $11.95 Billion by 2035, Profiling NVIDIA, Tesla, Boston Dynamics & Other Key Players",
-"url": "https://finance.yahoo.com/technology/ai/articles/embodied-ai-market-forecast-grow-145500526.html?.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-21T14:55:00Z",
-"seen": "2026-12-21T15:07:26Z",
-"companies": [
-"Nvidia",
-"Tesla"
-],
-"kind": "news",
-"cause": "Outlook",
-"effect": 0,
-"effects": {
-"Nvidia": 0,
-"Tesla": 0
-}
-},
-{
-"id": "042c5c8cfcd1",
-"title": "Generative AI in BFSI Market Forecast to Grow from $2.36 Billion (2025) to $26.67 Billion by 2035, Profiling Microsoft, AWS, IBM & Other Key Players",
-"url": "https://finance.yahoo.com/technology/ai/articles/generative-ai-bfsi-market-forecast-145400637.html?.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-21T14:54:00Z",
-"seen": "2026-12-21T15:07:26Z",
-"companies": [
-"Microsoft"
-],
-"kind": "news",
-"cause": "Outlook",
-"effect": 0,
-"effects": {
-"Microsoft": 0
-}
-},
-{
-"id": "152f38a91dd2",
-"title": "Experterna ser tomterally i sikte: ”Kraft i börsen”",
-"url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9XOVVFUWF2VW82azVwZ19WZk9PWGZXYXhrdVpSbHdDalhiMG1GZzhSWFpEMjlnQTdBTUNmVlp6MTYzaFBRYTNsQ0VRYlRCM2d2OEN4TWdFdm91UFNuWmdLTk9vdVMtLS1zTzBrMmk4SWI?oc=5",
-"source": "EFN",
-"sourceId": "gnews-market",
-"time": "2026-12-21T14:53:02Z",
-"seen": "2026-12-22T02:17:29Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {}
 }
 ],
 "ratings": [
