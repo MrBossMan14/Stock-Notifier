@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-22T09:55:56Z",
+"updated": "2026-12-22T10:01:47Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -8,16 +8,52 @@
 "affarsvarlden": "HTTPError: HTTP Error 404: Not Found (https://www.affarsvarlden.se/rss)",
 "borsvarlden": "HTTPError: HTTP Error 404: Not Found (https://borsvarlden.com/feed.xml)",
 "gnews-ratings": "ok 8 from https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-target": "ok 9 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-upgrade": "ok 9 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-target": "HTTPError: HTTP Error 429: Too Many Requests (https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv)",
+"gnews-upgrade": "ok 10 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-cover": "empty https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-market": "ok 30 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
-"yahoo": "ok 18",
-"fi-insiders": "TimeoutError: The read operation timed out",
-"fi-shorts": "ok 331"
+"yahoo": "ok 18"
 },
 "news": [
+{
+"id": "f0afb959101d",
+"title": "Voleon Capital är ny publik blankare i Vicore Pharma",
+"url": "https://www.placera.se/telegram/vicore-pharma-holding-voleon-capital-ar-ny-publik-blankare-i-vicore-pharma-20261222",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-22T09:59:32Z",
+"seen": "2026-12-22T10:01:47Z",
+"companies": [
+"Vicore Pharma Holding ADR",
+"Vicore Pharma Holding"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Vicore Pharma Holding ADR": 0,
+"Vicore Pharma Holding": 0
+}
+},
+{
+"id": "5da556d5f677",
+"title": "Vestas får tre order i Grekland på totalt 88 megawatt",
+"url": "https://www.placera.se/telegram/vestas-wind-systems-vestas-far-tre-order-i-grekland-pa-totalt-88-megawatt-20261222",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-22T09:58:25Z",
+"seen": "2026-12-22T10:01:47Z",
+"companies": [
+"Vestas"
+],
+"kind": "news",
+"cause": "New order",
+"effect": 1,
+"effects": {
+"Vestas": 1
+}
+},
 {
 "id": "a36bf9f7c1cf",
 "title": "Spacex siktar på historisk återhämtning av hela Starship-raketen",
@@ -85,6 +121,38 @@
 "effects": {}
 },
 {
+"id": "c70bbab70474",
+"title": "GLOBAL PRODUKTION MINSKADE 2,4% I NOVEMBER",
+"url": "https://www.placera.se/telegram/stal-global-produktion-minskade-2-4-i-november-wsa-20261222",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-22T09:45:13Z",
+"seen": "2026-12-22T10:01:47Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": -1,
+"effects": {}
+},
+{
+"id": "d3636b3e3614",
+"title": "LICENSAVTAL ÖKAR POTENTIALEN FÖR MIV-711",
+"url": "https://www.placera.se/telegram/medivir-licensavtal-okar-potentialen-for-miv-711-vd-20261222",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-22T09:45:07Z",
+"seen": "2026-12-22T10:01:47Z",
+"companies": [
+"Medivir"
+],
+"kind": "news",
+"cause": "New order",
+"effect": 1,
+"effects": {
+"Medivir": 1
+}
+},
+{
 "id": "d7aa967c9252",
 "title": "Antalet pågående inkassoärenden minskar för tredje månaden i rad",
 "url": "https://www.placera.se/telegram/antalet-pagaende-inkassoarenden-minskar-for-tredje-manaden-i-rad-svensk-inkasso-20261222",
@@ -97,6 +165,42 @@
 "cause": "News",
 "effect": -1,
 "effects": {}
+},
+{
+"id": "914acc9a6100",
+"title": "STÖRSTA ÄGARE KÖPT 55.000 AKTIER FÖR 1,6 MLN KR",
+"url": "https://www.placera.se/telegram/w5-solutions-storsta-agare-kopt-55-000-aktier-for-1-6-mln-kr-20261222",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-22T09:43:14Z",
+"seen": "2026-12-22T10:01:47Z",
+"companies": [
+"W5 Solutions"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"W5 Solutions": 0
+}
+},
+{
+"id": "1847873ccfc1",
+"title": "Market Chatter: Nvidia Supplier Ibiden's AI Chip-Related Capacity Nearly Fully Booked Through 2035",
+"url": "https://finance.yahoo.com/technology/ai/articles/market-chatter-nvidia-supplier-ibiden-094302217.html?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-22T09:43:02Z",
+"seen": "2026-12-22T10:01:47Z",
+"companies": [
+"Nvidia"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Nvidia": 0
+}
 },
 {
 "id": "2f00c753effd",
@@ -114,6 +218,24 @@
 "effect": 0,
 "effects": {
 "Safran": 0
+}
+},
+{
+"id": "4327e2a22af1",
+"title": "Nvidia Stock Is Down 41%. Should You Buy the Dip, or Run for the Hills?",
+"url": "https://www.fool.com/investing/2026/12/22/nvidia-stock-down-41-should-buy-dip-run-for-the-hills/?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-22T09:39:02Z",
+"seen": "2026-12-22T10:01:47Z",
+"companies": [
+"Nvidia"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Nvidia": 0
 }
 },
 {
@@ -236,15 +358,11 @@
 "sourceId": "placera-wire",
 "time": "2026-12-22T09:31:37Z",
 "seen": "2026-12-22T09:40:44Z",
-"companies": [
-"W5 Solutions"
-],
+"companies": [],
 "kind": "news",
 "cause": "Deal or takeover",
 "effect": 0,
-"effects": {
-"W5 Solutions": 0
-}
+"effects": {}
 },
 {
 "id": "763ec148a8e5",
@@ -738,17 +856,11 @@
 "sourceId": "placera-wire",
 "time": "2026-12-22T09:06:16Z",
 "seen": "2026-12-22T09:40:44Z",
-"companies": [
-"ASML Holding",
-"ASML HOLDING"
-],
+"companies": [],
 "kind": "news",
 "cause": "News",
 "effect": 0,
-"effects": {
-"ASML Holding": 0,
-"ASML HOLDING": 0
-}
+"effects": {}
 },
 {
 "id": "1fb1a0bdbbb7",
@@ -772,15 +884,11 @@
 "sourceId": "placera-wire",
 "time": "2026-12-22T09:02:09Z",
 "seen": "2026-12-22T09:05:21Z",
-"companies": [
-"BMW"
-],
+"companies": [],
 "kind": "news",
 "cause": "News",
 "effect": 0,
-"effects": {
-"BMW": 0
-}
+"effects": {}
 },
 {
 "id": "463e193a20d7",
@@ -6629,148 +6737,6 @@
 "effect": 0,
 "effects": {
 "Oracle": 0
-}
-},
-{
-"id": "708f978ad1be",
-"title": "Tesla Stock Is Back Near $400. Can Its Self-Driving Push Keep the Rally Alive?",
-"url": "https://finance.yahoo.com/markets/stocks/articles/tesla-stock-back-near-400-183220274.html?.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-21T18:32:20Z",
-"seen": "2026-12-21T19:19:11Z",
-"companies": [
-"Tesla"
-],
-"kind": "news",
-"cause": "Share move",
-"effect": 1,
-"effects": {
-"Tesla": 1
-}
-},
-{
-"id": "3d80697d5693",
-"title": "Berkshire Hathaway Stock Hasn’t Had a Losing Year Since 2015",
-"url": "https://247wallst.com/investing/2026/12/21/berkshire-hathaway-stock-hasnt-had-a-losing-year-since-2015/?.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-21T18:32:09Z",
-"seen": "2026-12-21T19:19:11Z",
-"companies": [
-"Berkshire Hathaway B"
-],
-"kind": "news",
-"cause": "News",
-"effect": -1,
-"effects": {
-"Berkshire Hathaway B": -1
-}
-},
-{
-"id": "1ddca239d52a",
-"title": "TEKNIKJÄTTAR LYFTER, HALVLEDARE BACKAR, S&P 500 +0,5%",
-"url": "https://www.placera.se/telegram/new-york-teknikjattar-lyfter-halvledare-backar-s-p-500-0-5-20261221",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-21T18:26:18Z",
-"seen": "2026-12-21T19:19:11Z",
-"companies": [
-"Amazon",
-"Meta Platforms",
-"Microsoft",
-"Anthropic",
-"Palantir Technologies",
-"Alphabet",
-"Alphabet Pref B",
-"Alphabet Pref A",
-"Anthropic PBC"
-],
-"kind": "news",
-"cause": "Share move",
-"effect": 0,
-"effects": {
-"Amazon": 0,
-"Meta Platforms": 0,
-"Microsoft": 0,
-"Anthropic": 0,
-"Palantir Technologies": 0,
-"Alphabet": 0,
-"Alphabet Pref B": 0,
-"Alphabet Pref A": 0,
-"Anthropic PBC": 0
-}
-},
-{
-"id": "e7e3e2b4faf2",
-"title": "Prediction: This Artificial Intelligence (AI) Chipmaker Will Be the Top-Performing Semiconductor Stock in 2027 (Hint: It's Not Nvidia)",
-"url": "https://www.fool.com/investing/2026/12/21/prediction-this-artificial-intelligence-ai-chipmaker-will-be-the-top-performing-semiconductor-stock-in-2027-hint-it-s-not-nvidia/?.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-21T18:20:02Z",
-"seen": "2026-12-21T18:35:12Z",
-"companies": [
-"Nvidia"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Nvidia": 0
-}
-},
-{
-"id": "992ca632b9a6",
-"title": "Nvidia vs. Broadcom: Which Is the Better AI Chip Stock for 2027?",
-"url": "https://www.fool.com/investing/2026/12/21/nvidia-vs-broadcom-which-is-the-better-ai-chip-stock-for-2027/?.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-21T18:12:59Z",
-"seen": "2026-12-21T18:25:14Z",
-"companies": [
-"Nvidia"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Nvidia": 0
-}
-},
-{
-"id": "db7906230ba9",
-"title": "Jeff Bezos Calls AI a Bubble While Amazon Spends $77 Billion a Quarter. Should Shareholders Worry?",
-"url": "https://247wallst.com/investing/2026/12/21/jeff-bezos-calls-ai-a-bubble-while-amazon-spends-77-billion-a-quarter-should-shareholders-worry/?.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-21T18:03:53Z",
-"seen": "2026-12-21T18:25:14Z",
-"companies": [
-"Amazon"
-],
-"kind": "news",
-"cause": "Quarterly report",
-"effect": 0,
-"effects": {
-"Amazon": 0
-}
-},
-{
-"id": "12b72c84c58d",
-"title": "X-energy Stock Surges 17% on Amazon-Backed Nuclear Project",
-"url": "https://finance.yahoo.com/markets/stocks/articles/x-energy-stock-surges-17-180207088.html?.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-21T18:02:07Z",
-"seen": "2026-12-21T18:30:07Z",
-"companies": [
-"Amazon"
-],
-"kind": "news",
-"cause": "Share move",
-"effect": 1,
-"effects": {
-"Amazon": 1
 }
 }
 ],
@@ -26852,5 +26818,5 @@
 }
 },
 "fiAt": "2026-12-22T09:55:56Z",
-"checked": "2026-12-22T09:00:00Z"
+"checked": "2026-12-22T10:00:00Z"
 }
