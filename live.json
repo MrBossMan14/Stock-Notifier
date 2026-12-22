@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-22T21:35:58Z",
+"updated": "2026-12-22T21:40:50Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -13,7 +13,9 @@
 "gnews-cover": "ok 1 from https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-market": "ok 35 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
-"yahoo": "ok 19"
+"yahoo": "ok 20",
+"fi-insiders": "ok 50",
+"fi-shorts": "ok 329"
 },
 "news": [
 {
@@ -32,6 +34,42 @@
 "effect": -1,
 "effects": {
 "Nvidia": -1
+}
+},
+{
+"id": "a777c9b5c1b6",
+"title": "Nvidia Export Rules Put These US AI Infrastructure Stocks On Watch",
+"url": "https://finance.yahoo.com/technology/ai/articles/nvidia-export-rules-put-us-211240150.html?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-22T21:12:40Z",
+"seen": "2026-12-22T21:40:50Z",
+"companies": [
+"Nvidia"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Nvidia": 0
+}
+},
+{
+"id": "d47c39f0db61",
+"title": "Amazon (AMZN) Backs 12 Pennsylvania SMRs In Long Term Nuclear Power Deal",
+"url": "https://finance.yahoo.com/energy/articles/amazon-amzn-backs-12-pennsylvania-211147797.html?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-22T21:11:47Z",
+"seen": "2026-12-22T21:40:50Z",
+"companies": [
+"Amazon"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Amazon": 0
 }
 },
 {
@@ -791,43 +829,13 @@
 "time": "2026-12-22T18:37:07Z",
 "seen": "2026-12-22T18:54:47Z",
 "companies": [
-"Meta Platforms",
-"Merck \\u0026 Co",
-"Microsoft",
-"Chevron",
-"Qualcomm",
-"Nvidia",
-"Alphabet",
-"Alphabet Pref A",
-"AMD",
-"Walmart",
-"Chevron Corp.",
-"Amazon",
-"Apple",
-"Arm Holdings",
-"Alphabet Pref B",
-"Intel"
+"Qualcomm"
 ],
 "kind": "news",
 "cause": "News",
 "effect": 0,
 "effects": {
-"Meta Platforms": 0,
-"Merck \\u0026 Co": 0,
-"Microsoft": 0,
-"Chevron": 0,
-"Qualcomm": 0,
-"Nvidia": 0,
-"Alphabet": 0,
-"Alphabet Pref A": 0,
-"AMD": 0,
-"Walmart": 0,
-"Chevron Corp.": 0,
-"Amazon": 0,
-"Apple": 0,
-"Arm Holdings": 0,
-"Alphabet Pref B": 0,
-"Intel": 0
+"Qualcomm": 0
 }
 },
 {
@@ -1002,15 +1010,11 @@
 "sourceId": "placera-wire",
 "time": "2026-12-22T17:52:46Z",
 "seen": "2026-12-22T18:34:46Z",
-"companies": [
-"Nibe B"
-],
+"companies": [],
 "kind": "news",
 "cause": "Management change",
 "effect": 0,
-"effects": {
-"Nibe B": 0
-}
+"effects": {}
 },
 {
 "id": "d934409ffb7e",
@@ -1230,15 +1234,11 @@
 "sourceId": "placera-wire",
 "time": "2026-12-22T17:19:08Z",
 "seen": "2026-12-22T17:39:03Z",
-"companies": [
-"Nvidia"
-],
+"companies": [],
 "kind": "news",
 "cause": "Outlook",
 "effect": -1,
-"effects": {
-"Nvidia": -1
-}
+"effects": {}
 },
 {
 "id": "9b736c846fa1",
@@ -1284,15 +1284,11 @@
 "sourceId": "placera-wire",
 "time": "2026-12-22T17:16:30Z",
 "seen": "2026-12-22T17:33:54Z",
-"companies": [
-"Nvidia"
-],
+"companies": [],
 "kind": "news",
 "cause": "Outlook",
 "effect": -1,
-"effects": {
-"Nvidia": -1
-}
+"effects": {}
 },
 {
 "id": "f2dda801f76c",
@@ -1620,12 +1616,10 @@
 "STMicroelectronics N.V. ADR",
 "BMW",
 "Infineon Technologies",
-"ASML Holding",
 "Deutsche Bank",
 "Societe Generale",
 "Stellantis",
 "STMicroelectronics",
-"ASML HOLDING",
 "Mercedes-Benz"
 ],
 "kind": "news",
@@ -1635,12 +1629,10 @@
 "STMicroelectronics N.V. ADR": -1,
 "BMW": -1,
 "Infineon Technologies": -1,
-"ASML Holding": -1,
 "Deutsche Bank": -1,
 "Societe Generale": -1,
 "Stellantis": -1,
 "STMicroelectronics": -1,
-"ASML HOLDING": -1,
 "Mercedes-Benz": -1
 }
 },
@@ -1927,8 +1919,6 @@
 "seen": "2026-12-22T16:38:25Z",
 "companies": [
 "Alphabet",
-"Alphabet Pref B",
-"Alphabet Pref A",
 "General Motors"
 ],
 "kind": "news",
@@ -1936,8 +1926,6 @@
 "effect": 0,
 "effects": {
 "Alphabet": 0,
-"Alphabet Pref B": 0,
-"Alphabet Pref A": 0,
 "General Motors": 0
 }
 },
@@ -2387,15 +2375,11 @@
 "sourceId": "placera-wire",
 "time": "2026-12-22T15:26:12Z",
 "seen": "2026-12-22T15:37:27Z",
-"companies": [
-"Microsoft"
-],
+"companies": [],
 "kind": "news",
 "cause": "News",
 "effect": 0,
-"effects": {
-"Microsoft": 0
-}
+"effects": {}
 },
 {
 "id": "2af1ba7b120f",
@@ -2735,15 +2719,11 @@
 "sourceId": "placera-wire",
 "time": "2026-12-22T15:04:01Z",
 "seen": "2026-12-22T15:37:27Z",
-"companies": [
-"W5 Solutions"
-],
+"companies": [],
 "kind": "news",
 "cause": "New order",
 "effect": 1,
-"effects": {
-"W5 Solutions": 1
-}
+"effects": {}
 },
 {
 "id": "f5e9c08469ec",
@@ -7026,38 +7006,6 @@
 "effects": {
 "Amazon": 1
 }
-},
-{
-"id": "c4880ffa060f",
-"title": "Pareto höjer riktkursen för Trelleborg till 485 kronor - upprepar behåll",
-"url": "https://www.placera.se/telegram/trelleborg-pareto-hojer-riktkursen-for-trelleborg-till-485-kronor-upprepar-behall-20261222",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-22T09:11:44Z",
-"seen": "2026-12-22T09:15:05Z",
-"companies": [
-"Trelleborg B"
-],
-"kind": "news",
-"cause": "Analyst view",
-"effect": 1,
-"effects": {
-"Trelleborg B": 1
-}
-},
-{
-"id": "e3f1c897a5d6",
-"title": "Rikshem köper fastigheter från Stenvalvet för 4,7 miljarder kronor",
-"url": "https://www.placera.se/telegram/rikshem-koper-fastigheter-fran-stenvalvet-for-4-7-miljarder-kronor-20261222",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-22T09:09:57Z",
-"seen": "2026-12-22T09:15:05Z",
-"companies": [],
-"kind": "news",
-"cause": "Deal or takeover",
-"effect": 0,
-"effects": {}
 }
 ],
 "ratings": [
@@ -10228,6 +10176,46 @@
 }
 ],
 "insiders": [
+{
+"id": "A004E7921",
+"published": "2026-12-22",
+"company": "Svevik Industri AB",
+"person": "Sophia Dernulf",
+"role": "CFO",
+"related": false,
+"kind": "Teckning",
+"action": "subscribed for",
+"instrument": "SVEVIK",
+"type": "Aktie",
+"date": "2026-12-22",
+"volume": 75000.0,
+"price": 49.24,
+"currency": "SEK",
+"amount": 3693000,
+"status": "",
+"url": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Rapportsammanst%C3%A4llning/Index/A004E792-1?s%C3%B6kfunktion=Insyn",
+"name": "Svevik Industri"
+},
+{
+"id": "A004E7931",
+"published": "2026-12-22",
+"company": "Svevik Industri AB",
+"person": "Per Johan Hårdén",
+"role": "CEO",
+"related": false,
+"kind": "Teckning",
+"action": "subscribed for",
+"instrument": "Svevik Industri AB",
+"type": "Aktie",
+"date": "2026-12-22",
+"volume": 75000.0,
+"price": 49.24,
+"currency": "SEK",
+"amount": 3693000,
+"status": "",
+"url": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Rapportsammanst%C3%A4llning/Index/A004E793-1?s%C3%B6kfunktion=Insyn",
+"name": "Svevik Industri"
+},
 {
 "id": "A004E7911",
 "published": "2026-12-22",
@@ -22187,46 +22175,6 @@
 "status": "",
 "url": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Rapportsammanst%C3%A4llning/Index/A004E411-1?s%C3%B6kfunktion=Insyn",
 "name": "Idl Diagnostics"
-},
-{
-"id": "A004E4141",
-"published": "2026-12-08",
-"company": "Goldsky Resources Corp.",
-"person": "RUSSELL BRADFORD",
-"role": "board member",
-"related": false,
-"kind": "Tilldelning",
-"action": "was given",
-"instrument": "Option entitling shares in the issuer",
-"type": "Option",
-"date": "2026-12-07",
-"volume": 451000.0,
-"price": 2.39,
-"currency": "CAD",
-"amount": 1077890,
-"status": "",
-"url": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Rapportsammanst%C3%A4llning/Index/A004E414-1?s%C3%B6kfunktion=Insyn",
-"name": "Goldsky Resources Corp"
-},
-{
-"id": "A004E3991",
-"published": "2026-12-08",
-"company": "Front Ventures AB (publ) (556935-4946)",
-"person": "Jonas Malmgren",
-"role": "CEO",
-"related": false,
-"kind": "Avyttring",
-"action": "sold",
-"instrument": "Front Ventures B",
-"type": "Aktie",
-"date": "2026-12-07",
-"volume": 3543.0,
-"price": 9.538925,
-"currency": "SEK",
-"amount": 33796,
-"status": "",
-"url": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Rapportsammanst%C3%A4llning/Index/A004E399-1?s%C3%B6kfunktion=Insyn",
-"name": "Front Ventures (556935-4946)"
 }
 ],
 "shorts": {
@@ -27425,6 +27373,6 @@
 "sell": 0
 }
 },
-"fiAt": "2026-12-22T21:26:01Z",
+"fiAt": "2026-12-22T21:40:50Z",
 "checked": "2026-12-22T21:00:00Z"
 }
