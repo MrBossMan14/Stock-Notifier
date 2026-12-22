@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-22T23:18:57Z",
+"updated": "2026-12-22T23:28:40Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -13,7 +13,9 @@
 "gnews-cover": "ok 1 from https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-market": "ok 32 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
-"yahoo": "ok 18"
+"yahoo": "ok 18",
+"fi-insiders": "ok 50",
+"fi-shorts": "ok 328"
 },
 "news": [
 {
@@ -1071,43 +1073,13 @@
 "time": "2026-12-22T18:37:07Z",
 "seen": "2026-12-22T18:54:47Z",
 "companies": [
-"Meta Platforms",
-"Merck \\u0026 Co",
-"Microsoft",
-"Chevron",
-"Qualcomm",
-"Nvidia",
-"Alphabet",
-"Alphabet Pref A",
-"AMD",
-"Walmart",
-"Chevron Corp.",
-"Amazon",
-"Apple",
-"Arm Holdings",
-"Alphabet Pref B",
-"Intel"
+"Qualcomm"
 ],
 "kind": "news",
 "cause": "News",
 "effect": 0,
 "effects": {
-"Meta Platforms": 0,
-"Merck \\u0026 Co": 0,
-"Microsoft": 0,
-"Chevron": 0,
-"Qualcomm": 0,
-"Nvidia": 0,
-"Alphabet": 0,
-"Alphabet Pref A": 0,
-"AMD": 0,
-"Walmart": 0,
-"Chevron Corp.": 0,
-"Amazon": 0,
-"Apple": 0,
-"Arm Holdings": 0,
-"Alphabet Pref B": 0,
-"Intel": 0
+"Qualcomm": 0
 }
 },
 {
@@ -1282,15 +1254,11 @@
 "sourceId": "placera-wire",
 "time": "2026-12-22T17:52:46Z",
 "seen": "2026-12-22T18:34:46Z",
-"companies": [
-"Nibe B"
-],
+"companies": [],
 "kind": "news",
 "cause": "Management change",
 "effect": 0,
-"effects": {
-"Nibe B": 0
-}
+"effects": {}
 },
 {
 "id": "d934409ffb7e",
@@ -1510,15 +1478,11 @@
 "sourceId": "placera-wire",
 "time": "2026-12-22T17:19:08Z",
 "seen": "2026-12-22T17:39:03Z",
-"companies": [
-"Nvidia"
-],
+"companies": [],
 "kind": "news",
 "cause": "Outlook",
 "effect": -1,
-"effects": {
-"Nvidia": -1
-}
+"effects": {}
 },
 {
 "id": "9b736c846fa1",
@@ -1564,15 +1528,11 @@
 "sourceId": "placera-wire",
 "time": "2026-12-22T17:16:30Z",
 "seen": "2026-12-22T17:33:54Z",
-"companies": [
-"Nvidia"
-],
+"companies": [],
 "kind": "news",
 "cause": "Outlook",
 "effect": -1,
-"effects": {
-"Nvidia": -1
-}
+"effects": {}
 },
 {
 "id": "f2dda801f76c",
@@ -1880,7 +1840,6 @@
 "ASML HOLDING",
 "Powercell",
 "Medivir",
-"Viscaria",
 "ASML Holding",
 "MilDef Group"
 ],
@@ -1897,7 +1856,6 @@
 "ASML HOLDING": 0,
 "Powercell": 0,
 "Medivir": 0,
-"Viscaria": 0,
 "ASML Holding": 0,
 "MilDef Group": 0
 }
@@ -1914,12 +1872,10 @@
 "STMicroelectronics N.V. ADR",
 "BMW",
 "Infineon Technologies",
-"ASML Holding",
 "Deutsche Bank",
 "Societe Generale",
 "Stellantis",
 "STMicroelectronics",
-"ASML HOLDING",
 "Mercedes-Benz"
 ],
 "kind": "news",
@@ -1929,12 +1885,10 @@
 "STMicroelectronics N.V. ADR": -1,
 "BMW": -1,
 "Infineon Technologies": -1,
-"ASML Holding": -1,
 "Deutsche Bank": -1,
 "Societe Generale": -1,
 "Stellantis": -1,
 "STMicroelectronics": -1,
-"ASML HOLDING": -1,
 "Mercedes-Benz": -1
 }
 },
@@ -2221,8 +2175,6 @@
 "seen": "2026-12-22T16:38:25Z",
 "companies": [
 "Alphabet",
-"Alphabet Pref B",
-"Alphabet Pref A",
 "General Motors"
 ],
 "kind": "news",
@@ -2230,8 +2182,6 @@
 "effect": 0,
 "effects": {
 "Alphabet": 0,
-"Alphabet Pref B": 0,
-"Alphabet Pref A": 0,
 "General Motors": 0
 }
 },
@@ -2681,15 +2631,11 @@
 "sourceId": "placera-wire",
 "time": "2026-12-22T15:26:12Z",
 "seen": "2026-12-22T15:37:27Z",
-"companies": [
-"Microsoft"
-],
+"companies": [],
 "kind": "news",
 "cause": "News",
 "effect": 0,
-"effects": {
-"Microsoft": 0
-}
+"effects": {}
 },
 {
 "id": "2af1ba7b120f",
@@ -22230,6 +22176,13 @@
 }
 ],
 "shorts": {
+"Embracer B": {
+"pct": 7.1,
+"date": "2026-12-22",
+"issuer": "Embracer Group AB",
+"prev": 7.2,
+"changed": "2026-12-22"
+},
 "SCA B": {
 "pct": 8.45,
 "date": "2026-12-22",
@@ -22950,13 +22903,6 @@
 "issuer": "Dometic Group AB (publ)",
 "prev": 4.15,
 "changed": "2026-12-21"
-},
-"Embracer B": {
-"pct": 7.2,
-"date": "2026-12-18",
-"issuer": "Embracer Group AB",
-"prev": 7.1,
-"changed": "2026-12-22"
 },
 "Arjo B": {
 "pct": 0.78,
@@ -24392,6 +24338,14 @@
 }
 },
 "shortChanges": [
+{
+"id": "e51285de6c71",
+"name": "Embracer B",
+"from": 7.2,
+"to": 7.1,
+"date": "2026-12-22",
+"seen": "2026-12-22T23:28:40Z"
+},
 {
 "id": "b94450a1ba90",
 "name": "Embracer B",
@@ -26783,14 +26737,6 @@
 "to": 0.51,
 "date": "2023-11-24",
 "seen": "2026-12-21T20:05:06Z"
-},
-{
-"id": "cb95dadff849",
-"name": "Re:newcell",
-"from": 2.61,
-"to": 1.04,
-"date": "2024-01-24",
-"seen": "2026-12-21T20:05:06Z"
 }
 ],
 "analystCounts": {
@@ -27420,6 +27366,6 @@
 "sell": 0
 }
 },
-"fiAt": "2026-12-22T23:13:51Z",
+"fiAt": "2026-12-22T23:28:40Z",
 "checked": "2026-12-22T23:00:00Z"
 }
