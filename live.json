@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-22T18:39:54Z",
+"updated": "2026-12-22T18:49:42Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -11,9 +11,11 @@
 "gnews-target": "ok 8 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-upgrade": "ok 10 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-cover": "ok 1 from https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-market": "ok 35 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-market": "ok 36 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
-"yahoo": "ok 19"
+"yahoo": "ok 18",
+"fi-insiders": "ok 50",
+"fi-shorts": "ok 330"
 },
 "news": [
 {
@@ -28,6 +30,20 @@
 "kind": "news",
 "cause": "Management change",
 "effect": -1,
+"effects": {}
+},
+{
+"id": "b0b6de766ac6",
+"title": "TRAPPAT UPP PLANERINGEN FÖR MÖJLIGA ANGREPP MOT KUBA",
+"url": "https://www.placera.se/telegram/usa-trappat-upp-planeringen-for-mojliga-angrepp-mot-kuba-nyt-20261222",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-22T18:31:59Z",
+"seen": "2026-12-22T18:49:42Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": 0,
 "effects": {}
 },
 {
@@ -174,11 +190,15 @@
 "sourceId": "placera-wire",
 "time": "2026-12-22T17:52:46Z",
 "seen": "2026-12-22T18:34:46Z",
-"companies": [],
+"companies": [
+"Nibe B"
+],
 "kind": "news",
 "cause": "Management change",
 "effect": 0,
-"effects": {}
+"effects": {
+"Nibe B": 0
+}
 },
 {
 "id": "d934409ffb7e",
@@ -452,11 +472,15 @@
 "sourceId": "placera-wire",
 "time": "2026-12-22T17:16:30Z",
 "seen": "2026-12-22T17:33:54Z",
-"companies": [],
+"companies": [
+"Nvidia"
+],
 "kind": "news",
 "cause": "Outlook",
 "effect": -1,
-"effects": {}
+"effects": {
+"Nvidia": -1
+}
 },
 {
 "id": "f2dda801f76c",
@@ -784,10 +808,12 @@
 "STMicroelectronics N.V. ADR",
 "BMW",
 "Infineon Technologies",
+"ASML Holding",
 "Deutsche Bank",
 "Societe Generale",
 "Stellantis",
 "STMicroelectronics",
+"ASML HOLDING",
 "Mercedes-Benz"
 ],
 "kind": "news",
@@ -797,10 +823,12 @@
 "STMicroelectronics N.V. ADR": -1,
 "BMW": -1,
 "Infineon Technologies": -1,
+"ASML Holding": -1,
 "Deutsche Bank": -1,
 "Societe Generale": -1,
 "Stellantis": -1,
 "STMicroelectronics": -1,
+"ASML HOLDING": -1,
 "Mercedes-Benz": -1
 }
 },
@@ -1895,11 +1923,15 @@
 "sourceId": "placera-wire",
 "time": "2026-12-22T15:04:01Z",
 "seen": "2026-12-22T15:37:27Z",
-"companies": [],
+"companies": [
+"W5 Solutions"
+],
 "kind": "news",
 "cause": "New order",
 "effect": 1,
-"effects": {}
+"effects": {
+"W5 Solutions": 1
+}
 },
 {
 "id": "f5e9c08469ec",
@@ -2054,6 +2086,7 @@
 "Arm Holdings",
 "Qualcomm",
 "Intel",
+"Nvidia",
 "AMD"
 ],
 "kind": "news",
@@ -2065,6 +2098,7 @@
 "Arm Holdings": -1,
 "Qualcomm": -1,
 "Intel": -1,
+"Nvidia": -1,
 "AMD": -1
 }
 },
@@ -6934,24 +6968,6 @@
 "effects": {
 "Rheinmetall": 1
 }
-},
-{
-"id": "4e9d9d75099c",
-"title": "SEB ser köpläge i Addtech: ”Attraktiv uppsida”",
-"url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1OekNvTUxoOHIwOEVMVjcyUkRIQTVTVmhDNU10WGI1cVpvWElRTzVTNWJmS1kyRF9zcTJIZHJsam9yQkduNDViaXd6Ynd2aHJzTnRUOXpJR3gwVEZpVmlQUDBSM0pURzQxMEE?oc=5",
-"source": "EFN",
-"sourceId": "gnews-market",
-"time": "2026-12-22T08:19:10Z",
-"seen": "2026-12-22T08:21:17Z",
-"companies": [
-"Addtech B"
-],
-"kind": "news",
-"cause": "Analyst view",
-"effect": 0,
-"effects": {
-"Addtech B": 0
-}
 }
 ],
 "ratings": [
@@ -10123,6 +10139,26 @@
 ],
 "insiders": [
 {
+"id": "A004E7881",
+"published": "2026-12-22",
+"company": "Boule diagnostics",
+"person": "Thomas Eklund",
+"role": "board member",
+"related": false,
+"kind": "Teckning",
+"action": "subscribed for",
+"instrument": "BTA",
+"type": "BTA (betald tecknad aktie)",
+"date": "2026-12-22",
+"volume": 845328.0,
+"price": 0.8,
+"currency": "SEK",
+"amount": 676262,
+"status": "",
+"url": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Rapportsammanst%C3%A4llning/Index/A004E788-1?s%C3%B6kfunktion=Insyn",
+"name": "Boule Diagnostics"
+},
+{
 "id": "A004E7851",
 "published": "2026-12-22",
 "company": "Boule Diagnostics AB",
@@ -10523,6 +10559,26 @@
 "name": "Bioinvent International"
 },
 {
+"id": "A004E7871",
+"published": "2026-12-22",
+"company": "Boule Diagnostics AB",
+"person": "Thomas Eklund",
+"role": "board member",
+"related": false,
+"kind": "Avyttring",
+"action": "sold",
+"instrument": "Boule Diagnostics AB TR",
+"type": "Teckningsrätt/Uniträtt",
+"date": "2026-12-18",
+"volume": 1279989.0,
+"price": 0.39,
+"currency": "SEK",
+"amount": 499196,
+"status": "",
+"url": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Rapportsammanst%C3%A4llning/Index/A004E787-1?s%C3%B6kfunktion=Insyn",
+"name": "Boule Diagnostics"
+},
+{
 "id": "A004E7711",
 "published": "2026-12-22",
 "company": "Prostatype Genomics AB",
@@ -10601,6 +10657,26 @@
 "status": "",
 "url": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Rapportsammanst%C3%A4llning/Index/A004E766-1?s%C3%B6kfunktion=Insyn",
 "name": "Acucort"
+},
+{
+"id": "A004E7871",
+"published": "2026-12-22",
+"company": "Boule Diagnostics AB",
+"person": "Thomas Eklund",
+"role": "board member",
+"related": false,
+"kind": "Avyttring",
+"action": "sold",
+"instrument": "Boule Diagnostics AB TR",
+"type": "Teckningsrätt/Uniträtt",
+"date": "2026-12-17",
+"volume": 686117.0,
+"price": 0.0,
+"currency": "SEK",
+"amount": null,
+"status": "",
+"url": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Rapportsammanst%C3%A4llning/Index/A004E787-1?s%C3%B6kfunktion=Insyn",
+"name": "Boule Diagnostics"
 },
 {
 "id": "A004E7861",
@@ -22061,66 +22137,6 @@
 "status": "",
 "url": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Rapportsammanst%C3%A4llning/Index/A004E415-1?s%C3%B6kfunktion=Insyn",
 "name": "Vaccinium Aps"
-},
-{
-"id": "A004E4001",
-"published": "2026-12-08",
-"company": "Studentbostäder i Norden AB (publ)",
-"person": "Leiv Synnes",
-"role": "board member",
-"related": false,
-"kind": "Förvärv",
-"action": "bought",
-"instrument": "Aktie",
-"type": "Aktie",
-"date": "2026-12-04",
-"volume": 61492.0,
-"price": 1.1761,
-"currency": "SEK",
-"amount": 72321,
-"status": "",
-"url": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Rapportsammanst%C3%A4llning/Index/A004E400-1?s%C3%B6kfunktion=Insyn",
-"name": "Studentbostäder I Norden"
-},
-{
-"id": "A004E4151",
-"published": "2026-12-08",
-"company": "Vaccinium Holding ApS",
-"person": "Karl Kristian Bergman Jensen",
-"role": "CEO",
-"related": false,
-"kind": "Avyttring",
-"action": "sold",
-"instrument": "New Nordic Healthbrands AB",
-"type": "Aktie",
-"date": "2026-12-01",
-"volume": 10000.0,
-"price": 14.73,
-"currency": "SEK",
-"amount": 147300,
-"status": "",
-"url": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Rapportsammanst%C3%A4llning/Index/A004E415-1?s%C3%B6kfunktion=Insyn",
-"name": "Vaccinium Aps"
-},
-{
-"id": "A004E4101",
-"published": "2026-12-08",
-"company": "Synexo Group",
-"person": "Haavard Traa",
-"role": "CFO",
-"related": false,
-"kind": "Förvärv",
-"action": "bought",
-"instrument": "Synexo Group AB",
-"type": "Aktie",
-"date": "2026-12-01",
-"volume": 149522.0,
-"price": 0.125,
-"currency": "SEK",
-"amount": 18690,
-"status": "",
-"url": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Rapportsammanst%C3%A4llning/Index/A004E410-1?s%C3%B6kfunktion=Insyn",
-"name": "Synexo"
 }
 ],
 "shorts": {
@@ -24109,6 +24125,11 @@
 "issuer": "PolyPlank Aktiebolag (publ)",
 "prev": 0.14,
 "changed": "2026-12-21"
+},
+"Isr Immune System Regulation": {
+"pct": 0.43,
+"date": "2022-08-29",
+"issuer": "ISR Immune System Regulation Holding AB (publ)"
 },
 "Kancera": {
 "pct": 0.19,
@@ -27319,6 +27340,6 @@
 "sell": 0
 }
 },
-"fiAt": "2026-12-22T18:34:46Z",
+"fiAt": "2026-12-22T18:49:42Z",
 "checked": "2026-12-22T18:00:00Z"
 }
