@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-22T14:16:13Z",
+"updated": "2026-12-22T14:21:04Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -13,9 +13,47 @@
 "gnews-cover": "empty https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-market": "ok 36 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
-"yahoo": "ok 20"
+"yahoo": "ok 19",
+"fi-insiders": "TimeoutError: The read operation timed out",
+"fi-shorts": "ok 331"
 },
 "news": [
+{
+"id": "e56bad7fbc31",
+"title": "Affärsvärlden ser köpläge i Bergman & Beving trots förvärvspaus",
+"url": "https://www.placera.se/telegram/bergman-beving-affarsvarlden-ser-koplage-i-bergman-beving-trots-forvarvspaus-20261222",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-22T14:19:42Z",
+"seen": "2026-12-22T14:21:04Z",
+"companies": [
+"Bergman \\u0026 Beving"
+],
+"kind": "news",
+"cause": "Deal or takeover",
+"effect": 0,
+"effects": {
+"Bergman \\u0026 Beving": 0
+}
+},
+{
+"id": "193cde2dbff2",
+"title": "Affärsvärlden bedömer att budet på Westpay går igenom",
+"url": "https://www.placera.se/telegram/westpay-affarsvarlden-bedomer-att-budet-pa-westpay-gar-igenom-20261222",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-22T14:16:00Z",
+"seen": "2026-12-22T14:21:04Z",
+"companies": [
+"Westpay"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Westpay": 0
+}
+},
 {
 "id": "e1d40b80622c",
 "title": "Fastator får villkorat godkännande för listbyte till First North",
@@ -73,6 +111,24 @@
 }
 },
 {
+"id": "d01d8b1b56b5",
+"title": "FÖRVÄRVAR FINLÄNDSKA PRODMAC SOM OMSÄTTER 6 MLN EUR",
+"url": "https://www.placera.se/telegram/duroc-forvarvar-finlandska-prodmac-som-omsatter-6-mln-eur-20261222",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-22T14:05:24Z",
+"seen": "2026-12-22T14:21:04Z",
+"companies": [
+"Duroc"
+],
+"kind": "news",
+"cause": "Deal or takeover",
+"effect": 0,
+"effects": {
+"Duroc": 0
+}
+},
+{
 "id": "2b1db384a76f",
 "title": "Balder och Peab avslutar joint venture-samarbete",
 "url": "https://www.placera.se/telegram/balder-balder-och-peab-avslutar-joint-venture-samarbete-20261222",
@@ -108,6 +164,26 @@
 "effect": 0,
 "effects": {
 "Amazon": 0
+}
+},
+{
+"id": "dfb799927cdc",
+"title": "AVSLUTAR SAMRISKBOLAG MED PEAB OM CENTUR",
+"url": "https://www.placera.se/telegram/balder-avslutar-samriskbolag-med-peab-om-centur-20261222",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-22T14:02:16Z",
+"seen": "2026-12-22T14:21:04Z",
+"companies": [
+"Peab B",
+"Balder B"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Peab B": 0,
+"Balder B": 0
 }
 },
 {
@@ -6693,82 +6769,6 @@
 "effect": -1,
 "effects": {
 "EQT": -1
-}
-},
-{
-"id": "7dc0581057a4",
-"title": "DNB CARNEGIE HÖJER RIKTKURSEN TILL 403 KR (395)",
-"url": "https://www.placera.se/telegram/addtech-dnb-carnegie-hojer-riktkursen-till-403-kr-395-20261222",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-22T06:22:56Z",
-"seen": "2026-12-22T06:45:42Z",
-"companies": [
-"Addtech B"
-],
-"kind": "news",
-"cause": "Analyst view",
-"effect": 1,
-"effects": {
-"Addtech B": 1
-}
-},
-{
-"id": "722b72a40e63",
-"title": "Nokia tecknar avtal med finska Gränsbevakningsväsendet om drönarförsvar",
-"url": "https://www.placera.se/telegram/nokia-nokia-tecknar-avtal-med-finska-gransbevakningsvasendet-om-dronarforsvar-20261222",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-22T06:21:57Z",
-"seen": "2026-12-22T06:45:42Z",
-"companies": [
-"Nokia"
-],
-"kind": "news",
-"cause": "New order",
-"effect": 1,
-"effects": {
-"Nokia": 1
-}
-},
-{
-"id": "8912964af683",
-"title": "MICHAEL AHLÉN ÅTERGÅR SOM VD, ERSÄTTER TOBIAS FRANSSON",
-"url": "https://www.placera.se/telegram/vuxen-michael-ahlen-atergar-som-vd-ersatter-tobias-fransson-20261222",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-22T06:21:24Z",
-"seen": "2026-12-22T06:45:42Z",
-"companies": [
-"Purefun Group"
-],
-"kind": "news",
-"cause": "Management change",
-"effect": 0,
-"effects": {
-"Purefun Group": 0
-}
-},
-{
-"id": "ea54b74f0e32",
-"title": "LG Electronics utökar samarbetet med Google inom fordonsmjukvara",
-"url": "https://www.placera.se/telegram/lg-electronics-utokar-samarbetet-med-google-inom-fordonsmjukvara-20261222",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-22T06:19:33Z",
-"seen": "2026-12-22T06:45:42Z",
-"companies": [
-"Alphabet",
-"Alphabet Pref B",
-"Alphabet Pref A"
-],
-"kind": "news",
-"cause": "News",
-"effect": 1,
-"effects": {
-"Alphabet": 1,
-"Alphabet Pref B": 1,
-"Alphabet Pref A": 1
 }
 }
 ],
@@ -21812,34 +21812,6 @@
 }
 ],
 "shorts": {
-"Munters": {
-"pct": 7.6,
-"date": "2026-12-21",
-"issuer": "Munters Group AB",
-"prev": 7.51,
-"changed": "2026-12-22"
-},
-"Cellavision": {
-"pct": 0.55,
-"date": "2026-12-17",
-"issuer": "CellaVision AB",
-"prev": 0.65,
-"changed": "2026-12-22"
-},
-"Powercell Sweden": {
-"pct": 4.54,
-"date": "2026-12-21",
-"issuer": "Powercell Sweden AB (publ)",
-"prev": 4.65,
-"changed": "2026-12-22"
-},
-"Thule": {
-"pct": 4.27,
-"date": "2026-12-16",
-"issuer": "Thule Group AB",
-"prev": 4.46,
-"changed": "2026-12-22"
-},
 "Evolution": {
 "pct": 3.9,
 "date": "2026-12-21",
@@ -21875,13 +21847,6 @@
 "prev": 6.5,
 "changed": "2026-12-22"
 },
-"Boule Diagnostics": {
-"pct": 1.56,
-"date": "2026-12-21",
-"issuer": "Boule Diagnostics AB",
-"prev": 1.45,
-"changed": "2026-12-22"
-},
 "Verisure": {
 "pct": 1.63,
 "date": "2026-12-21",
@@ -21894,20 +21859,6 @@
 "date": "2026-12-02",
 "issuer": "GomSpace Group AB",
 "prev": 1.07,
-"changed": "2026-12-22"
-},
-"Mips": {
-"pct": 9.07,
-"date": "2026-12-21",
-"issuer": "Mips AB",
-"prev": 9.26,
-"changed": "2026-12-22"
-},
-"New Wave": {
-"pct": 8.27,
-"date": "2026-12-21",
-"issuer": "New Wave Group AB",
-"prev": 8.15,
 "changed": "2026-12-22"
 },
 "Tele2 B": {
@@ -22006,6 +21957,13 @@
 "date": "2026-12-21",
 "issuer": "Avanza Bank Holding AB",
 "prev": 5.93,
+"changed": "2026-12-22"
+},
+"Mips": {
+"pct": 9.26,
+"date": "2026-12-21",
+"issuer": "Mips AB",
+"prev": 9.07,
 "changed": "2026-12-22"
 },
 "Hansa Biopharma": {
@@ -22281,6 +22239,13 @@
 "prev": 0.53,
 "changed": "2026-12-22"
 },
+"Munters": {
+"pct": 7.51,
+"date": "2026-12-21",
+"issuer": "Munters Group AB",
+"prev": 7.6,
+"changed": "2026-12-22"
+},
 "Dynavox": {
 "pct": 6.92,
 "date": "2026-12-21",
@@ -22350,6 +22315,20 @@
 "issuer": "Acconeer AB",
 "prev": 0.46,
 "changed": "2026-12-21"
+},
+"Powercell Sweden": {
+"pct": 4.65,
+"date": "2026-12-21",
+"issuer": "Powercell Sweden AB (publ)",
+"prev": 4.54,
+"changed": "2026-12-22"
+},
+"Boule Diagnostics": {
+"pct": 1.45,
+"date": "2026-12-21",
+"issuer": "Boule Diagnostics AB",
+"prev": 1.56,
+"changed": "2026-12-22"
 },
 "Asker Healthcare": {
 "pct": 4.03,
@@ -22526,6 +22505,13 @@
 "prev": 1.74,
 "changed": "2026-12-21"
 },
+"Cellavision": {
+"pct": 0.65,
+"date": "2026-12-18",
+"issuer": "CellaVision AB",
+"prev": 0.55,
+"changed": "2026-12-22"
+},
 "Minesto": {
 "pct": 4.41,
 "date": "2026-12-21",
@@ -22626,6 +22612,13 @@
 "pct": 0.95,
 "date": "2026-12-18",
 "issuer": "Freemelt Holding AB (publ)"
+},
+"New Wave": {
+"pct": 8.15,
+"date": "2026-12-18",
+"issuer": "New Wave Group AB",
+"prev": 8.27,
+"changed": "2026-12-22"
 },
 "Note": {
 "pct": 4.48,
@@ -22853,6 +22846,13 @@
 "issuer": "AB Sagax",
 "prev": 0.55,
 "changed": "2026-12-21"
+},
+"Thule": {
+"pct": 4.46,
+"date": "2026-12-16",
+"issuer": "Thule Group AB",
+"prev": 4.27,
+"changed": "2026-12-22"
 },
 "Cloetta B": {
 "pct": 0.1,
@@ -23989,6 +23989,62 @@
 }
 },
 "shortChanges": [
+{
+"id": "f42481f37536",
+"name": "Thule",
+"from": 4.27,
+"to": 4.46,
+"date": "2026-12-16",
+"seen": "2026-12-22T14:21:04Z"
+},
+{
+"id": "06bb5bed734a",
+"name": "New Wave",
+"from": 8.27,
+"to": 8.15,
+"date": "2026-12-18",
+"seen": "2026-12-22T14:21:04Z"
+},
+{
+"id": "a8783f406b0a",
+"name": "Cellavision",
+"from": 0.55,
+"to": 0.65,
+"date": "2026-12-18",
+"seen": "2026-12-22T14:21:04Z"
+},
+{
+"id": "7781b7bcfd6f",
+"name": "Boule Diagnostics",
+"from": 1.56,
+"to": 1.45,
+"date": "2026-12-21",
+"seen": "2026-12-22T14:21:04Z"
+},
+{
+"id": "ccf1f8a4366d",
+"name": "Powercell Sweden",
+"from": 4.54,
+"to": 4.65,
+"date": "2026-12-21",
+"seen": "2026-12-22T14:21:04Z"
+},
+{
+"id": "443b7c414dc8",
+"name": "Munters",
+"from": 7.6,
+"to": 7.51,
+"date": "2026-12-21",
+"seen": "2026-12-22T14:21:04Z"
+},
+{
+"id": "53ffda5f01a4",
+"name": "Mips",
+"from": 9.07,
+"to": 9.26,
+"date": "2026-12-21",
+"seen": "2026-12-22T14:21:04Z"
+},
 {
 "id": "0a5da1d192ac",
 "name": "Evolution",
@@ -26332,62 +26388,6 @@
 "to": 0.4,
 "date": "2026-12-04",
 "seen": "2026-12-21T20:05:06Z"
-},
-{
-"id": "20367fbfea6e",
-"name": "Karnov",
-"from": 0.1,
-"to": 2.35,
-"date": "2026-12-03",
-"seen": "2026-12-21T20:05:06Z"
-},
-{
-"id": "06a88d7937d3",
-"name": "Saniona",
-"from": 0.83,
-"to": 0.34,
-"date": "2026-11-24",
-"seen": "2026-12-21T20:05:06Z"
-},
-{
-"id": "5b16d1a612c8",
-"name": "Enea",
-"from": 0.47,
-"to": 0.6,
-"date": "2026-12-04",
-"seen": "2026-12-21T20:05:06Z"
-},
-{
-"id": "bcfef5a37dd3",
-"name": "Eolus Vind",
-"from": 0.76,
-"to": 0.2,
-"date": "2026-12-04",
-"seen": "2026-12-21T20:05:06Z"
-},
-{
-"id": "d8830d992dc7",
-"name": "Boozt",
-"from": 3.03,
-"to": 0.9,
-"date": "2026-11-30",
-"seen": "2026-12-21T20:05:06Z"
-},
-{
-"id": "a0d2d04bbf93",
-"name": "Industrivarden C",
-"from": 1.07,
-"to": 2.09,
-"date": "2026-12-03",
-"seen": "2026-12-21T20:05:06Z"
-},
-{
-"id": "5fd5787f4399",
-"name": "Xbrane Biopharma",
-"from": 1.14,
-"to": 0.1,
-"date": "2026-12-07",
-"seen": "2026-12-21T20:05:06Z"
 }
 ],
 "analystCounts": {
@@ -27007,6 +27007,6 @@
 "sell": 0
 }
 },
-"fiAt": "2026-12-22T14:06:19Z",
+"fiAt": "2026-12-22T14:21:04Z",
 "checked": "2026-12-22T14:00:00Z"
 }
