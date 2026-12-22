@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-22T10:01:47Z",
+"updated": "2026-12-22T10:06:39Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -8,14 +8,64 @@
 "affarsvarlden": "HTTPError: HTTP Error 404: Not Found (https://www.affarsvarlden.se/rss)",
 "borsvarlden": "HTTPError: HTTP Error 404: Not Found (https://borsvarlden.com/feed.xml)",
 "gnews-ratings": "ok 8 from https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-target": "HTTPError: HTTP Error 429: Too Many Requests (https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv)",
-"gnews-upgrade": "ok 10 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-target": "ok 9 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-upgrade": "ok 9 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-cover": "empty https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-market": "ok 30 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
 "yahoo": "ok 18"
 },
 "news": [
+{
+"id": "545697944749",
+"title": "Bonesupport: FDA sätter krokben",
+"url": "https://www.placera.se/kommentar/bonesupport-fda-satter-krokben-2026-12-22",
+"source": "Placera",
+"sourceId": "placera",
+"time": "2026-12-22T10:05:20Z",
+"seen": "2026-12-22T10:06:39Z",
+"companies": [],
+"kind": "news",
+"cause": "Approval or launch",
+"effect": 1,
+"effects": {}
+},
+{
+"id": "c0c2de49caba",
+"title": "NCC säljer mark i Solna till Magnolia Bostad för 400 miljoner kronor",
+"url": "https://www.placera.se/telegram/ncc-ncc-saljer-mark-i-solna-till-magnolia-bostad-for-400-miljoner-kronor-20261222",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-22T10:03:43Z",
+"seen": "2026-12-22T10:06:39Z",
+"companies": [
+"NCC B"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"NCC B": 0
+}
+},
+{
+"id": "b3b75058621d",
+"title": "Trump held millions in Nvidia just before scrutiny intensified and stock foundered",
+"url": "https://finance.yahoo.com/markets/article/trump-held-millions-in-nvidia-just-before-scrutiny-intensified-and-stock-foundered-100000227.html?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-22T10:00:00Z",
+"seen": "2026-12-22T10:06:39Z",
+"companies": [
+"Nvidia"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Nvidia": 0
+}
+},
 {
 "id": "f0afb959101d",
 "title": "Voleon Capital är ny publik blankare i Vicore Pharma",
@@ -358,11 +408,15 @@
 "sourceId": "placera-wire",
 "time": "2026-12-22T09:31:37Z",
 "seen": "2026-12-22T09:40:44Z",
-"companies": [],
+"companies": [
+"W5 Solutions"
+],
 "kind": "news",
 "cause": "Deal or takeover",
 "effect": 0,
-"effects": {}
+"effects": {
+"W5 Solutions": 0
+}
 },
 {
 "id": "763ec148a8e5",
@@ -856,11 +910,17 @@
 "sourceId": "placera-wire",
 "time": "2026-12-22T09:06:16Z",
 "seen": "2026-12-22T09:40:44Z",
-"companies": [],
+"companies": [
+"ASML Holding",
+"ASML HOLDING"
+],
 "kind": "news",
 "cause": "News",
 "effect": 0,
-"effects": {}
+"effects": {
+"ASML Holding": 0,
+"ASML HOLDING": 0
+}
 },
 {
 "id": "1fb1a0bdbbb7",
@@ -884,11 +944,15 @@
 "sourceId": "placera-wire",
 "time": "2026-12-22T09:02:09Z",
 "seen": "2026-12-22T09:05:21Z",
-"companies": [],
+"companies": [
+"BMW"
+],
 "kind": "news",
 "cause": "News",
 "effect": 0,
-"effects": {}
+"effects": {
+"BMW": 0
+}
 },
 {
 "id": "463e193a20d7",
@@ -6683,60 +6747,6 @@
 "effect": 0,
 "effects": {
 "Amazon": 0
-}
-},
-{
-"id": "d6311884e292",
-"title": "Jensen Huang Tries to Boost Morale at Nvidia, Says He’s ‘All In’",
-"url": "https://finance.yahoo.com/technology/articles/jensen-huang-tries-boost-morale-184114015.html?.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-21T18:41:14Z",
-"seen": "2026-12-21T19:33:54Z",
-"companies": [
-"Nvidia"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Nvidia": 0
-}
-},
-{
-"id": "71c847ed0745",
-"title": "Microsoft CEO Satya Nadella warns costs of defending against AI hackers could impose ‘permanent tax on the world’",
-"url": "https://nypost.com/2026/12/21/business/microsoft-ceo-satya-nadella-warns-cost-of-defending-against-ai-hackers-could-impose-permanent-tax-on-the-world/?.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-21T18:38:41Z",
-"seen": "2026-12-21T19:19:11Z",
-"companies": [
-"Microsoft"
-],
-"kind": "news",
-"cause": "Management change",
-"effect": 0,
-"effects": {
-"Microsoft": 0
-}
-},
-{
-"id": "3622d878cf70",
-"title": "Anställda på Oracle vittnar om 100-timmarsveckor i febril jakt på konkurrenterna",
-"url": "https://www.realtid.se/it-tech/anstallda-pa-oracle-vittnar-om-100-timmarsveckor-i-febril-jakt-pa-konkurrenterna/",
-"source": "Realtid (Finwire)",
-"sourceId": "realtid",
-"time": "2026-12-21T18:35:00Z",
-"seen": "2026-12-21T18:40:10Z",
-"companies": [
-"Oracle"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Oracle": 0
 }
 }
 ],
