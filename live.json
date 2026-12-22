@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-22T12:40:37Z",
+"updated": "2026-12-22T12:46:17Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -9,15 +9,37 @@
 "borsvarlden": "HTTPError: HTTP Error 404: Not Found (https://borsvarlden.com/feed.xml)",
 "gnews-ratings": "ok 8 from https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-target": "ok 9 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-upgrade": "ok 9 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-upgrade": "ok 10 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-cover": "empty https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-market": "ok 35 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
-"yahoo": "ok 20",
-"fi-insiders": "TimeoutError: The read operation timed out",
-"fi-shorts": "ok 331"
+"yahoo": "ok 20"
 },
 "news": [
+{
+"id": "de088e9a0725",
+"title": "Chipaktier faller brett på nya amerikanska exportrestriktioner mot Kina",
+"url": "https://www.placera.se/telegram/broadcom-chipaktier-faller-brett-pa-nya-amerikanska-exportrestriktioner-mot-kina-ft-20261222",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-22T12:44:05Z",
+"seen": "2026-12-22T12:46:17Z",
+"companies": [
+"Broadcom",
+"SK hynix ADR",
+"Nvidia",
+"AMD"
+],
+"kind": "news",
+"cause": "Share move",
+"effect": -1,
+"effects": {
+"Broadcom": -1,
+"SK hynix ADR": -1,
+"Nvidia": -1,
+"AMD": -1
+}
+},
 {
 "id": "8c69e80adf20",
 "title": "Skanska vinner upphandling om ny domstolsbyggnad i Södertälje",
@@ -4568,6 +4590,20 @@
 "effects": {}
 },
 {
+"id": "fe941f1f32b6",
+"title": "Stockholmsbörsen mot lugn öppning efter rotation",
+"url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE0xYjZqUjN5aGZYUDY4OE43MjNKZ1Y5T0k5SmpJSVBEUS00VC1leWR3Mk9ZaUlQblFFdm92a0xicEVtelFvREwtcTBRYnV6ZTREZU9CMFVuSjRTcDhFSmd4Vlc4dTVnd0d1MlhTbjZsVkw?oc=5",
+"source": "EFN",
+"sourceId": "gnews-market",
+"time": "2026-12-22T07:14:17Z",
+"seen": "2026-12-22T12:46:17Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {}
+},
+{
 "id": "e6da1191bd89",
 "title": "Fem saker att ha koll på innan börsen öppnar",
 "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBpd1FKQnJLT0plRDRRZ1E5aGRVemR6QS1FTVk4dTdWSHlmM0Y5cjdub0trSHVrS0Rkei01Z1pyUHVqbTA2NzZSc2Z5MXA3YndSOUFWaUJNS2RxLWVKTWtIVzhaY2RMY1JRY2tYazlPM3g1dGZTX1NGQzlPVFByLUE?oc=5",
@@ -6368,6 +6404,20 @@
 "effects": {}
 },
 {
+"id": "8fb3d2abf042",
+"title": "Kina skärper tillsyn för AI-risker på finansmarknader",
+"url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBfUHRHZmwwWUc5VmhtU0dXQkZRRDBhRkhkUTdodGgwLTFtSHJSVjVEMElpZ1RoSUFPZTlQVDdVelFMVmZBaFZqUmtuTVhUM0F2eE9qSFg1aEdCZ0xxMElEMzhfVjBYaTB2cmRlWEN3alMtdHQzOWVn?oc=5",
+"source": "EFN",
+"sourceId": "gnews-market",
+"time": "2026-12-22T05:19:48Z",
+"seen": "2026-12-22T12:46:17Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {}
+},
+{
 "id": "f015f4120f72",
 "title": "Fluicells företrädesemission tecknad till drygt 85 procent, garanten täcker resterande",
 "url": "https://www.placera.se/telegram/fluicell-fluicells-foretradesemission-tecknad-till-drygt-85-procent-garanten-tacker-resterande-20261222",
@@ -6688,78 +6738,6 @@
 "effects": {
 "AQ Group": 0
 }
-},
-{
-"id": "3d69e7027c65",
-"title": "TEKNIKJÄTTAR AVSLUTADE UPP, S&P 500 +0,7% (OMS)",
-"url": "https://www.placera.se/telegram/new-york-teknikjattar-avslutade-upp-s-p-500-0-7-oms-20261222",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-22T05:07:17Z",
-"seen": "2026-12-22T05:40:06Z",
-"companies": [
-"Broadcom",
-"Meta Platforms",
-"Microsoft",
-"Anthropic",
-"Applied Materials",
-"Alphabet",
-"Alphabet Pref A",
-"Anthropic PBC",
-"Amazon",
-"Palantir Technologies",
-"Alphabet Pref B"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Broadcom": 0,
-"Meta Platforms": 0,
-"Microsoft": 0,
-"Anthropic": 0,
-"Applied Materials": 0,
-"Alphabet": 0,
-"Alphabet Pref A": 0,
-"Anthropic PBC": 0,
-"Amazon": 0,
-"Palantir Technologies": 0,
-"Alphabet Pref B": 0
-}
-},
-{
-"id": "daba2273524d",
-"title": "Viscaria tecknar långsiktigt leveransavtal med Boliden",
-"url": "https://www.placera.se/telegram/viscaria-viscaria-tecknar-langsiktigt-leveransavtal-med-boliden-20261222",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-22T05:06:57Z",
-"seen": "2026-12-22T05:10:06Z",
-"companies": [
-"Boliden",
-"Viscaria"
-],
-"kind": "news",
-"cause": "New order",
-"effect": 1,
-"effects": {
-"Boliden": 1,
-"Viscaria": 1
-}
-},
-{
-"id": "c8ee39e65db5",
-"title": "Bilförsäljningen i EU ökade med 7,8 procent i november – ACEA",
-"url": "https://www.placera.se/telegram/bilforsaljningen-i-eu-okade-med-7-8-procent-i-november-acea-20261222",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-22T05:06:15Z",
-"seen": "2026-12-22T05:10:06Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": 1,
-"effects": {}
 }
 ],
 "ratings": [
