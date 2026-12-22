@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-22T01:14:46Z",
+"updated": "2026-12-22T01:52:58Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -8,16 +8,70 @@
 "affarsvarlden": "HTTPError: HTTP Error 404: Not Found (https://www.affarsvarlden.se/rss)",
 "borsvarlden": "HTTPError: HTTP Error 404: Not Found (https://borsvarlden.com/feed.xml)",
 "gnews-ratings": "ok 9 from https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-target": "ok 6 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-target": "HTTPError: HTTP Error 429: Too Many Requests (https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv)",
 "gnews-upgrade": "ok 10 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-cover": "empty https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-market": "ok 23 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
-"yahoo": "ok 18",
+"yahoo": "ok 20",
 "fi-insiders": "ok 50",
 "fi-shorts": "ok 331"
 },
 "news": [
+{
+"id": "bf340c692326",
+"title": "Is Alphabet Stock a Buy After Google's Gemini Tied Claude Opus on an AI Test at About a Third of the Cost?",
+"url": "https://www.fool.com/investing/2026/12/21/is-alphabet-stock-a-buy-after-google-s-gemini-tied-claude-opus-on-an-ai-test-at-about-a-third-of-the-cost/?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-22T01:43:02Z",
+"seen": "2026-12-22T01:52:58Z",
+"companies": [
+"Alphabet"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Alphabet": 0
+}
+},
+{
+"id": "a3fc3e60fc13",
+"title": "Nvidia faces uncertain future as Senate targets AI exports",
+"url": "https://www.thestreet.com/investing/nvidia-senate-ai-chip-exports?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-22T01:37:00Z",
+"seen": "2026-12-22T01:52:58Z",
+"companies": [
+"Nvidia"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Nvidia": 0
+}
+},
+{
+"id": "6011cc8e922c",
+"title": "‘We Should Not Have Transition of Value From One Generation to the Next,’ Says Microsoft AI CEO Mustafa Suleyman, Who Just Called for a Massive Inheritance Tax Increase. A 68-Year-Old Widow With $2 Million Owes No Federal Estate Tax Today",
+"url": "https://247wallst.com/investing/2026/12/21/we-should-not-have-transition-of-value-from-one-generation-to-the-next-says-microsoft-ai-ceo-mustafa-suleyman-who-just-called-for-a-massive-inheritance-tax-increase-a-68-year-old-widow-with-2/?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-22T01:17:00Z",
+"seen": "2026-12-22T01:52:58Z",
+"companies": [
+"Microsoft"
+],
+"kind": "news",
+"cause": "Management change",
+"effect": 0,
+"effects": {
+"Microsoft": 0
+}
+},
 {
 "id": "30f1d79d0926",
 "title": "The Biggest Risk to Nvidia Stock in 2027 Isn't AI Demand. It's Jensen Huang.",
@@ -6957,52 +7011,6 @@
 "cause": "News",
 "effect": 0,
 "effects": {}
-},
-{
-"id": "11fabdcbe8a3",
-"title": "14 aktier har hittills i dag noterat nytt 52-veckorslägsta på Stockholmsbörsen",
-"url": "https://www.placera.se/telegram/14-aktier-har-hittills-i-dag-noterat-nytt-52-veckorslagsta-pa-stockholmsborsen-20261221",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-21T09:34:05Z",
-"seen": "2026-12-21T09:39:50Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {}
-},
-{
-"id": "84b922ffbf98",
-"title": "Konsumentverket: Nio av tio granskade företag har brister i ångerfunktionen",
-"url": "https://www.placera.se/telegram/konsumentverket-nio-av-tio-granskade-foretag-har-brister-i-angerfunktionen-20261221",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-21T09:33:18Z",
-"seen": "2026-12-21T09:34:57Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {}
-},
-{
-"id": "2251a494cff7",
-"title": "Camurus vd tonar ned finansiell påverkan av FDA-bakslag",
-"url": "https://www.placera.se/telegram/camurus-camurus-vd-tonar-ned-finansiell-paverkan-av-fda-bakslag-efn-20261221",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-21T09:33:12Z",
-"seen": "2026-12-21T09:34:57Z",
-"companies": [
-"Camurus"
-],
-"kind": "news",
-"cause": "Management change",
-"effect": 0,
-"effects": {
-"Camurus": 0
-}
 }
 ],
 "ratings": [
@@ -21596,13 +21604,6 @@
 }
 ],
 "shorts": {
-"Elekta B": {
-"pct": 14.83,
-"date": "2026-12-22",
-"issuer": "Elekta AB (publ)",
-"prev": 14.96,
-"changed": "2026-12-22"
-},
 "Raysearch Laboratories": {
 "pct": 6.47,
 "date": "2026-12-21",
@@ -21963,6 +21964,13 @@
 "issuer": "Modern Times Group MTG AB",
 "prev": 1.74,
 "changed": "2026-12-21"
+},
+"Elekta B": {
+"pct": 14.96,
+"date": "2026-12-19",
+"issuer": "Elekta AB (publ)",
+"prev": 14.83,
+"changed": "2026-12-22"
 },
 "Camurus": {
 "pct": 2.97,
@@ -23749,6 +23757,14 @@
 }
 },
 "shortChanges": [
+{
+"id": "4f9e12ac99b9",
+"name": "Elekta B",
+"from": 14.83,
+"to": 14.96,
+"date": "2026-12-19",
+"seen": "2026-12-22T01:52:58Z"
+},
 {
 "id": "1a523e59b2d1",
 "name": "Elekta B",
@@ -26140,14 +26156,6 @@
 "to": 0.1,
 "date": "2023-04-27",
 "seen": "2026-12-21T19:33:54Z"
-},
-{
-"id": "b42bcd5a7593",
-"name": "Bure Equity",
-"from": 0.52,
-"to": 0.69,
-"date": "2023-04-28",
-"seen": "2026-12-21T19:33:54Z"
 }
 ],
 "analystCounts": {
@@ -26742,6 +26750,6 @@
 "sell": 1
 }
 },
-"fiAt": "2026-12-22T01:14:46Z",
+"fiAt": "2026-12-22T01:52:58Z",
 "checked": "2026-12-22T01:00:00Z"
 }
