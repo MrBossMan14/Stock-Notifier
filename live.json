@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-23T14:56:49Z",
+"updated": "2026-12-23T15:01:58Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -8,16 +8,46 @@
 "affarsvarlden": "HTTPError: HTTP Error 404: Not Found (https://www.affarsvarlden.se/rss)",
 "borsvarlden": "HTTPError: HTTP Error 404: Not Found (https://borsvarlden.com/feed.xml)",
 "gnews-ratings": "ok 8 from https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-target": "ok 8 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-target": "HTTPError: HTTP Error 429: Too Many Requests (https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv)",
 "gnews-upgrade": "ok 9 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-cover": "ok 1 from https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-cover": "HTTPError: HTTP Error 429: Too Many Requests (https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv)",
 "gnews-market": "ok 31 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
-"yahoo": "ok 19",
-"fi-insiders": "ok 50",
-"fi-shorts": "ok 327"
+"yahoo": "ok 19"
 },
 "news": [
+{
+"id": "d69c0eff73d2",
+"title": "Försäljningen av nya hus i USA sjönk mer än väntat i månadstakt i november",
+"url": "https://www.placera.se/telegram/forsaljningen-av-nya-hus-i-usa-sjonk-mer-an-vantat-i-manadstakt-i-november-20261223",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-23T15:00:26Z",
+"seen": "2026-12-23T15:01:58Z",
+"companies": [],
+"kind": "news",
+"cause": "Share move",
+"effect": -1,
+"effects": {}
+},
+{
+"id": "6737b239ce63",
+"title": "S&P's credit downgrade of Nvidia should not be ignored",
+"url": "https://finance.yahoo.com/video/sps-credit-downgrade-of-nvidia-should-not-be-ignored-145316753.html?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-23T14:53:16Z",
+"seen": "2026-12-23T15:01:58Z",
+"companies": [
+"Nvidia"
+],
+"kind": "news",
+"cause": "News",
+"effect": -1,
+"effects": {
+"Nvidia": -1
+}
+},
 {
 "id": "fa0dc96c904f",
 "title": "Elon Musk Says Tesla Went From Zero to 2 Million Cars a Year. But Is the Stock a Buy at 430 Times Earnings?",
@@ -35,6 +65,34 @@
 "effects": {
 "Tesla": 0
 }
+},
+{
+"id": "f7d9092d96c3",
+"title": "PM I FOKUS MÅNDAG 28 DECEMBER",
+"url": "https://www.placera.se/telegram/pm-i-fokus-mandag-28-december-20261223",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-23T14:45:13Z",
+"seen": "2026-12-23T15:01:58Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {}
+},
+{
+"id": "483bf53b35d1",
+"title": "PM I FOKUS 23 DECEMBER-7 JANUARI",
+"url": "https://www.placera.se/telegram/pm-i-fokus-23-december-7-januari-20261223",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-23T14:44:59Z",
+"seen": "2026-12-23T15:01:58Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {}
 },
 {
 "id": "4fff4e2e4f63",
@@ -6673,68 +6731,6 @@
 "companies": [],
 "kind": "news",
 "cause": "News",
-"effect": 0,
-"effects": {}
-},
-{
-"id": "63649c5d2b1e",
-"title": "Italiens planer på AI-gigafabrik uppges vara i fara – Reuters",
-"url": "https://www.placera.se/telegram/italiens-planer-pa-ai-gigafabrik-uppges-vara-i-fara-reuters-20261223",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-23T05:59:46Z",
-"seen": "2026-12-23T06:04:55Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {}
-},
-{
-"id": "199fd19af243",
-"title": "Blandad utveckling på Asienbörserna, Nikkei 225-index sjunker 1,3 procent",
-"url": "https://www.placera.se/telegram/blandad-utveckling-pa-asienborserna-nikkei-225-index-sjunker-1-3-procent-20261223",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-23T05:58:47Z",
-"seen": "2026-12-23T06:00:07Z",
-"companies": [],
-"kind": "news",
-"cause": "Share move",
-"effect": -1,
-"effects": {}
-},
-{
-"id": "936634e5eea7",
-"title": "Toyota siktar på att öka fordonsproduktionen under 2027",
-"url": "https://www.placera.se/telegram/toyota-siktar-pa-att-oka-fordonsproduktionen-under-2027-20261223",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-23T05:54:12Z",
-"seen": "2026-12-23T06:00:07Z",
-"companies": [
-"Toyota",
-"Toyota Motor"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Toyota": 0,
-"Toyota Motor": 0
-}
-},
-{
-"id": "0def22bb1c07",
-"title": "Nikkei backar 1,2 procent medan Hang Seng stiger 2,1 procent",
-"url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOSnkxdkh2dU5YNUxLZXZZeXBnNUpOUWdkMWg4MTFDcmlDMU1nNEdscjRCV1lPTl9salpwOHlpTTdCZGZzcjZLNkpIYllyb0psSmpIWUdSWmo3UXd5UGY1NWNOcWYyQk1IX1NZblpYVHZRTzN1b1pQMFB5b29zRUNCcnRuVVEtYjZTQUJONnEwcmFsRVhDUkM0?oc=5",
-"source": "https://morgonbladet.se/",
-"sourceId": "gnews-market",
-"time": "2026-12-23T05:53:59Z",
-"seen": "2026-12-23T08:25:46Z",
-"companies": [],
-"kind": "news",
-"cause": "Share move",
 "effect": 0,
 "effects": {}
 }
@@ -26915,5 +26911,5 @@
 }
 },
 "fiAt": "2026-12-23T14:56:49Z",
-"checked": "2026-12-23T14:00:00Z"
+"checked": "2026-12-23T15:00:00Z"
 }
