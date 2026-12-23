@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-23T13:01:56Z",
+"updated": "2026-12-23T13:06:57Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -7,15 +7,61 @@
 "realtid": "ok 10 from https://www.realtid.se/feed/",
 "affarsvarlden": "HTTPError: HTTP Error 404: Not Found (https://www.affarsvarlden.se/rss)",
 "borsvarlden": "HTTPError: HTTP Error 404: Not Found (https://borsvarlden.com/feed.xml)",
-"gnews-ratings": "HTTPError: HTTP Error 429: Too Many Requests (https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv)",
-"gnews-target": "HTTPError: HTTP Error 429: Too Many Requests (https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv)",
+"gnews-ratings": "ok 9 from https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-target": "ok 8 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-upgrade": "ok 9 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-cover": "ok 1 from https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-market": "ok 34 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
-"yahoo": "ok 20"
+"yahoo": "ok 19"
 },
 "news": [
+{
+"id": "e4cdbcbf7ac2",
+"title": "Byggloven i USA reviderades upp till -6,4 procent i månadstakt i november, från preliminära -8,2",
+"url": "https://www.placera.se/telegram/byggloven-i-usa-reviderades-upp-till-6-4-procent-i-manadstakt-i-november-fran-preliminara-8-2-20261223",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-23T13:04:07Z",
+"seen": "2026-12-23T13:06:57Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {}
+},
+{
+"id": "7cfbbd33e134",
+"title": "Saab på ny rekordnivå",
+"url": "https://www.placera.se/nyheter/saab-pa-ny-rekordniva-2026-12-23",
+"source": "Placera",
+"sourceId": "placera",
+"time": "2026-12-23T13:03:03Z",
+"seen": "2026-12-23T13:06:57Z",
+"companies": [
+"Saab B"
+],
+"kind": "news",
+"cause": "News",
+"effect": 1,
+"effects": {
+"Saab B": 1
+}
+},
+{
+"id": "04f48ac2440c",
+"title": "Brasiliens inflation stiger till över 5 procent",
+"url": "https://www.placera.se/telegram/brasiliens-inflation-stiger-till-over-5-procent-bn-20261223",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-23T13:01:52Z",
+"seen": "2026-12-23T13:06:57Z",
+"companies": [],
+"kind": "news",
+"cause": "Share move",
+"effect": 1,
+"effects": {}
+},
 {
 "id": "12254813e85c",
 "title": "Photocat tar in 6,1 miljoner kronor i riktad nyemission",
@@ -81,6 +127,20 @@
 "effects": {}
 },
 {
+"id": "0f587c98db36",
+"title": "OLJAN FORTSATT LÄGRE, BLANDADE METALLER",
+"url": "https://www.placera.se/telegram/ravaror-oljan-fortsatt-lagre-blandade-metaller-tabell-20261223",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-23T12:50:04Z",
+"seen": "2026-12-23T13:06:57Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {}
+},
+{
 "id": "8ef63d5a6799",
 "title": "Blackrock Advisors ny publik blankare i RaySearch Laboratories",
 "url": "https://www.placera.se/telegram/raysearch-laboratories-blackrock-advisors-ny-publik-blankare-i-raysearch-laboratories-20261223",
@@ -96,6 +156,24 @@
 "effect": 0,
 "effects": {
 "Raysearch": 0
+}
+},
+{
+"id": "d8be90e9f41e",
+"title": "Nvidia, SpaceX Reportedly Draw Closer To $250B Chip Deal - SPCX, NVDA Stocks Gain Premarket",
+"url": "https://stocktwits.com/news-articles/markets/equity/nvidia-spacex-reportedly-draw-closer-to-250-b-chip-deal-spcx-nvda-stocks-gain-premarket/cNdKNu3RaeK?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-23T12:47:19Z",
+"seen": "2026-12-23T13:06:57Z",
+"companies": [
+"Nvidia"
+],
+"kind": "news",
+"cause": "News",
+"effect": 1,
+"effects": {
+"Nvidia": 0
 }
 },
 {
@@ -6667,96 +6745,6 @@
 "cause": "News",
 "effect": 0,
 "effects": {}
-},
-{
-"id": "2cde4d2766ae",
-"title": "From SpaceX To Apple: Jim Cramer Names 5 Stocks Worth Gifting Your Kids This Christmas",
-"url": "https://stocktwits.com/news-articles/markets/equity/jim-cramer-5-stocks-to-gift-kids-spacex-ant-aapl-lly-amzn/cNdKdoARaIK?.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-23T01:27:22Z",
-"seen": "2026-12-23T01:52:58Z",
-"companies": [
-"Apple"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Apple": 0
-}
-},
-{
-"id": "6159fcd88690",
-"title": "This Sector Has Been a Major Flop for Greg Abel's Berkshire Hathaway This Year",
-"url": "https://www.fool.com/investing/2026/12/22/this-sector-has-been-a-major-flop-for-greg-abel-s-berkshire-hathaway-this-year/?.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-23T01:20:02Z",
-"seen": "2026-12-23T01:52:58Z",
-"companies": [
-"Berkshire Hathaway B"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Berkshire Hathaway B": 0
-}
-},
-{
-"id": "ff4a589aaa69",
-"title": "Synopsys (SNPS) Could Be a Big AI Winner in 2027 as Michael Burry Bets on Nvidia’s Rebound",
-"url": "https://finance.yahoo.com/technology/ai/articles/synopsys-snps-could-big-ai-004338577.html?.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-23T00:43:38Z",
-"seen": "2026-12-23T00:58:01Z",
-"companies": [
-"Nvidia"
-],
-"kind": "news",
-"cause": "News",
-"effect": 1,
-"effects": {
-"Nvidia": 1
-}
-},
-{
-"id": "e3d4ed3ab19e",
-"title": "KLA Corp. (KLAC): Why This AI Chip Winner Could Keep Soaring in 2027 as Michael Burry Bets on Nvidia",
-"url": "https://finance.yahoo.com/technology/ai/articles/kla-corp-klac-why-ai-004129733.html?.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-23T00:41:29Z",
-"seen": "2026-12-23T00:58:01Z",
-"companies": [
-"Nvidia"
-],
-"kind": "news",
-"cause": "Share move",
-"effect": 1,
-"effects": {
-"Nvidia": 1
-}
-},
-{
-"id": "f87c364eeb08",
-"title": "Michael Burry Is Betting on Nvidia’s Rebound. Is Astera Labs (ALAB) the Next AI Stock to Watch?",
-"url": "https://finance.yahoo.com/technology/ai/articles/michael-burry-betting-nvidia-rebound-004009015.html?.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-23T00:40:09Z",
-"seen": "2026-12-23T00:58:01Z",
-"companies": [
-"Nvidia"
-],
-"kind": "news",
-"cause": "News",
-"effect": 1,
-"effects": {
-"Nvidia": 1
-}
 }
 ],
 "ratings": [
