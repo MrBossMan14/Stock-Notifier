@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-23T14:41:55Z",
+"updated": "2026-12-23T14:47:10Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -11,11 +11,9 @@
 "gnews-target": "ok 8 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-upgrade": "ok 8 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-cover": "ok 1 from https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-market": "ok 32 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-market": "HTTPError: HTTP Error 429: Too Many Requests (https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv)",
 "placera-wire": "ok 50 from page",
-"yahoo": "ok 19",
-"fi-insiders": "TimeoutError: The read operation timed out",
-"fi-shorts": "ok 327"
+"yahoo": "ok 19"
 },
 "news": [
 {
@@ -26,6 +24,20 @@
 "sourceId": "placera",
 "time": "2026-12-23T14:41:10Z",
 "seen": "2026-12-23T14:41:55Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {}
+},
+{
+"id": "27dad2a63d0b",
+"title": "58% av kunder ger upp – nu vänder ai på allt",
+"url": "https://www.realtid.se/it-tech/58-av-kunder-ger-upp-nu-vander-ai-pa-allt/",
+"source": "Realtid (Finwire)",
+"sourceId": "realtid",
+"time": "2026-12-23T14:39:18Z",
+"seen": "2026-12-23T14:47:10Z",
 "companies": [],
 "kind": "news",
 "cause": "News",
@@ -4838,6 +4850,25 @@
 }
 },
 {
+"id": "2b262affcbfb",
+"title": "SEB sänker riktkursen för Medcap till 610 kronor (635), upprepar behåll",
+"url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5mQVgweWxXN1lNdDlteUNIaUxCX0ZwSjhjdEtSYXZQUnlHU1Q3dTVaVHl3c0pxb0pRaWllLTJadl9pUW1GQnNlRUhfdm5XOEtIYnFPNkpmZjR3MFZpUkEw?oc=5",
+"source": "Aktiellt",
+"sourceId": "gnews-target",
+"time": "2026-12-23T07:55:18Z",
+"seen": "2026-12-23T14:47:10Z",
+"companies": [
+"Medcap"
+],
+"summary": "SEB lowered its Medcap target to 610 kr from 635 kr and still says hold.",
+"kind": "rating",
+"cause": "Analyst rating",
+"effect": -1,
+"effects": {
+"Medcap": -1
+}
+},
+{
 "id": "a1644fc69ac0",
 "title": "DANSKE BANK SÄNKER RIKTKURSEN TILL 33 KR (51)",
 "url": "https://www.placera.se/telegram/hansa-biopharma-danske-bank-sanker-riktkursen-till-33-kr-51-20261223",
@@ -6720,34 +6751,6 @@
 "effects": {
 "Arjo B": -1
 }
-},
-{
-"id": "a639d0dc61bf",
-"title": "Nordiska aktier i Nordamerika - Astra Zeneca steg 0,9 procent",
-"url": "https://www.placera.se/telegram/nordiska-aktier-i-nordamerika-astra-zeneca-steg-0-9-procent-20261223",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-23T05:52:25Z",
-"seen": "2026-12-23T05:55:07Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {}
-},
-{
-"id": "aa15711d9bcb",
-"title": "Börser i översikt - Nasdaq Composite index backade 1,1 procent på tisdagen",
-"url": "https://www.placera.se/telegram/borser-i-oversikt-nasdaq-composite-index-backade-1-1-procent-pa-tisdagen-20261223",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-23T05:51:00Z",
-"seen": "2026-12-23T05:55:07Z",
-"companies": [],
-"kind": "news",
-"cause": "Share move",
-"effect": -1,
-"effects": {}
 }
 ],
 "ratings": [
@@ -6778,8 +6781,8 @@
 "target": "610 kr",
 "date": "2026-12-23",
 "summary": "SEB lowered its Medcap target to 610 kr from 635 kr and still says hold.",
-"source": "Placera (Finwire)",
-"url": "https://www.placera.se/telegram/medcap-seb-sanker-riktkursen-for-medcap-till-610-kronor-635-upprepar-behall-20261223"
+"source": "Aktiellt",
+"url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5mQVgweWxXN1lNdDlteUNIaUxCX0ZwSjhjdEtSYXZQUnlHU1Q3dTVaVHl3c0pxb0pRaWllLTJadl9pUW1GQnNlRUhfdm5XOEtIYnFPNkpmZjR3MFZpUkEw?oc=5"
 },
 {
 "id": "f304e7d48c0b",
