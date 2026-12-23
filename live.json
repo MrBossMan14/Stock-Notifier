@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-23T08:10:41Z",
+"updated": "2026-12-23T08:15:58Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -7,17 +7,51 @@
 "realtid": "ok 10 from https://www.realtid.se/feed/",
 "affarsvarlden": "HTTPError: HTTP Error 404: Not Found (https://www.affarsvarlden.se/rss)",
 "borsvarlden": "HTTPError: HTTP Error 404: Not Found (https://borsvarlden.com/feed.xml)",
-"gnews-ratings": "ok 8 from https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-ratings": "ok 9 from https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-target": "ok 9 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-upgrade": "ok 9 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-cover": "ok 1 from https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-cover": "HTTPError: HTTP Error 429: Too Many Requests (https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv)",
 "gnews-market": "ok 30 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
-"yahoo": "ok 20",
-"fi-insiders": "TimeoutError: The read operation timed out",
-"fi-shorts": "ok 328"
+"yahoo": "ok 20"
 },
 "news": [
+{
+"id": "9683a9f5d97d",
+"title": "Biofrigas har lämnat offerter på 57 miljoner kronor – kunder inväntar stödbesked",
+"url": "https://www.placera.se/telegram/biofrigas-biofrigas-har-lamnat-offerter-pa-57-miljoner-kronor-kunder-invantar-stodbesked-20261223",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-23T08:12:47Z",
+"seen": "2026-12-23T08:15:58Z",
+"companies": [
+"Biofrigas"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Biofrigas": 0
+}
+},
+{
+"id": "9a26b855e097",
+"title": "Delphi Nordic ökade 1,62 procent i november -  hälsovård och finans i topp",
+"url": "https://www.placera.se/telegram/delphi-nordic-a-delphi-nordic-okade-1-62-procent-i-november-halsovard-och-finans-i-topp-20261223",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-23T08:11:00Z",
+"seen": "2026-12-23T08:15:58Z",
+"companies": [
+"Delphi Nordic A"
+],
+"kind": "news",
+"cause": "News",
+"effect": 1,
+"effects": {
+"Delphi Nordic A": 1
+}
+},
 {
 "id": "bd9725b5af0d",
 "title": "Tyska bostadspriser sjönk 0,3 procent i tredje kvartalet",
@@ -212,6 +246,20 @@
 "effects": {}
 },
 {
+"id": "29eb0109a396",
+"title": "BNP +0,7% 3 KV JMF 2 KV",
+"url": "https://www.placera.se/telegram/spanien-bnp-0-7-3-kv-jmf-2-kv-20261223",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-23T08:00:54Z",
+"seen": "2026-12-23T08:15:58Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {}
+},
+{
 "id": "785c3e59e857",
 "title": "Företagsförtroendet i Tjeckien högre än väntat i december",
 "url": "https://www.placera.se/telegram/foretagsfortroendet-i-tjeckien-hogre-an-vantat-i-december-20261223",
@@ -318,13 +366,15 @@
 "time": "2026-12-23T07:55:13Z",
 "seen": "2026-12-23T08:10:41Z",
 "companies": [
-"Danske Bank"
+"Danske Bank",
+"Hansa Biopharma"
 ],
 "kind": "news",
 "cause": "Analyst view",
 "effect": -1,
 "effects": {
-"Danske Bank": -1
+"Danske Bank": -1,
+"Hansa Biopharma": -1
 }
 },
 {
@@ -563,11 +613,15 @@
 "sourceId": "placera-wire",
 "time": "2026-12-23T07:35:56Z",
 "seen": "2026-12-23T07:55:44Z",
-"companies": [],
+"companies": [
+"Cloetta B"
+],
 "kind": "news",
 "cause": "News",
 "effect": 1,
-"effects": {}
+"effects": {
+"Cloetta B": 1
+}
 },
 {
 "id": "394256b3b270",
@@ -613,11 +667,15 @@
 "sourceId": "placera-wire",
 "time": "2026-12-23T07:33:16Z",
 "seen": "2026-12-23T07:55:44Z",
-"companies": [],
+"companies": [
+"Skanska B"
+],
 "kind": "news",
 "cause": "New order",
 "effect": 1,
-"effects": {}
+"effects": {
+"Skanska B": 1
+}
 },
 {
 "id": "b3b86851078e",
@@ -627,11 +685,15 @@
 "sourceId": "placera-wire",
 "time": "2026-12-23T07:33:14Z",
 "seen": "2026-12-23T07:55:44Z",
-"companies": [],
+"companies": [
+"K-Fast"
+],
 "kind": "news",
 "cause": "News",
 "effect": 0,
-"effects": {}
+"effects": {
+"K-Fast": 0
+}
 },
 {
 "id": "482d814494aa",
@@ -722,7 +784,10 @@
 "companies": [
 "BioInvent",
 "Viscaria",
-"Nibe B"
+"Munters",
+"Cloetta B",
+"Nibe B",
+"Bravida"
 ],
 "kind": "news",
 "cause": "News",
@@ -730,7 +795,10 @@
 "effects": {
 "BioInvent": 1,
 "Viscaria": 1,
-"Nibe B": 1
+"Munters": 1,
+"Cloetta B": 1,
+"Nibe B": 1,
+"Bravida": 1
 }
 },
 {
@@ -934,11 +1002,15 @@
 "sourceId": "placera-wire",
 "time": "2026-12-23T07:08:41Z",
 "seen": "2026-12-23T07:10:19Z",
-"companies": [],
+"companies": [
+"Skolon"
+],
 "kind": "news",
 "cause": "New order",
 "effect": 1,
-"effects": {}
+"effects": {
+"Skolon": 1
+}
 },
 {
 "id": "b25133b5d932",
@@ -6804,56 +6876,6 @@
 "effect": 0,
 "effects": {
 "Nvidia": 0
-}
-},
-{
-"id": "e9d15d847c55",
-"title": "Is Alphabet Stock Priced Right Versus Big Tech Peers?",
-"url": "https://www.trefis.com/stock/googl/articles/637479/is-alphabet-stock-priced-right-versus-big-tech-peers/2026-12-22?.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-22T14:20:23Z",
-"seen": "2026-12-22T14:39:44Z",
-"companies": [
-"Alphabet"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Alphabet": 0
-}
-},
-{
-"id": "80257953dd7f",
-"title": "Här är Sveriges 55 dyraste stadsdelar – total Stockholmsdominans",
-"url": "https://www.realtid.se/fastigheter/har-ar-sveriges-55-dyraste-stadsdelar-total-stockholmsdominans/",
-"source": "Realtid (Finwire)",
-"sourceId": "realtid",
-"time": "2026-12-22T14:20:16Z",
-"seen": "2026-12-22T14:39:44Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {}
-},
-{
-"id": "e56bad7fbc31",
-"title": "Affärsvärlden ser köpläge i Bergman & Beving trots förvärvspaus",
-"url": "https://www.placera.se/telegram/bergman-beving-affarsvarlden-ser-koplage-i-bergman-beving-trots-forvarvspaus-20261222",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-22T14:19:42Z",
-"seen": "2026-12-22T14:21:04Z",
-"companies": [
-"Bergman \\u0026 Beving"
-],
-"kind": "news",
-"cause": "Deal or takeover",
-"effect": 0,
-"effects": {
-"Bergman \\u0026 Beving": 0
 }
 }
 ],
