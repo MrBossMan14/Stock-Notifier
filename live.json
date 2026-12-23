@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-23T16:48:51Z",
+"updated": "2026-12-23T16:53:52Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -13,7 +13,9 @@
 "gnews-cover": "ok 1 from https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-market": "ok 31 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
-"yahoo": "ok 19"
+"yahoo": "ok 20",
+"fi-insiders": "ok 50",
+"fi-shorts": "ok 327"
 },
 "news": [
 {
@@ -29,6 +31,24 @@
 "cause": "News",
 "effect": -1,
 "effects": {}
+},
+{
+"id": "7619495a0cb3",
+"title": "Tesla Reportedly Looks To Enter Robotaxi Race In Germany – Hamburg Rollout Eyed In 2027",
+"url": "https://stocktwits.com/news-articles/markets/equity/tesla-reportedly-looks-to-enter-robotaxi-race-in-germany-hamburg-rollout-eyed-in-2027/cNdKsbyRaeu?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-23T16:39:52Z",
+"seen": "2026-12-23T16:53:52Z",
+"companies": [
+"Tesla"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Tesla": 0
+}
 },
 {
 "id": "bb54a99f0071",
@@ -67,6 +87,42 @@
 }
 },
 {
+"id": "1393809d9546",
+"title": "BRED UPPGÅNG, IMPERIAL BRANDS STEG, STOXX 600 +1,0%",
+"url": "https://www.placera.se/telegram/europaborser-bred-uppgang-imperial-brands-steg-stoxx-600-1-0-20261223",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-23T16:37:48Z",
+"seen": "2026-12-23T16:53:52Z",
+"companies": [
+"BMW",
+"Deutsche Lufthansa",
+"BNP Paribas",
+"Deutsche Bank",
+"Societe Generale",
+"Stellantis",
+"Commerzbank",
+"Rheinmetall",
+"Mercedes-Benz",
+"BAE Systems PLC"
+],
+"kind": "news",
+"cause": "News",
+"effect": 1,
+"effects": {
+"BMW": 1,
+"Deutsche Lufthansa": 1,
+"BNP Paribas": 1,
+"Deutsche Bank": 1,
+"Societe Generale": 1,
+"Stellantis": 1,
+"Commerzbank": 1,
+"Rheinmetall": 1,
+"Mercedes-Benz": 1,
+"BAE Systems PLC": 1
+}
+},
+{
 "id": "a326625ed715",
 "title": "Stockholmsbörsen stängde på plus inför julledigheten – femte raka uppgångsdagen",
 "url": "https://www.placera.se/telegram/stockholmsborsen-stangde-pa-plus-infor-julledigheten-femte-raka-uppgangsdagen-20261223",
@@ -79,6 +135,50 @@
 "cause": "News",
 "effect": 0,
 "effects": {}
+},
+{
+"id": "c240ff5ecb05",
+"title": "AVSLUTADE KORTVECKA UPP INFÖR JULHELG, OMXS30 +1,4%",
+"url": "https://www.placera.se/telegram/borsen-avslutade-kortvecka-upp-infor-julhelg-omxs30-1-4-20261223",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-23T16:36:24Z",
+"seen": "2026-12-23T16:53:52Z",
+"companies": [
+"Munters",
+"Cloetta B",
+"Saab B",
+"Ericsson B",
+"Green Landscaping",
+"Medivir",
+"Kabe",
+"Viscaria",
+"Eltel",
+"Societe Generale",
+"Nibe B",
+"Bravida",
+"Ericsson (ADR/ADS)",
+"Scandinavian Enviro Systems"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Munters": 0,
+"Cloetta B": 0,
+"Saab B": 0,
+"Ericsson B": 0,
+"Green Landscaping": 0,
+"Medivir": 0,
+"Kabe": 0,
+"Viscaria": 0,
+"Eltel": 0,
+"Societe Generale": 0,
+"Nibe B": 0,
+"Bravida": 0,
+"Ericsson (ADR/ADS)": 0,
+"Scandinavian Enviro Systems": 0
+}
 },
 {
 "id": "3f23f9f72604",
@@ -96,6 +196,24 @@
 "effect": 0,
 "effects": {
 "Microsoft": 0
+}
+},
+{
+"id": "1f591425c172",
+"title": "Price Prediction: Meta Stock Could Hit $1,000 on This Date",
+"url": "https://247wallst.com/investing/2026/12/23/price-prediction-meta-stock-could-hit-1000-on-this-date/?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-23T16:33:32Z",
+"seen": "2026-12-23T16:53:52Z",
+"companies": [
+"Meta"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Meta": 0
 }
 },
 {
@@ -6810,75 +6928,6 @@
 "cause": "News",
 "effect": 1,
 "effects": {}
-},
-{
-"id": "d490d44a26b2",
-"title": "Brentoljan har backat 1,1 procent efter Stockholmsbörsens stängning på tisdagen",
-"url": "https://www.placera.se/telegram/brentoljan-har-backat-1-1-procent-efter-stockholmsborsens-stangning-pa-tisdagen-20261223",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-23T07:14:35Z",
-"seen": "2026-12-23T07:55:44Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": -1,
-"effects": {}
-},
-{
-"id": "6f5c62c11188",
-"title": "Bernstein höjer riktkursen för Carlsberg till 1 580 danska kronor (1 550), upprepar outperform",
-"url": "https://www.placera.se/telegram/carlsberg-bernstein-hojer-riktkursen-for-carlsberg-till-1-580-danska-kronor-1-550-upprepar-outperform-bn-20261223",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-23T07:14:05Z",
-"seen": "2026-12-23T07:55:44Z",
-"companies": [
-"Carlsberg B"
-],
-"summary": "Bernstein raised its Carlsberg target to 1 580 DKK from 1 550 DKK and still says outperform. The share is at 1 022 DKK, 55% below the target.",
-"kind": "rating",
-"cause": "Analyst rating",
-"effect": 1,
-"effects": {
-"Carlsberg B": 1
-}
-},
-{
-"id": "24f84d7d7143",
-"title": "Skanska får order för reningsverk i Malmö",
-"url": "https://www.placera.se/nyheter/skanska-far-order-for-reningsverk-i-malmo-2026-12-23",
-"source": "Placera",
-"sourceId": "placera",
-"time": "2026-12-23T07:11:34Z",
-"seen": "2026-12-23T07:15:11Z",
-"companies": [
-"Skanska B"
-],
-"kind": "news",
-"cause": "New order",
-"effect": 1,
-"effects": {
-"Skanska B": 1
-}
-},
-{
-"id": "85accacfcfbc",
-"title": "Peab får vägorder värd 327 miljoner",
-"url": "https://www.placera.se/nyheter/peab-far-vagorder-vard-327-miljoner-2026-12-23",
-"source": "Placera",
-"sourceId": "placera",
-"time": "2026-12-23T07:10:58Z",
-"seen": "2026-12-23T07:15:11Z",
-"companies": [
-"Peab B"
-],
-"kind": "news",
-"cause": "New order",
-"effect": 1,
-"effects": {
-"Peab B": 1
-}
 }
 ],
 "ratings": [
@@ -21869,6 +21918,34 @@
 }
 ],
 "shorts": {
+"Gapwaves": {
+"pct": 0.75,
+"date": "2026-12-23",
+"issuer": "Gapwaves AB",
+"prev": 0.78,
+"changed": "2026-12-23"
+},
+"Terranet": {
+"pct": 1.02,
+"date": "2026-12-23",
+"issuer": "Terranet Holding AB",
+"prev": 0.97,
+"changed": "2026-12-23"
+},
+"Dynavox": {
+"pct": 6.83,
+"date": "2026-12-22",
+"issuer": "Dynavox Group AB",
+"prev": 6.82,
+"changed": "2026-12-23"
+},
+"Hexatronic": {
+"pct": 7.11,
+"date": "2026-12-22",
+"issuer": "Hexatronic Group AB",
+"prev": 7.1,
+"changed": "2026-12-23"
+},
 "Hemnet": {
 "pct": 13.41,
 "date": "2026-12-22",
@@ -22035,13 +22112,6 @@
 "date": "2026-12-22",
 "issuer": "Intrum AB",
 "prev": 10.86,
-"changed": "2026-12-23"
-},
-"Hexatronic": {
-"pct": 7.1,
-"date": "2026-12-22",
-"issuer": "Hexatronic Group AB",
-"prev": 7.11,
 "changed": "2026-12-23"
 },
 "Evolution": {
@@ -22380,13 +22450,6 @@
 "prev": 3.68,
 "changed": "2026-12-23"
 },
-"Dynavox": {
-"pct": 6.82,
-"date": "2026-12-22",
-"issuer": "Dynavox Group AB",
-"prev": 6.83,
-"changed": "2026-12-23"
-},
 "Invisio": {
 "pct": 6.21,
 "date": "2026-12-22",
@@ -22716,13 +22779,6 @@
 "prev": 0.49,
 "changed": "2026-12-22"
 },
-"Terranet": {
-"pct": 0.97,
-"date": "2026-12-21",
-"issuer": "Terranet Holding AB",
-"prev": 0.53,
-"changed": "2026-12-22"
-},
 "H&M B": {
 "pct": 4.35,
 "date": "2026-12-21",
@@ -23042,13 +23098,6 @@
 "issuer": "Paradox Interactive AB (publ)",
 "prev": 0.43,
 "changed": "2026-12-21"
-},
-"Gapwaves": {
-"pct": 0.78,
-"date": "2026-12-17",
-"issuer": "Gapwaves AB",
-"prev": 0.75,
-"changed": "2026-12-23"
 },
 "Maha Energy": {
 "pct": 2.21,
@@ -24048,6 +24097,38 @@
 }
 },
 "shortChanges": [
+{
+"id": "57368322ba40",
+"name": "Hexatronic",
+"from": 7.1,
+"to": 7.11,
+"date": "2026-12-22",
+"seen": "2026-12-23T16:53:52Z"
+},
+{
+"id": "7503cb28297c",
+"name": "Dynavox",
+"from": 6.82,
+"to": 6.83,
+"date": "2026-12-22",
+"seen": "2026-12-23T16:53:52Z"
+},
+{
+"id": "d1f25200a764",
+"name": "Terranet",
+"from": 0.97,
+"to": 1.02,
+"date": "2026-12-23",
+"seen": "2026-12-23T16:53:52Z"
+},
+{
+"id": "9c5ffc699628",
+"name": "Gapwaves",
+"from": 0.78,
+"to": 0.75,
+"date": "2026-12-23",
+"seen": "2026-12-23T16:53:52Z"
+},
 {
 "id": "388f83c754ba",
 "name": "Dynavox",
@@ -26415,38 +26496,6 @@
 "to": 9.55,
 "date": "2026-12-21",
 "seen": "2026-12-22T12:56:01Z"
-},
-{
-"id": "2aad812ed784",
-"name": "Alleima",
-"from": 2.11,
-"to": 2.12,
-"date": "2026-12-21",
-"seen": "2026-12-22T12:56:01Z"
-},
-{
-"id": "c65fb022ab35",
-"name": "Avanza Bank",
-"from": 5.93,
-"to": 6.04,
-"date": "2026-12-21",
-"seen": "2026-12-22T12:56:01Z"
-},
-{
-"id": "c61617918070",
-"name": "Intrum",
-"from": 10.92,
-"to": 11.03,
-"date": "2026-12-21",
-"seen": "2026-12-22T12:56:01Z"
-},
-{
-"id": "08359caebae7",
-"name": "Billerud",
-"from": 2.43,
-"to": 2.33,
-"date": "2026-12-21",
-"seen": "2026-12-22T12:56:01Z"
 }
 ],
 "analystCounts": {
@@ -27056,6 +27105,6 @@
 "sell": 0
 }
 },
-"fiAt": "2026-12-23T16:38:36Z",
+"fiAt": "2026-12-23T16:53:52Z",
 "checked": "2026-12-23T16:00:00Z"
 }
