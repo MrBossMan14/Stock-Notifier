@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-23T08:05:48Z",
+"updated": "2026-12-23T08:10:41Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -7,15 +7,122 @@
 "realtid": "ok 10 from https://www.realtid.se/feed/",
 "affarsvarlden": "HTTPError: HTTP Error 404: Not Found (https://www.affarsvarlden.se/rss)",
 "borsvarlden": "HTTPError: HTTP Error 404: Not Found (https://borsvarlden.com/feed.xml)",
-"gnews-ratings": "HTTPError: HTTP Error 429: Too Many Requests (https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv)",
+"gnews-ratings": "ok 8 from https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-target": "ok 9 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-upgrade": "ok 9 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-cover": "ok 1 from https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-market": "ok 30 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
-"yahoo": "ok 20"
+"yahoo": "ok 20",
+"fi-insiders": "TimeoutError: The read operation timed out",
+"fi-shorts": "ok 328"
 },
 "news": [
+{
+"id": "bd9725b5af0d",
+"title": "Tyska bostadspriser sjönk 0,3 procent i tredje kvartalet",
+"url": "https://www.placera.se/telegram/tyska-bostadspriser-sjonk-0-3-procent-i-tredje-kvartalet-20261223",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-23T08:09:27Z",
+"seen": "2026-12-23T08:10:41Z",
+"companies": [],
+"kind": "news",
+"cause": "Quarterly report",
+"effect": -1,
+"effects": {}
+},
+{
+"id": "4d17ec1a0e0c",
+"title": "Börslyft i Stockholm – Munters klättrar",
+"url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBUejVGVzkzTmd3VkwzbmdPZXZucXF5YU52Y2NnTVBoYTlXOENmb2w3ODZ0VTRGQWdmRGRrNkpuYzRSNms2RkFjbkdqY1Q5OVVKWGRVNjQ4a29pS2JibXdqdjdB?oc=5",
+"source": "EFN",
+"sourceId": "gnews-market",
+"time": "2026-12-23T08:09:05Z",
+"seen": "2026-12-23T08:10:41Z",
+"companies": [
+"Munters"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Munters": 0
+}
+},
+{
+"id": "665338c8fadd",
+"title": "Kina, EU och Japan kritiserar USA:s nya chiprestriktioner – NYT",
+"url": "https://www.placera.se/telegram/kina-eu-och-japan-kritiserar-usa-s-nya-chiprestriktioner-nyt-20261223",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-23T08:08:28Z",
+"seen": "2026-12-23T08:10:41Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {}
+},
+{
+"id": "70a3d97ff2f5",
+"title": "Svevik Industris vice ordförande Roger Berggren köper aktier för 0,5 miljoner kronor",
+"url": "https://www.placera.se/telegram/svevik-industri-svevik-industris-vice-ordforande-roger-berggren-koper-aktier-for-0-5-miljoner-kronor-20261223",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-23T08:06:14Z",
+"seen": "2026-12-23T08:10:41Z",
+"companies": [
+"Svevik Industri"
+],
+"kind": "news",
+"cause": "Deal or takeover",
+"effect": 0,
+"effects": {
+"Svevik Industri": 0
+}
+},
+{
+"id": "a60684ae1c8f",
+"title": "Handelsbanken ser fortsatt stark tillväxtpotential i Dynavox - upprepar köp",
+"url": "https://www.placera.se/telegram/dynavox-group-handelsbanken-ser-fortsatt-stark-tillvaxtpotential-i-dynavox-upprepar-kop-20261223",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-23T08:05:54Z",
+"seen": "2026-12-23T08:10:41Z",
+"companies": [
+"Handelsbanken A",
+"Dynavox Group"
+],
+"kind": "news",
+"cause": "News",
+"effect": 1,
+"effects": {
+"Handelsbanken A": 1,
+"Dynavox Group": 1
+}
+},
+{
+"id": "97e8c73b43a7",
+"title": "Danske Bank sänker riktkursen för Hansa Biopharma till 33 kronor (51), upprepar behåll",
+"url": "https://www.placera.se/telegram/hansa-biopharma-danske-bank-sanker-riktkursen-for-hansa-biopharma-till-33-kronor-51-upprepar-behall-bn-20261223",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-23T08:05:39Z",
+"seen": "2026-12-23T08:10:41Z",
+"companies": [
+"Hansa Biopharma",
+"Danske Bank"
+],
+"summary": "Danske Bank lowered its Hansa Biopharma target to 33 kr from 51 kr and still says hold. The share is at 30.3 kr, 9% below the target.",
+"kind": "rating",
+"cause": "Analyst rating",
+"effect": -1,
+"effects": {
+"Hansa Biopharma": -1,
+"Danske Bank": -1
+}
+},
 {
 "id": "058721d67739",
 "title": "Årets bästa sätt att bli singel – jag har för mycket att göra i trädgården",
@@ -201,6 +308,56 @@
 "effects": {
 "Nike": 0
 }
+},
+{
+"id": "a1644fc69ac0",
+"title": "DANSKE BANK SÄNKER RIKTKURSEN TILL 33 KR (51)",
+"url": "https://www.placera.se/telegram/hansa-biopharma-danske-bank-sanker-riktkursen-till-33-kr-51-20261223",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-23T07:55:13Z",
+"seen": "2026-12-23T08:10:41Z",
+"companies": [
+"Danske Bank"
+],
+"kind": "news",
+"cause": "Analyst view",
+"effect": -1,
+"effects": {
+"Danske Bank": -1
+}
+},
+{
+"id": "b8ef9d233fbc",
+"title": "SB1 SER NEUTRAL TILL SVAGT POSITIV KURSREAKTION MOT SEKTOR",
+"url": "https://www.placera.se/telegram/munters-sb1-ser-neutral-till-svagt-positiv-kursreaktion-mot-sektor-20261223",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-23T07:53:40Z",
+"seen": "2026-12-23T08:10:41Z",
+"companies": [
+"Munters"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Munters": 0
+}
+},
+{
+"id": "0b1a1f6707a1",
+"title": "FÖRETAGEN MER OPTIMISTISKA INFÖR 2027",
+"url": "https://www.placera.se/telegram/storbritannien-foretagen-mer-optimistiska-infor-2027-20261223",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-23T07:51:23Z",
+"seen": "2026-12-23T08:10:41Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {}
 },
 {
 "id": "807f75c8f8af",
@@ -6698,162 +6855,6 @@
 "effects": {
 "Bergman \\u0026 Beving": 0
 }
-},
-{
-"id": "6fec77e63eef",
-"title": "‘A Damaged Jensen Is Better Than the Alternative,’ Says Dan Ives. NVIDIA Just Fell 5%. Here’s What It Means for a 65-Year-Old With $200,000 in NVIDIA",
-"url": "https://247wallst.com/investing/2026/12/22/a-damaged-jensen-is-better-than-the-alternative-says-dan-ives-nvidia-just-fell-5-heres-what-it-means-for-a-65-year-old-with-200000-in-nvidia/?.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-22T14:17:18Z",
-"seen": "2026-12-22T14:39:44Z",
-"companies": [
-"Nvidia"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Nvidia": 0
-}
-},
-{
-"id": "193cde2dbff2",
-"title": "Affärsvärlden bedömer att budet på Westpay går igenom",
-"url": "https://www.placera.se/telegram/westpay-affarsvarlden-bedomer-att-budet-pa-westpay-gar-igenom-20261222",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-22T14:16:00Z",
-"seen": "2026-12-22T14:21:04Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {}
-},
-{
-"id": "d5daaebe4f6f",
-"title": "Nvidia's China Troubles Could Hand Intel A $22 Billion Opportunity. Trump Could Still Stand In Its Way.",
-"url": "https://www.ibtimes.com/intel-china-ai-chip-opportunity-export-rules-3811179?.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-22T14:15:06Z",
-"seen": "2026-12-22T14:39:44Z",
-"companies": [
-"Nvidia"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Nvidia": 0
-}
-},
-{
-"id": "4f26e2a1a894",
-"title": "Semiconductor Market Forecast to Grow from $1.24 Trillion (2026) to $1.96 Trillion by 2032, Profiling TSMC, NVIDIA, Samsung Electronics & 33 Other Key Players",
-"url": "https://finance.yahoo.com/technology/articles/semiconductor-market-forecast-grow-1-141500157.html?.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-22T14:15:00Z",
-"seen": "2026-12-22T14:39:44Z",
-"companies": [
-"Nvidia"
-],
-"kind": "news",
-"cause": "Outlook",
-"effect": 0,
-"effects": {
-"Nvidia": 0
-}
-},
-{
-"id": "e1d40b80622c",
-"title": "Fastator får villkorat godkännande för listbyte till First North",
-"url": "https://www.placera.se/telegram/fastator-fastator-far-villkorat-godkannande-for-listbyte-till-first-north-20261222",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-22T14:12:08Z",
-"seen": "2026-12-22T14:16:13Z",
-"companies": [],
-"kind": "news",
-"cause": "Approval or launch",
-"effect": 1,
-"effects": {}
-},
-{
-"id": "cd1100223de1",
-"title": "Chinese Companies May Soon Buy Intel AI Chips Instead of Nvidia's",
-"url": "https://beincrypto.com/nvidia-china-chip-ban-intel-ai-deals/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-22T14:11:48Z",
-"seen": "2026-12-22T14:39:44Z",
-"companies": [
-"Nvidia"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Nvidia": 0
-}
-},
-{
-"id": "82802d1cc684",
-"title": "Nvidia and 2 AI Chip Stocks in Focus After Intel China Orders",
-"url": "https://finance.yahoo.com/technology/ai/articles/nvidia-2-ai-chip-stocks-141040769.html?.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-22T14:10:40Z",
-"seen": "2026-12-22T14:39:44Z",
-"companies": [
-"Nvidia"
-],
-"kind": "news",
-"cause": "New order",
-"effect": 1,
-"effects": {
-"Nvidia": 1
-}
-},
-{
-"id": "664cd200a1ed",
-"title": "Electrolux Professional breddar produktutbudet i USA med FORG’D",
-"url": "https://www.placera.se/telegram/electrolux-professional-breddar-produktutbudet-i-usa-med-forg-d-20261222",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-22T14:08:36Z",
-"seen": "2026-12-22T14:11:21Z",
-"companies": [
-"Electrolux B",
-"Electrolux Professional B"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Electrolux B": 0,
-"Electrolux Professional B": 0
-}
-},
-{
-"id": "0fe855c25242",
-"title": "VLA Large Models in Automobiles and Robots Report 2026: Hybrid Architectures, World Models and Reinforcement Learning Advance L3+ Driving, Profiling Li Auto, XPeng, NVIDIA & Other Key Players",
-"url": "https://finance.yahoo.com/technology/ai/articles/vla-large-models-automobiles-robots-140800543.html?.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-22T14:08:00Z",
-"seen": "2026-12-22T14:39:44Z",
-"companies": [
-"Nvidia"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Nvidia": 0
-}
 }
 ],
 "ratings": [
@@ -6961,6 +6962,21 @@
 "summary": "Bernstein raised its Carlsberg target to 1 580 DKK from 1 550 DKK and still says outperform. The share is at 1 022 DKK, 55% below the target.",
 "source": "Placera (Finwire)",
 "url": "https://www.placera.se/telegram/carlsberg-bernstein-hojer-riktkursen-for-carlsberg-till-1-580-danska-kronor-1-550-upprepar-outperform-bn-20261223"
+},
+{
+"id": "f5864d15ebbf",
+"name": "Hansa Biopharma",
+"symbol": "HNSA.ST",
+"known": true,
+"firm": "Danske Bank",
+"kind": "hold",
+"action": "target_down",
+"rating": "repeats",
+"target": "33 kr",
+"date": "2026-12-23",
+"summary": "Danske Bank lowered its Hansa Biopharma target to 33 kr from 51 kr and still says hold. The share is at 30.3 kr, 9% below the target.",
+"source": "Placera (Finwire)",
+"url": "https://www.placera.se/telegram/hansa-biopharma-danske-bank-sanker-riktkursen-for-hansa-biopharma-till-33-kronor-51-upprepar-behall-bn-20261223"
 },
 {
 "id": "83e91e790c29",
@@ -22020,6 +22036,13 @@
 }
 ],
 "shorts": {
+"Boliden": {
+"pct": 4.58,
+"date": "2026-12-22",
+"issuer": "Boliden AB",
+"prev": 4.47,
+"changed": "2026-12-23"
+},
 "Tele2 B": {
 "pct": 2.18,
 "date": "2026-12-22",
@@ -22326,13 +22349,6 @@
 "date": "2026-12-21",
 "issuer": "Addtech AB",
 "prev": 2.51,
-"changed": "2026-12-22"
-},
-"Boliden": {
-"pct": 4.47,
-"date": "2026-12-21",
-"issuer": "Boliden AB",
-"prev": 4.57,
 "changed": "2026-12-22"
 },
 "Karnov": {
@@ -24184,6 +24200,14 @@
 }
 },
 "shortChanges": [
+{
+"id": "560f95979534",
+"name": "Boliden",
+"from": 4.47,
+"to": 4.58,
+"date": "2026-12-22",
+"seen": "2026-12-23T08:10:41Z"
+},
 {
 "id": "41fc88e06cae",
 "name": "Sivers Semiconductors",
@@ -26575,14 +26599,6 @@
 "to": 0.17,
 "date": "2020-03-18",
 "seen": "2026-12-21T20:05:06Z"
-},
-{
-"id": "f72f1833a429",
-"name": "Nobina",
-"from": 0.33,
-"to": 0.21,
-"date": "2020-04-08",
-"seen": "2026-12-21T20:05:06Z"
 }
 ],
 "analystCounts": {
@@ -26703,7 +26719,7 @@
 },
 "Hansa Biopharma": {
 "buy": 1,
-"hold": 1,
+"hold": 2,
 "sell": 0
 },
 "Autoliv SDB": {
@@ -27212,6 +27228,6 @@
 "sell": 0
 }
 },
-"fiAt": "2026-12-23T07:55:44Z",
+"fiAt": "2026-12-23T08:10:41Z",
 "checked": "2026-12-23T08:00:00Z"
 }
