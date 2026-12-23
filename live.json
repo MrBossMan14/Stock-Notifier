@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-23T08:15:58Z",
+"updated": "2026-12-23T08:20:54Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -8,14 +8,76 @@
 "affarsvarlden": "HTTPError: HTTP Error 404: Not Found (https://www.affarsvarlden.se/rss)",
 "borsvarlden": "HTTPError: HTTP Error 404: Not Found (https://borsvarlden.com/feed.xml)",
 "gnews-ratings": "ok 9 from https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-target": "ok 9 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-target": "HTTPError: HTTP Error 429: Too Many Requests (https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv)",
 "gnews-upgrade": "ok 9 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-cover": "HTTPError: HTTP Error 429: Too Many Requests (https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv)",
+"gnews-cover": "ok 1 from https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-market": "ok 30 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
 "yahoo": "ok 20"
 },
 "news": [
+{
+"id": "3b547293fcaf",
+"title": "Banco Santander ska betala 41,4 miljoner euro till Unicredits vd",
+"url": "https://www.placera.se/telegram/banco-santander-banco-santander-ska-betala-41-4-miljoner-euro-till-unicredits-vd-20261223",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-23T08:17:26Z",
+"seen": "2026-12-23T08:20:54Z",
+"companies": [
+"Banco Santander SA",
+"Banco Santander Chile ADR",
+"Banco Santander ADR",
+"Banco Santander Brasil ADR"
+],
+"kind": "news",
+"cause": "Management change",
+"effect": 0,
+"effects": {
+"Banco Santander SA": 0,
+"Banco Santander Chile ADR": 0,
+"Banco Santander ADR": 0,
+"Banco Santander Brasil ADR": 0
+}
+},
+{
+"id": "f82dc1513730",
+"title": "Teknisk analys: Köp Trelleborg och Skanska",
+"url": "https://www.placera.se/analys/teknisk-analys-skanska-och-trelleborg-har-mer-att-ge-2026-12-23",
+"source": "Placera",
+"sourceId": "placera",
+"time": "2026-12-23T08:16:57Z",
+"seen": "2026-12-23T08:20:54Z",
+"companies": [
+"Skanska B",
+"Trelleborg B"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Skanska B": 0,
+"Trelleborg B": 0
+}
+},
+{
+"id": "4267aa511a45",
+"title": "Storebrand Global All Countries ökade 1,79 procent i november - ser inte börsnedgångarna som slutet på AI-boomen",
+"url": "https://www.placera.se/telegram/storebrand-global-all-countries-a-sek-storebrand-global-all-countries-okade-1-79-procent-i-november-ser-inte-borsnedgangarna-som-slutet-pa-ai-boomen-20261223",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-23T08:15:53Z",
+"seen": "2026-12-23T08:20:54Z",
+"companies": [
+"Storebrand Global All Countries A SEK"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Storebrand Global All Countries A SEK": 0
+}
+},
 {
 "id": "9683a9f5d97d",
 "title": "Biofrigas har lämnat offerter på 57 miljoner kronor – kunder inväntar stödbesked",
@@ -170,6 +232,24 @@
 "cause": "News",
 "effect": 0,
 "effects": {}
+},
+{
+"id": "714422dbe7e8",
+"title": "LÄMNAT IN UPPDATERAD ANSÖKAN TILL FDA FÖR CAM2029",
+"url": "https://www.placera.se/telegram/camurus-lamnat-in-uppdaterad-ansokan-till-fda-for-cam2029-20261223",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-23T08:03:24Z",
+"seen": "2026-12-23T08:20:54Z",
+"companies": [
+"Camurus"
+],
+"kind": "news",
+"cause": "Approval or launch",
+"effect": 1,
+"effects": {
+"Camurus": 1
+}
 },
 {
 "id": "bd8b6c3f07d7",
@@ -338,6 +418,20 @@
 "effects": {
 "Freenet AG": 1
 }
+},
+{
+"id": "516ff8213f16",
+"title": "Stockholmsbörsen fortsätter upp",
+"url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5IbVFWN1BvaDFpRUdJSlJQdDhhelVhR0RqRUdLRGtzZVM2SkhBV1RrZUNxNG1SN3A5Z1RqS3dUNlp4T1lZU01hUWljaWM1RGZJclFsT3R2Y3ZYYnQ0WU5hbFhOTV9VRTdPSlRldjhaaG8wT1Aw?oc=5",
+"source": "Västerbottens-Kuriren",
+"sourceId": "gnews-market",
+"time": "2026-12-23T07:56:56Z",
+"seen": "2026-12-23T08:20:54Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {}
 },
 {
 "id": "42b53c985e10",
@@ -6794,88 +6888,6 @@
 "effect": 0,
 "effects": {
 "JM": 0
-}
-},
-{
-"id": "650627268296",
-"title": "Is Nvidia Stock a Buy After Its 18% Rebound From a 19-Month Low?",
-"url": "https://www.fool.com/investing/2026/12/22/is-nvidia-stock-a-buy-after-its-18-rebound-from-a-19-month-low/?.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-22T14:37:01Z",
-"seen": "2026-12-22T14:55:21Z",
-"companies": [
-"Nvidia"
-],
-"kind": "news",
-"cause": "News",
-"effect": 1,
-"effects": {
-"Nvidia": 1
-}
-},
-{
-"id": "8a3a710c2eb4",
-"title": "Icelandairs piloter godkänner nytt kollektivavtal",
-"url": "https://www.placera.se/telegram/icelandairs-piloter-godkanner-nytt-kollektivavtal-20261222",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-22T14:32:43Z",
-"seen": "2026-12-22T14:39:44Z",
-"companies": [],
-"kind": "news",
-"cause": "New order",
-"effect": 1,
-"effects": {}
-},
-{
-"id": "61d8625f47d2",
-"title": "Uppgift: Italien uppges ge Ukraina tolv Eurofighter-plan – BN",
-"url": "https://www.placera.se/telegram/uppgift-italien-uppges-ge-ukraina-tolv-eurofighter-plan-bn-20261222",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-22T14:31:11Z",
-"seen": "2026-12-22T14:39:44Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {}
-},
-{
-"id": "f319a3594845",
-"title": "Coca-Cola-aktien konsolideras under ett viktigt motstånd när handlarna väger möjligheterna till en återhämtning: veckanalys",
-"url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPWVNVTGNLUm5tRjFqYXAzdUhwRVR1TS10NWlKQzRjMlpYdVJuSVVDZ1kwbnlQQ3hWcjVkcWxwZzJxSnNUVmhDZjNkTGJqU2J1aV9qd3B3b2NzaHhQWk5wV2M3bDROMkFDQkdVRDl4bkdMdmc2czNqQzRPZWdNdXF0OFMxUGpvRUZkWXg2azVUUEZiSXU5aHc?oc=5",
-"source": "Traders Union",
-"sourceId": "gnews-cover",
-"time": "2026-12-22T14:26:35Z",
-"seen": "2026-12-22T16:03:19Z",
-"companies": [
-"Coca-Cola"
-],
-"kind": "news",
-"cause": "News",
-"effect": 1,
-"effects": {
-"Coca-Cola": 1
-}
-},
-{
-"id": "bccc36d4e3ba",
-"title": "Nvidia CEO Jensen Huang Says 'AI Is For All Of Us.' OpenAI And Anthropic Are Tightening Access.",
-"url": "https://www.ibtimes.com/jensen-huang-defends-open-ai-access-3811162?.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-22T14:22:27Z",
-"seen": "2026-12-22T14:39:44Z",
-"companies": [
-"Nvidia"
-],
-"kind": "news",
-"cause": "Management change",
-"effect": 0,
-"effects": {
-"Nvidia": 0
 }
 }
 ],
