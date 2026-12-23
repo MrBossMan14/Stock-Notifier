@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-23T14:10:39Z",
+"updated": "2026-12-23T14:15:34Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -7,15 +7,29 @@
 "realtid": "ok 10 from https://www.realtid.se/feed/",
 "affarsvarlden": "HTTPError: HTTP Error 404: Not Found (https://www.affarsvarlden.se/rss)",
 "borsvarlden": "HTTPError: HTTP Error 404: Not Found (https://borsvarlden.com/feed.xml)",
-"gnews-ratings": "HTTPError: HTTP Error 429: Too Many Requests (https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv)",
+"gnews-ratings": "ok 8 from https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-target": "ok 8 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-upgrade": "ok 9 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-cover": "ok 1 from https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-market": "ok 32 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-market": "ok 31 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
 "yahoo": "ok 20"
 },
 "news": [
+{
+"id": "cb032669575e",
+"title": "Fastighetsaffärerna tar fart – men kontoren ratas",
+"url": "https://www.placera.se/intervju/fastighetsaffarerna-tar-fart-men-kontoren-ratas-2026-12-23",
+"source": "Placera",
+"sourceId": "placera",
+"time": "2026-12-23T14:14:47Z",
+"seen": "2026-12-23T14:15:34Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {}
+},
 {
 "id": "da9d798b93c8",
 "title": "Kalender torsdag 24 december - måndag 28 december",
@@ -45,6 +59,24 @@
 "effects": {}
 },
 {
+"id": "837d93332bb6",
+"title": "ANSÖKER OM KONKURS",
+"url": "https://www.placera.se/telegram/enviro-ansoker-om-konkurs-20261223",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-23T13:59:01Z",
+"seen": "2026-12-23T14:15:34Z",
+"companies": [
+"Scandinavian Enviro Systems"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Scandinavian Enviro Systems": 0
+}
+},
+{
 "id": "a88ec05ee653",
 "title": "Rysslands olje- och gasintäkter väntas bli de lägsta sedan 2020",
 "url": "https://www.placera.se/telegram/rysslands-olje-och-gasintakter-vantas-bli-de-lagsta-sedan-2020-reuters-20261223",
@@ -57,6 +89,24 @@
 "cause": "News",
 "effect": 0,
 "effects": {}
+},
+{
+"id": "3ce9b7cb1a11",
+"title": "HANDELSSTOPPAD IGEN",
+"url": "https://www.placera.se/telegram/enviro-handelsstoppad-igen-20261223",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-23T13:55:01Z",
+"seen": "2026-12-23T14:15:34Z",
+"companies": [
+"Scandinavian Enviro Systems"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Scandinavian Enviro Systems": 0
+}
 },
 {
 "id": "c3ae2da2ede0",
@@ -237,6 +287,26 @@
 "effects": {}
 },
 {
+"id": "9837b37e5a07",
+"title": "Token Prices Are “Going to Go Way Up,” Says IBM’s CEO. That Would Rescue Microsoft and Amazon’s AI Payback",
+"url": "https://www.tikr.com/blog/token-prices-are-going-to-go-way-up-says-ibms-ceo-that-would-rescue-microsoft-and-amazons-ai-payback?ref=yahoofinance&tlnk=yf-261223-4j9498m7&.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-23T13:39:57Z",
+"seen": "2026-12-23T14:15:34Z",
+"companies": [
+"Microsoft",
+"Amazon"
+],
+"kind": "news",
+"cause": "Management change",
+"effect": 0,
+"effects": {
+"Microsoft": 0,
+"Amazon": 0
+}
+},
+{
 "id": "34e385a9665c",
 "title": "Amazon vs. Walmart holiday margins: AMZN leads on valuation and e-commerce growth",
 "url": "https://finance.yahoo.com/markets/stocks/articles/amazon-vs-walmart-holiday-margins-133915496.html?.tsrc=rss",
@@ -244,6 +314,24 @@
 "sourceId": "yahoo",
 "time": "2026-12-23T13:39:15Z",
 "seen": "2026-12-23T13:49:26Z",
+"companies": [
+"Amazon"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Amazon": 0
+}
+},
+{
+"id": "f71d740e4b09",
+"title": "Peter Thiel, Seth Klarman and Another Famous Investor Each Have 14% or More of Their Stock Portfolios in Amazon",
+"url": "https://www.tikr.com/blog/peter-thiel-seth-klarman-and-another-famous-investor-each-have-14-or-more-of-their-stock-portfolios-in-amazon?ref=yahoofinance&tlnk=yf-261223-rj239359&.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-23T13:38:15Z",
+"seen": "2026-12-23T14:15:34Z",
 "companies": [
 "Amazon"
 ],
@@ -5466,7 +5554,7 @@
 "Handelsbanken A",
 "Cloetta B"
 ],
-"summary": "Handelsbanken cut Cloetta to hold (from buy), target 67 kr. The share is at 60.3 kr, 11% below the target.",
+"summary": "Handelsbanken cut Cloetta to hold (from buy), target 67 kr. The share is at 60.5 kr, 11% below the target.",
 "kind": "rating",
 "cause": "Analyst rating",
 "effect": -1,
@@ -6634,102 +6722,6 @@
 ],
 "summary": "Pareto Securities started covering Nord Gas Solutions with buy, target 40 NOK.",
 "kind": "rating"
-},
-{
-"id": "9f2b9f86ef79",
-"title": "Svolders ekonomichef Pontus Ejderhamn säljer aktier för 0,6 miljoner kronor",
-"url": "https://www.placera.se/telegram/svolder-svolders-ekonomichef-pontus-ejderhamn-saljer-aktier-for-0-6-miljoner-kronor-20261223",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-23T05:36:05Z",
-"seen": "2026-12-23T05:40:23Z",
-"companies": [
-"Svolder A",
-"Svolder B"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Svolder A": 0,
-"Svolder B": 0
-}
-},
-{
-"id": "b67498f0d01f",
-"title": "Hoist beviljas exklusivitet för potentiellt miljardförvärv i Italien",
-"url": "https://www.placera.se/telegram/hoist-finance-hoist-beviljas-exklusivitet-for-potentiellt-miljardforvarv-i-italien-20261223",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-23T05:34:37Z",
-"seen": "2026-12-23T05:40:23Z",
-"companies": [
-"Hoist"
-],
-"kind": "news",
-"cause": "Deal or takeover",
-"effect": 0,
-"effects": {
-"Hoist": 0
-}
-},
-{
-"id": "8878784155a2",
-"title": "Corems vd och huvudägare Rutger Arnhult köper aktier för 2,6 miljoner kronor",
-"url": "https://www.placera.se/telegram/corem-property-group-corems-vd-och-huvudagare-rutger-arnhult-koper-aktier-for-2-6-miljoner-kronor-20261223",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-23T05:32:02Z",
-"seen": "2026-12-23T05:40:23Z",
-"companies": [
-"Corem Property Group Pref",
-"Corem Property Group",
-"Corem Property Group A",
-"Corem Property Group D"
-],
-"kind": "news",
-"cause": "Deal or takeover",
-"effect": 0,
-"effects": {
-"Corem Property Group Pref": 0,
-"Corem Property Group": 0,
-"Corem Property Group A": 0,
-"Corem Property Group D": 0
-}
-},
-{
-"id": "aced5a0a21f7",
-"title": "Backade när avgiften höjdes 37 procent – nu får köparna betala",
-"url": "https://www.realtid.se/fastigheter/backade-nar-avgiften-hojdes-37-procent-nu-far-koparna-betala/",
-"source": "Realtid (Finwire)",
-"sourceId": "realtid",
-"time": "2026-12-23T05:30:00Z",
-"seen": "2026-12-23T05:40:23Z",
-"companies": [],
-"kind": "news",
-"cause": "Share move",
-"effect": 0,
-"effects": {}
-},
-{
-"id": "0612eae02665",
-"title": "Undersökning: Anthropics AI-agenter fuskar mer än tidigare känt",
-"url": "https://www.placera.se/telegram/anthropic-undersokning-anthropics-ai-agenter-fuskar-mer-an-tidigare-kant-20261223",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-23T05:28:38Z",
-"seen": "2026-12-23T05:40:23Z",
-"companies": [
-"Anthropic",
-"Anthropic PBC"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Anthropic": 0,
-"Anthropic PBC": 0
-}
 }
 ],
 "ratings": [
@@ -6819,7 +6811,7 @@
 "rating": "downgrade",
 "target": "67 kr",
 "date": "2026-12-23",
-"summary": "Handelsbanken cut Cloetta to hold (from buy), target 67 kr. The share is at 60.3 kr, 11% below the target.",
+"summary": "Handelsbanken cut Cloetta to hold (from buy), target 67 kr. The share is at 60.5 kr, 11% below the target.",
 "source": "Placera (Finwire)",
 "url": "https://www.placera.se/telegram/cloetta-handelsbanken-sanker-cloetta-till-behall-kop-upprepar-riktkurs-67-kronor-20261223"
 },
@@ -9504,10 +9496,10 @@
 ],
 "since": "2026-12-22",
 "expires": "2027-01-04",
-"price": 355.4,
+"price": 354.8,
 "currency": "SEK",
 "avgTarget": 398.5,
-"upside": 12.1
+"upside": 12.3
 },
 {
 "name": "Airbnb",
@@ -9532,7 +9524,7 @@
 ],
 "since": "2026-12-17",
 "expires": "2026-12-29",
-"price": 401.5,
+"price": 401.4,
 "currency": "SEK",
 "avgTarget": 453.5,
 "upside": 13.0
@@ -9546,7 +9538,7 @@
 ],
 "since": "2026-12-16",
 "expires": "2026-12-24",
-"price": 1860.5,
+"price": 1862.0,
 "currency": "SEK"
 },
 {
@@ -9559,10 +9551,10 @@
 ],
 "since": "2026-12-16",
 "expires": "2026-12-30",
-"price": 364.0,
+"price": 363.5,
 "currency": "SEK",
 "avgTarget": 386.67,
-"upside": 6.2
+"upside": 6.4
 },
 {
 "name": "Beijer Ref B",
@@ -9588,10 +9580,10 @@
 ],
 "since": "2026-12-23",
 "expires": "2026-12-28",
-"price": 1029.0,
+"price": 1031.0,
 "currency": "DKK",
 "avgTarget": 1385.0,
-"upside": 34.6
+"upside": 34.3
 },
 {
 "name": "HMS Networks",
@@ -9612,10 +9604,10 @@
 ],
 "since": "2026-12-18",
 "expires": "2027-01-01",
-"price": 46.9,
+"price": 46.76,
 "currency": "SEK",
 "avgTarget": 50.5,
-"upside": 7.7
+"upside": 8.0
 },
 {
 "name": "Roblox",
@@ -9641,10 +9633,10 @@
 ],
 "since": "2026-12-17",
 "expires": "2026-12-31",
-"price": 95.2,
+"price": 95.08,
 "currency": "SEK",
 "avgTarget": 125.67,
-"upside": 32.0
+"upside": 32.2
 },
 {
 "name": "Sandvik",
@@ -9655,10 +9647,10 @@
 ],
 "since": "2026-12-17",
 "expires": "2026-12-29",
-"price": 350.8,
+"price": 349.7,
 "currency": "SEK",
 "avgTarget": 422.5,
-"upside": 20.4
+"upside": 20.8
 },
 {
 "name": "Swedbank A",
@@ -9669,10 +9661,10 @@
 ],
 "since": "2026-12-18",
 "expires": "2026-12-30",
-"price": 397.8,
+"price": 398.3,
 "currency": "SEK",
 "avgTarget": 467.5,
-"upside": 17.5
+"upside": 17.4
 },
 {
 "name": "Systemair",
@@ -9685,10 +9677,10 @@
 ],
 "since": "2026-12-14",
 "expires": "2026-12-28",
-"price": 79.8,
+"price": 79.4,
 "currency": "SEK",
 "avgTarget": 104.75,
-"upside": 31.3
+"upside": 31.9
 }
 ],
 "dropped": [
