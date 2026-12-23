@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-23T12:41:05Z",
+"updated": "2026-12-23T12:51:45Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -7,17 +7,47 @@
 "realtid": "ok 10 from https://www.realtid.se/feed/",
 "affarsvarlden": "HTTPError: HTTP Error 404: Not Found (https://www.affarsvarlden.se/rss)",
 "borsvarlden": "HTTPError: HTTP Error 404: Not Found (https://borsvarlden.com/feed.xml)",
-"gnews-ratings": "HTTPError: HTTP Error 429: Too Many Requests (https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv)",
+"gnews-ratings": "ok 9 from https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-target": "ok 8 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-upgrade": "ok 9 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-cover": "HTTPError: HTTP Error 429: Too Many Requests (https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv)",
-"gnews-market": "ok 32 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-cover": "ok 1 from https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-market": "ok 33 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
-"yahoo": "ok 20",
-"fi-insiders": "ok 50",
-"fi-shorts": "TimeoutError: The read operation timed out"
+"yahoo": "ok 20"
 },
 "news": [
+{
+"id": "8ef63d5a6799",
+"title": "Blackrock Advisors ny publik blankare i RaySearch Laboratories",
+"url": "https://www.placera.se/telegram/raysearch-laboratories-blackrock-advisors-ny-publik-blankare-i-raysearch-laboratories-20261223",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-23T12:48:12Z",
+"seen": "2026-12-23T12:51:45Z",
+"companies": [
+"Raysearch"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Raysearch": 0
+}
+},
+{
+"id": "c5091f8033ae",
+"title": "Köper 19 fastigheter för 894 miljoner – måste få ja från myndighet",
+"url": "https://www.realtid.se/fastigheter/koper-19-fastigheter-for-894-miljoner-maste-fa-ja-fran-myndighet/",
+"source": "Realtid (Finwire)",
+"sourceId": "realtid",
+"time": "2026-12-23T12:41:39Z",
+"seen": "2026-12-23T12:51:45Z",
+"companies": [],
+"kind": "news",
+"cause": "Deal or takeover",
+"effect": 0,
+"effects": {}
+},
 {
 "id": "9e58d350435e",
 "title": "Biogaia publicerar studie med lovande resultat",
@@ -2671,6 +2701,24 @@
 "effects": {}
 },
 {
+"id": "ecdbce4a1a72",
+"title": "Analytiker ser prishöjning hos Storytel: ”Positivt”",
+"url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE55NWZKaU9OdDY2b0Rzc1IwdDBVM192cU4wV0hhMHdOYlRoNTUxeW82UTdYbXB4WlMwTDJFdS1wVlRGRjNhcmFSXzd5TV8tcUhCQVFiS1hFVENtOU5Qa0k5YWlLaC1Mb19ZTnpLZmVjblg?oc=5",
+"source": "EFN",
+"sourceId": "gnews-market",
+"time": "2026-12-23T08:47:26Z",
+"seen": "2026-12-23T12:51:45Z",
+"companies": [
+"Storytel B"
+],
+"kind": "news",
+"cause": "Analyst view",
+"effect": 1,
+"effects": {
+"Storytel B": 1
+}
+},
+{
 "id": "25e2aebea5fb",
 "title": "ÖVERVÄGER BEGRÄNSA EXPORT AV SÄLLSYNTA JORDARTSMETALLER",
 "url": "https://www.placera.se/telegram/kina-overvager-begransa-export-av-sallsynta-jordartsmetaller-rtrs-20261223",
@@ -3583,6 +3631,24 @@
 "effect": 0,
 "effects": {
 "Nike": 0
+}
+},
+{
+"id": "694cf16468ac",
+"title": "Analyshuset om Munters: ”Affären minskar finansiella risken”",
+"url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOTWtUczJPbnN3TktaVzMtRjVBSTF3a2pkSXJ2V0J6Zm9KTzlQcWJjd0pUeGdhVmZVaERjdGRrdUNrTnpkdl9VcWVxcnFlLXJZMmxZZUpQbG9CaHdRNC1TRGE1MjVqR0k0SVZQNmFjSk9WSVp0dzZ4UUtNQ1BGaktjb1RqN2JJSWpE?oc=5",
+"source": "Dagens industri",
+"sourceId": "gnews-ratings",
+"time": "2026-12-23T07:55:26Z",
+"seen": "2026-12-23T12:51:45Z",
+"companies": [
+"Munters"
+],
+"kind": "news",
+"cause": "Analyst view",
+"effect": -1,
+"effects": {
+"Munters": -1
 }
 },
 {
@@ -6702,78 +6768,6 @@
 "effect": 1,
 "effects": {
 "Nvidia": 1
-}
-},
-{
-"id": "de6298e95061",
-"title": "Opinion: Nvidia’s Estimates Are “Likely Too High on End-Demand,” per Dan Niles. Here’s the Downside Scenario",
-"url": "https://www.tikr.com/blog/opinion-nvidias-estimates-are-likely-too-high-on-end-demand-per-dan-niles-heres-the-downside-scenario?ref=yahoofinance&tlnk=yf-261222-v87r3mwh&.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-22T23:56:26Z",
-"seen": "2026-12-23T00:38:19Z",
-"companies": [
-"Nvidia"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Nvidia": 0
-}
-},
-{
-"id": "08be31b94da3",
-"title": "Musk: “The Limiting Factor for AI Deployment Is Fundamentally Electrical Power.” That’s Good News for Tesla Energy",
-"url": "https://www.tikr.com/blog/musk-the-limiting-factor-for-ai-deployment-is-fundamentally-electrical-power-thats-good-news-for-tesla-energy?ref=yahoofinance&tlnk=yf-261222-9m7q33hm&.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-22T23:50:16Z",
-"seen": "2026-12-23T00:38:19Z",
-"companies": [
-"Tesla"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Tesla": 0
-}
-},
-{
-"id": "4efb15c9ce7a",
-"title": "What Makes Meta Platforms (META) One of the World’s 10 Most Valuable Companies?",
-"url": "https://finance.yahoo.com/markets/stocks/articles/makes-meta-platforms-meta-one-234503162.html?.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-22T23:45:03Z",
-"seen": "2026-12-23T00:01:01Z",
-"companies": [
-"Meta"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Meta": 0
-}
-},
-{
-"id": "c078e28f7af4",
-"title": "Stockholmsbörsen öppnar uppåt – Nibe backar",
-"url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQRjh3eXFtY19hOGY1UHp1U0EydldyNzUxVk1KamM3V0pZcVZMOHhCeEFNMlhCREpQN3BQSDRjcjlaYXhWbS16QjBmc3UzYVZseWdJelctVzNRM3JJZVNKc19NTi05YjBiNjZvRGQ0aUpxdmtiWjJ5WTFvenVIM1gwTzR3Nm8xbkVXY2tUeS1qbU1IV0k2T3FYRmRXZWF6LWs?oc=5",
-"source": "Privata Affärer",
-"sourceId": "gnews-market",
-"time": "2026-12-22T23:04:00Z",
-"seen": "2026-12-23T09:00:19Z",
-"companies": [
-"Nibe B"
-],
-"kind": "news",
-"cause": "Share move",
-"effect": -1,
-"effects": {
-"Nibe B": -1
 }
 }
 ],
