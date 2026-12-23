@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-23T17:46:19Z",
+"updated": "2026-12-23T17:51:13Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -13,9 +13,47 @@
 "gnews-cover": "ok 1 from https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-market": "ok 32 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
-"yahoo": "ok 19"
+"yahoo": "ok 19",
+"fi-insiders": "ok 50",
+"fi-shorts": "ok 327"
 },
 "news": [
+{
+"id": "325241afd3f1",
+"title": "Microsoft Corporation (MSFT) Is Expanding Its AI Infrastructure as Azure Growth Accelerates",
+"url": "https://finance.yahoo.com/technology/ai/articles/microsoft-corporation-msft-expanding-ai-174154091.html?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-23T17:41:54Z",
+"seen": "2026-12-23T17:51:13Z",
+"companies": [
+"Microsoft"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Microsoft": 0
+}
+},
+{
+"id": "62d598ee67da",
+"title": "NVIDIA Corporation (NVDA) Expects Revenue Growth to Remain Strong as AI Spending Continues",
+"url": "https://finance.yahoo.com/technology/ai/articles/nvidia-corporation-nvda-expects-revenue-174021245.html?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-23T17:40:21Z",
+"seen": "2026-12-23T17:51:13Z",
+"companies": [
+"Nvidia"
+],
+"kind": "news",
+"cause": "Quarterly report",
+"effect": 1,
+"effects": {
+"Nvidia": 1
+}
+},
 {
 "id": "a666854b2224",
 "title": "Meta Begins Rolling Out New Teen Safeguards, Plans Daily Time Limit for Facebook, Instagram",
@@ -32,6 +70,24 @@
 "effect": 0,
 "effects": {
 "Meta": 0
+}
+},
+{
+"id": "cee87e0f1fd0",
+"title": "STYRELSEORDFÖRANDE LARS PÅLSSON BLIR TF VD",
+"url": "https://www.placera.se/telegram/qlucore-styrelseordforande-lars-palsson-blir-tf-vd-20261223",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-23T17:34:20Z",
+"seen": "2026-12-23T17:51:13Z",
+"companies": [
+"Qlucore"
+],
+"kind": "news",
+"cause": "Management change",
+"effect": 0,
+"effects": {
+"Qlucore": 0
 }
 },
 {
@@ -6873,56 +6929,6 @@
 "sourceId": "yahoo",
 "time": "2026-12-23T07:42:00Z",
 "seen": "2026-12-23T08:05:48Z",
-"companies": [
-"Nvidia"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Nvidia": 0
-}
-},
-{
-"id": "a8dcb27d537c",
-"title": "Stockholmsbörsen väntas inleda onsdagen med uppgång, Nibes vd har avlidit",
-"url": "https://www.placera.se/telegram/stockholmsborsen-vantas-inleda-onsdagen-med-uppgang-nibes-vd-har-avlidit-20261223",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-23T07:41:19Z",
-"seen": "2026-12-23T07:55:44Z",
-"companies": [],
-"kind": "news",
-"cause": "Management change",
-"effect": 1,
-"effects": {}
-},
-{
-"id": "11964f4338b8",
-"title": "Fransk åklagare lägger ned korruptionsutredning mot Thales",
-"url": "https://www.placera.se/telegram/thales-fransk-aklagare-lagger-ned-korruptionsutredning-mot-thales-20261223",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-23T07:40:15Z",
-"seen": "2026-12-23T07:55:44Z",
-"companies": [
-"Thales"
-],
-"kind": "news",
-"cause": "Legal or probe",
-"effect": -1,
-"effects": {
-"Thales": -1
-}
-},
-{
-"id": "cf5bf83b038d",
-"title": "Nvidia Co-Designed a 72-GPU Server for SpaceX Satellites. Here’s What That Means for the Chipmaker's Investors.",
-"url": "https://www.fool.com/investing/2026/12/23/nvidia-co-designed-a-72-gpu-server-for-spacex-satellites-here-s-what-that-means-for-the-chipmaker-s-investors/?.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-23T07:40:02Z",
-"seen": "2026-12-23T07:55:44Z",
 "companies": [
 "Nvidia"
 ],
@@ -21929,6 +21935,20 @@
 "prev": 0.78,
 "changed": "2026-12-23"
 },
+"Terranet": {
+"pct": 1.02,
+"date": "2026-12-23",
+"issuer": "Terranet Holding AB",
+"prev": 0.97,
+"changed": "2026-12-23"
+},
+"Dynavox": {
+"pct": 6.83,
+"date": "2026-12-22",
+"issuer": "Dynavox Group AB",
+"prev": 6.82,
+"changed": "2026-12-23"
+},
 "Hexatronic": {
 "pct": 7.11,
 "date": "2026-12-22",
@@ -21941,6 +21961,20 @@
 "date": "2026-12-22",
 "issuer": "Hemnet Group AB (publ)",
 "prev": 13.4,
+"changed": "2026-12-23"
+},
+"Ovzon": {
+"pct": 1.51,
+"date": "2026-12-22",
+"issuer": "Ovzon AB (publ)",
+"prev": 1.6,
+"changed": "2026-12-23"
+},
+"Raysearch Laboratories": {
+"pct": 6.66,
+"date": "2026-12-22",
+"issuer": "RaySearch Laboratories AB (publ)",
+"prev": 6.65,
 "changed": "2026-12-23"
 },
 "Alleima": {
@@ -21957,6 +21991,13 @@
 "prev": 0.29,
 "changed": "2026-12-23"
 },
+"Xspray Pharma": {
+"pct": 0.53,
+"date": "2026-12-17",
+"issuer": "Xspray Pharma AB (publ)",
+"prev": 0.64,
+"changed": "2026-12-23"
+},
 "Sedana Medical": {
 "pct": 1.39,
 "date": "2026-12-14",
@@ -21969,6 +22010,41 @@
 "date": "2026-12-22",
 "issuer": "Minesto AB",
 "prev": 5.06,
+"changed": "2026-12-23"
+},
+"Engcon B": {
+"pct": 4.91,
+"date": "2026-12-22",
+"issuer": "engcon AB",
+"prev": 4.83,
+"changed": "2026-12-23"
+},
+"Studsvik": {
+"pct": 2.99,
+"date": "2026-12-22",
+"issuer": "Studsvik AB",
+"prev": 3.1,
+"changed": "2026-12-23"
+},
+"Rvrc": {
+"pct": 3.03,
+"date": "2026-12-22",
+"issuer": "RVRC Group AB",
+"prev": 3.11,
+"changed": "2026-12-23"
+},
+"Enea": {
+"pct": 0.7,
+"date": "2026-12-22",
+"issuer": "Enea Aktiebolag",
+"prev": 0.6,
+"changed": "2026-12-23"
+},
+"Smart Eye": {
+"pct": 3.6,
+"date": "2026-12-22",
+"issuer": "Smart Eye Aktiebolag (publ)",
+"prev": 3.73,
 "changed": "2026-12-23"
 },
 "Powercell Sweden": {
@@ -22109,13 +22185,6 @@
 "date": "2026-12-22",
 "issuer": "Stendörren Fastigheter AB",
 "prev": 0.2,
-"changed": "2026-12-23"
-},
-"Raysearch Laboratories": {
-"pct": 6.65,
-"date": "2026-12-22",
-"issuer": "RaySearch Laboratories AB (publ)",
-"prev": 6.66,
 "changed": "2026-12-23"
 },
 "Embracer B": {
@@ -22314,13 +22383,6 @@
 "prev": 0.31,
 "changed": "2026-12-23"
 },
-"Rvrc": {
-"pct": 3.11,
-"date": "2026-12-22",
-"issuer": "RVRC Group AB",
-"prev": 3.03,
-"changed": "2026-12-23"
-},
 "Thule": {
 "pct": 4.38,
 "date": "2026-12-22",
@@ -22363,13 +22425,6 @@
 "prev": 2.06,
 "changed": "2026-12-23"
 },
-"Studsvik": {
-"pct": 3.1,
-"date": "2026-12-22",
-"issuer": "Studsvik AB",
-"prev": 2.99,
-"changed": "2026-12-23"
-},
 "Plejd": {
 "pct": 2.55,
 "date": "2026-12-22",
@@ -22403,13 +22458,6 @@
 "date": "2026-12-22",
 "issuer": "Röko AB (publ)",
 "prev": 3.68,
-"changed": "2026-12-23"
-},
-"Dynavox": {
-"pct": 6.82,
-"date": "2026-12-22",
-"issuer": "Dynavox Group AB",
-"prev": 6.83,
 "changed": "2026-12-23"
 },
 "Invisio": {
@@ -22636,13 +22684,6 @@
 "prev": 1.95,
 "changed": "2026-12-22"
 },
-"Smart Eye": {
-"pct": 3.73,
-"date": "2026-12-21",
-"issuer": "Smart Eye Aktiebolag (publ)",
-"prev": 3.6,
-"changed": "2026-12-23"
-},
 "Lifco B": {
 "pct": 3.5,
 "date": "2026-12-09",
@@ -22727,20 +22768,6 @@
 "prev": 6.27,
 "changed": "2026-12-22"
 },
-"Xspray Pharma": {
-"pct": 0.64,
-"date": "2026-12-17",
-"issuer": "Xspray Pharma AB (publ)",
-"prev": 0.53,
-"changed": "2026-12-23"
-},
-"Ovzon": {
-"pct": 1.6,
-"date": "2026-12-21",
-"issuer": "Ovzon AB (publ)",
-"prev": 1.51,
-"changed": "2026-12-23"
-},
 "Skanska B": {
 "pct": 2.05,
 "date": "2026-12-21",
@@ -22761,13 +22788,6 @@
 "issuer": "BioGaia AB",
 "prev": 0.49,
 "changed": "2026-12-22"
-},
-"Terranet": {
-"pct": 0.97,
-"date": "2026-12-21",
-"issuer": "Terranet Holding AB",
-"prev": 1.02,
-"changed": "2026-12-23"
 },
 "H&M B": {
 "pct": 4.35,
@@ -22921,13 +22941,6 @@
 "issuer": "Svolder Aktiebolag",
 "prev": 0.58,
 "changed": "2026-12-21"
-},
-"Engcon B": {
-"pct": 4.83,
-"date": "2026-12-17",
-"issuer": "engcon AB",
-"prev": 4.91,
-"changed": "2026-12-23"
 },
 "Scandic Hotels": {
 "pct": 2.62,
@@ -23485,13 +23498,6 @@
 "issuer": "EOLUS VIND AB",
 "prev": 0.76,
 "changed": "2026-12-21"
-},
-"Enea": {
-"pct": 0.6,
-"date": "2026-12-04",
-"issuer": "Enea Aktiebolag",
-"prev": 0.7,
-"changed": "2026-12-23"
 },
 "Saniona": {
 "pct": 0.34,
@@ -24101,6 +24107,86 @@
 }
 },
 "shortChanges": [
+{
+"id": "7b81aa9bbd25",
+"name": "Smart Eye",
+"from": 3.73,
+"to": 3.6,
+"date": "2026-12-22",
+"seen": "2026-12-23T17:51:13Z"
+},
+{
+"id": "58b21e3daba6",
+"name": "Enea",
+"from": 0.6,
+"to": 0.7,
+"date": "2026-12-22",
+"seen": "2026-12-23T17:51:13Z"
+},
+{
+"id": "b88618b931e4",
+"name": "Rvrc",
+"from": 3.11,
+"to": 3.03,
+"date": "2026-12-22",
+"seen": "2026-12-23T17:51:13Z"
+},
+{
+"id": "3eeeed1e4da1",
+"name": "Studsvik",
+"from": 3.1,
+"to": 2.99,
+"date": "2026-12-22",
+"seen": "2026-12-23T17:51:13Z"
+},
+{
+"id": "5e30bc6caacf",
+"name": "Engcon B",
+"from": 4.83,
+"to": 4.91,
+"date": "2026-12-22",
+"seen": "2026-12-23T17:51:13Z"
+},
+{
+"id": "bd255cc4ffb1",
+"name": "Xspray Pharma",
+"from": 0.64,
+"to": 0.53,
+"date": "2026-12-17",
+"seen": "2026-12-23T17:51:13Z"
+},
+{
+"id": "a5c8081ae8d7",
+"name": "Raysearch Laboratories",
+"from": 6.65,
+"to": 6.66,
+"date": "2026-12-22",
+"seen": "2026-12-23T17:51:13Z"
+},
+{
+"id": "356bedef66fe",
+"name": "Ovzon",
+"from": 1.6,
+"to": 1.51,
+"date": "2026-12-22",
+"seen": "2026-12-23T17:51:13Z"
+},
+{
+"id": "7503cb28297c",
+"name": "Dynavox",
+"from": 6.82,
+"to": 6.83,
+"date": "2026-12-22",
+"seen": "2026-12-23T17:51:13Z"
+},
+{
+"id": "d1f25200a764",
+"name": "Terranet",
+"from": 0.97,
+"to": 1.02,
+"date": "2026-12-23",
+"seen": "2026-12-23T17:51:13Z"
+},
 {
 "id": "5b16d1a612c8",
 "name": "Enea",
@@ -26420,86 +26506,6 @@
 "to": 4.54,
 "date": "2026-12-21",
 "seen": "2026-12-22T14:06:19Z"
-},
-{
-"id": "e77952a599d0",
-"name": "Cellavision",
-"from": 0.65,
-"to": 0.55,
-"date": "2026-12-17",
-"seen": "2026-12-22T14:06:19Z"
-},
-{
-"id": "73bda8b1fb6b",
-"name": "Munters",
-"from": 7.51,
-"to": 7.6,
-"date": "2026-12-21",
-"seen": "2026-12-22T14:06:19Z"
-},
-{
-"id": "750fc902875f",
-"name": "Tele2 B",
-"from": 2.27,
-"to": 2.17,
-"date": "2026-12-17",
-"seen": "2026-12-22T13:50:33Z"
-},
-{
-"id": "bf4fcddc4336",
-"name": "New Wave",
-"from": 8.15,
-"to": 8.27,
-"date": "2026-12-21",
-"seen": "2026-12-22T13:50:33Z"
-},
-{
-"id": "a8ba1bc78b99",
-"name": "Mips",
-"from": 9.26,
-"to": 9.07,
-"date": "2026-12-21",
-"seen": "2026-12-22T13:50:33Z"
-},
-{
-"id": "c738e2c59c6c",
-"name": "Gomspace",
-"from": 1.07,
-"to": 0.88,
-"date": "2026-12-02",
-"seen": "2026-12-22T13:50:33Z"
-},
-{
-"id": "875f40a29133",
-"name": "Verisure",
-"from": 1.66,
-"to": 1.63,
-"date": "2026-12-21",
-"seen": "2026-12-22T13:50:33Z"
-},
-{
-"id": "de6aca300380",
-"name": "Boule Diagnostics",
-"from": 1.45,
-"to": 1.56,
-"date": "2026-12-21",
-"seen": "2026-12-22T13:50:33Z"
-},
-{
-"id": "870d2d810dac",
-"name": "Invisio",
-"from": 6.5,
-"to": 6.31,
-"date": "2026-12-21",
-"seen": "2026-12-22T13:50:33Z"
-},
-{
-"id": "ebccf3618dc8",
-"name": "Saab B",
-"from": 1.57,
-"to": 1.47,
-"date": "2026-12-15",
-"seen": "2026-12-22T13:50:33Z"
 }
 ],
 "analystCounts": {
@@ -27109,6 +27115,6 @@
 "sell": 0
 }
 },
-"fiAt": "2026-12-23T17:36:18Z",
+"fiAt": "2026-12-23T17:51:13Z",
 "checked": "2026-12-23T17:00:00Z"
 }
