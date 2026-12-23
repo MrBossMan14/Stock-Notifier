@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-23T05:50:17Z",
+"updated": "2026-12-23T05:55:07Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -7,15 +7,77 @@
 "realtid": "ok 10 from https://www.realtid.se/feed/",
 "affarsvarlden": "HTTPError: HTTP Error 404: Not Found (https://www.affarsvarlden.se/rss)",
 "borsvarlden": "HTTPError: HTTP Error 404: Not Found (https://borsvarlden.com/feed.xml)",
-"gnews-ratings": "HTTPError: HTTP Error 429: Too Many Requests (https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv)",
+"gnews-ratings": "ok 9 from https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-target": "ok 9 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-upgrade": "ok 9 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-cover": "ok 1 from https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-market": "ok 32 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-market": "ok 31 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
-"yahoo": "ok 18"
+"yahoo": "ok 19",
+"fi-insiders": "ok 50",
+"fi-shorts": "ok 328"
 },
 "news": [
+{
+"id": "60f9f679c7a8",
+"title": "USA viktiga bolag - AMD backade 5,8 procent",
+"url": "https://www.placera.se/telegram/usa-viktiga-bolag-amd-backade-5-8-procent-20261223",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-23T05:53:52Z",
+"seen": "2026-12-23T05:55:07Z",
+"companies": [],
+"kind": "news",
+"cause": "Share move",
+"effect": -1,
+"effects": {}
+},
+{
+"id": "10053fc7dd82",
+"title": "Fjärde AP-fonden  minskar sitt ägande i Arjo",
+"url": "https://www.placera.se/telegram/arjo-fjarde-ap-fonden-minskar-sitt-agande-i-arjo-20261223",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-23T05:52:57Z",
+"seen": "2026-12-23T05:55:07Z",
+"companies": [
+"Arjo B"
+],
+"kind": "news",
+"cause": "News",
+"effect": -1,
+"effects": {
+"Arjo B": -1
+}
+},
+{
+"id": "a639d0dc61bf",
+"title": "Nordiska aktier i Nordamerika - Astra Zeneca steg 0,9 procent",
+"url": "https://www.placera.se/telegram/nordiska-aktier-i-nordamerika-astra-zeneca-steg-0-9-procent-20261223",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-23T05:52:25Z",
+"seen": "2026-12-23T05:55:07Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {}
+},
+{
+"id": "aa15711d9bcb",
+"title": "Börser i översikt - Nasdaq Composite index backade 1,1 procent på tisdagen",
+"url": "https://www.placera.se/telegram/borser-i-oversikt-nasdaq-composite-index-backade-1-1-procent-pa-tisdagen-20261223",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-23T05:51:00Z",
+"seen": "2026-12-23T05:55:07Z",
+"companies": [],
+"kind": "news",
+"cause": "Share move",
+"effect": -1,
+"effects": {}
+},
 {
 "id": "a7e198fb2618",
 "title": "Blandad börsutveckling i Asien",
@@ -166,6 +228,24 @@
 "effect": 1,
 "effects": {
 "AddLife B": 1
+}
+},
+{
+"id": "25ca9ad2fcdb",
+"title": "UTÖKAR RIKTAD EMSSION TILL 85 MLN KR",
+"url": "https://www.placera.se/telegram/tagmaster-utokar-riktad-emssion-till-85-mln-kr-20261223",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-23T05:37:42Z",
+"seen": "2026-12-23T05:55:07Z",
+"companies": [
+"Tagmaster"
+],
+"kind": "news",
+"cause": "News",
+"effect": 1,
+"effects": {
+"Tagmaster": 1
 }
 },
 {
@@ -758,6 +838,24 @@
 "cause": "News",
 "effect": 0,
 "effects": {}
+},
+{
+"id": "21280b61bf18",
+"title": "Moderna Is on Track for the Biggest S&P 500 Stock Gain Since Tesla’s 743% Rally in 2020, Says Market Commentator: Here’s What’s Driving It",
+"url": "https://finance.yahoo.com/markets/stocks/articles/moderna-track-biggest-p-500-044214025.html?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-23T04:42:14Z",
+"seen": "2026-12-23T05:55:07Z",
+"companies": [
+"Tesla"
+],
+"kind": "news",
+"cause": "Share move",
+"effect": 1,
+"effects": {
+"Tesla": 1
+}
 },
 {
 "id": "ccbb687af852",
@@ -6729,6 +6827,24 @@
 "effects": {}
 },
 {
+"id": "3625de27ecdc",
+"title": "Hemnet tappar en publik blankare",
+"url": "https://www.placera.se/nyheter/hemnet-tappar-en-publik-blankare-2026-12-22",
+"source": "Placera",
+"sourceId": "placera",
+"time": "2026-12-22T11:27:39Z",
+"seen": "2026-12-23T05:55:07Z",
+"companies": [
+"Hemnet"
+],
+"kind": "news",
+"cause": "Share move",
+"effect": -1,
+"effects": {
+"Hemnet": -1
+}
+},
+{
 "id": "a6d57aaf91cd",
 "title": "NYAB ska bygga och SSAB –  uppdraget värt 1,8 miljarder",
 "url": "https://www.placera.se/nyheter/nyab-ska-bygga-och-ssab-uppdraget-vart-1-8-miljarder-2026-12-22",
@@ -6940,155 +7056,6 @@
 "effects": {
 "Spotify": -1,
 "Alphabet": -1
-}
-},
-{
-"id": "fe941f1f32b6",
-"title": "Stockholmsbörsen mot lugn öppning efter rotation",
-"url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE0xYjZqUjN5aGZYUDY4OE43MjNKZ1Y5T0k5SmpJSVBEUS00VC1leWR3Mk9ZaUlQblFFdm92a0xicEVtelFvREwtcTBRYnV6ZTREZU9CMFVuSjRTcDhFSmd4Vlc4dTVnd0d1MlhTbjZsVkw?oc=5",
-"source": "EFN",
-"sourceId": "gnews-market",
-"time": "2026-12-22T11:13:34Z",
-"seen": "2026-12-22T16:03:19Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {}
-},
-{
-"id": "95d3fe2ecd87",
-"title": "ADDTECH STIGER, MEDIVIR RUSAR, OMXS30 +0,5%",
-"url": "https://www.placera.se/telegram/borsen-addtech-stiger-medivir-rusar-omxs30-0-5-20261222",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-22T11:11:23Z",
-"seen": "2026-12-22T11:32:03Z",
-"companies": [
-"Addtech B",
-"Westpay",
-"Boozt",
-"SKF B",
-"Avtech",
-"AstraZeneca",
-"Purefun Group",
-"Volvo A",
-"ASML HOLDING",
-"Medivir",
-"Viscaria",
-"ASML Holding",
-"MilDef Group"
-],
-"kind": "news",
-"cause": "Share move",
-"effect": 1,
-"effects": {
-"Addtech B": 1,
-"Westpay": 1,
-"Boozt": 1,
-"SKF B": 1,
-"Avtech": 1,
-"AstraZeneca": 1,
-"Purefun Group": 1,
-"Volvo A": 1,
-"ASML HOLDING": 1,
-"Medivir": 1,
-"Viscaria": 1,
-"ASML Holding": 1,
-"MilDef Group": 1
-}
-},
-{
-"id": "8703cab62a31",
-"title": "Oatly säljer verksamheten i Storkina till lokalt konsortium",
-"url": "https://www.placera.se/telegram/oatly-group-oatly-saljer-verksamheten-i-storkina-till-lokalt-konsortium-20261222",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-22T11:10:19Z",
-"seen": "2026-12-22T11:32:03Z",
-"companies": [
-"Oatly Group AB"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Oatly Group AB": 0
-}
-},
-{
-"id": "09867856e699",
-"title": "Morgan Stanley sänker riktkursen för Boliden till 523 kronor (530), upprepar jämvikt",
-"url": "https://www.placera.se/telegram/boliden-morgan-stanley-sanker-riktkursen-for-boliden-till-523-kronor-530-upprepar-jamvikt-bn-20261222",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-22T11:10:18Z",
-"seen": "2026-12-22T11:32:03Z",
-"companies": [
-"Boliden"
-],
-"summary": "Morgan Stanley lowered its Boliden target to 523 kr from 530 kr and still says equal weight. The share is at 442 kr, 18% below the target.",
-"kind": "rating",
-"cause": "Analyst rating",
-"effect": -1,
-"effects": {
-"Boliden": -1
-}
-},
-{
-"id": "e8db146237f3",
-"title": "Boozt och Addtech får köpråd",
-"url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBPdDdOMVBETnJsTHNfMHZOdDBpVTNFcU9PdGpyREVETGtqTzRvTzNtaURGbVhYT29VZGRKLVNUTUdvLUFLWmhlQVVmTVN3dE5sUGhiVTR3?oc=5",
-"source": "EFN",
-"sourceId": "gnews-ratings",
-"time": "2026-12-22T11:08:34Z",
-"seen": "2026-12-22T18:34:46Z",
-"companies": [
-"Boozt",
-"Addtech B"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Boozt": 0,
-"Addtech B": 0
-}
-},
-{
-"id": "ecc349485fc7",
-"title": "This Is Amazon's Secret Weapon for 2027",
-"url": "https://www.fool.com/investing/2026/12/22/this-is-amazon-s-secret-weapon-for-2027/?.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-22T11:08:01Z",
-"seen": "2026-12-22T11:32:03Z",
-"companies": [
-"Amazon"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Amazon": 0
-}
-},
-{
-"id": "376bbccf525d",
-"title": "LG Electronics broadens Google automotive software partnership",
-"url": "https://www.just-auto.com/news/lg-electronics-google-automotive-software-partnership/?.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-22T11:07:05Z",
-"seen": "2026-12-22T11:32:03Z",
-"companies": [
-"Alphabet"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Alphabet": 0
 }
 }
 ],
@@ -27397,6 +27364,6 @@
 "sell": 0
 }
 },
-"fiAt": "2026-12-23T05:40:23Z",
+"fiAt": "2026-12-23T05:55:07Z",
 "checked": "2026-12-23T05:00:00Z"
 }
