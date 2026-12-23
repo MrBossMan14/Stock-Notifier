@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-23T21:39:50Z",
+"updated": "2026-12-23T22:04:38Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -9,13 +9,69 @@
 "borsvarlden": "HTTPError: HTTP Error 404: Not Found (https://borsvarlden.com/feed.xml)",
 "gnews-ratings": "ok 8 from https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-target": "ok 8 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-upgrade": "ok 9 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-upgrade": "ok 8 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-cover": "ok 1 from https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-market": "ok 31 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-market": "ok 32 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
-"yahoo": "ok 20"
+"yahoo": "ok 20",
+"fi-insiders": "ok 50",
+"fi-shorts": "ok 327"
 },
 "news": [
+{
+"id": "969cfa57bc20",
+"title": "‘Big Short’ Investor Michael Burry Goes Long AVGO After Quick NVDA Exit: Says Broadcom Is ‘A Natural Winner’ As Nvidia Reign Fades",
+"url": "https://stocktwits.com/news-articles/markets/equity/big-short-investor-michael-burry-goes-long-avgo-after-quick-nvda-exit-says-broadcom-is-a-natural-winner-as-nvidia-reign-fades/cNdK6QjRa7c?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-23T21:51:38Z",
+"seen": "2026-12-23T22:04:38Z",
+"companies": [
+"Nvidia"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Nvidia": 0
+}
+},
+{
+"id": "4493daf230bb",
+"title": "Anthropic or Nvidia: Which AI Stock Wins in 2027?",
+"url": "https://www.fool.com/investing/2026/12/23/anthropic-or-nvidia-which-ai-stock-wins-in-2027/?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-23T21:50:02Z",
+"seen": "2026-12-23T22:04:38Z",
+"companies": [
+"Nvidia"
+],
+"kind": "news",
+"cause": "News",
+"effect": 1,
+"effects": {
+"Nvidia": 1
+}
+},
+{
+"id": "4fa1cef4c38c",
+"title": "Tesla delivers its first Cybercab to a private owner",
+"url": "https://finance.yahoo.com/video/tesla-delivers-its-first-cybercab-to-a-private-owner-214717308.html?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-23T21:47:17Z",
+"seen": "2026-12-23T22:04:38Z",
+"companies": [
+"Tesla"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Tesla": 0
+}
+},
 {
 "id": "a0ec935e290d",
 "title": "Prediction: Here's What a $1,000 Investment in Amazon Could Be Worth by 2036",
@@ -6844,76 +6900,6 @@
 "effects": {
 "Pricer": 1
 }
-},
-{
-"id": "667aac8a8639",
-"title": "BRED UPPGÅNG, UPPGÅNGSSVIT INLEDDE DAG 5, OMXS30 +1,0%",
-"url": "https://www.placera.se/telegram/borsen-bred-uppgang-uppgangssvit-inledde-dag-5-omxs30-1-0-20261223",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-23T08:43:54Z",
-"seen": "2026-12-23T09:00:19Z",
-"companies": [
-"Sandvik",
-"BioInvent",
-"Medivir",
-"Viscaria",
-"Munters",
-"Cloetta B",
-"Volvo A",
-"SCA B",
-"Nibe B",
-"Bravida"
-],
-"kind": "news",
-"cause": "News",
-"effect": 1,
-"effects": {
-"Sandvik": 1,
-"BioInvent": 1,
-"Medivir": 1,
-"Viscaria": 1,
-"Munters": 1,
-"Cloetta B": 1,
-"Volvo A": 1,
-"SCA B": 1,
-"Nibe B": 1,
-"Bravida": 1
-}
-},
-{
-"id": "a14e4623d609",
-"title": "Danske Bank: Oklar väg framåt för Hansa Biopharma",
-"url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5IZFdiQzRIMTR4bGp5Zm05aW4yeGFGME1HbXVBTHNEVFo3RnRoVTNzVmpuSlY0Y0Q0cFZFMlBQRnZDWDFsYzc1ak5xUlBBRklPanJteThQZWo0VG1KMTJUUEV0YnJ5dDVJYVh4STdnSFo?oc=5",
-"source": "EFN",
-"sourceId": "gnews-market",
-"time": "2026-12-23T08:43:47Z",
-"seen": "2026-12-23T08:45:12Z",
-"companies": [
-"Hansa Biopharma",
-"Danske Bank"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Hansa Biopharma": 0,
-"Danske Bank": 0
-}
-},
-{
-"id": "64204f6cfe33",
-"title": "Stockholmsbörsen steg fjärde dagen i rad",
-"url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5Nc2RQQmxMNmU4clllWjk1TDNIZklJeV91MjRvV0dnTjhQbzRLeUdxdjc5SExLN1BHNjg5RFhNSXlMSkpwQ2RyX2VFR0w1Y1AxcHZKbWktWkVNVWpfelJGODVwdEpCal8w?oc=5",
-"source": "EFN",
-"sourceId": "gnews-market",
-"time": "2026-12-23T08:43:17Z",
-"seen": "2026-12-23T11:47:42Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {}
 }
 ],
 "ratings": [
@@ -21904,6 +21890,13 @@
 }
 ],
 "shorts": {
+"Bonesupport": {
+"pct": 3.69,
+"date": "2026-12-23",
+"issuer": "BONESUPPORT HOLDING AB",
+"prev": 3.57,
+"changed": "2026-12-23"
+},
 "Enea": {
 "pct": 0.81,
 "date": "2026-12-23",
@@ -22504,13 +22497,6 @@
 "date": "2026-12-21",
 "issuer": "Sdiptech AB (publ)",
 "prev": 0.79,
-"changed": "2026-12-22"
-},
-"Bonesupport": {
-"pct": 3.57,
-"date": "2026-12-21",
-"issuer": "BONESUPPORT HOLDING AB",
-"prev": 3.67,
 "changed": "2026-12-22"
 },
 "Neobo Fastigheter": {
@@ -24083,6 +24069,14 @@
 }
 },
 "shortChanges": [
+{
+"id": "8789d4731962",
+"name": "Bonesupport",
+"from": 3.57,
+"to": 3.69,
+"date": "2026-12-23",
+"seen": "2026-12-23T22:04:38Z"
+},
 {
 "id": "4c3cb080ebdc",
 "name": "Enea",
@@ -26474,14 +26468,6 @@
 "to": 3.9,
 "date": "2026-12-21",
 "seen": "2026-12-22T14:06:19Z"
-},
-{
-"id": "523490cda2b1",
-"name": "Thule",
-"from": 4.46,
-"to": 4.27,
-"date": "2026-12-16",
-"seen": "2026-12-22T14:06:19Z"
 }
 ],
 "analystCounts": {
@@ -27091,6 +27077,6 @@
 "sell": 0
 }
 },
-"fiAt": "2026-12-23T21:29:54Z",
-"checked": "2026-12-23T21:00:00Z"
+"fiAt": "2026-12-23T22:04:38Z",
+"checked": "2026-12-23T22:00:00Z"
 }
