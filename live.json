@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-23T20:58:22Z",
+"updated": "2026-12-23T21:10:08Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -9,15 +9,67 @@
 "borsvarlden": "HTTPError: HTTP Error 404: Not Found (https://borsvarlden.com/feed.xml)",
 "gnews-ratings": "ok 9 from https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-target": "ok 8 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-upgrade": "ok 8 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-upgrade": "ok 9 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-cover": "ok 1 from https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-market": "ok 29 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-market": "ok 32 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
-"yahoo": "ok 19",
-"fi-insiders": "ok 50",
-"fi-shorts": "ok 327"
+"yahoo": "ok 19"
 },
 "news": [
+{
+"id": "959f4059a1fb",
+"title": "Freedom Holding Corp. Details Planned $400 Million NVIDIA Equipment Order and AI Infrastructure in Kazakhstan",
+"url": "https://finance.yahoo.com/technology/ai/articles/freedom-holding-corp-details-planned-210600811.html?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-23T21:06:00Z",
+"seen": "2026-12-23T21:10:08Z",
+"companies": [
+"Nvidia"
+],
+"kind": "news",
+"cause": "New order",
+"effect": 1,
+"effects": {
+"Nvidia": 1
+}
+},
+{
+"id": "4bfc81be1cbf",
+"title": "AAPL Stock: Veteran Bank Sees Apple Selling 10 Million iPhone Duos",
+"url": "https://finance.yahoo.com/markets/stocks/articles/aapl-stock-veteran-bank-sees-205515286.html?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-23T20:55:15Z",
+"seen": "2026-12-23T21:10:08Z",
+"companies": [
+"Apple"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Apple": 0
+}
+},
+{
+"id": "69c4b7828744",
+"title": "Tesla delivers first Cybercab to private buyer",
+"url": "https://finance.yahoo.com/technology/articles/tesla-delivers-first-cybercab-private-204714439.html?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-23T20:47:14Z",
+"seen": "2026-12-23T21:10:08Z",
+"companies": [
+"Tesla"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Tesla": 0
+}
+},
 {
 "id": "39a9521a7165",
 "title": "MUFG SER AMERIKANSK TVÅÅRSRÄNTA PÅ 3,75% VID SLUTET AV 2027",
@@ -6915,64 +6967,6 @@
 "effects": {
 "Uber": 0,
 "Uber Technologies": 0
-}
-},
-{
-"id": "f747c4272fa7",
-"title": "Delphi Global minskade 1,24 procent i november - minskade i Nvidia och tog in TSMC",
-"url": "https://www.placera.se/telegram/delphi-global-a-delphi-global-minskade-1-24-procent-i-november-minskade-i-nvidia-och-tog-in-tsmc-20261223",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-23T08:31:00Z",
-"seen": "2026-12-23T08:45:12Z",
-"companies": [
-"Nvidia",
-"TSMC",
-"Delphi Global A"
-],
-"kind": "news",
-"cause": "News",
-"effect": -1,
-"effects": {
-"Nvidia": -1,
-"TSMC": -1,
-"Delphi Global A": -1
-}
-},
-{
-"id": "fd889d1c0383",
-"title": "SEB flaggar ned i Qliro",
-"url": "https://www.placera.se/telegram/qliro-seb-flaggar-ned-i-qliro-20261223",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-23T08:28:49Z",
-"seen": "2026-12-23T08:45:12Z",
-"companies": [
-"Qliro"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Qliro": 0
-}
-},
-{
-"id": "7a8dd3a9cbee",
-"title": "Gerteric lyfte Nibe – och glömde aldrig Markaryd",
-"url": "https://www.placera.se/kronika/gerteric-lyfte-nibe-och-glomde-aldrig-markaryd-2026-12-23",
-"source": "Placera",
-"sourceId": "placera",
-"time": "2026-12-23T08:28:30Z",
-"seen": "2026-12-23T08:45:12Z",
-"companies": [
-"Nibe B"
-],
-"kind": "news",
-"cause": "News",
-"effect": 1,
-"effects": {
-"Nibe B": 1
 }
 }
 ],
@@ -27152,5 +27146,5 @@
 }
 },
 "fiAt": "2026-12-23T20:58:22Z",
-"checked": "2026-12-23T20:00:00Z"
+"checked": "2026-12-23T21:00:00Z"
 }
