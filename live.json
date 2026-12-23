@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-22T23:46:09Z",
+"updated": "2026-12-23T00:01:01Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -11,13 +11,31 @@
 "gnews-target": "ok 8 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-upgrade": "ok 10 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-cover": "ok 1 from https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-market": "ok 32 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-market": "HTTPError: HTTP Error 429: Too Many Requests (https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv)",
 "placera-wire": "ok 50 from page",
 "yahoo": "ok 17",
 "fi-insiders": "ok 50",
 "fi-shorts": "ok 328"
 },
 "news": [
+{
+"id": "4efb15c9ce7a",
+"title": "What Makes Meta Platforms (META) One of the World’s 10 Most Valuable Companies?",
+"url": "https://finance.yahoo.com/markets/stocks/articles/makes-meta-platforms-meta-one-234503162.html?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-22T23:45:03Z",
+"seen": "2026-12-23T00:01:01Z",
+"companies": [
+"Meta"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Meta": 0
+}
+},
 {
 "id": "f6f29a37ca02",
 "title": "Europas tio bästa nyårsfester – en ligger 40 minuter från Malmö",
@@ -7042,24 +7060,6 @@
 "effects": {
 "Synsam": -1
 }
-},
-{
-"id": "e5974840d335",
-"title": "INTC, NVDA Stocks In Focus: Nvidia’s China Setback Reportedly Opens A $20B Door For Intel",
-"url": "https://stocktwits.com/news-articles/markets/equity/intc-nvda-stocks-in-focus-nvidia-china-setback-opens-20-billion-door-for-intel/cNdh9X2Ra4g?.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-22T09:27:25Z",
-"seen": "2026-12-22T09:40:44Z",
-"companies": [
-"Nvidia"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Nvidia": 0
-}
 }
 ],
 "ratings": [
@@ -10214,18 +10214,6 @@
 "name": "Nordnet",
 "date": "2026-12-22",
 "time": "2026-12-22T00:02:52Z",
-"why": "fewer than 2 banks say buy in the last 2 weeks"
-},
-{
-"name": "NCAB Group",
-"date": "2026-12-19",
-"time": "2026-12-19T00:00:07Z",
-"why": "fewer than 2 banks say buy in the last 2 weeks"
-},
-{
-"name": "Clas Ohlson B",
-"date": "2026-12-19",
-"time": "2026-12-19T00:00:07Z",
 "why": "fewer than 2 banks say buy in the last 2 weeks"
 }
 ],
@@ -22109,126 +22097,6 @@
 "status": "",
 "url": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Rapportsammanst%C3%A4llning/Index/A004E423-1?s%C3%B6kfunktion=Insyn",
 "name": "Orexo"
-},
-{
-"id": "A004E4131",
-"published": "2026-12-08",
-"company": "Nodebis Applications AB (publ)",
-"person": "Lars Save",
-"role": "chair",
-"related": false,
-"kind": "Förvärv",
-"action": "bought",
-"instrument": "Nodebis Applications",
-"type": "Aktie",
-"date": "2026-12-08",
-"volume": 7000.0,
-"price": 24.93,
-"currency": "SEK",
-"amount": 174510,
-"status": "",
-"url": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Rapportsammanst%C3%A4llning/Index/A004E413-1?s%C3%B6kfunktion=Insyn",
-"name": "Nodebis Applications"
-},
-{
-"id": "A004E4021",
-"published": "2026-12-08",
-"company": "RugVista Group AB (publ)",
-"person": "Martin Benckert",
-"role": "chair",
-"related": true,
-"kind": "Förvärv",
-"action": "bought",
-"instrument": "RugVista Group AB",
-"type": "Aktie",
-"date": "2026-12-08",
-"volume": 60000.0,
-"price": 85.0,
-"currency": "SEK",
-"amount": 5100000,
-"status": "",
-"url": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Rapportsammanst%C3%A4llning/Index/A004E402-1?s%C3%B6kfunktion=Insyn",
-"name": "Rugvista"
-},
-{
-"id": "A004E4041",
-"published": "2026-12-08",
-"company": "Swedbank AB",
-"person": "Rasmus Roos",
-"role": "board member",
-"related": true,
-"kind": "Teckning",
-"action": "subscribed for",
-"instrument": "Ränteswapavtal",
-"type": "Swap",
-"date": "2026-12-08",
-"volume": 120000000.0,
-"price": 120000000.0,
-"currency": "SEK",
-"amount": 14400000000000000,
-"status": "",
-"url": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Rapportsammanst%C3%A4llning/Index/A004E404-1?s%C3%B6kfunktion=Insyn",
-"name": "Swedbank A"
-},
-{
-"id": "A004E4051",
-"published": "2026-12-08",
-"company": "Moberg Pharma AB (publ)",
-"person": "Richard Ding",
-"role": "board member",
-"related": false,
-"kind": "Förvärv",
-"action": "bought",
-"instrument": "Moberg Pharma AB (publ)",
-"type": "Aktie",
-"date": "2026-12-08",
-"volume": 1000.0,
-"price": 9.2,
-"currency": "SEK",
-"amount": 9200,
-"status": "",
-"url": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Rapportsammanst%C3%A4llning/Index/A004E405-1?s%C3%B6kfunktion=Insyn",
-"name": "Moberg Pharma"
-},
-{
-"id": "A004E4061",
-"published": "2026-12-08",
-"company": "Nolato AB",
-"person": "Rickard Dahlgren",
-"role": "insider",
-"related": false,
-"kind": "Tilldelning",
-"action": "was given",
-"instrument": "NOLA B",
-"type": "Teckningsoption",
-"date": "2026-12-08",
-"volume": 70000.0,
-"price": 4.49,
-"currency": "SEK",
-"amount": 314300,
-"status": "",
-"url": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Rapportsammanst%C3%A4llning/Index/A004E406-1?s%C3%B6kfunktion=Insyn",
-"name": "Nolato"
-},
-{
-"id": "A004E4071",
-"published": "2026-12-08",
-"company": "Nolato AB",
-"person": "Anders Björklund",
-"role": "CEO",
-"related": false,
-"kind": "Tilldelning",
-"action": "was given",
-"instrument": "NOLA B",
-"type": "Teckningsoption",
-"date": "2026-12-08",
-"volume": 250000.0,
-"price": 4.49,
-"currency": "SEK",
-"amount": 1122500,
-"status": "",
-"url": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Rapportsammanst%C3%A4llning/Index/A004E407-1?s%C3%B6kfunktion=Insyn",
-"name": "Nolato"
 }
 ],
 "shorts": {
@@ -26796,30 +26664,20 @@
 }
 ],
 "analystCounts": {
-"Asker Healthcare": {
-"buy": 1,
-"hold": 0,
-"sell": 0
-},
-"Skistar B": {
-"buy": 1,
-"hold": 0,
-"sell": 0
-},
 "Indutrade": {
 "buy": 0,
-"hold": 3,
+"hold": 2,
 "sell": 0
 },
 "Hexagon B": {
 "buy": 0,
-"hold": 4,
+"hold": 3,
 "sell": 0
 },
 "H&M B": {
 "buy": 0,
 "hold": 0,
-"sell": 2
+"sell": 1
 },
 "NCAB Group": {
 "buy": 1,
@@ -26828,7 +26686,7 @@
 },
 "Verisure": {
 "buy": 1,
-"hold": 1,
+"hold": 0,
 "sell": 0
 },
 "Handelsbanken A": {
@@ -26892,7 +26750,7 @@
 "sell": 0
 },
 "Spotify": {
-"buy": 1,
+"buy": 0,
 "hold": 1,
 "sell": 0
 },
@@ -26949,11 +26807,6 @@
 "Boozt": {
 "buy": 1,
 "hold": 0,
-"sell": 0
-},
-"Saab B": {
-"buy": 0,
-"hold": 1,
 "sell": 0
 },
 "Trelleborg B": {
@@ -27422,6 +27275,6 @@
 "sell": 0
 }
 },
-"fiAt": "2026-12-22T23:46:09Z",
-"checked": "2026-12-22T23:00:00Z"
+"fiAt": "2026-12-23T00:01:01Z",
+"checked": "2026-12-23T00:00:00Z"
 }
