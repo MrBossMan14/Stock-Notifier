@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-23T07:10:19Z",
+"updated": "2026-12-23T07:15:11Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -11,11 +11,63 @@
 "gnews-target": "ok 9 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-upgrade": "ok 9 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-cover": "ok 1 from https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-market": "ok 31 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-market": "ok 29 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
-"yahoo": "ok 20"
+"yahoo": "ok 20",
+"fi-insiders": "ok 50",
+"fi-shorts": "ok 328"
 },
 "news": [
+{
+"id": "24f84d7d7143",
+"title": "Skanska får order för reningsverk i Malmö",
+"url": "https://www.placera.se/nyheter/skanska-far-order-for-reningsverk-i-malmo-2026-12-23",
+"source": "Placera",
+"sourceId": "placera",
+"time": "2026-12-23T07:11:34Z",
+"seen": "2026-12-23T07:15:11Z",
+"companies": [
+"Skanska B"
+],
+"kind": "news",
+"cause": "New order",
+"effect": 1,
+"effects": {
+"Skanska B": 1
+}
+},
+{
+"id": "85accacfcfbc",
+"title": "Peab får vägorder värd 327 miljoner",
+"url": "https://www.placera.se/nyheter/peab-far-vagorder-vard-327-miljoner-2026-12-23",
+"source": "Placera",
+"sourceId": "placera",
+"time": "2026-12-23T07:10:58Z",
+"seen": "2026-12-23T07:15:11Z",
+"companies": [
+"Peab B"
+],
+"kind": "news",
+"cause": "New order",
+"effect": 1,
+"effects": {
+"Peab B": 1
+}
+},
+{
+"id": "dc2e47f1a715",
+"title": "Sänkt råd för godisbolaget – Här är onsdagens aktierekar",
+"url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQOVVWOGh0TWptbi1vSDRIcG5GeklJLVRVWUxFLVJZSElfenNGNkNXZURDbVBzRU1SaGdpd3h4T25XUHpCMmhuQnJ0b1BEaEpGWkJxOEhvUEtQQmtPYXRxcDJYVmpZOVlfMXdvVE1XQUJVLS1Cb25QX1R2TzFacldRdVF2NHI?oc=5",
+"source": "Dagens industri",
+"sourceId": "gnews-ratings",
+"time": "2026-12-23T07:10:51Z",
+"seen": "2026-12-23T07:15:11Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": -1,
+"effects": {}
+},
 {
 "id": "d0e7ae862f19",
 "title": "Stockholm mot förlängd plussvit – viktigaste nyheterna i dag",
@@ -6886,54 +6938,6 @@
 "kind": "news",
 "cause": "Share move",
 "effect": 1,
-"effects": {}
-},
-{
-"id": "1ad60e75a887",
-"title": "Nvidia, Amazon and Anthropic Are All Hiring Their Own Energy Traders Now",
-"url": "https://247wallst.com/investing/2026/12/22/nvidia-amazon-and-anthropic-are-all-hiring-their-own-energy-traders-now/?.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-22T13:07:47Z",
-"seen": "2026-12-22T13:50:33Z",
-"companies": [
-"Nvidia",
-"Amazon"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Nvidia": 0,
-"Amazon": 0
-}
-},
-{
-"id": "a8db552341f7",
-"title": "Amerikanska förhandeln: Gilead Sciences stiger mest bland S&P 500-aktierna",
-"url": "https://www.placera.se/telegram/amerikanska-forhandeln-gilead-sciences-stiger-mest-bland-s-p-500-aktierna-20261222",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-22T13:06:40Z",
-"seen": "2026-12-22T13:11:13Z",
-"companies": [],
-"kind": "news",
-"cause": "Share move",
-"effect": 1,
-"effects": {}
-},
-{
-"id": "061f2c5cf31e",
-"title": "Baltic Dry Index steg med 0,8 procent på tisdagen",
-"url": "https://www.placera.se/telegram/baltic-dry-index-steg-med-0-8-procent-pa-tisdagen-20261222",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-22T13:05:18Z",
-"seen": "2026-12-22T13:11:13Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": 0,
 "effects": {}
 }
 ],
@@ -27257,6 +27261,6 @@
 "sell": 0
 }
 },
-"fiAt": "2026-12-23T07:00:21Z",
+"fiAt": "2026-12-23T07:15:11Z",
 "checked": "2026-12-23T07:00:00Z"
 }
