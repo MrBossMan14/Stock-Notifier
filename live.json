@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-23T00:01:01Z",
+"updated": "2026-12-23T00:33:11Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -11,9 +11,9 @@
 "gnews-target": "ok 8 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-upgrade": "ok 10 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-cover": "ok 1 from https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-market": "HTTPError: HTTP Error 429: Too Many Requests (https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv)",
+"gnews-market": "ok 34 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
-"yahoo": "ok 17",
+"yahoo": "HTTPError: HTTP Error 500: Internal Server Error",
 "fi-insiders": "ok 50",
 "fi-shorts": "ok 328"
 },
@@ -139,6 +139,20 @@
 "effects": {
 "Amazon": 0
 }
+},
+{
+"id": "dd3a35627166",
+"title": "Stockholmsbörsen klättrar – Fagerhult vänder ner",
+"url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5CSW1KaU5pLXhnSHhad0JDZWVvY0ZTdWxiRnNudGF4dE1oVHRxTHQ4QXVZYzFzbXkzeHduci0wTXQwcng2bHh4cEl2M2VxT3NHREMweU1POU5EVVk?oc=5",
+"source": "EFN",
+"sourceId": "gnews-market",
+"time": "2026-12-22T22:06:11Z",
+"seen": "2026-12-23T00:33:11Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {}
 },
 {
 "id": "4312345a0682",
@@ -7041,24 +7055,6 @@
 "effect": 0,
 "effects": {
 "Amazon": 0
-}
-},
-{
-"id": "b527baff9f54",
-"title": "Carnegie Fonder minskar sitt ägande Synsam till knappt 5 procent",
-"url": "https://www.placera.se/telegram/synsam-carnegie-fonder-minskar-sitt-agande-synsam-till-knappt-5-procent-20261222",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-22T09:27:32Z",
-"seen": "2026-12-22T09:40:44Z",
-"companies": [
-"Synsam"
-],
-"kind": "news",
-"cause": "News",
-"effect": -1,
-"effects": {
-"Synsam": -1
 }
 }
 ],
@@ -27275,6 +27271,6 @@
 "sell": 0
 }
 },
-"fiAt": "2026-12-23T00:01:01Z",
+"fiAt": "2026-12-23T00:33:11Z",
 "checked": "2026-12-23T00:00:00Z"
 }
