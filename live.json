@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-23T13:06:57Z",
+"updated": "2026-12-23T13:11:51Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -9,13 +9,29 @@
 "borsvarlden": "HTTPError: HTTP Error 404: Not Found (https://borsvarlden.com/feed.xml)",
 "gnews-ratings": "ok 9 from https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-target": "ok 8 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-upgrade": "ok 9 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-upgrade": "HTTPError: HTTP Error 429: Too Many Requests (https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv)",
 "gnews-cover": "ok 1 from https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-market": "ok 34 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-market": "ok 33 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
-"yahoo": "ok 19"
+"yahoo": "ok 19",
+"fi-insiders": "TimeoutError: The read operation timed out",
+"fi-shorts": "ok 328"
 },
 "news": [
+{
+"id": "c9560d44193e",
+"title": "Baltic Dry Index backade med 0,55 procent på onsdagen",
+"url": "https://www.placera.se/telegram/baltic-dry-index-backade-med-0-55-procent-pa-onsdagen-20261223",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-23T13:06:19Z",
+"seen": "2026-12-23T13:11:51Z",
+"companies": [],
+"kind": "news",
+"cause": "Share move",
+"effect": -1,
+"effects": {}
+},
 {
 "id": "e4cdbcbf7ac2",
 "title": "Byggloven i USA reviderades upp till -6,4 procent i månadstakt i november, från preliminära -8,2",
@@ -78,6 +94,42 @@
 "effect": 0,
 "effects": {
 "Photocat": 0
+}
+},
+{
+"id": "d3f315750f87",
+"title": "Tesla Has Never Delivered 500,000 Cars in a Quarter. Is That About to Change?",
+"url": "https://www.benzinga.com/markets/prediction-markets/26/12/64399707/tesla-q4-deliveries-500000?utm_source=yahooFinance&utm_campaign=partner_feed&utm_medium=referral&.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-23T12:59:05Z",
+"seen": "2026-12-23T13:11:51Z",
+"companies": [
+"Tesla"
+],
+"kind": "news",
+"cause": "Quarterly report",
+"effect": 0,
+"effects": {
+"Tesla": 0
+}
+},
+{
+"id": "29346e9c16a1",
+"title": "Övertecknad emission banar väg för BioInvents avgörande år",
+"url": "https://www.placera.se/telegram/bioinvent-international-overtecknad-emission-banar-vag-for-bioinvents-avgorande-ar-20261223",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-23T12:56:20Z",
+"seen": "2026-12-23T13:11:51Z",
+"companies": [
+"BioInvent"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"BioInvent": 0
 }
 },
 {
@@ -4826,7 +4878,7 @@
 "Handelsbanken A",
 "Cloetta B"
 ],
-"summary": "Handelsbanken cut Cloetta to hold (from buy), target 67 kr. The share is at 60.5 kr, 11% below the target.",
+"summary": "Handelsbanken cut Cloetta to hold (from buy), target 67 kr. The share is at 60.3 kr, 11% below the target.",
 "kind": "rating",
 "cause": "Analyst rating",
 "effect": -1,
@@ -6695,56 +6747,6 @@
 "effects": {
 "Tesla": 0
 }
-},
-{
-"id": "ecdf65e07db4",
-"title": "Moderna Stock’s 745% Surge Beats Tesla’s Historic 2020 Rally — Here’s How One Strategist Is Playing MRNA Into 2027",
-"url": "https://stocktwits.com/news-articles/markets/equity/moderna-stock-s-745-surge-beats-tesla-s-historic-2020-rally-here-s-how-one-strategist-is-playing-mrna-into-2027/cNdK7WaRaIV?.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-23T03:46:42Z",
-"seen": "2026-12-23T04:04:44Z",
-"companies": [
-"Tesla"
-],
-"kind": "news",
-"cause": "Share move",
-"effect": 1,
-"effects": {
-"Tesla": 1
-}
-},
-{
-"id": "ab8f14c8a5f9",
-"title": "'Unduly Burdensome Regulation': White House Orders Agencies to Police AI Using Existing Laws as Microsoft, OpenAI, Anthropic Seek Tougher Rules",
-"url": "https://finance.yahoo.com/technology/ai/articles/unduly-burdensome-regulation-white-house-031038508.html?.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-23T03:10:38Z",
-"seen": "2026-12-23T04:42:07Z",
-"companies": [
-"Microsoft"
-],
-"kind": "news",
-"cause": "New order",
-"effect": 1,
-"effects": {
-"Microsoft": 1
-}
-},
-{
-"id": "bb1c33c261be",
-"title": "Grön och grann julbörs – lyft i gruvbolaget",
-"url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPY19uT1dqMXIwVWlLbUFXWlkwMXc1YW1HQUowd2w0ZG9WV2NrRTJ1TjJ5VHBWWkZzM2xxZ2ppWVkwMFJPdFpLNFVBVHRld2VnSnlXZjlwV2h2RGdCSGpfUzJTY0FCQ281UFFXZmFaakQ0QllZY1liT0EzUV9za3FBb291dlktRDFlTkpGRjFBWGp5dnY1WnBrcnFYMlJ3enM?oc=5",
-"source": "Privata Affärer",
-"sourceId": "gnews-market",
-"time": "2026-12-23T03:07:00Z",
-"seen": "2026-12-23T12:41:05Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {}
 }
 ],
 "ratings": [
@@ -6834,7 +6836,7 @@
 "rating": "downgrade",
 "target": "67 kr",
 "date": "2026-12-23",
-"summary": "Handelsbanken cut Cloetta to hold (from buy), target 67 kr. The share is at 60.5 kr, 11% below the target.",
+"summary": "Handelsbanken cut Cloetta to hold (from buy), target 67 kr. The share is at 60.3 kr, 11% below the target.",
 "source": "Placera (Finwire)",
 "url": "https://www.placera.se/telegram/cloetta-handelsbanken-sanker-cloetta-till-behall-kop-upprepar-riktkurs-67-kronor-20261223"
 },
@@ -9519,10 +9521,10 @@
 ],
 "since": "2026-12-22",
 "expires": "2027-01-04",
-"price": 355.2,
+"price": 355.4,
 "currency": "SEK",
 "avgTarget": 398.5,
-"upside": 12.2
+"upside": 12.1
 },
 {
 "name": "Airbnb",
@@ -9547,7 +9549,7 @@
 ],
 "since": "2026-12-17",
 "expires": "2026-12-29",
-"price": 401.2,
+"price": 401.5,
 "currency": "SEK",
 "avgTarget": 453.5,
 "upside": 13.0
@@ -9561,7 +9563,7 @@
 ],
 "since": "2026-12-16",
 "expires": "2026-12-24",
-"price": 1856.5,
+"price": 1860.5,
 "currency": "SEK"
 },
 {
@@ -9589,10 +9591,10 @@
 ],
 "since": "2026-12-15",
 "expires": "2026-12-29",
-"price": 178.3,
+"price": 178.4,
 "currency": "SEK",
 "avgTarget": 196.67,
-"upside": 10.3
+"upside": 10.2
 },
 {
 "name": "Carlsberg B",
@@ -9603,10 +9605,10 @@
 ],
 "since": "2026-12-23",
 "expires": "2026-12-28",
-"price": 1030.0,
+"price": 1029.0,
 "currency": "DKK",
 "avgTarget": 1385.0,
-"upside": 34.5
+"upside": 34.6
 },
 {
 "name": "HMS Networks",
@@ -9627,10 +9629,10 @@
 ],
 "since": "2026-12-18",
 "expires": "2027-01-01",
-"price": 46.78,
+"price": 46.9,
 "currency": "SEK",
 "avgTarget": 50.5,
-"upside": 8.0
+"upside": 7.7
 },
 {
 "name": "Roblox",
@@ -9656,10 +9658,10 @@
 ],
 "since": "2026-12-17",
 "expires": "2026-12-31",
-"price": 95.24,
+"price": 95.2,
 "currency": "SEK",
 "avgTarget": 125.67,
-"upside": 31.9
+"upside": 32.0
 },
 {
 "name": "Sandvik",
@@ -9670,7 +9672,7 @@
 ],
 "since": "2026-12-17",
 "expires": "2026-12-29",
-"price": 350.9,
+"price": 350.8,
 "currency": "SEK",
 "avgTarget": 422.5,
 "upside": 20.4
@@ -9684,10 +9686,10 @@
 ],
 "since": "2026-12-18",
 "expires": "2026-12-30",
-"price": 398.4,
+"price": 397.8,
 "currency": "SEK",
 "avgTarget": 467.5,
-"upside": 17.3
+"upside": 17.5
 },
 {
 "name": "Systemair",
@@ -21735,6 +21737,13 @@
 }
 ],
 "shorts": {
+"Alleima": {
+"pct": 2.1,
+"date": "2026-12-22",
+"issuer": "Alleima AB",
+"prev": 2.12,
+"changed": "2026-12-23"
+},
 "Studsvik": {
 "pct": 2.99,
 "date": "2026-12-22",
@@ -21756,11 +21765,53 @@
 "prev": 0.6,
 "changed": "2026-12-23"
 },
+"Powercell Sweden": {
+"pct": 4.23,
+"date": "2026-12-22",
+"issuer": "Powercell Sweden AB (publ)",
+"prev": 4.38,
+"changed": "2026-12-23"
+},
+"Grangex": {
+"pct": 2.52,
+"date": "2026-12-22",
+"issuer": "GRANGEX AB (publ)",
+"prev": 2.62,
+"changed": "2026-12-23"
+},
+"Cheffelo": {
+"pct": 0.76,
+"date": "2026-12-22",
+"issuer": "Cheffelo AB (publ)",
+"prev": 0.87,
+"changed": "2026-12-23"
+},
+"Sivers Semiconductors": {
+"pct": 9.79,
+"date": "2026-12-22",
+"issuer": "Sivers Semiconductors AB",
+"prev": 9.86,
+"changed": "2026-12-23"
+},
 "Handelsbanken A": {
 "pct": 3.62,
 "date": "2026-12-22",
 "issuer": "Svenska Handelsbanken AB",
 "prev": 3.51,
+"changed": "2026-12-23"
+},
+"AAK": {
+"pct": 7.38,
+"date": "2026-12-16",
+"issuer": "AAK AB (publ)",
+"prev": 7.59,
+"changed": "2026-12-23"
+},
+"Elekta B": {
+"pct": 14.9,
+"date": "2026-12-22",
+"issuer": "Elekta AB (publ)",
+"prev": 14.96,
 "changed": "2026-12-23"
 },
 "Storytel B": {
@@ -21840,13 +21891,6 @@
 "prev": 9.27,
 "changed": "2026-12-23"
 },
-"Elekta B": {
-"pct": 14.96,
-"date": "2026-12-22",
-"issuer": "Elekta AB (publ)",
-"prev": 14.83,
-"changed": "2026-12-23"
-},
 "Skf Vertevo": {
 "pct": 2.62,
 "date": "2026-12-22",
@@ -21859,13 +21903,6 @@
 "date": "2026-12-22",
 "issuer": "Hacksaw AB",
 "prev": 6.88,
-"changed": "2026-12-23"
-},
-"Cheffelo": {
-"pct": 0.87,
-"date": "2026-12-22",
-"issuer": "Cheffelo AB (publ)",
-"prev": 0.77,
 "changed": "2026-12-23"
 },
 "Stendörren Fastigheter": {
@@ -21938,13 +21975,6 @@
 "prev": 6.64,
 "changed": "2026-12-23"
 },
-"Sivers Semiconductors": {
-"pct": 9.86,
-"date": "2026-12-22",
-"issuer": "Sivers Semiconductors AB",
-"prev": 9.85,
-"changed": "2026-12-23"
-},
 "Dometic": {
 "pct": 3.49,
 "date": "2026-12-22",
@@ -22007,13 +22037,6 @@
 "issuer": "Vitec Software Group AB (publ)",
 "prev": 0.9,
 "changed": "2026-12-21"
-},
-"Powercell Sweden": {
-"pct": 4.38,
-"date": "2026-12-21",
-"issuer": "Powercell Sweden AB (publ)",
-"prev": 4.54,
-"changed": "2026-12-23"
 },
 "Acast": {
 "pct": 0.38,
@@ -22218,13 +22241,6 @@
 "prev": 1.04,
 "changed": "2026-12-22"
 },
-"Grangex": {
-"pct": 2.62,
-"date": "2026-12-22",
-"issuer": "GRANGEX AB (publ)",
-"prev": 2.13,
-"changed": "2026-12-22"
-},
 "Boule Diagnostics": {
 "pct": 1.83,
 "date": "2026-12-22",
@@ -22370,13 +22386,6 @@
 "date": "2026-12-21",
 "issuer": "Hoist Finance AB (publ)",
 "prev": 0.97,
-"changed": "2026-12-22"
-},
-"Alleima": {
-"pct": 2.12,
-"date": "2026-12-21",
-"issuer": "Alleima AB",
-"prev": 2.11,
 "changed": "2026-12-22"
 },
 "Bico": {
@@ -22879,13 +22888,6 @@
 "date": "2026-12-17",
 "issuer": "Stillfront Group AB (publ)",
 "prev": 2.6,
-"changed": "2026-12-21"
-},
-"AAK": {
-"pct": 7.59,
-"date": "2026-12-16",
-"issuer": "AAK AB (publ)",
-"prev": 1.68,
 "changed": "2026-12-21"
 },
 "Lagercrantz B": {
@@ -23919,6 +23921,62 @@
 }
 },
 "shortChanges": [
+{
+"id": "44af8253ddfe",
+"name": "Elekta B",
+"from": 14.96,
+"to": 14.9,
+"date": "2026-12-22",
+"seen": "2026-12-23T13:11:51Z"
+},
+{
+"id": "dd84f4599aa5",
+"name": "AAK",
+"from": 7.59,
+"to": 7.38,
+"date": "2026-12-16",
+"seen": "2026-12-23T13:11:51Z"
+},
+{
+"id": "b8892dc9032a",
+"name": "Sivers Semiconductors",
+"from": 9.86,
+"to": 9.79,
+"date": "2026-12-22",
+"seen": "2026-12-23T13:11:51Z"
+},
+{
+"id": "be22dd50f164",
+"name": "Cheffelo",
+"from": 0.87,
+"to": 0.76,
+"date": "2026-12-22",
+"seen": "2026-12-23T13:11:51Z"
+},
+{
+"id": "095ee0847352",
+"name": "Grangex",
+"from": 2.62,
+"to": 2.52,
+"date": "2026-12-22",
+"seen": "2026-12-23T13:11:51Z"
+},
+{
+"id": "11e17e16042c",
+"name": "Powercell Sweden",
+"from": 4.38,
+"to": 4.23,
+"date": "2026-12-22",
+"seen": "2026-12-23T13:11:51Z"
+},
+{
+"id": "ac0bc9bd000a",
+"name": "Alleima",
+"from": 2.12,
+"to": 2.1,
+"date": "2026-12-22",
+"seen": "2026-12-23T13:11:51Z"
+},
 {
 "id": "8c9173e92564",
 "name": "Vicore Pharma",
@@ -26262,62 +26320,6 @@
 "to": 2.13,
 "date": "2026-12-21",
 "seen": "2026-12-22T11:47:40Z"
-},
-{
-"id": "d42576780826",
-"name": "Skf Vertevo",
-"from": 3.17,
-"to": 2.99,
-"date": "2026-12-21",
-"seen": "2026-12-22T11:47:40Z"
-},
-{
-"id": "ce9ef72125e8",
-"name": "Bico",
-"from": 0.48,
-"to": 0.58,
-"date": "2026-12-21",
-"seen": "2026-12-22T11:47:40Z"
-},
-{
-"id": "2cc857365316",
-"name": "Handelsbanken A",
-"from": 3.52,
-"to": 3.51,
-"date": "2026-12-21",
-"seen": "2026-12-22T11:47:40Z"
-},
-{
-"id": "b378f8d45318",
-"name": "Sivers Semiconductors",
-"from": 9.63,
-"to": 9.55,
-"date": "2026-12-21",
-"seen": "2026-12-22T11:47:40Z"
-},
-{
-"id": "2aad812ed784",
-"name": "Alleima",
-"from": 2.11,
-"to": 2.12,
-"date": "2026-12-21",
-"seen": "2026-12-22T11:47:40Z"
-},
-{
-"id": "e995f06076bd",
-"name": "Invisio",
-"from": 6.72,
-"to": 6.5,
-"date": "2026-12-21",
-"seen": "2026-12-22T11:47:40Z"
-},
-{
-"id": "2d7944e436bb",
-"name": "Storskogen",
-"from": 1.94,
-"to": 1.95,
-"date": "2026-12-08",
-"seen": "2026-12-22T11:32:03Z"
 }
 ],
 "analystCounts": {
@@ -26927,6 +26929,6 @@
 "sell": 0
 }
 },
-"fiAt": "2026-12-23T12:56:39Z",
+"fiAt": "2026-12-23T13:11:51Z",
 "checked": "2026-12-23T13:00:00Z"
 }
