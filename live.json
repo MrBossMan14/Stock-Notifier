@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-23T23:32:57Z",
+"updated": "2026-12-23T23:58:25Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -7,17 +7,71 @@
 "realtid": "ok 10 from https://www.realtid.se/feed/",
 "affarsvarlden": "HTTPError: HTTP Error 404: Not Found (https://www.affarsvarlden.se/rss)",
 "borsvarlden": "HTTPError: HTTP Error 404: Not Found (https://borsvarlden.com/feed.xml)",
-"gnews-ratings": "ok 9 from https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-ratings": "ok 8 from https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-target": "ok 8 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-upgrade": "ok 9 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-cover": "ok 1 from https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-market": "ok 29 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-market": "ok 28 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
-"yahoo": "ok 19",
+"yahoo": "ok 20",
 "fi-insiders": "ok 50",
 "fi-shorts": "ok 327"
 },
 "news": [
+{
+"id": "50ae5e1eafb8",
+"title": "ARK Sees Tesla Robotaxis Boosting Demand For Musk’s Boring Company Tunnels: Says Traffic Will Worsen Before Improving",
+"url": "https://stocktwits.com/news-articles/markets/equity/ark-sees-tesla-robotaxis-boosting-demand-for-musk-s-boring-company-tunnels-says-traffic-will-worsen-before-improving/cNd1c70Ra7P?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-23T23:39:20Z",
+"seen": "2026-12-23T23:58:25Z",
+"companies": [
+"Tesla"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Tesla": 0
+}
+},
+{
+"id": "5dd014805b12",
+"title": "Nvidia Spent $70 Billion Backing Companies In 2026. What Happens To The AI Boom If It Stops Writing Checks?",
+"url": "https://www.ibtimes.com/nvidia-ai-investments-chip-demand-2027-3811256?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-23T23:35:01Z",
+"seen": "2026-12-23T23:58:25Z",
+"companies": [
+"Nvidia"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Nvidia": 0
+}
+},
+{
+"id": "af2f7bd8a1a7",
+"title": "5 Stocks More Popular Than Tesla Among Hedge Funds Heading Into 2027",
+"url": "https://finance.yahoo.com/markets/stocks/articles/5-stocks-more-popular-tesla-232120132.html?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-23T23:21:20Z",
+"seen": "2026-12-23T23:58:25Z",
+"companies": [
+"Tesla"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Tesla": 0
+}
+},
 {
 "id": "4c7d7b45bbd2",
 "title": "Tesla buyers face surprising shift in year-end deals",
@@ -34,6 +88,24 @@
 "effect": 0,
 "effects": {
 "Tesla": 0
+}
+},
+{
+"id": "35f95fd5a43d",
+"title": "Dow Closes Above 50,000 as Nvidia Rebounds and U.S.-China Truce Is Extended",
+"url": "https://investorshub.advfn.com/market-news/article/42315/dow-closes-above-50000-nvidia-rebound-us-china-truce?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-23T23:10:32Z",
+"seen": "2026-12-23T23:58:25Z",
+"companies": [
+"Nvidia"
+],
+"kind": "news",
+"cause": "News",
+"effect": 1,
+"effects": {
+"Nvidia": 1
 }
 },
 {
@@ -886,11 +958,29 @@
 "sourceId": "placera-wire",
 "time": "2026-12-23T18:38:08Z",
 "seen": "2026-12-23T18:56:01Z",
-"companies": [],
+"companies": [
+"Chevron",
+"Chevron Corp.",
+"Broadcom",
+"SpaceX",
+"Anthropic",
+"Nvidia",
+"AMD",
+"Anthropic PBC"
+],
 "kind": "news",
 "cause": "Share move",
 "effect": 1,
-"effects": {}
+"effects": {
+"Chevron": 1,
+"Chevron Corp.": 1,
+"Broadcom": 1,
+"SpaceX": 1,
+"Anthropic": 1,
+"Nvidia": 1,
+"AMD": 1,
+"Anthropic PBC": 1
+}
 },
 {
 "id": "8341abaaa232",
@@ -1714,6 +1804,7 @@
 "Kabe",
 "Viscaria",
 "Eltel",
+"Societe Generale",
 "Nibe B",
 "Bravida",
 "Ericsson (ADR/ADS)",
@@ -1732,6 +1823,7 @@
 "Kabe": 0,
 "Viscaria": 0,
 "Eltel": 0,
+"Societe Generale": 0,
 "Nibe B": 0,
 "Bravida": 0,
 "Ericsson (ADR/ADS)": 0,
@@ -1884,11 +1976,15 @@
 "sourceId": "placera-wire",
 "time": "2026-12-23T16:26:44Z",
 "seen": "2026-12-23T16:43:46Z",
-"companies": [],
+"companies": [
+"Surgical Science"
+],
 "kind": "news",
 "cause": "News",
 "effect": 0,
-"effects": {}
+"effects": {
+"Surgical Science": 0
+}
 },
 {
 "id": "a8f70958c34a",
@@ -1980,11 +2076,15 @@
 "sourceId": "placera-wire",
 "time": "2026-12-23T16:18:30Z",
 "seen": "2026-12-23T16:38:36Z",
-"companies": [],
+"companies": [
+"IRLAB Therapeutics"
+],
 "kind": "news",
 "cause": "Management change",
 "effect": 0,
-"effects": {}
+"effects": {
+"IRLAB Therapeutics": 0
+}
 },
 {
 "id": "b8b2a41fc539",
@@ -2118,11 +2218,15 @@
 "sourceId": "placera-wire",
 "time": "2026-12-23T15:58:30Z",
 "seen": "2026-12-23T16:38:36Z",
-"companies": [],
+"companies": [
+"Maha Capital"
+],
 "kind": "news",
 "cause": "News",
 "effect": 0,
-"effects": {}
+"effects": {
+"Maha Capital": 0
+}
 },
 {
 "id": "538b71e26feb",
@@ -2386,11 +2490,15 @@
 "sourceId": "placera-wire",
 "time": "2026-12-23T15:32:50Z",
 "seen": "2026-12-23T15:37:44Z",
-"companies": [],
+"companies": [
+"Enea"
+],
 "kind": "news",
 "cause": "New order",
 "effect": 1,
-"effects": {}
+"effects": {
+"Enea": 1
+}
 },
 {
 "id": "d0ff0c2fd748",
@@ -2598,11 +2706,15 @@
 "sourceId": "placera-wire",
 "time": "2026-12-23T15:16:07Z",
 "seen": "2026-12-23T15:37:44Z",
-"companies": [],
+"companies": [
+"Kabe"
+],
 "kind": "news",
 "cause": "News",
 "effect": 0,
-"effects": {}
+"effects": {
+"Kabe": 0
+}
 },
 {
 "id": "5153ed2b7282",
@@ -2626,11 +2738,15 @@
 "sourceId": "placera-wire",
 "time": "2026-12-23T15:13:48Z",
 "seen": "2026-12-23T15:37:44Z",
-"companies": [],
+"companies": [
+"Kabe"
+],
 "kind": "news",
 "cause": "News",
 "effect": 0,
-"effects": {}
+"effects": {
+"Kabe": 0
+}
 },
 {
 "id": "b5981233cafd",
@@ -2884,11 +3000,29 @@
 "sourceId": "placera-wire",
 "time": "2026-12-23T14:55:46Z",
 "seen": "2026-12-23T15:11:42Z",
-"companies": [],
+"companies": [
+"Chevron",
+"Chevron Corp.",
+"Broadcom",
+"SpaceX",
+"Anthropic",
+"Nvidia",
+"AMD",
+"Anthropic PBC"
+],
 "kind": "news",
 "cause": "News",
 "effect": 1,
-"effects": {}
+"effects": {
+"Chevron": 1,
+"Chevron Corp.": 1,
+"Broadcom": 1,
+"SpaceX": 1,
+"Anthropic": 1,
+"Nvidia": 1,
+"AMD": 1,
+"Anthropic PBC": 1
+}
 },
 {
 "id": "a5f949e411d2",
@@ -4842,6 +4976,20 @@
 "kind": "news",
 "cause": "News",
 "effect": 0,
+"effects": {}
+},
+{
+"id": "70ca2079695d",
+"title": "Julrally på börsen – nytt rekord",
+"url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE03ZXh4TWR5eHJ3bE00OVpZb21qemQzOU1URnE5TGJJNFlNN1FEVko3Nmd6b1c2cVRxaW9YbEFCcGg5dDNuODR4Ymd4YjFYTGlwZ25zQk9TUW02STZCVWNiMHV3cEF1Q0xo?oc=5",
+"source": "Borås Tidning",
+"sourceId": "gnews-market",
+"time": "2026-12-23T11:43:00Z",
+"seen": "2026-12-23T23:58:25Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": 1,
 "effects": {}
 },
 {
@@ -6810,87 +6958,6 @@
 "effect": 0,
 "effects": {
 "Munters": 0
-}
-},
-{
-"id": "156bc9fcc81d",
-"title": "Trump ser inget omedelbart behov av militär insats mot Kuba",
-"url": "https://www.placera.se/telegram/trump-ser-inget-omedelbart-behov-av-militar-insats-mot-kuba-politico-20261223",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-23T08:55:46Z",
-"seen": "2026-12-23T09:00:19Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {}
-},
-{
-"id": "448ccb02e102",
-"title": "Sydkoreas centralbank omfattas av regeringens flyttplaner",
-"url": "https://www.placera.se/telegram/sydkoreas-centralbank-omfattas-av-regeringens-flyttplaner-yonhap-20261223",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-23T08:54:20Z",
-"seen": "2026-12-23T08:55:25Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {}
-},
-{
-"id": "97dca41f618d",
-"title": "Uppgifter: Kina överväger exportförbud för sällsynta jordartsmetaller som svar på USA:s chiprestriktioner – Reuters",
-"url": "https://www.placera.se/telegram/uppgifter-kina-overvager-exportforbud-for-sallsynta-jordartsmetaller-som-svar-pa-usa-s-chiprestriktioner-reuters-20261223",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-23T08:54:05Z",
-"seen": "2026-12-23T08:55:25Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {}
-},
-{
-"id": "5b8a9d3adc0f",
-"title": "Handelsbanken sänker Cloetta till behåll (köp), upprepar riktkurs 67 kronor",
-"url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1UenoyeGlmNEN2SnF6eWhNdlAwNGUtc0JXLTZtQ3J4Q2wwSmtMWUx5MnBtVEtTMTMxSjNlU2xmd2JrNXRmWkpBSlZ3RlNWRTRJTVI5WEs0OGREMTJvMHBv?oc=5",
-"source": "Aktiellt",
-"sourceId": "gnews-ratings",
-"time": "2026-12-23T08:54:04Z",
-"seen": "2026-12-23T16:43:46Z",
-"companies": [
-"Handelsbanken A",
-"Cloetta B"
-],
-"summary": "Handelsbanken cut Cloetta to hold (from buy), target 67 kr. The share is at 60.2 kr, 11% below the target.",
-"kind": "rating",
-"cause": "Analyst rating",
-"effect": -1,
-"effects": {
-"Handelsbanken A": -1,
-"Cloetta B": -1
-}
-},
-{
-"id": "79ea6d4efd16",
-"title": "Storebrand Global Solutions ökade 3,33 procent i november - cybersäkerhet utvecklades starkt",
-"url": "https://www.placera.se/telegram/storebrand-global-solutions-a-sek-storebrand-global-solutions-okade-3-33-procent-i-november-cybersakerhet-utvecklades-starkt-20261223",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-23T08:51:00Z",
-"seen": "2026-12-23T08:55:25Z",
-"companies": [
-"Storebrand Global Solutions A SEK"
-],
-"kind": "news",
-"cause": "News",
-"effect": 1,
-"effects": {
-"Storebrand Global Solutions A SEK": 1
 }
 }
 ],
@@ -27069,6 +27136,6 @@
 "sell": 0
 }
 },
-"fiAt": "2026-12-23T23:32:57Z",
+"fiAt": "2026-12-23T23:58:25Z",
 "checked": "2026-12-23T23:00:00Z"
 }
