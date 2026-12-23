@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-23T09:51:25Z",
+"updated": "2026-12-23T09:56:16Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -7,13 +7,15 @@
 "realtid": "ok 10 from https://www.realtid.se/feed/",
 "affarsvarlden": "HTTPError: HTTP Error 404: Not Found (https://www.affarsvarlden.se/rss)",
 "borsvarlden": "HTTPError: HTTP Error 404: Not Found (https://borsvarlden.com/feed.xml)",
-"gnews-ratings": "ok 9 from https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-ratings": "ok 8 from https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-target": "ok 9 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-upgrade": "ok 8 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-cover": "ok 1 from https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-market": "ok 29 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
-"yahoo": "ok 20"
+"yahoo": "ok 20",
+"fi-insiders": "ok 50",
+"fi-shorts": "ok 328"
 },
 "news": [
 {
@@ -22144,6 +22146,34 @@
 }
 ],
 "shorts": {
+"Truecaller B": {
+"pct": 7.72,
+"date": "2026-12-14",
+"issuer": "Truecaller AB",
+"prev": 7.82,
+"changed": "2026-12-23"
+},
+"Cynca Nordic": {
+"pct": 2.53,
+"date": "2026-12-22",
+"issuer": "Cynca Nordic AB (publ)",
+"prev": 2.63,
+"changed": "2026-12-23"
+},
+"Fagerhult": {
+"pct": 1.04,
+"date": "2026-12-22",
+"issuer": "Fagerhult Group AB",
+"prev": 0.93,
+"changed": "2026-12-23"
+},
+"Electrolux B": {
+"pct": 9.61,
+"date": "2026-12-22",
+"issuer": "Aktiebolaget Electrolux",
+"prev": 9.6,
+"changed": "2026-12-23"
+},
 "Storytel B": {
 "pct": 2.92,
 "date": "2026-12-22",
@@ -22156,6 +22186,13 @@
 "date": "2026-12-22",
 "issuer": "Swedbank AB",
 "prev": 1.49,
+"changed": "2026-12-23"
+},
+"Essity B": {
+"pct": 4.32,
+"date": "2026-12-18",
+"issuer": "Essity Aktiebolag (publ)",
+"prev": 4.42,
 "changed": "2026-12-23"
 },
 "Sivers Semiconductors": {
@@ -22177,13 +22214,6 @@
 "date": "2026-12-22",
 "issuer": "Cibus Real Estate AB (publ)",
 "prev": 12.18,
-"changed": "2026-12-23"
-},
-"Nobia": {
-"pct": 6.33,
-"date": "2026-12-22",
-"issuer": "Nobia AB",
-"prev": 6.43,
 "changed": "2026-12-23"
 },
 "Logistea B": {
@@ -22795,13 +22825,6 @@
 "prev": 7.65,
 "changed": "2026-12-22"
 },
-"Electrolux B": {
-"pct": 9.6,
-"date": "2026-12-18",
-"issuer": "Aktiebolaget Electrolux",
-"prev": 9.7,
-"changed": "2026-12-22"
-},
 "Meko": {
 "pct": 2.02,
 "date": "2026-12-17",
@@ -22873,13 +22896,6 @@
 "date": "2026-12-17",
 "issuer": "Fastighets AB Balder",
 "prev": 6.1,
-"changed": "2026-12-21"
-},
-"Essity B": {
-"pct": 4.42,
-"date": "2026-12-18",
-"issuer": "Essity Aktiebolag (publ)",
-"prev": 2.04,
 "changed": "2026-12-21"
 },
 "Xvivo Perfusion": {
@@ -23095,11 +23111,6 @@
 "date": "2026-12-17",
 "issuer": "Cheffelo AB (publ)"
 },
-"Cynca Nordic": {
-"pct": 2.63,
-"date": "2026-12-16",
-"issuer": "Cynca Nordic AB (publ)"
-},
 "Alligator Bioscience": {
 "pct": 1.23,
 "date": "2026-12-16",
@@ -23299,13 +23310,6 @@
 "pct": 0.29,
 "date": "2026-12-16",
 "issuer": "Intea Fastigheter AB (publ)"
-},
-"Truecaller B": {
-"pct": 7.82,
-"date": "2026-12-16",
-"issuer": "Truecaller AB",
-"prev": 8.11,
-"changed": "2026-12-21"
 },
 "Hms Networks": {
 "pct": 0.8,
@@ -23525,13 +23529,6 @@
 "prev": 0.2,
 "changed": "2026-12-21"
 },
-"Fagerhult": {
-"pct": 0.93,
-"date": "2026-12-10",
-"issuer": "Fagerhult Group AB",
-"prev": 0.3,
-"changed": "2026-12-21"
-},
 "Norion Bank": {
 "pct": 0.29,
 "date": "2026-12-10",
@@ -23570,6 +23567,13 @@
 "pct": 0.1,
 "date": "2026-12-09",
 "issuer": "C-Rad AB"
+},
+"Nobia": {
+"pct": 6.43,
+"date": "2026-12-08",
+"issuer": "Nobia AB",
+"prev": 6.33,
+"changed": "2026-12-23"
 },
 "Vimian": {
 "pct": 0.69,
@@ -24314,6 +24318,54 @@
 }
 },
 "shortChanges": [
+{
+"id": "0f8a1e707541",
+"name": "Nobia",
+"from": 6.33,
+"to": 6.43,
+"date": "2026-12-08",
+"seen": "2026-12-23T09:56:16Z"
+},
+{
+"id": "279060238532",
+"name": "Essity B",
+"from": 4.42,
+"to": 4.32,
+"date": "2026-12-18",
+"seen": "2026-12-23T09:56:16Z"
+},
+{
+"id": "f33012865058",
+"name": "Electrolux B",
+"from": 9.6,
+"to": 9.61,
+"date": "2026-12-22",
+"seen": "2026-12-23T09:56:16Z"
+},
+{
+"id": "9b5e198542e2",
+"name": "Fagerhult",
+"from": 0.93,
+"to": 1.04,
+"date": "2026-12-22",
+"seen": "2026-12-23T09:56:16Z"
+},
+{
+"id": "374dc2845df0",
+"name": "Cynca Nordic",
+"from": 2.63,
+"to": 2.53,
+"date": "2026-12-22",
+"seen": "2026-12-23T09:56:16Z"
+},
+{
+"id": "6831b7a6e45d",
+"name": "Truecaller B",
+"from": 7.82,
+"to": 7.72,
+"date": "2026-12-14",
+"seen": "2026-12-23T09:56:16Z"
+},
 {
 "id": "ecf8cd4fe08c",
 "name": "Swedbank A",
@@ -26665,54 +26717,6 @@
 "to": 7.65,
 "date": "2026-12-18",
 "seen": "2026-12-22T05:10:06Z"
-},
-{
-"id": "c230166f171e",
-"name": "Beijer Ref B",
-"from": 7.65,
-"to": 7.75,
-"date": "2026-12-21",
-"seen": "2026-12-22T04:55:25Z"
-},
-{
-"id": "a834dd75420b",
-"name": "Epiroc B",
-"from": 2.1,
-"to": 2.2,
-"date": "2026-12-21",
-"seen": "2026-12-22T04:40:45Z"
-},
-{
-"id": "dfde245d534e",
-"name": "Electrolux B",
-"from": 9.7,
-"to": 9.6,
-"date": "2026-12-18",
-"seen": "2026-12-22T03:55:19Z"
-},
-{
-"id": "67b9e004412a",
-"name": "Meko",
-"from": 2.12,
-"to": 2.02,
-"date": "2026-12-17",
-"seen": "2026-12-22T03:40:31Z"
-},
-{
-"id": "101efe894d9c",
-"name": "Sivers Semiconductors",
-"from": 9.54,
-"to": 9.51,
-"date": "2026-12-21",
-"seen": "2026-12-22T02:57:18Z"
-},
-{
-"id": "0c5e895e314d",
-"name": "Immunovia",
-"from": 1.12,
-"to": 1.22,
-"date": "2026-12-21",
-"seen": "2026-12-22T02:57:18Z"
 }
 ],
 "analystCounts": {
@@ -27342,6 +27346,6 @@
 "sell": 0
 }
 },
-"fiAt": "2026-12-23T09:40:52Z",
+"fiAt": "2026-12-23T09:56:16Z",
 "checked": "2026-12-23T09:00:00Z"
 }
