@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-23T10:01:54Z",
+"updated": "2026-12-23T10:06:45Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -10,12 +10,86 @@
 "gnews-ratings": "ok 9 from https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-target": "ok 9 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-upgrade": "ok 9 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-cover": "HTTPError: HTTP Error 429: Too Many Requests (https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv)",
+"gnews-cover": "ok 1 from https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-market": "HTTPError: HTTP Error 429: Too Many Requests (https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv)",
 "placera-wire": "ok 50 from page",
 "yahoo": "ok 20"
 },
 "news": [
+{
+"id": "45ce51a36481",
+"title": "Klädförsäljningen ökade med 1,3 procent inför jul - skoförsäljningen steg 12,8 procent",
+"url": "https://www.placera.se/telegram/kladforsaljningen-okade-med-1-3-procent-infor-jul-skoforsaljningen-steg-12-8-procent-svensk-handel-20261223",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-23T10:05:55Z",
+"seen": "2026-12-23T10:06:45Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": 1,
+"effects": {}
+},
+{
+"id": "ec738a211cfe",
+"title": "Ahlsell förvärvar SLP Sweden med omsättning på 37 miljoner kronor",
+"url": "https://www.placera.se/telegram/ahlsell-forvarvar-slp-sweden-med-omsattning-pa-37-miljoner-kronor-20261223",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-23T10:04:32Z",
+"seen": "2026-12-23T10:06:45Z",
+"companies": [],
+"kind": "news",
+"cause": "Quarterly report",
+"effect": 0,
+"effects": {}
+},
+{
+"id": "850103e2d7f0",
+"title": "Saab får ny utmaning i Portugal",
+"url": "https://www.placera.se/nyheter/saab-far-ny-utmaning-i-portugal-2026-12-23",
+"source": "Placera",
+"sourceId": "placera",
+"time": "2026-12-23T10:03:38Z",
+"seen": "2026-12-23T10:06:45Z",
+"companies": [
+"Saab B"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Saab B": 0
+}
+},
+{
+"id": "bffdf3b4415e",
+"title": "Spacex och Investor mest nettoköpta aktierna hos Nordnet 2026",
+"url": "https://www.placera.se/telegram/spacex-spacex-och-investor-mest-nettokopta-aktierna-hos-nordnet-2026-20261223",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-23T10:03:24Z",
+"seen": "2026-12-23T10:06:45Z",
+"companies": [
+"Investor B",
+"Nordnet",
+"SpaceX",
+"Anthropic",
+"Nvidia",
+"Anthropic PBC"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Investor B": 0,
+"Nordnet": 0,
+"SpaceX": 0,
+"Anthropic": 0,
+"Nvidia": 0,
+"Anthropic PBC": 0
+}
+},
 {
 "id": "4bfe811e0bb2",
 "title": "Franklin Natural Resources minskade 9,32 procent i november - en av årets svagaste månader för råvarumarknaden",
@@ -107,6 +181,20 @@
 "Novartis": 0,
 "Biogen": 0
 }
+},
+{
+"id": "e9f12db08cfe",
+"title": "STRAMARE PENNINGPOLITIK TROS FORTSÄTTA",
+"url": "https://www.placera.se/telegram/ecb-stramare-penningpolitik-tros-fortsatta-simkus-20261223",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-23T09:47:40Z",
+"seen": "2026-12-23T10:06:45Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {}
 },
 {
 "id": "22c17d6e6f70",
@@ -212,15 +300,11 @@
 "sourceId": "placera-wire",
 "time": "2026-12-23T09:33:04Z",
 "seen": "2026-12-23T09:51:25Z",
-"companies": [
-"Byggpartner"
-],
+"companies": [],
 "kind": "news",
 "cause": "News",
 "effect": 0,
-"effects": {
-"Byggpartner": 0
-}
+"effects": {}
 },
 {
 "id": "cef4d6e0c704",
@@ -230,15 +314,11 @@
 "sourceId": "placera-wire",
 "time": "2026-12-23T09:32:11Z",
 "seen": "2026-12-23T09:51:25Z",
-"companies": [
-"Kambi"
-],
+"companies": [],
 "kind": "news",
 "cause": "New order",
 "effect": 1,
-"effects": {
-"Kambi": 1
-}
+"effects": {}
 },
 {
 "id": "1b4531579720",
@@ -868,8 +948,6 @@
 "Sandvik",
 "BioInvent",
 "Medivir",
-"Viscaria",
-"Munters",
 "Cloetta B",
 "Volvo A",
 "SCA B",
@@ -883,8 +961,6 @@
 "Sandvik": 1,
 "BioInvent": 1,
 "Medivir": 1,
-"Viscaria": 1,
-"Munters": 1,
 "Cloetta B": 1,
 "Volvo A": 1,
 "SCA B": 1,
@@ -920,35 +996,11 @@
 "sourceId": "placera-wire",
 "time": "2026-12-23T08:43:09Z",
 "seen": "2026-12-23T09:00:19Z",
-"companies": [
-"Deutsche Lufthansa",
-"Infineon Technologies",
-"Stellantis",
-"Equinor",
-"STMicroelectronics",
-"Rheinmetall",
-"Deutsche Bank",
-"Mercedes-Benz",
-"STMicroelectronics N.V. ADR",
-"BMW",
-"Aker BP"
-],
+"companies": [],
 "kind": "news",
 "cause": "Share move",
 "effect": 1,
-"effects": {
-"Deutsche Lufthansa": 1,
-"Infineon Technologies": 1,
-"Stellantis": 1,
-"Equinor": 1,
-"STMicroelectronics": 1,
-"Rheinmetall": 1,
-"Deutsche Bank": 1,
-"Mercedes-Benz": 1,
-"STMicroelectronics N.V. ADR": 1,
-"BMW": 1,
-"Aker BP": 1
-}
+"effects": {}
 },
 {
 "id": "e7b564da73b7",
@@ -6746,124 +6798,6 @@
 "effect": 0,
 "effects": {
 "Tagmaster": 0
-}
-},
-{
-"id": "d6a88e86d905",
-"title": "Stockholmsbörsen lyfte för fjärde dagen i rad",
-"url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5pVW9aUUw0eGwwNUlkUWt5R2R4WDNjZjhCVG5kOGpvdlU2QjRRS3I1aWxicEdrdlZlUjU3M2toM3hlZUZ2YkdnQnlyOGRRWTdOZTFfTDFxQjFRMlJyeUdJREtoN21CRVhBLXhCOXYxLUFfY25lN1c2cw?oc=5",
-"source": "DI",
-"sourceId": "gnews-market",
-"time": "2026-12-22T16:35:52Z",
-"seen": "2026-12-22T16:38:25Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": 1,
-"effects": {}
-},
-{
-"id": "bd3bbbcd2913",
-"title": "Santander drog tillbaka jobberbjudande – tvingas ersätta chef med 460 miljoner",
-"url": "https://www.realtid.se/bors-finans/bank-fintech/santander-drog-tillbaka-jobberbjudande-tvingas-ersatta-chef-med-460-miljoner/",
-"source": "Realtid (Finwire)",
-"sourceId": "realtid",
-"time": "2026-12-22T16:34:17Z",
-"seen": "2026-12-22T16:43:29Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {}
-},
-{
-"id": "59d64903cbe1",
-"title": "Stockholmsbörsen stiger fjärde dagen i rad",
-"url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5Nc2RQQmxMNmU4clllWjk1TDNIZklJeV91MjRvV0dnTjhQbzRLeUdxdjc5SExLN1BHNjg5RFhNSXlMSkpwQ2RyX2VFR0w1Y1AxcHZKbWktWkVNVWpfelJGODVwdEpCal8w?oc=5",
-"source": "EFN",
-"sourceId": "gnews-market",
-"time": "2026-12-22T16:34:14Z",
-"seen": "2026-12-22T16:38:25Z",
-"companies": [],
-"kind": "news",
-"cause": "Share move",
-"effect": 1,
-"effects": {}
-},
-{
-"id": "e6f10d3c89a9",
-"title": "AVSLUTADE HÖGRE, VOLVO OCH ADDTECH STEG, OMXS30 0,5%",
-"url": "https://www.placera.se/telegram/borsen-avslutade-hogre-volvo-och-addtech-steg-omxs30-0-5-20261222",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-22T16:33:44Z",
-"seen": "2026-12-22T16:53:08Z",
-"companies": [
-"Volvo A",
-"Addtech B",
-"Westpay",
-"Boozt",
-"AstraZeneca",
-"Purefun Group",
-"ASML HOLDING",
-"Powercell",
-"Medivir",
-"Viscaria",
-"ASML Holding",
-"MilDef Group"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Volvo A": 0,
-"Addtech B": 0,
-"Westpay": 0,
-"Boozt": 0,
-"AstraZeneca": 0,
-"Purefun Group": 0,
-"ASML HOLDING": 0,
-"Powercell": 0,
-"Medivir": 0,
-"Viscaria": 0,
-"ASML Holding": 0,
-"MilDef Group": 0
-}
-},
-{
-"id": "40aea598939e",
-"title": "TROTSADE AI-FROSSA PÅ PLUSSTÄNGNING, STOXX 600 +0,6%",
-"url": "https://www.placera.se/telegram/europaborser-trotsade-ai-frossa-pa-plusstangning-stoxx-600-0-6-20261222",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-22T16:33:05Z",
-"seen": "2026-12-22T16:53:08Z",
-"companies": [
-"STMicroelectronics N.V. ADR",
-"BMW",
-"Infineon Technologies",
-"ASML Holding",
-"Deutsche Bank",
-"Societe Generale",
-"Stellantis",
-"STMicroelectronics",
-"ASML HOLDING",
-"Mercedes-Benz"
-],
-"kind": "news",
-"cause": "News",
-"effect": -1,
-"effects": {
-"STMicroelectronics N.V. ADR": -1,
-"BMW": -1,
-"Infineon Technologies": -1,
-"ASML Holding": -1,
-"Deutsche Bank": -1,
-"Societe Generale": -1,
-"Stellantis": -1,
-"STMicroelectronics": -1,
-"ASML HOLDING": -1,
-"Mercedes-Benz": -1
 }
 }
 ],
