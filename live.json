@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-23T08:20:54Z",
+"updated": "2026-12-23T08:25:46Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -7,13 +7,15 @@
 "realtid": "ok 10 from https://www.realtid.se/feed/",
 "affarsvarlden": "HTTPError: HTTP Error 404: Not Found (https://www.affarsvarlden.se/rss)",
 "borsvarlden": "HTTPError: HTTP Error 404: Not Found (https://borsvarlden.com/feed.xml)",
-"gnews-ratings": "ok 9 from https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-target": "HTTPError: HTTP Error 429: Too Many Requests (https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv)",
-"gnews-upgrade": "ok 9 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-ratings": "ok 8 from https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-target": "ok 9 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-upgrade": "HTTPError: HTTP Error 429: Too Many Requests (https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv)",
 "gnews-cover": "ok 1 from https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-market": "ok 30 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-market": "ok 31 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
-"yahoo": "ok 20"
+"yahoo": "ok 20",
+"fi-insiders": "TimeoutError: The read operation timed out",
+"fi-shorts": "ok 328"
 },
 "news": [
 {
@@ -2196,6 +2198,20 @@
 "Toyota": 0,
 "Toyota Motor": 0
 }
+},
+{
+"id": "0def22bb1c07",
+"title": "Nikkei backar 1,2 procent medan Hang Seng stiger 2,1 procent",
+"url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOSnkxdkh2dU5YNUxLZXZZeXBnNUpOUWdkMWg4MTFDcmlDMU1nNEdscjRCV1lPTl9salpwOHlpTTdCZGZzcjZLNkpIYllyb0psSmpIWUdSWmo3UXd5UGY1NWNOcWYyQk1IX1NZblpYVHZRTzN1b1pQMFB5b29zRUNCcnRuVVEtYjZTQUJONnEwcmFsRVhDUkM0?oc=5",
+"source": "https://morgonbladet.se/",
+"sourceId": "gnews-market",
+"time": "2026-12-23T05:53:59Z",
+"seen": "2026-12-23T08:25:46Z",
+"companies": [],
+"kind": "news",
+"cause": "Share move",
+"effect": 0,
+"effects": {}
 },
 {
 "id": "60f9f679c7a8",
@@ -6870,24 +6886,6 @@
 "effect": 0,
 "effects": {
 "Versant Media Group": 0
-}
-},
-{
-"id": "e7892f97f18b",
-"title": "JM produktionsstartar 93 bostäder i Uppsala",
-"url": "https://www.placera.se/telegram/jm-jm-produktionsstartar-93-bostader-i-uppsala-20261222",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-22T14:38:57Z",
-"seen": "2026-12-22T14:39:44Z",
-"companies": [
-"JM"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"JM": 0
 }
 }
 ],
@@ -22070,6 +22068,13 @@
 }
 ],
 "shorts": {
+"Plejd": {
+"pct": 2.55,
+"date": "2026-12-22",
+"issuer": "Plejd AB",
+"prev": 2.43,
+"changed": "2026-12-23"
+},
 "Boliden": {
 "pct": 4.58,
 "date": "2026-12-22",
@@ -22084,20 +22089,6 @@
 "prev": 2.17,
 "changed": "2026-12-23"
 },
-"Epiroc B": {
-"pct": 2.21,
-"date": "2026-12-22",
-"issuer": "Epiroc Aktiebolag",
-"prev": 2.2,
-"changed": "2026-12-23"
-},
-"Sivers Semiconductors": {
-"pct": 9.62,
-"date": "2026-12-22",
-"issuer": "Sivers Semiconductors AB",
-"prev": 9.63,
-"changed": "2026-12-23"
-},
 "Dynavox": {
 "pct": 6.82,
 "date": "2026-12-22",
@@ -22110,6 +22101,13 @@
 "date": "2026-12-22",
 "issuer": "INVISIO AB",
 "prev": 6.31,
+"changed": "2026-12-23"
+},
+"Sivers Semiconductors": {
+"pct": 9.63,
+"date": "2026-12-22",
+"issuer": "Sivers Semiconductors AB",
+"prev": 9.62,
 "changed": "2026-12-23"
 },
 "Itab": {
@@ -22665,6 +22663,13 @@
 "prev": 7.65,
 "changed": "2026-12-22"
 },
+"Epiroc B": {
+"pct": 2.2,
+"date": "2026-12-21",
+"issuer": "Epiroc Aktiebolag",
+"prev": 2.21,
+"changed": "2026-12-23"
+},
 "Electrolux B": {
 "pct": 9.6,
 "date": "2026-12-18",
@@ -22787,11 +22792,6 @@
 "pct": 0.94,
 "date": "2026-12-18",
 "issuer": "Guldbrev Holding AB (publ)"
-},
-"Plejd": {
-"pct": 2.43,
-"date": "2026-12-18",
-"issuer": "Plejd AB"
 },
 "Addnode": {
 "pct": 2.49,
@@ -24234,6 +24234,30 @@
 }
 },
 "shortChanges": [
+{
+"id": "a834dd75420b",
+"name": "Epiroc B",
+"from": 2.21,
+"to": 2.2,
+"date": "2026-12-21",
+"seen": "2026-12-23T08:25:46Z"
+},
+{
+"id": "9c3755553920",
+"name": "Sivers Semiconductors",
+"from": 9.62,
+"to": 9.63,
+"date": "2026-12-22",
+"seen": "2026-12-23T08:25:46Z"
+},
+{
+"id": "a687aef7bb36",
+"name": "Plejd",
+"from": 2.43,
+"to": 2.55,
+"date": "2026-12-22",
+"seen": "2026-12-23T08:25:46Z"
+},
 {
 "id": "560f95979534",
 "name": "Boliden",
@@ -26609,30 +26633,6 @@
 "to": 0.18,
 "date": "2020-04-30",
 "seen": "2026-12-21T20:05:06Z"
-},
-{
-"id": "f2c4bfbfa7bf",
-"name": "Sensys Gatso",
-"from": 0.23,
-"to": 0.1,
-"date": "2021-03-19",
-"seen": "2026-12-21T20:05:06Z"
-},
-{
-"id": "0a13115614c4",
-"name": "Klövern",
-"from": 0.52,
-"to": 0.18,
-"date": "2020-12-17",
-"seen": "2026-12-21T20:05:06Z"
-},
-{
-"id": "63b3b5c528f2",
-"name": "Recipharm",
-"from": 0.37,
-"to": 0.17,
-"date": "2020-03-18",
-"seen": "2026-12-21T20:05:06Z"
 }
 ],
 "analystCounts": {
@@ -27262,6 +27262,6 @@
 "sell": 0
 }
 },
-"fiAt": "2026-12-23T08:10:41Z",
+"fiAt": "2026-12-23T08:25:46Z",
 "checked": "2026-12-23T08:00:00Z"
 }
