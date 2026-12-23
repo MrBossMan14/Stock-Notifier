@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-23T06:55:29Z",
+"updated": "2026-12-23T07:00:21Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -9,13 +9,92 @@
 "borsvarlden": "HTTPError: HTTP Error 404: Not Found (https://borsvarlden.com/feed.xml)",
 "gnews-ratings": "ok 9 from https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-target": "ok 8 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-upgrade": "ok 8 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-upgrade": "ok 9 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-cover": "ok 1 from https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-market": "ok 30 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
-"yahoo": "ok 20"
+"yahoo": "ok 20",
+"fi-insiders": "ok 50",
+"fi-shorts": "ok 328"
 },
 "news": [
+{
+"id": "5b8a9d3adc0f",
+"title": "Handelsbanken sänker Cloetta till behåll (köp), upprepar riktkurs 67 kronor",
+"url": "https://www.placera.se/telegram/cloetta-handelsbanken-sanker-cloetta-till-behall-kop-upprepar-riktkurs-67-kronor-20261223",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-23T06:59:19Z",
+"seen": "2026-12-23T07:00:21Z",
+"companies": [
+"Handelsbanken A",
+"Cloetta B"
+],
+"summary": "Handelsbanken cut Cloetta to hold (from buy), target 67 kr. The share is at 64.5 kr, 4% below the target.",
+"kind": "rating",
+"cause": "Analyst rating",
+"effect": -1,
+"effects": {
+"Handelsbanken A": -1,
+"Cloetta B": -1
+}
+},
+{
+"id": "6b4b5e891866",
+"title": "Emilshus förvärvar fastigheter nära miljarden",
+"url": "https://www.placera.se/nyheter/emilshus-forvarvar-fastigheter-nara-miljarden-2026-12-23",
+"source": "Placera",
+"sourceId": "placera",
+"time": "2026-12-23T06:57:41Z",
+"seen": "2026-12-23T07:00:21Z",
+"companies": [],
+"kind": "news",
+"cause": "Deal or takeover",
+"effect": 0,
+"effects": {}
+},
+{
+"id": "dd3f3b465953",
+"title": "Trump vill ta över byggnad vid Vita huset",
+"url": "https://www.realtid.se/bors-finans/trump-vill-ta-over-byggnad-vid-vita-huset/",
+"source": "Realtid (Finwire)",
+"sourceId": "realtid",
+"time": "2026-12-23T06:57:13Z",
+"seen": "2026-12-23T07:00:21Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {}
+},
+{
+"id": "3da756c0f992",
+"title": "Bravida landar miljarrdorder",
+"url": "https://www.placera.se/nyheter/bravida-landar-miljarrdorder-2026-12-23",
+"source": "Placera",
+"sourceId": "placera",
+"time": "2026-12-23T06:56:21Z",
+"seen": "2026-12-23T07:00:21Z",
+"companies": [],
+"kind": "news",
+"cause": "New order",
+"effect": 1,
+"effects": {}
+},
+{
+"id": "9faf2829d32e",
+"title": "Oljan sjunker något efter Trumps ord",
+"url": "https://www.placera.se/nyheter/oljan-sjunker-nagot-efter-trumps-ord-2026-12-23",
+"source": "Placera",
+"sourceId": "placera",
+"time": "2026-12-23T06:55:31Z",
+"seen": "2026-12-23T07:00:21Z",
+"companies": [],
+"kind": "news",
+"cause": "Share move",
+"effect": -1,
+"effects": {}
+},
 {
 "id": "8edec19e0e21",
 "title": "Affärsklimatet i tyska kemiindustrin förbättrades något i december – Ifo",
@@ -70,6 +149,38 @@
 "kind": "news",
 "cause": "News",
 "effect": 1,
+"effects": {}
+},
+{
+"id": "e9ff0a3acba7",
+"title": "HADE HÖGRE FÖRVÄNTNINGAR PÅ PRIS FÖR FOODTECH",
+"url": "https://www.placera.se/telegram/munters-hade-hogre-forvantningar-pa-pris-for-foodtech-20261223",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-23T06:44:36Z",
+"seen": "2026-12-23T07:00:21Z",
+"companies": [
+"Munters"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Munters": 0
+}
+},
+{
+"id": "5469f3b24672",
+"title": "Börsen idag: Öppning uppåt väntas",
+"url": "https://www.placera.se/telegram/borsen-idag-borsen-idag-oppning-uppat-vantas-20261223",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-23T06:44:30Z",
+"seen": "2026-12-23T07:00:21Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": 0,
 "effects": {}
 },
 {
@@ -6854,120 +6965,6 @@
 "cause": "Deal or takeover",
 "effect": 0,
 "effects": {}
-},
-{
-"id": "1a2857651d32",
-"title": "Börsen mattas av – Medivir behåller uppgången",
-"url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQWlFiQkhTaTRUdmotY1VyekhWRXN0T29OV0FaUlZUTnhQaGUtN3ZxbWJYNjJRTWxaOG1xWlBMZWIyVFVXVzFFcDBENF9uUzBaQWJCREdiZVlEN2NJSVNDeXZaeU9HU0JRdG1RVlVEekNKd2g4eGpDbjVBTV9qNFdnbTRHSFcteWc?oc=5",
-"source": "Affärsvärlden",
-"sourceId": "gnews-market",
-"time": "2026-12-22T12:32:44Z",
-"seen": "2026-12-22T13:50:33Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": 1,
-"effects": {}
-},
-{
-"id": "8f132216fe18",
-"title": "Michael Burry Dumped His Nvidia Calls in Under a Week and Is Shorting Palantir Again",
-"url": "https://247wallst.com/investing/2026/12/22/michael-burry-dumped-his-nvidia-calls-in-under-a-week-and-is-shorting-palantir-again/?.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-22T12:32:29Z",
-"seen": "2026-12-22T12:51:09Z",
-"companies": [
-"Nvidia"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Nvidia": 0
-}
-},
-{
-"id": "2009281d980b",
-"title": "NCC döms till företagsbot på 5 miljoner efter dödsolycka på Northvolt",
-"url": "https://www.placera.se/telegram/ncc-ncc-doms-till-foretagsbot-pa-5-miljoner-efter-dodsolycka-pa-northvolt-20261222",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-22T12:26:56Z",
-"seen": "2026-12-22T12:40:37Z",
-"companies": [
-"NCC B"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"NCC B": 0
-}
-},
-{
-"id": "88892b8c8cb6",
-"title": "FÖRVÄRVSPAUSEN ENDAST TILLFÄLLIG, KÖP",
-"url": "https://www.placera.se/telegram/bergman-beving-forvarvspausen-endast-tillfallig-kop-afv-20261222",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-22T12:21:55Z",
-"seen": "2026-12-22T12:40:37Z",
-"companies": [
-"Bergman \\u0026 Beving"
-],
-"kind": "news",
-"cause": "Deal or takeover",
-"effect": 0,
-"effects": {
-"Bergman \\u0026 Beving": 0
-}
-},
-{
-"id": "0ad152269207",
-"title": "Hornbach stiger i Frankfurt efter rapporten - upprepar justerad prognos",
-"url": "https://www.placera.se/telegram/hornbach-holding-hornbach-stiger-i-frankfurt-efter-rapporten-upprepar-justerad-prognos-20261222",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-22T12:20:35Z",
-"seen": "2026-12-22T12:40:37Z",
-"companies": [
-"Hornbach Holding AG \\u0026 Co KGaA"
-],
-"kind": "news",
-"cause": "Quarterly report",
-"effect": 1,
-"effects": {
-"Hornbach Holding AG \\u0026 Co KGaA": 1
-}
-},
-{
-"id": "0cb5bb5b40db",
-"title": "Bombardier justerar leverans- och omsättningsprognoser efter produktionsstörningar",
-"url": "https://www.placera.se/telegram/bombardier-justerar-leverans-och-omsattningsprognoser-efter-produktionsstorningar-20261222",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-22T12:18:51Z",
-"seen": "2026-12-22T12:40:37Z",
-"companies": [],
-"kind": "news",
-"cause": "Quarterly report",
-"effect": 0,
-"effects": {}
-},
-{
-"id": "de00af8794b1",
-"title": "Lyxvåningens prislapp: 56 miljoner – priserna rusar på Östermalm",
-"url": "https://www.realtid.se/fastigheter/lyxvaningens-prislapp-56-miljoner-priserna-rusar-pa-ostermalm/",
-"source": "Realtid (Finwire)",
-"sourceId": "realtid",
-"time": "2026-12-22T12:10:13Z",
-"seen": "2026-12-22T12:40:37Z",
-"companies": [],
-"kind": "news",
-"cause": "Share move",
-"effect": 1,
-"effects": {}
 }
 ],
 "ratings": [
@@ -7045,6 +7042,21 @@
 "summary": "SEB raised its AddLife target to 190 kr from 186 kr and still says hold. The share is at 191 kr.",
 "source": "Placera (Finwire)",
 "url": "https://www.placera.se/telegram/addlife-seb-hojer-riktkursen-for-addlife-till-190-kronor-186-upprepar-behall-20261223"
+},
+{
+"id": "dac2c9d8b507",
+"name": "Cloetta B",
+"symbol": "CLA-B.ST",
+"known": true,
+"firm": "Handelsbanken",
+"kind": "hold",
+"action": "downgrade",
+"rating": "downgrade",
+"target": "67 kr",
+"date": "2026-12-23",
+"summary": "Handelsbanken cut Cloetta to hold (from buy), target 67 kr. The share is at 64.5 kr, 4% below the target.",
+"source": "Placera (Finwire)",
+"url": "https://www.placera.se/telegram/cloetta-handelsbanken-sanker-cloetta-till-behall-kop-upprepar-riktkurs-67-kronor-20261223"
 },
 {
 "id": "83e91e790c29",
@@ -26819,6 +26831,11 @@
 "hold": 1,
 "sell": 0
 },
+"Cloetta B": {
+"buy": 1,
+"hold": 1,
+"sell": 0
+},
 "Trelleborg B": {
 "buy": 1,
 "hold": 2,
@@ -27134,11 +27151,6 @@
 "hold": 1,
 "sell": 0
 },
-"Cloetta B": {
-"buy": 1,
-"hold": 0,
-"sell": 0
-},
 "Carlsberg B": {
 "buy": 2,
 "hold": 0,
@@ -27275,6 +27287,6 @@
 "sell": 0
 }
 },
-"fiAt": "2026-12-23T06:45:29Z",
-"checked": "2026-12-23T06:00:00Z"
+"fiAt": "2026-12-23T07:00:21Z",
+"checked": "2026-12-23T07:00:00Z"
 }
