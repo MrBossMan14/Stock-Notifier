@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-23T05:45:26Z",
+"updated": "2026-12-23T05:50:17Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -7,15 +7,57 @@
 "realtid": "ok 10 from https://www.realtid.se/feed/",
 "affarsvarlden": "HTTPError: HTTP Error 404: Not Found (https://www.affarsvarlden.se/rss)",
 "borsvarlden": "HTTPError: HTTP Error 404: Not Found (https://borsvarlden.com/feed.xml)",
-"gnews-ratings": "ok 9 from https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-ratings": "HTTPError: HTTP Error 429: Too Many Requests (https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv)",
 "gnews-target": "ok 9 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-upgrade": "ok 9 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-cover": "ok 1 from https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-market": "ok 31 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-market": "ok 32 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
 "yahoo": "ok 18"
 },
 "news": [
+{
+"id": "a7e198fb2618",
+"title": "Blandad börsutveckling i Asien",
+"url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE92SnJJazVOTEFqNGpDMkhSanRCZUhZblUzOW8xcVlleGFsMGhhdjRuVlFIb3ZHV0xWdlFVMDhoM21QTTVIM1MyU2I3QllkQkt1bWN0SnkwV0Q4ejMtOWJpVGVuRW1ZUQ?oc=5",
+"source": "Omni – Alla nyheter. Alla perspektiv.",
+"sourceId": "gnews-market",
+"time": "2026-12-23T05:47:59Z",
+"seen": "2026-12-23T05:50:17Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {}
+},
+{
+"id": "fd3ab6372bc2",
+"title": "Trump utser Jarrod Agen till ny kommunikationschef i Vita huset",
+"url": "https://www.placera.se/telegram/trump-utser-jarrod-agen-till-ny-kommunikationschef-i-vita-huset-axios-20261223",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-23T05:46:04Z",
+"seen": "2026-12-23T05:50:17Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {}
+},
+{
+"id": "08e193baeb5a",
+"title": "Teknikledd nedgång på New York-börsen, S&P 500-index sjönk 0,4 procent",
+"url": "https://www.placera.se/telegram/teknikledd-nedgang-pa-new-york-borsen-s-p-500-index-sjonk-0-4-procent-20261223",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-23T05:45:01Z",
+"seen": "2026-12-23T05:50:17Z",
+"companies": [],
+"kind": "news",
+"cause": "Share move",
+"effect": -1,
+"effects": {}
+},
 {
 "id": "6048ec32215b",
 "title": "Lundin Mining möblerar om i koncernledningen",
@@ -7047,56 +7089,6 @@
 "effect": 0,
 "effects": {
 "Alphabet": 0
-}
-},
-{
-"id": "d8283ec7c9d6",
-"title": "Eisenkot: Netanyahu informerade mig inte om planerad attack mot Iran",
-"url": "https://www.placera.se/telegram/eisenkot-netanyahu-informerade-mig-inte-om-planerad-attack-mot-iran-20261222",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-22T11:06:30Z",
-"seen": "2026-12-22T11:08:16Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {}
-},
-{
-"id": "9310d6713290",
-"title": "“Nobody Really Is Buying” Vision Pro, per Mark Gurman. Apple’s Wearables Line Needs Its Next Hit From Glasses",
-"url": "https://www.tikr.com/blog/nobody-really-is-buying-vision-pro-per-mark-gurman-apples-wearables-line-needs-its-next-hit-from-glasses?ref=yahoofinance&tlnk=yf-261222-5f47jgfv&.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-22T11:06:21Z",
-"seen": "2026-12-22T11:42:51Z",
-"companies": [
-"Apple"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Apple": 0
-}
-},
-{
-"id": "3625de27ecdc",
-"title": "Hemnet tappar en publik blankare",
-"url": "https://www.placera.se/telegram/hemnet-group-hemnet-tappar-en-publik-blankare-20261222",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-22T11:05:13Z",
-"seen": "2026-12-22T11:08:16Z",
-"companies": [
-"Hemnet"
-],
-"kind": "news",
-"cause": "Share move",
-"effect": -1,
-"effects": {
-"Hemnet": -1
 }
 }
 ],
