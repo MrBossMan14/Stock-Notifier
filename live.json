@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-23T23:18:05Z",
+"updated": "2026-12-23T23:28:03Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -11,13 +11,47 @@
 "gnews-target": "ok 8 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-upgrade": "ok 9 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-cover": "ok 1 from https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-market": "ok 30 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-market": "ok 29 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
-"yahoo": "ok 19",
-"fi-insiders": "ok 50",
-"fi-shorts": "ok 327"
+"yahoo": "ok 19"
 },
 "news": [
+{
+"id": "4c7d7b45bbd2",
+"title": "Tesla buyers face surprising shift in year-end deals",
+"url": "https://www.thestreet.com/automotive/tesla-buyers-face-surprising-shift-in-year-end-deals?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-23T23:17:00Z",
+"seen": "2026-12-23T23:28:03Z",
+"companies": [
+"Tesla"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Tesla": 0
+}
+},
+{
+"id": "b4ba86ee3d37",
+"title": "Stock Market Today, Dec. 23: Nvidia Rises on Reports of $250 Billion SpaceX Chip Order",
+"url": "https://www.fool.com/coverage/stock-market-today/2026/12/23/stock-market-today-dec-23-nvidia-rises-on-reports-of-usd250-billion-spacex-chip-order/?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-23T23:10:10Z",
+"seen": "2026-12-23T23:28:03Z",
+"companies": [
+"Nvidia"
+],
+"kind": "news",
+"cause": "New order",
+"effect": 1,
+"effects": {
+"Nvidia": 1
+}
+},
 {
 "id": "8953b04eede0",
 "title": "Did Tesla Really Sell 75% of Its Bitcoin?",
@@ -6917,62 +6951,6 @@
 "effect": 1,
 "effects": {
 "Storebrand Global Solutions A SEK": 1
-}
-},
-{
-"id": "42cc059bb887",
-"title": "OMXS30 stiger 0,96 % till 3 351,15 – Volvo B i topp medan oljan faller över 2 %",
-"url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQRDBSZTZvSUtVZXpkbkRmRm9BVm9qS0ROVC1mWnJwYzZsMnUybTZSbUFEcjJNaE96UVdEbkgzTktsY3dnNGRMamd3eWtBczhURjVqX2hfeEctQzVjTDY3elkxT0lBYmQ1UEhxVUxXX0Z4Ymk1MXE3cmRnYzE2ZGFhazZPMUF0Ti1kZUIxTURrSDN6S0gwQ3ZjTlBYalJUWW9zQ0lnQWp5eFpJbFBWc3lXV21NRlJGa0NCYl8zMGVybkNkb2dNd1hjQQ?oc=5",
-"source": "Investing.com Sverige",
-"sourceId": "gnews-market",
-"time": "2026-12-23T08:51:00Z",
-"seen": "2026-12-23T09:10:19Z",
-"companies": [
-"Volvo A"
-],
-"kind": "news",
-"cause": "Share move",
-"effect": 0,
-"effects": {
-"Volvo A": -1
-}
-},
-{
-"id": "31df6bffe3ec",
-"title": "FÖRSVAR OCH BANKER LYFTER INDEXEN (OMS)",
-"url": "https://www.placera.se/telegram/europaborser-forsvar-och-banker-lyfter-indexen-oms-20261223",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-23T08:49:56Z",
-"seen": "2026-12-23T09:05:25Z",
-"companies": [
-"Deutsche Lufthansa",
-"Infineon Technologies",
-"Stellantis",
-"Equinor",
-"STMicroelectronics",
-"Rheinmetall",
-"Deutsche Bank",
-"Mercedes-Benz",
-"STMicroelectronics N.V. ADR",
-"BMW",
-"Aker BP"
-],
-"kind": "news",
-"cause": "Share move",
-"effect": 1,
-"effects": {
-"Deutsche Lufthansa": 1,
-"Infineon Technologies": 1,
-"Stellantis": 1,
-"Equinor": 1,
-"STMicroelectronics": 1,
-"Rheinmetall": 1,
-"Deutsche Bank": 1,
-"Mercedes-Benz": 1,
-"STMicroelectronics N.V. ADR": 1,
-"BMW": 1,
-"Aker BP": 1
 }
 }
 ],
