@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-23T08:00:54Z",
+"updated": "2026-12-23T08:05:48Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -7,15 +7,131 @@
 "realtid": "ok 10 from https://www.realtid.se/feed/",
 "affarsvarlden": "HTTPError: HTTP Error 404: Not Found (https://www.affarsvarlden.se/rss)",
 "borsvarlden": "HTTPError: HTTP Error 404: Not Found (https://borsvarlden.com/feed.xml)",
-"gnews-ratings": "ok 9 from https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-ratings": "HTTPError: HTTP Error 429: Too Many Requests (https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv)",
 "gnews-target": "ok 9 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-upgrade": "ok 9 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-cover": "ok 1 from https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-market": "HTTPError: HTTP Error 429: Too Many Requests (https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv)",
+"gnews-market": "ok 30 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
 "yahoo": "ok 20"
 },
 "news": [
+{
+"id": "058721d67739",
+"title": "Årets bästa sätt att bli singel – jag har för mycket att göra i trädgården",
+"url": "https://www.realtid.se/perfectweekend/arets-basta-satt-att-bli-singel-jag-har-for-mycket-att-gora-i-tradgarden/",
+"source": "Realtid (Finwire)",
+"sourceId": "realtid",
+"time": "2026-12-23T08:04:04Z",
+"seen": "2026-12-23T08:05:48Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {}
+},
+{
+"id": "bd8b6c3f07d7",
+"title": "Camurus lämnar in uppdaterad FDA-ansökan för CAM2029",
+"url": "https://www.placera.se/telegram/camurus-camurus-lamnar-in-uppdaterad-fda-ansokan-for-cam2029-20261223",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-23T08:02:37Z",
+"seen": "2026-12-23T08:05:48Z",
+"companies": [
+"Camurus"
+],
+"kind": "news",
+"cause": "Approval or launch",
+"effect": 1,
+"effects": {
+"Camurus": 1
+}
+},
+{
+"id": "6a5d7254a355",
+"title": "Industriproduktionen i Taiwan ökade mer än väntat i årstakt i november (uppdatering)",
+"url": "https://www.placera.se/telegram/industriproduktionen-i-taiwan-okade-mer-an-vantat-i-arstakt-i-november-uppdatering-20261223",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-23T08:02:23Z",
+"seen": "2026-12-23T08:05:48Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": 1,
+"effects": {}
+},
+{
+"id": "d0e0b6937676",
+"title": "EMU:s BNP oreviderad på 2,7 procent i årstakt i tredje kvartalet",
+"url": "https://www.placera.se/telegram/emu-s-bnp-oreviderad-pa-2-7-procent-i-arstakt-i-tredje-kvartalet-20261223",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-23T08:01:15Z",
+"seen": "2026-12-23T08:05:48Z",
+"companies": [],
+"kind": "news",
+"cause": "Quarterly report",
+"effect": 0,
+"effects": {}
+},
+{
+"id": "707b9397eb04",
+"title": "Industriproduktionen i Taiwan ökade mer än väntat i årstakt i november",
+"url": "https://www.placera.se/telegram/industriproduktionen-i-taiwan-okade-mer-an-vantat-i-arstakt-i-november-20261223",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-23T08:01:03Z",
+"seen": "2026-12-23T08:05:48Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": 1,
+"effects": {}
+},
+{
+"id": "a2a1b054b6bf",
+"title": "Producentpriserna i Spanien ökade i årstakt i november",
+"url": "https://www.placera.se/telegram/producentpriserna-i-spanien-okade-i-arstakt-i-november-20261223",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-23T08:00:58Z",
+"seen": "2026-12-23T08:05:48Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": 1,
+"effects": {}
+},
+{
+"id": "785c3e59e857",
+"title": "Företagsförtroendet i Tjeckien högre än väntat i december",
+"url": "https://www.placera.se/telegram/foretagsfortroendet-i-tjeckien-hogre-an-vantat-i-december-20261223",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-23T08:00:52Z",
+"seen": "2026-12-23T08:05:48Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {}
+},
+{
+"id": "3c07ea73cf06",
+"title": "Konsumentförtroendet i Tjeckien lägre än väntat i december",
+"url": "https://www.placera.se/telegram/konsumentfortroendet-i-tjeckien-lagre-an-vantat-i-december-20261223",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-23T08:00:50Z",
+"seen": "2026-12-23T08:05:48Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {}
+},
 {
 "id": "8d34d2ccdc3f",
 "title": "SEB sänker riktkursen för Harvia till 46 euro (50), upprepar köp",
@@ -101,6 +217,24 @@
 "effects": {}
 },
 {
+"id": "02fec10d2b02",
+"title": "REDOVISAR LICENSINTÄKT 31 MLN KR 4 KV FÖR HELA",
+"url": "https://www.placera.se/telegram/kinda-brave-redovisar-licensintakt-31-mln-kr-4-kv-for-hela-20261223",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-23T07:50:13Z",
+"seen": "2026-12-23T08:05:48Z",
+"companies": [
+"Kinda Brave"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Kinda Brave": 0
+}
+},
+{
 "id": "c4c97694005a",
 "title": "Räntor/Valutor/Olja/Metaller - Brentoljan steg 3,6 procent till 93,90 dollar på tisdagen",
 "url": "https://www.placera.se/telegram/rantor-valutor-olja-metaller-brentoljan-steg-3-6-procent-till-93-90-dollar-pa-tisdagen-20261223",
@@ -144,6 +278,24 @@
 "effect": 0,
 "effects": {
 "Munters": 0
+}
+},
+{
+"id": "58655862a4a6",
+"title": "Baird Leaves NVDA, MU Off 2027 Top Picks, Keeps GFS, STX, Says Report — Nvidia Chips In Iranian Drones Spark Debate",
+"url": "https://stocktwits.com/news-articles/markets/equity/baird-leaves-nvda-mu-off-2027-top-picks-keeps-gfs-stx-says-report-nvidia-chips-in-iranian-drones-spark-debate/cNdKWofRaec?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-23T07:42:00Z",
+"seen": "2026-12-23T08:05:48Z",
+"companies": [
+"Nvidia"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Nvidia": 0
 }
 },
 {
@@ -254,15 +406,11 @@
 "sourceId": "placera-wire",
 "time": "2026-12-23T07:35:56Z",
 "seen": "2026-12-23T07:55:44Z",
-"companies": [
-"Cloetta B"
-],
+"companies": [],
 "kind": "news",
 "cause": "News",
 "effect": 1,
-"effects": {
-"Cloetta B": 1
-}
+"effects": {}
 },
 {
 "id": "394256b3b270",
@@ -308,15 +456,11 @@
 "sourceId": "placera-wire",
 "time": "2026-12-23T07:33:16Z",
 "seen": "2026-12-23T07:55:44Z",
-"companies": [
-"Skanska B"
-],
+"companies": [],
 "kind": "news",
 "cause": "New order",
 "effect": 1,
-"effects": {
-"Skanska B": 1
-}
+"effects": {}
 },
 {
 "id": "b3b86851078e",
@@ -326,15 +470,11 @@
 "sourceId": "placera-wire",
 "time": "2026-12-23T07:33:14Z",
 "seen": "2026-12-23T07:55:44Z",
-"companies": [
-"K-Fast"
-],
+"companies": [],
 "kind": "news",
 "cause": "News",
 "effect": 0,
-"effects": {
-"K-Fast": 0
-}
+"effects": {}
 },
 {
 "id": "482d814494aa",
@@ -425,10 +565,7 @@
 "companies": [
 "BioInvent",
 "Viscaria",
-"Munters",
-"Cloetta B",
-"Nibe B",
-"Bravida"
+"Nibe B"
 ],
 "kind": "news",
 "cause": "News",
@@ -436,10 +573,7 @@
 "effects": {
 "BioInvent": 1,
 "Viscaria": 1,
-"Munters": 1,
-"Cloetta B": 1,
-"Nibe B": 1,
-"Bravida": 1
+"Nibe B": 1
 }
 },
 {
@@ -643,15 +777,11 @@
 "sourceId": "placera-wire",
 "time": "2026-12-23T07:08:41Z",
 "seen": "2026-12-23T07:10:19Z",
-"companies": [
-"Skolon"
-],
+"companies": [],
 "kind": "news",
 "cause": "New order",
 "effect": 1,
-"effects": {
-"Skolon": 1
-}
+"effects": {}
 },
 {
 "id": "b25133b5d932",
@@ -747,15 +877,11 @@
 "sourceId": "placera-wire",
 "time": "2026-12-23T07:02:51Z",
 "seen": "2026-12-23T07:55:44Z",
-"companies": [
-"Skanska B"
-],
+"companies": [],
 "kind": "news",
 "cause": "News",
 "effect": 0,
-"effects": {
-"Skanska B": 0
-}
+"effects": {}
 },
 {
 "id": "1160a500e500",
@@ -765,15 +891,11 @@
 "sourceId": "placera-wire",
 "time": "2026-12-23T07:02:42Z",
 "seen": "2026-12-23T07:55:44Z",
-"companies": [
-"Peab B"
-],
+"companies": [],
 "kind": "news",
 "cause": "New order",
 "effect": 1,
-"effects": {
-"Peab B": 1
-}
+"effects": {}
 },
 {
 "id": "84ef8a31698c",
@@ -783,15 +905,11 @@
 "sourceId": "placera-wire",
 "time": "2026-12-23T07:01:52Z",
 "seen": "2026-12-23T07:05:25Z",
-"companies": [
-"SCA B"
-],
+"companies": [],
 "kind": "news",
 "cause": "News",
 "effect": 1,
-"effects": {
-"SCA B": 1
-}
+"effects": {}
 },
 {
 "id": "fa84f8edb69d",
@@ -1407,6 +1525,20 @@
 "companies": [],
 "kind": "news",
 "cause": "News",
+"effect": 0,
+"effects": {}
+},
+{
+"id": "d4657373f9d0",
+"title": "Miljonsmäll för Rheinmetalls vd – tankat aktier i raset",
+"url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1jS0hVR1JjRXMzRklfdG5FQ3VwcXRXQTBwYTZhTWp6bGF1NEZ4QVBlYVFYSXpmY2pRWjFnem0yR0N6aS1QWENlLW4zd2FQSHhiLUpiWDVVdWV3UklJdS1CS0RQQl9TNGdKeGZNOV8zcUkzVGcyNExr?oc=5",
+"source": "EFN",
+"sourceId": "gnews-market",
+"time": "2026-12-23T06:19:36Z",
+"seen": "2026-12-23T08:05:48Z",
+"companies": [],
+"kind": "news",
+"cause": "Management change",
 "effect": 0,
 "effects": {}
 },
@@ -6721,214 +6853,6 @@
 "effect": 0,
 "effects": {
 "Nvidia": 0
-}
-},
-{
-"id": "2248b5ed7e15",
-"title": "Wall Street Is Piling Into Alphabet Stock: Up 10.5% in 4 Days on Gemini Helium",
-"url": "https://247wallst.com/investing/2026/12/22/wall-street-is-piling-into-alphabet-stock-up-10-5-in-4-days-on-gemini-helium/?.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-22T14:07:16Z",
-"seen": "2026-12-22T14:39:44Z",
-"companies": [
-"Alphabet"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Alphabet": 0
-}
-},
-{
-"id": "91eaa5a39184",
-"title": "Duroc förvärvar finska Prodmac",
-"url": "https://www.placera.se/telegram/duroc-duroc-forvarvar-finska-prodmac-20261222",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-22T14:05:33Z",
-"seen": "2026-12-22T14:06:19Z",
-"companies": [
-"Duroc"
-],
-"kind": "news",
-"cause": "Deal or takeover",
-"effect": 0,
-"effects": {
-"Duroc": 0
-}
-},
-{
-"id": "d01d8b1b56b5",
-"title": "FÖRVÄRVAR FINLÄNDSKA PRODMAC SOM OMSÄTTER 6 MLN EUR",
-"url": "https://www.placera.se/telegram/duroc-forvarvar-finlandska-prodmac-som-omsatter-6-mln-eur-20261222",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-22T14:05:24Z",
-"seen": "2026-12-22T14:21:04Z",
-"companies": [
-"Duroc"
-],
-"kind": "news",
-"cause": "Deal or takeover",
-"effect": 0,
-"effects": {
-"Duroc": 0
-}
-},
-{
-"id": "d63e8aefb19b",
-"title": "Intel secures up to $22 billion in China AI chip commitments as Nvidia falters",
-"url": "https://www.proactiveinvestors.com/companies/news/1103980/intel-secures-up-to-22-billion-in-china-ai-chip-commitments-as-nvidia-falters-1103980.html?.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-22T14:04:00Z",
-"seen": "2026-12-22T14:39:44Z",
-"companies": [
-"Nvidia"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Nvidia": 0
-}
-},
-{
-"id": "2b1db384a76f",
-"title": "Balder och Peab avslutar joint venture-samarbete",
-"url": "https://www.placera.se/telegram/balder-balder-och-peab-avslutar-joint-venture-samarbete-20261222",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-22T14:03:52Z",
-"seen": "2026-12-22T14:06:19Z",
-"companies": [
-"Balder B",
-"Peab B"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Balder B": 0,
-"Peab B": 0
-}
-},
-{
-"id": "2ad3279cb7f2",
-"title": "Walmart makes big change to take business from Amazon",
-"url": "https://www.thestreet.com/retail/walmart-using-stores-to-fulfill-online-delivery-orders-take-business-from-amazon?.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-22T14:03:00Z",
-"seen": "2026-12-22T14:16:13Z",
-"companies": [
-"Amazon"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Amazon": 0
-}
-},
-{
-"id": "dfb799927cdc",
-"title": "AVSLUTAR SAMRISKBOLAG MED PEAB OM CENTUR",
-"url": "https://www.placera.se/telegram/balder-avslutar-samriskbolag-med-peab-om-centur-20261222",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-22T14:02:16Z",
-"seen": "2026-12-22T14:21:04Z",
-"companies": [
-"Peab B",
-"Balder B"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Peab B": 0,
-"Balder B": 0
-}
-},
-{
-"id": "e0a06fd7c26d",
-"title": "Kalender onsdag 23 december",
-"url": "https://www.placera.se/telegram/kalender-onsdag-23-december-20261222",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-22T14:01:00Z",
-"seen": "2026-12-22T14:01:29Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {}
-},
-{
-"id": "76e0743323ef",
-"title": "Billionaire David Tepper Is Invoking 1929 to Warn About AI Spending. Should You Sell Nvidia and Micron Stock?",
-"url": "https://www.fool.com/investing/2026/12/22/billionaire-david-tepper-is-invoking-1929-to-warn-about-ai-spending-should-you-sell-nvidia-and-micron-stock/?.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-22T13:59:37Z",
-"seen": "2026-12-22T14:11:21Z",
-"companies": [
-"Nvidia"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Nvidia": 0
-}
-},
-{
-"id": "6cdeab9bb3e0",
-"title": "The 3 events that shaped Tesla in 2026",
-"url": "https://finance.yahoo.com/video/the-3-events-that-shaped-tesla-in-2026-135930499.html?.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-22T13:59:30Z",
-"seen": "2026-12-22T14:11:21Z",
-"companies": [
-"Tesla"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Tesla": 0
-}
-},
-{
-"id": "47b0c7fc60c2",
-"title": "VÄNTAS SJUNKA EFTER GLOBALA CHIPFALL, NVIDIA BACKAR",
-"url": "https://www.placera.se/telegram/new-york-vantas-sjunka-efter-globala-chipfall-nvidia-backar-20261222",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-22T13:58:27Z",
-"seen": "2026-12-22T14:16:13Z",
-"companies": [
-"Nvidia",
-"Walmart",
-"Arm Holdings",
-"Qualcomm",
-"Intel",
-"AMD"
-],
-"kind": "news",
-"cause": "Share move",
-"effect": -1,
-"effects": {
-"Nvidia": -1,
-"Walmart": -1,
-"Arm Holdings": -1,
-"Qualcomm": -1,
-"Intel": -1,
-"AMD": -1
 }
 }
 ],
