@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-23T10:39:16Z",
+"updated": "2026-12-23T10:44:50Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -7,17 +7,43 @@
 "realtid": "ok 10 from https://www.realtid.se/feed/",
 "affarsvarlden": "HTTPError: HTTP Error 404: Not Found (https://www.affarsvarlden.se/rss)",
 "borsvarlden": "HTTPError: HTTP Error 404: Not Found (https://borsvarlden.com/feed.xml)",
-"gnews-ratings": "ok 9 from https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-ratings": "ok 8 from https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-target": "ok 8 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-upgrade": "ok 9 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-cover": "ok 1 from https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-upgrade": "ok 8 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-cover": "HTTPError: HTTP Error 429: Too Many Requests (https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv)",
 "gnews-market": "ok 29 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
-"yahoo": "ok 19",
-"fi-insiders": "TimeoutError: The read operation timed out",
-"fi-shorts": "ok 328"
+"yahoo": "ok 19"
 },
 "news": [
+{
+"id": "87a4c9b9869d",
+"title": "Elpriset väntas rasa – kan bli 80% lägre på söndag",
+"url": "https://www.placera.se/nyheter/elpriset-vantas-rasa-kan-bli-80-lagre-pa-sondag-2026-12-23",
+"source": "Placera",
+"sourceId": "placera",
+"time": "2026-12-23T10:41:16Z",
+"seen": "2026-12-23T10:44:50Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {}
+},
+{
+"id": "df308436021c",
+"title": "Svenskt fastighetsbolag tar över åtta danska domstolar i miljardaffär",
+"url": "https://www.realtid.se/fastigheter/svenskt-fastighetsbolag-tar-over-atta-danska-domstolar-i-miljardaffar/",
+"source": "Realtid (Finwire)",
+"sourceId": "realtid",
+"time": "2026-12-23T10:36:44Z",
+"seen": "2026-12-23T10:44:50Z",
+"companies": [],
+"kind": "news",
+"cause": "New order",
+"effect": 1,
+"effects": {}
+},
 {
 "id": "1a1d7950e72d",
 "title": "Franklin Mutual Global Discovery Fund minskade 1,14 procent i november",
@@ -6815,38 +6841,6 @@
 "effects": {
 "Nvidia": 0
 }
-},
-{
-"id": "bc6bae0b4479",
-"title": "Nvidia’s Jensen Huang says he’s ‘100% back’ after disastrous Capitol Hill testimony",
-"url": "https://nypost.com/2026/12/22/business/nvidias-jensen-huang-says-hes-100-back-after-disastrous-capitol-hill-testimony/?.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-22T17:24:35Z",
-"seen": "2026-12-22T17:33:54Z",
-"companies": [
-"Nvidia"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Nvidia": 0
-}
-},
-{
-"id": "237062ac11f0",
-"title": "Kinesiska bilar ökar stadigt i Europa – trots importkvoten",
-"url": "https://www.realtid.se/bors-finans/kinesiska-bilar-okar-stadigt-i-europa-trots-importkvoten/",
-"source": "Realtid (Finwire)",
-"sourceId": "realtid",
-"time": "2026-12-22T17:23:43Z",
-"seen": "2026-12-22T17:33:54Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": 1,
-"effects": {}
 }
 ],
 "ratings": [
