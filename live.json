@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-23T14:04:53Z",
+"updated": "2026-12-23T14:10:39Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -7,15 +7,13 @@
 "realtid": "ok 10 from https://www.realtid.se/feed/",
 "affarsvarlden": "HTTPError: HTTP Error 404: Not Found (https://www.affarsvarlden.se/rss)",
 "borsvarlden": "HTTPError: HTTP Error 404: Not Found (https://borsvarlden.com/feed.xml)",
-"gnews-ratings": "ok 8 from https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-ratings": "HTTPError: HTTP Error 429: Too Many Requests (https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv)",
 "gnews-target": "ok 8 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-upgrade": "ok 9 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-cover": "ok 1 from https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-market": "ok 32 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
-"yahoo": "ok 19",
-"fi-insiders": "ok 50",
-"fi-shorts": "ok 328"
+"yahoo": "ok 20"
 },
 "news": [
 {
@@ -79,6 +77,24 @@
 }
 },
 {
+"id": "d55688b41dec",
+"title": "Dan Ives Raises His SpaceX Stock Price Target to $250 and Still Expects a Tesla Merger in 2027",
+"url": "https://247wallst.com/investing/2026/12/23/dan-ives-raises-his-spacex-stock-price-target-to-250-and-still-expects-a-tesla-merger-in-2027/?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-23T13:52:39Z",
+"seen": "2026-12-23T14:10:39Z",
+"companies": [
+"Tesla"
+],
+"kind": "news",
+"cause": "Analyst view",
+"effect": 1,
+"effects": {
+"Tesla": 1
+}
+},
+{
 "id": "576acc090fee",
 "title": "Grannens brygga kan få ligga på ditt vatten – nytt besked från HD",
 "url": "https://www.realtid.se/juridik/grannens-brygga-kan-fa-ligga-pa-ditt-vatten-nytt-besked-fran-hd/",
@@ -121,6 +137,24 @@
 "effects": {}
 },
 {
+"id": "f05969b485f1",
+"title": "What Could Send Apple Stock Higher?",
+"url": "https://www.trefis.com/stock/aapl/articles/637925/what-could-send-apple-stock-higher/2026-12-23?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-23T13:50:12Z",
+"seen": "2026-12-23T14:10:39Z",
+"companies": [
+"Apple"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Apple": 0
+}
+},
+{
 "id": "b7031d5f81fb",
 "title": "LEDAMOT SÄLJER HELA INNEHAV TILL FONDER OCH INVESTMENTBOLAG",
 "url": "https://www.placera.se/telegram/kabe-ledamot-saljer-hela-innehav-till-fonder-och-investmentbolag-20261223",
@@ -128,11 +162,33 @@
 "sourceId": "placera-wire",
 "time": "2026-12-23T13:47:52Z",
 "seen": "2026-12-23T14:04:53Z",
-"companies": [],
+"companies": [
+"Kabe"
+],
 "kind": "news",
 "cause": "News",
 "effect": 0,
-"effects": {}
+"effects": {
+"Kabe": 0
+}
+},
+{
+"id": "0f809109c2be",
+"title": "Forget Nvidia. This Stock Could Surprise Investors in 2027",
+"url": "https://247wallst.com/investing/2026/12/23/forget-nvidia-this-stock-could-surprise-investors-in-2027/?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-23T13:47:47Z",
+"seen": "2026-12-23T14:10:39Z",
+"companies": [
+"Nvidia"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Nvidia": 0
+}
 },
 {
 "id": "c01c29489e46",
@@ -266,11 +322,15 @@
 "sourceId": "placera-wire",
 "time": "2026-12-23T13:33:42Z",
 "seen": "2026-12-23T13:49:26Z",
-"companies": [],
+"companies": [
+"Eltel"
+],
 "kind": "news",
 "cause": "New order",
 "effect": 1,
-"effects": {}
+"effects": {
+"Eltel": 1
+}
 },
 {
 "id": "e963aca2b4be",
@@ -1010,11 +1070,15 @@
 "sourceId": "placera-wire",
 "time": "2026-12-23T12:13:50Z",
 "seen": "2026-12-23T12:41:05Z",
-"companies": [],
+"companies": [
+"Pila Pharma"
+],
 "kind": "news",
 "cause": "News",
 "effect": 0,
-"effects": {}
+"effects": {
+"Pila Pharma": 0
+}
 },
 {
 "id": "0d4c380821bf",
@@ -1215,10 +1279,13 @@
 "time": "2026-12-23T12:02:28Z",
 "seen": "2026-12-23T12:41:05Z",
 "companies": [
+"Munters",
 "Cloetta B",
 "Volvo A",
+"SCA B",
 "Sandvik",
 "Green Landscaping",
+"BioInvent",
 "Medivir",
 "Viscaria",
 "Societe Generale",
@@ -1230,10 +1297,13 @@
 "cause": "News",
 "effect": 1,
 "effects": {
+"Munters": 1,
 "Cloetta B": 1,
 "Volvo A": 1,
+"SCA B": 1,
 "Sandvik": 1,
 "Green Landscaping": 1,
+"BioInvent": 1,
 "Medivir": 1,
 "Viscaria": 1,
 "Societe Generale": 1,
@@ -6525,7 +6595,7 @@
 "companies": [
 "AddLife B"
 ],
-"summary": "SEB raised its AddLife target to 190 kr from 186 kr and still says hold. The share is at 191 kr.",
+"summary": "SEB raised its AddLife target to 190 kr from 186 kr and still says hold. The share is at 192 kr.",
 "kind": "rating",
 "cause": "Analyst rating",
 "effect": 1,
@@ -6660,56 +6730,6 @@
 "Anthropic": 0,
 "Anthropic PBC": 0
 }
-},
-{
-"id": "5bf57cff91d7",
-"title": "Cantargia behandlar första patienten i RASFOUR-studien",
-"url": "https://www.placera.se/telegram/cantargia-cantargia-behandlar-forsta-patienten-i-rasfour-studien-20261223",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-23T05:27:22Z",
-"seen": "2026-12-23T05:40:23Z",
-"companies": [
-"Cantargia"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Cantargia": 0
-}
-},
-{
-"id": "a01a9e2cfeb9",
-"title": "S&P 500-indexet steg något efter Stockholmsbörsens stängning på tisdagen",
-"url": "https://www.placera.se/telegram/s-p-500-indexet-steg-nagot-efter-stockholmsborsens-stangning-pa-tisdagen-20261223",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-23T05:26:31Z",
-"seen": "2026-12-23T05:40:23Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": -1,
-"effects": {}
-},
-{
-"id": "3fff7063ee6a",
-"title": "EMISSIONER OM 1.250 MLN KR, FÅTT KREDITGODKÄNNANDE (NY)",
-"url": "https://www.placera.se/telegram/viscaria-emissioner-om-1-250-mln-kr-fatt-kreditgodkannande-ny-20261223",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-23T05:25:37Z",
-"seen": "2026-12-23T05:45:26Z",
-"companies": [
-"Viscaria"
-],
-"kind": "news",
-"cause": "Approval or launch",
-"effect": 1,
-"effects": {
-"Viscaria": 1
-}
 }
 ],
 "ratings": [
@@ -6784,7 +6804,7 @@
 "rating": "repeats",
 "target": "190 kr",
 "date": "2026-12-23",
-"summary": "SEB raised its AddLife target to 190 kr from 186 kr and still says hold. The share is at 191 kr.",
+"summary": "SEB raised its AddLife target to 190 kr from 186 kr and still says hold. The share is at 192 kr.",
 "source": "Placera (Finwire)",
 "url": "https://www.placera.se/telegram/addlife-seb-hojer-riktkursen-for-addlife-till-190-kronor-186-upprepar-behall-20261223"
 },
