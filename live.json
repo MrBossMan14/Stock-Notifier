@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-23T09:10:19Z",
+"updated": "2026-12-23T09:15:13Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -7,13 +7,15 @@
 "realtid": "ok 10 from https://www.realtid.se/feed/",
 "affarsvarlden": "HTTPError: HTTP Error 404: Not Found (https://www.affarsvarlden.se/rss)",
 "borsvarlden": "HTTPError: HTTP Error 404: Not Found (https://borsvarlden.com/feed.xml)",
-"gnews-ratings": "ok 9 from https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-ratings": "ok 8 from https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-target": "ok 9 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-upgrade": "ok 9 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-upgrade": "ok 8 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-cover": "ok 1 from https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-market": "ok 29 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-market": "ok 30 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
-"yahoo": "ok 20"
+"yahoo": "ok 19",
+"fi-insiders": "ok 50",
+"fi-shorts": "ok 328"
 },
 "news": [
 {
@@ -29,6 +31,24 @@
 "cause": "News",
 "effect": 0,
 "effects": {}
+},
+{
+"id": "5d3ae9968b81",
+"title": "STIGER EFTER FINANSIERINGSBESKED",
+"url": "https://www.placera.se/telegram/viscaria-stiger-efter-finansieringsbesked-20261223",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-23T08:59:15Z",
+"seen": "2026-12-23T09:15:13Z",
+"companies": [
+"Viscaria"
+],
+"kind": "news",
+"cause": "Share move",
+"effect": 1,
+"effects": {
+"Viscaria": 1
+}
 },
 {
 "id": "8724a43b889f",
@@ -6672,6 +6692,20 @@
 }
 },
 {
+"id": "72fde5f896c7",
+"title": "Bitcoin går mot sämsta kvartalet sedan 2022",
+"url": "https://www.placera.se/nyheter/bitcoin-gar-mot-samsta-kvartalet-sedan-2022-2026-12-22",
+"source": "Placera",
+"sourceId": "placera",
+"time": "2026-12-22T15:55:46Z",
+"seen": "2026-12-23T09:15:13Z",
+"companies": [],
+"kind": "news",
+"cause": "Quarterly report",
+"effect": 0,
+"effects": {}
+},
+{
 "id": "b23ff98aad31",
 "title": "Nvidia Is Falling Today. Is the Stock a Buy for 2027?",
 "url": "https://www.fool.com/investing/2026/12/22/nvidia-is-falling-today-is-the-stock-a-buy-for-2027/?.tsrc=rss",
@@ -6890,34 +6924,6 @@
 "Spotify": 0,
 "Apple": 0
 }
-},
-{
-"id": "b4e86d89d97c",
-"title": "Försökte skydda sig mot börsnedgång – förlorade 115 miljarder",
-"url": "https://www.realtid.se/bors-finans/forsokte-skydda-sig-mot-borsnedgang-forlorade-115-miljarder/",
-"source": "Realtid (Finwire)",
-"sourceId": "realtid",
-"time": "2026-12-22T15:32:00Z",
-"seen": "2026-12-22T15:37:27Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": -1,
-"effects": {}
-},
-{
-"id": "3f739f8c70c6",
-"title": "USA viktiga bolag klockan 16.15 - AMD faller 7,7 procent",
-"url": "https://www.placera.se/telegram/usa-viktiga-bolag-klockan-16-15-amd-faller-7-7-procent-20261222",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-22T15:31:42Z",
-"seen": "2026-12-22T15:37:27Z",
-"companies": [],
-"kind": "news",
-"cause": "Share move",
-"effect": -1,
-"effects": {}
 }
 ],
 "ratings": [
@@ -10197,6 +10203,46 @@
 }
 ],
 "insiders": [
+{
+"id": "A004E7981",
+"published": "2026-12-23",
+"company": "TagMaster AB",
+"person": "Johan Franzén",
+"role": "senior executive",
+"related": false,
+"kind": "Förvärv",
+"action": "bought",
+"instrument": "TagMaster B",
+"type": "Aktie",
+"date": "2026-12-22",
+"volume": 3300.0,
+"price": 25.0,
+"currency": "SEK",
+"amount": 82500,
+"status": "",
+"url": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Rapportsammanst%C3%A4llning/Index/A004E798-1?s%C3%B6kfunktion=Insyn",
+"name": "Tagmaster"
+},
+{
+"id": "A004E7991",
+"published": "2026-12-23",
+"company": "Nanologica AB (publ)",
+"person": "Jeremie Trochu",
+"role": "board member",
+"related": true,
+"kind": "Teckning",
+"action": "subscribed for",
+"instrument": "Nanologica AB",
+"type": "Aktie",
+"date": "2026-12-22",
+"volume": 4761900.0,
+"price": 0.168,
+"currency": "SEK",
+"amount": 799999,
+"status": "",
+"url": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Rapportsammanst%C3%A4llning/Index/A004E799-1?s%C3%B6kfunktion=Insyn",
+"name": "Nanologica"
+},
 {
 "id": "A004E7951",
 "published": "2026-12-23",
@@ -22156,29 +22202,37 @@
 "status": "",
 "url": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Rapportsammanst%C3%A4llning/Index/A004E434-1?s%C3%B6kfunktion=Insyn",
 "name": "Imho Intermedia House"
-},
-{
-"id": "A004E4231",
-"published": "2026-12-09",
-"company": "Orexo AB",
-"person": "Friedrich von Bohlen",
-"role": "chair",
-"related": false,
-"kind": "Förvärv",
-"action": "bought",
-"instrument": "Orexo AB",
-"type": "Aktie",
-"date": "2026-11-26",
-"volume": 371900.0,
-"price": 0.8,
-"currency": "SEK",
-"amount": 297520,
-"status": "",
-"url": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Rapportsammanst%C3%A4llning/Index/A004E423-1?s%C3%B6kfunktion=Insyn",
-"name": "Orexo"
 }
 ],
 "shorts": {
+"Sivers Semiconductors": {
+"pct": 9.75,
+"date": "2026-12-22",
+"issuer": "Sivers Semiconductors AB",
+"prev": 9.62,
+"changed": "2026-12-23"
+},
+"Addtech B": {
+"pct": 2.6,
+"date": "2026-12-22",
+"issuer": "Addtech AB",
+"prev": 2.61,
+"changed": "2026-12-23"
+},
+"Cibus Real Estate": {
+"pct": 12.28,
+"date": "2026-12-22",
+"issuer": "Cibus Real Estate AB (publ)",
+"prev": 12.18,
+"changed": "2026-12-23"
+},
+"Nobia": {
+"pct": 6.33,
+"date": "2026-12-22",
+"issuer": "Nobia AB",
+"prev": 6.43,
+"changed": "2026-12-23"
+},
 "Logistea B": {
 "pct": 1.95,
 "date": "2026-12-22",
@@ -22233,13 +22287,6 @@
 "date": "2026-12-11",
 "issuer": "Kinnevik AB",
 "prev": 5.93,
-"changed": "2026-12-23"
-},
-"Sivers Semiconductors": {
-"pct": 9.62,
-"date": "2026-12-22",
-"issuer": "Sivers Semiconductors AB",
-"prev": 9.63,
 "changed": "2026-12-23"
 },
 "Röko": {
@@ -22520,13 +22567,6 @@
 "date": "2026-12-21",
 "issuer": "RaySearch Laboratories AB (publ)",
 "prev": 6.47,
-"changed": "2026-12-22"
-},
-"Addtech B": {
-"pct": 2.61,
-"date": "2026-12-21",
-"issuer": "Addtech AB",
-"prev": 2.51,
 "changed": "2026-12-22"
 },
 "Karnov": {
@@ -22931,11 +22971,6 @@
 "issuer": "Addnode Group Aktiebolag (publ)",
 "prev": 0.36,
 "changed": "2026-12-21"
-},
-"Cibus Real Estate": {
-"pct": 12.18,
-"date": "2026-12-18",
-"issuer": "Cibus Real Estate AB (publ)"
 },
 "Betsson B": {
 "pct": 2.49,
@@ -23596,13 +23631,6 @@
 "pct": 0.1,
 "date": "2026-12-09",
 "issuer": "C-Rad AB"
-},
-"Nobia": {
-"pct": 6.43,
-"date": "2026-12-08",
-"issuer": "Nobia AB",
-"prev": 1.2,
-"changed": "2026-12-21"
 },
 "Vimian": {
 "pct": 0.69,
@@ -24347,6 +24375,38 @@
 }
 },
 "shortChanges": [
+{
+"id": "773683857aa8",
+"name": "Nobia",
+"from": 6.43,
+"to": 6.33,
+"date": "2026-12-22",
+"seen": "2026-12-23T09:15:13Z"
+},
+{
+"id": "265c11b7d4a8",
+"name": "Cibus Real Estate",
+"from": 12.18,
+"to": 12.28,
+"date": "2026-12-22",
+"seen": "2026-12-23T09:15:13Z"
+},
+{
+"id": "47a787f5075e",
+"name": "Addtech B",
+"from": 2.61,
+"to": 2.6,
+"date": "2026-12-22",
+"seen": "2026-12-23T09:15:13Z"
+},
+{
+"id": "8115bb941f0d",
+"name": "Sivers Semiconductors",
+"from": 9.62,
+"to": 9.75,
+"date": "2026-12-22",
+"seen": "2026-12-23T09:15:13Z"
+},
 {
 "id": "6fe66ecc3368",
 "name": "Röko",
@@ -26714,38 +26774,6 @@
 "to": 14.83,
 "date": "2026-12-22",
 "seen": "2026-12-22T02:22:19Z"
-},
-{
-"id": "4f9e12ac99b9",
-"name": "Elekta B",
-"from": 14.83,
-"to": 14.96,
-"date": "2026-12-19",
-"seen": "2026-12-22T01:52:58Z"
-},
-{
-"id": "1a523e59b2d1",
-"name": "Elekta B",
-"from": 14.96,
-"to": 14.83,
-"date": "2026-12-22",
-"seen": "2026-12-22T00:45:29Z"
-},
-{
-"id": "dad3bec00131",
-"name": "Raysearch Laboratories",
-"from": 6.48,
-"to": 6.47,
-"date": "2026-12-21",
-"seen": "2026-12-21T21:37:16Z"
-},
-{
-"id": "dba39f48bcd4",
-"name": "Index Pharmaceuticals",
-"from": 0.21,
-"to": 0.1,
-"date": "2021-03-04",
-"seen": "2026-12-21T20:05:06Z"
 }
 ],
 "analystCounts": {
@@ -27375,6 +27403,6 @@
 "sell": 0
 }
 },
-"fiAt": "2026-12-23T09:00:19Z",
+"fiAt": "2026-12-23T09:15:13Z",
 "checked": "2026-12-23T09:00:00Z"
 }
