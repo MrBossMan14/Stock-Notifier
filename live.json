@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-23T02:07:48Z",
+"updated": "2026-12-23T02:22:33Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -10,8 +10,8 @@
 "gnews-ratings": "ok 9 from https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-target": "ok 7 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-upgrade": "ok 10 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-cover": "HTTPError: HTTP Error 429: Too Many Requests (https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv)",
-"gnews-market": "ok 35 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-cover": "ok 1 from https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-market": "ok 34 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
 "yahoo": "ok 19",
 "fi-insiders": "ok 50",
@@ -947,6 +947,20 @@
 "effects": {}
 },
 {
+"id": "f8830d154cbe",
+"title": "Börsens öppettider 2027 – åtta stängda vardagar och fem halvdagar i Stockholm",
+"url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBISjdIY2R4TlEtVjJNZGNoVHk2VVNVY29uekhPcWhDNzQ0SENGRWEtanhoX2xOdUcyYVB6NlJndy00eHJDdGxXXzI3TTdTeXl3VVBfQg?oc=5",
+"source": "HurBra.se",
+"sourceId": "gnews-market",
+"time": "2026-12-22T20:16:04Z",
+"seen": "2026-12-23T02:22:33Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": -1,
+"effects": {}
+},
+{
 "id": "64204f6cfe33",
 "title": "Stockholmsbörsen steg fjärde dagen i rad",
 "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5Nc2RQQmxMNmU4clllWjk1TDNIZklJeV91MjRvV0dnTjhQbzRLeUdxdjc5SExLN1BHNjg5RFhNSXlMSkpwQ2RyX2VFR0w1Y1AxcHZKbWktWkVNVWpfelJGODVwdEpCal8w?oc=5",
@@ -1375,13 +1389,43 @@
 "time": "2026-12-22T18:37:07Z",
 "seen": "2026-12-22T18:54:47Z",
 "companies": [
-"Qualcomm"
+"Meta Platforms",
+"Merck \\u0026 Co",
+"Microsoft",
+"Chevron",
+"Qualcomm",
+"Nvidia",
+"Alphabet",
+"Alphabet Pref A",
+"AMD",
+"Walmart",
+"Chevron Corp.",
+"Amazon",
+"Apple",
+"Arm Holdings",
+"Alphabet Pref B",
+"Intel"
 ],
 "kind": "news",
 "cause": "News",
 "effect": 0,
 "effects": {
-"Qualcomm": 0
+"Meta Platforms": 0,
+"Merck \\u0026 Co": 0,
+"Microsoft": 0,
+"Chevron": 0,
+"Qualcomm": 0,
+"Nvidia": 0,
+"Alphabet": 0,
+"Alphabet Pref A": 0,
+"AMD": 0,
+"Walmart": 0,
+"Chevron Corp.": 0,
+"Amazon": 0,
+"Apple": 0,
+"Arm Holdings": 0,
+"Alphabet Pref B": 0,
+"Intel": 0
 }
 },
 {
@@ -1556,11 +1600,15 @@
 "sourceId": "placera-wire",
 "time": "2026-12-22T17:52:46Z",
 "seen": "2026-12-22T18:34:46Z",
-"companies": [],
+"companies": [
+"Nibe B"
+],
 "kind": "news",
 "cause": "Management change",
 "effect": 0,
-"effects": {}
+"effects": {
+"Nibe B": 0
+}
 },
 {
 "id": "d934409ffb7e",
@@ -1780,11 +1828,15 @@
 "sourceId": "placera-wire",
 "time": "2026-12-22T17:19:08Z",
 "seen": "2026-12-22T17:39:03Z",
-"companies": [],
+"companies": [
+"Nvidia"
+],
 "kind": "news",
 "cause": "Outlook",
 "effect": -1,
-"effects": {}
+"effects": {
+"Nvidia": -1
+}
 },
 {
 "id": "9b736c846fa1",
@@ -1830,11 +1882,15 @@
 "sourceId": "placera-wire",
 "time": "2026-12-22T17:16:30Z",
 "seen": "2026-12-22T17:33:54Z",
-"companies": [],
+"companies": [
+"Nvidia"
+],
 "kind": "news",
 "cause": "Outlook",
 "effect": -1,
-"effects": {}
+"effects": {
+"Nvidia": -1
+}
 },
 {
 "id": "f2dda801f76c",
@@ -2142,6 +2198,7 @@
 "ASML HOLDING",
 "Powercell",
 "Medivir",
+"Viscaria",
 "ASML Holding",
 "MilDef Group"
 ],
@@ -2158,6 +2215,7 @@
 "ASML HOLDING": 0,
 "Powercell": 0,
 "Medivir": 0,
+"Viscaria": 0,
 "ASML Holding": 0,
 "MilDef Group": 0
 }
@@ -2174,10 +2232,12 @@
 "STMicroelectronics N.V. ADR",
 "BMW",
 "Infineon Technologies",
+"ASML Holding",
 "Deutsche Bank",
 "Societe Generale",
 "Stellantis",
 "STMicroelectronics",
+"ASML HOLDING",
 "Mercedes-Benz"
 ],
 "kind": "news",
@@ -2187,10 +2247,12 @@
 "STMicroelectronics N.V. ADR": -1,
 "BMW": -1,
 "Infineon Technologies": -1,
+"ASML Holding": -1,
 "Deutsche Bank": -1,
 "Societe Generale": -1,
 "Stellantis": -1,
 "STMicroelectronics": -1,
+"ASML HOLDING": -1,
 "Mercedes-Benz": -1
 }
 },
@@ -2477,6 +2539,8 @@
 "seen": "2026-12-22T16:38:25Z",
 "companies": [
 "Alphabet",
+"Alphabet Pref B",
+"Alphabet Pref A",
 "General Motors"
 ],
 "kind": "news",
@@ -2484,6 +2548,8 @@
 "effect": 0,
 "effects": {
 "Alphabet": 0,
+"Alphabet Pref B": 0,
+"Alphabet Pref A": 0,
 "General Motors": 0
 }
 },
@@ -2933,11 +2999,15 @@
 "sourceId": "placera-wire",
 "time": "2026-12-22T15:26:12Z",
 "seen": "2026-12-22T15:37:27Z",
-"companies": [],
+"companies": [
+"Microsoft"
+],
 "kind": "news",
 "cause": "News",
 "effect": 0,
-"effects": {}
+"effects": {
+"Microsoft": 0
+}
 },
 {
 "id": "2af1ba7b120f",
@@ -7003,24 +7073,6 @@
 "effect": 0,
 "effects": {
 "W5 Solutions": 0
-}
-},
-{
-"id": "1847873ccfc1",
-"title": "Market Chatter: Nvidia Supplier Ibiden's AI Chip-Related Capacity Nearly Fully Booked Through 2035",
-"url": "https://finance.yahoo.com/technology/ai/articles/market-chatter-nvidia-supplier-ibiden-094302217.html?.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-22T09:43:02Z",
-"seen": "2026-12-22T10:01:47Z",
-"companies": [
-"Nvidia"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Nvidia": 0
 }
 }
 ],
@@ -22069,13 +22121,6 @@
 "prev": 0.59,
 "changed": "2026-12-23"
 },
-"Embracer B": {
-"pct": 7.1,
-"date": "2026-12-22",
-"issuer": "Embracer Group AB",
-"prev": 7.2,
-"changed": "2026-12-22"
-},
 "SCA B": {
 "pct": 8.45,
 "date": "2026-12-22",
@@ -22796,6 +22841,13 @@
 "issuer": "Dometic Group AB (publ)",
 "prev": 4.15,
 "changed": "2026-12-21"
+},
+"Embracer B": {
+"pct": 7.2,
+"date": "2026-12-18",
+"issuer": "Embracer Group AB",
+"prev": 7.1,
+"changed": "2026-12-23"
 },
 "Arjo B": {
 "pct": 0.78,
@@ -24224,6 +24276,14 @@
 }
 },
 "shortChanges": [
+{
+"id": "b94450a1ba90",
+"name": "Embracer B",
+"from": 7.1,
+"to": 7.2,
+"date": "2026-12-18",
+"seen": "2026-12-23T02:22:33Z"
+},
 {
 "id": "86262f04e8d2",
 "name": "Enquest",
@@ -26615,14 +26675,6 @@
 "to": 0.99,
 "date": "2026-05-01",
 "seen": "2026-12-21T20:05:06Z"
-},
-{
-"id": "9ea414be8a6b",
-"name": "Irisity",
-"from": 0.57,
-"to": 0.1,
-"date": "2021-01-21",
-"seen": "2026-12-21T20:05:06Z"
 }
 ],
 "analystCounts": {
@@ -27237,6 +27289,6 @@
 "sell": 0
 }
 },
-"fiAt": "2026-12-23T02:07:48Z",
+"fiAt": "2026-12-23T02:22:33Z",
 "checked": "2026-12-23T02:00:00Z"
 }
