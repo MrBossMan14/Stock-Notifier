@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-24T09:55:55Z",
+"updated": "2026-12-24T10:00:59Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -7,15 +7,13 @@
 "realtid": "ok 10 from https://www.realtid.se/feed/",
 "affarsvarlden": "HTTPError: HTTP Error 404: Not Found (https://www.affarsvarlden.se/rss)",
 "borsvarlden": "HTTPError: HTTP Error 404: Not Found (https://borsvarlden.com/feed.xml)",
-"gnews-ratings": "ok 9 from https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-ratings": "HTTPError: HTTP Error 429: Too Many Requests (https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv)",
 "gnews-target": "ok 9 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-upgrade": "ok 8 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-cover": "ok 1 from https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-market": "ok 26 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-market": "ok 30 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
-"yahoo": "ok 20",
-"fi-insiders": "ok 50",
-"fi-shorts": "ok 327"
+"yahoo": "ok 20"
 },
 "news": [
 {
@@ -187,6 +185,20 @@
 "companies": [],
 "kind": "news",
 "cause": "News",
+"effect": 0,
+"effects": {}
+},
+{
+"id": "f83de725acac",
+"title": "EFN:s analytiker: Sex aktietips att lägga under granen",
+"url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1RVHpLZ0xTYXYxQUxORldLblM2ZENpZ05jM0g3eC1YanpTVWlsMTFVOHl1NXpNSTZKdHVOeTZoTE1KT1FDc0lEaWxuR2hQU1VkODduVTNsSkRuSDJOT01EYnduZ2w4el9NWENuelNEeXQ0Z3JraEE?oc=5",
+"source": "EFN",
+"sourceId": "gnews-market",
+"time": "2026-12-24T05:52:17Z",
+"seen": "2026-12-24T10:00:59Z",
+"companies": [],
+"kind": "news",
+"cause": "Analyst view",
 "effect": 0,
 "effects": {}
 },
@@ -6643,6 +6655,20 @@
 }
 },
 {
+"id": "db82d6c25af5",
+"title": "E-handelsbolaget är upp 67 procent – får ny köpstämpel",
+"url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQUWFfVG43bi1lYXh5cUtUcmlZOW9hVXlqZTJqcFM1UjNWZmlCNUVtUjlpd2dJWnYyMW43Z0g5QW9Cb0VMYXdObGduT0JZYkNPV0txdzNsSVZJb2NrWUFiLW9jWHpJMWxUcXRNQy1oYkdJMVMxdlZXWks0QVBGMjdEb3dNanFjUk5mQ3lUbktGeVk5Vnc?oc=5",
+"source": "Börskollen",
+"sourceId": "gnews-market",
+"time": "2026-12-23T10:11:00Z",
+"seen": "2026-12-24T10:00:59Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {}
+},
+{
 "id": "dec4aa86fa89",
 "title": "Three Semis Drive “About 40% of Earnings Growth Next Year,” per Bryn Talkington. Micron, Nvidia and Broadcom Can’t Slip",
 "url": "https://www.tikr.com/blog/three-semis-drive-about-40-of-earnings-growth-next-year-per-bryn-talkington-micron-nvidia-and-broadcom-cant-slip?ref=yahoofinance&tlnk=yf-261223-pg692282&.tsrc=rss",
@@ -6918,46 +6944,6 @@
 "effect": 0,
 "effects": {
 "Scandinavian Enviro Systems": 0
-}
-},
-{
-"id": "3d1466640938",
-"title": "Uppgifter: Nissan och Toyota för samtal om samarbete",
-"url": "https://www.placera.se/telegram/uppgifter-nissan-och-toyota-for-samtal-om-samarbete-nikkei-20261223",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-23T09:59:06Z",
-"seen": "2026-12-23T10:01:54Z",
-"companies": [
-"Toyota",
-"Toyota Motor",
-"Honda Motor"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Toyota": 0,
-"Toyota Motor": 0,
-"Honda Motor": 0
-}
-},
-{
-"id": "ecf6acdd46e7",
-"title": "Franklin Technology minskade 6,25 procent i november - hög volatilitet inom sektorn",
-"url": "https://www.placera.se/telegram/franklin-technology-a-acc-usd-franklin-technology-minskade-6-25-procent-i-november-hog-volatilitet-inom-sektorn-20261223",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-23T09:51:00Z",
-"seen": "2026-12-23T09:51:25Z",
-"companies": [
-"Franklin Technology A Acc USD"
-],
-"kind": "news",
-"cause": "News",
-"effect": -1,
-"effects": {
-"Franklin Technology A Acc USD": -1
 }
 }
 ],
@@ -27099,5 +27085,5 @@
 }
 },
 "fiAt": "2026-12-24T09:55:55Z",
-"checked": "2026-12-24T09:00:00Z"
+"checked": "2026-12-24T10:00:00Z"
 }
