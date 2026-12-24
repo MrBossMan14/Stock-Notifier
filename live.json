@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-24T09:14:37Z",
+"updated": "2026-12-24T09:19:27Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -11,9 +11,11 @@
 "gnews-target": "ok 9 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-upgrade": "ok 10 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-cover": "ok 1 from https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-market": "ok 28 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-market": "ok 27 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
-"yahoo": "ok 20"
+"yahoo": "ok 20",
+"fi-insiders": "ok 50",
+"fi-shorts": "ok 327"
 },
 "news": [
 {
@@ -21909,11 +21911,32 @@
 }
 ],
 "shorts": {
+"SCA B": {
+"pct": 8.46,
+"date": "2026-12-23",
+"issuer": "Svenska Cellulosa Aktiebolaget SCA",
+"prev": 8.45,
+"changed": "2026-12-24"
+},
+"Tele2 B": {
+"pct": 2.17,
+"date": "2026-12-23",
+"issuer": "Tele2 AB",
+"prev": 2.18,
+"changed": "2026-12-24"
+},
 "Logistea B": {
 "pct": 2.06,
 "date": "2026-12-23",
 "issuer": "Logistea AB",
 "prev": 1.95,
+"changed": "2026-12-24"
+},
+"Intrum": {
+"pct": 10.92,
+"date": "2026-12-23",
+"issuer": "Intrum AB",
+"prev": 10.84,
 "changed": "2026-12-24"
 },
 "Mips": {
@@ -21984,13 +22007,6 @@
 "date": "2026-12-23",
 "issuer": "Sivers Semiconductors AB",
 "prev": 9.79,
-"changed": "2026-12-24"
-},
-"Intrum": {
-"pct": 10.84,
-"date": "2026-12-23",
-"issuer": "Intrum AB",
-"prev": 10.92,
 "changed": "2026-12-24"
 },
 "Haypp": {
@@ -22455,13 +22471,6 @@
 "prev": 2.43,
 "changed": "2026-12-23"
 },
-"Tele2 B": {
-"pct": 2.18,
-"date": "2026-12-22",
-"issuer": "Tele2 AB",
-"prev": 2.17,
-"changed": "2026-12-23"
-},
 "Epiroc B": {
 "pct": 2.21,
 "date": "2026-12-22",
@@ -22510,13 +22519,6 @@
 "issuer": "ENQUEST PLC",
 "prev": 0.59,
 "changed": "2026-12-23"
-},
-"SCA B": {
-"pct": 8.45,
-"date": "2026-12-22",
-"issuer": "Svenska Cellulosa Aktiebolaget SCA",
-"prev": 8.58,
-"changed": "2026-12-22"
 },
 "Re:newcell": {
 "pct": 0.64,
@@ -24088,6 +24090,30 @@
 }
 },
 "shortChanges": [
+{
+"id": "b0b6fbae0553",
+"name": "Intrum",
+"from": 10.84,
+"to": 10.92,
+"date": "2026-12-23",
+"seen": "2026-12-24T09:19:27Z"
+},
+{
+"id": "180ae55b02c0",
+"name": "Tele2 B",
+"from": 2.18,
+"to": 2.17,
+"date": "2026-12-23",
+"seen": "2026-12-24T09:19:27Z"
+},
+{
+"id": "e5c0a3c14534",
+"name": "SCA B",
+"from": 8.45,
+"to": 8.46,
+"date": "2026-12-23",
+"seen": "2026-12-24T09:19:27Z"
+},
 {
 "id": "cc5ed089cfd9",
 "name": "Intrum",
@@ -26463,30 +26489,6 @@
 "to": 6.82,
 "date": "2026-12-22",
 "seen": "2026-12-23T03:54:45Z"
-},
-{
-"id": "ce4f16f66cbf",
-"name": "Jm",
-"from": 11.68,
-"to": 11.57,
-"date": "2026-12-22",
-"seen": "2026-12-23T03:39:55Z"
-},
-{
-"id": "781a8e2ad78c",
-"name": "Itab",
-"from": 0.8,
-"to": 0.78,
-"date": "2026-12-22",
-"seen": "2026-12-23T03:39:55Z"
-},
-{
-"id": "7f52c3b4eba0",
-"name": "Sinch",
-"from": 3.03,
-"to": 3.13,
-"date": "2026-12-22",
-"seen": "2026-12-23T02:55:23Z"
 }
 ],
 "analystCounts": {
@@ -27096,6 +27098,6 @@
 "sell": 0
 }
 },
-"fiAt": "2026-12-24T09:04:45Z",
+"fiAt": "2026-12-24T09:19:27Z",
 "checked": "2026-12-24T09:00:00Z"
 }
