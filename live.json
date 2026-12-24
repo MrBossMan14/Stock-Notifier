@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-24T00:03:26Z",
+"updated": "2026-12-24T00:13:04Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -7,13 +7,15 @@
 "realtid": "ok 10 from https://www.realtid.se/feed/",
 "affarsvarlden": "HTTPError: HTTP Error 404: Not Found (https://www.affarsvarlden.se/rss)",
 "borsvarlden": "HTTPError: HTTP Error 404: Not Found (https://borsvarlden.com/feed.xml)",
-"gnews-ratings": "ok 8 from https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-ratings": "ok 9 from https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-target": "ok 8 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-upgrade": "ok 9 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-cover": "ok 1 from https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-market": "ok 30 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
-"yahoo": "ok 20"
+"yahoo": "ok 20",
+"fi-insiders": "ok 50",
+"fi-shorts": "ok 327"
 },
 "news": [
 {
@@ -956,29 +958,11 @@
 "sourceId": "placera-wire",
 "time": "2026-12-23T18:38:08Z",
 "seen": "2026-12-23T18:56:01Z",
-"companies": [
-"Chevron",
-"Chevron Corp.",
-"Broadcom",
-"SpaceX",
-"Anthropic",
-"Nvidia",
-"AMD",
-"Anthropic PBC"
-],
+"companies": [],
 "kind": "news",
 "cause": "Share move",
 "effect": 1,
-"effects": {
-"Chevron": 1,
-"Chevron Corp.": 1,
-"Broadcom": 1,
-"SpaceX": 1,
-"Anthropic": 1,
-"Nvidia": 1,
-"AMD": 1,
-"Anthropic PBC": 1
-}
+"effects": {}
 },
 {
 "id": "8341abaaa232",
@@ -1802,7 +1786,6 @@
 "Kabe",
 "Viscaria",
 "Eltel",
-"Societe Generale",
 "Nibe B",
 "Bravida",
 "Ericsson (ADR/ADS)",
@@ -1821,7 +1804,6 @@
 "Kabe": 0,
 "Viscaria": 0,
 "Eltel": 0,
-"Societe Generale": 0,
 "Nibe B": 0,
 "Bravida": 0,
 "Ericsson (ADR/ADS)": 0,
@@ -1974,15 +1956,11 @@
 "sourceId": "placera-wire",
 "time": "2026-12-23T16:26:44Z",
 "seen": "2026-12-23T16:43:46Z",
-"companies": [
-"Surgical Science"
-],
+"companies": [],
 "kind": "news",
 "cause": "News",
 "effect": 0,
-"effects": {
-"Surgical Science": 0
-}
+"effects": {}
 },
 {
 "id": "a8f70958c34a",
@@ -2074,15 +2052,11 @@
 "sourceId": "placera-wire",
 "time": "2026-12-23T16:18:30Z",
 "seen": "2026-12-23T16:38:36Z",
-"companies": [
-"IRLAB Therapeutics"
-],
+"companies": [],
 "kind": "news",
 "cause": "Management change",
 "effect": 0,
-"effects": {
-"IRLAB Therapeutics": 0
-}
+"effects": {}
 },
 {
 "id": "b8b2a41fc539",
@@ -2216,15 +2190,11 @@
 "sourceId": "placera-wire",
 "time": "2026-12-23T15:58:30Z",
 "seen": "2026-12-23T16:38:36Z",
-"companies": [
-"Maha Capital"
-],
+"companies": [],
 "kind": "news",
 "cause": "News",
 "effect": 0,
-"effects": {
-"Maha Capital": 0
-}
+"effects": {}
 },
 {
 "id": "538b71e26feb",
@@ -2488,15 +2458,11 @@
 "sourceId": "placera-wire",
 "time": "2026-12-23T15:32:50Z",
 "seen": "2026-12-23T15:37:44Z",
-"companies": [
-"Enea"
-],
+"companies": [],
 "kind": "news",
 "cause": "New order",
 "effect": 1,
-"effects": {
-"Enea": 1
-}
+"effects": {}
 },
 {
 "id": "d0ff0c2fd748",
@@ -2704,15 +2670,11 @@
 "sourceId": "placera-wire",
 "time": "2026-12-23T15:16:07Z",
 "seen": "2026-12-23T15:37:44Z",
-"companies": [
-"Kabe"
-],
+"companies": [],
 "kind": "news",
 "cause": "News",
 "effect": 0,
-"effects": {
-"Kabe": 0
-}
+"effects": {}
 },
 {
 "id": "5153ed2b7282",
@@ -2736,15 +2698,11 @@
 "sourceId": "placera-wire",
 "time": "2026-12-23T15:13:48Z",
 "seen": "2026-12-23T15:37:44Z",
-"companies": [
-"Kabe"
-],
+"companies": [],
 "kind": "news",
 "cause": "News",
 "effect": 0,
-"effects": {
-"Kabe": 0
-}
+"effects": {}
 },
 {
 "id": "b5981233cafd",
@@ -2998,29 +2956,11 @@
 "sourceId": "placera-wire",
 "time": "2026-12-23T14:55:46Z",
 "seen": "2026-12-23T15:11:42Z",
-"companies": [
-"Chevron",
-"Chevron Corp.",
-"Broadcom",
-"SpaceX",
-"Anthropic",
-"Nvidia",
-"AMD",
-"Anthropic PBC"
-],
+"companies": [],
 "kind": "news",
 "cause": "News",
 "effect": 1,
-"effects": {
-"Chevron": 1,
-"Chevron Corp.": 1,
-"Broadcom": 1,
-"SpaceX": 1,
-"Anthropic": 1,
-"Nvidia": 1,
-"AMD": 1,
-"Anthropic PBC": 1
-}
+"effects": {}
 },
 {
 "id": "a5f949e411d2",
@@ -21844,109 +21784,16 @@
 "status": "",
 "url": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Rapportsammanst%C3%A4llning/Index/A004E447-1?s%C3%B6kfunktion=Insyn",
 "name": "Logistea B"
-},
-{
-"id": "A004E4381",
-"published": "2026-12-09",
-"company": "Yubico AB",
-"person": "Patrik Tigerschiöld",
-"role": "chair",
-"related": true,
-"kind": "Avyttring",
-"action": "sold",
-"instrument": "Yubico AB",
-"type": "Aktie",
-"date": "2026-12-09",
-"volume": 4000.0,
-"price": 236.8,
-"currency": "SEK",
-"amount": 947200,
-"status": "",
-"url": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Rapportsammanst%C3%A4llning/Index/A004E438-1?s%C3%B6kfunktion=Insyn",
-"name": "Yubico"
-},
-{
-"id": "A004E4341",
-"published": "2026-12-09",
-"company": "IMHO Intermedia House AB",
-"person": "Lars Joachim Rambe",
-"role": "CEO",
-"related": false,
-"kind": "Förvärv",
-"action": "bought",
-"instrument": "Hoi Publishing B",
-"type": "Aktie",
-"date": "2026-12-09",
-"volume": 200000.0,
-"price": 0.028,
-"currency": "SEK",
-"amount": 5600,
-"status": "",
-"url": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Rapportsammanst%C3%A4llning/Index/A004E434-1?s%C3%B6kfunktion=Insyn",
-"name": "Imho Intermedia House"
-},
-{
-"id": "A004E4221",
-"published": "2026-12-09",
-"company": "Image Systems AB",
-"person": "Erik Swerup",
-"role": "insider",
-"related": false,
-"kind": "Förvärv",
-"action": "bought",
-"instrument": "Image Systems AB",
-"type": "Aktie",
-"date": "2026-12-09",
-"volume": 10000.0,
-"price": 0.575,
-"currency": "SEK",
-"amount": 5750,
-"status": "",
-"url": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Rapportsammanst%C3%A4llning/Index/A004E422-1?s%C3%B6kfunktion=Insyn",
-"name": "Image Systems"
-},
-{
-"id": "A004E4241",
-"published": "2026-12-09",
-"company": "Nolato AB",
-"person": "Anders Eriksson",
-"role": "senior executive",
-"related": false,
-"kind": "Tilldelning",
-"action": "was given",
-"instrument": "Nolato AB ser. B",
-"type": "Köpoption",
-"date": "2026-12-09",
-"volume": 140000.0,
-"price": 4.49,
-"currency": "SEK",
-"amount": 628600,
-"status": "Reviderad",
-"url": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Rapportsammanst%C3%A4llning/Index/A004E424-1?s%C3%B6kfunktion=Insyn",
-"name": "Nolato B"
-},
-{
-"id": "A004E4261",
-"published": "2026-12-09",
-"company": "engcon AB",
-"person": "Stig Engström",
-"role": "board member",
-"related": true,
-"kind": "Förvärv",
-"action": "bought",
-"instrument": "engcon AB ser. B",
-"type": "Aktie",
-"date": "2026-12-09",
-"volume": 1400.0,
-"price": 47.5,
-"currency": "SEK",
-"amount": 66500,
-"status": "Reviderad",
-"url": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Rapportsammanst%C3%A4llning/Index/A004E426-1?s%C3%B6kfunktion=Insyn",
-"name": "Engcon B"
 }
 ],
 "shorts": {
+"New Wave": {
+"pct": 8.26,
+"date": "2026-12-23",
+"issuer": "New Wave Group AB",
+"prev": 8.27,
+"changed": "2026-12-24"
+},
 "Bonesupport": {
 "pct": 3.69,
 "date": "2026-12-23",
@@ -22617,13 +22464,6 @@
 "date": "2026-12-21",
 "issuer": "Mips AB",
 "prev": 9.26,
-"changed": "2026-12-22"
-},
-"New Wave": {
-"pct": 8.27,
-"date": "2026-12-21",
-"issuer": "New Wave Group AB",
-"prev": 8.15,
 "changed": "2026-12-22"
 },
 "Wallenstam B": {
@@ -24126,6 +23966,14 @@
 }
 },
 "shortChanges": [
+{
+"id": "85ca3b4b2174",
+"name": "New Wave",
+"from": 8.27,
+"to": 8.26,
+"date": "2026-12-23",
+"seen": "2026-12-24T00:13:04Z"
+},
 {
 "id": "4c3cb080ebdc",
 "name": "Enea",
@@ -26517,14 +26365,6 @@
 "to": 0.65,
 "date": "2026-12-18",
 "seen": "2026-12-22T14:21:04Z"
-},
-{
-"id": "7781b7bcfd6f",
-"name": "Boule Diagnostics",
-"from": 1.56,
-"to": 1.45,
-"date": "2026-12-21",
-"seen": "2026-12-22T14:21:04Z"
 }
 ],
 "analystCounts": {
@@ -27134,6 +26974,6 @@
 "sell": 0
 }
 },
-"fiAt": "2026-12-23T23:58:25Z",
+"fiAt": "2026-12-24T00:13:04Z",
 "checked": "2026-12-24T00:00:00Z"
 }
