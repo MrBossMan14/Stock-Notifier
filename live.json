@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-24T07:06:33Z",
+"updated": "2026-12-24T07:16:19Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -9,11 +9,13 @@
 "borsvarlden": "HTTPError: HTTP Error 404: Not Found (https://borsvarlden.com/feed.xml)",
 "gnews-ratings": "ok 10 from https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-target": "ok 9 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-upgrade": "ok 10 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-upgrade": "HTTPError: HTTP Error 429: Too Many Requests (https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv)",
 "gnews-cover": "ok 1 from https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-market": "ok 28 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-market": "ok 29 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
-"yahoo": "ok 19"
+"yahoo": "ok 19",
+"fi-insiders": "ok 50",
+"fi-shorts": "ok 327"
 },
 "news": [
 {
@@ -21888,34 +21890,6 @@
 "prev": 0.55,
 "changed": "2026-12-24"
 },
-"Maha Energy": {
-"pct": 2.13,
-"date": "2026-12-23",
-"issuer": "MAHA ENERGY AB",
-"prev": 2.21,
-"changed": "2026-12-24"
-},
-"Gruvaktiebolaget Viscaria": {
-"pct": 1.32,
-"date": "2026-12-23",
-"issuer": "Gruvaktiebolaget Viscaria",
-"prev": 1.24,
-"changed": "2026-12-24"
-},
-"Studsvik": {
-"pct": 2.89,
-"date": "2026-12-23",
-"issuer": "Studsvik AB",
-"prev": 2.99,
-"changed": "2026-12-24"
-},
-"Boliden": {
-"pct": 4.95,
-"date": "2026-12-23",
-"issuer": "Boliden AB",
-"prev": 4.88,
-"changed": "2026-12-24"
-},
 "Sivers Semiconductors": {
 "pct": 9.85,
 "date": "2026-12-23",
@@ -22055,6 +22029,13 @@
 "issuer": "engcon AB",
 "prev": 4.83,
 "changed": "2026-12-23"
+},
+"Studsvik": {
+"pct": 2.99,
+"date": "2026-12-22",
+"issuer": "Studsvik AB",
+"prev": 2.89,
+"changed": "2026-12-24"
 },
 "Rvrc": {
 "pct": 3.03,
@@ -22231,6 +22212,13 @@
 "prev": 1.97,
 "changed": "2026-12-23"
 },
+"Boliden": {
+"pct": 4.88,
+"date": "2026-12-22",
+"issuer": "Boliden AB",
+"prev": 4.95,
+"changed": "2026-12-24"
+},
 "Vicore Pharma": {
 "pct": 6.62,
 "date": "2026-12-22",
@@ -22307,6 +22295,13 @@
 "issuer": "Acast AB (publ)",
 "prev": 0.4,
 "changed": "2026-12-23"
+},
+"Gruvaktiebolaget Viscaria": {
+"pct": 1.24,
+"date": "2026-12-22",
+"issuer": "Gruvaktiebolaget Viscaria",
+"prev": 1.32,
+"changed": "2026-12-24"
 },
 "Volati": {
 "pct": 0.31,
@@ -23068,6 +23063,13 @@
 "issuer": "Paradox Interactive AB (publ)",
 "prev": 0.43,
 "changed": "2026-12-21"
+},
+"Maha Energy": {
+"pct": 2.21,
+"date": "2026-12-17",
+"issuer": "MAHA ENERGY AB",
+"prev": 2.13,
+"changed": "2026-12-24"
 },
 "Husqvarna B": {
 "pct": 4.71,
@@ -24060,6 +24062,38 @@
 }
 },
 "shortChanges": [
+{
+"id": "d206334b6430",
+"name": "Maha Energy",
+"from": 2.13,
+"to": 2.21,
+"date": "2026-12-17",
+"seen": "2026-12-24T07:16:19Z"
+},
+{
+"id": "039037caf036",
+"name": "Gruvaktiebolaget Viscaria",
+"from": 1.32,
+"to": 1.24,
+"date": "2026-12-22",
+"seen": "2026-12-24T07:16:19Z"
+},
+{
+"id": "810ae1b6ad37",
+"name": "Boliden",
+"from": 4.95,
+"to": 4.88,
+"date": "2026-12-22",
+"seen": "2026-12-24T07:16:19Z"
+},
+{
+"id": "3eeeed1e4da1",
+"name": "Studsvik",
+"from": 2.89,
+"to": 2.99,
+"date": "2026-12-22",
+"seen": "2026-12-24T07:16:19Z"
+},
 {
 "id": "f753951be3c1",
 "name": "Cellavision",
@@ -26427,38 +26461,6 @@
 "to": 1.47,
 "date": "2026-12-15",
 "seen": "2026-12-22T15:11:18Z"
-},
-{
-"id": "a3f6b034be78",
-"name": "Haypp",
-"from": 3.4,
-"to": 3.5,
-"date": "2026-12-21",
-"seen": "2026-12-22T15:11:18Z"
-},
-{
-"id": "0a5da1d192ac",
-"name": "Evolution",
-"from": 3.89,
-"to": 3.9,
-"date": "2026-12-21",
-"seen": "2026-12-22T15:11:18Z"
-},
-{
-"id": "523490cda2b1",
-"name": "Thule",
-"from": 4.46,
-"to": 4.27,
-"date": "2026-12-16",
-"seen": "2026-12-22T15:11:18Z"
-},
-{
-"id": "317698a3e78c",
-"name": "Powercell Sweden",
-"from": 4.65,
-"to": 4.54,
-"date": "2026-12-21",
-"seen": "2026-12-22T15:11:18Z"
 }
 ],
 "analystCounts": {
@@ -27068,6 +27070,6 @@
 "sell": 0
 }
 },
-"fiAt": "2026-12-24T07:01:27Z",
+"fiAt": "2026-12-24T07:16:19Z",
 "checked": "2026-12-24T07:00:00Z"
 }
