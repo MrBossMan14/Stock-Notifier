@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-24T09:51:06Z",
+"updated": "2026-12-24T09:55:55Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -11,9 +11,11 @@
 "gnews-target": "ok 9 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-upgrade": "ok 8 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-cover": "ok 1 from https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-market": "ok 27 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-market": "ok 26 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
-"yahoo": "ok 20"
+"yahoo": "ok 20",
+"fi-insiders": "ok 50",
+"fi-shorts": "ok 327"
 },
 "news": [
 {
@@ -21907,6 +21909,27 @@
 }
 ],
 "shorts": {
+"Jm": {
+"pct": 12.03,
+"date": "2026-12-23",
+"issuer": "JM AB",
+"prev": 11.93,
+"changed": "2026-12-24"
+},
+"Boliden": {
+"pct": 5.05,
+"date": "2026-12-23",
+"issuer": "Boliden AB",
+"prev": 4.95,
+"changed": "2026-12-24"
+},
+"Asker Healthcare": {
+"pct": 3.93,
+"date": "2026-12-23",
+"issuer": "Asker Healthcare Group AB",
+"prev": 4.03,
+"changed": "2026-12-24"
+},
 "Nibe Industrier": {
 "pct": 6.38,
 "date": "2026-12-23",
@@ -21928,13 +21951,6 @@
 "prev": 2.4,
 "changed": "2026-12-24"
 },
-"Jm": {
-"pct": 11.93,
-"date": "2026-12-23",
-"issuer": "JM AB",
-"prev": 11.83,
-"changed": "2026-12-24"
-},
 "Skf Vertevo": {
 "pct": 2.43,
 "date": "2026-12-22",
@@ -21954,6 +21970,13 @@
 "date": "2026-12-23",
 "issuer": "Samhällsbyggnadsbolaget i Norden AB",
 "prev": 13.52,
+"changed": "2026-12-24"
+},
+"SCA B": {
+"pct": 8.46,
+"date": "2026-12-23",
+"issuer": "Svenska Cellulosa Aktiebolaget SCA",
+"prev": 8.45,
 "changed": "2026-12-24"
 },
 "Tele2 B": {
@@ -22031,13 +22054,6 @@
 "date": "2026-12-23",
 "issuer": "Studsvik AB",
 "prev": 2.99,
-"changed": "2026-12-24"
-},
-"Boliden": {
-"pct": 4.95,
-"date": "2026-12-23",
-"issuer": "Boliden AB",
-"prev": 4.88,
 "changed": "2026-12-24"
 },
 "Sivers Semiconductors": {
@@ -22523,13 +22539,6 @@
 "prev": 0.59,
 "changed": "2026-12-23"
 },
-"SCA B": {
-"pct": 8.45,
-"date": "2026-12-22",
-"issuer": "Svenska Cellulosa Aktiebolaget SCA",
-"prev": 8.46,
-"changed": "2026-12-24"
-},
 "Re:newcell": {
 "pct": 0.64,
 "date": "2024-01-24",
@@ -22795,11 +22804,6 @@
 "issuer": "Acconeer AB",
 "prev": 0.46,
 "changed": "2026-12-21"
-},
-"Asker Healthcare": {
-"pct": 4.03,
-"date": "2026-12-18",
-"issuer": "Asker Healthcare Group AB"
 },
 "Corem Property": {
 "pct": 4.68,
@@ -24086,6 +24090,38 @@
 }
 },
 "shortChanges": [
+{
+"id": "e5c0a3c14534",
+"name": "SCA B",
+"from": 8.45,
+"to": 8.46,
+"date": "2026-12-23",
+"seen": "2026-12-24T09:55:55Z"
+},
+{
+"id": "9e19e9481758",
+"name": "Asker Healthcare",
+"from": 4.03,
+"to": 3.93,
+"date": "2026-12-23",
+"seen": "2026-12-24T09:55:55Z"
+},
+{
+"id": "b8a52cf31ff5",
+"name": "Boliden",
+"from": 4.95,
+"to": 5.05,
+"date": "2026-12-23",
+"seen": "2026-12-24T09:55:55Z"
+},
+{
+"id": "33087d970e48",
+"name": "Jm",
+"from": 11.93,
+"to": 12.03,
+"date": "2026-12-23",
+"seen": "2026-12-24T09:55:55Z"
+},
 {
 "id": "7bf93e67d6ae",
 "name": "SCA B",
@@ -26453,38 +26489,6 @@
 "to": 2.2,
 "date": "2026-12-21",
 "seen": "2026-12-23T08:25:46Z"
-},
-{
-"id": "9c3755553920",
-"name": "Sivers Semiconductors",
-"from": 9.62,
-"to": 9.63,
-"date": "2026-12-22",
-"seen": "2026-12-23T08:25:46Z"
-},
-{
-"id": "a687aef7bb36",
-"name": "Plejd",
-"from": 2.43,
-"to": 2.55,
-"date": "2026-12-22",
-"seen": "2026-12-23T08:25:46Z"
-},
-{
-"id": "560f95979534",
-"name": "Boliden",
-"from": 4.47,
-"to": 4.58,
-"date": "2026-12-22",
-"seen": "2026-12-23T08:10:41Z"
-},
-{
-"id": "41fc88e06cae",
-"name": "Sivers Semiconductors",
-"from": 9.63,
-"to": 9.62,
-"date": "2026-12-22",
-"seen": "2026-12-23T07:55:44Z"
 }
 ],
 "analystCounts": {
@@ -27094,6 +27098,6 @@
 "sell": 0
 }
 },
-"fiAt": "2026-12-24T09:41:11Z",
+"fiAt": "2026-12-24T09:55:55Z",
 "checked": "2026-12-24T09:00:00Z"
 }
