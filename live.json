@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-24T11:52:08Z",
+"updated": "2026-12-24T12:02:56Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -7,17 +7,33 @@
 "realtid": "ok 10 from https://www.realtid.se/feed/",
 "affarsvarlden": "HTTPError: HTTP Error 404: Not Found (https://www.affarsvarlden.se/rss)",
 "borsvarlden": "HTTPError: HTTP Error 404: Not Found (https://borsvarlden.com/feed.xml)",
-"gnews-ratings": "ok 10 from https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-ratings": "ok 9 from https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-target": "ok 9 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-upgrade": "ok 10 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-cover": "ok 1 from https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-market": "ok 27 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-upgrade": "ok 8 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-cover": "HTTPError: HTTP Error 429: Too Many Requests (https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv)",
+"gnews-market": "ok 28 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
-"yahoo": "ok 20",
-"fi-insiders": "ok 50",
-"fi-shorts": "ok 327"
+"yahoo": "ok 20"
 },
 "news": [
+{
+"id": "bd75f77ba217",
+"title": "Meta Ordered to Halt Sales of Smart Glasses in Netherlands Over Privacy Concerns",
+"url": "https://finance.yahoo.com/technology/ai/articles/meta-ordered-halt-sales-smart-114811438.html?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-24T11:48:11Z",
+"seen": "2026-12-24T12:02:56Z",
+"companies": [
+"Meta"
+],
+"kind": "news",
+"cause": "New order",
+"effect": 1,
+"effects": {
+"Meta": 1
+}
+},
 {
 "id": "7f13e164c965",
 "title": "Good News For Nvidia Stock Investors",
@@ -84,6 +100,24 @@
 "effect": 1,
 "effects": {
 "Amazon": 1
+}
+},
+{
+"id": "ad951aace063",
+"title": "Anthony Scaramucci Slams Alexandria Ocasio-Cortez Over Amazon’s Abandoned New York HQ, Calls Her Misguided: ‘The Politician Who Scares Me Most’",
+"url": "https://finance.yahoo.com/economy/policy/articles/anthony-scaramucci-slams-alexandria-ocasio-104506254.html?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-24T10:45:06Z",
+"seen": "2026-12-24T12:02:56Z",
+"companies": [
+"Amazon"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Amazon": 0
 }
 },
 {
@@ -6907,42 +6941,6 @@
 "effects": {
 "Nvidia": 0
 }
-},
-{
-"id": "9e16c9b91f19",
-"title": "California Voters Made Its 12.3% Top Rate Permanent. A 64-Year-Old Moving to Reno With $2 Million of Apple Stock Sells the Week After the Move, Not the Week Before",
-"url": "https://247wallst.com/personal-finance/2026/12/23/california-voters-made-its-12-3-top-rate-permanent-a-64-year-old-moving-to-reno-with-2-million-of-apple-stock-sells-the-week-after-the-move-not-the-week-before/?.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-23T10:09:29Z",
-"seen": "2026-12-23T10:39:16Z",
-"companies": [
-"Apple"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Apple": 0
-}
-},
-{
-"id": "790bab00a78a",
-"title": "Nvidia Stock Is Doing Something for Only the 7th Time in History, and It Signals a Big Move in 2027",
-"url": "https://www.fool.com/investing/2026/12/23/nvidia-stock-doing-something-7th-time-big-move-2027/?.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-23T10:08:01Z",
-"seen": "2026-12-23T10:39:16Z",
-"companies": [
-"Nvidia"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Nvidia": 0
-}
 }
 ],
 "ratings": [
@@ -9405,306 +9403,6 @@
 "summary": "Piper Sandler cut Netflix to neutral (from overweight), target 70 USD (was 78 USD). The share is at 60.0 USD, 17% below the target.",
 "source": "Placera (Finwire)",
 "url": "https://www.placera.se/telegram/netflix-piper-sandler-sanker-netflix-till-neutral-overvikt-riktkurs-70-dollar-78-20261211"
-},
-{
-"id": "c181f733dba5",
-"name": "Beijer Alma B",
-"symbol": "BEIA-B.ST",
-"known": true,
-"firm": "SEB",
-"kind": "buy",
-"action": "target_up",
-"rating": "repeats",
-"target": "380 kr",
-"date": "2026-12-10",
-"summary": "SEB raised its Beijer Alma target to 380 kr from 352 kr and still says buy. The share is at 327 kr, 16% below the target.",
-"source": "Aktiellt",
-"url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA0YVBjb3JVbXNVWEhTdW1QWTNyMGw2OHdnNlhPTkM1THRBZktXcDYwbzctTU5zRWdmWU92bzBBRlU5b2dIWDR0a2dIMFJnLXhleEYxYnFNdk5EdE41T1Q0?oc=5"
-},
-{
-"id": "f3a61750b625",
-"name": "Genmab",
-"symbol": "GMAB.CO",
-"known": true,
-"firm": "BNP Paribas",
-"kind": "buy",
-"action": "target_up",
-"rating": "repeats",
-"target": "4 600 DKK",
-"date": "2026-12-10",
-"summary": "BNP Paribas raised its Genmab target to 4 600 DKK from 4 500 DKK and still says outperform. The share is at 3 934 DKK, 17% below the target.",
-"source": "Placera (Finwire)",
-"url": "https://www.placera.se/telegram/genmab-bnp-paribas-hojer-riktkursen-for-genmab-till-4-600-danska-kronor-4-500-upprepar-outperform-bn-20261210"
-},
-{
-"id": "d8f0e320cee0",
-"name": "Novo Nordisk B",
-"symbol": "NOVO-B.CO",
-"known": true,
-"firm": "BNP Paribas",
-"kind": "hold",
-"action": "target_up",
-"rating": "repeats",
-"target": "308 DKK",
-"date": "2026-12-10",
-"summary": "BNP Paribas raised its Novo Nordisk target to 308 DKK from 295 DKK and still says neutral. The share is at 285 DKK, 8% below the target.",
-"source": "Placera (Finwire)",
-"url": "https://www.placera.se/telegram/novo-nordisk-bnp-paribas-hojer-riktkursen-for-novo-nordisk-till-308-danska-kronor-295-upprepar-neutral-bn-20261210"
-},
-{
-"id": "f11926448e05",
-"name": "Electrolux B",
-"symbol": "ELUX-B.ST",
-"known": true,
-"firm": "DNB Carnegie",
-"kind": "buy",
-"action": "target_down",
-"rating": "repeats",
-"target": "48 kr",
-"date": "2026-12-10",
-"summary": "DNB Carnegie lowered its Electrolux target to 48 kr from 50 kr but still says buy. The share is at 28.0 kr, 71% below the target.",
-"source": "Placera (Finwire)",
-"url": "https://www.placera.se/telegram/electrolux-dnb-carnegie-sanker-riktkursen-for-electrolux-till-48-kronor-50-upprepar-kop-20261210"
-},
-{
-"id": "4a46b7c6c938",
-"name": "Sobi",
-"symbol": "SOBI.ST",
-"known": true,
-"firm": "BNP Paribas",
-"kind": "buy",
-"action": "target_up",
-"rating": "repeats",
-"target": "580 kr",
-"date": "2026-12-10",
-"summary": "BNP Paribas raised its Sobi target to 580 kr from 575 kr and still says outperform. The share is at 522 kr, 11% below the target.",
-"source": "Placera (Finwire)",
-"url": "https://www.placera.se/telegram/swedish-orphan-biovitrum-bnp-paribas-hojer-riktkursen-for-sobi-till-580-kronor-575-upprepar-outperform-bn-20261210"
-},
-{
-"id": "973f9f7211b1",
-"name": "Boliden",
-"symbol": "BOL.ST",
-"known": true,
-"firm": "Morgan Stanley",
-"kind": "hold",
-"action": "target_down",
-"rating": "repeats",
-"target": "530 kr",
-"date": "2026-12-10",
-"summary": "Morgan Stanley lowered its Boliden target to 530 kr from 571 kr and still says equal weight. The share is at 472 kr, 12% below the target.",
-"source": "Placera (Finwire)",
-"url": "https://www.placera.se/telegram/boliden-morgan-stanley-sanker-riktkursen-for-boliden-till-530-kronor-571-upprepar-jamvikt-bn-20261210"
-},
-{
-"id": "eea5aef7ce2e",
-"name": "Fortum",
-"symbol": "FORTUM.HE",
-"known": true,
-"firm": "JP Morgan",
-"kind": "hold",
-"action": "target_down",
-"rating": "repeats",
-"target": "22.90 EUR",
-"date": "2026-12-10",
-"summary": "JP Morgan lowered its Fortum target to 22.90 EUR from 24.40 EUR and still says neutral. The share is at 22.4 EUR, 2% below the target.",
-"source": "Placera (Finwire)",
-"url": "https://www.placera.se/telegram/fortum-jp-morgan-sanker-riktkursen-for-fortum-till-22-90-euro-24-40-upprepar-neutral-bn-20261210"
-},
-{
-"id": "f49ab3636cba",
-"name": "Novo Nordisk B",
-"symbol": "NOVO-B.CO",
-"known": true,
-"firm": "HSBC",
-"kind": "hold",
-"action": "target_up",
-"rating": "repeats",
-"target": "300 DKK",
-"date": "2026-12-10",
-"summary": "HSBC raised its Novo Nordisk target to 300 DKK from 280 DKK and still says hold. The share is at 286 DKK, 5% below the target.",
-"source": "Aktiellt",
-"url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9DRG9QUGthYkVIZ2M2YzBTU2JJaHNlYkhHcmtzNmJzVVZrdjdXQ1pHR0hhZDM5eHBUNUp1WUl1Ml84OWhYa1Vrd2tGYVE2V0UyeFdEcHUxTklnUlhxc24w?oc=5"
-},
-{
-"id": "52578bb12ae9",
-"name": "Neste",
-"symbol": "NESTE.HE",
-"known": true,
-"firm": "DNB Carnegie",
-"kind": "hold",
-"action": "downgrade",
-"rating": "downgrade",
-"target": "25 EUR",
-"date": "2026-12-10",
-"summary": "DNB Carnegie cut Neste to hold (from buy), target 25 EUR (was 39 EUR). The share is at 23.1 EUR, 8% below the target.",
-"source": "Placera (Finwire)",
-"url": "https://www.placera.se/telegram/neste-dnb-carnegie-sanker-neste-till-behall-kop-riktkurs-25-euro-39-20261210"
-},
-{
-"id": "a9afc2c19885",
-"name": "AstraZeneca",
-"symbol": "AZN.ST",
-"known": true,
-"firm": "HSBC",
-"kind": "buy",
-"action": "upgrade",
-"rating": "upgrade",
-"target": "165 GBP",
-"date": "2026-12-10",
-"summary": "HSBC upgraded AstraZeneca to buy (from hold), target 165 GBP. The share is at 1 950 kr.",
-"source": "Placera (Finwire)",
-"url": "https://www.placera.se/telegram/astrazeneca-hsbc-hojer-astra-zeneca-till-kop-behall-riktkurs-165-pund-bn-20261210"
-},
-{
-"id": "9b967387d3a5",
-"name": "Ørsted",
-"symbol": "ORSTED.CO",
-"known": true,
-"firm": "JP Morgan",
-"kind": "buy",
-"action": "upgrade",
-"rating": "upgrade",
-"target": "175 DKK",
-"date": "2026-12-10",
-"summary": "JP Morgan upgraded Ørsted to overweight (from neutral), target 175 DKK. The share is at 147 DKK, 19% below the target.",
-"source": "Placera (Finwire)",
-"url": "https://www.placera.se/telegram/orsted-jp-morgan-hojer-orsted-till-overvikt-neutral-riktkurs-175-danska-kronor-bn-20261210"
-},
-{
-"id": "6e8e7756a4be",
-"name": "SKF B",
-"symbol": "SKF-B.ST",
-"known": true,
-"firm": "SEB",
-"kind": "buy",
-"action": "upgrade",
-"rating": "upgrade",
-"target": "330 kr",
-"date": "2026-12-10",
-"summary": "SEB upgraded SKF to buy (from hold), target 330 kr (was 285 kr). The share is at 264 kr, 25% below the target.",
-"source": "Placera (Finwire)",
-"url": "https://www.placera.se/telegram/skf-seb-hojer-skf-till-kop-behall-riktkurs-330-kronor-285-20261210"
-},
-{
-"id": "a5b54ae998e2",
-"name": "Boliden",
-"symbol": "BOL.ST",
-"known": true,
-"firm": "DNB Carnegie",
-"kind": "hold",
-"action": "target_down",
-"rating": "repeats",
-"target": "530 kr",
-"date": "2026-12-10",
-"summary": "DNB Carnegie lowered its Boliden target to 530 kr from 550 kr and still says hold. The share is at 472 kr, 12% below the target.",
-"source": "Placera (Finwire)",
-"url": "https://www.placera.se/telegram/boliden-dnb-carnegie-sanker-riktkursen-for-boliden-till-530-kronor-550-upprepar-behall-20261210"
-},
-{
-"id": "c1d35d37d955",
-"name": "Coloplast B",
-"symbol": "COLO-B.CO",
-"known": true,
-"firm": "Bank of America",
-"kind": "sell",
-"action": "downgrade",
-"rating": "downgrade",
-"target": "420 DKK",
-"date": "2026-12-10",
-"summary": "Bank of America cut Coloplast to underperform (from neutral), target 420 DKK. The share is at 492 DKK, 15% above the target.",
-"source": "Placera (Finwire)",
-"url": "https://www.placera.se/telegram/coloplast-bank-of-america-sanker-coloplast-till-underperform-neutral-riktkurs-420-danska-kronor-bn-20261210"
-},
-{
-"id": "ef2a008a361f",
-"name": "Adobe",
-"symbol": "ADBE",
-"known": true,
-"firm": "Bernstein",
-"kind": "hold",
-"action": "downgrade",
-"rating": "downgrade",
-"target": "215 USD",
-"date": "2026-12-10",
-"summary": "Bernstein cut Adobe to market perform (from outperform), target 215 USD (was 373 USD). The share is at 204 USD, 5% below the target.",
-"source": "Aktiellt",
-"url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5QZ3EwZGRUVXVCNjVIQWFRQjdfSkUzTUtLdkxpUS1rdDN0MGkzVEpSWFdwODhESGRlaEk4dFJLSmc1eEtYX1FzRG5GV2dLUmEtVzZHZDRLVXBiREczZjZZ?oc=5"
-},
-{
-"id": "ee6816c04ef7",
-"name": "SKF Vertevo",
-"symbol": "",
-"known": false,
-"firm": "SB1 Markets",
-"kind": "buy",
-"action": "initiate",
-"rating": "new coverage",
-"target": "90 kr",
-"date": "2026-12-10",
-"summary": "SB1 Markets started covering SKF Vertevo with buy, target 90 kr.",
-"source": "Placera (Finwire)",
-"url": "https://www.placera.se/telegram/skf-vertevo-sb1-markets-inleder-bevakning-pa-skf-vertevo-med-kop-och-riktkurs-90-kronor-20261210"
-},
-{
-"id": "16603be2fcf3",
-"name": "Pfizer",
-"symbol": "PFE",
-"known": true,
-"firm": "HSBC",
-"kind": "buy",
-"action": "upgrade",
-"rating": "upgrade",
-"target": "35 USD",
-"date": "2026-12-10",
-"summary": "HSBC upgraded Pfizer to buy (from hold), target 35 USD (was 30 USD). The share is at 27.8 USD, 26% below the target.",
-"source": "Aktiellt",
-"url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE0wQzR0RXNFanF0RkJxSVB3WGpTYjYzRVBjWUpISHRCMHFPUktNWjNUZlJiUE5ROGhKQ2lDZ0dwdk01M3NzbUpxbkoxZWF5Z3hMQm5xdVpCU25SZ2dMZDBr?oc=5"
-},
-{
-"id": "aaeb9abc5d60",
-"name": "Novartis",
-"symbol": "NOVN.SW",
-"known": true,
-"firm": "HSBC",
-"kind": "buy",
-"action": "upgrade",
-"rating": "upgrade",
-"target": "",
-"date": "2026-12-10",
-"summary": "HSBC upgraded Novartis to buy (from hold). The share is at 134 CHF.",
-"source": "Placera (Finwire)",
-"url": "https://www.placera.se/telegram/novartis-hsbc-hojer-novartis-till-kop-behall-bn-20261210"
-},
-{
-"id": "36f0f911bff0",
-"name": "Acast",
-"symbol": "",
-"known": false,
-"firm": "Danske Bank",
-"kind": "buy",
-"action": "initiate",
-"rating": "new coverage",
-"target": "45 kr",
-"date": "2026-12-10",
-"summary": "Danske Bank started covering Acast with buy, target 45 kr.",
-"source": "Placera (Finwire)",
-"url": "https://www.placera.se/telegram/acast-danske-bank-inleder-bevakning-pa-acast-med-kop-och-riktkurs-45-kronor-bn-20261210"
-},
-{
-"id": "cdca7d965ad7",
-"name": "Elekta B",
-"symbol": "EKTA-B.ST",
-"known": true,
-"firm": "Bank of America",
-"kind": "sell",
-"action": "target_up",
-"rating": "repeats",
-"target": "54.50 kr",
-"date": "2026-12-10",
-"summary": "Bank of America raised its Elekta target to 54.50 kr from 50 kr and still says underperform. The share is at 59.8 kr, 9% above the target.",
-"source": "Placera (Finwire)",
-"url": "https://www.placera.se/telegram/elekta-bank-of-america-hojer-riktkursen-for-elekta-till-54-5-kronor-50-upprepar-underperform-20261210"
 }
 ],
 "highly": [
@@ -9751,31 +9449,18 @@
 "upside": 13.1
 },
 {
-"name": "AstraZeneca",
-"symbol": "AZN.ST",
-"firms": [
-"HSBC",
-"Barclays"
-],
-"since": "2026-12-16",
-"expires": "2026-12-24",
-"price": 1859.0,
-"currency": "SEK"
-},
-{
 "name": "Beijer Alma B",
 "symbol": "BEIA-B.ST",
 "firms": [
-"SEB",
 "Pareto Securities",
 "DNB Carnegie"
 ],
-"since": "2026-12-16",
+"since": "2026-12-21",
 "expires": "2026-12-30",
 "price": 362.5,
 "currency": "SEK",
-"avgTarget": 386.67,
-"upside": 6.7
+"avgTarget": 390.0,
+"upside": 7.6
 },
 {
 "name": "Beijer Ref B",
@@ -9905,6 +9590,12 @@
 }
 ],
 "dropped": [
+{
+"name": "AstraZeneca",
+"date": "2026-12-24",
+"time": "2026-12-24T12:02:56Z",
+"why": "fewer than 2 banks say buy in the last 2 weeks"
+},
 {
 "name": "OEM International",
 "date": "2026-12-23",
@@ -26571,7 +26262,7 @@
 "sell": 0
 },
 "AstraZeneca": {
-"buy": 2,
+"buy": 1,
 "hold": 1,
 "sell": 0
 },
@@ -26581,7 +26272,7 @@
 "sell": 0
 },
 "Electrolux B": {
-"buy": 1,
+"buy": 0,
 "hold": 0,
 "sell": 1
 },
@@ -26610,17 +26301,7 @@
 "hold": 3,
 "sell": 0
 },
-"SKF B": {
-"buy": 1,
-"hold": 0,
-"sell": 0
-},
 "Volvo B": {
-"buy": 0,
-"hold": 0,
-"sell": 1
-},
-"Elekta B": {
 "buy": 0,
 "hold": 0,
 "sell": 1
@@ -26642,7 +26323,7 @@
 },
 "Boliden": {
 "buy": 0,
-"hold": 2,
+"hold": 1,
 "sell": 1
 },
 "Boozt": {
@@ -26736,7 +26417,7 @@
 "sell": 0
 },
 "Beijer Alma B": {
-"buy": 3,
+"buy": 2,
 "hold": 0,
 "sell": 0
 },
@@ -26863,7 +26544,7 @@
 "Coloplast B": {
 "buy": 0,
 "hold": 0,
-"sell": 2
+"sell": 1
 },
 "Itab": {
 "buy": 1,
@@ -27022,7 +26703,7 @@
 },
 "Fortum": {
 "buy": 0,
-"hold": 2,
+"hold": 1,
 "sell": 0
 },
 "Nvidia": {
@@ -27074,58 +26755,8 @@
 "buy": 0,
 "hold": 1,
 "sell": 0
-},
-"Genmab": {
-"buy": 1,
-"hold": 0,
-"sell": 0
-},
-"Novo Nordisk B": {
-"buy": 0,
-"hold": 2,
-"sell": 0
-},
-"Sobi": {
-"buy": 1,
-"hold": 0,
-"sell": 0
-},
-"Neste": {
-"buy": 0,
-"hold": 1,
-"sell": 0
-},
-"Ørsted": {
-"buy": 1,
-"hold": 0,
-"sell": 0
-},
-"Adobe": {
-"buy": 0,
-"hold": 1,
-"sell": 0
-},
-"SKF Vertevo": {
-"buy": 1,
-"hold": 0,
-"sell": 0
-},
-"Pfizer": {
-"buy": 1,
-"hold": 0,
-"sell": 0
-},
-"Novartis": {
-"buy": 1,
-"hold": 0,
-"sell": 0
-},
-"Acast": {
-"buy": 1,
-"hold": 0,
-"sell": 0
 }
 },
 "fiAt": "2026-12-24T11:52:08Z",
-"checked": "2026-12-24T11:00:00Z"
+"checked": "2026-12-24T12:00:00Z"
 }
