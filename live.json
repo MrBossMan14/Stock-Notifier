@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-24T05:40:58Z",
+"updated": "2026-12-24T05:50:48Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -10,14 +10,30 @@
 "gnews-ratings": "ok 9 from https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-target": "ok 8 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-upgrade": "ok 8 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-cover": "ok 1 from https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-market": "ok 31 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-cover": "HTTPError: HTTP Error 429: Too Many Requests (https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv)",
+"gnews-market": "ok 32 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
-"yahoo": "ok 19",
-"fi-insiders": "ok 50",
-"fi-shorts": "ok 327"
+"yahoo": "ok 19"
 },
 "news": [
+{
+"id": "2de43620d588",
+"title": "Doba Launches Direct Amazon Listing With ASIN Matching and AI-Assisted Listing Optimization",
+"url": "https://finance.yahoo.com/small-business/articles/doba-launches-direct-amazon-listing-053900114.html?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-24T05:39:00Z",
+"seen": "2026-12-24T05:50:48Z",
+"companies": [
+"Amazon"
+],
+"kind": "news",
+"cause": "Approval or launch",
+"effect": 1,
+"effects": {
+"Amazon": 1
+}
+},
 {
 "id": "efbd9132e214",
 "title": "Tvåan på Sveavägen kostade 15 400 – borde ha kostat 8 000",
@@ -6904,24 +6920,6 @@
 "effect": 0,
 "effects": {
 "Note": 0
-}
-},
-{
-"id": "33e24881c3f2",
-"title": "Ambu blir av med publik blankare",
-"url": "https://www.placera.se/telegram/ambu-ambu-blir-av-med-publik-blankare-20261223",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-23T09:24:29Z",
-"seen": "2026-12-23T09:40:52Z",
-"companies": [
-"Ambu"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Ambu": 0
 }
 }
 ],
