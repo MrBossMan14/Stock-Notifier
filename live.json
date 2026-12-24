@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-24T12:51:14Z",
+"updated": "2026-12-24T12:56:05Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -13,9 +13,29 @@
 "gnews-cover": "ok 1 from https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-market": "ok 26 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
-"yahoo": "ok 20"
+"yahoo": "ok 20",
+"fi-insiders": "ok 50",
+"fi-shorts": "ok 327"
 },
 "news": [
+{
+"id": "9c4204d76b8e",
+"title": "Shareholder Lawsuit Alleges Jeff Bezos Sold Nearly $37 Billion Of Amazon Stock At Prices Inflated By Prime “Dark Patterns”",
+"url": "https://247wallst.com/investing/2026/12/24/shareholder-lawsuit-alleges-jeff-bezos-sold-nearly-37-billion-of-amazon-stock-at-prices-inflated-by-prime-dark-patterns/?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-24T12:37:08Z",
+"seen": "2026-12-24T12:56:05Z",
+"companies": [
+"Amazon"
+],
+"kind": "news",
+"cause": "Legal or probe",
+"effect": -1,
+"effects": {
+"Amazon": -1
+}
+},
 {
 "id": "22ae5b44f2fe",
 "title": "META near-term technical setup: bullish trend, crowded oscillators",
@@ -4325,6 +4345,20 @@
 "effects": {}
 },
 {
+"id": "112132cd4f13",
+"title": "Kabe-grundarens dotter storsäljer – aktien faller",
+"url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE55bDh1T0UwQ3NUaFFWdzlFTVlMc2QtREdXQUtRb2JRaUxJRzl6dG96dnFqUFlvRzNXYkI3Wk9EYTZqbldkSGQ2MWVTV3ZwNXVzeVo5SjBLRWVlUW44OGhUeGx4ZHNBYXNCQUQ2bFREWG1kUW5SVGNLeG5MMA?oc=5",
+"source": "DI",
+"sourceId": "gnews-market",
+"time": "2026-12-23T14:01:03Z",
+"seen": "2026-12-24T12:56:05Z",
+"companies": [],
+"kind": "news",
+"cause": "Share move",
+"effect": -1,
+"effects": {}
+},
+{
 "id": "4efdbd6e64b4",
 "title": "BEGRÄNSADE INDEXRÖRELSER EFTER PCE-UTFALL I LINJE",
 "url": "https://www.placera.se/telegram/new-york-begransade-indexrorelser-efter-pce-utfall-i-linje-20261223",
@@ -6906,44 +6940,6 @@
 "effect": 1,
 "effects": {
 "Nvidia": 1
-}
-},
-{
-"id": "01e474f23701",
-"title": "Källor: Spacex väntas köpa Nvidia-chip för 250 miljarder dollar nästa år – NYT",
-"url": "https://www.placera.se/telegram/spacex-kallor-spacex-vantas-kopa-nvidia-chip-for-250-miljarder-dollar-nasta-ar-nyt-20261223",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-23T10:27:38Z",
-"seen": "2026-12-23T10:39:16Z",
-"companies": [
-"Nvidia",
-"SpaceX"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Nvidia": 0,
-"SpaceX": 0
-}
-},
-{
-"id": "12f383c912d8",
-"title": "Micropos Medical förtydligar att budpliktsbud är frivilligt att acceptera",
-"url": "https://www.placera.se/telegram/micropos-medical-micropos-medical-fortydligar-att-budpliktsbud-ar-frivilligt-att-acceptera-20261223",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-23T10:21:56Z",
-"seen": "2026-12-23T10:39:16Z",
-"companies": [
-"Micropos Medical"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Micropos Medical": 0
 }
 }
 ],
@@ -26761,6 +26757,6 @@
 "sell": 0
 }
 },
-"fiAt": "2026-12-24T12:41:20Z",
+"fiAt": "2026-12-24T12:56:05Z",
 "checked": "2026-12-24T12:00:00Z"
 }
