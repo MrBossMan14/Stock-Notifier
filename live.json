@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-24T14:20:09Z",
+"updated": "2026-12-24T14:39:50Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -11,13 +11,51 @@
 "gnews-target": "ok 7 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-upgrade": "ok 9 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-cover": "ok 1 from https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-market": "ok 20 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-market": "ok 19 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
 "yahoo": "ok 20",
-"fi-insiders": "TimeoutError: The read operation timed out",
+"fi-insiders": "ok 50",
 "fi-shorts": "ok 327"
 },
 "news": [
+{
+"id": "ddacb597bcae",
+"title": "Why Amazon ultimately had to drop 'Artificial,' the Sam Altman biopic",
+"url": "https://finance.yahoo.com/video/why-amazon-ultimately-had-to-drop-artificial-the-sam-altman-biopic-142756442.html?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-24T14:27:56Z",
+"seen": "2026-12-24T14:39:50Z",
+"companies": [
+"Amazon"
+],
+"kind": "news",
+"cause": "Share move",
+"effect": -1,
+"effects": {
+"Amazon": -1
+}
+},
+{
+"id": "53abc9a7618b",
+"title": "AI Ate the Buybacks: Alphabet and Meta Went From $66 Billion to Zero",
+"url": "https://247wallst.com/investing/2026/12/24/ai-ate-the-buybacks-alphabet-and-meta-went-from-66-billion-to-zero/?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-24T14:22:24Z",
+"seen": "2026-12-24T14:39:50Z",
+"companies": [
+"Alphabet",
+"Meta"
+],
+"kind": "news",
+"cause": "Dividend or buyback",
+"effect": 0,
+"effects": {
+"Alphabet": 0,
+"Meta": 0
+}
+},
 {
 "id": "7078629415e2",
 "title": "Nvidia's biggest fans keep buying the dip as the pros turn to Micron",
@@ -26,6 +64,42 @@
 "sourceId": "yahoo",
 "time": "2026-12-24T14:10:00Z",
 "seen": "2026-12-24T14:15:18Z",
+"companies": [
+"Nvidia"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Nvidia": 0
+}
+},
+{
+"id": "710ffc8cd355",
+"title": "Microsoft Stock Leads This AI Trade as Foreign Money Returns to US Tech",
+"url": "https://finance.yahoo.com/markets/stocks/articles/microsoft-stock-leads-ai-trade-140853593.html?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-24T14:08:53Z",
+"seen": "2026-12-24T14:39:50Z",
+"companies": [
+"Microsoft"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Microsoft": 0
+}
+},
+{
+"id": "3c4202675782",
+"title": "‘Broadcom Is a Natural Winner as NVIDIA’s Reign Fades,’ Says Michael Burry. The Stock Is Up 28% in a Month. Here’s What It Means for a 65-Year-Old With $150,000 in AVGO",
+"url": "https://247wallst.com/investing/2026/12/24/broadcom-is-a-natural-winner-as-nvidias-reign-fades-says-michael-burry-the-stock-is-up-28-in-a-month-heres-what-it-means-for-a-65-year-old-with-150000-in-avgo/?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-24T14:08:05Z",
+"seen": "2026-12-24T14:39:50Z",
 "companies": [
 "Nvidia"
 ],
@@ -2264,11 +2338,29 @@
 "sourceId": "placera-wire",
 "time": "2026-12-23T18:38:08Z",
 "seen": "2026-12-23T18:56:01Z",
-"companies": [],
+"companies": [
+"Chevron",
+"Chevron Corp.",
+"Broadcom",
+"SpaceX",
+"Anthropic",
+"Nvidia",
+"AMD",
+"Anthropic PBC"
+],
 "kind": "news",
 "cause": "Share move",
 "effect": 1,
-"effects": {}
+"effects": {
+"Chevron": 1,
+"Chevron Corp.": 1,
+"Broadcom": 1,
+"SpaceX": 1,
+"Anthropic": 1,
+"Nvidia": 1,
+"AMD": 1,
+"Anthropic PBC": 1
+}
 },
 {
 "id": "8341abaaa232",
@@ -3124,6 +3216,7 @@
 "Kabe",
 "Viscaria",
 "Eltel",
+"Societe Generale",
 "Nibe B",
 "Bravida",
 "Ericsson (ADR/ADS)",
@@ -3142,6 +3235,7 @@
 "Kabe": 0,
 "Viscaria": 0,
 "Eltel": 0,
+"Societe Generale": 0,
 "Nibe B": 0,
 "Bravida": 0,
 "Ericsson (ADR/ADS)": 0,
@@ -3294,11 +3388,15 @@
 "sourceId": "placera-wire",
 "time": "2026-12-23T16:26:44Z",
 "seen": "2026-12-23T16:43:46Z",
-"companies": [],
+"companies": [
+"Surgical Science"
+],
 "kind": "news",
 "cause": "News",
 "effect": 0,
-"effects": {}
+"effects": {
+"Surgical Science": 0
+}
 },
 {
 "id": "a8f70958c34a",
@@ -3390,11 +3488,15 @@
 "sourceId": "placera-wire",
 "time": "2026-12-23T16:18:30Z",
 "seen": "2026-12-23T16:38:36Z",
-"companies": [],
+"companies": [
+"IRLAB Therapeutics"
+],
 "kind": "news",
 "cause": "Management change",
 "effect": 0,
-"effects": {}
+"effects": {
+"IRLAB Therapeutics": 0
+}
 },
 {
 "id": "b8b2a41fc539",
@@ -3528,11 +3630,15 @@
 "sourceId": "placera-wire",
 "time": "2026-12-23T15:58:30Z",
 "seen": "2026-12-23T16:38:36Z",
-"companies": [],
+"companies": [
+"Maha Capital"
+],
 "kind": "news",
 "cause": "News",
 "effect": 0,
-"effects": {}
+"effects": {
+"Maha Capital": 0
+}
 },
 {
 "id": "538b71e26feb",
@@ -3796,11 +3902,15 @@
 "sourceId": "placera-wire",
 "time": "2026-12-23T15:32:50Z",
 "seen": "2026-12-23T15:37:44Z",
-"companies": [],
+"companies": [
+"Enea"
+],
 "kind": "news",
 "cause": "New order",
 "effect": 1,
-"effects": {}
+"effects": {
+"Enea": 1
+}
 },
 {
 "id": "d0ff0c2fd748",
@@ -4008,11 +4118,15 @@
 "sourceId": "placera-wire",
 "time": "2026-12-23T15:16:07Z",
 "seen": "2026-12-23T15:37:44Z",
-"companies": [],
+"companies": [
+"Kabe"
+],
 "kind": "news",
 "cause": "News",
 "effect": 0,
-"effects": {}
+"effects": {
+"Kabe": 0
+}
 },
 {
 "id": "5153ed2b7282",
@@ -4036,11 +4150,15 @@
 "sourceId": "placera-wire",
 "time": "2026-12-23T15:13:48Z",
 "seen": "2026-12-23T15:37:44Z",
-"companies": [],
+"companies": [
+"Kabe"
+],
 "kind": "news",
 "cause": "News",
 "effect": 0,
-"effects": {}
+"effects": {
+"Kabe": 0
+}
 },
 {
 "id": "b5981233cafd",
@@ -4308,11 +4426,29 @@
 "sourceId": "placera-wire",
 "time": "2026-12-23T14:55:46Z",
 "seen": "2026-12-23T15:11:42Z",
-"companies": [],
+"companies": [
+"Chevron",
+"Chevron Corp.",
+"Broadcom",
+"SpaceX",
+"Anthropic",
+"Nvidia",
+"AMD",
+"Anthropic PBC"
+],
 "kind": "news",
 "cause": "News",
 "effect": 1,
-"effects": {}
+"effects": {
+"Chevron": 1,
+"Chevron Corp.": 1,
+"Broadcom": 1,
+"SpaceX": 1,
+"Anthropic": 1,
+"Nvidia": 1,
+"AMD": 1,
+"Anthropic PBC": 1
+}
 },
 {
 "id": "a5f949e411d2",
@@ -6843,74 +6979,6 @@
 "effects": {
 "Scandinavian Enviro Systems": 0
 }
-},
-{
-"id": "4ed3b4b7b62d",
-"title": "Simkus: ECB kommer sannolikt att behöva höja räntan ytterligare",
-"url": "https://www.placera.se/telegram/simkus-ecb-kommer-sannolikt-att-behova-hoja-rantan-ytterligare-20261223",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-23T11:06:50Z",
-"seen": "2026-12-23T11:09:33Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": 1,
-"effects": {}
-},
-{
-"id": "be22770ce20b",
-"title": "Affärsvärlden ger ett neutralt råd för sammanlagna Gulf Keystone Petroleum och Shamaran",
-"url": "https://www.placera.se/telegram/gulf-keystone-petroleum-affarsvarlden-ger-ett-neutralt-rad-for-sammanlagna-gulf-keystone-petroleum-och-shamaran-20261223",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-23T11:05:06Z",
-"seen": "2026-12-23T11:09:33Z",
-"companies": [
-"ShaMaran Petroleum",
-"Gulf Keystone Petroleum",
-"ShaMaran Petroleum (Oslo)"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"ShaMaran Petroleum": 0,
-"Gulf Keystone Petroleum": 0,
-"ShaMaran Petroleum (Oslo)": 0
-}
-},
-{
-"id": "8c8f336e4a65",
-"title": "Nvidia Isn't the Only AI Stock Down 30%. Here Are 2 Others I'd Buy for 2027.",
-"url": "https://www.fool.com/investing/2026/12/23/nvidia-isn-t-the-only-ai-stock-down-30-here-are-2-others-i-d-buy-for-2027/?.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-23T11:05:02Z",
-"seen": "2026-12-23T11:32:33Z",
-"companies": [
-"Nvidia"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Nvidia": 0
-}
-},
-{
-"id": "1fcb2ee96187",
-"title": "Debattartikel: Alla 2000-talets regeringar bär ansvar för höga elpriser",
-"url": "https://www.placera.se/telegram/debattartikel-alla-2000-talets-regeringar-bar-ansvar-for-hoga-elpriser-dn-20261223",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-23T11:03:24Z",
-"seen": "2026-12-23T11:04:41Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {}
 }
 ],
 "ratings": [
@@ -21594,55 +21662,6 @@
 }
 ],
 "shorts": {
-"Elekta B": {
-"pct": 14.75,
-"date": "2026-12-24",
-"issuer": "Elekta AB (publ)",
-"prev": 14.72,
-"changed": "2026-12-24"
-},
-"Boliden": {
-"pct": 4.96,
-"date": "2026-12-23",
-"issuer": "Boliden AB",
-"prev": 5.05,
-"changed": "2026-12-24"
-},
-"Ovzon": {
-"pct": 1.48,
-"date": "2026-12-23",
-"issuer": "Ovzon AB (publ)",
-"prev": 1.51,
-"changed": "2026-12-24"
-},
-"Gomspace": {
-"pct": 0.98,
-"date": "2026-12-23",
-"issuer": "GomSpace Group AB",
-"prev": 0.88,
-"changed": "2026-12-24"
-},
-"Green Landscaping": {
-"pct": 0.97,
-"date": "2026-12-23",
-"issuer": "Green Landscaping Group AB (publ)",
-"prev": 0.81,
-"changed": "2026-12-24"
-},
-"Avanza Bank": {
-"pct": 6.11,
-"date": "2026-12-23",
-"issuer": "Avanza Bank Holding AB",
-"prev": 6.13,
-"changed": "2026-12-24"
-},
-"Getinge B": {
-"pct": 2.38,
-"date": "2026-12-21",
-"issuer": "Getinge AB (publ)",
-"prev": 2.51,
-"changed": "2026-12-24"
-},
 "Hacksaw": {
 "pct": 7.02,
 "date": "2026-12-23",
@@ -21669,13 +21688,6 @@
 "date": "2026-12-23",
 "issuer": "Troax Group AB (publ)",
 "prev": 1.85,
-"changed": "2026-12-24"
-},
-"Wallenstam B": {
-"pct": 3.61,
-"date": "2026-12-23",
-"issuer": "Wallenstam AB",
-"prev": 3.62,
 "changed": "2026-12-24"
 },
 "Hansa Biopharma": {
@@ -21781,6 +21793,13 @@
 "date": "2026-12-23",
 "issuer": "JM AB",
 "prev": 11.83,
+"changed": "2026-12-24"
+},
+"Boliden": {
+"pct": 5.05,
+"date": "2026-12-23",
+"issuer": "Boliden AB",
+"prev": 4.96,
 "changed": "2026-12-24"
 },
 "Asker Healthcare": {
@@ -21895,6 +21914,13 @@
 "prev": 3.5,
 "changed": "2026-12-24"
 },
+"Elekta B": {
+"pct": 14.72,
+"date": "2026-12-24",
+"issuer": "Elekta AB (publ)",
+"prev": 14.75,
+"changed": "2026-12-24"
+},
 "New Wave": {
 "pct": 8.26,
 "date": "2026-12-23",
@@ -21950,6 +21976,13 @@
 "issuer": "Hemnet Group AB (publ)",
 "prev": 13.4,
 "changed": "2026-12-23"
+},
+"Ovzon": {
+"pct": 1.51,
+"date": "2026-12-22",
+"issuer": "Ovzon AB (publ)",
+"prev": 1.48,
+"changed": "2026-12-24"
 },
 "Raysearch Laboratories": {
 "pct": 6.66,
@@ -22147,6 +22180,13 @@
 "prev": 2.02,
 "changed": "2026-12-23"
 },
+"Avanza Bank": {
+"pct": 6.13,
+"date": "2026-12-22",
+"issuer": "Avanza Bank Holding AB",
+"prev": 6.11,
+"changed": "2026-12-24"
+},
 "Acast": {
 "pct": 0.38,
 "date": "2026-12-22",
@@ -22315,6 +22355,13 @@
 "prev": 1.56,
 "changed": "2026-12-22"
 },
+"Getinge B": {
+"pct": 2.51,
+"date": "2026-12-21",
+"issuer": "Getinge AB (publ)",
+"prev": 2.38,
+"changed": "2026-12-24"
+},
 "Tobii": {
 "pct": 4.13,
 "date": "2026-12-21",
@@ -22363,6 +22410,20 @@
 "issuer": "Verisure plc",
 "prev": 1.66,
 "changed": "2026-12-22"
+},
+"Gomspace": {
+"pct": 0.88,
+"date": "2026-12-02",
+"issuer": "GomSpace Group AB",
+"prev": 0.98,
+"changed": "2026-12-24"
+},
+"Wallenstam B": {
+"pct": 3.62,
+"date": "2026-12-21",
+"issuer": "Wallenstam AB",
+"prev": 3.61,
+"changed": "2026-12-24"
 },
 "Billerud": {
 "pct": 2.33,
@@ -22538,6 +22599,13 @@
 "issuer": "Corem Property Group AB",
 "prev": 2.2,
 "changed": "2026-12-21"
+},
+"Green Landscaping": {
+"pct": 0.81,
+"date": "2026-12-15",
+"issuer": "Green Landscaping Group AB (publ)",
+"prev": 0.97,
+"changed": "2026-12-24"
 },
 "Assa Abloy B": {
 "pct": 0.9,
@@ -23779,6 +23847,70 @@
 }
 },
 "shortChanges": [
+{
+"id": "2f069db1a5b7",
+"name": "Green Landscaping",
+"from": 0.97,
+"to": 0.81,
+"date": "2026-12-15",
+"seen": "2026-12-24T14:39:50Z"
+},
+{
+"id": "eff349530303",
+"name": "Wallenstam B",
+"from": 3.61,
+"to": 3.62,
+"date": "2026-12-21",
+"seen": "2026-12-24T14:39:50Z"
+},
+{
+"id": "c738e2c59c6c",
+"name": "Gomspace",
+"from": 0.98,
+"to": 0.88,
+"date": "2026-12-02",
+"seen": "2026-12-24T14:39:50Z"
+},
+{
+"id": "29cba1e69e9c",
+"name": "Getinge B",
+"from": 2.38,
+"to": 2.51,
+"date": "2026-12-21",
+"seen": "2026-12-24T14:39:50Z"
+},
+{
+"id": "7026bf4582f2",
+"name": "Avanza Bank",
+"from": 6.11,
+"to": 6.13,
+"date": "2026-12-22",
+"seen": "2026-12-24T14:39:50Z"
+},
+{
+"id": "356bedef66fe",
+"name": "Ovzon",
+"from": 1.48,
+"to": 1.51,
+"date": "2026-12-22",
+"seen": "2026-12-24T14:39:50Z"
+},
+{
+"id": "2f54de5e2bc1",
+"name": "Elekta B",
+"from": 14.75,
+"to": 14.72,
+"date": "2026-12-24",
+"seen": "2026-12-24T14:39:50Z"
+},
+{
+"id": "b8a52cf31ff5",
+"name": "Boliden",
+"from": 4.96,
+"to": 5.05,
+"date": "2026-12-23",
+"seen": "2026-12-24T14:39:50Z"
+},
 {
 "id": "b36a7c709b98",
 "name": "Wallenstam B",
@@ -26114,70 +26246,6 @@
 "to": 2.14,
 "date": "2026-12-22",
 "seen": "2026-12-23T11:47:42Z"
-},
-{
-"id": "0caaeb974674",
-"name": "Logistea B",
-"from": 1.93,
-"to": 1.95,
-"date": "2026-12-22",
-"seen": "2026-12-23T11:47:42Z"
-},
-{
-"id": "c958eb7048e3",
-"name": "Jm",
-"from": 11.57,
-"to": 11.68,
-"date": "2026-12-22",
-"seen": "2026-12-23T11:47:42Z"
-},
-{
-"id": "2e7246ab3628",
-"name": "Thule",
-"from": 4.27,
-"to": 4.38,
-"date": "2026-12-22",
-"seen": "2026-12-23T11:47:42Z"
-},
-{
-"id": "e827682d430f",
-"name": "Rvrc",
-"from": 3.01,
-"to": 3.11,
-"date": "2026-12-22",
-"seen": "2026-12-23T11:47:42Z"
-},
-{
-"id": "67b162bfd609",
-"name": "Surgical Science Sweden",
-"from": 0.31,
-"to": 0.42,
-"date": "2026-12-22",
-"seen": "2026-12-23T11:47:42Z"
-},
-{
-"id": "f33012865058",
-"name": "Electrolux B",
-"from": 9.6,
-"to": 9.61,
-"date": "2026-12-22",
-"seen": "2026-12-23T11:47:42Z"
-},
-{
-"id": "374dc2845df0",
-"name": "Cynca Nordic",
-"from": 2.63,
-"to": 2.53,
-"date": "2026-12-22",
-"seen": "2026-12-23T11:47:42Z"
-},
-{
-"id": "6831b7a6e45d",
-"name": "Truecaller B",
-"from": 7.82,
-"to": 7.72,
-"date": "2026-12-14",
-"seen": "2026-12-23T11:47:42Z"
 }
 ],
 "analystCounts": {
@@ -26727,6 +26795,6 @@
 "sell": 0
 }
 },
-"fiAt": "2026-12-24T14:20:09Z",
+"fiAt": "2026-12-24T14:39:50Z",
 "checked": "2026-12-24T14:00:00Z"
 }
