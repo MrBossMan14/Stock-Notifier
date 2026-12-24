@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-24T17:02:01Z",
+"updated": "2026-12-24T17:06:52Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -13,9 +13,29 @@
 "gnews-cover": "ok 1 from https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-market": "ok 18 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
-"yahoo": "ok 20"
+"yahoo": "ok 20",
+"fi-insiders": "ok 50",
+"fi-shorts": "ok 327"
 },
 "news": [
+{
+"id": "72214dec6c3a",
+"title": "Top Midday Stories: Singapore to Charge Firm in Nvidia Chip Probe; SpaceX Lifts Starlink Speed Cap in Ukraine",
+"url": "https://finance.yahoo.com/markets/stocks/articles/top-midday-stories-singapore-charge-165412742.html?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-24T16:54:12Z",
+"seen": "2026-12-24T17:06:52Z",
+"companies": [
+"Nvidia"
+],
+"kind": "news",
+"cause": "Legal or probe",
+"effect": -1,
+"effects": {
+"Nvidia": -1
+}
+},
 {
 "id": "4a10cf9485ae",
 "title": "Meta’s Muse Integration Positions Shopify (SHOP) Over Amazon in Agentic Commerce Infrastructure",
@@ -34,6 +54,24 @@
 "effects": {
 "Amazon": 0,
 "Meta": 0
+}
+},
+{
+"id": "c062344c9140",
+"title": "SpaceX Could Spend $250 Billion on Nvidia Chips in 2027, More Than Nvidia’s Entire Revenue Last Year",
+"url": "https://247wallst.com/investing/2026/12/24/spacex-could-spend-250-billion-on-nvidia-chips-in-2027-more-than-nvidias-entire-revenue-last-year/?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-24T16:42:30Z",
+"seen": "2026-12-24T17:06:52Z",
+"companies": [
+"Nvidia"
+],
+"kind": "news",
+"cause": "Quarterly report",
+"effect": 0,
+"effects": {
+"Nvidia": 0
 }
 },
 {
@@ -6927,38 +6965,6 @@
 "Skanska B": 1,
 "Entra": 1
 }
-},
-{
-"id": "40ca7e35c279",
-"title": "Own an S&P 500 Index Fund? Nvidia Stock Alone Was More Than Half of Your Loss on Dec. 22",
-"url": "https://247wallst.com/investing/2026/12/23/own-an-sp-500-index-fund-nvidia-stock-alone-was-more-than-half-of-your-loss-on-dec-22/?.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-23T12:07:20Z",
-"seen": "2026-12-23T12:41:05Z",
-"companies": [
-"Nvidia"
-],
-"kind": "news",
-"cause": "News",
-"effect": -1,
-"effects": {
-"Nvidia": -1
-}
-},
-{
-"id": "963ceaddfff7",
-"title": "Svenska vattenmagasinen sjönk under förra veckan",
-"url": "https://www.placera.se/telegram/svenska-vattenmagasinen-sjonk-under-forra-veckan-20261223",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-23T12:05:43Z",
-"seen": "2026-12-23T12:41:05Z",
-"companies": [],
-"kind": "news",
-"cause": "Share move",
-"effect": -1,
-"effects": {}
 }
 ],
 "ratings": [
@@ -21642,6 +21648,48 @@
 }
 ],
 "shorts": {
+"White Pearl Technology": {
+"pct": 0.47,
+"date": "2026-12-23",
+"issuer": "White Pearl Technology Group AB",
+"prev": 0.51,
+"changed": "2026-12-24"
+},
+"Hacksaw": {
+"pct": 7.03,
+"date": "2026-12-23",
+"issuer": "Hacksaw AB",
+"prev": 7.02,
+"changed": "2026-12-24"
+},
+"Gapwaves": {
+"pct": 0.6,
+"date": "2026-12-23",
+"issuer": "Gapwaves AB",
+"prev": 0.75,
+"changed": "2026-12-24"
+},
+"Unibap Space Solutions": {
+"pct": 0.19,
+"date": "2026-12-23",
+"issuer": "Unibap Space Solutions AB (publ)",
+"prev": 0.21,
+"changed": "2026-12-24"
+},
+"Billerud": {
+"pct": 2.36,
+"date": "2026-12-23",
+"issuer": "Billerud Aktiebolag (publ)",
+"prev": 2.33,
+"changed": "2026-12-24"
+},
+"Addtech B": {
+"pct": 2.49,
+"date": "2026-12-22",
+"issuer": "Addtech AB",
+"prev": 2.6,
+"changed": "2026-12-24"
+},
 "Boozt": {
 "pct": 1.0,
 "date": "2026-12-23",
@@ -21677,18 +21725,32 @@
 "prev": 4.25,
 "changed": "2026-12-24"
 },
-"Surgical Science Sweden": {
-"pct": 0.32,
-"date": "2026-12-22",
-"issuer": "Surgical Science Sweden AB",
-"prev": 0.42,
+"Neobo Fastigheter": {
+"pct": 1.91,
+"date": "2026-12-23",
+"issuer": "Neobo Fastigheter AB (publ)",
+"prev": 1.92,
 "changed": "2026-12-24"
 },
-"Yubico": {
-"pct": 2.36,
+"Volvo Car B": {
+"pct": 4.4,
 "date": "2026-12-23",
-"issuer": "Yubico AB",
-"prev": 2.26,
+"issuer": "Volvo Car AB",
+"prev": 4.3,
+"changed": "2026-12-24"
+},
+"Electrolux B": {
+"pct": 9.71,
+"date": "2026-12-23",
+"issuer": "Aktiebolaget Electrolux",
+"prev": 9.61,
+"changed": "2026-12-24"
+},
+"Intrum": {
+"pct": 11.01,
+"date": "2026-12-23",
+"issuer": "Intrum AB",
+"prev": 11.04,
 "changed": "2026-12-24"
 },
 "Hms Networks": {
@@ -21817,13 +21879,6 @@
 "prev": 2.51,
 "changed": "2026-12-24"
 },
-"Hacksaw": {
-"pct": 7.02,
-"date": "2026-12-23",
-"issuer": "Hacksaw AB",
-"prev": 7.12,
-"changed": "2026-12-24"
-},
 "Swedencare": {
 "pct": 1.27,
 "date": "2026-12-18",
@@ -21885,13 +21940,6 @@
 "date": "2026-12-23",
 "issuer": "Hilbert Group AB (publ)",
 "prev": 1.34,
-"changed": "2026-12-24"
-},
-"Intrum": {
-"pct": 11.04,
-"date": "2026-12-23",
-"issuer": "Intrum AB",
-"prev": 11.01,
 "changed": "2026-12-24"
 },
 "Dometic": {
@@ -22069,13 +22117,6 @@
 "prev": 0.7,
 "changed": "2026-12-23"
 },
-"Gapwaves": {
-"pct": 0.75,
-"date": "2026-12-23",
-"issuer": "Gapwaves AB",
-"prev": 0.78,
-"changed": "2026-12-23"
-},
 "Terranet": {
 "pct": 1.02,
 "date": "2026-12-23",
@@ -22251,6 +22292,13 @@
 "prev": 6.64,
 "changed": "2026-12-23"
 },
+"Yubico": {
+"pct": 2.26,
+"date": "2026-12-22",
+"issuer": "Yubico AB",
+"prev": 2.36,
+"changed": "2026-12-24"
+},
 "Asmodee": {
 "pct": 0.55,
 "date": "2026-12-18",
@@ -22314,13 +22362,6 @@
 "prev": 0.93,
 "changed": "2026-12-23"
 },
-"Electrolux B": {
-"pct": 9.61,
-"date": "2026-12-22",
-"issuer": "Aktiebolaget Electrolux",
-"prev": 9.71,
-"changed": "2026-12-24"
-},
 "Swedbank A": {
 "pct": 1.59,
 "date": "2026-12-22",
@@ -22328,18 +22369,18 @@
 "prev": 1.49,
 "changed": "2026-12-23"
 },
+"Surgical Science Sweden": {
+"pct": 0.42,
+"date": "2026-12-22",
+"issuer": "Surgical Science Sweden AB",
+"prev": 0.32,
+"changed": "2026-12-24"
+},
 "Thule": {
 "pct": 4.38,
 "date": "2026-12-22",
 "issuer": "Thule Group AB",
 "prev": 4.27,
-"changed": "2026-12-23"
-},
-"Addtech B": {
-"pct": 2.6,
-"date": "2026-12-22",
-"issuer": "Addtech AB",
-"prev": 2.61,
 "changed": "2026-12-23"
 },
 "Nobia": {
@@ -22433,13 +22474,6 @@
 "prev": 0.79,
 "changed": "2026-12-22"
 },
-"Neobo Fastigheter": {
-"pct": 1.92,
-"date": "2026-12-21",
-"issuer": "Neobo Fastigheter AB (publ)",
-"prev": 1.91,
-"changed": "2026-12-24"
-},
 "Fasadgruppen": {
 "pct": 1.11,
 "date": "2026-12-21",
@@ -22459,13 +22493,6 @@
 "date": "2026-12-21",
 "issuer": "Verisure plc",
 "prev": 1.66,
-"changed": "2026-12-22"
-},
-"Billerud": {
-"pct": 2.33,
-"date": "2026-12-21",
-"issuer": "Billerud Aktiebolag (publ)",
-"prev": 2.43,
 "changed": "2026-12-22"
 },
 "Karnov": {
@@ -22551,13 +22578,6 @@
 "issuer": "Creades AB (publ)",
 "prev": 0.39,
 "changed": "2026-12-22"
-},
-"Volvo Car B": {
-"pct": 4.3,
-"date": "2026-12-21",
-"issuer": "Volvo Car AB",
-"prev": 4.4,
-"changed": "2026-12-24"
 },
 "Ericsson B": {
 "pct": 2.1,
@@ -22874,11 +22894,6 @@
 "date": "2026-12-15",
 "issuer": "Coffee Stain Group AB"
 },
-"Unibap Space Solutions": {
-"pct": 0.21,
-"date": "2026-12-16",
-"issuer": "Unibap Space Solutions AB (publ)"
-},
 "Cloetta B": {
 "pct": 0.1,
 "date": "2026-12-10",
@@ -23142,11 +23157,6 @@
 "issuer": "Mycronic AB (publ)",
 "prev": 0.64,
 "changed": "2026-12-21"
-},
-"White Pearl Technology": {
-"pct": 0.51,
-"date": "2026-12-07",
-"issuer": "White Pearl Technology Group AB"
 },
 "Ossdsign": {
 "pct": 0.69,
@@ -23827,6 +23837,102 @@
 }
 },
 "shortChanges": [
+{
+"id": "67b162bfd609",
+"name": "Surgical Science Sweden",
+"from": 0.32,
+"to": 0.42,
+"date": "2026-12-22",
+"seen": "2026-12-24T17:06:52Z"
+},
+{
+"id": "93e497616446",
+"name": "Yubico",
+"from": 2.36,
+"to": 2.26,
+"date": "2026-12-22",
+"seen": "2026-12-24T17:06:52Z"
+},
+{
+"id": "9840f9df8030",
+"name": "Intrum",
+"from": 11.04,
+"to": 11.01,
+"date": "2026-12-23",
+"seen": "2026-12-24T17:06:52Z"
+},
+{
+"id": "98d2121f542a",
+"name": "Electrolux B",
+"from": 9.61,
+"to": 9.71,
+"date": "2026-12-23",
+"seen": "2026-12-24T17:06:52Z"
+},
+{
+"id": "4110079034c3",
+"name": "Volvo Car B",
+"from": 4.3,
+"to": 4.4,
+"date": "2026-12-23",
+"seen": "2026-12-24T17:06:52Z"
+},
+{
+"id": "b3a1dd0eaeb1",
+"name": "Neobo Fastigheter",
+"from": 1.92,
+"to": 1.91,
+"date": "2026-12-23",
+"seen": "2026-12-24T17:06:52Z"
+},
+{
+"id": "de70fe2a18ff",
+"name": "Addtech B",
+"from": 2.6,
+"to": 2.49,
+"date": "2026-12-22",
+"seen": "2026-12-24T17:06:52Z"
+},
+{
+"id": "63da0e76ef9d",
+"name": "Billerud",
+"from": 2.33,
+"to": 2.36,
+"date": "2026-12-23",
+"seen": "2026-12-24T17:06:52Z"
+},
+{
+"id": "d79b2abffb9f",
+"name": "Unibap Space Solutions",
+"from": 0.21,
+"to": 0.19,
+"date": "2026-12-23",
+"seen": "2026-12-24T17:06:52Z"
+},
+{
+"id": "de80d502701d",
+"name": "Gapwaves",
+"from": 0.75,
+"to": 0.6,
+"date": "2026-12-23",
+"seen": "2026-12-24T17:06:52Z"
+},
+{
+"id": "4a790cf4f0e8",
+"name": "Hacksaw",
+"from": 7.02,
+"to": 7.03,
+"date": "2026-12-23",
+"seen": "2026-12-24T17:06:52Z"
+},
+{
+"id": "2037794d6106",
+"name": "White Pearl Technology",
+"from": 0.51,
+"to": 0.47,
+"date": "2026-12-23",
+"seen": "2026-12-24T17:06:52Z"
+},
 {
 "id": "d594480117fa",
 "name": "Volvo Car B",
@@ -26130,102 +26236,6 @@
 "to": 7.11,
 "date": "2026-12-22",
 "seen": "2026-12-23T14:04:53Z"
-},
-{
-"id": "7503cb28297c",
-"name": "Dynavox",
-"from": 6.82,
-"to": 6.83,
-"date": "2026-12-22",
-"seen": "2026-12-23T14:04:53Z"
-},
-{
-"id": "7b81aa9bbd25",
-"name": "Smart Eye",
-"from": 3.73,
-"to": 3.6,
-"date": "2026-12-22",
-"seen": "2026-12-23T13:49:26Z"
-},
-{
-"id": "5e30bc6caacf",
-"name": "Engcon B",
-"from": 4.83,
-"to": 4.91,
-"date": "2026-12-22",
-"seen": "2026-12-23T13:49:26Z"
-},
-{
-"id": "0aa2289625fb",
-"name": "Minesto",
-"from": 5.06,
-"to": 5.13,
-"date": "2026-12-22",
-"seen": "2026-12-23T13:49:26Z"
-},
-{
-"id": "94888771ff74",
-"name": "Sedana Medical",
-"from": 1.58,
-"to": 1.39,
-"date": "2026-12-14",
-"seen": "2026-12-23T13:49:26Z"
-},
-{
-"id": "bd255cc4ffb1",
-"name": "Xspray Pharma",
-"from": 0.64,
-"to": 0.53,
-"date": "2026-12-17",
-"seen": "2026-12-23T13:49:26Z"
-},
-{
-"id": "1f61bf9d79e7",
-"name": "Intea Fastigheter",
-"from": 0.29,
-"to": 0.39,
-"date": "2026-12-22",
-"seen": "2026-12-23T13:49:26Z"
-},
-{
-"id": "a5c8081ae8d7",
-"name": "Raysearch Laboratories",
-"from": 6.65,
-"to": 6.66,
-"date": "2026-12-22",
-"seen": "2026-12-23T13:49:26Z"
-},
-{
-"id": "356bedef66fe",
-"name": "Ovzon",
-"from": 1.6,
-"to": 1.51,
-"date": "2026-12-22",
-"seen": "2026-12-23T13:49:26Z"
-},
-{
-"id": "2932b36c0002",
-"name": "Hemnet",
-"from": 13.4,
-"to": 13.41,
-"date": "2026-12-22",
-"seen": "2026-12-23T13:49:26Z"
-},
-{
-"id": "44af8253ddfe",
-"name": "Elekta B",
-"from": 14.96,
-"to": 14.9,
-"date": "2026-12-22",
-"seen": "2026-12-23T13:11:51Z"
-},
-{
-"id": "dd84f4599aa5",
-"name": "AAK",
-"from": 7.59,
-"to": 7.38,
-"date": "2026-12-16",
-"seen": "2026-12-23T13:11:51Z"
 }
 ],
 "analystCounts": {
@@ -26775,6 +26785,6 @@
 "sell": 0
 }
 },
-"fiAt": "2026-12-24T16:52:09Z",
+"fiAt": "2026-12-24T17:06:52Z",
 "checked": "2026-12-24T17:00:00Z"
 }
