@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-24T07:16:19Z",
+"updated": "2026-12-24T07:56:48Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -7,17 +7,35 @@
 "realtid": "ok 10 from https://www.realtid.se/feed/",
 "affarsvarlden": "HTTPError: HTTP Error 404: Not Found (https://www.affarsvarlden.se/rss)",
 "borsvarlden": "HTTPError: HTTP Error 404: Not Found (https://borsvarlden.com/feed.xml)",
-"gnews-ratings": "ok 10 from https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-ratings": "ok 9 from https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-target": "ok 9 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-upgrade": "HTTPError: HTTP Error 429: Too Many Requests (https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv)",
+"gnews-upgrade": "ok 9 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-cover": "ok 1 from https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-market": "ok 29 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-market": "ok 28 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
-"yahoo": "ok 19",
+"yahoo": "ok 20",
 "fi-insiders": "ok 50",
 "fi-shorts": "ok 327"
 },
 "news": [
+{
+"id": "1d899680b464",
+"title": "Could Nvidia Stock Really Fall to $62 a Share?",
+"url": "https://www.fool.com/investing/2026/12/24/could-nvidia-stock-really-fall-to-62-a-share/?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-24T07:37:01Z",
+"seen": "2026-12-24T07:56:48Z",
+"companies": [
+"Nvidia"
+],
+"kind": "news",
+"cause": "Share move",
+"effect": -1,
+"effects": {
+"Nvidia": -1
+}
+},
 {
 "id": "d27901a4de36",
 "title": "1 Number Tells Me Alphabet's Stock Has Never Been This Cheap Before. But There's a Catch.",
@@ -34,6 +52,60 @@
 "effect": 0,
 "effects": {
 "Alphabet": 0
+}
+},
+{
+"id": "ede2bd1de08b",
+"title": "Nvidia Became the AI Boom's Banker. That Role Looks Riskier Now",
+"url": "https://beincrypto.com/nvidia-downgrade-ai-customers-openai-risk/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-24T06:42:44Z",
+"seen": "2026-12-24T07:56:48Z",
+"companies": [
+"Nvidia"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Nvidia": 0
+}
+},
+{
+"id": "b9b0d83fbced",
+"title": "'People Spy on One Another': Meta Faces Potential Ban on Smart Glasses in the Netherlands",
+"url": "https://finance.yahoo.com/technology/ai/articles/people-spy-one-another-meta-062447325.html?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-24T06:24:47Z",
+"seen": "2026-12-24T07:56:48Z",
+"companies": [
+"Meta"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Meta": 0
+}
+},
+{
+"id": "6b66d9f324bf",
+"title": "Nvidia’s China Chip Trail: Report Uncovers $512 Million in Deals, a Blacklisted AI Developer and Vanishing Paper Trails",
+"url": "https://finance.yahoo.com/technology/ai/articles/nvidia-china-chip-trail-report-061715703.html?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-24T06:17:15Z",
+"seen": "2026-12-24T07:56:48Z",
+"companies": [
+"Nvidia"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Nvidia": 0
 }
 },
 {
@@ -1314,29 +1386,11 @@
 "sourceId": "placera-wire",
 "time": "2026-12-23T18:38:08Z",
 "seen": "2026-12-23T18:56:01Z",
-"companies": [
-"Chevron",
-"Chevron Corp.",
-"Broadcom",
-"SpaceX",
-"Anthropic",
-"Nvidia",
-"AMD",
-"Anthropic PBC"
-],
+"companies": [],
 "kind": "news",
 "cause": "Share move",
 "effect": 1,
-"effects": {
-"Chevron": 1,
-"Chevron Corp.": 1,
-"Broadcom": 1,
-"SpaceX": 1,
-"Anthropic": 1,
-"Nvidia": 1,
-"AMD": 1,
-"Anthropic PBC": 1
-}
+"effects": {}
 },
 {
 "id": "8341abaaa232",
@@ -2160,7 +2214,6 @@
 "Kabe",
 "Viscaria",
 "Eltel",
-"Societe Generale",
 "Nibe B",
 "Bravida",
 "Ericsson (ADR/ADS)",
@@ -2179,7 +2232,6 @@
 "Kabe": 0,
 "Viscaria": 0,
 "Eltel": 0,
-"Societe Generale": 0,
 "Nibe B": 0,
 "Bravida": 0,
 "Ericsson (ADR/ADS)": 0,
@@ -2332,15 +2384,11 @@
 "sourceId": "placera-wire",
 "time": "2026-12-23T16:26:44Z",
 "seen": "2026-12-23T16:43:46Z",
-"companies": [
-"Surgical Science"
-],
+"companies": [],
 "kind": "news",
 "cause": "News",
 "effect": 0,
-"effects": {
-"Surgical Science": 0
-}
+"effects": {}
 },
 {
 "id": "a8f70958c34a",
@@ -2432,15 +2480,11 @@
 "sourceId": "placera-wire",
 "time": "2026-12-23T16:18:30Z",
 "seen": "2026-12-23T16:38:36Z",
-"companies": [
-"IRLAB Therapeutics"
-],
+"companies": [],
 "kind": "news",
 "cause": "Management change",
 "effect": 0,
-"effects": {
-"IRLAB Therapeutics": 0
-}
+"effects": {}
 },
 {
 "id": "b8b2a41fc539",
@@ -2574,15 +2618,11 @@
 "sourceId": "placera-wire",
 "time": "2026-12-23T15:58:30Z",
 "seen": "2026-12-23T16:38:36Z",
-"companies": [
-"Maha Capital"
-],
+"companies": [],
 "kind": "news",
 "cause": "News",
 "effect": 0,
-"effects": {
-"Maha Capital": 0
-}
+"effects": {}
 },
 {
 "id": "538b71e26feb",
@@ -2846,15 +2886,11 @@
 "sourceId": "placera-wire",
 "time": "2026-12-23T15:32:50Z",
 "seen": "2026-12-23T15:37:44Z",
-"companies": [
-"Enea"
-],
+"companies": [],
 "kind": "news",
 "cause": "New order",
 "effect": 1,
-"effects": {
-"Enea": 1
-}
+"effects": {}
 },
 {
 "id": "d0ff0c2fd748",
@@ -3062,15 +3098,11 @@
 "sourceId": "placera-wire",
 "time": "2026-12-23T15:16:07Z",
 "seen": "2026-12-23T15:37:44Z",
-"companies": [
-"Kabe"
-],
+"companies": [],
 "kind": "news",
 "cause": "News",
 "effect": 0,
-"effects": {
-"Kabe": 0
-}
+"effects": {}
 },
 {
 "id": "5153ed2b7282",
@@ -3094,15 +3126,11 @@
 "sourceId": "placera-wire",
 "time": "2026-12-23T15:13:48Z",
 "seen": "2026-12-23T15:37:44Z",
-"companies": [
-"Kabe"
-],
+"companies": [],
 "kind": "news",
 "cause": "News",
 "effect": 0,
-"effects": {
-"Kabe": 0
-}
+"effects": {}
 },
 {
 "id": "b5981233cafd",
@@ -3370,29 +3398,11 @@
 "sourceId": "placera-wire",
 "time": "2026-12-23T14:55:46Z",
 "seen": "2026-12-23T15:11:42Z",
-"companies": [
-"Chevron",
-"Chevron Corp.",
-"Broadcom",
-"SpaceX",
-"Anthropic",
-"Nvidia",
-"AMD",
-"Anthropic PBC"
-],
+"companies": [],
 "kind": "news",
 "cause": "News",
 "effect": 1,
-"effects": {
-"Chevron": 1,
-"Chevron Corp.": 1,
-"Broadcom": 1,
-"SpaceX": 1,
-"Anthropic": 1,
-"Nvidia": 1,
-"AMD": 1,
-"Anthropic PBC": 1
-}
+"effects": {}
 },
 {
 "id": "a5f949e411d2",
@@ -6223,6 +6233,24 @@
 "effects": {}
 },
 {
+"id": "4e9d9d75099c",
+"title": "SEB ser köpläge i Addtech: ”Attraktiv uppsida”",
+"url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1OekNvTUxoOHIwOEVMVjcyUkRIQTVTVmhDNU10WGI1cVpvWElRTzVTNWJmS1kyRF9zcTJIZHJsam9yQkduNDViaXd6Ynd2aHJzTnRUOXpJR3gwVEZpVmlQUDBSM0pURzQxMEE?oc=5",
+"source": "EFN",
+"sourceId": "gnews-target",
+"time": "2026-12-23T10:29:38Z",
+"seen": "2026-12-24T07:56:48Z",
+"companies": [
+"Addtech B"
+],
+"kind": "news",
+"cause": "Analyst view",
+"effect": 0,
+"effects": {
+"Addtech B": 0
+}
+},
+{
 "id": "263eebda7ff9",
 "title": "DNB Carnegie ser positivt på Powercells slutförda Bosch-avtal",
 "url": "https://www.placera.se/telegram/powercell-group-dnb-carnegie-ser-positivt-pa-powercells-slutforda-bosch-avtal-20261223",
@@ -6882,96 +6910,6 @@
 "effect": 1,
 "effects": {
 "Kambi": 1
-}
-},
-{
-"id": "1b4531579720",
-"title": "NG Energy International flaggar upp i Keo Capital",
-"url": "https://www.placera.se/telegram/keo-capital-ng-energy-international-flaggar-upp-i-keo-capital-20261223",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-23T09:31:36Z",
-"seen": "2026-12-23T09:40:52Z",
-"companies": [
-"Maha Capital"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Maha Capital": 0
-}
-},
-{
-"id": "588d74511255",
-"title": "Seagate Technology handlas exklusive utdelning i dag",
-"url": "https://www.placera.se/telegram/seagate-technology-seagate-technology-handlas-exklusive-utdelning-i-dag-20261223",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-23T09:31:02Z",
-"seen": "2026-12-23T09:40:52Z",
-"companies": [
-"Seagate Technology"
-],
-"kind": "news",
-"cause": "Dividend or buyback",
-"effect": 0,
-"effects": {
-"Seagate Technology": 0
-}
-},
-{
-"id": "f07d427e300c",
-"title": "Ralph Lauren handlas exklusive utdelning i dag",
-"url": "https://www.placera.se/telegram/ralph-lauren-ralph-lauren-handlas-exklusive-utdelning-i-dag-20261223",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-23T09:31:02Z",
-"seen": "2026-12-23T09:40:52Z",
-"companies": [
-"Ralph Lauren"
-],
-"kind": "news",
-"cause": "Dividend or buyback",
-"effect": 0,
-"effects": {
-"Ralph Lauren": 0
-}
-},
-{
-"id": "b8278607a598",
-"title": "Medtronic handlas exklusive utdelning i dag",
-"url": "https://www.placera.se/telegram/medtronic-medtronic-handlas-exklusive-utdelning-i-dag-20261223",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-23T09:31:01Z",
-"seen": "2026-12-23T09:40:52Z",
-"companies": [
-"Medtronic"
-],
-"kind": "news",
-"cause": "Dividend or buyback",
-"effect": 0,
-"effects": {
-"Medtronic": 0
-}
-},
-{
-"id": "15a60fe80237",
-"title": "Danaher handlas exklusive utdelning i dag",
-"url": "https://www.placera.se/telegram/danaher-danaher-handlas-exklusive-utdelning-i-dag-20261223",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-23T09:31:00Z",
-"seen": "2026-12-23T09:40:52Z",
-"companies": [
-"Danaher"
-],
-"kind": "news",
-"cause": "Dividend or buyback",
-"effect": 0,
-"effects": {
-"Danaher": 0
 }
 }
 ],
@@ -9961,6 +9899,26 @@
 }
 ],
 "insiders": [
+{
+"id": "A004E8401",
+"published": "2026-12-24",
+"company": "MOMENT GROUP AB",
+"person": "Leif West",
+"role": "board member",
+"related": true,
+"kind": "Förvärv",
+"action": "bought",
+"instrument": "Moment Group AB",
+"type": "Aktie",
+"date": "2026-12-23",
+"volume": 1644.0,
+"price": 5.2395,
+"currency": "SEK",
+"amount": 8614,
+"status": "",
+"url": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Rapportsammanst%C3%A4llning/Index/A004E840-1?s%C3%B6kfunktion=Insyn",
+"name": "Moment"
+},
 {
 "id": "A004E8391",
 "published": "2026-12-24",
@@ -21890,6 +21848,41 @@
 "prev": 0.55,
 "changed": "2026-12-24"
 },
+"Sedana Medical": {
+"pct": 1.29,
+"date": "2026-12-14",
+"issuer": "Sedana Medical AB (publ)",
+"prev": 1.39,
+"changed": "2026-12-24"
+},
+"Maha Energy": {
+"pct": 2.13,
+"date": "2026-12-23",
+"issuer": "MAHA ENERGY AB",
+"prev": 2.21,
+"changed": "2026-12-24"
+},
+"Gruvaktiebolaget Viscaria": {
+"pct": 1.32,
+"date": "2026-12-23",
+"issuer": "Gruvaktiebolaget Viscaria",
+"prev": 1.24,
+"changed": "2026-12-24"
+},
+"Studsvik": {
+"pct": 2.89,
+"date": "2026-12-23",
+"issuer": "Studsvik AB",
+"prev": 2.99,
+"changed": "2026-12-24"
+},
+"Boliden": {
+"pct": 4.95,
+"date": "2026-12-23",
+"issuer": "Boliden AB",
+"prev": 4.88,
+"changed": "2026-12-24"
+},
 "Sivers Semiconductors": {
 "pct": 9.85,
 "date": "2026-12-23",
@@ -22009,13 +22002,6 @@
 "prev": 0.64,
 "changed": "2026-12-23"
 },
-"Sedana Medical": {
-"pct": 1.39,
-"date": "2026-12-14",
-"issuer": "Sedana Medical AB (publ)",
-"prev": 1.58,
-"changed": "2026-12-23"
-},
 "Minesto": {
 "pct": 5.13,
 "date": "2026-12-22",
@@ -22029,13 +22015,6 @@
 "issuer": "engcon AB",
 "prev": 4.83,
 "changed": "2026-12-23"
-},
-"Studsvik": {
-"pct": 2.99,
-"date": "2026-12-22",
-"issuer": "Studsvik AB",
-"prev": 2.89,
-"changed": "2026-12-24"
 },
 "Rvrc": {
 "pct": 3.03,
@@ -22212,13 +22191,6 @@
 "prev": 1.97,
 "changed": "2026-12-23"
 },
-"Boliden": {
-"pct": 4.88,
-"date": "2026-12-22",
-"issuer": "Boliden AB",
-"prev": 4.95,
-"changed": "2026-12-24"
-},
 "Vicore Pharma": {
 "pct": 6.62,
 "date": "2026-12-22",
@@ -22295,13 +22267,6 @@
 "issuer": "Acast AB (publ)",
 "prev": 0.4,
 "changed": "2026-12-23"
-},
-"Gruvaktiebolaget Viscaria": {
-"pct": 1.24,
-"date": "2026-12-22",
-"issuer": "Gruvaktiebolaget Viscaria",
-"prev": 1.32,
-"changed": "2026-12-24"
 },
 "Volati": {
 "pct": 0.31,
@@ -23063,13 +23028,6 @@
 "issuer": "Paradox Interactive AB (publ)",
 "prev": 0.43,
 "changed": "2026-12-21"
-},
-"Maha Energy": {
-"pct": 2.21,
-"date": "2026-12-17",
-"issuer": "MAHA ENERGY AB",
-"prev": 2.13,
-"changed": "2026-12-24"
 },
 "Husqvarna B": {
 "pct": 4.71,
@@ -24062,6 +24020,46 @@
 }
 },
 "shortChanges": [
+{
+"id": "5a65010d9843",
+"name": "Boliden",
+"from": 4.88,
+"to": 4.95,
+"date": "2026-12-23",
+"seen": "2026-12-24T07:56:48Z"
+},
+{
+"id": "333dce3ebbf9",
+"name": "Studsvik",
+"from": 2.99,
+"to": 2.89,
+"date": "2026-12-23",
+"seen": "2026-12-24T07:56:48Z"
+},
+{
+"id": "da2d9f24e878",
+"name": "Gruvaktiebolaget Viscaria",
+"from": 1.24,
+"to": 1.32,
+"date": "2026-12-23",
+"seen": "2026-12-24T07:56:48Z"
+},
+{
+"id": "cc6eb8c7b265",
+"name": "Maha Energy",
+"from": 2.21,
+"to": 2.13,
+"date": "2026-12-23",
+"seen": "2026-12-24T07:56:48Z"
+},
+{
+"id": "b23fd45a2699",
+"name": "Sedana Medical",
+"from": 1.39,
+"to": 1.29,
+"date": "2026-12-14",
+"seen": "2026-12-24T07:56:48Z"
+},
 {
 "id": "d206334b6430",
 "name": "Maha Energy",
@@ -26421,46 +26419,6 @@
 "to": 0.89,
 "date": "2026-12-21",
 "seen": "2026-12-22T15:37:27Z"
-},
-{
-"id": "5a4ef1f84701",
-"name": "Fasadgruppen",
-"from": 1.11,
-"to": 1.09,
-"date": "2026-12-15",
-"seen": "2026-12-22T15:11:18Z"
-},
-{
-"id": "443b7c414dc8",
-"name": "Munters",
-"from": 7.6,
-"to": 7.51,
-"date": "2026-12-21",
-"seen": "2026-12-22T15:11:18Z"
-},
-{
-"id": "a8ba1bc78b99",
-"name": "Mips",
-"from": 9.26,
-"to": 9.07,
-"date": "2026-12-21",
-"seen": "2026-12-22T15:11:18Z"
-},
-{
-"id": "c738e2c59c6c",
-"name": "Gomspace",
-"from": 1.07,
-"to": 0.88,
-"date": "2026-12-02",
-"seen": "2026-12-22T15:11:18Z"
-},
-{
-"id": "ebccf3618dc8",
-"name": "Saab B",
-"from": 1.57,
-"to": 1.47,
-"date": "2026-12-15",
-"seen": "2026-12-22T15:11:18Z"
 }
 ],
 "analystCounts": {
@@ -27070,6 +27028,6 @@
 "sell": 0
 }
 },
-"fiAt": "2026-12-24T07:16:19Z",
+"fiAt": "2026-12-24T07:56:48Z",
 "checked": "2026-12-24T07:00:00Z"
 }
