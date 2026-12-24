@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-24T16:02:56Z",
+"updated": "2026-12-24T16:07:48Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -13,9 +13,29 @@
 "gnews-cover": "ok 1 from https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-market": "ok 21 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
-"yahoo": "ok 19"
+"yahoo": "ok 19",
+"fi-insiders": "ok 50",
+"fi-shorts": "ok 327"
 },
 "news": [
+{
+"id": "fe26a1ac680f",
+"title": "Nvidia's 2026: A roller coaster of record highs and damaging lows",
+"url": "https://finance.yahoo.com/technology/article/nvidias-2026-a-roller-coaster-of-record-highs-and-damaging-lows-160000325.html?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-24T16:00:00Z",
+"seen": "2026-12-24T16:07:48Z",
+"companies": [
+"Nvidia"
+],
+"kind": "news",
+"cause": "News",
+"effect": 1,
+"effects": {
+"Nvidia": 1
+}
+},
 {
 "id": "734c25422eca",
 "title": "Tesla at $392: Still My Most Annoying, Unshakeable Buy",
@@ -6973,20 +6993,6 @@
 "effects": {
 "Nvidia": 0
 }
-},
-{
-"id": "5992ad89873b",
-"title": "Kreml avböjer kommentera eventuell försäljning av Raiffeisens ryska verksamhet",
-"url": "https://www.placera.se/telegram/kreml-avbojer-kommentera-eventuell-forsaljning-av-raiffeisens-ryska-verksamhet-interfax-20261223",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-23T11:48:35Z",
-"seen": "2026-12-23T11:53:03Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {}
 }
 ],
 "ratings": [
@@ -21670,11 +21676,25 @@
 }
 ],
 "shorts": {
-"Essity B": {
-"pct": 4.25,
+"Hms Networks": {
+"pct": 0.7,
+"date": "2026-12-16",
+"issuer": "HMS Networks AB",
+"prev": 0.8,
+"changed": "2026-12-24"
+},
+"Hansa Biopharma": {
+"pct": 4.94,
 "date": "2026-12-23",
-"issuer": "Essity Aktiebolag (publ)",
-"prev": 4.32,
+"issuer": "Hansa Biopharma AB",
+"prev": 4.93,
+"changed": "2026-12-24"
+},
+"Munters": {
+"pct": 7.69,
+"date": "2026-12-23",
+"issuer": "Munters Group AB",
+"prev": 7.6,
 "changed": "2026-12-24"
 },
 "Xvivo Perfusion": {
@@ -21682,34 +21702,6 @@
 "date": "2026-12-23",
 "issuer": "Xvivo Perfusion Aktiebolag",
 "prev": 9.54,
-"changed": "2026-12-24"
-},
-"Bioinvent International": {
-"pct": 4.37,
-"date": "2026-12-18",
-"issuer": "BioInvent International Aktiebolag",
-"prev": 4.81,
-"changed": "2026-12-24"
-},
-"Bonesupport": {
-"pct": 3.7,
-"date": "2026-12-23",
-"issuer": "BONESUPPORT HOLDING AB",
-"prev": 3.69,
-"changed": "2026-12-24"
-},
-"Epiroc B": {
-"pct": 2.11,
-"date": "2026-12-22",
-"issuer": "Epiroc Aktiebolag",
-"prev": 2.21,
-"changed": "2026-12-24"
-},
-"Camurus": {
-"pct": 3.03,
-"date": "2026-12-23",
-"issuer": "Camurus AB",
-"prev": 3.07,
 "changed": "2026-12-24"
 },
 "Meko": {
@@ -21808,13 +21800,6 @@
 "date": "2026-12-23",
 "issuer": "Wallenstam AB",
 "prev": 3.62,
-"changed": "2026-12-24"
-},
-"Hansa Biopharma": {
-"pct": 4.93,
-"date": "2026-12-23",
-"issuer": "Hansa Biopharma AB",
-"prev": 4.85,
 "changed": "2026-12-24"
 },
 "SBB B": {
@@ -22025,6 +22010,13 @@
 "date": "2026-12-23",
 "issuer": "New Wave Group AB",
 "prev": 8.27,
+"changed": "2026-12-24"
+},
+"Bonesupport": {
+"pct": 3.69,
+"date": "2026-12-23",
+"issuer": "BONESUPPORT HOLDING AB",
+"prev": 3.7,
 "changed": "2026-12-24"
 },
 "Enea": {
@@ -22307,6 +22299,13 @@
 "prev": 1.49,
 "changed": "2026-12-23"
 },
+"Essity B": {
+"pct": 4.32,
+"date": "2026-12-18",
+"issuer": "Essity Aktiebolag (publ)",
+"prev": 4.25,
+"changed": "2026-12-24"
+},
 "Surgical Science Sweden": {
 "pct": 0.42,
 "date": "2026-12-22",
@@ -22348,6 +22347,13 @@
 "issuer": "Plejd AB",
 "prev": 2.43,
 "changed": "2026-12-23"
+},
+"Epiroc B": {
+"pct": 2.21,
+"date": "2026-12-22",
+"issuer": "Epiroc Aktiebolag",
+"prev": 2.11,
+"changed": "2026-12-24"
 },
 "Kinnevik B": {
 "pct": 5.83,
@@ -22433,13 +22439,6 @@
 "prev": 1.09,
 "changed": "2026-12-22"
 },
-"Munters": {
-"pct": 7.6,
-"date": "2026-12-21",
-"issuer": "Munters Group AB",
-"prev": 7.51,
-"changed": "2026-12-22"
-},
 "Saab B": {
 "pct": 1.47,
 "date": "2026-12-15",
@@ -22481,6 +22480,13 @@
 "issuer": "BICO Group AB",
 "prev": 0.48,
 "changed": "2026-12-22"
+},
+"Bioinvent International": {
+"pct": 4.81,
+"date": "2026-12-21",
+"issuer": "BioInvent International Aktiebolag",
+"prev": 4.37,
+"changed": "2026-12-24"
 },
 "Better Collective A/s": {
 "pct": 2.96,
@@ -22586,6 +22592,13 @@
 "issuer": "Skanska AB",
 "prev": 2.06,
 "changed": "2026-12-22"
+},
+"Camurus": {
+"pct": 3.07,
+"date": "2026-12-21",
+"issuer": "Camurus AB",
+"prev": 3.03,
+"changed": "2026-12-24"
 },
 "Biogaia": {
 "pct": 0.59,
@@ -22925,13 +22938,6 @@
 "pct": 0.31,
 "date": "2026-12-16",
 "issuer": "NOBA Bank Group AB (publ)"
-},
-"Hms Networks": {
-"pct": 0.8,
-"date": "2026-12-16",
-"issuer": "HMS Networks AB",
-"prev": 3.31,
-"changed": "2026-12-21"
 },
 "Cereno Scientific": {
 "pct": 1.88,
@@ -23855,6 +23861,70 @@
 }
 },
 "shortChanges": [
+{
+"id": "26acac1f9583",
+"name": "Camurus",
+"from": 3.03,
+"to": 3.07,
+"date": "2026-12-21",
+"seen": "2026-12-24T16:07:48Z"
+},
+{
+"id": "2416ea0e887b",
+"name": "Bioinvent International",
+"from": 4.37,
+"to": 4.81,
+"date": "2026-12-21",
+"seen": "2026-12-24T16:07:48Z"
+},
+{
+"id": "f17244c52906",
+"name": "Epiroc B",
+"from": 2.11,
+"to": 2.21,
+"date": "2026-12-22",
+"seen": "2026-12-24T16:07:48Z"
+},
+{
+"id": "279060238532",
+"name": "Essity B",
+"from": 4.25,
+"to": 4.32,
+"date": "2026-12-18",
+"seen": "2026-12-24T16:07:48Z"
+},
+{
+"id": "8789d4731962",
+"name": "Bonesupport",
+"from": 3.7,
+"to": 3.69,
+"date": "2026-12-23",
+"seen": "2026-12-24T16:07:48Z"
+},
+{
+"id": "980d7c233acb",
+"name": "Munters",
+"from": 7.6,
+"to": 7.69,
+"date": "2026-12-23",
+"seen": "2026-12-24T16:07:48Z"
+},
+{
+"id": "db12bc6ed510",
+"name": "Hansa Biopharma",
+"from": 4.93,
+"to": 4.94,
+"date": "2026-12-23",
+"seen": "2026-12-24T16:07:48Z"
+},
+{
+"id": "1ca39f88f71f",
+"name": "Hms Networks",
+"from": 0.8,
+"to": 0.7,
+"date": "2026-12-16",
+"seen": "2026-12-24T16:07:48Z"
+},
 {
 "id": "ddc32449cd15",
 "name": "Meko",
@@ -26190,70 +26260,6 @@
 "to": 3.03,
 "date": "2026-12-22",
 "seen": "2026-12-23T12:56:39Z"
-},
-{
-"id": "de0cbfcde828",
-"name": "Handelsbanken A",
-"from": 3.51,
-"to": 3.62,
-"date": "2026-12-22",
-"seen": "2026-12-23T12:56:39Z"
-},
-{
-"id": "58b21e3daba6",
-"name": "Enea",
-"from": 0.6,
-"to": 0.7,
-"date": "2026-12-22",
-"seen": "2026-12-23T12:56:39Z"
-},
-{
-"id": "b88618b931e4",
-"name": "Rvrc",
-"from": 3.11,
-"to": 3.03,
-"date": "2026-12-22",
-"seen": "2026-12-23T12:56:39Z"
-},
-{
-"id": "3eeeed1e4da1",
-"name": "Studsvik",
-"from": 3.1,
-"to": 2.99,
-"date": "2026-12-22",
-"seen": "2026-12-23T12:56:39Z"
-},
-{
-"id": "b54d36f48a4c",
-"name": "Stendörren Fastigheter",
-"from": 0.3,
-"to": 0.2,
-"date": "2026-12-09",
-"seen": "2026-12-23T12:02:48Z"
-},
-{
-"id": "c6b0c119461f",
-"name": "Catella",
-"from": 0.89,
-"to": 0.79,
-"date": "2026-12-11",
-"seen": "2026-12-23T12:02:48Z"
-},
-{
-"id": "c450ba35e2b6",
-"name": "Sagax B",
-"from": 2.16,
-"to": 2.27,
-"date": "2026-12-16",
-"seen": "2026-12-23T12:02:48Z"
-},
-{
-"id": "21ec2994fee9",
-"name": "Bonava",
-"from": 1.96,
-"to": 1.97,
-"date": "2026-12-11",
-"seen": "2026-12-23T12:02:48Z"
 }
 ],
 "analystCounts": {
@@ -26803,6 +26809,6 @@
 "sell": 0
 }
 },
-"fiAt": "2026-12-24T15:52:57Z",
+"fiAt": "2026-12-24T16:07:48Z",
 "checked": "2026-12-24T16:00:00Z"
 }
