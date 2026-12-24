@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-24T12:02:56Z",
+"updated": "2026-12-24T12:07:50Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -7,15 +7,35 @@
 "realtid": "ok 10 from https://www.realtid.se/feed/",
 "affarsvarlden": "HTTPError: HTTP Error 404: Not Found (https://www.affarsvarlden.se/rss)",
 "borsvarlden": "HTTPError: HTTP Error 404: Not Found (https://borsvarlden.com/feed.xml)",
-"gnews-ratings": "ok 9 from https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-ratings": "ok 10 from https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-target": "ok 9 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-upgrade": "ok 8 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-cover": "HTTPError: HTTP Error 429: Too Many Requests (https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv)",
-"gnews-market": "ok 28 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-cover": "ok 1 from https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-market": "ok 27 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
-"yahoo": "ok 20"
+"yahoo": "ok 20",
+"fi-insiders": "TimeoutError: The read operation timed out",
+"fi-shorts": "ok 327"
 },
 "news": [
+{
+"id": "4a49efb9cfb7",
+"title": "‘I bought a £1,000 MacBook from Amazon but all I got was an A4 notepad’",
+"url": "https://uk.finance.yahoo.com/news/bought-1-000-macbook-amazon-120000064.html?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-24T12:00:00Z",
+"seen": "2026-12-24T12:07:50Z",
+"companies": [
+"Amazon"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Amazon": 0
+}
+},
 {
 "id": "bd75f77ba217",
 "title": "Meta Ordered to Halt Sales of Smart Glasses in Netherlands Over Privacy Concerns",
@@ -32,6 +52,24 @@
 "effect": 1,
 "effects": {
 "Meta": 1
+}
+},
+{
+"id": "ad0b4d2634ad",
+"title": "Michael Burry Bets on Broadcom After Exiting Nvidia",
+"url": "https://finance.yahoo.com/markets/stocks/articles/michael-burry-bets-broadcom-exiting-114059054.html?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-24T11:40:59Z",
+"seen": "2026-12-24T12:07:50Z",
+"companies": [
+"Nvidia"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Nvidia": 0
 }
 },
 {
@@ -6908,38 +6946,6 @@
 "effect": -1,
 "effects": {
 "Franklin S\\u0026P 500 Paris Aligned Climate UCITS ETF": -1
-}
-},
-{
-"id": "db82d6c25af5",
-"title": "E-handelsbolaget är upp 67 procent – får ny köpstämpel",
-"url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQUWFfVG43bi1lYXh5cUtUcmlZOW9hVXlqZTJqcFM1UjNWZmlCNUVtUjlpd2dJWnYyMW43Z0g5QW9Cb0VMYXdObGduT0JZYkNPV0txdzNsSVZJb2NrWUFiLW9jWHpJMWxUcXRNQy1oYkdJMVMxdlZXWks0QVBGMjdEb3dNanFjUk5mQ3lUbktGeVk5Vnc?oc=5",
-"source": "Börskollen",
-"sourceId": "gnews-market",
-"time": "2026-12-23T10:11:00Z",
-"seen": "2026-12-24T10:00:59Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {}
-},
-{
-"id": "dec4aa86fa89",
-"title": "Three Semis Drive “About 40% of Earnings Growth Next Year,” per Bryn Talkington. Micron, Nvidia and Broadcom Can’t Slip",
-"url": "https://www.tikr.com/blog/three-semis-drive-about-40-of-earnings-growth-next-year-per-bryn-talkington-micron-nvidia-and-broadcom-cant-slip?ref=yahoofinance&tlnk=yf-261223-pg692282&.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-23T10:10:21Z",
-"seen": "2026-12-23T10:54:32Z",
-"companies": [
-"Nvidia"
-],
-"kind": "news",
-"cause": "Quarterly report",
-"effect": 0,
-"effects": {
-"Nvidia": 0
 }
 }
 ],
@@ -21624,18 +21630,18 @@
 }
 ],
 "shorts": {
+"Elekta B": {
+"pct": 14.75,
+"date": "2026-12-24",
+"issuer": "Elekta AB (publ)",
+"prev": 14.72,
+"changed": "2026-12-24"
+},
 "Boliden": {
 "pct": 4.96,
 "date": "2026-12-23",
 "issuer": "Boliden AB",
 "prev": 5.05,
-"changed": "2026-12-24"
-},
-"Gomspace": {
-"pct": 0.98,
-"date": "2026-12-23",
-"issuer": "GomSpace Group AB",
-"prev": 0.88,
 "changed": "2026-12-24"
 },
 "Green Landscaping": {
@@ -21650,13 +21656,6 @@
 "date": "2026-12-23",
 "issuer": "Avanza Bank Holding AB",
 "prev": 6.13,
-"changed": "2026-12-24"
-},
-"Getinge B": {
-"pct": 2.38,
-"date": "2026-12-21",
-"issuer": "Getinge AB (publ)",
-"prev": 2.51,
 "changed": "2026-12-24"
 },
 "Hacksaw": {
@@ -21685,13 +21684,6 @@
 "date": "2026-12-23",
 "issuer": "Troax Group AB (publ)",
 "prev": 1.85,
-"changed": "2026-12-24"
-},
-"Wallenstam B": {
-"pct": 3.61,
-"date": "2026-12-23",
-"issuer": "Wallenstam AB",
-"prev": 3.62,
 "changed": "2026-12-24"
 },
 "Hansa Biopharma": {
@@ -21909,13 +21901,6 @@
 "date": "2026-12-23",
 "issuer": "Haypp Group AB (publ)",
 "prev": 3.5,
-"changed": "2026-12-24"
-},
-"Elekta B": {
-"pct": 14.72,
-"date": "2026-12-24",
-"issuer": "Elekta AB (publ)",
-"prev": 14.75,
 "changed": "2026-12-24"
 },
 "New Wave": {
@@ -22345,6 +22330,13 @@
 "prev": 1.56,
 "changed": "2026-12-22"
 },
+"Getinge B": {
+"pct": 2.51,
+"date": "2026-12-21",
+"issuer": "Getinge AB (publ)",
+"prev": 2.38,
+"changed": "2026-12-24"
+},
 "Tobii": {
 "pct": 4.13,
 "date": "2026-12-21",
@@ -22393,6 +22385,20 @@
 "issuer": "Verisure plc",
 "prev": 1.66,
 "changed": "2026-12-22"
+},
+"Gomspace": {
+"pct": 0.88,
+"date": "2026-12-02",
+"issuer": "GomSpace Group AB",
+"prev": 0.98,
+"changed": "2026-12-24"
+},
+"Wallenstam B": {
+"pct": 3.62,
+"date": "2026-12-21",
+"issuer": "Wallenstam AB",
+"prev": 3.61,
+"changed": "2026-12-24"
 },
 "Billerud": {
 "pct": 2.33,
@@ -23809,6 +23815,38 @@
 }
 },
 "shortChanges": [
+{
+"id": "eff349530303",
+"name": "Wallenstam B",
+"from": 3.61,
+"to": 3.62,
+"date": "2026-12-21",
+"seen": "2026-12-24T12:07:50Z"
+},
+{
+"id": "c738e2c59c6c",
+"name": "Gomspace",
+"from": 0.98,
+"to": 0.88,
+"date": "2026-12-02",
+"seen": "2026-12-24T12:07:50Z"
+},
+{
+"id": "29cba1e69e9c",
+"name": "Getinge B",
+"from": 2.38,
+"to": 2.51,
+"date": "2026-12-21",
+"seen": "2026-12-24T12:07:50Z"
+},
+{
+"id": "c64be1fada23",
+"name": "Elekta B",
+"from": 14.72,
+"to": 14.75,
+"date": "2026-12-24",
+"seen": "2026-12-24T12:07:50Z"
+},
 {
 "id": "2f54de5e2bc1",
 "name": "Elekta B",
@@ -26176,38 +26214,6 @@
 "to": 9.6,
 "date": "2026-12-18",
 "seen": "2026-12-23T11:32:33Z"
-},
-{
-"id": "d259e2783c70",
-"name": "Hacksaw",
-"from": 6.98,
-"to": 6.88,
-"date": "2026-12-21",
-"seen": "2026-12-23T11:32:33Z"
-},
-{
-"id": "aeb7b5eebab7",
-"name": "Kinnevik B",
-"from": 5.83,
-"to": 5.93,
-"date": "2026-12-15",
-"seen": "2026-12-23T11:32:33Z"
-},
-{
-"id": "7b6e828781b7",
-"name": "Swedish Logistic Property",
-"from": 1.28,
-"to": 1.18,
-"date": "2026-12-21",
-"seen": "2026-12-23T11:32:33Z"
-},
-{
-"id": "c65fb022ab35",
-"name": "Avanza Bank",
-"from": 6.13,
-"to": 6.04,
-"date": "2026-12-21",
-"seen": "2026-12-23T11:32:33Z"
 }
 ],
 "analystCounts": {
@@ -26757,6 +26763,6 @@
 "sell": 0
 }
 },
-"fiAt": "2026-12-24T11:52:08Z",
+"fiAt": "2026-12-24T12:07:50Z",
 "checked": "2026-12-24T12:00:00Z"
 }
