@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-25T11:40:20Z",
+"updated": "2026-12-25T11:45:11Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -11,9 +11,11 @@
 "gnews-target": "ok 1 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-upgrade": "ok 2 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-cover": "ok 1 from https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-market": "ok 16 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-market": "ok 17 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
-"yahoo": "ok 19"
+"yahoo": "ok 19",
+"fi-insiders": "ok 50",
+"fi-shorts": "ok 327"
 },
 "news": [
 {
@@ -27,6 +29,20 @@
 "companies": [],
 "kind": "news",
 "cause": "Deal or takeover",
+"effect": 0,
+"effects": {}
+},
+{
+"id": "a1b8f274a5eb",
+"title": "Slaget om kapitalförvaltarna – alla vill köpa sig större",
+"url": "https://www.realtid.se/bors-finans/slaget-om-kapitalforvaltarna-alla-vill-vaxa-med-forvarv/",
+"source": "Realtid (Finwire)",
+"sourceId": "realtid",
+"time": "2026-12-25T11:20:56Z",
+"seen": "2026-12-25T11:45:11Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
 "effect": 0,
 "effects": {}
 },
@@ -47,6 +63,20 @@
 "effects": {
 "Nvidia": 0
 }
+},
+{
+"id": "d93c4b9b3025",
+"title": "6 000 småsparare kan ha lurats – så kunde Svea Mining noteras med 0,8 procent i fri handel",
+"url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxORXhiV0dsWWhRaG0zdnE4WDlQNmx3MkEtOWRQMEh1ZWFhTVIzNWJhMmxqOGQ3WDkxbTJCZEpfUm1CSjh0YjNtQWg3VndIaHcxb3h1TWJMM0xMVlZ4b3ZiSU9KRXlwSjB2NGNHV2dDNFJRR0d6c19oVjM0RWVXSHFyMWt3?oc=5",
+"source": "Finanstid",
+"sourceId": "gnews-market",
+"time": "2026-12-25T10:59:05Z",
+"seen": "2026-12-25T11:45:11Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {}
 },
 {
 "id": "daaa3089ccce",
@@ -116,6 +146,24 @@
 "effect": -1,
 "effects": {
 "Nvidia": -1
+}
+},
+{
+"id": "92e5506af93e",
+"title": "Michael Burry Is Now Short Costco and Apple. Wall Street’s Safest Stocks Have a Valuation Problem",
+"url": "https://www.tikr.com/blog/michael-burry-is-now-short-costco-and-apple-wall-streets-safest-stocks-have-a-valuation-problem?ref=yahoofinance&tlnk=yf-261225-gr9m6j97&.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-25T10:02:50Z",
+"seen": "2026-12-25T11:45:11Z",
+"companies": [
+"Apple"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Apple": 0
 }
 },
 {
@@ -7005,60 +7053,6 @@
 "cause": "Management change",
 "effect": 0,
 "effects": {}
-},
-{
-"id": "6c8d10e97a7c",
-"title": "Meta Is Near Its High. KeyBanc Sees Another 20%",
-"url": "https://www.tikr.com/blog/meta-is-near-its-high-keybanc-sees-another-22?ref=yahoofinance&tlnk=yf-261223-fjr67c3m&.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-23T14:07:20Z",
-"seen": "2026-12-23T14:41:55Z",
-"companies": [
-"Meta"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Meta": 0
-}
-},
-{
-"id": "b9b45d9ecab0",
-"title": "After Selling Amazon Stock, This Congressman Bought Anthropic and SpaceX",
-"url": "https://247wallst.com/investing/2026/12/23/after-selling-amazon-stock-this-congressman-bought-anthropic-and-spacex/?.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-23T14:07:03Z",
-"seen": "2026-12-23T14:41:55Z",
-"companies": [
-"Amazon"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Amazon": 0
-}
-},
-{
-"id": "164cea56d200",
-"title": "Spotify Stock Is Tuning Up for Its Next Big Breakout",
-"url": "https://247wallst.com/investing/2026/12/23/spotify-stock-is-tuning-up-for-its-next-big-breakout/?.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-23T14:03:02Z",
-"seen": "2026-12-23T14:20:26Z",
-"companies": [
-"Spotify"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Spotify": 0
-}
 }
 ],
 "ratings": [
@@ -26519,6 +26513,6 @@
 "sell": 0
 }
 },
-"fiAt": "2026-12-25T11:30:24Z",
+"fiAt": "2026-12-25T11:45:11Z",
 "checked": "2026-12-25T11:00:00Z"
 }
