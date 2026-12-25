@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-25T10:07:59Z",
+"updated": "2026-12-25T10:36:02Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -7,17 +7,35 @@
 "realtid": "ok 10 from https://www.realtid.se/feed/",
 "affarsvarlden": "HTTPError: HTTP Error 404: Not Found (https://www.affarsvarlden.se/rss)",
 "borsvarlden": "HTTPError: HTTP Error 404: Not Found (https://borsvarlden.com/feed.xml)",
-"gnews-ratings": "ok 2 from https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-target": "ok 3 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-upgrade": "ok 3 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-ratings": "HTTPError: HTTP Error 429: Too Many Requests (https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv)",
+"gnews-target": "ok 1 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-upgrade": "ok 2 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-cover": "ok 1 from https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-market": "ok 17 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-market": "ok 18 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
 "yahoo": "ok 20",
 "fi-insiders": "ok 50",
 "fi-shorts": "ok 327"
 },
 "news": [
+{
+"id": "a8ac5f8f46f1",
+"title": "Nvidia Stock Cut Puts AI Data Center Financing In Focus",
+"url": "https://finance.yahoo.com/technology/ai/articles/nvidia-stock-cut-puts-ai-100701480.html?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-25T10:07:01Z",
+"seen": "2026-12-25T10:36:02Z",
+"companies": [
+"Nvidia"
+],
+"kind": "news",
+"cause": "News",
+"effect": -1,
+"effects": {
+"Nvidia": -1
+}
+},
 {
 "id": "1a32a9d805da",
 "title": "Proffsen tror på nya börsrekord",
@@ -231,6 +249,20 @@
 "effects": {
 "Microsoft": 0
 }
+},
+{
+"id": "6b079f28b5d8",
+"title": "Asienbörserna faller på juldagen – även Tokyo backar",
+"url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNRDNGQzlJSC03OTA1MkhQeGhaZlFPY1JSMkJXVnB2Rkc1NF92cThnZjBhMlBjVDdwLUtEeDlNUjlNR3ZmLWVVenRvTWNnblZpelgzVGxCY2w4RUE0dlhjZl9tT1VjWjlCdWZhbEllNWpMa1pJSDlnd21ORkFKZ3huX2l0Qml6cVNXaEJYOWRkemU?oc=5",
+"source": "Börskollen",
+"sourceId": "gnews-market",
+"time": "2026-12-25T04:00:00Z",
+"seen": "2026-12-25T10:36:02Z",
+"companies": [],
+"kind": "news",
+"cause": "Share move",
+"effect": -1,
+"effects": {}
 },
 {
 "id": "7f13c8d66fc0",
@@ -7019,42 +7051,6 @@
 "cause": "News",
 "effect": 0,
 "effects": {}
-},
-{
-"id": "3ce9b7cb1a11",
-"title": "HANDELSSTOPPAD IGEN",
-"url": "https://www.placera.se/telegram/enviro-handelsstoppad-igen-20261223",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-23T13:55:01Z",
-"seen": "2026-12-23T14:15:34Z",
-"companies": [
-"Scandinavian Enviro Systems"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Scandinavian Enviro Systems": 0
-}
-},
-{
-"id": "c3ae2da2ede0",
-"title": "Kabe-grundarens dotter säljer hela innehavet",
-"url": "https://www.placera.se/telegram/kabe-group-kabe-grundarens-dotter-saljer-hela-innehavet-20261223",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-23T13:53:23Z",
-"seen": "2026-12-23T13:55:05Z",
-"companies": [
-"Kabe"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Kabe": 0
-}
 }
 ],
 "ratings": [
@@ -26515,6 +26511,6 @@
 "sell": 0
 }
 },
-"fiAt": "2026-12-25T10:07:59Z",
+"fiAt": "2026-12-25T10:36:02Z",
 "checked": "2026-12-25T10:00:00Z"
 }
