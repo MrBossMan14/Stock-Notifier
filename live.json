@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-25T14:14:00Z",
+"updated": "2026-12-25T14:37:41Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -7,17 +7,91 @@
 "realtid": "ok 10 from https://www.realtid.se/feed/",
 "affarsvarlden": "HTTPError: HTTP Error 404: Not Found (https://www.affarsvarlden.se/rss)",
 "borsvarlden": "HTTPError: HTTP Error 404: Not Found (https://borsvarlden.com/feed.xml)",
-"gnews-ratings": "ok 1 from https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-target": "empty https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-ratings": "ok 2 from https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-target": "HTTPError: HTTP Error 429: Too Many Requests (https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv)",
 "gnews-upgrade": "ok 1 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-cover": "ok 1 from https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-cover": "empty https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-market": "ok 17 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
-"yahoo": "ok 20",
+"yahoo": "ok 19",
 "fi-insiders": "ok 50",
 "fi-shorts": "ok 327"
 },
 "news": [
+{
+"id": "1c1eea11ed8f",
+"title": "Alphabet vs. Amazon: Which AI Giant Is the Better Buy for 2027?",
+"url": "https://www.fool.com/investing/2026/12/25/alphabet-vs-amazon-which-ai-giant-is-the-better-buy-for-2027/?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-25T14:26:01Z",
+"seen": "2026-12-25T14:37:41Z",
+"companies": [
+"Amazon",
+"Alphabet"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Amazon": 0,
+"Alphabet": 0
+}
+},
+{
+"id": "46da10a53f0f",
+"title": "Buy Alphabet Stock and You Get $364 Billion of SpaceX and Anthropic Thrown In",
+"url": "https://247wallst.com/investing/2026/12/25/buy-alphabet-stock-and-you-get-364-billion-of-spacex-and-anthropic-thrown-in/?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-25T14:22:52Z",
+"seen": "2026-12-25T14:37:41Z",
+"companies": [
+"Alphabet"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Alphabet": 0
+}
+},
+{
+"id": "0803dce5f9c8",
+"title": "SpaceX Is Reportedly Buying $250 Billion Worth of Artificial Intelligence (AI) Chips From Nvidia. Here's Why I Don't Like The Deal.",
+"url": "https://www.fool.com/investing/2026/12/25/spacex-s-reported-usd250-billion-nvidia-chip-deal-has-a-hidden-risk-investors-shouldn-t-ignore/?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-25T14:20:02Z",
+"seen": "2026-12-25T14:37:41Z",
+"companies": [
+"Nvidia"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Nvidia": 0
+}
+},
+{
+"id": "21e5a16a4565",
+"title": "Tesla Has a 2027 SpaceX Shot—Dan Ives Explains the Math",
+"url": "https://247wallst.com/investing/2026/12/25/tesla-has-a-2027-spacex-shot-dan-ives-explains-the-math/?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-25T14:07:33Z",
+"seen": "2026-12-25T14:37:41Z",
+"companies": [
+"Tesla"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Tesla": 0
+}
+},
 {
 "id": "7115dcf82468",
 "title": "Anthropic Is Now Worth More Than Meta With 15% of Its Revenue",
@@ -84,6 +158,24 @@
 "effect": 0,
 "effects": {
 "Nvidia": 0
+}
+},
+{
+"id": "f83d575f10fb",
+"title": "Berkshire Hathaway Inc. (BRK.B) is Attracting Investor Attention: Here is What You Should Know",
+"url": "https://finance.yahoo.com/markets/stocks/articles/berkshire-hathaway-inc-brk-b-130006042.html?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-25T13:00:06Z",
+"seen": "2026-12-25T14:37:41Z",
+"companies": [
+"Berkshire Hathaway B"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Berkshire Hathaway B": 0
 }
 },
 {
@@ -3311,6 +3403,26 @@
 "cause": "News",
 "effect": 0,
 "effects": {}
+},
+{
+"id": "a14e4623d609",
+"title": "Danske Bank: Oklar väg framåt för Hansa Biopharma",
+"url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5IZFdiQzRIMTR4bGp5Zm05aW4yeGFGME1HbXVBTHNEVFo3RnRoVTNzVmpuSlY0Y0Q0cFZFMlBQRnZDWDFsYzc1ak5xUlBBRklPanJteThQZWo0VG1KMTJUUEV0YnJ5dDVJYVh4STdnSFo?oc=5",
+"source": "EFN",
+"sourceId": "gnews-ratings",
+"time": "2026-12-24T07:58:58Z",
+"seen": "2026-12-25T14:37:41Z",
+"companies": [
+"Hansa Biopharma",
+"Danske Bank"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Hansa Biopharma": 0,
+"Danske Bank": 0
+}
 },
 {
 "id": "1d899680b464",
@@ -6913,94 +7025,6 @@
 "effects": {
 "Nvidia": 0
 }
-},
-{
-"id": "fa0dc96c904f",
-"title": "Elon Musk Says Tesla Went From Zero to 2 Million Cars a Year. But Is the Stock a Buy at 430 Times Earnings?",
-"url": "https://www.fool.com/investing/2026/12/23/elon-musk-says-tesla-went-from-zero-to-2-million-cars-a-year-is-the-stock-a-buy-at-430-times-earnings/?.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-23T14:47:20Z",
-"seen": "2026-12-23T14:56:49Z",
-"companies": [
-"Tesla"
-],
-"kind": "news",
-"cause": "Quarterly report",
-"effect": 0,
-"effects": {
-"Tesla": 0
-}
-},
-{
-"id": "f7d9092d96c3",
-"title": "PM I FOKUS MÅNDAG 28 DECEMBER",
-"url": "https://www.placera.se/telegram/pm-i-fokus-mandag-28-december-20261223",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-23T14:45:13Z",
-"seen": "2026-12-23T15:01:58Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {}
-},
-{
-"id": "483bf53b35d1",
-"title": "PM I FOKUS 23 DECEMBER-7 JANUARI",
-"url": "https://www.placera.se/telegram/pm-i-fokus-23-december-7-januari-20261223",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-23T14:44:59Z",
-"seen": "2026-12-23T15:01:58Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {}
-},
-{
-"id": "8f1c6f937952",
-"title": "Wall Street öppnar stilla efter chipras och ny inflationsdata",
-"url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPVTltNk9rSVNoSWFtMWFQaGdtdE1ySEdaT0dCcTVVSU1vUGZIejM1VmN2LUVSOG16RzNKTk9pdkN6aV9ZWmdCYnRxRWFQUVVCLWRfVkxhblRXNDdDLVotck03Yy1ZNU44a1RHV2VuUnlENHluMjd5TEZfd2sxZlIzSHpzY3BGOE1DN2NaVFdjaFRmVVRib0JVMA?oc=5",
-"source": "https://morgonbladet.se/",
-"sourceId": "gnews-market",
-"time": "2026-12-23T14:41:30Z",
-"seen": "2026-12-23T16:03:12Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {}
-},
-{
-"id": "4fff4e2e4f63",
-"title": "Scandinavian Enviro Systems ansöker om konkurs",
-"url": "https://www.placera.se/nyheter/scandinavian-enviro-systems-ansoker-om-konkurs-2026-12-23",
-"source": "Placera",
-"sourceId": "placera",
-"time": "2026-12-23T14:41:10Z",
-"seen": "2026-12-23T14:41:55Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {}
-},
-{
-"id": "27dad2a63d0b",
-"title": "58% av kunder ger upp – nu vänder ai på allt",
-"url": "https://www.realtid.se/it-tech/58-av-kunder-ger-upp-nu-vander-ai-pa-allt/",
-"source": "Realtid (Finwire)",
-"sourceId": "realtid",
-"time": "2026-12-23T14:39:18Z",
-"seen": "2026-12-23T14:47:10Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {}
 }
 ],
 "ratings": [
@@ -9474,6 +9498,26 @@
 "status": "",
 "url": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Rapportsammanst%C3%A4llning/Index/A004E848-1?s%C3%B6kfunktion=Insyn",
 "name": "Minesto"
+},
+{
+"id": "A004E8511",
+"published": "2026-12-25",
+"company": "Egetis Therapeutics AB (publ)",
+"person": "Henrik Krook",
+"role": "insider",
+"related": false,
+"kind": "Avyttring",
+"action": "sold",
+"instrument": "Egetis Therapeutics AB",
+"type": "Aktie",
+"date": "2026-12-21",
+"volume": 459593.0,
+"price": 11.25,
+"currency": "SEK",
+"amount": 5170421,
+"status": "",
+"url": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Rapportsammanst%C3%A4llning/Index/A004E851-1?s%C3%B6kfunktion=Insyn",
+"name": "Egetis Therapeutics"
 },
 {
 "id": "A004E8501",
@@ -26189,6 +26233,6 @@
 "sell": 0
 }
 },
-"fiAt": "2026-12-25T14:14:00Z",
+"fiAt": "2026-12-25T14:37:41Z",
 "checked": "2026-12-25T14:00:00Z"
 }
