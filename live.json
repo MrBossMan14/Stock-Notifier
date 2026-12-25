@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-25T18:31:13Z",
+"updated": "2026-12-25T19:13:51Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -10,14 +10,88 @@
 "gnews-ratings": "ok 1 from https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-target": "empty https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-upgrade": "empty https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-cover": "HTTPError: HTTP Error 429: Too Many Requests (https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv)",
+"gnews-cover": "empty https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-market": "ok 14 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
-"yahoo": "ok 8",
+"yahoo": "ok 20",
 "fi-insiders": "ok 50",
 "fi-shorts": "ok 327"
 },
 "news": [
+{
+"id": "2f6b3422ecef",
+"title": "Tesla's new $29,990 car comes with an expensive catch",
+"url": "https://www.thestreet.com/automotive/tesla-29990-cybercab-monthly-subscription-cost-geographic-restrictions?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-25T19:03:00Z",
+"seen": "2026-12-25T19:13:51Z",
+"companies": [
+"Tesla"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Tesla": 0
+}
+},
+{
+"id": "0ceb0949c3aa",
+"title": "Michael Burry is buying a chip supplier to Google",
+"url": "https://www.thestreet.com/investing/michael-burry-buying-broadcom-google-chip-supplier?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-25T18:47:00Z",
+"seen": "2026-12-25T19:13:51Z",
+"companies": [
+"Alphabet"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Alphabet": 0
+}
+},
+{
+"id": "c2cea3ba656d",
+"title": "Forget Alphabet: Berkshire Hathaway's Biggest AI Opportunity Might Be Hiding in Plain Sight",
+"url": "https://www.fool.com/investing/2026/12/25/forget-alphabet-berkshire-hathaway-s-biggest-ai-opportunity-might-be-hiding-in-plain-sight/?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-25T18:35:02Z",
+"seen": "2026-12-25T19:13:51Z",
+"companies": [
+"Alphabet",
+"Berkshire Hathaway B"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Alphabet": 0,
+"Berkshire Hathaway B": 0
+}
+},
+{
+"id": "5b719b36a86a",
+"title": "Dell Is the Real Winner in SpaceX’s Reported $250 Billion Nvidia Order",
+"url": "https://www.tikr.com/blog/dell-is-the-real-winner-in-spacexs-reported-250-billion-nvidia-order?ref=yahoofinance&tlnk=yf-261225-wh23xgr5&.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-25T18:20:32Z",
+"seen": "2026-12-25T19:13:51Z",
+"companies": [
+"Nvidia"
+],
+"kind": "news",
+"cause": "New order",
+"effect": 1,
+"effects": {
+"Nvidia": 1
+}
+},
 {
 "id": "9c952a9e3bbc",
 "title": "Selling AI Servers Beat Owning Nvidia in 2026: HPE, Dell and Cisco Crushed Nvidia",
@@ -5254,29 +5328,11 @@
 "sourceId": "placera-wire",
 "time": "2026-12-23T18:38:08Z",
 "seen": "2026-12-23T18:56:01Z",
-"companies": [
-"Chevron",
-"Chevron Corp.",
-"Broadcom",
-"SpaceX",
-"Anthropic",
-"Nvidia",
-"AMD",
-"Anthropic PBC"
-],
+"companies": [],
 "kind": "news",
 "cause": "Share move",
 "effect": 1,
-"effects": {
-"Chevron": 1,
-"Chevron Corp.": 1,
-"Broadcom": 1,
-"SpaceX": 1,
-"Anthropic": 1,
-"Nvidia": 1,
-"AMD": 1,
-"Anthropic PBC": 1
-}
+"effects": {}
 },
 {
 "id": "8341abaaa232",
@@ -6132,7 +6188,6 @@
 "Kabe",
 "Viscaria",
 "Eltel",
-"Societe Generale",
 "Nibe B",
 "Bravida",
 "Ericsson (ADR/ADS)",
@@ -6151,7 +6206,6 @@
 "Kabe": 0,
 "Viscaria": 0,
 "Eltel": 0,
-"Societe Generale": 0,
 "Nibe B": 0,
 "Bravida": 0,
 "Ericsson (ADR/ADS)": 0,
@@ -6304,15 +6358,11 @@
 "sourceId": "placera-wire",
 "time": "2026-12-23T16:26:44Z",
 "seen": "2026-12-23T16:43:46Z",
-"companies": [
-"Surgical Science"
-],
+"companies": [],
 "kind": "news",
 "cause": "News",
 "effect": 0,
-"effects": {
-"Surgical Science": 0
-}
+"effects": {}
 },
 {
 "id": "a8f70958c34a",
@@ -6404,15 +6454,11 @@
 "sourceId": "placera-wire",
 "time": "2026-12-23T16:18:30Z",
 "seen": "2026-12-23T16:38:36Z",
-"companies": [
-"IRLAB Therapeutics"
-],
+"companies": [],
 "kind": "news",
 "cause": "Management change",
 "effect": 0,
-"effects": {
-"IRLAB Therapeutics": 0
-}
+"effects": {}
 },
 {
 "id": "b8b2a41fc539",
@@ -6546,15 +6592,11 @@
 "sourceId": "placera-wire",
 "time": "2026-12-23T15:58:30Z",
 "seen": "2026-12-23T16:38:36Z",
-"companies": [
-"Maha Capital"
-],
+"companies": [],
 "kind": "news",
 "cause": "News",
 "effect": 0,
-"effects": {
-"Maha Capital": 0
-}
+"effects": {}
 },
 {
 "id": "538b71e26feb",
@@ -6818,15 +6860,11 @@
 "sourceId": "placera-wire",
 "time": "2026-12-23T15:32:50Z",
 "seen": "2026-12-23T15:37:44Z",
-"companies": [
-"Enea"
-],
+"companies": [],
 "kind": "news",
 "cause": "New order",
 "effect": 1,
-"effects": {
-"Enea": 1
-}
+"effects": {}
 },
 {
 "id": "d0ff0c2fd748",
@@ -7006,74 +7044,6 @@
 "effect": 1,
 "effects": {
 "Tesla": 1
-}
-},
-{
-"id": "f88f032eb07b",
-"title": "Trump on Nvidia’s China Chips: “Sell Them Everything Else.” The House Passed the Curbs 331-0. Who Wins?",
-"url": "https://www.tikr.com/blog/trump-on-nvidias-china-chips-sell-them-everything-else-the-house-passed-the-curbs-331-0-who-wins?ref=yahoofinance&tlnk=yf-261223-hvj69j45&.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-23T15:19:01Z",
-"seen": "2026-12-23T15:37:44Z",
-"companies": [
-"Nvidia"
-],
-"kind": "news",
-"cause": "News",
-"effect": 1,
-"effects": {
-"Nvidia": 1
-}
-},
-{
-"id": "f4a655ec575a",
-"title": "Kabe-grundarens dotter säljer hela innehavet (uppdatering)",
-"url": "https://www.placera.se/telegram/kabe-group-kabe-grundarens-dotter-saljer-hela-innehavet-uppdatering-20261223",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-23T15:16:07Z",
-"seen": "2026-12-23T15:37:44Z",
-"companies": [
-"Kabe"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Kabe": 0
-}
-},
-{
-"id": "5153ed2b7282",
-"title": "PRISNEDGÅNG VÄNTAS 2027",
-"url": "https://www.placera.se/telegram/olja-prisnedgang-vantas-2027-20261223",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-23T15:14:51Z",
-"seen": "2026-12-23T15:37:44Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": -1,
-"effects": {}
-},
-{
-"id": "db2dc0d15f93",
-"title": "LEDAMOT SÄLJER HELA INNEHAV TILL FONDER OCH INVESTMENTBOLAG (NY)",
-"url": "https://www.placera.se/telegram/kabe-ledamot-saljer-hela-innehav-till-fonder-och-investmentbolag-ny-20261223",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-23T15:13:48Z",
-"seen": "2026-12-23T15:37:44Z",
-"companies": [
-"Kabe"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Kabe": 0
 }
 }
 ],
@@ -26323,6 +26293,6 @@
 "sell": 0
 }
 },
-"fiAt": "2026-12-25T18:31:13Z",
-"checked": "2026-12-25T18:00:00Z"
+"fiAt": "2026-12-25T19:13:51Z",
+"checked": "2026-12-25T19:00:00Z"
 }
