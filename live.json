@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-26T17:00:34Z",
+"updated": "2026-12-26T17:22:37Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -11,9 +11,11 @@
 "gnews-target": "empty https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-upgrade": "empty https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-cover": "empty https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-market": "ok 4 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-market": "ok 6 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
-"yahoo": "ok 20"
+"yahoo": "ok 19",
+"fi-insiders": "ok 50",
+"fi-shorts": "ok 327"
 },
 "news": [
 {
@@ -6316,29 +6318,11 @@
 "sourceId": "placera-wire",
 "time": "2026-12-23T18:38:08Z",
 "seen": "2026-12-23T18:56:01Z",
-"companies": [
-"Chevron",
-"Chevron Corp.",
-"Broadcom",
-"SpaceX",
-"Anthropic",
-"Nvidia",
-"AMD",
-"Anthropic PBC"
-],
+"companies": [],
 "kind": "news",
 "cause": "Share move",
 "effect": 1,
-"effects": {
-"Chevron": 1,
-"Chevron Corp.": 1,
-"Broadcom": 1,
-"SpaceX": 1,
-"Anthropic": 1,
-"Nvidia": 1,
-"AMD": 1,
-"Anthropic PBC": 1
-}
+"effects": {}
 },
 {
 "id": "8341abaaa232",
@@ -6786,174 +6770,6 @@
 "effect": 1,
 "effects": {
 "Amazon": 1
-}
-},
-{
-"id": "c9d779fdffe7",
-"title": "Prediction: Nvidia Stock Will Skyrocket in 2027 Thanks to This Incredible News From Micron CEO Sanjay Mehrotra",
-"url": "https://www.fool.com/investing/2026/12/23/prediction-nvidia-stock-will-skyrocket-in-2027-thanks-to-this-incredible-news-from-micron-ceo-sanjay-mehrotra/?.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-23T17:22:01Z",
-"seen": "2026-12-23T17:36:18Z",
-"companies": [
-"Nvidia"
-],
-"kind": "news",
-"cause": "Management change",
-"effect": 0,
-"effects": {
-"Nvidia": 0
-}
-},
-{
-"id": "c36b4baa5d62",
-"title": "Börsen idag: Saab på rekordnivå inför julledigheten – OMXS30 upp 1,4 procent",
-"url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9VWl9KVFVzYk9TelR3TTlNeG9PZGJrNVJZZVJkTDBvRXFZbGZBeFdtVTFtQWN5Znc1SF8yeVduVngwcTU3dFB6Rnc2OWdncm8yMlZSRzZzRjVkTHprRUE?oc=5",
-"source": "Finanstid",
-"sourceId": "gnews-market",
-"time": "2026-12-23T17:20:25Z",
-"seen": "2026-12-23T17:36:18Z",
-"companies": [
-"Saab B"
-],
-"kind": "news",
-"cause": "News",
-"effect": 1,
-"effects": {
-"Saab B": 1
-}
-},
-{
-"id": "123e22269a62",
-"title": "1 Unstoppable Stock to Buy Before It Joins Apple, Nvidia, Alphabet, and Microsoft in the $3 Trillion Club",
-"url": "https://www.fool.com/investing/2026/12/23/1-unstoppable-stock-to-buy-before-it-joins-nvidia-alphabet-in-the-3-trillion-club/?.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-23T17:20:03Z",
-"seen": "2026-12-23T17:36:18Z",
-"companies": [
-"Apple",
-"Microsoft",
-"Nvidia",
-"Alphabet"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Apple": 0,
-"Microsoft": 0,
-"Nvidia": 0,
-"Alphabet": 0
-}
-},
-{
-"id": "1f5d4bfe2577",
-"title": "Apple Stock Leads the Magnificent Seven With a 26% Gain. Memory Costs Are Next",
-"url": "https://finance.yahoo.com/markets/stocks/articles/apple-stock-leads-magnificent-seven-171536487.html?.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-23T17:15:36Z",
-"seen": "2026-12-23T17:36:18Z",
-"companies": [
-"Apple"
-],
-"kind": "news",
-"cause": "News",
-"effect": 1,
-"effects": {
-"Apple": 1
-}
-},
-{
-"id": "d8bef994c72c",
-"title": "Meta and SpaceX Just Scored Big Wins Against One of AI's Biggest Headwinds",
-"url": "https://www.marketbeat.com/articles/meta-and-spacex-just-scored-big-wins-against-one-of-ais-biggest-headwinds/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-23T17:15:00Z",
-"seen": "2026-12-23T17:36:18Z",
-"companies": [
-"Meta"
-],
-"kind": "news",
-"cause": "News",
-"effect": 1,
-"effects": {
-"Meta": 1
-}
-},
-{
-"id": "01fc0f8acdfb",
-"title": "Broadcom-aktien stiger efter höjd köprekommendation",
-"url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNOUR4bXdmSFowUG5nbG5ocjIxdmVBTEh6VUNwdFJkazE4dEh0T1FfMTJ5T0c5WTNsVXZTYjcyNWstak53NzFzWVNMdDFMNGl4SUFNRGNpWVRrSldmRFE1RC1SNENrODVQVUppbFp3Ti1GQ1BkQlJ1QV96MjJyZ1hpeGl4UHRRZl9SYlpZSmhrS0ZQSktWLUMwOS1GanFLbktpd0hEbDh5LW9qUGhqaGVLUU9MQnlUQkk?oc=5",
-"source": "Invezz",
-"sourceId": "gnews-upgrade",
-"time": "2026-12-23T17:14:32Z",
-"seen": "2026-12-23T17:36:18Z",
-"companies": [
-"Broadcom"
-],
-"kind": "news",
-"cause": "Share move",
-"effect": 1,
-"effects": {
-"Broadcom": 1
-}
-},
-{
-"id": "9b6eb62978b7",
-"title": "Top Midday Stories: Biogen, Novartis' EU Rule Violations; Meta Smart Glasses Reportedly Face Potential Ban in Netherlands",
-"url": "https://finance.yahoo.com/markets/stocks/articles/top-midday-stories-biogen-novartis-170447558.html?.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-23T17:04:47Z",
-"seen": "2026-12-23T17:36:18Z",
-"companies": [
-"Meta"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Meta": 0
-}
-},
-{
-"id": "5bdbe748cc90",
-"title": "Are You Overpaying For Microsoft Stock Versus Its Rivals?",
-"url": "https://www.trefis.com/stock/msft/articles/637898/are-you-overpaying-for-microsoft-stock-versus-its-rivals-2/2026-12-23?.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-23T17:02:43Z",
-"seen": "2026-12-23T17:36:18Z",
-"companies": [
-"Microsoft"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Microsoft": 0
-}
-},
-{
-"id": "bb1a38978251",
-"title": "Trump Wants Only Nvidia's Top Chips Kept From China",
-"url": "https://finance.yahoo.com/economy/policy/articles/trump-wants-only-nvidias-top-170222945.html?.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-23T17:02:22Z",
-"seen": "2026-12-23T17:36:18Z",
-"companies": [
-"Nvidia"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Nvidia": 0
 }
 }
 ],
@@ -9391,6 +9207,26 @@
 }
 ],
 "insiders": [
+{
+"id": "A004E8601",
+"published": "2026-12-26",
+"company": "Saniona AB",
+"person": "Thomas Feldthus",
+"role": "CEO",
+"related": false,
+"kind": "Tilldelning",
+"action": "was given",
+"instrument": "Option 2026",
+"type": "Option",
+"date": "2026-12-23",
+"volume": 500000.0,
+"price": 0.0,
+"currency": "SEK",
+"amount": null,
+"status": "",
+"url": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Rapportsammanst%C3%A4llning/Index/A004E860-1?s%C3%B6kfunktion=Insyn",
+"name": "Saniona"
+},
 {
 "id": "A004E8581",
 "published": "2026-12-26",
@@ -25705,6 +25541,6 @@
 "sell": 0
 }
 },
-"fiAt": "2026-12-26T16:55:34Z",
+"fiAt": "2026-12-26T17:22:37Z",
 "checked": "2026-12-26T17:00:00Z"
 }
