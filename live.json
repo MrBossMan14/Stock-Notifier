@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-26T16:50:45Z",
+"updated": "2026-12-26T16:55:34Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -13,7 +13,9 @@
 "gnews-cover": "empty https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-market": "ok 4 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
-"yahoo": "ok 20"
+"yahoo": "ok 20",
+"fi-insiders": "ok 50",
+"fi-shorts": "ok 327"
 },
 "news": [
 {
@@ -6316,11 +6318,29 @@
 "sourceId": "placera-wire",
 "time": "2026-12-23T18:38:08Z",
 "seen": "2026-12-23T18:56:01Z",
-"companies": [],
+"companies": [
+"Chevron",
+"Chevron Corp.",
+"Broadcom",
+"SpaceX",
+"Anthropic",
+"Nvidia",
+"AMD",
+"Anthropic PBC"
+],
 "kind": "news",
 "cause": "Share move",
 "effect": 1,
-"effects": {}
+"effects": {
+"Chevron": 1,
+"Chevron Corp.": 1,
+"Broadcom": 1,
+"SpaceX": 1,
+"Anthropic": 1,
+"Nvidia": 1,
+"AMD": 1,
+"Anthropic PBC": 1
+}
 },
 {
 "id": "8341abaaa232",
@@ -6936,44 +6956,6 @@
 "effect": 0,
 "effects": {
 "Nvidia": 0
-}
-},
-{
-"id": "8d84aff77c46",
-"title": "Tesla Stock Struggles to Reclaim $400 as Legal Risks and Delivery Fears Mount",
-"url": "https://finance.yahoo.com/markets/stocks/articles/tesla-stock-struggles-reclaim-400-165109363.html?.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-23T16:51:09Z",
-"seen": "2026-12-23T17:03:56Z",
-"companies": [
-"Tesla"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Tesla": 0
-}
-},
-{
-"id": "5d77293cb1f7",
-"title": "Global Cognitive Media Market to Reach $45.48 Billion by 2031 as AI Adoption Accelerates | IBM, Google, AWS, Microsoft, and Salesforce Dominate",
-"url": "https://finance.yahoo.com/media-advertising/articles/global-cognitive-media-market-reach-165100561.html?.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-23T16:51:00Z",
-"seen": "2026-12-23T17:03:56Z",
-"companies": [
-"Microsoft",
-"Alphabet"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Microsoft": 0,
-"Alphabet": 0
 }
 }
 ],
@@ -25725,6 +25707,6 @@
 "sell": 0
 }
 },
-"fiAt": "2026-12-26T16:40:58Z",
+"fiAt": "2026-12-26T16:55:34Z",
 "checked": "2026-12-26T16:00:00Z"
 }
