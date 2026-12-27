@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-27T12:55:42Z",
+"updated": "2026-12-27T13:00:31Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -11,11 +11,31 @@
 "gnews-target": "empty https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-upgrade": "empty https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-cover": "empty https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-market": "ok 4 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-market": "ok 3 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
-"yahoo": "ok 20"
+"yahoo": "ok 20",
+"fi-insiders": "ok 30",
+"fi-shorts": "ok 327"
 },
 "news": [
+{
+"id": "60b216ebf775",
+"title": "Waymo Pays a “Massive 100%+ Tariff” on Its Chinese-Built Cars, per Jason Calacanis. That Widens Tesla’s Cost Lead",
+"url": "https://www.tikr.com/blog/waymo-pays-a-massive-100-tariff-on-its-chinese-built-cars-per-jason-calacanis-that-widens-teslas-cost-lead?ref=yahoofinance&tlnk=yf-261227-cfx6688w&.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-27T12:45:00Z",
+"seen": "2026-12-27T13:00:31Z",
+"companies": [
+"Tesla"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Tesla": 0
+}
+},
 {
 "id": "745cf7580f8c",
 "title": "Prediction: A $25,000 Investment in Nvidia Made Now Will Be Worth This Much by the End of 2027",
@@ -4887,42 +4907,6 @@
 "effects": {
 "Nvidia": 0
 }
-},
-{
-"id": "841490be0856",
-"title": "Moderna's 700% moonshot and Nvidia's $1.2 trillion free fall are making 2026 the stock market's wildest ride in years",
-"url": "https://finance.yahoo.com/markets/article/modernas-700-moonshot-and-nvidias-12-trillion-free-fall-are-making-2026-the-stock-markets-wildest-ride-in-years-130000242.html?.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-24T13:00:00Z",
-"seen": "2026-12-24T13:07:08Z",
-"companies": [
-"Nvidia"
-],
-"kind": "news",
-"cause": "Share move",
-"effect": -1,
-"effects": {
-"Nvidia": -1
-}
-},
-{
-"id": "5b8383e6ebaa",
-"title": "‘What can I say, I got had’: Jim Cramer admits he was duped by Jensen Huang, says the move now is to ‘get out of Nvidia’",
-"url": "https://finance.yahoo.com/markets/stocks/articles/got-had-jim-cramer-admits-130000323.html?.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-24T13:00:00Z",
-"seen": "2026-12-24T13:11:58Z",
-"companies": [
-"Nvidia"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Nvidia": 0
-}
 }
 ],
 "ratings": [
@@ -7353,6 +7337,26 @@
 }
 ],
 "insiders": [
+{
+"id": "A004E8232",
+"published": "2026-12-27",
+"company": "Saniona AB",
+"person": "Pierandrea Muglia",
+"role": "senior executive",
+"related": false,
+"kind": "Tilldelning",
+"action": "was given",
+"instrument": "Saniona AB",
+"type": "Option",
+"date": "2026-12-23",
+"volume": 200000.0,
+"price": 0.0,
+"currency": "SEK",
+"amount": null,
+"status": "Historik",
+"url": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Rapportsammanst%C3%A4llning/Index/A004E823-2?s%C3%B6kfunktion=Insyn",
+"name": "Saniona"
+},
 {
 "id": "A004E8601",
 "published": "2026-12-26",
@@ -23607,6 +23611,6 @@
 "sell": 0
 }
 },
-"fiAt": "2026-12-27T12:45:57Z",
-"checked": "2026-12-27T12:00:00Z"
+"fiAt": "2026-12-27T13:00:31Z",
+"checked": "2026-12-27T13:00:00Z"
 }
