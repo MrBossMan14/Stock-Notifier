@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-28T13:54:36Z",
+"updated": "2026-12-28T13:59:42Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -10,14 +10,26 @@
 "gnews-ratings": "ok 1 from https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-target": "ok 2 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-upgrade": "empty https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-cover": "empty https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-cover": "HTTPError: HTTP Error 429: Too Many Requests (https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv)",
 "gnews-market": "ok 34 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
-"yahoo": "ok 19",
-"fi-insiders": "ok 50",
-"fi-shorts": "ok 413"
+"yahoo": "ok 19"
 },
 "news": [
+{
+"id": "ed7ae58631fc",
+"title": "Viscaria: Gruvkalkylen oroar",
+"url": "https://www.placera.se/kommentar/viscaria-gruvkalkylen-oroar-2026-12-28",
+"source": "Placera",
+"sourceId": "placera",
+"time": "2026-12-28T13:55:59Z",
+"seen": "2026-12-28T13:59:42Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {}
+},
 {
 "id": "82a1edab81db",
 "title": "Weight Watchers utökar sitt utbud med Novo Nordisks nya fetmaläkemedel",
@@ -482,15 +494,11 @@
 "sourceId": "placera-wire",
 "time": "2026-12-28T13:04:12Z",
 "seen": "2026-12-28T13:08:13Z",
-"companies": [
-"K-Fast"
-],
+"companies": [],
 "kind": "news",
 "cause": "News",
 "effect": 0,
-"effects": {
-"K-Fast": 0
-}
+"effects": {}
 },
 {
 "id": "cbd9b8e903b9",
@@ -536,15 +544,11 @@
 "sourceId": "placera-wire",
 "time": "2026-12-28T13:02:37Z",
 "seen": "2026-12-28T13:54:36Z",
-"companies": [
-"Skanska B"
-],
+"companies": [],
 "kind": "news",
 "cause": "New order",
 "effect": 1,
-"effects": {
-"Skanska B": 1
-}
+"effects": {}
 },
 {
 "id": "118c62a8e33d",
@@ -1136,15 +1140,11 @@
 "sourceId": "placera-wire",
 "time": "2026-12-28T12:07:36Z",
 "seen": "2026-12-28T12:43:26Z",
-"companies": [
-"mResell"
-],
+"companies": [],
 "kind": "news",
 "cause": "News",
 "effect": 0,
-"effects": {
-"mResell": 0
-}
+"effects": {}
 },
 {
 "id": "a54a954dd403",
@@ -1424,15 +1424,11 @@
 "sourceId": "placera-wire",
 "time": "2026-12-28T11:07:59Z",
 "seen": "2026-12-28T11:38:39Z",
-"companies": [
-"Candles Scandinavia"
-],
+"companies": [],
 "kind": "news",
 "cause": "News",
 "effect": 0,
-"effects": {
-"Candles Scandinavia": 0
-}
+"effects": {}
 },
 {
 "id": "977d03b55a84",
@@ -6573,20 +6569,6 @@
 "source": "Placera (Finwire)",
 "sourceId": "placera-wire",
 "time": "2026-12-28T04:34:29Z",
-"seen": "2026-12-28T04:56:25Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {}
-},
-{
-"id": "29eb0109a396",
-"title": "BNP +0,7% 3 KV JMF 2 KV",
-"url": "https://www.placera.se/telegram/nederlanderna-bnp-0-7-3-kv-jmf-2-kv-20261228",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-28T04:34:16Z",
 "seen": "2026-12-28T04:56:25Z",
 "companies": [],
 "kind": "news",
