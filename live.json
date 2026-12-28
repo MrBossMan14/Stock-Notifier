@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-28T07:19:48Z",
+"updated": "2026-12-28T07:24:37Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -10,12 +10,58 @@
 "gnews-ratings": "empty https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-target": "ok 1 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-upgrade": "empty https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-cover": "HTTPError: HTTP Error 429: Too Many Requests (https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv)",
-"gnews-market": "ok 11 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-cover": "empty https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-market": "ok 12 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
 "yahoo": "ok 19"
 },
 "news": [
+{
+"id": "0950f7a15864",
+"title": "Israels centralbankschef avgår i förtid",
+"url": "https://www.placera.se/telegram/israels-centralbankschef-avgar-i-fortid-20261228",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-28T07:23:28Z",
+"seen": "2026-12-28T07:24:37Z",
+"companies": [],
+"kind": "news",
+"cause": "Management change",
+"effect": -1,
+"effects": {}
+},
+{
+"id": "1528080c2291",
+"title": "Bennet-bolaget köper Ravelli",
+"url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB2alpIS0FETXVac3JxaTh1OEswZzEwSjU3WVMwa2VNZDM4QnRrY2RKejB1T2pRQ3J4OUNtQnBueTRtZWR3ZjBDWno1elJVRUwxeDN6X0d3?oc=5",
+"source": "EFN",
+"sourceId": "gnews-market",
+"time": "2026-12-28T07:23:20Z",
+"seen": "2026-12-28T07:24:37Z",
+"companies": [],
+"kind": "news",
+"cause": "Deal or takeover",
+"effect": 0,
+"effects": {}
+},
+{
+"id": "6fdc70050e48",
+"title": "Lagercrantz förvärvar tysk tillverkare av tekniska borstar",
+"url": "https://www.placera.se/telegram/lagercrantz-group-lagercrantz-forvarvar-tysk-tillverkare-av-tekniska-borstar-20261228",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-28T07:21:08Z",
+"seen": "2026-12-28T07:24:37Z",
+"companies": [
+"Lagercrantz B"
+],
+"kind": "news",
+"cause": "Deal or takeover",
+"effect": 0,
+"effects": {
+"Lagercrantz B": 0
+}
+},
 {
 "id": "a44ac7f54f95",
 "title": "USA har attackerat Kuba",
@@ -998,6 +1044,24 @@
 "effect": 0,
 "effects": {
 "Vimian": 0
+}
+},
+{
+"id": "9a246cf48e21",
+"title": "Zacks Investment Ideas feature highlights: MP Materials, Delek US, General Motors and Apple",
+"url": "https://finance.yahoo.com/markets/stocks/articles/zacks-investment-ideas-feature-highlights-060900546.html?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-28T06:09:00Z",
+"seen": "2026-12-28T07:24:37Z",
+"companies": [
+"Apple"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Apple": 0
 }
 },
 {
