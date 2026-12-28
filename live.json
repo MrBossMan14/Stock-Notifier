@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-28T16:50:13Z",
+"updated": "2026-12-28T16:55:06Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -11,9 +11,11 @@
 "gnews-target": "ok 2 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-upgrade": "empty https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-cover": "empty https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-market": "ok 38 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-market": "ok 39 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
-"yahoo": "ok 18"
+"yahoo": "ok 18",
+"fi-insiders": "ok 50",
+"fi-shorts": "ok 413"
 },
 "news": [
 {
@@ -97,6 +99,84 @@
 "cause": "News",
 "effect": 0,
 "effects": {}
+},
+{
+"id": "e541d9dcbb7b",
+"title": "STÄRKTES I EFTERMIDDAGSHANDELN, OMXS30 +0,4%",
+"url": "https://www.placera.se/telegram/borsen-starktes-i-eftermiddagshandeln-omxs30-0-4-20261228",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-28T16:39:54Z",
+"seen": "2026-12-28T16:55:06Z",
+"companies": [
+"Hilbert Group",
+"Munters",
+"Hexagon B",
+"Lagercrantz B",
+"Handelsbanken A",
+"Rottneros",
+"Evolution",
+"FlexQube",
+"Swedbank A",
+"SEB A",
+"Nordea",
+"K-Fast",
+"Spiltan",
+"Mycronic"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Hilbert Group": 0,
+"Munters": 0,
+"Hexagon B": 0,
+"Lagercrantz B": 0,
+"Handelsbanken A": 0,
+"Rottneros": 0,
+"Evolution": 0,
+"FlexQube": 0,
+"Swedbank A": 0,
+"SEB A": 0,
+"Nordea": 0,
+"K-Fast": 0,
+"Spiltan": 0,
+"Mycronic": 0
+}
+},
+{
+"id": "43b03277ce7f",
+"title": "FÖRSVAR OCH BANK LYFTE, HALVLEDARE BACKADE, STOXX 600 +0,4%",
+"url": "https://www.placera.se/telegram/europaborser-forsvar-och-bank-lyfte-halvledare-backade-stoxx-600-0-4-20261228",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-28T16:36:54Z",
+"seen": "2026-12-28T16:55:06Z",
+"companies": [
+"STMicroelectronics N.V. ADR",
+"BNP Paribas",
+"ASML Holding",
+"Stellantis",
+"STMicroelectronics",
+"Commerzbank",
+"Rheinmetall",
+"Renault",
+"ASML HOLDING"
+],
+"kind": "news",
+"cause": "Share move",
+"effect": 0,
+"effects": {
+"STMicroelectronics N.V. ADR": 0,
+"BNP Paribas": 0,
+"ASML Holding": 0,
+"Stellantis": 0,
+"STMicroelectronics": 0,
+"Commerzbank": 0,
+"Rheinmetall": 0,
+"Renault": 0,
+"ASML HOLDING": 0
+}
 },
 {
 "id": "4a3f71673b4e",
@@ -6704,42 +6784,6 @@
 "effects": {
 "Prysmian S.p.A": 0
 }
-},
-{
-"id": "4fd441338c91",
-"title": "Anglo American förlänger produktionsstopp vid koppargruva i Chile",
-"url": "https://www.placera.se/telegram/anglo-american-anglo-american-forlanger-produktionsstopp-vid-koppargruva-i-chile-20261228",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-28T06:12:20Z",
-"seen": "2026-12-28T06:17:15Z",
-"companies": [
-"Anglo American PLC"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Anglo American PLC": 0
-}
-},
-{
-"id": "12f5067b28ff",
-"title": "VÄRDERAS TILL RABATT, KÖP",
-"url": "https://www.placera.se/telegram/spiltan-invest-varderas-till-rabatt-kop-di-20261228",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-28T06:10:47Z",
-"seen": "2026-12-28T07:00:14Z",
-"companies": [
-"Spiltan"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Spiltan": 0
-}
 }
 ],
 "ratings": [
@@ -9135,6 +9179,26 @@
 "status": "Historik",
 "url": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Rapportsammanst%C3%A4llning/Index/A004E870-2?s%C3%B6kfunktion=Insyn",
 "name": "Blincvision"
+},
+{
+"id": "A004E8851",
+"published": "2026-12-28",
+"company": "Saniona AS",
+"person": "Johnny Stilou",
+"role": "CFO",
+"related": true,
+"kind": "Teckning",
+"action": "subscribed for",
+"instrument": "Warrants 2026/30",
+"type": "Option",
+"date": "2026-12-23",
+"volume": 2510000.0,
+"price": 0.0,
+"currency": "SEK",
+"amount": null,
+"status": "",
+"url": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Rapportsammanst%C3%A4llning/Index/A004E885-1?s%C3%B6kfunktion=Insyn",
+"name": "Saniona As"
 },
 {
 "id": "A004E8841",
@@ -26217,6 +26281,6 @@
 "sell": 0
 }
 },
-"fiAt": "2026-12-28T16:40:09Z",
+"fiAt": "2026-12-28T16:55:06Z",
 "checked": "2026-12-28T16:00:00Z"
 }
