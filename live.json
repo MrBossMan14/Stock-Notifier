@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-28T12:53:18Z",
+"updated": "2026-12-28T12:58:07Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -11,11 +11,27 @@
 "gnews-target": "ok 2 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-upgrade": "empty https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-cover": "empty https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-market": "ok 32 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-market": "ok 30 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
-"yahoo": "ok 20"
+"yahoo": "ok 20",
+"fi-insiders": "TimeoutError: The read operation timed out",
+"fi-shorts": "ok 327"
 },
 "news": [
+{
+"id": "2d98eac4d50d",
+"title": "AMC Entertainment satte nya intäktsrekord under julhelgen",
+"url": "https://www.placera.se/telegram/amc-entertainment-satte-nya-intaktsrekord-under-julhelgen-20261228",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-28T12:53:44Z",
+"seen": "2026-12-28T12:58:07Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": 1,
+"effects": {}
+},
 {
 "id": "3e1e95712344",
 "title": "USA varnar amerikaner på Kuba: ”Håll låg profil”",
@@ -117,6 +133,24 @@
 "cause": "News",
 "effect": 0,
 "effects": {}
+},
+{
+"id": "43ccac74b907",
+"title": "Di: Hexagon har levererat produkter till ryskkopplad aktör",
+"url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1iUGJfYThYRUpzWGpjeUhXUk5ZSWg3czBqYkgwNF85d1NwNkNJazNYc190Q0tJSHB4LVh3N09UbG1rWENMQ2U4MDNpcmlobzk4YV9hdmV3a0w2cjl4NHhzZVFicEVrbE9VSF8xZ2x3UkRTVEM5Wi0tZnFDTlo?oc=5",
+"source": "EFN",
+"sourceId": "gnews-market",
+"time": "2026-12-28T12:45:00Z",
+"seen": "2026-12-28T12:58:07Z",
+"companies": [
+"Hexagon B"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Hexagon B": 0
+}
 },
 {
 "id": "fe878c10af1a",
@@ -277,6 +311,20 @@
 "effects": {
 "Hexagon B": -1
 }
+},
+{
+"id": "221b93373e95",
+"title": "Lavrov: Ryssland kommer inte att gå med på ett permanent eldupphör",
+"url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOQ2pBTHdtVFBxTlhFb2JZaGlGUUo5akhnVzFxYmVmb3FfRjByenJxUDhRcU9aUDA2bjZPZUYwR2NWX0JGYUNhSHFnTDBmUnJZTDBrU3Vvek5mcGY1Zy1aRkk0NTBBWndMNllYcVUzTmpTemV6YzNZWmRaaHBDUlBtTTg4X3JPTm8?oc=5",
+"source": "EFN",
+"sourceId": "gnews-market",
+"time": "2026-12-28T12:32:35Z",
+"seen": "2026-12-28T12:58:07Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {}
 },
 {
 "id": "5217b3f785b4",
@@ -507,6 +555,20 @@
 "effects": {}
 },
 {
+"id": "fa2d32838fc7",
+"title": "Busch: ”Uppmanar till snabb de-eskalering”",
+"url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9EMUdHMklaM3I5ZFZqSmxEWEhlNFIyTWI3UER6bjdMSGlmUlNFdVJtQ255eXlWZVZscDVFSTFKaGxzNG9ZN1E3NkhnM19tdlZQZnQyQkkzZ0V3dy1iZTNOa1A2LUk?oc=5",
+"source": "EFN",
+"sourceId": "gnews-market",
+"time": "2026-12-28T12:08:16Z",
+"seen": "2026-12-28T12:58:07Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {}
+},
+{
 "id": "d84cfa80a509",
 "title": "FÖR DEN SOM TÅL HÖG RISK, KÖP",
 "url": "https://www.placera.se/telegram/mresell-for-den-som-tal-hog-risk-kop-afv-20261228",
@@ -637,6 +699,20 @@
 "effects": {
 "DNB": 0
 }
+},
+{
+"id": "7d942f955efc",
+"title": "Tyskland: Svag förbättring på arbetsmarknaden 2027",
+"url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1wbEt0Yk9oNUFGc3EtMjJjbzZseHZFOHdQYl9WMEJWR1R1Q2Mzc1F3U25hYk5sYi1UWklxZEZYREllNkFvN0tkZng2Zkp0VS03Z1VzMWVHZkIyTkFIR05tODQ0d3RqWF94SEc5ZEJnZVktdw?oc=5",
+"source": "EFN",
+"sourceId": "gnews-market",
+"time": "2026-12-28T11:48:52Z",
+"seen": "2026-12-28T12:58:07Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": -1,
+"effects": {}
 },
 {
 "id": "405adb4e6427",
@@ -1133,6 +1209,24 @@
 "effects": {}
 },
 {
+"id": "9bd8970bc322",
+"title": "Electrolux har utsatts för en hackerattack i Australien",
+"url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9KWThCTjJyUXhuNks1bU1MWFgxRDBENy1KYzVZYUZTc0RLdF9Wc29YbTNzM3FtNmJSTjhEcVpvMFhVTmE0b1YzM3BIb2JRVnFvOHRqMTBFLV96cVNIZ3RCS2FNWVdodThfZUl4YnBHRW1vR0x3blR5dUF3?oc=5",
+"source": "EFN",
+"sourceId": "gnews-market",
+"time": "2026-12-28T10:27:35Z",
+"seen": "2026-12-28T12:58:07Z",
+"companies": [
+"Electrolux B"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Electrolux B": 0
+}
+},
+{
 "id": "870a6725af78",
 "title": "PRODUKTER SÅLDES TILL RYSSLANDSKOPPLAT BOLAG",
 "url": "https://www.placera.se/telegram/hexagon-produkter-saldes-till-rysslandskopplat-bolag-di-20261228",
@@ -1486,6 +1580,20 @@
 "kind": "news",
 "cause": "New order",
 "effect": 1,
+"effects": {}
+},
+{
+"id": "6390fdfd2ee7",
+"title": "Iran: JD Vance har föreslagit nya samtal",
+"url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBleUgtN1ZsdlRmNzNJMFlIUzU2WG1pdVc4OHhyNU9Dc2VfU3JMRHJkRzUzY3RzbmNIbmRZcEozTy1KQVpubUFGRmRUejQtM0FZTzZHVUw1N0FUd204eWJMRTAydWY?oc=5",
+"source": "EFN",
+"sourceId": "gnews-market",
+"time": "2026-12-28T09:47:35Z",
+"seen": "2026-12-28T12:58:07Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": 0,
 "effects": {}
 },
 {
@@ -6486,128 +6594,6 @@
 "sourceId": "yahoo",
 "time": "2026-12-27T17:40:02Z",
 "seen": "2026-12-27T18:00:22Z",
-"companies": [
-"Nvidia"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Nvidia": 0
-}
-},
-{
-"id": "b2d4e7980467",
-"title": "Greg Abel’s First Year Running Berkshire Hathaway Has Turned $1,000 Into More Than $1,100, Well Ahead of the S&P 500",
-"url": "https://247wallst.com/investing/2026/12/27/greg-abels-first-year-running-berkshire-hathaway-has-turned-1000-into-more-than-1100-well-ahead-of-the-sp-500/?.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-27T17:34:58Z",
-"seen": "2026-12-27T17:54:43Z",
-"companies": [
-"Berkshire Hathaway B"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Berkshire Hathaway B": 0
-}
-},
-{
-"id": "aa495a476666",
-"title": "Tesla Sold Its First Cybercab for $29,990. Now January 2 Deliveries Have to Clear 477,000",
-"url": "https://www.tikr.com/blog/tesla-sold-its-first-cybercab-for-29990-now-january-2-deliveries-have-to-clear-477000?ref=yahoofinance&tlnk=yf-261227-386gqwwf&.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-27T17:20:31Z",
-"seen": "2026-12-27T17:59:35Z",
-"companies": [
-"Tesla"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Tesla": 0
-}
-},
-{
-"id": "666c5ce363b4",
-"title": "Marcus Hernhag: ”Den bästa avkastningen är den vi får till låg risk” – så bygger han sin pengamaskin",
-"url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPVWJDRkc5ZkozT3ZGazRLTnI0Y3ZuZWlKd2IyenNxallyMEFXVFRBdlgzOVZKREJWU0ItUDlMT1YxemZvOWhzUFh1X1BxM3U3akRseUtJLXN5VGVLTFFWODM0cWVObHg3eUswX0JoaWZPMXdqRThTWlM3blJ0M2N4bkxyeDJmMkNmQk5BZWItZ1hzeGtNSGhfTjFsazJfOUhhc2EyQkVxclR0NXhfSk5KMTNQdDdEZElsNU9XazlnY1I4cXlFUmwzMjdpQk4?oc=5",
-"source": "Börskollen",
-"sourceId": "gnews-market",
-"time": "2026-12-27T17:00:00Z",
-"seen": "2026-12-28T01:57:04Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {}
-},
-{
-"id": "cf43747bb588",
-"title": "Pixelworks Signs TrueCut Licensing Deal With Meta",
-"url": "https://www.fool.com/earnings/takeaways/2026/12/27/pixelworks-3-key-takeaways-for-long-term-investors/?.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-27T16:58:59Z",
-"seen": "2026-12-27T17:14:39Z",
-"companies": [
-"Meta"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Meta": 0
-}
-},
-{
-"id": "366f097b93c6",
-"title": "Apple Is Up 27.5% in 2026. Its January Report Must Show the Memory Squeeze Is Peaking",
-"url": "https://www.tikr.com/blog/apple-is-up-27-5-in-2026-its-january-report-must-show-the-memory-squeeze-is-peaking?ref=yahoofinance&tlnk=yf-261227-2f3gfjrr&.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-27T16:51:08Z",
-"seen": "2026-12-27T17:24:34Z",
-"companies": [
-"Apple"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Apple": 0
-}
-},
-{
-"id": "37934a30ded4",
-"title": "Will Anthropic Stock Be Worth More Than Amazon?",
-"url": "https://www.trefis.com/stock/amzn/articles/638681/will-anthropic-stock-be-worth-more-than-amazon/2026-12-27?.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-27T16:50:03Z",
-"seen": "2026-12-27T17:09:45Z",
-"companies": [
-"Amazon"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Amazon": 0
-}
-},
-{
-"id": "fe7825993a3d",
-"title": "Here's How Much Nvidia Stock You Need Today to Have $100,000 by Year-End 2027, According to Wall Street",
-"url": "https://www.fool.com/investing/2026/12/27/here-s-how-much-nvidia-stock-you-need-today-to-have-usd100-000-by-year-end-2027-according-to-wall-street/?.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-27T16:48:01Z",
-"seen": "2026-12-27T16:59:46Z",
 "companies": [
 "Nvidia"
 ],
@@ -20435,11 +20421,25 @@
 }
 ],
 "shorts": {
+"AAK": {
+"pct": 7.21,
+"date": "2026-12-14",
+"issuer": "AAK AB (publ)",
+"prev": 7.49,
+"changed": "2026-12-28"
+},
 "Hansa Biopharma": {
 "pct": 4.99,
 "date": "2026-12-23",
 "issuer": "Hansa Biopharma AB",
 "prev": 4.94,
+"changed": "2026-12-28"
+},
+"Plejd": {
+"pct": 2.52,
+"date": "2026-12-25",
+"issuer": "Plejd AB",
+"prev": 2.55,
 "changed": "2026-12-28"
 },
 "Truecaller B": {
@@ -20491,18 +20491,18 @@
 "prev": 1.5,
 "changed": "2026-12-28"
 },
+"SEB A": {
+"pct": 1.3,
+"date": "2026-12-23",
+"issuer": "Skandinaviska Enskilda Banken AB",
+"prev": 1.2,
+"changed": "2026-12-28"
+},
 "Vicore Pharma": {
 "pct": 6.71,
 "date": "2026-12-23",
 "issuer": "Vicore Pharma Holding AB",
 "prev": 6.62,
-"changed": "2026-12-28"
-},
-"AAK": {
-"pct": 7.49,
-"date": "2026-12-23",
-"issuer": "AAK AB (publ)",
-"prev": 7.66,
 "changed": "2026-12-28"
 },
 "Thule": {
@@ -21072,13 +21072,6 @@
 "prev": 2.06,
 "changed": "2026-12-23"
 },
-"SEB A": {
-"pct": 1.2,
-"date": "2026-12-22",
-"issuer": "Skandinaviska Enskilda Banken AB",
-"prev": 1.3,
-"changed": "2026-12-28"
-},
 "Evolution": {
 "pct": 3.8,
 "date": "2026-12-22",
@@ -21211,13 +21204,6 @@
 "issuer": "Holmen Aktiebolag",
 "prev": 2.06,
 "changed": "2026-12-23"
-},
-"Plejd": {
-"pct": 2.55,
-"date": "2026-12-22",
-"issuer": "Plejd AB",
-"prev": 2.52,
-"changed": "2026-12-28"
 },
 "Kinnevik B": {
 "pct": 5.83,
@@ -22624,6 +22610,30 @@
 }
 },
 "shortChanges": [
+{
+"id": "ce24c7331f06",
+"name": "SEB A",
+"from": 1.2,
+"to": 1.3,
+"date": "2026-12-23",
+"seen": "2026-12-28T12:58:07Z"
+},
+{
+"id": "2eefb757200c",
+"name": "Plejd",
+"from": 2.55,
+"to": 2.52,
+"date": "2026-12-25",
+"seen": "2026-12-28T12:58:07Z"
+},
+{
+"id": "aed4e210907f",
+"name": "AAK",
+"from": 7.49,
+"to": 7.21,
+"date": "2026-12-14",
+"seen": "2026-12-28T12:58:07Z"
+},
 {
 "id": "a687aef7bb36",
 "name": "Plejd",
@@ -24999,30 +25009,6 @@
 "to": 1.24,
 "date": "2026-12-22",
 "seen": "2026-12-24T07:16:19Z"
-},
-{
-"id": "810ae1b6ad37",
-"name": "Boliden",
-"from": 4.95,
-"to": 4.88,
-"date": "2026-12-22",
-"seen": "2026-12-24T07:16:19Z"
-},
-{
-"id": "3eeeed1e4da1",
-"name": "Studsvik",
-"from": 2.89,
-"to": 2.99,
-"date": "2026-12-22",
-"seen": "2026-12-24T07:16:19Z"
-},
-{
-"id": "f753951be3c1",
-"name": "Cellavision",
-"from": 0.55,
-"to": 0.36,
-"date": "2026-12-17",
-"seen": "2026-12-24T07:01:27Z"
 }
 ],
 "analystCounts": {
@@ -25502,6 +25488,6 @@
 "sell": 0
 }
 },
-"fiAt": "2026-12-28T12:43:26Z",
+"fiAt": "2026-12-28T12:58:07Z",
 "checked": "2026-12-28T12:00:00Z"
 }
