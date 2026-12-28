@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-28T06:17:15Z",
+"updated": "2026-12-28T06:22:04Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -11,11 +11,49 @@
 "gnews-target": "empty https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-upgrade": "empty https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-cover": "empty https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-market": "HTTPError: HTTP Error 429: Too Many Requests (https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv)",
+"gnews-market": "ok 13 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
-"yahoo": "ok 19"
+"yahoo": "ok 19",
+"fi-insiders": "ok 20",
+"fi-shorts": "ok 327"
 },
 "news": [
+{
+"id": "8dc412602d5c",
+"title": "Electrolux utsatt för cyberattack i Australien",
+"url": "https://www.placera.se/nyheter/electrolux-utsatt-for-cyberattack-i-australien-2026-12-28",
+"source": "Placera",
+"sourceId": "placera",
+"time": "2026-12-28T06:20:40Z",
+"seen": "2026-12-28T06:22:04Z",
+"companies": [
+"Electrolux B"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Electrolux B": 0
+}
+},
+{
+"id": "11ab754d7f9d",
+"title": "Familjen Arnault vill köpa ut minoritetsägare i Christian Dior",
+"url": "https://www.placera.se/telegram/lvmh-moet-hennessy-louis-vuitton-familjen-arnault-vill-kopa-ut-minoritetsagare-i-christian-dior-20261228",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-28T06:16:39Z",
+"seen": "2026-12-28T06:22:04Z",
+"companies": [
+"LVMH"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"LVMH": 0
+}
+},
 {
 "id": "04544e275952",
 "title": "Prysmian köper fiberoptikverksamhet för 225 miljoner euro",
@@ -275,6 +313,20 @@
 }
 },
 {
+"id": "0abeeaaf556b",
+"title": "Iran: JD Vance föreslog direkta samtal",
+"url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBPXzYtSlZweW1uN0JJWVI5cmpSOXBjWUVtbl9zaFo0Z1VvbTdaYUhfRnNNSnhPSGtwbWRKZGNkTmx3MUNGV200RHJBNFZ6SEdzM2tBYTlmWEFOOGxpNWFrMXVLeDRzbXIwMERjM2F3?oc=5",
+"source": "DI",
+"sourceId": "gnews-market",
+"time": "2026-12-28T05:50:51Z",
+"seen": "2026-12-28T06:22:04Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {}
+},
+{
 "id": "422c2968c31e",
 "title": "Finland bekräftar att nedskjuten robot var rysk",
 "url": "https://www.placera.se/telegram/finland-bekraftar-att-nedskjuten-robot-var-rysk-20261228",
@@ -345,6 +397,20 @@
 "companies": [],
 "kind": "news",
 "cause": "Outlook",
+"effect": 0,
+"effects": {}
+},
+{
+"id": "67ed82c3c7f9",
+"title": "Japansk arbetslöshet steg i november",
+"url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1iRE5rLUl2OG51WnZVRll0UExadXp5ODFiVEtqWmRWZVJ4ZUs4Y3pzXzFMNjZtcTExU2pYbXVoOTFFVm1kMGhFOF9VcVZvQVRuTUV6R21Od2hoWFlXdjBqSGRrTlZNa0lGcEN4eg?oc=5",
+"source": "DI",
+"sourceId": "gnews-market",
+"time": "2026-12-28T05:43:02Z",
+"seen": "2026-12-28T06:22:04Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
 "effect": 0,
 "effects": {}
 },
@@ -4906,24 +4972,6 @@
 ],
 "kind": "news",
 "cause": "News",
-"effect": 0,
-"effects": {
-"Nvidia": 0
-}
-},
-{
-"id": "6312b8de119e",
-"title": "Nvidia Stock Down 25% as Revenue Nearly Doubles: Shay Boloor Says Investors Pay '60% Less' Per Revenue Dollar Than at Start of 2026",
-"url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-stock-down-25-revenue-061825046.html?.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-25T06:18:25Z",
-"seen": "2026-12-25T07:57:26Z",
-"companies": [
-"Nvidia"
-],
-"kind": "news",
-"cause": "Quarterly report",
 "effect": 0,
 "effects": {
 "Nvidia": 0
@@ -23621,6 +23669,6 @@
 "sell": 0
 }
 },
-"fiAt": "2026-12-28T06:07:30Z",
+"fiAt": "2026-12-28T06:22:04Z",
 "checked": "2026-12-28T06:00:00Z"
 }
