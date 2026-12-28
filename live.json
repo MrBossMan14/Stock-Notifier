@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-28T08:50:25Z",
+"updated": "2026-12-28T08:55:15Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -11,11 +11,81 @@
 "gnews-target": "ok 2 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-upgrade": "empty https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-cover": "empty https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-market": "ok 17 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-market": "ok 13 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
-"yahoo": "ok 19"
+"yahoo": "ok 19",
+"fi-insiders": "TimeoutError: The read operation timed out",
+"fi-shorts": "ok 327"
 },
 "news": [
+{
+"id": "059213d812b8",
+"title": "Advenicas huvudägare säljer aktier för nära 0,4 miljoner kronor",
+"url": "https://www.placera.se/telegram/advenica-advenicas-huvudagare-saljer-aktier-for-nara-0-4-miljoner-kronor-20261228",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-28T08:53:45Z",
+"seen": "2026-12-28T08:55:15Z",
+"companies": [
+"Advenica"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Advenica": 0
+}
+},
+{
+"id": "d61d65c85bdd",
+"title": "Storägaren Gelba Management köper aktier i Arlandastad för 0,2 miljoner",
+"url": "https://www.placera.se/telegram/arlandastad-storagaren-gelba-management-koper-aktier-i-arlandastad-for-0-2-miljoner-20261228",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-28T08:52:31Z",
+"seen": "2026-12-28T08:55:15Z",
+"companies": [
+"Arlandastad"
+],
+"kind": "news",
+"cause": "Deal or takeover",
+"effect": 0,
+"effects": {
+"Arlandastad": 0
+}
+},
+{
+"id": "829c67c8c527",
+"title": "Europa viktiga bolag klockan 13.36 - Hapag-Lloyd ökar 1,3 procent",
+"url": "https://www.placera.se/telegram/europa-viktiga-bolag-klockan-13-36-hapag-lloyd-okar-1-3-procent-20261228",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-28T08:50:52Z",
+"seen": "2026-12-28T08:55:15Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": 1,
+"effects": {}
+},
+{
+"id": "7a918283f886",
+"title": "Tele2-chefen Stefan Trampus säljer aktier för 487 000 kronor",
+"url": "https://www.placera.se/telegram/tele2-tele2-chefen-stefan-trampus-saljer-aktier-for-487-000-kronor-20261228",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-28T08:50:41Z",
+"seen": "2026-12-28T08:55:15Z",
+"companies": [
+"Tele2 B"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Tele2 B": 0
+}
+},
 {
 "id": "ee50bf156f7d",
 "title": "Fem miljoner räcker inte överallt: Så väljer du private banking",
@@ -6767,82 +6837,6 @@
 "cause": "News",
 "effect": 0,
 "effects": {
-"Nvidia": 0
-}
-},
-{
-"id": "f88742c6fa16",
-"title": "6% of Households Pay for AI, PNC Says. That’s “Doubling Every 11 Months.” Alphabet and Microsoft Have Room to Sell",
-"url": "https://www.tikr.com/blog/6-of-households-pay-for-ai-pnc-says-thats-doubling-every-11-months-alphabet-and-microsoft-have-room-to-sell?ref=yahoofinance&tlnk=yf-261225-3xpmfwhw&.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-25T12:36:23Z",
-"seen": "2026-12-25T13:44:44Z",
-"companies": [
-"Microsoft",
-"Alphabet"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Microsoft": 0,
-"Alphabet": 0
-}
-},
-{
-"id": "23f66aa32d6c",
-"title": "Opinion: AI Debt Issuance Has “Finished With the First Period” of Three. Expect Far More Bonds From Meta and Oracle",
-"url": "https://www.tikr.com/blog/opinion-ai-debt-issuance-has-finished-with-the-first-period-of-three-expect-far-more-bonds-from-meta-and-oracle?ref=yahoofinance&tlnk=yf-261225-wxr4x8w5&.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-25T12:36:21Z",
-"seen": "2026-12-25T13:44:44Z",
-"companies": [
-"Meta"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Meta": 0
-}
-},
-{
-"id": "6ea5a82ebd78",
-"title": "Opinion: OpenAI May “Have to Accept the Valuation of $700 Billion” Instead of $1.25 Trillion. Microsoft’s Stake Shrinks With It",
-"url": "https://www.tikr.com/blog/opinion-openai-may-have-to-accept-the-valuation-of-700-billion-instead-of-1-25-trillion-microsofts-stake-shrinks-with-it?ref=yahoofinance&tlnk=yf-261225-2p3q2vrc&.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-25T12:18:28Z",
-"seen": "2026-12-25T12:43:31Z",
-"companies": [
-"Microsoft"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Microsoft": 0
-}
-},
-{
-"id": "51c8d5e4bb57",
-"title": "Tech Tops 40% of the Market, Craig Johnson Says. That’s “Only Happened One Other Time.” Nvidia and Apple Should Worry",
-"url": "https://www.tikr.com/blog/tech-tops-40-of-the-market-craig-johnson-says-thats-only-happened-one-other-time-nvidia-and-apple-should-worry?ref=yahoofinance&tlnk=yf-261225-4g248pfc&.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-25T12:07:05Z",
-"seen": "2026-12-25T12:33:35Z",
-"companies": [
-"Apple",
-"Nvidia"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Apple": 0,
 "Nvidia": 0
 }
 }
@@ -25638,6 +25632,6 @@
 "sell": 0
 }
 },
-"fiAt": "2026-12-28T08:40:01Z",
+"fiAt": "2026-12-28T08:55:15Z",
 "checked": "2026-12-28T08:00:00Z"
 }
