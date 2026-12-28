@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-28T20:38:41Z",
+"updated": "2026-12-28T20:43:34Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -11,11 +11,49 @@
 "gnews-target": "ok 2 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-upgrade": "empty https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-cover": "empty https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-market": "ok 36 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-market": "ok 37 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
-"yahoo": "ok 20"
+"yahoo": "ok 20",
+"fi-insiders": "ok 50",
+"fi-shorts": "ok 327"
 },
 "news": [
+{
+"id": "16c2e592c627",
+"title": "Google's Gemini Crackdown Reveals a Bigger Threat",
+"url": "https://finance.yahoo.com/technology/ai/articles/googles-gemini-crackdown-reveals-bigger-203255324.html?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-28T20:32:55Z",
+"seen": "2026-12-28T20:43:34Z",
+"companies": [
+"Alphabet"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Alphabet": 0
+}
+},
+{
+"id": "2a771f1ec485",
+"title": "Amazon Trails Musk's Starlink as Satellite Launch Delays Mount",
+"url": "https://finance.yahoo.com/technology/articles/amazon-trails-musks-starlink-satellite-203122570.html?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-28T20:31:22Z",
+"seen": "2026-12-28T20:43:34Z",
+"companies": [
+"Amazon"
+],
+"kind": "news",
+"cause": "Approval or launch",
+"effect": -1,
+"effects": {
+"Amazon": -1
+}
+},
 {
 "id": "8bda7b214bef",
 "title": "BRYTER DIPLOMATISKA FÖRBINDELSER MED USA, TRUMP HOTAR MED NYA ATTACKER",
@@ -6366,6 +6404,20 @@
 "effects": {}
 },
 {
+"id": "e89472a684ad",
+"title": "Uppåt på Stockholmsbörsen – för sjätte dagen i rad",
+"url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5acko2bkhwZzNyUFVIbWVZZnhOc1R0WXV6Tm1CVzF0TE9ZN0x6Q25IZFFsNkNXejlISE9mU3lnOVdORFRVUW9yWlJtS3p1eThVQmstT0lLNGM0ZnFmNlZTdWtnQmU0ZXlXVmFRSGdBN2xsMW8?oc=5",
+"source": "Omni – Alla nyheter. Alla perspektiv.",
+"sourceId": "gnews-market",
+"time": "2026-12-28T07:33:46Z",
+"seen": "2026-12-28T20:43:34Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {}
+},
+{
 "id": "7ff68f14e15c",
 "title": "“Det ena mer komplicerat än det andra”",
 "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE95dlVYT2NQa0M5TkNFVWZtVXhtQU0zOGt2RnUxTHNudHlkcmFkb1ZZTU5LWHFuOWwzRUNCY2Jub28zMHd4ZW5iWGpweVJDOXJuSEQ1alZQZXJJZTNBZmNjQUF2eG5ZUGJscjU5dXFlSjhYWVlFbEl6LXkwMFNIVEU?oc=5",
@@ -6725,60 +6777,6 @@
 "effect": 1,
 "effects": {
 "Vestas": 1
-}
-},
-{
-"id": "e7f03733b7b0",
-"title": "Bioarctics Leqembi lanseras i subkutan form för startbehandling i Kina",
-"url": "https://www.placera.se/telegram/bioarctic-bioarctics-leqembi-lanseras-i-subkutan-form-for-startbehandling-i-kina-20261228",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-28T07:06:44Z",
-"seen": "2026-12-28T07:09:59Z",
-"companies": [
-"BioArctic B"
-],
-"kind": "news",
-"cause": "Approval or launch",
-"effect": 1,
-"effects": {
-"BioArctic B": 1
-}
-},
-{
-"id": "cb7db8a52fc0",
-"title": "Lifco förvärvar italienskt bolag med omsättning på 8 miljoner euro",
-"url": "https://www.placera.se/telegram/lifco-lifco-forvarvar-italienskt-bolag-med-omsattning-pa-8-miljoner-euro-20261228",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-28T07:05:35Z",
-"seen": "2026-12-28T07:09:59Z",
-"companies": [
-"Lifco B"
-],
-"kind": "news",
-"cause": "Quarterly report",
-"effect": 0,
-"effects": {
-"Lifco B": 0
-}
-},
-{
-"id": "aab9b8a6065b",
-"title": "Three New AI Models Were Reportedly Released Every Day In Q4 — But Anthropic, OpenAI, Google And xAI Weren’t The Biggest Developers",
-"url": "https://stocktwits.com/news-articles/markets/equity/three-new-ai-models-were-reportedly-released-every-day-in-q4/cNdMX0dRa9E?.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-28T07:05:20Z",
-"seen": "2026-12-28T07:19:48Z",
-"companies": [
-"Alphabet"
-],
-"kind": "news",
-"cause": "Quarterly report",
-"effect": 0,
-"effects": {
-"Alphabet": 0
 }
 }
 ],
@@ -25867,6 +25865,6 @@
 "sell": 0
 }
 },
-"fiAt": "2026-12-28T20:28:42Z",
+"fiAt": "2026-12-28T20:43:34Z",
 "checked": "2026-12-28T20:00:00Z"
 }
