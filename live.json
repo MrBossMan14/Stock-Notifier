@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-28T16:10:07Z",
+"updated": "2026-12-28T16:40:09Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -7,17 +7,175 @@
 "realtid": "ok 10 from https://www.realtid.se/feed/",
 "affarsvarlden": "HTTPError: HTTP Error 404: Not Found (https://www.affarsvarlden.se/rss)",
 "borsvarlden": "HTTPError: HTTP Error 404: Not Found (https://borsvarlden.com/feed.xml)",
-"gnews-ratings": "ok 1 from https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-ratings": "HTTPError: HTTP Error 429: Too Many Requests (https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv)",
 "gnews-target": "ok 2 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-upgrade": "empty https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-cover": "empty https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-market": "ok 39 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
-"yahoo": "ok 20",
-"fi-insiders": "TimeoutError: The read operation timed out",
+"yahoo": "ok 18",
+"fi-insiders": "ok 50",
 "fi-shorts": "ok 413"
 },
 "news": [
+{
+"id": "bf47dedee85c",
+"title": "Europas nya inflationshot – Kinas billiga varor stiger i pris",
+"url": "https://www.realtid.se/bors-finans/europas-nya-inflationshot-kinas-billiga-varor-stiger-i-pris/",
+"source": "Realtid (Finwire)",
+"sourceId": "realtid",
+"time": "2026-12-28T16:29:00Z",
+"seen": "2026-12-28T16:40:09Z",
+"companies": [],
+"kind": "news",
+"cause": "Share move",
+"effect": 1,
+"effects": {}
+},
+{
+"id": "82f8e08332d9",
+"title": "Munters får rekordordrar värda 4,7 miljarder kronor",
+"url": "https://www.placera.se/telegram/munters-munters-far-rekordordrar-varda-4-7-miljarder-kronor-20261228",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-28T16:22:42Z",
+"seen": "2026-12-28T16:40:09Z",
+"companies": [
+"Munters"
+],
+"kind": "news",
+"cause": "New order",
+"effect": 1,
+"effects": {
+"Munters": 1
+}
+},
+{
+"id": "e74e12390c8e",
+"title": "Nvidia Stock Is Down 24%. Sell By Dec 31?",
+"url": "https://www.trefis.com/stock/nvda/articles/638053/nvidia-stock-is-down-24-sell-by-dec-31/2026-12-28?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-28T16:20:06Z",
+"seen": "2026-12-28T16:40:09Z",
+"companies": [
+"Nvidia"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Nvidia": 0
+}
+},
+{
+"id": "13737b595380",
+"title": "3 Things To Watch This Week: A $5,600 Nvidia Tax Break, Taiwan And The Fed",
+"url": "https://www.trefis.com/stock/spy/articles/638899/3-things-to-watch-this-week-a-5-600-nvidia-tax-break-taiwan-and-the-fed/2026-12-28?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-28T16:20:06Z",
+"seen": "2026-12-28T16:40:09Z",
+"companies": [
+"Nvidia"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Nvidia": 0
+}
+},
+{
+"id": "99f66684d75a",
+"title": "Why 2028 GOP hopefuls are 'going after Nvidia' over China chip sales",
+"url": "https://finance.yahoo.com/video/why-2028-gop-hopefuls-are-going-after-nvidia-over-china-chip-sales-161529844.html?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-28T16:15:29Z",
+"seen": "2026-12-28T16:40:09Z",
+"companies": [
+"Nvidia"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Nvidia": 0
+}
+},
+{
+"id": "d42649a56756",
+"title": "Forget Palantir and Nvidia: Comfort Systems Beat Every S&P 500 Stock Over 5 Years",
+"url": "https://247wallst.com/investing/2026/12/28/forget-palantir-and-nvidia-comfort-systems-beat-every-sp-500-stock-over-5-years/?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-28T16:12:02Z",
+"seen": "2026-12-28T16:40:09Z",
+"companies": [
+"Nvidia"
+],
+"kind": "news",
+"cause": "News",
+"effect": 1,
+"effects": {
+"Nvidia": 1
+}
+},
+{
+"id": "4d68dd1962b9",
+"title": "Wall Street Hates Berkshire Hathaway. Is the Warren Buffett Premium Completely Gone?",
+"url": "https://247wallst.com/investing/2026/12/28/wall-street-hates-berkshire-hathaway-is-the-warren-buffett-premium-completely-gone/?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-28T16:07:39Z",
+"seen": "2026-12-28T16:40:09Z",
+"companies": [
+"Berkshire Hathaway B"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Berkshire Hathaway B": 0
+}
+},
+{
+"id": "794695f26b02",
+"title": "Musk: SpaceX Is Tuning the “Realism of Sims and Games.” He Agrees That Could Train Tesla’s Optimus",
+"url": "https://www.tikr.com/blog/musk-spacex-is-tuning-the-realism-of-sims-and-games-he-agrees-that-could-train-teslas-optimus?ref=yahoofinance&tlnk=yf-261228-7crhx6cw&.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-28T16:06:46Z",
+"seen": "2026-12-28T16:40:09Z",
+"companies": [
+"Tesla"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Tesla": 0
+}
+},
+{
+"id": "33c48bd33162",
+"title": "Cathie Wood’s Flagship ARK Fund Sold About Half Its NVIDIA Stake in Two Weeks. The Stock Is Down 25% This Year as Chip Export Fears Mount",
+"url": "https://247wallst.com/investing/2026/12/28/cathie-woods-flagship-ark-fund-sold-about-half-its-nvidia-stake-in-two-weeks-the-stock-is-down-25-this-year-as-chip-export-fears-mount/?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-28T16:03:19Z",
+"seen": "2026-12-28T16:40:09Z",
+"companies": [
+"Nvidia"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Nvidia": 0
+}
+},
 {
 "id": "aafda29f3a05",
 "title": "Amazon AI health assistant flaw could have exposed patient data, FT reports",
@@ -2349,6 +2507,20 @@
 "Spiltan": -1,
 "Mycronic": -1
 }
+},
+{
+"id": "802430c49d8d",
+"title": "Börsen i dag: Tre handelsdagar kvar av 2026 – det här betyder de för ditt ISK",
+"url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1CY24xYk1UVEF5QjNlY0U3V0RyT0NMQjJ2NW5xdW1vY1FVZXg2ekE4eG5KQ3FWTkNvWFZjWExJek43U19ZNkxRbUh0Y1pNQzA1T0IxQVNsNWpReXJqSmdr?oc=5",
+"source": "Finanstid",
+"sourceId": "gnews-market",
+"time": "2026-12-28T11:31:42Z",
+"seen": "2026-12-28T16:40:09Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {}
 },
 {
 "id": "fbb887a84fbc",
@@ -5092,6 +5264,20 @@
 "effects": {}
 },
 {
+"id": "9392406e7b61",
+"title": "Nytt rekord på börsen – storbankerna lyfte",
+"url": "https://news.google.com/rss/articles/CBMingFBVV95cUxObVQxeU1OeVl4UDRNNzBGUDhEMk9OR1cyRlFLZm1zeEN6V0wxcnFXd01jUk0yNXdfSEVkeXMxZnVQcXF5WnVabHlvTjVmZkRIdXNFcTlfTURRdzYzVkJkYlMyS1NGcEVLU19lU1hNQ2cyakZ2ZUFkbHUyaWNEOGdXalkzc2RCal9UbVhISGtHN1JMQkxEVUFDYzcta21Fdw?oc=5",
+"source": "Privata Affärer",
+"sourceId": "gnews-market",
+"time": "2026-12-28T07:36:00Z",
+"seen": "2026-12-28T16:40:09Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": 1,
+"effects": {}
+},
+{
 "id": "0e8620cb0af0",
 "title": "Meta förbjuds sälja smarta glasögon i Nederländerna – tänker överklaga",
 "url": "https://www.placera.se/telegram/meta-platforms-meta-forbjuds-salja-smarta-glasogon-i-nederlanderna-tanker-overklaga-20261228",
@@ -6531,178 +6717,6 @@
 "kind": "news",
 "cause": "News",
 "effect": 0,
-"effects": {}
-},
-{
-"id": "6a88f151bc91",
-"title": "Konsumentförtroendet i Finland ökade i december",
-"url": "https://www.placera.se/telegram/konsumentfortroendet-i-finland-okade-i-december-20261228",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-28T06:00:21Z",
-"seen": "2026-12-28T06:02:42Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": 1,
-"effects": {}
-},
-{
-"id": "4c4e543f82d2",
-"title": "Fem mörka moln över börsåret 2027",
-"url": "https://www.placera.se/nyheter/fem-morka-moln-over-borsaret-2027-2026-12-28",
-"source": "Placera",
-"sourceId": "placera",
-"time": "2026-12-28T06:00:00Z",
-"seen": "2026-12-28T06:02:42Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {}
-},
-{
-"id": "f14c82a308cc",
-"title": "Huvudägaren Fidelio Vet köper aktier i Vimian för 96 miljoner kronor",
-"url": "https://www.placera.se/telegram/vimian-group-huvudagaren-fidelio-vet-koper-aktier-i-vimian-for-96-miljoner-kronor-20261228",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-28T05:59:43Z",
-"seen": "2026-12-28T06:02:42Z",
-"companies": [
-"Vimian"
-],
-"kind": "news",
-"cause": "Deal or takeover",
-"effect": 0,
-"effects": {
-"Vimian": 0
-}
-},
-{
-"id": "1838bb4efd84",
-"title": "Utländska direktinvesteringar i Kina minskade 4,6 procent under januari-november",
-"url": "https://www.placera.se/telegram/utlandska-direktinvesteringar-i-kina-minskade-4-6-procent-under-januari-november-20261228",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-28T05:58:35Z",
-"seen": "2026-12-28T06:02:42Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": -1,
-"effects": {}
-},
-{
-"id": "77ecd936679f",
-"title": "Asienbörserna sjunker under måndagsmorgonen",
-"url": "https://www.placera.se/telegram/asienborserna-sjunker-under-mandagsmorgonen-20261228",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-28T05:56:19Z",
-"seen": "2026-12-28T05:57:52Z",
-"companies": [],
-"kind": "news",
-"cause": "Share move",
-"effect": -1,
-"effects": {}
-},
-{
-"id": "be813ca10388",
-"title": "NISSAN FÖR SAMTAL MED BÅDE HONDA OCH TOYOTA – FT (OMS)",
-"url": "https://www.placera.se/telegram/bil-nissan-for-samtal-med-bade-honda-och-toyota-ft-oms-20261228",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-28T05:53:56Z",
-"seen": "2026-12-28T06:12:26Z",
-"companies": [
-"Toyota"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Toyota": 0
-}
-},
-{
-"id": "3a410ccb9851",
-"title": "EssilorLuxottica förvärvar nordamerikansk optikerkedja med närmare 500 butiker",
-"url": "https://www.placera.se/telegram/essilorluxottica-essilorluxottica-forvarvar-nordamerikansk-optikerkedja-med-narmare-500-butiker-20261228",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-28T05:52:45Z",
-"seen": "2026-12-28T05:57:52Z",
-"companies": [
-"Essilor Luxottica"
-],
-"kind": "news",
-"cause": "Deal or takeover",
-"effect": 0,
-"effects": {
-"Essilor Luxottica": 0
-}
-},
-{
-"id": "88c1dd593073",
-"title": "Imperial Brands redo att säga ja till femte budförslaget från Altria och Japan Tobacco",
-"url": "https://www.placera.se/telegram/imperial-brands-imperial-brands-redo-att-saga-ja-till-femte-budforslaget-fran-altria-och-japan-tobacco-20261228",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-28T05:51:49Z",
-"seen": "2026-12-28T05:52:54Z",
-"companies": [
-"Imperial Brands Plc",
-"Altria Group"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Imperial Brands Plc": 0,
-"Altria Group": 0
-}
-},
-{
-"id": "0abeeaaf556b",
-"title": "Iran: JD Vance föreslog direkta samtal",
-"url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBPXzYtSlZweW1uN0JJWVI5cmpSOXBjWUVtbl9zaFo0Z1VvbTdaYUhfRnNNSnhPSGtwbWRKZGNkTmx3MUNGV200RHJBNFZ6SEdzM2tBYTlmWEFOOGxpNWFrMXVLeDRzbXIwMERjM2F3?oc=5",
-"source": "DI",
-"sourceId": "gnews-market",
-"time": "2026-12-28T05:50:51Z",
-"seen": "2026-12-28T06:22:04Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {}
-},
-{
-"id": "422c2968c31e",
-"title": "Finland bekräftar att nedskjuten robot var rysk",
-"url": "https://www.placera.se/telegram/finland-bekraftar-att-nedskjuten-robot-var-rysk-20261228",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-28T05:50:35Z",
-"seen": "2026-12-28T05:52:54Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {}
-},
-{
-"id": "4dc166266074",
-"title": "Radomir Saicic vinner presidentvalet i Serbien med bred marginal",
-"url": "https://www.placera.se/telegram/radomir-saicic-vinner-presidentvalet-i-serbien-med-bred-marginal-20261228",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-28T05:48:11Z",
-"seen": "2026-12-28T05:52:54Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": 1,
 "effects": {}
 }
 ],
@@ -8758,10 +8772,10 @@
 ],
 "since": "2026-12-22",
 "expires": "2027-01-04",
-"price": 351.6,
+"price": 351.4,
 "currency": "SEK",
 "avgTarget": 398.5,
-"upside": 13.3
+"upside": 13.4
 },
 {
 "name": "Assa Abloy B",
@@ -8772,10 +8786,10 @@
 ],
 "since": "2026-12-17",
 "expires": "2026-12-29",
-"price": 401.3,
+"price": 401.0,
 "currency": "SEK",
 "avgTarget": 453.5,
-"upside": 13.0
+"upside": 13.1
 },
 {
 "name": "Beijer Alma B",
@@ -8786,10 +8800,10 @@
 ],
 "since": "2026-12-21",
 "expires": "2026-12-30",
-"price": 365.0,
+"price": 365.5,
 "currency": "SEK",
 "avgTarget": 390.0,
-"upside": 6.8
+"upside": 6.7
 },
 {
 "name": "Beijer Ref B",
@@ -8800,10 +8814,10 @@
 ],
 "since": "2026-12-16",
 "expires": "2026-12-29",
-"price": 178.3,
+"price": 178.1,
 "currency": "SEK",
 "avgTarget": 190.0,
-"upside": 6.6
+"upside": 6.7
 },
 {
 "name": "HMS Networks",
@@ -8824,7 +8838,7 @@
 ],
 "since": "2026-12-18",
 "expires": "2027-01-01",
-"price": 46.28,
+"price": 46.3,
 "currency": "SEK",
 "avgTarget": 50.5,
 "upside": 9.1
@@ -8839,10 +8853,10 @@
 ],
 "since": "2026-12-17",
 "expires": "2026-12-31",
-"price": 96.12,
+"price": 96.1,
 "currency": "SEK",
 "avgTarget": 125.67,
-"upside": 30.7
+"upside": 30.8
 },
 {
 "name": "Sandvik",
@@ -8867,10 +8881,10 @@
 ],
 "since": "2026-12-18",
 "expires": "2026-12-30",
-"price": 401.3,
+"price": 401.7,
 "currency": "SEK",
 "avgTarget": 467.5,
-"upside": 16.5
+"upside": 16.4
 }
 ],
 "dropped": [
@@ -8900,6 +8914,26 @@
 }
 ],
 "insiders": [
+{
+"id": "A004E8831",
+"published": "2026-12-28",
+"company": "Boule Diagnostics AB",
+"person": "torben jörgensen",
+"role": "chair",
+"related": false,
+"kind": "Teckning",
+"action": "subscribed for",
+"instrument": "Boule Diagnostics AB BTA",
+"type": "BTA (betald tecknad aktie)",
+"date": "2026-12-28",
+"volume": 360000.0,
+"price": 0.8,
+"currency": "SEK",
+"amount": 288000,
+"status": "",
+"url": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Rapportsammanst%C3%A4llning/Index/A004E883-1?s%C3%B6kfunktion=Insyn",
+"name": "Boule Diagnostics"
+},
 {
 "id": "A004E8771",
 "published": "2026-12-28",
@@ -9079,6 +9113,26 @@
 "status": "Historik",
 "url": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Rapportsammanst%C3%A4llning/Index/A004E870-2?s%C3%B6kfunktion=Insyn",
 "name": "Blincvision"
+},
+{
+"id": "A004E8841",
+"published": "2026-12-28",
+"company": "Johnny Stilou",
+"person": "Johnny Stilou",
+"role": "CFO",
+"related": false,
+"kind": "Tilldelning",
+"action": "was given",
+"instrument": "Saniona AB",
+"type": "Warrant",
+"date": "2026-12-23",
+"volume": 200000.0,
+"price": 0.0,
+"currency": "SEK",
+"amount": null,
+"status": "",
+"url": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Rapportsammanst%C3%A4llning/Index/A004E884-1?s%C3%B6kfunktion=Insyn",
+"name": "Johnny Stilou"
 },
 {
 "id": "A004E8781",
@@ -26141,6 +26195,6 @@
 "sell": 0
 }
 },
-"fiAt": "2026-12-28T16:10:07Z",
+"fiAt": "2026-12-28T16:40:09Z",
 "checked": "2026-12-28T16:00:00Z"
 }
