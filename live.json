@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-28T14:44:35Z",
+"updated": "2026-12-28T14:49:53Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -7,17 +7,33 @@
 "realtid": "ok 10 from https://www.realtid.se/feed/",
 "affarsvarlden": "HTTPError: HTTP Error 404: Not Found (https://www.affarsvarlden.se/rss)",
 "borsvarlden": "HTTPError: HTTP Error 404: Not Found (https://borsvarlden.com/feed.xml)",
-"gnews-ratings": "ok 1 from https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-ratings": "empty https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-target": "ok 2 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-upgrade": "empty https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-cover": "empty https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-market": "ok 35 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-market": "ok 34 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
-"yahoo": "ok 20",
-"fi-insiders": "TimeoutError: The read operation timed out",
-"fi-shorts": "ok 327"
+"yahoo": "ok 20"
 },
 "news": [
+{
+"id": "0653042013ed",
+"title": "Imax når 116 miljoner dollar med Dune: Part Three – bästa julhelgen i bolagets historia",
+"url": "https://www.placera.se/telegram/imax-imax-nar-116-miljoner-dollar-med-dune-part-three-basta-julhelgen-i-bolagets-historia-20261228",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-28T14:45:23Z",
+"seen": "2026-12-28T14:49:53Z",
+"companies": [
+"IMAX"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"IMAX": 0
+}
+},
 {
 "id": "4c0b54e31414",
 "title": "Not Nvidia. Not Broadcom. This Is the AI Chip Stock I Would Buy and Hold for the Next 10 Years",
@@ -6626,20 +6642,6 @@
 "kind": "news",
 "cause": "Share move",
 "effect": -1,
-"effects": {}
-},
-{
-"id": "a30d64d6b89e",
-"title": "Nederländernas BNP reviderades upp till 2,2 procent i årstakt i tredje kvartalet, från 2,1",
-"url": "https://www.placera.se/telegram/nederlandernas-bnp-reviderades-upp-till-2-2-procent-i-arstakt-i-tredje-kvartalet-fran-2-1-20261228",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-28T05:05:12Z",
-"seen": "2026-12-28T05:11:10Z",
-"companies": [],
-"kind": "news",
-"cause": "Quarterly report",
-"effect": 0,
 "effects": {}
 }
 ],
