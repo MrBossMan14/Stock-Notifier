@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-28T14:59:38Z",
+"updated": "2026-12-28T15:04:54Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -11,13 +11,31 @@
 "gnews-target": "ok 2 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-upgrade": "empty https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-cover": "empty https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-market": "ok 35 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-market": "ok 36 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
-"yahoo": "ok 20",
-"fi-insiders": "TimeoutError: The read operation timed out",
-"fi-shorts": "ok 413"
+"yahoo": "ok 20"
 },
 "news": [
+{
+"id": "b05d006fb392",
+"title": "NP3 Fastigheter förvärvar 22 fastigheter för 701 miljoner kronor",
+"url": "https://www.placera.se/telegram/np3-fastigheter-np3-fastigheter-forvarvar-22-fastigheter-for-701-miljoner-kronor-20261228",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-28T15:02:54Z",
+"seen": "2026-12-28T15:04:54Z",
+"companies": [
+"NP3 Fastigheter",
+"NP3 Pref"
+],
+"kind": "news",
+"cause": "Deal or takeover",
+"effect": 0,
+"effects": {
+"NP3 Fastigheter": 0,
+"NP3 Pref": 0
+}
+},
 {
 "id": "6584a390a9f7",
 "title": "Trump hotar höja USA:s tullar på kanadensiska bilar till 50 procent",
@@ -1114,6 +1132,20 @@
 "kind": "news",
 "cause": "News",
 "effect": 0,
+"effects": {}
+},
+{
+"id": "05965fa0ad98",
+"title": "Börsen står still – Spiltan lyfter på köpråd",
+"url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQc2tkSWd0N29qbXhCRzNQbUZCQXVsMEhsVXZnQ09uTUpQdWdtSWNiRURNanAwOGFqZ3ZpNWo5d1Y4YUt3VUFvQzBIU3B4WjhINkowQUZuTjFtR2Ezb0VOYVhiQ0ZRZlBZTUctTHMyVEhoYXp5M09ldjBfS2N5clpXb2htREo4UQ?oc=5",
+"source": "Affärsvärlden",
+"sourceId": "gnews-market",
+"time": "2026-12-28T12:43:12Z",
+"seen": "2026-12-28T15:04:54Z",
+"companies": [],
+"kind": "news",
+"cause": "Share move",
+"effect": 1,
 "effects": {}
 },
 {
@@ -6623,40 +6655,6 @@
 "cause": "News",
 "effect": 0,
 "effects": {}
-},
-{
-"id": "3473bfafb205",
-"title": "Globala handeln ökade i månadstakt i oktober",
-"url": "https://www.placera.se/telegram/globala-handeln-okade-i-manadstakt-i-oktober-20261228",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-28T05:11:42Z",
-"seen": "2026-12-28T05:16:09Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": 1,
-"effects": {}
-},
-{
-"id": "9dbee8ca1987",
-"title": "Trump vägrar skriva under ny AI-chiplag – låter den ändå träda i kraft",
-"url": "https://www.placera.se/telegram/nvidia-trump-vagrar-skriva-under-ny-ai-chiplag-later-den-anda-trada-i-kraft-20261228",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-28T05:09:00Z",
-"seen": "2026-12-28T05:11:10Z",
-"companies": [
-"Nvidia",
-"AMD"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Nvidia": 0,
-"AMD": 0
-}
 }
 ],
 "ratings": [
@@ -26095,5 +26093,5 @@
 }
 },
 "fiAt": "2026-12-28T14:59:38Z",
-"checked": "2026-12-28T14:00:00Z"
+"checked": "2026-12-28T15:00:00Z"
 }
