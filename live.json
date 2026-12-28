@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-28T13:08:13Z",
+"updated": "2026-12-28T13:13:01Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -13,7 +13,9 @@
 "gnews-cover": "empty https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-market": "ok 33 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
-"yahoo": "ok 20"
+"yahoo": "ok 20",
+"fi-insiders": "TimeoutError: The read operation timed out",
+"fi-shorts": "ok 327"
 },
 "news": [
 {
@@ -96,6 +98,24 @@
 "effect": 0,
 "effects": {
 "Skanska B": 0
+}
+},
+{
+"id": "118c62a8e33d",
+"title": "Premarket movers:  Nvidia, Micron fall; USA Rare Earth jumps",
+"url": "https://finance.yahoo.com/markets/stocks/articles/premarket-movers-nvidia-micron-fall-125729311.html?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-28T12:57:29Z",
+"seen": "2026-12-28T13:13:01Z",
+"companies": [
+"Nvidia"
+],
+"kind": "news",
+"cause": "Share move",
+"effect": 0,
+"effects": {
+"Nvidia": 0
 }
 },
 {
@@ -6574,24 +6594,6 @@
 "effect": 0,
 "effects": {
 "Nvidia": 0
-}
-},
-{
-"id": "bbcc1dde8687",
-"title": "Microsoft Is Down 1.3% in 2026 Despite 48% Azure Growth. January’s Report Must Show Capex Pays",
-"url": "https://www.tikr.com/blog/microsoft-is-down-1-3-in-2026-despite-48-azure-growth-januarys-report-must-show-capex-pays?ref=yahoofinance&tlnk=yf-261227-phcghv3f&.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-27T20:20:33Z",
-"seen": "2026-12-27T20:55:28Z",
-"companies": [
-"Microsoft"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Microsoft": 0
 }
 }
 ],
@@ -20411,39 +20413,11 @@
 }
 ],
 "shorts": {
-"AAK": {
-"pct": 7.21,
-"date": "2026-12-14",
-"issuer": "AAK AB (publ)",
-"prev": 7.49,
-"changed": "2026-12-28"
-},
 "Hansa Biopharma": {
 "pct": 4.99,
 "date": "2026-12-23",
 "issuer": "Hansa Biopharma AB",
 "prev": 4.94,
-"changed": "2026-12-28"
-},
-"Plejd": {
-"pct": 2.52,
-"date": "2026-12-25",
-"issuer": "Plejd AB",
-"prev": 2.55,
-"changed": "2026-12-28"
-},
-"Truecaller B": {
-"pct": 7.7,
-"date": "2026-12-25",
-"issuer": "Truecaller AB",
-"prev": 7.72,
-"changed": "2026-12-28"
-},
-"SBB B": {
-"pct": 13.61,
-"date": "2026-12-25",
-"issuer": "Samhällsbyggnadsbolaget i Norden AB",
-"prev": 13.62,
 "changed": "2026-12-28"
 },
 "Invisio": {
@@ -20467,13 +20441,6 @@
 "prev": 12.03,
 "changed": "2026-12-28"
 },
-"Cynca Nordic": {
-"pct": 2.5,
-"date": "2026-12-25",
-"issuer": "Cynca Nordic AB (publ)",
-"prev": 2.53,
-"changed": "2026-12-28"
-},
 "Duni": {
 "pct": 1.47,
 "date": "2026-12-25",
@@ -20493,6 +20460,13 @@
 "date": "2026-12-23",
 "issuer": "Vicore Pharma Holding AB",
 "prev": 6.62,
+"changed": "2026-12-28"
+},
+"AAK": {
+"pct": 7.49,
+"date": "2026-12-23",
+"issuer": "AAK AB (publ)",
+"prev": 7.21,
 "changed": "2026-12-28"
 },
 "Thule": {
@@ -20564,6 +20538,13 @@
 "issuer": "Addtech AB",
 "prev": 2.6,
 "changed": "2026-12-24"
+},
+"SBB B": {
+"pct": 13.62,
+"date": "2026-12-23",
+"issuer": "Samhällsbyggnadsbolaget i Norden AB",
+"prev": 13.61,
+"changed": "2026-12-28"
 },
 "Boozt": {
 "pct": 1.0,
@@ -21167,6 +21148,20 @@
 "prev": 0.87,
 "changed": "2026-12-23"
 },
+"Truecaller B": {
+"pct": 7.72,
+"date": "2026-12-14",
+"issuer": "Truecaller AB",
+"prev": 7.7,
+"changed": "2026-12-28"
+},
+"Cynca Nordic": {
+"pct": 2.53,
+"date": "2026-12-22",
+"issuer": "Cynca Nordic AB (publ)",
+"prev": 2.5,
+"changed": "2026-12-28"
+},
 "Fagerhult": {
 "pct": 1.04,
 "date": "2026-12-22",
@@ -21194,6 +21189,13 @@
 "issuer": "Holmen Aktiebolag",
 "prev": 2.06,
 "changed": "2026-12-23"
+},
+"Plejd": {
+"pct": 2.55,
+"date": "2026-12-22",
+"issuer": "Plejd AB",
+"prev": 2.52,
+"changed": "2026-12-28"
 },
 "Kinnevik B": {
 "pct": 5.83,
@@ -22600,6 +22602,46 @@
 }
 },
 "shortChanges": [
+{
+"id": "a687aef7bb36",
+"name": "Plejd",
+"from": 2.52,
+"to": 2.55,
+"date": "2026-12-22",
+"seen": "2026-12-28T13:13:01Z"
+},
+{
+"id": "374dc2845df0",
+"name": "Cynca Nordic",
+"from": 2.5,
+"to": 2.53,
+"date": "2026-12-22",
+"seen": "2026-12-28T13:13:01Z"
+},
+{
+"id": "6831b7a6e45d",
+"name": "Truecaller B",
+"from": 7.7,
+"to": 7.72,
+"date": "2026-12-14",
+"seen": "2026-12-28T13:13:01Z"
+},
+{
+"id": "357c8c9745e5",
+"name": "SBB B",
+"from": 13.61,
+"to": 13.62,
+"date": "2026-12-23",
+"seen": "2026-12-28T13:13:01Z"
+},
+{
+"id": "5dd0b6f6163c",
+"name": "AAK",
+"from": 7.21,
+"to": 7.49,
+"date": "2026-12-23",
+"seen": "2026-12-28T13:13:01Z"
+},
 {
 "id": "ce24c7331f06",
 "name": "SEB A",
@@ -24959,46 +25001,6 @@
 "to": 2.89,
 "date": "2026-12-23",
 "seen": "2026-12-24T07:56:48Z"
-},
-{
-"id": "da2d9f24e878",
-"name": "Gruvaktiebolaget Viscaria",
-"from": 1.24,
-"to": 1.32,
-"date": "2026-12-23",
-"seen": "2026-12-24T07:56:48Z"
-},
-{
-"id": "cc6eb8c7b265",
-"name": "Maha Energy",
-"from": 2.21,
-"to": 2.13,
-"date": "2026-12-23",
-"seen": "2026-12-24T07:56:48Z"
-},
-{
-"id": "b23fd45a2699",
-"name": "Sedana Medical",
-"from": 1.39,
-"to": 1.29,
-"date": "2026-12-14",
-"seen": "2026-12-24T07:56:48Z"
-},
-{
-"id": "d206334b6430",
-"name": "Maha Energy",
-"from": 2.13,
-"to": 2.21,
-"date": "2026-12-17",
-"seen": "2026-12-24T07:16:19Z"
-},
-{
-"id": "039037caf036",
-"name": "Gruvaktiebolaget Viscaria",
-"from": 1.32,
-"to": 1.24,
-"date": "2026-12-22",
-"seen": "2026-12-24T07:16:19Z"
 }
 ],
 "analystCounts": {
@@ -25478,6 +25480,6 @@
 "sell": 0
 }
 },
-"fiAt": "2026-12-28T12:58:07Z",
+"fiAt": "2026-12-28T13:13:01Z",
 "checked": "2026-12-28T13:00:00Z"
 }
