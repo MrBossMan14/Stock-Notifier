@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-28T19:44:40Z",
+"updated": "2026-12-28T19:49:36Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -11,9 +11,9 @@
 "gnews-target": "ok 2 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-upgrade": "empty https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-cover": "empty https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-market": "ok 35 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-market": "ok 39 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
-"yahoo": "ok 19"
+"yahoo": "ok 20"
 },
 "news": [
 {
@@ -49,6 +49,24 @@
 }
 },
 {
+"id": "bb0a90fb960b",
+"title": "Tesla faces unexpected twist as 20 EVs disappear",
+"url": "https://www.thestreet.com/automotive/tesla-faces-unexpected-twist-as-20-evs-disappear?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-28T19:33:00Z",
+"seen": "2026-12-28T19:49:36Z",
+"companies": [
+"Tesla"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Tesla": 0
+}
+},
+{
 "id": "1f2b9ff8d9b0",
 "title": "Tesla (TSLA) Sentiment Weakens on Pricing Pressure and Chinese EV Rivalry",
 "url": "https://finance.yahoo.com/markets/stocks/articles/tesla-tsla-sentiment-weakens-pricing-193003989.html?.tsrc=rss",
@@ -64,6 +82,24 @@
 "effect": -1,
 "effects": {
 "Tesla": -1
+}
+},
+{
+"id": "76899f03803a",
+"title": "Amazon-Backed Anthropic's Lock-Up Is A Calendar, Not A Cliff",
+"url": "https://www.trefis.com/stock/amzn/articles/638961/amazon-backed-anthropic-s-lock-up-is-a-calendar-not-a-cliff/2026-12-28?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-28T19:30:03Z",
+"seen": "2026-12-28T19:49:36Z",
+"companies": [
+"Amazon"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Amazon": 0
 }
 },
 {
@@ -578,11 +614,15 @@
 "sourceId": "placera-wire",
 "time": "2026-12-28T16:42:37Z",
 "seen": "2026-12-28T17:00:14Z",
-"companies": [],
+"companies": [
+"Boule Diagnostics"
+],
 "kind": "news",
 "cause": "News",
 "effect": 0,
-"effects": {}
+"effects": {
+"Boule Diagnostics": 0
+}
 },
 {
 "id": "d9b940cbf758",
@@ -658,6 +698,7 @@
 "seen": "2026-12-28T16:55:06Z",
 "companies": [
 "Hilbert Group",
+"Munters",
 "Hexagon B",
 "Lagercrantz B",
 "Handelsbanken A",
@@ -676,6 +717,7 @@
 "effect": 0,
 "effects": {
 "Hilbert Group": 0,
+"Munters": 0,
 "Hexagon B": 0,
 "Lagercrantz B": 0,
 "Handelsbanken A": 0,
@@ -784,11 +826,15 @@
 "sourceId": "placera-wire",
 "time": "2026-12-28T16:28:46Z",
 "seen": "2026-12-28T16:45:18Z",
-"companies": [],
+"companies": [
+"Munters"
+],
 "kind": "news",
 "cause": "New order",
 "effect": 1,
-"effects": {}
+"effects": {
+"Munters": 1
+}
 },
 {
 "id": "82f8e08332d9",
@@ -1074,11 +1120,15 @@
 "sourceId": "placera-wire",
 "time": "2026-12-28T15:43:38Z",
 "seen": "2026-12-28T15:45:10Z",
-"companies": [],
+"companies": [
+"Scandinavian Enviro Systems"
+],
 "kind": "news",
 "cause": "News",
 "effect": 0,
-"effects": {}
+"effects": {
+"Scandinavian Enviro Systems": 0
+}
 },
 {
 "id": "31419da9e663",
@@ -1195,13 +1245,15 @@
 "time": "2026-12-28T15:27:39Z",
 "seen": "2026-12-28T15:39:13Z",
 "companies": [
-"UniCredit"
+"UniCredit",
+"Commerzbank"
 ],
 "kind": "news",
 "cause": "News",
 "effect": 0,
 "effects": {
-"UniCredit": 0
+"UniCredit": 0,
+"Commerzbank": 0
 }
 },
 {
@@ -1424,11 +1476,17 @@
 "sourceId": "placera-wire",
 "time": "2026-12-28T15:01:13Z",
 "seen": "2026-12-28T15:39:13Z",
-"companies": [],
+"companies": [
+"NP3 Fastigheter",
+"NP3 Pref"
+],
 "kind": "news",
 "cause": "Deal or takeover",
 "effect": 0,
-"effects": {}
+"effects": {
+"NP3 Fastigheter": 0,
+"NP3 Pref": 0
+}
 },
 {
 "id": "ad0862dc274a",
@@ -1835,13 +1893,21 @@
 "time": "2026-12-28T13:53:11Z",
 "seen": "2026-12-28T14:09:32Z",
 "companies": [
-"Broadcom"
+"Broadcom",
+"Norwegian",
+"Delta Air Lines",
+"Nvidia",
+"AMD"
 ],
 "kind": "news",
 "cause": "News",
 "effect": 0,
 "effects": {
-"Broadcom": 0
+"Broadcom": 0,
+"Norwegian": 0,
+"Delta Air Lines": 0,
+"Nvidia": 0,
+"AMD": 0
 }
 },
 {
@@ -1870,11 +1936,15 @@
 "sourceId": "placera-wire",
 "time": "2026-12-28T13:49:54Z",
 "seen": "2026-12-28T13:54:36Z",
-"companies": [],
+"companies": [
+"Novo Nordisk B"
+],
 "kind": "news",
 "cause": "News",
 "effect": 1,
-"effects": {}
+"effects": {
+"Novo Nordisk B": 1
+}
 },
 {
 "id": "02d0a014d92c",
@@ -2304,11 +2374,15 @@
 "sourceId": "placera-wire",
 "time": "2026-12-28T13:04:25Z",
 "seen": "2026-12-28T13:54:36Z",
-"companies": [],
+"companies": [
+"K-Fast"
+],
 "kind": "news",
 "cause": "Deal or takeover",
 "effect": 0,
-"effects": {}
+"effects": {
+"K-Fast": 0
+}
 },
 {
 "id": "1b7fc53fb270",
@@ -3224,6 +3298,20 @@
 "sourceId": "gnews-market",
 "time": "2026-12-28T11:41:18Z",
 "seen": "2026-12-28T11:48:41Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {}
+},
+{
+"id": "9a0eb850e14a",
+"title": "Experten spår specialstyrkor i Kuba",
+"url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5ObDFCY0dHMmtvbG1xYjVoZ2xhbmRZdWhUM2NubmtibmR0Tllwb21tZW5QbDJkQ29oLU1ENmtiQzN3aDg1aXY0QmFiNk9LdzlLYTF2Tm43NTZXUXY5eTNrNUtsemJlRGtla2ZkNDhIOA?oc=5",
+"source": "DI",
+"sourceId": "gnews-market",
+"time": "2026-12-28T11:41:18Z",
+"seen": "2026-12-28T19:49:36Z",
 "companies": [],
 "kind": "news",
 "cause": "News",
@@ -6687,48 +6775,6 @@
 "kind": "news",
 "cause": "Share move",
 "effect": -1,
-"effects": {}
-},
-{
-"id": "2649a6fd369b",
-"title": "Överskott i Sveriges handelsbalans på 2,7 miljarder kronor i november",
-"url": "https://www.placera.se/telegram/overskott-i-sveriges-handelsbalans-pa-2-7-miljarder-kronor-i-november-20261228",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-28T07:00:18Z",
-"seen": "2026-12-28T07:05:10Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {}
-},
-{
-"id": "449739d84be1",
-"title": "Huangs affär skakade techvärlden – nu åtalas älskarinnans bolag",
-"url": "https://www.realtid.se/bors-finans/huangs-affar-skakade-techvarlden-nu-atalas-alskarinnans-bolag/",
-"source": "Realtid (Finwire)",
-"sourceId": "realtid",
-"time": "2026-12-28T06:58:43Z",
-"seen": "2026-12-28T07:00:14Z",
-"companies": [],
-"kind": "news",
-"cause": "Legal or probe",
-"effect": -1,
-"effects": {}
-},
-{
-"id": "5fd485aea701",
-"title": "SBAB: Så mycket dyrare blir 2027 för barnfamiljen",
-"url": "https://www.placera.se/nyheter/sbab-sa-mycket-dyrare-blir-2027-for-barnfamiljen-2026-12-28",
-"source": "Placera",
-"sourceId": "placera",
-"time": "2026-12-28T06:57:44Z",
-"seen": "2026-12-28T07:00:14Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": 0,
 "effects": {}
 }
 ],
