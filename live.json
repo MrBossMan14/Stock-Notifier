@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-28T23:21:01Z",
+"updated": "2026-12-28T23:30:59Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -7,17 +7,33 @@
 "realtid": "ok 10 from https://www.realtid.se/feed/",
 "affarsvarlden": "HTTPError: HTTP Error 404: Not Found (https://www.affarsvarlden.se/rss)",
 "borsvarlden": "HTTPError: HTTP Error 404: Not Found (https://borsvarlden.com/feed.xml)",
-"gnews-ratings": "ok 1 from https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-ratings": "HTTPError: HTTP Error 429: Too Many Requests (https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv)",
 "gnews-target": "ok 2 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-upgrade": "empty https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-cover": "empty https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-market": "ok 37 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
-"yahoo": "ok 20",
-"fi-insiders": "ok 50",
-"fi-shorts": "ok 327"
+"yahoo": "ok 20"
 },
 "news": [
+{
+"id": "a1cc05aa2c68",
+"title": "Tesla Built the Cybercab’s Manual Controls “in Collaboration With First Responders.” That Eases One Robotaxi Risk",
+"url": "https://www.tikr.com/blog/tesla-built-the-cybercabs-manual-controls-in-collaboration-with-first-responders-that-eases-one-robotaxi-risk?ref=yahoofinance&tlnk=yf-261228-23q9ccf8&.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-28T23:10:51Z",
+"seen": "2026-12-28T23:30:59Z",
+"companies": [
+"Tesla"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Tesla": 0
+}
+},
 {
 "id": "4b9fef876dfe",
 "title": "Risky business: Amazon’s purported $80B chip loan deal with Nvidia set to open",
@@ -1044,15 +1060,11 @@
 "sourceId": "placera-wire",
 "time": "2026-12-28T16:42:37Z",
 "seen": "2026-12-28T17:00:14Z",
-"companies": [
-"Boule Diagnostics"
-],
+"companies": [],
 "kind": "news",
 "cause": "News",
 "effect": 0,
-"effects": {
-"Boule Diagnostics": 0
-}
+"effects": {}
 },
 {
 "id": "d9b940cbf758",
@@ -1128,7 +1140,6 @@
 "seen": "2026-12-28T16:55:06Z",
 "companies": [
 "Hilbert Group",
-"Munters",
 "Hexagon B",
 "Lagercrantz B",
 "Handelsbanken A",
@@ -1147,7 +1158,6 @@
 "effect": 0,
 "effects": {
 "Hilbert Group": 0,
-"Munters": 0,
 "Hexagon B": 0,
 "Lagercrantz B": 0,
 "Handelsbanken A": 0,
@@ -1256,15 +1266,11 @@
 "sourceId": "placera-wire",
 "time": "2026-12-28T16:28:46Z",
 "seen": "2026-12-28T16:45:18Z",
-"companies": [
-"Munters"
-],
+"companies": [],
 "kind": "news",
 "cause": "New order",
 "effect": 1,
-"effects": {
-"Munters": 1
-}
+"effects": {}
 },
 {
 "id": "82f8e08332d9",
@@ -1550,15 +1556,11 @@
 "sourceId": "placera-wire",
 "time": "2026-12-28T15:43:38Z",
 "seen": "2026-12-28T15:45:10Z",
-"companies": [
-"Scandinavian Enviro Systems"
-],
+"companies": [],
 "kind": "news",
 "cause": "News",
 "effect": 0,
-"effects": {
-"Scandinavian Enviro Systems": 0
-}
+"effects": {}
 },
 {
 "id": "31419da9e663",
@@ -1675,15 +1677,13 @@
 "time": "2026-12-28T15:27:39Z",
 "seen": "2026-12-28T15:39:13Z",
 "companies": [
-"UniCredit",
-"Commerzbank"
+"UniCredit"
 ],
 "kind": "news",
 "cause": "News",
 "effect": 0,
 "effects": {
-"UniCredit": 0,
-"Commerzbank": 0
+"UniCredit": 0
 }
 },
 {
@@ -1906,17 +1906,11 @@
 "sourceId": "placera-wire",
 "time": "2026-12-28T15:01:13Z",
 "seen": "2026-12-28T15:39:13Z",
-"companies": [
-"NP3 Fastigheter",
-"NP3 Pref"
-],
+"companies": [],
 "kind": "news",
 "cause": "Deal or takeover",
 "effect": 0,
-"effects": {
-"NP3 Fastigheter": 0,
-"NP3 Pref": 0
-}
+"effects": {}
 },
 {
 "id": "ad0862dc274a",
@@ -2323,21 +2317,13 @@
 "time": "2026-12-28T13:53:11Z",
 "seen": "2026-12-28T14:09:32Z",
 "companies": [
-"Broadcom",
-"Norwegian",
-"Delta Air Lines",
-"Nvidia",
-"AMD"
+"Broadcom"
 ],
 "kind": "news",
 "cause": "News",
 "effect": 0,
 "effects": {
-"Broadcom": 0,
-"Norwegian": 0,
-"Delta Air Lines": 0,
-"Nvidia": 0,
-"AMD": 0
+"Broadcom": 0
 }
 },
 {
@@ -2366,15 +2352,11 @@
 "sourceId": "placera-wire",
 "time": "2026-12-28T13:49:54Z",
 "seen": "2026-12-28T13:54:36Z",
-"companies": [
-"Novo Nordisk B"
-],
+"companies": [],
 "kind": "news",
 "cause": "News",
 "effect": 1,
-"effects": {
-"Novo Nordisk B": 1
-}
+"effects": {}
 },
 {
 "id": "02d0a014d92c",
@@ -6763,20 +6745,6 @@
 "kind": "news",
 "cause": "News",
 "effect": -1,
-"effects": {}
-},
-{
-"id": "faaebda18c44",
-"title": "Iran uppger att kärnteknikprogrammet fortsätter - inga planer på att tillåta inspektioner",
-"url": "https://www.placera.se/telegram/iran-uppger-att-karnteknikprogrammet-fortsatter-inga-planer-pa-att-tillata-inspektioner-20261228",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-28T07:31:02Z",
-"seen": "2026-12-28T08:40:01Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": 0,
 "effects": {}
 }
 ],
