@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-28T12:04:26Z",
+"updated": "2026-12-28T12:09:19Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -11,11 +11,27 @@
 "gnews-target": "ok 2 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-upgrade": "empty https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-cover": "empty https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-market": "ok 32 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-market": "ok 31 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
-"yahoo": "ok 19"
+"yahoo": "ok 19",
+"fi-insiders": "ok 42",
+"fi-shorts": "ok 327"
 },
 "news": [
+{
+"id": "fee574dba54d",
+"title": "Open AI:s vd förstärker säkerheten kring sin egendom i Kalifornien",
+"url": "https://www.placera.se/telegram/open-ai-s-vd-forstarker-sakerheten-kring-sin-egendom-i-kalifornien-nyt-20261228",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-28T12:08:22Z",
+"seen": "2026-12-28T12:09:19Z",
+"companies": [],
+"kind": "news",
+"cause": "Management change",
+"effect": 0,
+"effects": {}
+},
 {
 "id": "d2f48ef25595",
 "title": "Bank of Japan uppmanar banker att stärka cybersäkerheten",
@@ -6676,24 +6692,6 @@
 "effect": 0,
 "effects": {
 "Nvidia": 0
-}
-},
-{
-"id": "c6dc84e788c1",
-"title": "Tesla Stock And 2 China Exposed Shares Worth A Closer Look",
-"url": "https://finance.yahoo.com/markets/stocks/articles/tesla-stock-2-china-exposed-050954823.html?.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-27T05:09:54Z",
-"seen": "2026-12-27T05:34:24Z",
-"companies": [
-"Tesla"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Tesla": 0
 }
 }
 ],
@@ -20493,11 +20491,39 @@
 }
 ],
 "shorts": {
+"Plejd": {
+"pct": 2.52,
+"date": "2026-12-25",
+"issuer": "Plejd AB",
+"prev": 2.55,
+"changed": "2026-12-28"
+},
+"Truecaller B": {
+"pct": 7.7,
+"date": "2026-12-25",
+"issuer": "Truecaller AB",
+"prev": 7.72,
+"changed": "2026-12-28"
+},
 "SBB B": {
 "pct": 13.61,
 "date": "2026-12-25",
 "issuer": "Samhällsbyggnadsbolaget i Norden AB",
 "prev": 13.62,
+"changed": "2026-12-28"
+},
+"Invisio": {
+"pct": 6.2,
+"date": "2026-12-25",
+"issuer": "INVISIO AB",
+"prev": 6.21,
+"changed": "2026-12-28"
+},
+"Note": {
+"pct": 4.4,
+"date": "2026-12-25",
+"issuer": "NOTE AB (publ)",
+"prev": 4.48,
 "changed": "2026-12-28"
 },
 "Jm": {
@@ -20507,11 +20533,46 @@
 "prev": 12.03,
 "changed": "2026-12-28"
 },
+"Cynca Nordic": {
+"pct": 2.5,
+"date": "2026-12-25",
+"issuer": "Cynca Nordic AB (publ)",
+"prev": 2.53,
+"changed": "2026-12-28"
+},
 "Duni": {
 "pct": 1.47,
 "date": "2026-12-25",
 "issuer": "Duni AB",
 "prev": 1.5,
+"changed": "2026-12-28"
+},
+"SEB A": {
+"pct": 1.3,
+"date": "2026-12-23",
+"issuer": "Skandinaviska Enskilda Banken AB",
+"prev": 1.2,
+"changed": "2026-12-28"
+},
+"Vicore Pharma": {
+"pct": 6.71,
+"date": "2026-12-23",
+"issuer": "Vicore Pharma Holding AB",
+"prev": 6.62,
+"changed": "2026-12-28"
+},
+"AAK": {
+"pct": 7.49,
+"date": "2026-12-23",
+"issuer": "AAK AB (publ)",
+"prev": 7.66,
+"changed": "2026-12-28"
+},
+"Thule": {
+"pct": 4.18,
+"date": "2026-12-23",
+"issuer": "Thule Group AB",
+"prev": 4.38,
 "changed": "2026-12-28"
 },
 "Bioinvent International": {
@@ -20681,13 +20742,6 @@
 "issuer": "Munters Group AB",
 "prev": 7.6,
 "changed": "2026-12-24"
-},
-"AAK": {
-"pct": 7.66,
-"date": "2026-12-23",
-"issuer": "AAK AB (publ)",
-"prev": 7.49,
-"changed": "2026-12-28"
 },
 "Balder B": {
 "pct": 3.77,
@@ -21088,13 +21142,6 @@
 "prev": 2.06,
 "changed": "2026-12-23"
 },
-"SEB A": {
-"pct": 1.2,
-"date": "2026-12-22",
-"issuer": "Skandinaviska Enskilda Banken AB",
-"prev": 1.19,
-"changed": "2026-12-23"
-},
 "Evolution": {
 "pct": 3.8,
 "date": "2026-12-22",
@@ -21158,13 +21205,6 @@
 "prev": 1.97,
 "changed": "2026-12-23"
 },
-"Vicore Pharma": {
-"pct": 6.62,
-"date": "2026-12-22",
-"issuer": "Vicore Pharma Holding AB",
-"prev": 6.71,
-"changed": "2026-12-28"
-},
 "Asmodee": {
 "pct": 0.55,
 "date": "2026-12-18",
@@ -21207,20 +21247,6 @@
 "prev": 0.87,
 "changed": "2026-12-23"
 },
-"Truecaller B": {
-"pct": 7.72,
-"date": "2026-12-14",
-"issuer": "Truecaller AB",
-"prev": 7.82,
-"changed": "2026-12-23"
-},
-"Cynca Nordic": {
-"pct": 2.53,
-"date": "2026-12-22",
-"issuer": "Cynca Nordic AB (publ)",
-"prev": 2.5,
-"changed": "2026-12-28"
-},
 "Fagerhult": {
 "pct": 1.04,
 "date": "2026-12-22",
@@ -21234,13 +21260,6 @@
 "issuer": "Swedbank AB",
 "prev": 1.49,
 "changed": "2026-12-23"
-},
-"Thule": {
-"pct": 4.38,
-"date": "2026-12-22",
-"issuer": "Thule Group AB",
-"prev": 4.18,
-"changed": "2026-12-28"
 },
 "Nobia": {
 "pct": 6.33,
@@ -21256,13 +21275,6 @@
 "prev": 2.06,
 "changed": "2026-12-23"
 },
-"Plejd": {
-"pct": 2.55,
-"date": "2026-12-22",
-"issuer": "Plejd AB",
-"prev": 2.43,
-"changed": "2026-12-23"
-},
 "Kinnevik B": {
 "pct": 5.83,
 "date": "2026-12-11",
@@ -21275,13 +21287,6 @@
 "date": "2026-12-22",
 "issuer": "Röko AB (publ)",
 "prev": 3.68,
-"changed": "2026-12-23"
-},
-"Invisio": {
-"pct": 6.21,
-"date": "2026-12-22",
-"issuer": "INVISIO AB",
-"prev": 6.31,
 "changed": "2026-12-23"
 },
 "Itab": {
@@ -21600,13 +21605,6 @@
 "date": "2026-12-18",
 "issuer": "Vitrolife AB",
 "prev": 1.07,
-"changed": "2026-12-21"
-},
-"Note": {
-"pct": 4.48,
-"date": "2026-12-17",
-"issuer": "NOTE AB (publ)",
-"prev": 1.09,
 "changed": "2026-12-21"
 },
 "Berner Industrier": {
@@ -22682,6 +22680,78 @@
 }
 },
 "shortChanges": [
+{
+"id": "a8b3af7302bb",
+"name": "Thule",
+"from": 4.38,
+"to": 4.18,
+"date": "2026-12-23",
+"seen": "2026-12-28T12:09:19Z"
+},
+{
+"id": "5dd0b6f6163c",
+"name": "AAK",
+"from": 7.66,
+"to": 7.49,
+"date": "2026-12-23",
+"seen": "2026-12-28T12:09:19Z"
+},
+{
+"id": "3a73c6e90244",
+"name": "Vicore Pharma",
+"from": 6.62,
+"to": 6.71,
+"date": "2026-12-23",
+"seen": "2026-12-28T12:09:19Z"
+},
+{
+"id": "ce24c7331f06",
+"name": "SEB A",
+"from": 1.2,
+"to": 1.3,
+"date": "2026-12-23",
+"seen": "2026-12-28T12:09:19Z"
+},
+{
+"id": "32de0801d92d",
+"name": "Cynca Nordic",
+"from": 2.53,
+"to": 2.5,
+"date": "2026-12-25",
+"seen": "2026-12-28T12:09:19Z"
+},
+{
+"id": "def67bbbd233",
+"name": "Note",
+"from": 4.48,
+"to": 4.4,
+"date": "2026-12-25",
+"seen": "2026-12-28T12:09:19Z"
+},
+{
+"id": "a45a1115b3dd",
+"name": "Invisio",
+"from": 6.21,
+"to": 6.2,
+"date": "2026-12-25",
+"seen": "2026-12-28T12:09:19Z"
+},
+{
+"id": "068f2bf84e8a",
+"name": "Truecaller B",
+"from": 7.72,
+"to": 7.7,
+"date": "2026-12-25",
+"seen": "2026-12-28T12:09:19Z"
+},
+{
+"id": "2eefb757200c",
+"name": "Plejd",
+"from": 2.55,
+"to": 2.52,
+"date": "2026-12-25",
+"seen": "2026-12-28T12:09:19Z"
+},
 {
 "id": "2e7246ab3628",
 "name": "Thule",
@@ -25009,78 +25079,6 @@
 "to": 4.95,
 "date": "2026-12-23",
 "seen": "2026-12-24T05:12:43Z"
-},
-{
-"id": "333dce3ebbf9",
-"name": "Studsvik",
-"from": 2.99,
-"to": 2.89,
-"date": "2026-12-23",
-"seen": "2026-12-24T05:12:43Z"
-},
-{
-"id": "da2d9f24e878",
-"name": "Gruvaktiebolaget Viscaria",
-"from": 1.24,
-"to": 1.32,
-"date": "2026-12-23",
-"seen": "2026-12-24T05:12:43Z"
-},
-{
-"id": "cc6eb8c7b265",
-"name": "Maha Energy",
-"from": 2.21,
-"to": 2.13,
-"date": "2026-12-23",
-"seen": "2026-12-24T05:12:43Z"
-},
-{
-"id": "d09fa3666fbd",
-"name": "Intrum",
-"from": 10.84,
-"to": 10.83,
-"date": "2026-12-22",
-"seen": "2026-12-24T04:57:56Z"
-},
-{
-"id": "b8892dc9032a",
-"name": "Sivers Semiconductors",
-"from": 9.85,
-"to": 9.79,
-"date": "2026-12-22",
-"seen": "2026-12-24T04:57:56Z"
-},
-{
-"id": "cc5ed089cfd9",
-"name": "Intrum",
-"from": 10.83,
-"to": 10.84,
-"date": "2026-12-23",
-"seen": "2026-12-24T04:43:06Z"
-},
-{
-"id": "735acd0491fa",
-"name": "Sivers Semiconductors",
-"from": 9.79,
-"to": 9.85,
-"date": "2026-12-23",
-"seen": "2026-12-24T04:43:06Z"
-},
-{
-"id": "85ca3b4b2174",
-"name": "New Wave",
-"from": 8.27,
-"to": 8.26,
-"date": "2026-12-23",
-"seen": "2026-12-24T04:10:30Z"
-},
-{
-"id": "2f54de5e2bc1",
-"name": "Elekta B",
-"from": 14.9,
-"to": 14.72,
-"date": "2026-12-24",
-"seen": "2026-12-24T04:10:30Z"
 }
 ],
 "analystCounts": {
@@ -25560,6 +25558,6 @@
 "sell": 0
 }
 },
-"fiAt": "2026-12-28T11:53:30Z",
+"fiAt": "2026-12-28T12:09:19Z",
 "checked": "2026-12-28T12:00:00Z"
 }
