@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-28T22:13:43Z",
+"updated": "2026-12-28T22:18:34Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -13,7 +13,9 @@
 "gnews-cover": "empty https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-market": "ok 37 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
-"yahoo": "ok 19"
+"yahoo": "ok 19",
+"fi-insiders": "ok 50",
+"fi-shorts": "ok 413"
 },
 "news": [
 {
@@ -990,11 +992,15 @@
 "sourceId": "placera-wire",
 "time": "2026-12-28T16:42:37Z",
 "seen": "2026-12-28T17:00:14Z",
-"companies": [],
+"companies": [
+"Boule Diagnostics"
+],
 "kind": "news",
 "cause": "News",
 "effect": 0,
-"effects": {}
+"effects": {
+"Boule Diagnostics": 0
+}
 },
 {
 "id": "d9b940cbf758",
@@ -1070,6 +1076,7 @@
 "seen": "2026-12-28T16:55:06Z",
 "companies": [
 "Hilbert Group",
+"Munters",
 "Hexagon B",
 "Lagercrantz B",
 "Handelsbanken A",
@@ -1088,6 +1095,7 @@
 "effect": 0,
 "effects": {
 "Hilbert Group": 0,
+"Munters": 0,
 "Hexagon B": 0,
 "Lagercrantz B": 0,
 "Handelsbanken A": 0,
@@ -1196,11 +1204,15 @@
 "sourceId": "placera-wire",
 "time": "2026-12-28T16:28:46Z",
 "seen": "2026-12-28T16:45:18Z",
-"companies": [],
+"companies": [
+"Munters"
+],
 "kind": "news",
 "cause": "New order",
 "effect": 1,
-"effects": {}
+"effects": {
+"Munters": 1
+}
 },
 {
 "id": "82f8e08332d9",
@@ -1486,11 +1498,15 @@
 "sourceId": "placera-wire",
 "time": "2026-12-28T15:43:38Z",
 "seen": "2026-12-28T15:45:10Z",
-"companies": [],
+"companies": [
+"Scandinavian Enviro Systems"
+],
 "kind": "news",
 "cause": "News",
 "effect": 0,
-"effects": {}
+"effects": {
+"Scandinavian Enviro Systems": 0
+}
 },
 {
 "id": "31419da9e663",
@@ -1607,13 +1623,15 @@
 "time": "2026-12-28T15:27:39Z",
 "seen": "2026-12-28T15:39:13Z",
 "companies": [
-"UniCredit"
+"UniCredit",
+"Commerzbank"
 ],
 "kind": "news",
 "cause": "News",
 "effect": 0,
 "effects": {
-"UniCredit": 0
+"UniCredit": 0,
+"Commerzbank": 0
 }
 },
 {
@@ -1836,11 +1854,17 @@
 "sourceId": "placera-wire",
 "time": "2026-12-28T15:01:13Z",
 "seen": "2026-12-28T15:39:13Z",
-"companies": [],
+"companies": [
+"NP3 Fastigheter",
+"NP3 Pref"
+],
 "kind": "news",
 "cause": "Deal or takeover",
 "effect": 0,
-"effects": {}
+"effects": {
+"NP3 Fastigheter": 0,
+"NP3 Pref": 0
+}
 },
 {
 "id": "ad0862dc274a",
@@ -2247,13 +2271,21 @@
 "time": "2026-12-28T13:53:11Z",
 "seen": "2026-12-28T14:09:32Z",
 "companies": [
-"Broadcom"
+"Broadcom",
+"Norwegian",
+"Delta Air Lines",
+"Nvidia",
+"AMD"
 ],
 "kind": "news",
 "cause": "News",
 "effect": 0,
 "effects": {
-"Broadcom": 0
+"Broadcom": 0,
+"Norwegian": 0,
+"Delta Air Lines": 0,
+"Nvidia": 0,
+"AMD": 0
 }
 },
 {
@@ -2282,11 +2314,15 @@
 "sourceId": "placera-wire",
 "time": "2026-12-28T13:49:54Z",
 "seen": "2026-12-28T13:54:36Z",
-"companies": [],
+"companies": [
+"Novo Nordisk B"
+],
 "kind": "news",
 "cause": "News",
 "effect": 1,
-"effects": {}
+"effects": {
+"Novo Nordisk B": 1
+}
 },
 {
 "id": "02d0a014d92c",
@@ -20824,1315 +20860,1677 @@
 }
 ],
 "shorts": {
-"Better Collective A/s": {
-"pct": 2.86,
-"date": "2026-12-21",
-"issuer": "Better Collective A/S",
-"prev": 0.19,
+"SKF B": {
+"pct": 4.54,
+"date": "2023-09-15",
+"issuer": "Aktiebolaget SKF",
+"prev": 7.69,
 "changed": "2026-12-28"
 },
-"Camurus": {
-"pct": 3.16,
-"date": "2026-12-28",
-"issuer": "Camurus AB",
-"prev": 0.56,
-"changed": "2026-12-28"
-},
-"Bioinvent International": {
-"pct": 3.23,
-"date": "2026-12-24",
-"issuer": "BioInvent International Aktiebolag",
-"prev": 0.29,
-"changed": "2026-12-28"
-},
-"AAK": {
-"pct": 7.21,
-"date": "2026-12-14",
-"issuer": "AAK AB (publ)",
-"prev": 1.68,
-"changed": "2026-12-28"
-},
-"Xvivo Perfusion": {
-"pct": 9.98,
-"date": "2026-12-23",
-"issuer": "Xvivo Perfusion Aktiebolag"
-},
-"Hansa Biopharma": {
-"pct": 4.99,
-"date": "2026-12-23",
-"issuer": "Hansa Biopharma AB",
-"prev": 5.68,
-"changed": "2026-12-28"
-},
-"Plejd": {
-"pct": 2.52,
-"date": "2026-12-25",
-"issuer": "Plejd AB"
-},
-"Truecaller B": {
-"pct": 7.7,
-"date": "2026-12-25",
-"issuer": "Truecaller AB",
-"prev": 8.11,
-"changed": "2026-12-28"
-},
-"SBB B": {
-"pct": 13.61,
-"date": "2026-12-25",
-"issuer": "Samhällsbyggnadsbolaget i Norden AB",
-"prev": 18.76,
-"changed": "2026-12-28"
-},
-"Invisio": {
-"pct": 6.2,
-"date": "2026-12-25",
-"issuer": "INVISIO AB",
-"prev": 0.37,
-"changed": "2026-12-28"
-},
-"Note": {
-"pct": 4.4,
-"date": "2026-12-25",
-"issuer": "NOTE AB (publ)",
-"prev": 1.09,
-"changed": "2026-12-28"
-},
-"Jm": {
-"pct": 11.99,
-"date": "2026-12-25",
-"issuer": "JM AB",
-"prev": 15.3,
-"changed": "2026-12-28"
-},
-"Cynca Nordic": {
-"pct": 2.5,
-"date": "2026-12-25",
-"issuer": "Cynca Nordic AB (publ)"
-},
-"Duni": {
-"pct": 1.47,
-"date": "2026-12-25",
-"issuer": "Duni AB",
-"prev": 0.2,
-"changed": "2026-12-28"
-},
-"SEB A": {
-"pct": 1.3,
-"date": "2026-12-23",
-"issuer": "Skandinaviska Enskilda Banken AB",
-"prev": 1.22,
-"changed": "2026-12-28"
-},
-"Vicore Pharma": {
-"pct": 6.71,
-"date": "2026-12-23",
-"issuer": "Vicore Pharma Holding AB",
-"prev": 0.75,
-"changed": "2026-12-28"
-},
-"Thule": {
-"pct": 4.18,
-"date": "2026-12-23",
-"issuer": "Thule Group AB",
-"prev": 5.68,
-"changed": "2026-12-28"
-},
-"Electrolux B": {
-"pct": 9.82,
-"date": "2026-12-23",
-"issuer": "Aktiebolaget Electrolux",
-"prev": 5.4,
-"changed": "2026-12-28"
-},
-"Boule Diagnostics": {
-"pct": 2.46,
-"date": "2026-12-22",
-"issuer": "Boule Diagnostics AB",
-"prev": 0.11,
-"changed": "2026-12-28"
-},
-"White Pearl Technology": {
-"pct": 0.47,
-"date": "2026-12-23",
-"issuer": "White Pearl Technology Group AB"
-},
-"Hacksaw": {
-"pct": 7.03,
-"date": "2026-12-23",
-"issuer": "Hacksaw AB"
-},
-"Gapwaves": {
-"pct": 0.6,
-"date": "2026-12-23",
-"issuer": "Gapwaves AB",
-"prev": 0.29,
-"changed": "2026-12-28"
-},
-"Unibap Space Solutions": {
-"pct": 0.19,
-"date": "2026-12-23",
-"issuer": "Unibap Space Solutions AB (publ)"
-},
-"Billerud": {
-"pct": 2.36,
-"date": "2026-12-23",
-"issuer": "Billerud Aktiebolag (publ)",
-"prev": 3.59,
-"changed": "2026-12-28"
-},
-"Addtech B": {
-"pct": 2.49,
-"date": "2026-12-22",
-"issuer": "Addtech AB",
-"prev": 2.15,
-"changed": "2026-12-28"
-},
-"Boozt": {
-"pct": 1.0,
-"date": "2026-12-23",
-"issuer": "Boozt AB",
-"prev": 3.03,
-"changed": "2026-12-28"
-},
-"Stillfront": {
-"pct": 2.63,
-"date": "2026-12-23",
-"issuer": "Stillfront Group AB (publ)",
-"prev": 2.6,
-"changed": "2026-12-28"
-},
-"Zinzino": {
-"pct": 1.28,
-"date": "2026-12-17",
-"issuer": "ZinZino Holding AB",
-"prev": 0.19,
-"changed": "2026-12-28"
-},
-"Powercell Sweden": {
-"pct": 4.13,
-"date": "2026-12-23",
-"issuer": "Powercell Sweden AB (publ)",
-"prev": 8.51,
-"changed": "2026-12-28"
-},
-"Skf Vertevo": {
-"pct": 2.36,
-"date": "2026-12-23",
-"issuer": "SKF Vertevo AB"
-},
-"Surgical Science Sweden": {
-"pct": 0.32,
-"date": "2026-12-22",
-"issuer": "Surgical Science Sweden AB",
-"prev": 0.6,
-"changed": "2026-12-28"
-},
-"Yubico": {
-"pct": 2.36,
-"date": "2026-12-23",
-"issuer": "Yubico AB"
-},
-"Neobo Fastigheter": {
-"pct": 1.91,
-"date": "2026-12-23",
-"issuer": "Neobo Fastigheter AB (publ)",
-"prev": 0.57,
-"changed": "2026-12-28"
-},
-"Volvo Car B": {
-"pct": 4.4,
-"date": "2026-12-23",
-"issuer": "Volvo Car AB",
-"prev": 1.86,
-"changed": "2026-12-28"
-},
-"Enea": {
-"pct": 0.8,
-"date": "2026-12-23",
-"issuer": "Enea Aktiebolag",
-"prev": 0.47,
-"changed": "2026-12-28"
-},
-"Nibe Industrier": {
-"pct": 6.39,
-"date": "2026-12-23",
-"issuer": "NIBE Industrier AB",
-"prev": 3.86,
-"changed": "2026-12-28"
-},
-"Intrum": {
-"pct": 11.01,
-"date": "2026-12-23",
-"issuer": "Intrum AB",
-"prev": 10.99,
-"changed": "2026-12-28"
-},
-"Hms Networks": {
-"pct": 0.7,
-"date": "2026-12-16",
-"issuer": "HMS Networks AB",
-"prev": 3.31,
-"changed": "2026-12-28"
-},
-"Munters": {
-"pct": 7.69,
-"date": "2026-12-23",
-"issuer": "Munters Group AB",
-"prev": 0.58,
-"changed": "2026-12-28"
-},
-"Balder B": {
-"pct": 3.77,
-"date": "2026-12-23",
-"issuer": "Fastighets AB Balder",
-"prev": 6.1,
-"changed": "2026-12-28"
-},
-"Essity B": {
-"pct": 4.25,
-"date": "2026-12-23",
-"issuer": "Essity Aktiebolag (publ)",
-"prev": 2.04,
-"changed": "2026-12-28"
-},
-"Bonesupport": {
-"pct": 3.7,
-"date": "2026-12-23",
-"issuer": "BONESUPPORT HOLDING AB",
-"prev": 0.68,
-"changed": "2026-12-28"
-},
-"Epiroc B": {
-"pct": 2.11,
-"date": "2026-12-22",
-"issuer": "Epiroc Aktiebolag",
-"prev": 1.05,
-"changed": "2026-12-28"
-},
-"Meko": {
-"pct": 2.22,
-"date": "2026-12-23",
-"issuer": "MEKO AB",
-"prev": 0.68,
-"changed": "2026-12-28"
-},
-"Boliden": {
-"pct": 4.86,
-"date": "2026-12-23",
-"issuer": "Boliden AB",
-"prev": 3.82,
-"changed": "2026-12-28"
-},
-"Elekta B": {
-"pct": 14.75,
-"date": "2026-12-24",
-"issuer": "Elekta AB (publ)",
-"prev": 13.05,
-"changed": "2026-12-28"
-},
-"Ovzon": {
-"pct": 1.48,
-"date": "2026-12-23",
-"issuer": "Ovzon AB (publ)",
-"prev": 0.29,
-"changed": "2026-12-28"
-},
-"Gomspace": {
-"pct": 0.98,
-"date": "2026-12-23",
-"issuer": "GomSpace Group AB",
-"prev": 0.1,
-"changed": "2026-12-28"
-},
-"Green Landscaping": {
-"pct": 0.97,
-"date": "2026-12-23",
-"issuer": "Green Landscaping Group AB (publ)"
-},
-"Avanza Bank": {
-"pct": 6.11,
-"date": "2026-12-23",
-"issuer": "Avanza Bank Holding AB",
-"prev": 8.55,
-"changed": "2026-12-28"
-},
-"Getinge B": {
-"pct": 2.38,
-"date": "2026-12-21",
-"issuer": "Getinge AB (publ)",
-"prev": 2.13,
-"changed": "2026-12-28"
-},
-"Swedencare": {
-"pct": 1.27,
-"date": "2026-12-18",
-"issuer": "Swedencare AB (publ)",
-"prev": 1.16,
-"changed": "2026-12-28"
-},
-"Wihlborgs Fastigheter": {
-"pct": 3.01,
-"date": "2026-12-23",
-"issuer": "Wihlborgs Fastigheter AB",
-"prev": 1.68,
-"changed": "2026-12-28"
-},
-"Troax": {
-"pct": 1.95,
-"date": "2026-12-23",
-"issuer": "Troax Group AB (publ)",
-"prev": 0.19,
+"H&M B": {
+"pct": 4.54,
+"date": "2023-09-15",
+"issuer": "H & M Hennes & Mauritz AB",
+"prev": 4.35,
 "changed": "2026-12-28"
 },
 "Wallenstam B": {
-"pct": 3.61,
-"date": "2026-12-23",
+"pct": 3.25,
+"date": "2023-09-15",
 "issuer": "Wallenstam AB",
-"prev": 3.25,
+"prev": 3.61,
 "changed": "2026-12-28"
 },
-"Skistar B": {
-"pct": 0.72,
-"date": "2026-12-23",
-"issuer": "SkiStar Aktiebolag",
-"prev": 1.17,
+"Jm": {
+"pct": 15.3,
+"date": "2023-09-15",
+"issuer": "JM AB",
+"prev": 11.99,
 "changed": "2026-12-28"
 },
-"Maha Energy": {
-"pct": 1.98,
-"date": "2026-12-23",
-"issuer": "MAHA ENERGY AB",
-"prev": 1.16,
-"changed": "2026-12-28"
-},
-"Vitec Software": {
-"pct": 4.18,
-"date": "2026-12-22",
-"issuer": "Vitec Software Group AB (publ)",
-"prev": 0.9,
-"changed": "2026-12-28"
-},
-"Hilbert": {
-"pct": 1.47,
-"date": "2026-12-23",
-"issuer": "Hilbert Group AB (publ)"
-},
-"Dometic": {
+"Billerud": {
 "pct": 3.59,
-"date": "2026-12-23",
-"issuer": "Dometic Group AB (publ)",
-"prev": 4.15,
+"date": "2023-09-15",
+"issuer": "Billerud Aktiebolag (publ)",
+"prev": 2.36,
 "changed": "2026-12-28"
 },
-"Rvrc": {
-"pct": 3.02,
-"date": "2026-12-23",
-"issuer": "RVRC Group AB",
-"prev": 0.57,
+"Securitas B": {
+"pct": 6.09,
+"date": "2023-09-15",
+"issuer": "Securitas AB",
+"prev": 5.04,
 "changed": "2026-12-28"
 },
-"SCA B": {
-"pct": 8.44,
-"date": "2026-12-23",
-"issuer": "Svenska Cellulosa Aktiebolaget SCA",
-"prev": 3.42,
+"Tethys Oil": {
+"pct": 0.68,
+"date": "2023-09-15",
+"issuer": "Tethys Oil AB",
+"prev": 0.12,
 "changed": "2026-12-28"
 },
-"Inwido": {
-"pct": 1.38,
-"date": "2026-12-23",
-"issuer": "Inwido AB (publ)",
-"prev": 1.21,
+"Essity B": {
+"pct": 2.04,
+"date": "2023-09-15",
+"issuer": "Essity Aktiebolag (publ)",
+"prev": 4.25,
+"changed": "2026-12-28"
+},
+"Nibe Industrier": {
+"pct": 3.86,
+"date": "2023-09-15",
+"issuer": "NIBE Industrier AB",
+"prev": 6.39,
 "changed": "2026-12-28"
 },
 "Engcon B": {
-"pct": 5.01,
-"date": "2026-12-23",
+"pct": 0.4,
+"date": "2023-09-15",
 "issuer": "engcon AB",
-"prev": 0.4,
-"changed": "2026-12-28"
-},
-"Arjo B": {
-"pct": 0.68,
-"date": "2026-12-07",
-"issuer": "Arjo AB (publ)",
-"prev": 1.14,
-"changed": "2026-12-28"
-},
-"Asker Healthcare": {
-"pct": 3.93,
-"date": "2026-12-23",
-"issuer": "Asker Healthcare Group AB"
-},
-"Beijer Ref B": {
-"pct": 7.76,
-"date": "2026-12-23",
-"issuer": "Beijer Ref AB (publ)",
-"prev": 6.41,
-"changed": "2026-12-28"
-},
-"Bravida": {
-"pct": 2.5,
-"date": "2026-12-23",
-"issuer": "Bravida Holding AB",
-"prev": 0.5,
-"changed": "2026-12-28"
-},
-"Cibus Real Estate": {
-"pct": 12.31,
-"date": "2026-12-23",
-"issuer": "Cibus Real Estate AB (publ)"
-},
-"Tele2 B": {
-"pct": 2.17,
-"date": "2026-12-23",
-"issuer": "Tele2 AB",
-"prev": 4.1,
-"changed": "2026-12-28"
-},
-"Logistea B": {
-"pct": 2.06,
-"date": "2026-12-23",
-"issuer": "Logistea AB",
-"prev": 0.61,
-"changed": "2026-12-28"
-},
-"Mips": {
-"pct": 8.9,
-"date": "2026-12-21",
-"issuer": "Mips AB",
-"prev": 11.75,
-"changed": "2026-12-28"
-},
-"Alleima": {
-"pct": 2.11,
-"date": "2026-12-23",
-"issuer": "Alleima AB",
-"prev": 0.3,
-"changed": "2026-12-28"
-},
-"Cellavision": {
-"pct": 0.36,
-"date": "2026-12-17",
-"issuer": "CellaVision AB",
-"prev": 1.63,
-"changed": "2026-12-28"
-},
-"Sedana Medical": {
-"pct": 1.29,
-"date": "2026-12-14",
-"issuer": "Sedana Medical AB (publ)",
-"prev": 1.81,
-"changed": "2026-12-28"
-},
-"Gruvaktiebolaget Viscaria": {
-"pct": 1.32,
-"date": "2026-12-23",
-"issuer": "Gruvaktiebolaget Viscaria"
-},
-"Studsvik": {
-"pct": 2.89,
-"date": "2026-12-23",
-"issuer": "Studsvik AB"
-},
-"Sivers Semiconductors": {
-"pct": 9.85,
-"date": "2026-12-23",
-"issuer": "Sivers Semiconductors AB",
-"prev": 0.89,
-"changed": "2026-12-28"
-},
-"Haypp": {
-"pct": 3.39,
-"date": "2026-12-23",
-"issuer": "Haypp Group AB (publ)"
-},
-"New Wave": {
-"pct": 8.26,
-"date": "2026-12-23",
-"issuer": "New Wave Group AB",
-"prev": 4.48,
-"changed": "2026-12-28"
-},
-"Terranet": {
-"pct": 1.02,
-"date": "2026-12-23",
-"issuer": "Terranet Holding AB",
-"prev": 0.48,
-"changed": "2026-12-28"
-},
-"Dynavox": {
-"pct": 6.83,
-"date": "2026-12-22",
-"issuer": "Dynavox Group AB"
-},
-"Hexatronic": {
-"pct": 7.11,
-"date": "2026-12-22",
-"issuer": "Hexatronic Group AB",
-"prev": 10.79,
-"changed": "2026-12-28"
-},
-"Hemnet": {
-"pct": 13.41,
-"date": "2026-12-22",
-"issuer": "Hemnet Group AB (publ)",
-"prev": 2.29,
-"changed": "2026-12-28"
-},
-"Raysearch Laboratories": {
-"pct": 6.66,
-"date": "2026-12-22",
-"issuer": "RaySearch Laboratories AB (publ)",
-"prev": 0.54,
-"changed": "2026-12-28"
-},
-"Intea Fastigheter": {
-"pct": 0.39,
-"date": "2026-12-22",
-"issuer": "Intea Fastigheter AB (publ)"
-},
-"Xspray Pharma": {
-"pct": 0.53,
-"date": "2026-12-17",
-"issuer": "Xspray Pharma AB (publ)",
-"prev": 0.29,
-"changed": "2026-12-28"
-},
-"Minesto": {
-"pct": 5.13,
-"date": "2026-12-22",
-"issuer": "Minesto AB",
-"prev": 0.2,
-"changed": "2026-12-28"
-},
-"Smart Eye": {
-"pct": 3.6,
-"date": "2026-12-22",
-"issuer": "Smart Eye Aktiebolag (publ)",
-"prev": 1.38,
-"changed": "2026-12-28"
-},
-"Grangex": {
-"pct": 2.52,
-"date": "2026-12-22",
-"issuer": "GRANGEX AB (publ)"
-},
-"Cheffelo": {
-"pct": 0.76,
-"date": "2026-12-22",
-"issuer": "Cheffelo AB (publ)"
-},
-"Handelsbanken A": {
-"pct": 3.62,
-"date": "2026-12-22",
-"issuer": "Svenska Handelsbanken AB",
 "prev": 5.01,
 "changed": "2026-12-28"
 },
-"Storytel B": {
-"pct": 3.03,
-"date": "2026-12-22",
-"issuer": "Storytel AB (publ)",
-"prev": 2.49,
+"Viaplay B": {
+"pct": 11.88,
+"date": "2023-09-14",
+"issuer": "Viaplay Group AB (publ)",
+"prev": 0.21,
 "changed": "2026-12-28"
 },
-"Nordnet": {
-"pct": 2.05,
-"date": "2026-12-22",
-"issuer": "Nordnet AB (publ)",
-"prev": 0.66,
+"Vnv Global": {
+"pct": 3.05,
+"date": "2023-09-14",
+"issuer": "VNV Global AB (publ)",
+"prev": 0.59,
 "changed": "2026-12-28"
 },
-"Evolution": {
-"pct": 3.8,
-"date": "2026-12-22",
-"issuer": "Evolution AB (publ)",
-"prev": 1.28,
+"Bico": {
+"pct": 3.95,
+"date": "2023-09-14",
+"issuer": "BICO Group AB",
+"prev": 0.58,
 "changed": "2026-12-28"
 },
-"Castellum": {
-"pct": 7.29,
-"date": "2026-12-22",
-"issuer": "Castellum Aktiebolag",
-"prev": 5.36,
+"Ox2": {
+"pct": 1.56,
+"date": "2023-09-14",
+"issuer": "OX2 AB (publ)"
+},
+"New Wave": {
+"pct": 4.48,
+"date": "2023-09-14",
+"issuer": "New Wave Group AB",
+"prev": 8.26,
 "changed": "2026-12-28"
 },
-"Instalco": {
-"pct": 4.29,
-"date": "2026-12-21",
-"issuer": "Instalco AB",
-"prev": 3.22,
+"Elekta B": {
+"pct": 13.05,
+"date": "2023-09-14",
+"issuer": "Elekta AB (publ)",
+"prev": 14.75,
 "changed": "2026-12-28"
 },
-"Stendörren Fastigheter": {
-"pct": 0.3,
-"date": "2026-12-22",
-"issuer": "Stendörren Fastigheter AB",
-"prev": 0.14,
-"changed": "2026-12-28"
-},
-"Embracer B": {
-"pct": 6.98,
-"date": "2026-12-22",
-"issuer": "Embracer Group AB",
-"prev": 5.57,
-"changed": "2026-12-28"
-},
-"Sagax B": {
-"pct": 2.16,
-"date": "2026-12-16",
-"issuer": "AB Sagax",
-"prev": 0.55,
-"changed": "2026-12-28"
-},
-"Irlab Therapeutics": {
-"pct": 0.58,
-"date": "2026-12-22",
-"issuer": "IRLAB Therapeutics AB"
-},
-"Catella": {
-"pct": 0.89,
-"date": "2026-12-22",
-"issuer": "Catella AB"
-},
-"Bonava": {
-"pct": 1.96,
-"date": "2026-12-22",
-"issuer": "Bonava AB (publ)",
-"prev": 3.43,
-"changed": "2026-12-28"
-},
-"Asmodee": {
-"pct": 0.55,
-"date": "2026-12-18",
-"issuer": "Asmodee Group AB"
-},
-"SKF B": {
-"pct": 7.69,
-"date": "2026-12-22",
-"issuer": "Aktiebolaget SKF",
-"prev": 4.54,
-"changed": "2026-12-28"
-},
-"Swedish Logistic Property": {
-"pct": 1.28,
-"date": "2026-12-22",
-"issuer": "Swedish Logistic Property AB"
-},
-"Acast": {
-"pct": 0.38,
-"date": "2026-12-22",
-"issuer": "Acast AB (publ)",
-"prev": 0.19,
-"changed": "2026-12-28"
-},
-"Volati": {
-"pct": 0.31,
-"date": "2026-12-22",
-"issuer": "Volati AB"
-},
-"Enad Global 7": {
-"pct": 0.77,
-"date": "2026-12-22",
-"issuer": "Enad Global 7 AB (publ)",
+"Fortnox": {
+"pct": 3.24,
+"date": "2023-09-14",
+"issuer": "Fortnox Aktiebolag",
 "prev": 0.2,
 "changed": "2026-12-28"
 },
-"Fagerhult": {
-"pct": 1.04,
-"date": "2026-12-22",
-"issuer": "Fagerhult Group AB",
+"Getinge B": {
+"pct": 2.13,
+"date": "2023-09-14",
+"issuer": "Getinge AB",
+"prev": 2.38,
+"changed": "2026-12-28"
+},
+"Vitec Software": {
+"pct": 0.9,
+"date": "2023-09-14",
+"issuer": "Vitec Software Group AB (publ)",
+"prev": 4.18,
+"changed": "2026-12-28"
+},
+"Cibus Nordic Real Estate": {
+"pct": 3.78,
+"date": "2023-09-14",
+"issuer": "Cibus Nordic Real Estate AB (publ)"
+},
+"Karnov": {
+"pct": 0.1,
+"date": "2021-01-07",
+"issuer": "Karnov AB",
+"prev": 2.16,
+"changed": "2026-12-28"
+},
+"Oncopeptides": {
+"pct": 2.09,
+"date": "2023-09-14",
+"issuer": "Oncopeptides AB",
+"prev": 1.94,
+"changed": "2026-12-28"
+},
+"SBB B": {
+"pct": 18.76,
+"date": "2023-09-14",
+"issuer": "Samhällsbyggnadsbolaget i Norden AB",
+"prev": 13.61,
+"changed": "2026-12-28"
+},
+"Powercell Sweden": {
+"pct": 8.51,
+"date": "2023-09-14",
+"issuer": "Powercell Sweden AB (publ)",
+"prev": 4.13,
+"changed": "2026-12-28"
+},
+"Q-linea": {
+"pct": 0.22,
+"date": "2023-09-14",
+"issuer": "Q-linea AB",
+"prev": 0.1,
+"changed": "2026-12-28"
+},
+"Braincool": {
+"pct": 0.1,
+"date": "2023-09-14",
+"issuer": "BrainCool AB (publ)"
+},
+"Husqvarna B": {
+"pct": 4.68,
+"date": "2023-09-14",
+"issuer": "Husqvarna AB",
+"prev": 4.71,
+"changed": "2026-12-28"
+},
+"Balder B": {
+"pct": 6.1,
+"date": "2023-09-14",
+"issuer": "Fastighets AB Balder",
+"prev": 3.77,
+"changed": "2026-12-28"
+},
+"Neobo Fastigheter": {
+"pct": 0.57,
+"date": "2023-09-14",
+"issuer": "Neobo Fastigheter AB (publ)",
+"prev": 1.91,
+"changed": "2026-12-28"
+},
+"Atlas Copco A": {
+"pct": 0.9,
+"date": "2023-09-14",
+"issuer": "Atlas Copco Aktiebolag",
+"prev": 0.7,
+"changed": "2026-12-28"
+},
+"Sandvik": {
+"pct": 0.99,
+"date": "2023-09-14",
+"issuer": "Sandvik Aktiebolag",
+"prev": 0.69,
+"changed": "2026-12-28"
+},
+"Electrolux B": {
+"pct": 5.4,
+"date": "2023-09-14",
+"issuer": "Aktiebolaget Electrolux",
+"prev": 9.82,
+"changed": "2026-12-28"
+},
+"Volvo Car B": {
+"pct": 1.86,
+"date": "2023-09-14",
+"issuer": "Volvo Car AB",
+"prev": 4.4,
+"changed": "2026-12-28"
+},
+"International Petroleum Corporation": {
+"pct": 0.84,
+"date": "2023-09-14",
+"issuer": "INTERNATIONAL PETROLEUM CORPORATION",
+"prev": 1.28,
+"changed": "2026-12-28"
+},
+"Swedish Orphan Biovitrum": {
+"pct": 3.06,
+"date": "2023-09-14",
+"issuer": "Swedish Orphan Biovitrum AB (publ)",
+"prev": 1.74,
+"changed": "2026-12-28"
+},
+"Biovica International": {
+"pct": 0.61,
+"date": "2023-09-14",
+"issuer": "Biovica International AB"
+},
+"Boliden": {
+"pct": 3.82,
+"date": "2023-09-14",
+"issuer": "Boliden AB",
+"prev": 4.86,
+"changed": "2026-12-28"
+},
+"Thule": {
+"pct": 5.68,
+"date": "2023-09-14",
+"issuer": "Thule Group AB",
+"prev": 4.18,
+"changed": "2026-12-28"
+},
+"Assa Abloy B": {
+"pct": 1.37,
+"date": "2023-09-14",
+"issuer": "ASSA ABLOY AB",
+"prev": 0.9,
+"changed": "2026-12-28"
+},
+"Telia": {
+"pct": 3.89,
+"date": "2023-09-14",
+"issuer": "Telia Company AB",
+"prev": 0.69,
+"changed": "2026-12-28"
+},
+"Ericsson B": {
+"pct": 3.36,
+"date": "2023-09-14",
+"issuer": "Telefonaktiebolaget LM Ericsson",
+"prev": 2.1,
+"changed": "2026-12-28"
+},
+"Saab B": {
+"pct": 1.59,
+"date": "2023-09-14",
+"issuer": "SAAB Aktiebolag",
+"prev": 1.47,
+"changed": "2026-12-28"
+},
+"Sinch": {
+"pct": 11.54,
+"date": "2023-09-14",
+"issuer": "Sinch AB (publ)",
+"prev": 3.13,
+"changed": "2026-12-28"
+},
+"Intrum": {
+"pct": 10.99,
+"date": "2023-09-14",
+"issuer": "Intrum AB",
+"prev": 11.01,
+"changed": "2026-12-28"
+},
+"SSAB B": {
+"pct": 1.82,
+"date": "2023-09-14",
+"issuer": "SSAB AB",
+"prev": 2.86,
+"changed": "2026-12-28"
+},
+"Handelsbanken A": {
+"pct": 5.01,
+"date": "2023-09-14",
+"issuer": "Svenska Handelsbanken AB",
+"prev": 3.62,
+"changed": "2026-12-28"
+},
+"Sdiptech B": {
+"pct": 1.95,
+"date": "2023-09-14",
+"issuer": "Sdiptech AB (publ)",
+"prev": 0.89,
+"changed": "2026-12-28"
+},
+"Lagercrantz B": {
+"pct": 0.55,
+"date": "2023-09-14",
+"issuer": "Lagercrantz Group Aktiebolag",
+"prev": 1.5,
+"changed": "2026-12-28"
+},
+"Nyfosa": {
+"pct": 0.88,
+"date": "2023-09-14",
+"issuer": "Nyfosa AB"
+},
+"Vestum": {
+"pct": 0.71,
+"date": "2023-09-14",
+"issuer": "Vestum AB (publ)"
+},
+"Enquest": {
+"pct": 1.36,
+"date": "2023-09-14",
+"issuer": "ENQUEST PLC",
+"prev": 0.3,
+"changed": "2026-12-28"
+},
+"Nobia": {
+"pct": 1.2,
+"date": "2023-09-14",
+"issuer": "Nobia AB",
+"prev": 6.33,
+"changed": "2026-12-28"
+},
+"Hexatronic": {
+"pct": 10.79,
+"date": "2023-09-14",
+"issuer": "Hexatronic Group AB",
+"prev": 7.11,
+"changed": "2026-12-28"
+},
+"Calliditas Therapeutics": {
+"pct": 5.86,
+"date": "2023-09-14",
+"issuer": "Calliditas Therapeutics AB"
+},
+"Concentric": {
+"pct": 1.23,
+"date": "2023-09-14",
+"issuer": "Concentric AB"
+},
+"Embracer B": {
+"pct": 5.57,
+"date": "2023-09-14",
+"issuer": "Embracer Group AB",
+"prev": 6.98,
+"changed": "2026-12-28"
+},
+"Stillfront": {
+"pct": 2.6,
+"date": "2023-09-14",
+"issuer": "Stillfront Group AB (publ)",
+"prev": 2.63,
+"changed": "2026-12-28"
+},
+"Cint": {
+"pct": 4.88,
+"date": "2023-09-13",
+"issuer": "Cint Group AB (publ)"
+},
+"Hexagon B": {
+"pct": 1.1,
+"date": "2023-09-13",
+"issuer": "Hexagon Aktiebolag",
+"prev": 2.03,
+"changed": "2026-12-28"
+},
+"SCA B": {
+"pct": 3.42,
+"date": "2023-09-13",
+"issuer": "Svenska Cellulosa Aktiebolaget SCA",
+"prev": 8.44,
+"changed": "2026-12-28"
+},
+"Instalco": {
+"pct": 3.22,
+"date": "2023-09-13",
+"issuer": "Instalco AB",
+"prev": 4.29,
+"changed": "2026-12-28"
+},
+"Mips": {
+"pct": 11.75,
+"date": "2023-09-13",
+"issuer": "Mips AB",
+"prev": 8.9,
+"changed": "2026-12-28"
+},
+"Synact Pharma": {
+"pct": 1.82,
+"date": "2023-09-13",
+"issuer": "SynAct Pharma AB",
+"prev": 1.38,
+"changed": "2026-12-28"
+},
+"Autoliv SDB": {
+"pct": 0.47,
+"date": "2023-09-13",
+"issuer": "AUTOLIV, INC.",
+"prev": 0.75,
+"changed": "2026-12-28"
+},
+"Beijer Ref B": {
+"pct": 6.41,
+"date": "2023-09-13",
+"issuer": "Beijer Ref AB (publ)",
+"prev": 7.76,
+"changed": "2026-12-28"
+},
+"Modern Times Mtg": {
+"pct": 1.74,
+"date": "2023-09-13",
+"issuer": "Modern Times Group MTG AB",
+"prev": 3.27,
+"changed": "2026-12-28"
+},
+"Storskogen": {
+"pct": 2.3,
+"date": "2023-09-13",
+"issuer": "Storskogen Group AB (publ)",
+"prev": 1.94,
+"changed": "2026-12-28"
+},
+"Nordnet": {
+"pct": 0.66,
+"date": "2023-09-13",
+"issuer": "Nordnet AB (publ)",
+"prev": 2.05,
+"changed": "2026-12-28"
+},
+"Climeon": {
+"pct": 1.01,
+"date": "2023-09-13",
+"issuer": "Climeon AB (publ)"
+},
+"Glycorex Transplantation": {
+"pct": 0.21,
+"date": "2023-09-13",
+"issuer": "Glycorex Transplantation AB (publ)"
+},
+"Vitrolife": {
+"pct": 1.07,
+"date": "2023-09-13",
+"issuer": "Vitrolife AB",
+"prev": 1.08,
+"changed": "2026-12-28"
+},
+"Sprint Bioscience": {
+"pct": 0.1,
+"date": "2023-09-13",
+"issuer": "Sprint Bioscience AB",
+"prev": 0.12,
+"changed": "2026-12-28"
+},
+"Gränges": {
+"pct": 0.89,
+"date": "2023-09-13",
+"issuer": "Gränges AB",
+"prev": 0.4,
+"changed": "2026-12-28"
+},
+"Acarix": {
+"pct": 0.26,
+"date": "2023-09-13",
+"issuer": "Acarix AB"
+},
+"Surgical Science Sweden": {
+"pct": 0.6,
+"date": "2023-09-13",
+"issuer": "Surgical Science Sweden AB",
+"prev": 0.32,
+"changed": "2026-12-28"
+},
+"Crunchfish": {
+"pct": 0.46,
+"date": "2023-09-13",
+"issuer": "Crunchfish AB"
+},
+"Freja Eid": {
+"pct": 0.45,
+"date": "2023-09-13",
+"issuer": "Freja eID Group AB"
+},
+"Xbrane Biopharma": {
+"pct": 1.14,
+"date": "2023-09-13",
+"issuer": "Xbrane Biopharma AB",
+"prev": 0.1,
+"changed": "2026-12-28"
+},
+"Mantex": {
+"pct": 0.45,
+"date": "2023-09-13",
+"issuer": "Mantex Aktiebolag"
+},
+"Catena Media P.l.c": {
+"pct": 1.86,
+"date": "2023-09-13",
+"issuer": "CATENA MEDIA P.L.C",
+"prev": 0.52,
+"changed": "2026-12-28"
+},
+"Ncab": {
+"pct": 0.57,
+"date": "2023-09-13",
+"issuer": "NCAB Group AB (publ)",
+"prev": 0.3,
+"changed": "2026-12-28"
+},
+"Lumito": {
+"pct": 0.71,
+"date": "2023-09-13",
+"issuer": "Lumito AB (publ)"
+},
+"Starbreeze": {
+"pct": 0.87,
+"date": "2023-09-13",
+"issuer": "Starbreeze AB"
+},
+"Nanexa": {
+"pct": 0.47,
+"date": "2023-09-13",
+"issuer": "Nanexa AB",
+"prev": 0.55,
+"changed": "2026-12-28"
+},
+"Fingerprint Cards": {
+"pct": 6.71,
+"date": "2023-09-13",
+"issuer": "Fingerprint Cards AB",
+"prev": 0.51,
+"changed": "2026-12-28"
+},
+"Garo": {
+"pct": 0.69,
+"date": "2023-09-13",
+"issuer": "GARO Aktiebolag",
+"prev": 0.78,
+"changed": "2026-12-28"
+},
+"Bhg": {
+"pct": 5.11,
+"date": "2023-09-12",
+"issuer": "BHG Group AB",
+"prev": 0.69,
+"changed": "2026-12-28"
+},
+"Sas": {
+"pct": 5.85,
+"date": "2023-09-12",
+"issuer": "SAS AB",
+"prev": 0.19,
+"changed": "2026-12-28"
+},
+"Intellego Technologies": {
+"pct": 0.41,
+"date": "2023-09-12",
+"issuer": "Intellego Technologies AB",
+"prev": 0.99,
+"changed": "2026-12-28"
+},
+"Inwido": {
+"pct": 1.21,
+"date": "2023-09-12",
+"issuer": "Inwido AB (publ)",
+"prev": 1.38,
+"changed": "2026-12-28"
+},
+"Trelleborg B": {
+"pct": 2.45,
+"date": "2023-09-12",
+"issuer": "Trelleborg AB",
+"prev": 1.07,
+"changed": "2026-12-28"
+},
+"Byggmax": {
+"pct": 2.33,
+"date": "2023-09-12",
+"issuer": "Byggmax Group AB",
+"prev": 0.44,
+"changed": "2026-12-28"
+},
+"Moberg Pharma": {
+"pct": 1.06,
+"date": "2023-09-12",
+"issuer": "Moberg Pharma AB (publ)",
+"prev": 0.83,
+"changed": "2026-12-28"
+},
+"Hms Networks": {
+"pct": 3.31,
+"date": "2023-09-12",
+"issuer": "HMS Networks AB",
+"prev": 0.7,
+"changed": "2026-12-28"
+},
+"Kinnevik B": {
+"pct": 1.99,
+"date": "2023-09-12",
+"issuer": "Kinnevik AB",
+"prev": 5.83,
+"changed": "2026-12-28"
+},
+"Avanza Bank": {
+"pct": 8.55,
+"date": "2023-09-12",
+"issuer": "Avanza Bank Holding AB",
+"prev": 6.11,
+"changed": "2026-12-28"
+},
+"Hansa Biopharma": {
+"pct": 5.68,
+"date": "2023-09-12",
+"issuer": "Hansa Biopharma AB",
+"prev": 4.99,
+"changed": "2026-12-28"
+},
+"Holmen B": {
+"pct": 2.6,
+"date": "2023-09-12",
+"issuer": "Holmen Aktiebolag",
+"prev": 2.14,
+"changed": "2026-12-28"
+},
+"Hexpol B": {
+"pct": 1.16,
+"date": "2023-09-12",
+"issuer": "HEXPOL AB",
+"prev": 0.11,
+"changed": "2026-12-28"
+},
+"Fabege": {
+"pct": 5.67,
+"date": "2023-09-12",
+"issuer": "Fabege AB",
+"prev": 1.58,
+"changed": "2026-12-28"
+},
+"Orrön Energy": {
+"pct": 6.65,
+"date": "2023-09-12",
+"issuer": "Orrön Energy AB",
+"prev": 2.19,
+"changed": "2026-12-28"
+},
+"Sweco B": {
+"pct": 0.3,
+"date": "2023-09-12",
+"issuer": "SWECO AB (publ)"
+},
+"AddLife B": {
+"pct": 0.87,
+"date": "2023-09-12",
+"issuer": "AddLife AB",
+"prev": 0.19,
+"changed": "2026-12-28"
+},
+"Flat Capital": {
+"pct": 0.49,
+"date": "2023-09-12",
+"issuer": "Flat Capital AB (publ)",
 "prev": 0.3,
 "changed": "2026-12-28"
 },
 "Swedbank A": {
-"pct": 1.59,
-"date": "2026-12-22",
+"pct": 0.99,
+"date": "2023-09-12",
 "issuer": "Swedbank AB",
-"prev": 0.99,
-"changed": "2026-12-28"
-},
-"Nobia": {
-"pct": 6.33,
-"date": "2026-12-22",
-"issuer": "Nobia AB",
-"prev": 1.2,
-"changed": "2026-12-28"
-},
-"Holmen B": {
-"pct": 2.14,
-"date": "2026-12-22",
-"issuer": "Holmen Aktiebolag",
-"prev": 2.6,
-"changed": "2026-12-28"
-},
-"Kinnevik B": {
-"pct": 5.83,
-"date": "2026-12-11",
-"issuer": "Kinnevik AB",
-"prev": 1.99,
-"changed": "2026-12-28"
-},
-"Röko": {
-"pct": 3.71,
-"date": "2026-12-22",
-"issuer": "Röko AB (publ)"
-},
-"Itab": {
-"pct": 0.78,
-"date": "2026-12-22",
-"issuer": "ITAB Group AB"
-},
-"Sinch": {
-"pct": 3.13,
-"date": "2026-12-22",
-"issuer": "Sinch AB (publ)",
-"prev": 11.54,
-"changed": "2026-12-28"
-},
-"Enquest": {
-"pct": 0.3,
-"date": "2024-03-26",
-"issuer": "ENQUEST PLC",
-"prev": 1.36,
-"changed": "2026-12-28"
-},
-"Re:newcell": {
-"pct": 0.64,
-"date": "2024-01-24",
-"issuer": "Re:NewCell AB",
-"prev": 2.61,
-"changed": "2026-12-28"
-},
-"Tobii": {
-"pct": 4.13,
-"date": "2026-12-21",
-"issuer": "Tobii AB",
-"prev": 0.58,
-"changed": "2026-12-28"
-},
-"Sdiptech B": {
-"pct": 0.89,
-"date": "2026-12-21",
-"issuer": "Sdiptech AB (publ)",
-"prev": 1.95,
-"changed": "2026-12-28"
-},
-"Fasadgruppen": {
-"pct": 1.11,
-"date": "2026-12-21",
-"issuer": "Fasadgruppen Group AB (publ)",
-"prev": 0.21,
-"changed": "2026-12-28"
-},
-"Saab B": {
-"pct": 1.47,
-"date": "2026-12-15",
-"issuer": "SAAB Aktiebolag",
 "prev": 1.59,
 "changed": "2026-12-28"
 },
-"Verisure": {
-"pct": 1.63,
-"date": "2026-12-21",
-"issuer": "Verisure plc"
-},
-"Karnov": {
-"pct": 2.16,
-"date": "2026-11-13",
-"issuer": "Karnov Group AB (publ)",
-"prev": 0.1,
+"Peab B": {
+"pct": 1.59,
+"date": "2023-09-12",
+"issuer": "Peab AB",
+"prev": 0.11,
 "changed": "2026-12-28"
 },
-"Hoist Finance": {
-"pct": 1.07,
-"date": "2026-12-21",
-"issuer": "Hoist Finance AB (publ)",
-"prev": 1.33,
+"G5 Entertainment": {
+"pct": 1.49,
+"date": "2023-09-12",
+"issuer": "G5 Entertainment AB (publ)",
+"prev": 0.49,
 "changed": "2026-12-28"
 },
-"Bico": {
-"pct": 0.58,
-"date": "2026-12-21",
-"issuer": "BICO Group AB",
-"prev": 3.95,
+"Addtech B": {
+"pct": 2.15,
+"date": "2023-09-12",
+"issuer": "Addtech AB",
+"prev": 2.49,
 "changed": "2026-12-28"
 },
-"Lime Technologies": {
-"pct": 0.99,
-"date": "2026-12-14",
-"issuer": "Lime Technologies AB (publ)",
-"prev": 0.29,
+"Castellum": {
+"pct": 5.36,
+"date": "2023-09-12",
+"issuer": "Castellum Aktiebolag",
+"prev": 7.29,
 "changed": "2026-12-28"
 },
-"AddLife B": {
-"pct": 0.19,
-"date": "2026-11-16",
-"issuer": "AddLife AB",
-"prev": 0.87,
-"changed": "2026-12-28"
+"Sileon": {
+"pct": 0.11,
+"date": "2023-09-11",
+"issuer": "Sileon AB (publ)"
 },
-"Lifco B": {
-"pct": 3.5,
-"date": "2026-12-09",
-"issuer": "Lifco AB (publ)",
-"prev": 0.68,
-"changed": "2026-12-28"
-},
-"Oncopeptides": {
-"pct": 1.94,
-"date": "2026-12-09",
-"issuer": "Oncopeptides AB",
-"prev": 2.09,
+"Scandic Hotels": {
+"pct": 9.8,
+"date": "2023-09-11",
+"issuer": "Scandic Hotels Group AB",
+"prev": 2.62,
 "changed": "2026-12-28"
 },
 "Cantargia": {
-"pct": 1.76,
-"date": "2026-12-21",
+"pct": 1.47,
+"date": "2023-09-11",
 "issuer": "CANTARGIA AB",
-"prev": 1.47,
+"prev": 1.76,
 "changed": "2026-12-28"
 },
-"Storskogen": {
-"pct": 1.94,
-"date": "2026-12-21",
-"issuer": "Storskogen Group AB (publ)",
-"prev": 2.3,
+"Saltx Technology": {
+"pct": 0.39,
+"date": "2023-09-11",
+"issuer": "SaltX Technology Holding AB (publ)",
+"prev": 0.2,
 "changed": "2026-12-28"
 },
-"SSAB B": {
-"pct": 2.86,
-"date": "2026-12-21",
-"issuer": "SSAB AB",
-"prev": 1.82,
+"Cell Impact": {
+"pct": 1.36,
+"date": "2023-09-11",
+"issuer": "Cell Impact AB (publ)",
+"prev": 0.1,
 "changed": "2026-12-28"
 },
-"Creades": {
-"pct": 0.2,
-"date": "2026-12-10",
-"issuer": "Creades AB (publ)",
-"prev": 0.48,
+"Evolution": {
+"pct": 1.28,
+"date": "2023-09-11",
+"issuer": "Evolution AB (publ)",
+"prev": 3.8,
 "changed": "2026-12-28"
 },
-"Ericsson B": {
-"pct": 2.1,
-"date": "2026-12-21",
-"issuer": "Telefonaktiebolaget LM Ericsson",
-"prev": 3.36,
+"Hanza": {
+"pct": 0.41,
+"date": "2023-09-11",
+"issuer": "HANZA AB",
+"prev": 1.41,
 "changed": "2026-12-28"
-},
-"Systemair": {
-"pct": 0.1,
-"date": "2026-12-14",
-"issuer": "Systemair Aktiebolag"
-},
-"Immunovia": {
-"pct": 1.08,
-"date": "2026-12-21",
-"issuer": "Immunovia AB (publ)",
-"prev": 0.37,
-"changed": "2026-12-28"
-},
-"Heba Fastighets": {
-"pct": 1.13,
-"date": "2026-12-21",
-"issuer": "Heba Fastighets Aktiebolag"
 },
 "Skanska B": {
-"pct": 2.05,
-"date": "2026-12-21",
+"pct": 3.01,
+"date": "2023-09-11",
 "issuer": "Skanska AB",
-"prev": 3.01,
+"prev": 2.05,
 "changed": "2026-12-28"
 },
-"Biogaia": {
-"pct": 0.59,
-"date": "2026-12-21",
-"issuer": "BioGaia AB",
-"prev": 0.6,
+"SEB A": {
+"pct": 1.22,
+"date": "2023-09-11",
+"issuer": "Skandinaviska Enskilda Banken AB",
+"prev": 1.3,
 "changed": "2026-12-28"
 },
-"H&M B": {
-"pct": 4.35,
-"date": "2026-12-21",
-"issuer": "H & M Hennes & Mauritz AB",
-"prev": 4.54,
+"Millicom International Cellular": {
+"pct": 1.84,
+"date": "2023-09-11",
+"issuer": "Millicom International Cellular S.A.",
+"prev": 1.11,
 "changed": "2026-12-28"
 },
-"Acconeer": {
-"pct": 0.6,
-"date": "2026-12-21",
-"issuer": "Acconeer AB",
-"prev": 0.46,
-"changed": "2026-12-28"
-},
-"Corem Property": {
-"pct": 4.68,
-"date": "2026-12-18",
-"issuer": "Corem Property Group AB",
-"prev": 2.2,
-"changed": "2026-12-28"
-},
-"Assa Abloy B": {
-"pct": 0.9,
-"date": "2026-12-18",
-"issuer": "ASSA ABLOY AB",
-"prev": 1.37,
-"changed": "2026-12-28"
-},
-"Fabege": {
-"pct": 1.58,
-"date": "2026-12-18",
-"issuer": "Fabege AB",
-"prev": 5.67,
-"changed": "2026-12-28"
-},
-"Orrön Energy": {
-"pct": 2.19,
-"date": "2026-12-18",
-"issuer": "Orrön Energy AB",
-"prev": 6.65,
-"changed": "2026-12-28"
-},
-"Scandi Standard": {
-"pct": 0.22,
-"date": "2026-12-02",
-"issuer": "Scandi Standard AB (publ)",
-"prev": 0.37,
-"changed": "2026-12-28"
-},
-"Altra Fastigheter": {
-"pct": 2.35,
-"date": "2026-12-18",
-"issuer": "Altra Fastigheter AB"
-},
-"Sandvik": {
-"pct": 0.69,
-"date": "2026-12-18",
-"issuer": "Sandvik Aktiebolag",
-"prev": 0.99,
-"changed": "2026-12-28"
-},
-"Guldbrev": {
-"pct": 0.94,
-"date": "2026-12-18",
-"issuer": "Guldbrev Holding AB (publ)"
-},
-"Addnode": {
-"pct": 2.49,
-"date": "2026-11-30",
-"issuer": "Addnode Group Aktiebolag (publ)",
-"prev": 0.36,
-"changed": "2026-12-28"
-},
-"Betsson B": {
-"pct": 2.49,
-"date": "2026-12-18",
-"issuer": "Betsson AB",
-"prev": 2.17,
-"changed": "2026-12-28"
-},
-"Catena": {
-"pct": 3.3,
-"date": "2026-12-18",
-"issuer": "Catena AB",
-"prev": 1.15,
-"changed": "2026-12-28"
-},
-"Modern Times Mtg": {
-"pct": 3.27,
-"date": "2026-12-17",
-"issuer": "Modern Times Group MTG AB",
-"prev": 1.74,
-"changed": "2026-12-28"
-},
-"Synact Pharma": {
-"pct": 1.38,
-"date": "2026-12-18",
-"issuer": "SynAct Pharma AB",
-"prev": 1.82,
-"changed": "2026-12-28"
-},
-"Hexagon B": {
-"pct": 2.03,
-"date": "2026-12-17",
-"issuer": "Hexagon Aktiebolag",
-"prev": 1.1,
-"changed": "2026-12-28"
-},
-"Svolder": {
-"pct": 2.05,
-"date": "2026-12-18",
-"issuer": "Svolder Aktiebolag",
-"prev": 0.58,
-"changed": "2026-12-28"
-},
-"Scandic Hotels": {
-"pct": 2.62,
-"date": "2026-12-18",
-"issuer": "Scandic Hotels Group AB",
-"prev": 9.8,
-"changed": "2026-12-28"
-},
-"Vitrolife": {
-"pct": 1.08,
-"date": "2026-12-18",
-"issuer": "Vitrolife AB",
-"prev": 1.07,
-"changed": "2026-12-28"
-},
-"Berner Industrier": {
-"pct": 0.34,
-"date": "2026-12-18",
-"issuer": "Berner Industrier AB"
-},
-"Elon": {
-"pct": 0.3,
-"date": "2026-12-18",
-"issuer": "Elon AB (publ)"
-},
-"Mildef": {
-"pct": 4.17,
-"date": "2026-12-18",
-"issuer": "MilDef Group AB",
-"prev": 0.49,
-"changed": "2026-12-28"
-},
-"Telia": {
-"pct": 0.69,
-"date": "2026-12-17",
-"issuer": "Telia Company AB",
-"prev": 3.89,
-"changed": "2026-12-28"
-},
-"Medcap": {
-"pct": 0.21,
-"date": "2026-12-17",
-"issuer": "MedCap AB (publ)"
-},
-"Dormy Corporation": {
-"pct": 0.69,
-"date": "2026-10-23",
-"issuer": "Dormy Corporation AB"
-},
-"Alligator Bioscience": {
-"pct": 1.23,
-"date": "2026-12-16",
-"issuer": "Alligator Bioscience AB",
-"prev": 0.48,
-"changed": "2026-12-28"
-},
-"Knowit": {
-"pct": 1.36,
-"date": "2026-12-17",
-"issuer": "Knowit Aktiebolag (publ)",
-"prev": 1.82,
-"changed": "2026-12-28"
-},
-"Atrium Ljungberg B": {
-"pct": 1.18,
-"date": "2026-12-17",
-"issuer": "Atrium Ljungberg AB",
-"prev": 0.98,
+"Hemnet": {
+"pct": 2.29,
+"date": "2023-09-11",
+"issuer": "Hemnet Group AB (publ)",
+"prev": 13.41,
 "changed": "2026-12-28"
 },
 "Proact IT": {
-"pct": 0.18,
-"date": "2026-12-17",
+"pct": 0.1,
+"date": "2023-09-11",
 "issuer": "Proact IT Group AB",
-"prev": 0.1,
+"prev": 0.18,
 "changed": "2026-12-28"
 },
-"Securitas B": {
-"pct": 5.04,
-"date": "2026-12-17",
-"issuer": "Securitas AB",
-"prev": 6.09,
-"changed": "2026-12-28"
-},
-"Nolato B": {
-"pct": 0.91,
-"date": "2026-12-17",
-"issuer": "Nolato Aktiebolag",
-"prev": 0.84,
-"changed": "2026-12-28"
-},
-"Alfa Laval": {
-"pct": 0.9,
-"date": "2026-12-17",
-"issuer": "Alfa Laval AB",
-"prev": 1.24,
-"changed": "2026-12-28"
-},
-"Flat Capital": {
-"pct": 0.3,
-"date": "2026-12-01",
-"issuer": "Flat Capital AB (publ)",
-"prev": 0.49,
-"changed": "2026-12-28"
-},
-"Stora Enso R": {
-"pct": 0.17,
-"date": "2026-04-01",
-"issuer": "Stora Enso ser. R",
-"prev": 0.1,
-"changed": "2026-12-28"
-},
-"Hufvudstaden A": {
-"pct": 2.0,
-"date": "2026-12-01",
-"issuer": "Hufvudstaden AB",
-"prev": 1.17,
-"changed": "2026-12-28"
-},
-"Volvo A": {
-"pct": 1.04,
-"date": "2026-12-17",
-"issuer": "Aktiebolaget Volvo",
-"prev": 0.9,
-"changed": "2026-12-28"
-},
-"Lagercrantz B": {
-"pct": 1.5,
-"date": "2026-12-11",
-"issuer": "Lagercrantz Group Aktiebolag",
-"prev": 0.55,
-"changed": "2026-12-28"
-},
-"Paradox Interactive": {
-"pct": 1.92,
-"date": "2026-12-17",
-"issuer": "Paradox Interactive AB (publ)",
-"prev": 0.43,
-"changed": "2026-12-28"
-},
-"Husqvarna B": {
-"pct": 4.71,
-"date": "2026-12-17",
-"issuer": "Husqvarna AB",
-"prev": 4.68,
-"changed": "2026-12-28"
-},
-"Coffee Stain": {
-"pct": 1.28,
-"date": "2026-12-15",
-"issuer": "Coffee Stain Group AB"
-},
-"Cloetta B": {
-"pct": 0.1,
-"date": "2026-12-10",
-"issuer": "Cloetta AB",
-"prev": 0.81,
-"changed": "2026-12-28"
-},
-"Swedish Orphan Biovitrum": {
-"pct": 1.74,
-"date": "2026-12-16",
-"issuer": "Swedish Orphan Biovitrum AB (publ)",
-"prev": 3.06,
-"changed": "2026-12-28"
-},
-"NCC B": {
-"pct": 0.21,
-"date": "2026-12-09",
-"issuer": "NCC Aktiebolag",
-"prev": 1.29,
-"changed": "2026-12-28"
-},
-"EQT": {
-"pct": 3.07,
-"date": "2026-12-16",
-"issuer": "EQT AB",
-"prev": 1.01,
-"changed": "2026-12-28"
-},
-"Noba Bank": {
-"pct": 0.31,
-"date": "2026-12-16",
-"issuer": "NOBA Bank Group AB (publ)"
-},
-"Cereno Scientific": {
-"pct": 1.88,
-"date": "2026-12-16",
-"issuer": "Cereno Scientific AB"
-},
-"Ambea": {
-"pct": 1.29,
-"date": "2026-12-16",
-"issuer": "Ambea AB ( publ )",
-"prev": 1.05,
-"changed": "2026-12-28"
-},
-"International Petroleum Corporation": {
-"pct": 1.28,
-"date": "2026-12-16",
-"issuer": "INTERNATIONAL PETROLEUM CORPORATION",
-"prev": 0.84,
-"changed": "2026-12-28"
-},
-"Autoliv SDB": {
-"pct": 0.75,
-"date": "2026-12-16",
-"issuer": "AUTOLIV, INC.",
-"prev": 0.47,
-"changed": "2026-12-28"
-},
-"Kdventures": {
-"pct": 0.1,
-"date": "2026-12-16",
-"issuer": "KDventures AB"
-},
-"Hanza": {
-"pct": 1.41,
-"date": "2026-12-16",
-"issuer": "HANZA AB",
-"prev": 0.41,
-"changed": "2026-12-28"
-},
-"Vnv Global": {
-"pct": 0.59,
-"date": "2026-12-16",
-"issuer": "VNV Global AB (publ)",
-"prev": 3.05,
-"changed": "2026-12-28"
-},
-"Seatwirl": {
-"pct": 0.78,
-"date": "2026-12-16",
-"issuer": "SeaTwirl AB (publ)"
-},
-"W5 Solutions": {
-"pct": 0.3,
-"date": "2026-11-20",
-"issuer": "W5 Solutions AB (publ)",
+"Egetis Therapeutics": {
+"pct": 0.79,
+"date": "2023-09-11",
+"issuer": "Egetis Therapeutics AB (publ)",
 "prev": 0.19,
 "changed": "2026-12-28"
 },
-"Bure Equity": {
-"pct": 0.52,
-"date": "2026-11-30",
-"issuer": "Bure Equity AB",
-"prev": 0.69,
+"Nordic Paper": {
+"pct": 0.2,
+"date": "2023-09-08",
+"issuer": "Nordic Paper Holding AB"
+},
+"Truecaller B": {
+"pct": 8.11,
+"date": "2023-09-08",
+"issuer": "Truecaller AB",
+"prev": 7.7,
 "changed": "2026-12-28"
 },
-"Platzer Fastigheter": {
-"pct": 0.39,
-"date": "2026-12-08",
-"issuer": "Platzer Fastigheter Holding AB (publ)"
+"Mildef": {
+"pct": 0.49,
+"date": "2023-09-08",
+"issuer": "MilDef Group AB",
+"prev": 4.17,
+"changed": "2026-12-28"
 },
-"Orexo": {
-"pct": 0.24,
-"date": "2025-09-09",
-"issuer": "Orexo AB",
-"prev": 3.2,
+"Tele2 B": {
+"pct": 4.1,
+"date": "2023-09-08",
+"issuer": "Tele2 AB",
+"prev": 2.17,
+"changed": "2026-12-28"
+},
+"Bufab": {
+"pct": 0.36,
+"date": "2023-09-08",
+"issuer": "Bufab AB (publ)",
+"prev": 0.72,
+"changed": "2026-12-28"
+},
+"Loomis": {
+"pct": 2.15,
+"date": "2023-09-08",
+"issuer": "Loomis AB",
+"prev": 0.83,
+"changed": "2026-12-28"
+},
+"Bonava": {
+"pct": 3.43,
+"date": "2023-09-08",
+"issuer": "Bonava AB (publ)",
+"prev": 1.96,
+"changed": "2026-12-28"
+},
+"Rvrc": {
+"pct": 0.57,
+"date": "2023-09-08",
+"issuer": "RVRC Holding AB",
+"prev": 3.02,
+"changed": "2026-12-28"
+},
+"Iconovo": {
+"pct": 0.48,
+"date": "2023-09-07",
+"issuer": "Iconovo AB"
+},
+"Ctek": {
+"pct": 0.39,
+"date": "2023-09-07",
+"issuer": "CTEK AB (publ)"
+},
+"Ambea": {
+"pct": 1.05,
+"date": "2023-09-07",
+"issuer": "Ambea AB ( publ )",
+"prev": 1.29,
+"changed": "2026-12-28"
+},
+"Genovis": {
+"pct": 0.1,
+"date": "2023-09-07",
+"issuer": "Genovis Aktiebolag"
+},
+"AAK": {
+"pct": 1.68,
+"date": "2023-09-07",
+"issuer": "AAK AB (publ)",
+"prev": 7.21,
+"changed": "2026-12-28"
+},
+"Dometic": {
+"pct": 4.15,
+"date": "2023-09-07",
+"issuer": "Dometic Group AB (publ)",
+"prev": 3.59,
+"changed": "2026-12-28"
+},
+"Pricer": {
+"pct": 1.25,
+"date": "2023-09-07",
+"issuer": "Pricer Aktiebolag"
+},
+"Sivers Semiconductors": {
+"pct": 0.89,
+"date": "2023-09-07",
+"issuer": "Sivers Semiconductors AB",
+"prev": 9.85,
+"changed": "2026-12-28"
+},
+"Bergman & Beving": {
+"pct": 0.46,
+"date": "2023-09-07",
+"issuer": "Bergman & Beving Aktiebolag",
+"prev": 0.33,
+"changed": "2026-12-28"
+},
+"BioArctic B": {
+"pct": 2.25,
+"date": "2023-09-07",
+"issuer": "BioArctic AB",
+"prev": 1.48,
+"changed": "2026-12-28"
+},
+"Nolato B": {
+"pct": 0.84,
+"date": "2023-09-06",
+"issuer": "Nolato Aktiebolag",
+"prev": 0.91,
+"changed": "2026-12-28"
+},
+"Opticept Technologies": {
+"pct": 1.37,
+"date": "2023-09-06",
+"issuer": "OptiCept Technologies AB"
+},
+"Re:newcell": {
+"pct": 2.61,
+"date": "2023-09-06",
+"issuer": "Re:NewCell AB",
+"prev": 0.64,
+"changed": "2026-12-28"
+},
+"Terranet": {
+"pct": 0.48,
+"date": "2023-09-06",
+"issuer": "Terranet Holding AB",
+"prev": 1.02,
+"changed": "2026-12-28"
+},
+"Alleima": {
+"pct": 0.3,
+"date": "2023-09-06",
+"issuer": "Alleima AB",
+"prev": 2.11,
+"changed": "2026-12-28"
+},
+"Smart Eye": {
+"pct": 1.38,
+"date": "2023-09-06",
+"issuer": "Smart Eye Aktiebolag (publ)",
+"prev": 3.6,
+"changed": "2026-12-28"
+},
+"Axfood": {
+"pct": 1.85,
+"date": "2023-09-06",
+"issuer": "Axfood AB",
+"prev": 3.62,
+"changed": "2026-12-28"
+},
+"Saniona": {
+"pct": 0.83,
+"date": "2023-09-06",
+"issuer": "Saniona AB",
+"prev": 0.34,
+"changed": "2026-12-28"
+},
+"Logistea B": {
+"pct": 0.61,
+"date": "2023-09-05",
+"issuer": "Logistea AB",
+"prev": 2.06,
+"changed": "2026-12-28"
+},
+"Coor Service Management": {
+"pct": 0.43,
+"date": "2023-09-05",
+"issuer": "Coor Service Management Holding AB",
+"prev": 0.62,
+"changed": "2026-12-28"
+},
+"Wihlborgs Fastigheter": {
+"pct": 1.68,
+"date": "2023-09-05",
+"issuer": "Wihlborgs Fastigheter AB",
+"prev": 3.01,
+"changed": "2026-12-28"
+},
+"Mendus": {
+"pct": 0.45,
+"date": "2023-09-05",
+"issuer": "Mendus AB (publ)",
+"prev": 0.41,
+"changed": "2026-12-28"
+},
+"Sectra B": {
+"pct": 0.88,
+"date": "2023-09-05",
+"issuer": "SECTRA Aktiebolag",
+"prev": 0.58,
+"changed": "2026-12-28"
+},
+"Maha Energy": {
+"pct": 1.16,
+"date": "2023-09-05",
+"issuer": "MAHA ENERGY AB",
+"prev": 1.98,
+"changed": "2026-12-28"
+},
+"Sagax B": {
+"pct": 0.55,
+"date": "2023-09-04",
+"issuer": "AB Sagax",
+"prev": 2.16,
+"changed": "2026-12-28"
+},
+"Hoist Finance": {
+"pct": 1.33,
+"date": "2023-09-04",
+"issuer": "Hoist Finance AB (publ)",
+"prev": 1.07,
+"changed": "2026-12-28"
+},
+"Toleranzia": {
+"pct": 0.44,
+"date": "2023-09-04",
+"issuer": "Toleranzia AB"
+},
+"Enad Global 7": {
+"pct": 0.2,
+"date": "2023-09-04",
+"issuer": "Enad Global 7 AB (publ)",
+"prev": 0.77,
+"changed": "2026-12-28"
+},
+"Clinical Laserthermia Systems": {
+"pct": 0.1,
+"date": "2023-09-04",
+"issuer": "Clinical Laserthermia Systems AB"
+},
+"W5 Solutions": {
+"pct": 0.19,
+"date": "2023-09-04",
+"issuer": "W5 Solutions AB (publ)",
+"prev": 0.3,
+"changed": "2026-12-28"
+},
+"B3 Consulting": {
+"pct": 0.1,
+"date": "2023-09-04",
+"issuer": "B3 Consulting Group AB (publ)",
+"prev": 0.19,
+"changed": "2026-12-28"
+},
+"Coala-life": {
+"pct": 0.67,
+"date": "2023-09-01",
+"issuer": "Coala-Life Group AB (publ)",
+"prev": 0.2,
+"changed": "2026-12-28"
+},
+"Clas Ohlson B": {
+"pct": 1.86,
+"date": "2023-09-01",
+"issuer": "Clas Ohlson Aktiebolag",
+"prev": 1.45,
+"changed": "2026-12-28"
+},
+"K-fast": {
+"pct": 1.34,
+"date": "2023-08-31",
+"issuer": "K-Fast Holding AB",
+"prev": 0.4,
+"changed": "2026-12-28"
+},
+"NCC B": {
+"pct": 1.29,
+"date": "2023-08-31",
+"issuer": "NCC Aktiebolag",
+"prev": 0.21,
+"changed": "2026-12-28"
+},
+"Swedencare": {
+"pct": 1.16,
+"date": "2023-08-31",
+"issuer": "Swedencare AB (publ)",
+"prev": 1.27,
+"changed": "2026-12-28"
+},
+"Stendörren Fastigheter": {
+"pct": 0.14,
+"date": "2023-08-31",
+"issuer": "Stendörren Fastigheter AB",
+"prev": 0.3,
+"changed": "2026-12-28"
+},
+"Waystream": {
+"pct": 0.37,
+"date": "2023-08-31",
+"issuer": "Waystream Holding AB (publ)"
+},
+"Diamyd Medical": {
+"pct": 0.19,
+"date": "2023-08-30",
+"issuer": "Diamyd Medical Aktiebolag"
+},
+"Atrium Ljungberg B": {
+"pct": 0.98,
+"date": "2023-08-30",
+"issuer": "Atrium Ljungberg AB",
+"prev": 1.18,
+"changed": "2026-12-28"
+},
+"Biotage": {
+"pct": 0.62,
+"date": "2023-08-30",
+"issuer": "Biotage AB"
+},
+"Better Collective A/s": {
+"pct": 0.19,
+"date": "2023-08-30",
+"issuer": "Better Collective A/S",
+"prev": 2.86,
+"changed": "2026-12-28"
+},
+"Collector Bank": {
+"pct": 0.37,
+"date": "2023-08-30",
+"issuer": "Collector Bank AB"
+},
+"Resurs": {
+"pct": 0.56,
+"date": "2023-08-30",
+"issuer": "Resurs Holding AB (publ)",
+"prev": 0.18,
+"changed": "2026-12-28"
+},
+"Alfa Laval": {
+"pct": 1.24,
+"date": "2023-08-30",
+"issuer": "Alfa Laval AB",
+"prev": 0.9,
+"changed": "2026-12-28"
+},
+"Synsam": {
+"pct": 0.98,
+"date": "2023-08-30",
+"issuer": "Synsam AB (publ)",
+"prev": 0.62,
+"changed": "2026-12-28"
+},
+"Kebni": {
+"pct": 0.25,
+"date": "2023-08-30",
+"issuer": "KebNi AB (publ)"
+},
+"Transtema": {
+"pct": 0.3,
+"date": "2023-08-29",
+"issuer": "Transtema Group AB"
+},
+"Ferroamp": {
+"pct": 0.35,
+"date": "2023-08-29",
+"issuer": "Ferroamp AB (publ)"
+},
+"Lifco B": {
+"pct": 0.68,
+"date": "2023-08-29",
+"issuer": "Lifco AB (publ)",
+"prev": 3.5,
+"changed": "2026-12-28"
+},
+"Eolus Vind": {
+"pct": 0.76,
+"date": "2023-08-28",
+"issuer": "EOLUS VIND AB",
+"prev": 0.2,
+"changed": "2026-12-28"
+},
+"Cortus Energy": {
+"pct": 1.18,
+"date": "2023-08-28",
+"issuer": "Cortus Energy AB",
+"prev": 0.1,
+"changed": "2026-12-28"
+},
+"Diös Fastigheter": {
+"pct": 0.88,
+"date": "2023-08-28",
+"issuer": "Diös Fastigheter AB",
+"prev": 0.94,
+"changed": "2026-12-28"
+},
+"Storytel B": {
+"pct": 2.49,
+"date": "2023-08-28",
+"issuer": "Storytel AB (publ)",
+"prev": 3.03,
+"changed": "2026-12-28"
+},
+"Boozt": {
+"pct": 3.03,
+"date": "2023-08-25",
+"issuer": "Boozt AB",
+"prev": 1.0,
+"changed": "2026-12-28"
+},
+"EQT": {
+"pct": 1.01,
+"date": "2023-08-25",
+"issuer": "EQT AB",
+"prev": 3.07,
+"changed": "2026-12-28"
+},
+"Midsummer": {
+"pct": 0.48,
+"date": "2023-08-25",
+"issuer": "Midsummer AB"
+},
+"Expres2ion Biotech": {
+"pct": 0.91,
+"date": "2023-08-25",
+"issuer": "Expres2ion Biotech Holding AB"
+},
+"Investmentaktiebolaget Latour": {
+"pct": 0.39,
+"date": "2023-08-24",
+"issuer": "Investmentaktiebolaget Latour",
+"prev": 0.1,
+"changed": "2026-12-28"
+},
+"Rls Global": {
+"pct": 0.23,
+"date": "2023-08-23",
+"issuer": "RLS Global AB"
+},
+"Quickbit Eu": {
+"pct": 0.61,
+"date": "2023-08-23",
+"issuer": "Quickbit eu AB (publ)"
+},
+"Note": {
+"pct": 1.09,
+"date": "2023-08-23",
+"issuer": "NOTE AB (publ)",
+"prev": 4.4,
+"changed": "2026-12-28"
+},
+"Aac Clyde Space": {
+"pct": 0.2,
+"date": "2023-08-23",
+"issuer": "AAC Clyde Space AB"
+},
+"Bulten": {
+"pct": 0.38,
+"date": "2023-08-22",
+"issuer": "Bulten AB"
+},
+"Rottneros": {
+"pct": 0.19,
+"date": "2023-08-21",
+"issuer": "Rottneros AB",
+"prev": 0.1,
+"changed": "2026-12-28"
+},
+"Annexin Pharmaceuticals": {
+"pct": 0.34,
+"date": "2023-08-18",
+"issuer": "Annexin Pharmaceuticals AB (publ)"
+},
+"Arjo B": {
+"pct": 1.14,
+"date": "2023-08-18",
+"issuer": "Arjo AB (publ)",
+"prev": 0.68,
+"changed": "2026-12-28"
+},
+"Academedia": {
+"pct": 0.38,
+"date": "2023-08-18",
+"issuer": "AcadeMedia AB"
+},
+"Scandinavian Enviro Systems": {
+"pct": 0.59,
+"date": "2023-08-17",
+"issuer": "Scandinavian Enviro Systems AB"
+},
+"Kambi": {
+"pct": 0.46,
+"date": "2023-08-17",
+"issuer": "KAMBI GROUP PLC",
+"prev": 0.58,
+"changed": "2026-12-28"
+},
+"Knowit": {
+"pct": 1.82,
+"date": "2023-08-16",
+"issuer": "Knowit Aktiebolag (publ)",
+"prev": 1.36,
+"changed": "2026-12-28"
+},
+"Soltech Energy Sweden": {
+"pct": 0.85,
+"date": "2023-08-16",
+"issuer": "Soltech Energy Sweden AB (publ)"
+},
+"Fagerhult": {
+"pct": 0.3,
+"date": "2023-08-16",
+"issuer": "Fagerhult Group AB",
+"prev": 1.04,
+"changed": "2026-12-28"
+},
+"Catena": {
+"pct": 1.15,
+"date": "2023-08-15",
+"issuer": "Catena AB",
+"prev": 3.3,
+"changed": "2026-12-28"
+},
+"Precise Biometrics": {
+"pct": 0.2,
+"date": "2023-08-15",
+"issuer": "Precise Biometrics AB"
+},
+"Epiroc B": {
+"pct": 1.05,
+"date": "2023-08-11",
+"issuer": "Epiroc Aktiebolag",
+"prev": 2.11,
+"changed": "2026-12-28"
+},
+"Skistar B": {
+"pct": 1.17,
+"date": "2023-08-11",
+"issuer": "SkiStar Aktiebolag",
+"prev": 0.72,
+"changed": "2026-12-28"
+},
+"Volvo A": {
+"pct": 0.9,
+"date": "2023-08-10",
+"issuer": "Aktiebolaget Volvo",
+"prev": 1.04,
+"changed": "2026-12-28"
+},
+"Cellavision": {
+"pct": 1.63,
+"date": "2023-08-09",
+"issuer": "CellaVision AB",
+"prev": 0.36,
+"changed": "2026-12-28"
+},
+"Mavshack": {
+"pct": 0.18,
+"date": "2023-08-08",
+"issuer": "Mavshack AB (publ)"
+},
+"Humana": {
+"pct": 0.1,
+"date": "2023-08-08",
+"issuer": "Humana AB"
+},
+"Bonesupport": {
+"pct": 0.68,
+"date": "2023-08-07",
+"issuer": "BONESUPPORT HOLDING AB",
+"prev": 3.7,
+"changed": "2026-12-28"
+},
+"Ratos B": {
+"pct": 1.45,
+"date": "2023-08-07",
+"issuer": "Ratos AB",
+"prev": 0.3,
+"changed": "2026-12-28"
+},
+"Sedana Medical": {
+"pct": 1.81,
+"date": "2023-08-07",
+"issuer": "Sedana Medical AB (publ)",
+"prev": 1.29,
+"changed": "2026-12-28"
+},
+"Hufvudstaden A": {
+"pct": 1.17,
+"date": "2023-08-04",
+"issuer": "Hufvudstaden AB",
+"prev": 2.0,
+"changed": "2026-12-28"
+},
+"Corem Property": {
+"pct": 2.2,
+"date": "2023-08-02",
+"issuer": "Corem Property Group AB",
+"prev": 4.68,
+"changed": "2026-12-28"
+},
+"Humble": {
+"pct": 0.51,
+"date": "2023-08-02",
+"issuer": "Humble Group AB"
+},
+"Svolder": {
+"pct": 0.58,
+"date": "2023-07-28",
+"issuer": "Svolder Aktiebolag",
+"prev": 2.05,
+"changed": "2026-12-28"
+},
+"Polyplank": {
+"pct": 0.14,
+"date": "2023-07-28",
+"issuer": "PolyPlank Aktiebolag (publ)",
+"prev": 0.2,
+"changed": "2026-12-28"
+},
+"Biogaia": {
+"pct": 0.6,
+"date": "2023-07-21",
+"issuer": "BioGaia AB",
+"prev": 0.59,
+"changed": "2026-12-28"
+},
+"Aq": {
+"pct": 0.41,
+"date": "2023-07-20",
+"issuer": "AQ Group AB",
+"prev": 0.61,
+"changed": "2026-12-28"
+},
+"Anoto": {
+"pct": 0.44,
+"date": "2023-07-19",
+"issuer": "Anoto Group AB"
+},
+"Munters": {
+"pct": 0.58,
+"date": "2023-07-18",
+"issuer": "Munters Group AB",
+"prev": 7.69,
+"changed": "2026-12-28"
+},
+"Vicore Pharma": {
+"pct": 0.75,
+"date": "2023-07-18",
+"issuer": "Vicore Pharma Holding AB",
+"prev": 6.71,
+"changed": "2026-12-28"
+},
+"Net Insight": {
+"pct": 0.1,
+"date": "2023-07-18",
+"issuer": "Net Insight AB",
+"prev": 0.97,
+"changed": "2026-12-28"
+},
+"Tobii": {
+"pct": 0.58,
+"date": "2023-07-17",
+"issuer": "Tobii AB",
+"prev": 4.13,
 "changed": "2026-12-28"
 },
 "Indutrade": {
-"pct": 1.7,
-"date": "2026-12-14",
+"pct": 1.04,
+"date": "2023-07-14",
 "issuer": "Indutrade Aktiebolag",
-"prev": 1.04,
+"prev": 1.7,
+"changed": "2026-12-28"
+},
+"Dustin": {
+"pct": 0.68,
+"date": "2023-07-14",
+"issuer": "Dustin Group AB",
+"prev": 0.1,
+"changed": "2026-12-28"
+},
+"Enea": {
+"pct": 0.47,
+"date": "2023-07-07",
+"issuer": "Enea Aktiebolag",
+"prev": 0.8,
+"changed": "2026-12-28"
+},
+"Alligator Bioscience": {
+"pct": 0.48,
+"date": "2023-07-05",
+"issuer": "Alligator Bioscience AB",
+"prev": 1.23,
+"changed": "2026-12-28"
+},
+"Vimian": {
+"pct": 0.69,
+"date": "2023-07-05",
+"issuer": "Vimian Group AB",
+"prev": 0.88,
+"changed": "2026-12-09"
+},
+"Azelio": {
+"pct": 1.21,
+"date": "2023-06-29",
+"issuer": "Azelio AB"
+},
+"Fluicell": {
+"pct": 0.19,
+"date": "2023-06-29",
+"issuer": "Fluicell AB"
+},
+"Creades": {
+"pct": 0.48,
+"date": "2023-06-28",
+"issuer": "Creades AB (publ)",
+"prev": 0.2,
+"changed": "2026-12-28"
+},
+"Candles Scandinavia": {
+"pct": 0.38,
+"date": "2023-06-21",
+"issuer": "Candles Scandinavia AB"
+},
+"Arise": {
+"pct": 0.47,
+"date": "2023-06-21",
+"issuer": "Arise AB"
+},
+"Nordic Waterproofing": {
+"pct": 0.39,
+"date": "2023-06-20",
+"issuer": "Nordic Waterproofing Holding AB"
+},
+"Qlife": {
+"pct": 0.1,
+"date": "2023-06-16",
+"issuer": "Qlife Holding AB"
+},
+"Industrivarden C": {
+"pct": 1.07,
+"date": "2023-06-14",
+"issuer": "Aktiebolaget Industrivärden",
+"prev": 2.09,
+"changed": "2026-12-28"
+},
+"Intervacc": {
+"pct": 0.53,
+"date": "2023-06-09",
+"issuer": "Intervacc AB"
+},
+"Lindab International": {
+"pct": 0.48,
+"date": "2023-06-09",
+"issuer": "Lindab International AB",
+"prev": 0.9,
+"changed": "2026-12-28"
+},
+"Aegirbio": {
+"pct": 0.42,
+"date": "2023-06-09",
+"issuer": "AegirBio AB"
+},
+"Ziccum": {
+"pct": 0.19,
+"date": "2023-06-08",
+"issuer": "Ziccum AB"
+},
+"Bravida": {
+"pct": 0.5,
+"date": "2023-06-07",
+"issuer": "Bravida Holding AB",
+"prev": 2.5,
+"changed": "2026-12-28"
+},
+"Pandox B": {
+"pct": 1.36,
+"date": "2023-06-05",
+"issuer": "Pandox Aktiebolag",
+"prev": 0.49,
+"changed": "2026-12-28"
+},
+"Abliva": {
+"pct": 0.28,
+"date": "2023-05-31",
+"issuer": "Abliva AB"
+},
+"Immunovia": {
+"pct": 0.37,
+"date": "2023-05-31",
+"issuer": "Immunovia AB (publ)",
+"prev": 1.08,
+"changed": "2026-12-28"
+},
+"Alm Equity": {
+"pct": 0.83,
+"date": "2023-05-30",
+"issuer": "ALM EQUITY AB"
+},
+"Sintercast": {
+"pct": 0.19,
+"date": "2023-05-30",
+"issuer": "SinterCast Aktiebolag"
+},
+"Minesto": {
+"pct": 0.2,
+"date": "2023-05-30",
+"issuer": "Minesto AB",
+"prev": 5.13,
+"changed": "2026-12-28"
+},
+"Addvise": {
+"pct": 0.19,
+"date": "2023-05-29",
+"issuer": "ADDvise Group AB (publ)"
+},
+"Investment Öresund": {
+"pct": 0.1,
+"date": "2023-05-26",
+"issuer": "Investment AB Öresund",
+"prev": 0.55,
+"changed": "2026-12-28"
+},
+"Realfiction": {
+"pct": 0.38,
+"date": "2023-05-25",
+"issuer": "Realfiction Holding AB",
+"prev": 0.19,
+"changed": "2026-12-28"
+},
+"Oscar Properties": {
+"pct": 0.75,
+"date": "2023-05-16",
+"issuer": "Oscar Properties Holding AB",
+"prev": 0.24,
+"changed": "2026-12-28"
+},
+"Ctt Systems": {
+"pct": 0.19,
+"date": "2023-05-15",
+"issuer": "CTT Systems AB"
+},
+"Gomspace": {
+"pct": 0.1,
+"date": "2023-05-12",
+"issuer": "GomSpace Group AB",
+"prev": 0.98,
+"changed": "2026-12-28"
+},
+"Impact Coatings": {
+"pct": 0.33,
+"date": "2023-05-11",
+"issuer": "Impact Coatings AB (publ)",
+"prev": 0.19,
 "changed": "2026-12-28"
 },
 "Implantica Ag": {
@@ -22142,777 +22540,109 @@
 "prev": 0.2,
 "changed": "2026-12-16"
 },
-"Clavister": {
-"pct": 0.49,
-"date": "2026-12-15",
-"issuer": "Clavister AB",
-"prev": 0.1,
-"changed": "2026-12-28"
-},
-"Sprint Bioscience": {
+"Distit": {
 "pct": 0.12,
-"date": "2026-12-14",
-"issuer": "Sprint Bioscience AB",
-"prev": 0.1,
-"changed": "2026-12-28"
+"date": "2023-05-04",
+"issuer": "DistIT AB"
+},
+"Alcadon": {
+"pct": 0.1,
+"date": "2023-05-04",
+"issuer": "Alcadon Group AB"
 },
 "Np3 Fastigheter": {
-"pct": 0.42,
-"date": "2026-10-16",
+"pct": 0.3,
+"date": "2023-05-03",
 "issuer": "NP3 Fastigheter AB",
-"prev": 0.3,
+"prev": 0.42,
 "changed": "2026-12-28"
 },
-"Apotea": {
-"pct": 2.81,
-"date": "2026-12-14",
-"issuer": "Apotea AB (publ)"
+"Enzymatica": {
+"pct": 0.19,
+"date": "2023-05-03",
+"issuer": "Enzymatica AB (publ)"
 },
-"Nelly": {
-"pct": 0.49,
-"date": "2026-12-14",
-"issuer": "Nelly Group AB (publ)",
-"prev": 0.19,
-"changed": "2026-12-28"
-},
-"Meren Energy": {
-"pct": 1.06,
-"date": "2026-12-14",
-"issuer": "Meren Energy Inc."
-},
-"G5 Entertainment": {
-"pct": 0.49,
-"date": "2026-12-01",
-"issuer": "G5 Entertainment AB (publ)",
-"prev": 1.49,
-"changed": "2026-12-28"
-},
-"Rusta": {
-"pct": 0.3,
-"date": "2026-11-06",
-"issuer": "Rusta AB (publ)"
-},
-"Trelleborg B": {
-"pct": 1.07,
-"date": "2026-12-14",
-"issuer": "Trelleborg AB",
-"prev": 2.45,
-"changed": "2026-12-28"
-},
-"Byggmax": {
-"pct": 0.44,
-"date": "2026-12-14",
-"issuer": "Byggmax Group AB",
-"prev": 2.33,
-"changed": "2026-12-28"
-},
-"L E Lundbergföretagen": {
-"pct": 0.4,
-"date": "2026-12-11",
-"issuer": "L E Lundbergföretagen Aktiebolag (publ)"
-},
-"Attendo": {
-"pct": 0.38,
-"date": "2026-12-11",
-"issuer": "Attendo AB (publ)",
-"prev": 1.14,
-"changed": "2026-12-28"
-},
-"Norion Bank": {
-"pct": 0.29,
-"date": "2026-12-10",
-"issuer": "Norion Bank AB"
-},
-"Svedbergs": {
-"pct": 0.21,
-"date": "2026-12-04",
-"issuer": "Svedbergs Group AB"
-},
-"Alvotech": {
-"pct": 1.95,
-"date": "2026-12-10",
-"issuer": "ALVOTECH"
-},
-"Hexpol B": {
-"pct": 0.11,
-"date": "2026-10-26",
-"issuer": "HEXPOL AB",
-"prev": 1.16,
-"changed": "2026-12-28"
-},
-"Sveafastigheter": {
-"pct": 2.13,
-"date": "2026-12-09",
-"issuer": "Sveafastigheter AB (publ)"
-},
-"C-rad": {
-"pct": 0.1,
-"date": "2026-12-09",
-"issuer": "C-Rad AB"
-},
-"Vimian": {
+"Bure Equity": {
 "pct": 0.69,
-"date": "2026-10-23",
-"issuer": "Vimian Group AB",
-"prev": 0.88,
-"changed": "2026-12-09"
-},
-"Ncab": {
-"pct": 0.3,
-"date": "2026-12-08",
-"issuer": "NCAB Group AB (publ)",
-"prev": 0.57,
-"changed": "2026-12-28"
-},
-"Vbg": {
-"pct": 0.99,
-"date": "2026-12-08",
-"issuer": "VBG GROUP AB (publ)"
-},
-"Mycronic": {
-"pct": 0.84,
-"date": "2026-12-08",
-"issuer": "Mycronic AB (publ)",
-"prev": 0.64,
-"changed": "2026-12-28"
-},
-"Ossdsign": {
-"pct": 0.69,
-"date": "2026-12-07",
-"issuer": "OssDsign AB"
-},
-"Atlas Copco A": {
-"pct": 0.7,
-"date": "2026-11-16",
-"issuer": "Atlas Copco Aktiebolag",
-"prev": 0.9,
-"changed": "2026-12-28"
-},
-"Viaplay B": {
-"pct": 0.21,
-"date": "2026-11-24",
-"issuer": "Viaplay Group AB (publ)",
-"prev": 11.88,
-"changed": "2026-12-28"
-},
-"Axfood": {
-"pct": 3.62,
-"date": "2026-11-18",
-"issuer": "Axfood AB",
-"prev": 1.85,
-"changed": "2026-12-28"
-},
-"Sectra B": {
-"pct": 0.58,
-"date": "2026-09-28",
-"issuer": "SECTRA Aktiebolag",
-"prev": 0.88,
-"changed": "2026-12-28"
-},
-"Investor B": {
-"pct": 0.15,
-"date": "2026-01-02",
-"issuer": "Investor Aktiebolag",
-"prev": 0.1,
-"changed": "2026-12-28"
-},
-"Xbrane Biopharma": {
-"pct": 0.1,
-"date": "2026-12-07",
-"issuer": "Xbrane Biopharma AB",
-"prev": 1.14,
-"changed": "2026-12-28"
-},
-"Industrivarden C": {
-"pct": 2.09,
-"date": "2026-12-03",
-"issuer": "Aktiebolaget Industrivärden",
-"prev": 1.07,
-"changed": "2026-12-28"
-},
-"Ppi Public Property Invest": {
-"pct": 0.69,
-"date": "2026-12-04",
-"issuer": "PPI Public Property Invest AB (publ)"
-},
-"Pierce": {
-"pct": 0.49,
-"date": "2026-12-04",
-"issuer": "Pierce Group AB (publ)"
-},
-"Eolus Vind": {
-"pct": 0.2,
-"date": "2026-12-04",
-"issuer": "EOLUS VIND AB",
-"prev": 0.76,
-"changed": "2026-12-28"
-},
-"Saniona": {
-"pct": 0.34,
-"date": "2026-11-24",
-"issuer": "Saniona AB",
-"prev": 0.83,
-"changed": "2026-12-28"
-},
-"Medicover B": {
-"pct": 0.4,
-"date": "2026-12-04",
-"issuer": "Medicover AB",
-"prev": 0.21,
-"changed": "2026-12-28"
-},
-"Tången Industrikapital": {
-"pct": 0.15,
-"date": "2026-12-04",
-"issuer": "Tången Industrikapital AB (publ)"
-},
-"Rejlers": {
-"pct": 2.03,
-"date": "2026-12-03",
-"issuer": "Rejlers AB (publ)",
-"prev": 0.1,
-"changed": "2026-12-28"
-},
-"Gränges": {
-"pct": 0.4,
-"date": "2026-12-03",
-"issuer": "Gränges AB",
-"prev": 0.89,
-"changed": "2026-12-28"
-},
-"Coor Service Management": {
-"pct": 0.62,
-"date": "2026-12-03",
-"issuer": "Coor Service Management Holding AB",
-"prev": 0.43,
-"changed": "2026-12-28"
-},
-"Silex Microsystems": {
-"pct": 0.21,
-"date": "2026-11-16",
-"issuer": "Silex Microsystems AB"
-},
-"Diös Fastigheter": {
-"pct": 0.94,
-"date": "2026-12-01",
-"issuer": "Diös Fastigheter AB",
-"prev": 0.88,
-"changed": "2026-12-28"
-},
-"Kambi": {
-"pct": 0.58,
-"date": "2026-12-02",
-"issuer": "KAMBI GROUP PLC",
-"prev": 0.46,
-"changed": "2026-12-28"
-},
-"Egetis Therapeutics": {
-"pct": 0.19,
-"date": "2026-11-24",
-"issuer": "Egetis Therapeutics AB (publ)",
-"prev": 0.79,
-"changed": "2026-12-28"
-},
-"Clas Ohlson B": {
-"pct": 1.45,
-"date": "2026-12-02",
-"issuer": "Clas Ohlson Aktiebolag",
-"prev": 1.86,
-"changed": "2026-12-28"
-},
-"AFRY": {
-"pct": 0.49,
-"date": "2026-12-02",
-"issuer": "AFRY AB",
-"prev": 0.19,
-"changed": "2026-12-28"
-},
-"B3 Consulting": {
-"pct": 0.19,
-"date": "2026-12-01",
-"issuer": "B3 Consulting Group AB (publ)",
-"prev": 0.1,
-"changed": "2026-12-28"
-},
-"Aac Clyde Space": {
-"pct": 0.2,
-"date": "2026-11-25",
-"issuer": "AAC Clyde Space AB"
-},
-"Bufab": {
-"pct": 0.72,
-"date": "2026-12-01",
-"issuer": "Bufab AB (publ)",
-"prev": 0.36,
-"changed": "2026-12-28"
-},
-"Nordrest": {
-"pct": 0.19,
-"date": "2026-11-30",
-"issuer": "Nordrest Holding AB"
-},
-"Ratos B": {
-"pct": 0.3,
-"date": "2026-06-02",
-"issuer": "Ratos AB",
-"prev": 1.45,
-"changed": "2026-12-28"
-},
-"BioArctic B": {
-"pct": 1.48,
-"date": "2026-11-26",
-"issuer": "BioArctic AB",
-"prev": 2.25,
-"changed": "2026-12-28"
-},
-"Senzime ( .)": {
-"pct": 0.2,
-"date": "2026-10-07",
-"issuer": "Senzime AB (publ.)"
-},
-"Enity": {
-"pct": 1.72,
-"date": "2026-11-27",
-"issuer": "Enity Holding AB (publ)"
-},
-"Loomis": {
-"pct": 0.83,
-"date": "2026-11-06",
-"issuer": "Loomis AB",
-"prev": 2.15,
-"changed": "2026-12-28"
-},
-"Aq": {
-"pct": 0.61,
-"date": "2026-11-26",
-"issuer": "AQ Group AB",
-"prev": 0.41,
-"changed": "2026-12-28"
-},
-"Alimak": {
-"pct": 1.01,
-"date": "2026-11-20",
-"issuer": "Alimak Group AB (publ)",
-"prev": 0.1,
-"changed": "2026-12-28"
-},
-"Oem International": {
-"pct": 0.11,
-"date": "2026-11-25",
-"issuer": "OEM International Aktiebolag"
-},
-"Net Insight": {
-"pct": 0.97,
-"date": "2026-11-25",
-"issuer": "Net Insight AB",
-"prev": 0.1,
-"changed": "2026-12-28"
-},
-"Investment Öresund": {
-"pct": 0.55,
-"date": "2026-11-24",
-"issuer": "Investment AB Öresund",
-"prev": 0.1,
-"changed": "2026-12-28"
-},
-"Nederman": {
-"pct": 0.39,
-"date": "2026-11-20",
-"issuer": "Nederman Holding Aktiebolag",
-"prev": 0.15,
-"changed": "2026-12-28"
-},
-"Synsam": {
-"pct": 0.62,
-"date": "2026-08-28",
-"issuer": "Synsam AB (publ)",
-"prev": 0.98,
-"changed": "2026-12-28"
-},
-"K2a Knaust & Andersson Fastigheter": {
-"pct": 0.1,
-"date": "2026-11-20",
-"issuer": "K2A Knaust & Andersson Fastigheter AB (publ)"
-},
-"Bhg": {
-"pct": 0.69,
-"date": "2026-11-20",
-"issuer": "BHG Group AB",
-"prev": 5.11,
-"changed": "2026-12-28"
-},
-"Lindab International": {
-"pct": 0.9,
-"date": "2026-11-20",
-"issuer": "Lindab International AB",
-"prev": 0.48,
-"changed": "2026-12-28"
-},
-"K-fast": {
-"pct": 0.4,
-"date": "2026-03-23",
-"issuer": "K-Fast Holding AB",
-"prev": 1.34,
-"changed": "2026-12-28"
-},
-"Nanexa": {
-"pct": 0.55,
-"date": "2026-11-17",
-"issuer": "Nanexa AB",
-"prev": 0.47,
-"changed": "2026-12-28"
-},
-"Electrolux Professional B": {
-"pct": 0.92,
-"date": "2026-11-17",
-"issuer": "Electrolux Professional AB (publ)",
-"prev": 2.03,
-"changed": "2026-12-28"
-},
-"Mendus": {
-"pct": 0.41,
-"date": "2026-11-17",
-"issuer": "Mendus AB (publ)",
-"prev": 0.45,
-"changed": "2026-12-28"
-},
-"Vef": {
-"pct": 0.4,
-"date": "2026-11-16",
-"issuer": "VEF AB (publ)"
-},
-"Medivir": {
-"pct": 1.0,
-"date": "2026-11-13",
-"issuer": "Medivir Aktiebolag",
-"prev": 0.19,
-"changed": "2026-12-28"
-},
-"Pandox B": {
-"pct": 0.49,
-"date": "2026-03-04",
-"issuer": "Pandox Aktiebolag",
-"prev": 1.36,
-"changed": "2026-12-28"
-},
-"Rottneros": {
-"pct": 0.1,
-"date": "2026-11-06",
-"issuer": "Rottneros AB",
-"prev": 0.19,
-"changed": "2026-12-28"
-},
-"Verve Media": {
-"pct": 0.39,
-"date": "2026-11-04",
-"issuer": "Verve Group Media SE"
-},
-"Garo": {
-"pct": 0.78,
-"date": "2026-10-22",
-"issuer": "GARO Aktiebolag",
-"prev": 0.69,
-"changed": "2026-12-28"
-},
-"Stockwik": {
-"pct": 0.1,
-"date": "2026-10-22",
-"issuer": "Stockwik AB (publ)"
-},
-"Ascelia Pharma": {
-"pct": 0.43,
-"date": "2026-07-02",
-"issuer": "Ascelia Pharma AB"
-},
-"Axvik": {
-"pct": 0.19,
-"date": "2026-10-13",
-"issuer": "Axvik Group AB"
-},
-"Peab B": {
-"pct": 0.11,
-"date": "2020-04-13",
-"issuer": "Peab AB",
-"prev": 1.59,
-"changed": "2026-12-28"
-},
-"Nordic Iron Ore": {
-"pct": 0.31,
-"date": "2026-10-02",
-"issuer": "Nordic Iron Ore AB"
-},
-"Inq": {
-"pct": 0.13,
-"date": "2026-09-18",
-"issuer": "INQ Group AB (publ)"
-},
-"Investmentaktiebolaget Latour": {
-"pct": 0.1,
-"date": "2026-07-13",
-"issuer": "Investmentaktiebolaget Latour",
-"prev": 0.39,
-"changed": "2026-12-28"
-},
-"Cell Impact": {
-"pct": 0.1,
-"date": "2026-09-09",
-"issuer": "Cell Impact AB (publ)",
-"prev": 1.36,
-"changed": "2026-12-28"
-},
-"Hexicon": {
-"pct": 0.28,
-"date": "2025-09-26",
-"issuer": "HEXICON AB",
-"prev": 0.2,
-"changed": "2026-12-28"
-},
-"Dustin": {
-"pct": 0.1,
-"date": "2024-03-05",
-"issuer": "Dustin Group AB",
-"prev": 0.68,
-"changed": "2026-12-28"
-},
-"Fastpartner": {
-"pct": 0.1,
-"date": "2026-07-06",
-"issuer": "Fastpartner AB"
-},
-"Actic": {
-"pct": 0.39,
-"date": "2026-07-14",
-"issuer": "Actic Group AB"
-},
-"Bergman & Beving": {
-"pct": 0.33,
-"date": "2026-08-24",
-"issuer": "Bergman & Beving Aktiebolag",
-"prev": 0.46,
-"changed": "2026-12-28"
-},
-"Impact Coatings": {
-"pct": 0.19,
-"date": "2026-06-05",
-"issuer": "Impact Coatings AB (publ)",
-"prev": 0.33,
-"changed": "2026-12-28"
-},
-"Realfiction": {
-"pct": 0.19,
-"date": "2021-02-26",
-"issuer": "Realfiction Holding AB",
-"prev": 0.38,
-"changed": "2026-12-28"
-},
-"Ica Gruppen": {
-"pct": 0.55,
-"date": "2021-02-08",
-"issuer": "ICA Gruppen Aktiebolag",
-"prev": 2.7,
-"changed": "2026-12-28"
-},
-"Botnia Gold": {
-"pct": 0.19,
-"date": "2026-07-17",
-"issuer": "Botnia Gold AB"
-},
-"Kindred": {
-"pct": 0.3,
-"date": "2021-09-24",
-"issuer": "KINDRED GROUP PLC",
-"prev": 1.37,
-"changed": "2026-12-28"
-},
-"Saltx Technology": {
-"pct": 0.2,
-"date": "2026-03-23",
-"issuer": "SaltX Technology Holding AB (publ)",
-"prev": 0.39,
-"changed": "2026-12-28"
-},
-"Fingerprint Cards": {
-"pct": 0.51,
-"date": "2023-11-24",
-"issuer": "Fingerprint Cards AB",
-"prev": 6.71,
-"changed": "2026-12-28"
-},
-"Kjell": {
-"pct": 0.1,
-"date": "2026-06-01",
-"issuer": "Kjell Group AB (publ)"
-},
-"Irisity": {
-"pct": 0.1,
-"date": "2021-01-21",
-"issuer": "Irisity AB (publ)",
-"prev": 0.57,
-"changed": "2026-12-28"
-},
-"Intellego Technologies": {
-"pct": 0.99,
-"date": "2026-05-01",
-"issuer": "Intellego Technologies AB",
-"prev": 0.41,
-"changed": "2026-12-28"
-},
-"Serstech": {
-"pct": 0.11,
-"date": "2026-02-25",
-"issuer": "Serstech AB"
-},
-"ABB": {
-"pct": 0.11,
-"date": "2025-03-25",
-"issuer": "ABB Ltd"
-},
-"Prostalund": {
-"pct": 0.12,
-"date": "2021-03-10",
-"issuer": "ProstaLund AB"
-},
-"Cdon": {
-"pct": 0.19,
-"date": "2021-03-16",
-"issuer": "CDON AB",
-"prev": 0.99,
-"changed": "2026-12-28"
-},
-"Polyplank": {
-"pct": 0.2,
-"date": "2024-03-18",
-"issuer": "PolyPlank Aktiebolag (publ)",
-"prev": 0.14,
-"changed": "2026-12-28"
-},
-"Kancera": {
-"pct": 0.19,
-"date": "2021-03-03",
-"issuer": "Kancera AB",
-"prev": 0.33,
-"changed": "2026-12-28"
-},
-"Cortus Energy": {
-"pct": 0.1,
-"date": "2024-06-04",
-"issuer": "Cortus Energy AB",
-"prev": 1.18,
-"changed": "2026-12-28"
-},
-"Q-linea": {
-"pct": 0.1,
-"date": "2026-01-30",
-"issuer": "Q-linea AB",
-"prev": 0.22,
-"changed": "2026-12-28"
-},
-"Coala-life": {
-"pct": 0.2,
-"date": "2024-03-15",
-"issuer": "Coala-Life Group AB (publ)",
-"prev": 0.67,
-"changed": "2026-12-28"
-},
-"Sas": {
-"pct": 0.19,
-"date": "2020-09-16",
-"issuer": "SAS AB",
-"prev": 5.85,
-"changed": "2026-12-28"
-},
-"Moberg Pharma": {
-"pct": 0.83,
-"date": "2019-12-19",
-"issuer": "Moberg Pharma AB (publ)",
-"prev": 1.06,
-"changed": "2026-12-28"
-},
-"Tethys Oil": {
-"pct": 0.12,
-"date": "2021-02-11",
-"issuer": "Tethys Oil AB",
-"prev": 0.68,
-"changed": "2026-12-28"
-},
-"Swedol": {
-"pct": 0.19,
-"date": "2020-03-27",
-"issuer": "Swedol AB (publ)"
-},
-"Oscar Properties": {
-"pct": 0.24,
-"date": "2024-08-12",
-"issuer": "Oscar Properties Holding AB",
-"prev": 0.75,
-"changed": "2026-12-28"
-},
-"Fortnox": {
-"pct": 0.2,
-"date": "2021-05-10",
-"issuer": "Fortnox Aktiebolag",
-"prev": 3.24,
-"changed": "2026-12-28"
-},
-"Nobina": {
-"pct": 0.21,
-"date": "2020-04-08",
-"issuer": "Nobina AB",
-"prev": 0.33,
-"changed": "2026-12-28"
-},
-"Evolution Services Sweden": {
-"pct": 0.1,
-"date": "2020-03-24",
-"issuer": "Evolution Services Sweden AB"
-},
-"Recipharm": {
-"pct": 0.17,
-"date": "2020-03-18",
-"issuer": "Recipharm AB",
-"prev": 0.37,
-"changed": "2026-12-28"
-},
-"Klövern": {
-"pct": 0.18,
-"date": "2020-12-17",
-"issuer": "Klövern AB",
+"date": "2023-04-28",
+"issuer": "Bure Equity AB",
 "prev": 0.52,
 "changed": "2026-12-28"
 },
-"Sensys Gatso": {
+"Stora Enso R": {
 "pct": 0.1,
-"date": "2021-03-19",
-"issuer": "Sensys Gatso Group AB",
-"prev": 0.23,
+"date": "2023-04-27",
+"issuer": "Stora Enso ser. R",
+"prev": 0.17,
 "changed": "2026-12-28"
 },
-"Resurs": {
-"pct": 0.18,
-"date": "2020-04-30",
-"issuer": "Resurs Holding AB (publ)",
-"prev": 0.56,
+"Cdon": {
+"pct": 0.99,
+"date": "2023-04-25",
+"issuer": "CDON AB",
+"prev": 0.19,
 "changed": "2026-12-28"
 },
-"Catena Media P.l.c": {
-"pct": 0.52,
-"date": "2020-08-20",
-"issuer": "CATENA MEDIA P.L.C",
-"prev": 1.86,
+"Fasadgruppen": {
+"pct": 0.21,
+"date": "2023-04-25",
+"issuer": "Fasadgruppen Group AB (publ)",
+"prev": 1.11,
 "changed": "2026-12-28"
 },
-"Strax": {
-"pct": 0.24,
-"date": "2025-04-09",
-"issuer": "Strax AB",
-"prev": 0.2,
+"Ovzon": {
+"pct": 0.29,
+"date": "2023-04-17",
+"issuer": "Ovzon AB (publ)",
+"prev": 1.48,
 "changed": "2026-12-28"
 },
-"Haldex": {
-"pct": 0.2,
-"date": "2020-01-03",
-"issuer": "Haldex Aktiebolag",
-"prev": 0.95,
+"Artificial Solutions International": {
+"pct": 0.1,
+"date": "2023-04-14",
+"issuer": "Artificial Solutions International AB"
+},
+"Goodbye Kansas": {
+"pct": 0.1,
+"date": "2023-04-06",
+"issuer": "Goodbye Kansas Group AB"
+},
+"Balco": {
+"pct": 0.29,
+"date": "2023-04-03",
+"issuer": "Balco Group AB"
+},
+"Infant Bacterial Therapeutics": {
+"pct": 0.19,
+"date": "2023-04-03",
+"issuer": "Infant Bacterial Therapeutics AB"
+},
+"Acconeer": {
+"pct": 0.46,
+"date": "2023-03-29",
+"issuer": "Acconeer AB",
+"prev": 0.6,
+"changed": "2026-12-28"
+},
+"Invisio": {
+"pct": 0.37,
+"date": "2023-03-22",
+"issuer": "INVISIO AB",
+"prev": 6.2,
+"changed": "2026-12-28"
+},
+"Bioinvent International": {
+"pct": 0.29,
+"date": "2023-03-20",
+"issuer": "BioInvent International Aktiebolag",
+"prev": 3.23,
+"changed": "2026-12-28"
+},
+"Medicover B": {
+"pct": 0.21,
+"date": "2023-03-16",
+"issuer": "Medicover AB",
+"prev": 0.4,
 "changed": "2026-12-28"
 },
 "Nordea": {
@@ -22920,11 +22650,675 @@
 "date": "2023-03-16",
 "issuer": "Nordea Bank Abp"
 },
+"Integrum": {
+"pct": 0.19,
+"date": "2023-03-16",
+"issuer": "Integrum AB"
+},
+"Addnode": {
+"pct": 0.36,
+"date": "2023-02-15",
+"issuer": "Addnode Group Aktiebolag (publ)",
+"prev": 2.49,
+"changed": "2026-12-28"
+},
+"Meko": {
+"pct": 0.68,
+"date": "2023-02-03",
+"issuer": "MEKO AB",
+"prev": 2.22,
+"changed": "2026-12-28"
+},
+"Axichem": {
+"pct": 0.19,
+"date": "2023-02-03",
+"issuer": "aXichem AB (publ)"
+},
+"Africa Oil Corp": {
+"pct": 0.1,
+"date": "2023-02-02",
+"issuer": "Africa Oil Corp."
+},
+"Isofol Medical": {
+"pct": 0.19,
+"date": "2023-01-31",
+"issuer": "Isofol Medical AB (publ)"
+},
+"Viking Supply Ships": {
+"pct": 0.29,
+"date": "2023-01-09",
+"issuer": "Viking Supply Ships AB"
+},
+"Electrolux Professional B": {
+"pct": 2.03,
+"date": "2023-01-03",
+"issuer": "Electrolux Professional AB (publ)",
+"prev": 0.92,
+"changed": "2026-12-28"
+},
+"Boule Diagnostics": {
+"pct": 0.11,
+"date": "2023-01-02",
+"issuer": "Boule Diagnostics AB",
+"prev": 2.46,
+"changed": "2026-12-28"
+},
+"Nextcell Pharma": {
+"pct": 0.19,
+"date": "2023-01-02",
+"issuer": "NextCell Pharma AB"
+},
+"Orexo": {
+"pct": 3.2,
+"date": "2022-12-29",
+"issuer": "Orexo AB",
+"prev": 0.24,
+"changed": "2026-12-28"
+},
+"Investor B": {
+"pct": 0.1,
+"date": "2022-12-14",
+"issuer": "Investor Aktiebolag",
+"prev": 0.15,
+"changed": "2026-12-28"
+},
+"I-tech": {
+"pct": 0.19,
+"date": "2022-12-12",
+"issuer": "I-Tech AB"
+},
+"Zinzino": {
+"pct": 0.19,
+"date": "2022-12-12",
+"issuer": "ZinZino Holding AB",
+"prev": 1.28,
+"changed": "2026-12-28"
+},
+"Hexicon": {
+"pct": 0.2,
+"date": "2022-12-07",
+"issuer": "HEXICON AB",
+"prev": 0.28,
+"changed": "2026-12-28"
+},
+"Bambuser": {
+"pct": 0.43,
+"date": "2022-12-06",
+"issuer": "Bambuser AB"
+},
+"Kancera": {
+"pct": 0.33,
+"date": "2022-12-06",
+"issuer": "Kancera AB",
+"prev": 0.19,
+"changed": "2026-12-28"
+},
+"Be": {
+"pct": 0.4,
+"date": "2022-12-06",
+"issuer": "BE Group AB (publ)"
+},
+"Vivesto": {
+"pct": 0.49,
+"date": "2022-12-02",
+"issuer": "Vivesto AB"
+},
+"Veg Of Lund": {
+"pct": 0.38,
+"date": "2022-12-01",
+"issuer": "Veg of Lund AB (publ)"
+},
+"Combigene": {
+"pct": 0.19,
+"date": "2022-12-01",
+"issuer": "CombiGene AB"
+},
+"Desenio": {
+"pct": 0.28,
+"date": "2022-11-16",
+"issuer": "Desenio Group AB (publ)"
+},
+"2curex": {
+"pct": 0.19,
+"date": "2022-11-15",
+"issuer": "2cureX AB"
+},
+"Hitech & Development Wireless Sweden": {
+"pct": 0.28,
+"date": "2022-11-10",
+"issuer": "Hitech & Development Wireless Sweden Holding AB (publ)"
+},
+"Bactiguard": {
+"pct": 0.35,
+"date": "2022-11-10",
+"issuer": "Bactiguard Holding AB"
+},
+"Brighter": {
+"pct": 0.37,
+"date": "2022-11-09",
+"issuer": "Brighter AB (publ)"
+},
+"I.a.r. Systems": {
+"pct": 0.19,
+"date": "2022-10-28",
+"issuer": "I.A.R. Systems Group AB"
+},
+"Concordia Maritime": {
+"pct": 0.19,
+"date": "2022-10-26",
+"issuer": "Concordia Maritime Aktiebolag"
+},
+"Irisity": {
+"pct": 0.57,
+"date": "2022-09-26",
+"issuer": "Irisity AB (publ)",
+"prev": 0.1,
+"changed": "2026-12-28"
+},
+"Lime Technologies": {
+"pct": 0.29,
+"date": "2022-09-23",
+"issuer": "Lime Technologies AB (publ)",
+"prev": 0.99,
+"changed": "2026-12-28"
+},
+"Tf Bank": {
+"pct": 0.19,
+"date": "2022-09-20",
+"issuer": "TF Bank AB"
+},
+"Polygiene": {
+"pct": 0.29,
+"date": "2022-09-12",
+"issuer": "Polygiene Group AB"
+},
+"Zignsec": {
+"pct": 0.15,
+"date": "2022-08-31",
+"issuer": "ZignSec AB"
+},
+"Isr Immune System Regulation": {
+"pct": 0.43,
+"date": "2022-08-29",
+"issuer": "ISR Immune System Regulation Holding AB (publ)"
+},
+"Acuvi": {
+"pct": 0.28,
+"date": "2022-08-18",
+"issuer": "Acuvi AB"
+},
+"Karolinska Development": {
+"pct": 0.36,
+"date": "2022-08-16",
+"issuer": "Karolinska Development AB"
+},
+"Arcane Crypto": {
+"pct": 0.39,
+"date": "2022-08-02",
+"issuer": "Arcane Crypto AB"
+},
+"Awardit": {
+"pct": 0.29,
+"date": "2022-07-20",
+"issuer": "Awardit AB (publ)"
+},
+"Lyko": {
+"pct": 0.19,
+"date": "2022-07-14",
+"issuer": "Lyko Group AB (publ)"
+},
+"Ortivus": {
+"pct": 0.19,
+"date": "2022-07-08",
+"issuer": "Ortivus Aktiebolag"
+},
+"Episurf Medical": {
+"pct": 0.48,
+"date": "2022-07-01",
+"issuer": "Episurf Medical AB"
+},
+"Zordix": {
+"pct": 0.19,
+"date": "2022-07-01",
+"issuer": "Zordix AB (publ)"
+},
+"Gapwaves": {
+"pct": 0.29,
+"date": "2022-06-30",
+"issuer": "Gapwaves AB",
+"prev": 0.6,
+"changed": "2026-12-28"
+},
+"Spectrumone": {
+"pct": 0.19,
+"date": "2022-06-20",
+"issuer": "Spectrumone AB (publ)"
+},
+"Gaming Corps": {
+"pct": 0.18,
+"date": "2022-06-02",
+"issuer": "Gaming Corps AB"
+},
+"Bio-works Technologies": {
+"pct": 0.1,
+"date": "2022-05-24",
+"issuer": "Bio-Works Technologies AB"
+},
+"Clemondo": {
+"pct": 0.19,
+"date": "2022-05-19",
+"issuer": "Clemondo Group AB (publ)"
+},
+"Xspray Pharma": {
+"pct": 0.29,
+"date": "2022-05-02",
+"issuer": "Xspray Pharma AB (publ)",
+"prev": 0.53,
+"changed": "2026-12-28"
+},
+"Mgi - Media And Games Invest": {
+"pct": 0.38,
+"date": "2022-04-26",
+"issuer": "MGI - Media and Games Invest SE"
+},
+"Nexam Chemical": {
+"pct": 0.2,
+"date": "2022-03-28",
+"issuer": "Nexam Chemical Holding AB"
+},
+"Clavister": {
+"pct": 0.1,
+"date": "2022-03-28",
+"issuer": "Clavister Holding AB",
+"prev": 0.49,
+"changed": "2026-12-28"
+},
+"Stockwik Förvaltning": {
+"pct": 0.29,
+"date": "2022-03-14",
+"issuer": "Stockwik Förvaltning AB"
+},
+"Oxe Marine": {
+"pct": 0.18,
+"date": "2022-02-25",
+"issuer": "OXE Marine AB"
+},
+"Enorama Pharma": {
+"pct": 0.18,
+"date": "2022-02-15",
+"issuer": "Enorama Pharma AB"
+},
+"Kindred": {
+"pct": 1.37,
+"date": "2022-02-14",
+"issuer": "KINDRED GROUP PLC",
+"prev": 0.3,
+"changed": "2026-12-28"
+},
+"Cyxone": {
+"pct": 0.15,
+"date": "2022-02-11",
+"issuer": "Cyxone AB"
+},
+"Goobit": {
+"pct": 0.13,
+"date": "2022-01-31",
+"issuer": "Goobit Group AB (publ)"
+},
+"Inzile": {
+"pct": 0.14,
+"date": "2022-01-31",
+"issuer": "Inzile AB (publ)"
+},
+"Qiiwi Games": {
+"pct": 0.15,
+"date": "2022-01-31",
+"issuer": "Qiiwi Games AB (publ)"
+},
+"Nederman": {
+"pct": 0.15,
+"date": "2022-01-31",
+"issuer": "Nederman Holding Aktiebolag",
+"prev": 0.39,
+"changed": "2026-12-28"
+},
+"Probi": {
+"pct": 0.12,
+"date": "2022-01-31",
+"issuer": "PROBI Aktiebolag"
+},
+"Bts": {
+"pct": 0.14,
+"date": "2022-01-31",
+"issuer": "BTS Group AB"
+},
+"Bimobject": {
+"pct": 0.48,
+"date": "2022-01-21",
+"issuer": "BIMobject AB"
+},
+"Hövding Sverige": {
+"pct": 0.19,
+"date": "2022-01-19",
+"issuer": "Hövding Sverige AB (publ)"
+},
+"Paradox Interactive": {
+"pct": 0.43,
+"date": "2022-01-12",
+"issuer": "Paradox Interactive AB (publ)",
+"prev": 1.92,
+"changed": "2026-12-28"
+},
+"Solid Försäkringsaktiebolag": {
+"pct": 0.35,
+"date": "2022-01-07",
+"issuer": "Solid Försäkringsaktiebolag"
+},
+"Doxa": {
+"pct": 0.18,
+"date": "2021-12-27",
+"issuer": "Doxa Aktiebolag"
+},
+"Scandi Standard": {
+"pct": 0.37,
+"date": "2021-12-16",
+"issuer": "Scandi Standard AB (publ)",
+"prev": 0.22,
+"changed": "2026-12-28"
+},
+"Veoneer": {
+"pct": 0.89,
+"date": "2021-12-16",
+"issuer": "VEONEER, INC.",
+"prev": 0.36,
+"changed": "2026-12-28"
+},
+"Lmk": {
+"pct": 0.14,
+"date": "2021-12-14",
+"issuer": "LMK Group AB (publ)"
+},
+"Leovegas": {
+"pct": 0.9,
+"date": "2021-12-13",
+"issuer": "LeoVegas AB (publ)"
+},
+"Betsson B": {
+"pct": 2.17,
+"date": "2021-12-13",
+"issuer": "Betsson AB",
+"prev": 2.49,
+"changed": "2026-12-28"
+},
+"Tobii Dynavox": {
+"pct": 0.16,
+"date": "2021-12-13",
+"issuer": "Tobii Dynavox AB"
+},
+"Prevas": {
+"pct": 0.19,
+"date": "2021-12-09",
+"issuer": "Prevas Aktiebolag"
+},
+"Haldex": {
+"pct": 0.95,
+"date": "2021-12-02",
+"issuer": "Haldex Aktiebolag",
+"prev": 0.2,
+"changed": "2026-12-28"
+},
+"Acast": {
+"pct": 0.19,
+"date": "2021-11-29",
+"issuer": "Acast AB (publ)",
+"prev": 0.38,
+"changed": "2026-12-28"
+},
+"Spectracure": {
+"pct": 0.36,
+"date": "2021-11-26",
+"issuer": "SpectraCure AB (publ)"
+},
+"Camurus": {
+"pct": 0.56,
+"date": "2021-11-26",
+"issuer": "Camurus AB",
+"prev": 3.16,
+"changed": "2026-12-28"
+},
+"Ica Gruppen": {
+"pct": 2.7,
+"date": "2021-11-25",
+"issuer": "ICA Gruppen Aktiebolag",
+"prev": 0.55,
+"changed": "2026-12-28"
+},
+"Swedish Match": {
+"pct": 1.32,
+"date": "2021-11-22",
+"issuer": "Swedish Match AB"
+},
+"Raysearch Laboratories": {
+"pct": 0.54,
+"date": "2021-11-11",
+"issuer": "RaySearch Laboratories AB (publ)",
+"prev": 6.66,
+"changed": "2026-12-28"
+},
+"Cloetta B": {
+"pct": 0.81,
+"date": "2021-10-25",
+"issuer": "Cloetta AB",
+"prev": 0.1,
+"changed": "2026-12-28"
+},
+"Rizzo": {
+"pct": 0.36,
+"date": "2021-10-08",
+"issuer": "Rizzo Group AB"
+},
+"Serneke": {
+"pct": 0.29,
+"date": "2021-10-04",
+"issuer": "SERNEKE Group AB (publ)"
+},
+"Saxlund": {
+"pct": 0.29,
+"date": "2021-08-17",
+"issuer": "Saxlund Group AB"
+},
+"Eniro": {
+"pct": 0.19,
+"date": "2021-08-13",
+"issuer": "Eniro Group AB"
+},
 "Collector": {
-"pct": 0.22,
-"date": "2021-03-16",
+"pct": 0.77,
+"date": "2021-08-10",
 "issuer": "Collector AB",
-"prev": 0.77,
+"prev": 0.22,
+"changed": "2026-12-28"
+},
+"Etrion Corporation": {
+"pct": 0.19,
+"date": "2021-07-26",
+"issuer": "ETRION CORPORATION"
+},
+"Attendo": {
+"pct": 1.14,
+"date": "2021-07-15",
+"issuer": "Attendo AB (publ)",
+"prev": 0.38,
+"changed": "2026-12-28"
+},
+"Mycronic": {
+"pct": 0.64,
+"date": "2021-07-08",
+"issuer": "Mycronic AB (publ)",
+"prev": 0.84,
+"changed": "2026-12-28"
+},
+"Qliro": {
+"pct": 0.54,
+"date": "2021-06-23",
+"issuer": "Qliro AB"
+},
+"Beijer Electronics": {
+"pct": 0.19,
+"date": "2021-06-18",
+"issuer": "Beijer Electronics Group AB"
+},
+"Micro Systemation": {
+"pct": 0.19,
+"date": "2021-06-08",
+"issuer": "Micro Systemation AB (publ)"
+},
+"Scibase": {
+"pct": 0.17,
+"date": "2021-06-08",
+"issuer": "SciBase Holding AB (publ)"
+},
+"Medivir": {
+"pct": 0.19,
+"date": "2021-05-31",
+"issuer": "Medivir Aktiebolag",
+"prev": 1.0,
+"changed": "2026-12-28"
+},
+"Kungsleden": {
+"pct": 0.48,
+"date": "2021-05-28",
+"issuer": "Kungsleden Aktiebolag"
+},
+"Thunderful": {
+"pct": 0.18,
+"date": "2021-05-18",
+"issuer": "Thunderful Group AB"
+},
+"Papilly": {
+"pct": 0.14,
+"date": "2021-05-14",
+"issuer": "Papilly AB (publ)"
+},
+"Arcaroma": {
+"pct": 0.19,
+"date": "2021-04-30",
+"issuer": "ArcAroma AB"
+},
+"Nelly": {
+"pct": 0.19,
+"date": "2021-04-26",
+"issuer": "Nelly Group AB (publ)",
+"prev": 0.49,
+"changed": "2026-12-28"
+},
+"Akelius Residential Property": {
+"pct": 0.19,
+"date": "2021-04-20",
+"issuer": "AKELIUS RESIDENTIAL PROPERTY AB (PUBL)"
+},
+"Divio Technologies": {
+"pct": 0.17,
+"date": "2021-04-19",
+"issuer": "Divio Technologies AB"
+},
+"Northern Capsek Ventures": {
+"pct": 0.19,
+"date": "2021-04-14",
+"issuer": "Northern CapSek Ventures AB"
+},
+"Active Biotech": {
+"pct": 0.19,
+"date": "2021-04-12",
+"issuer": "Active Biotech AB (publ)"
+},
+"Klövern": {
+"pct": 0.52,
+"date": "2021-04-09",
+"issuer": "Klövern AB",
+"prev": 0.18,
+"changed": "2026-12-28"
+},
+"Xintela": {
+"pct": 0.19,
+"date": "2021-04-09",
+"issuer": "Xintela AB"
+},
+"AFRY": {
+"pct": 0.19,
+"date": "2021-03-30",
+"issuer": "AFRY AB",
+"prev": 0.49,
+"changed": "2026-12-28"
+},
+"Nilörngruppen": {
+"pct": 0.19,
+"date": "2021-03-26",
+"issuer": "Nilörngruppen Aktiebolag"
+},
+"Moment": {
+"pct": 0.12,
+"date": "2021-03-21",
+"issuer": "MOMENT GROUP AB"
+},
+"Sensys Gatso": {
+"pct": 0.23,
+"date": "2021-03-19",
+"issuer": "Sensys Gatso Group AB",
+"prev": 0.1,
+"changed": "2026-12-28"
+},
+"Offentliga Hus I Norden": {
+"pct": 0.1,
+"date": "2021-03-19",
+"issuer": "Offentliga Hus i Norden AB (publ)"
+},
+"Annehem Fastigheter": {
+"pct": 0.1,
+"date": "2021-03-12",
+"issuer": "Annehem Fastigheter AB"
+},
+"Prostalund": {
+"pct": 0.12,
+"date": "2021-03-10",
+"issuer": "ProstaLund AB"
+},
+"Rejlers": {
+"pct": 0.1,
+"date": "2021-03-10",
+"issuer": "Rejlers AB (publ)",
+"prev": 2.03,
+"changed": "2026-12-28"
+},
+"Duni": {
+"pct": 0.2,
+"date": "2021-03-09",
+"issuer": "Duni AB",
+"prev": 1.47,
+"changed": "2026-12-28"
+},
+"Raketech Limited": {
+"pct": 0.1,
+"date": "2021-03-05",
+"issuer": "Raketech Group Holding Limited"
+},
+"Index Pharmaceuticals": {
+"pct": 0.21,
+"date": "2021-03-04",
+"issuer": "InDex Pharmaceuticals Holding AB",
+"prev": 0.1,
+"changed": "2026-12-28"
+},
+"Björn Borg": {
+"pct": 0.19,
+"date": "2021-02-23",
+"issuer": "Björn Borg AB"
+},
+"Troax": {
+"pct": 0.19,
+"date": "2021-02-22",
+"issuer": "Troax Group AB (publ)",
+"prev": 1.95,
 "changed": "2026-12-28"
 },
 "AstraZeneca": {
@@ -22932,29 +23326,2061 @@
 "date": "2021-01-28",
 "issuer": "ASTRAZENECA PLC"
 },
-"Millicom International Cellular": {
-"pct": 1.11,
-"date": "2022-09-13",
-"issuer": "Millicom International Cellular S.A.",
-"prev": 1.84,
-"changed": "2026-12-28"
-},
-"Veoneer": {
-"pct": 0.36,
-"date": "2020-09-24",
-"issuer": "VEONEER, INC.",
-"prev": 0.89,
-"changed": "2026-12-28"
-},
-"Index Pharmaceuticals": {
+"Alimak": {
 "pct": 0.1,
-"date": "2021-03-04",
-"issuer": "InDex Pharmaceuticals Holding AB",
+"date": "2021-01-12",
+"issuer": "Alimak Group AB (publ)",
+"prev": 1.01,
+"changed": "2026-12-28"
+},
+"Savosolar": {
+"pct": 0.18,
+"date": "2020-12-04",
+"issuer": "Savosolar Oyj"
+},
+"Hiq International": {
+"pct": 0.22,
+"date": "2020-11-04",
+"issuer": "HiQ International AB"
+},
+"Lundin Mining Corporation": {
+"pct": 0.5,
+"date": "2020-10-01",
+"issuer": "Lundin Mining Corporation"
+},
+"Nobina": {
+"pct": 0.33,
+"date": "2020-08-12",
+"issuer": "Nobina AB (publ)",
 "prev": 0.21,
 "changed": "2026-12-28"
+},
+"Recipharm": {
+"pct": 0.37,
+"date": "2020-08-07",
+"issuer": "Recipharm AB (publ)",
+"prev": 0.17,
+"changed": "2026-12-28"
+},
+"Hästkällaren Rid Trav & Western": {
+"pct": 0.14,
+"date": "2020-07-10",
+"issuer": "Hästkällaren Rid Trav & Western AB"
+},
+"Netent": {
+"pct": 0.76,
+"date": "2020-06-17",
+"issuer": "NetEnt AB (publ)"
+},
+"Binero": {
+"pct": 0.1,
+"date": "2020-05-19",
+"issuer": "BINERO GROUP"
+},
+"Nordic Waterproofing A/s": {
+"pct": 0.1,
+"date": "2020-04-27",
+"issuer": "Nordic Waterproofing Holding A/S"
+},
+"Swedol": {
+"pct": 0.19,
+"date": "2020-03-27",
+"issuer": "Swedol AB (publ)"
+},
+"Spintso International": {
+"pct": 0.18,
+"date": "2020-03-13",
+"issuer": "Spintso International"
+},
+"Strax": {
+"pct": 0.2,
+"date": "2020-03-13",
+"issuer": "Strax AB",
+"prev": 0.24,
+"changed": "2026-12-28"
+},
+"Momentum": {
+"pct": 0.17,
+"date": "2020-03-05",
+"issuer": "Momentum Group AB"
+},
+"Sportamore": {
+"pct": 0.19,
+"date": "2020-03-04",
+"issuer": "Sportamore AB (publ)"
+},
+"Adapteo": {
+"pct": 0.2,
+"date": "2020-02-25",
+"issuer": "Adapteo Oyj"
+},
+"Unibap": {
+"pct": 0.19,
+"date": "2020-01-03",
+"issuer": "Unibap AB"
 }
 },
 "shortChanges": [
+{
+"id": "496a0a5aee75",
+"name": "Strax",
+"from": 0.24,
+"to": 0.2,
+"date": "2020-03-13",
+"seen": "2026-12-28T22:18:34Z"
+},
+{
+"id": "0bd02b1f3c91",
+"name": "Recipharm",
+"from": 0.17,
+"to": 0.37,
+"date": "2020-08-07",
+"seen": "2026-12-28T22:18:34Z"
+},
+{
+"id": "989e0eb6bb66",
+"name": "Nobina",
+"from": 0.21,
+"to": 0.33,
+"date": "2020-08-12",
+"seen": "2026-12-28T22:18:34Z"
+},
+{
+"id": "f487d436a1a9",
+"name": "Alimak",
+"from": 1.01,
+"to": 0.1,
+"date": "2021-01-12",
+"seen": "2026-12-28T22:18:34Z"
+},
+{
+"id": "a6b1144bb5c4",
+"name": "Troax",
+"from": 1.95,
+"to": 0.19,
+"date": "2021-02-22",
+"seen": "2026-12-28T22:18:34Z"
+},
+{
+"id": "3c2d426c121e",
+"name": "Index Pharmaceuticals",
+"from": 0.1,
+"to": 0.21,
+"date": "2021-03-04",
+"seen": "2026-12-28T22:18:34Z"
+},
+{
+"id": "8b0c7da633f9",
+"name": "Duni",
+"from": 1.47,
+"to": 0.2,
+"date": "2021-03-09",
+"seen": "2026-12-28T22:18:34Z"
+},
+{
+"id": "477e39370c28",
+"name": "Rejlers",
+"from": 2.03,
+"to": 0.1,
+"date": "2021-03-10",
+"seen": "2026-12-28T22:18:34Z"
+},
+{
+"id": "08f8b67b6da6",
+"name": "Sensys Gatso",
+"from": 0.1,
+"to": 0.23,
+"date": "2021-03-19",
+"seen": "2026-12-28T22:18:34Z"
+},
+{
+"id": "54924a13ce43",
+"name": "AFRY",
+"from": 0.49,
+"to": 0.19,
+"date": "2021-03-30",
+"seen": "2026-12-28T22:18:34Z"
+},
+{
+"id": "d75936ffa2ae",
+"name": "Klövern",
+"from": 0.18,
+"to": 0.52,
+"date": "2021-04-09",
+"seen": "2026-12-28T22:18:34Z"
+},
+{
+"id": "fabfab137e2c",
+"name": "Nelly",
+"from": 0.49,
+"to": 0.19,
+"date": "2021-04-26",
+"seen": "2026-12-28T22:18:34Z"
+},
+{
+"id": "9e46f3973be0",
+"name": "Medivir",
+"from": 1.0,
+"to": 0.19,
+"date": "2021-05-31",
+"seen": "2026-12-28T22:18:34Z"
+},
+{
+"id": "d23952aa681f",
+"name": "Mycronic",
+"from": 0.84,
+"to": 0.64,
+"date": "2021-07-08",
+"seen": "2026-12-28T22:18:34Z"
+},
+{
+"id": "156cc1120f7e",
+"name": "Attendo",
+"from": 0.38,
+"to": 1.14,
+"date": "2021-07-15",
+"seen": "2026-12-28T22:18:34Z"
+},
+{
+"id": "5bd281e9c865",
+"name": "Collector",
+"from": 0.22,
+"to": 0.77,
+"date": "2021-08-10",
+"seen": "2026-12-28T22:18:34Z"
+},
+{
+"id": "156be30b70a5",
+"name": "Cloetta B",
+"from": 0.1,
+"to": 0.81,
+"date": "2021-10-25",
+"seen": "2026-12-28T22:18:34Z"
+},
+{
+"id": "7d3e3bda9490",
+"name": "Raysearch Laboratories",
+"from": 6.66,
+"to": 0.54,
+"date": "2021-11-11",
+"seen": "2026-12-28T22:18:34Z"
+},
+{
+"id": "43205489fefa",
+"name": "Ica Gruppen",
+"from": 0.55,
+"to": 2.7,
+"date": "2021-11-25",
+"seen": "2026-12-28T22:18:34Z"
+},
+{
+"id": "5ef09969ac40",
+"name": "Camurus",
+"from": 3.16,
+"to": 0.56,
+"date": "2021-11-26",
+"seen": "2026-12-28T22:18:34Z"
+},
+{
+"id": "5d0af65e44ab",
+"name": "Acast",
+"from": 0.38,
+"to": 0.19,
+"date": "2021-11-29",
+"seen": "2026-12-28T22:18:34Z"
+},
+{
+"id": "7ff5346912ca",
+"name": "Haldex",
+"from": 0.2,
+"to": 0.95,
+"date": "2021-12-02",
+"seen": "2026-12-28T22:18:34Z"
+},
+{
+"id": "18ea874a3323",
+"name": "Betsson B",
+"from": 2.49,
+"to": 2.17,
+"date": "2021-12-13",
+"seen": "2026-12-28T22:18:34Z"
+},
+{
+"id": "1ffcb24dc422",
+"name": "Veoneer",
+"from": 0.36,
+"to": 0.89,
+"date": "2021-12-16",
+"seen": "2026-12-28T22:18:34Z"
+},
+{
+"id": "48181f32d2ee",
+"name": "Scandi Standard",
+"from": 0.22,
+"to": 0.37,
+"date": "2021-12-16",
+"seen": "2026-12-28T22:18:34Z"
+},
+{
+"id": "0d6c36b9599d",
+"name": "Paradox Interactive",
+"from": 1.92,
+"to": 0.43,
+"date": "2022-01-12",
+"seen": "2026-12-28T22:18:34Z"
+},
+{
+"id": "d38ac4157f6a",
+"name": "Nederman",
+"from": 0.39,
+"to": 0.15,
+"date": "2022-01-31",
+"seen": "2026-12-28T22:18:34Z"
+},
+{
+"id": "26052155ffc5",
+"name": "Kindred",
+"from": 0.3,
+"to": 1.37,
+"date": "2022-02-14",
+"seen": "2026-12-28T22:18:34Z"
+},
+{
+"id": "f402b1e7f637",
+"name": "Clavister",
+"from": 0.49,
+"to": 0.1,
+"date": "2022-03-28",
+"seen": "2026-12-28T22:18:34Z"
+},
+{
+"id": "35597d250e0b",
+"name": "Xspray Pharma",
+"from": 0.53,
+"to": 0.29,
+"date": "2022-05-02",
+"seen": "2026-12-28T22:18:34Z"
+},
+{
+"id": "82326b79e3a2",
+"name": "Gapwaves",
+"from": 0.6,
+"to": 0.29,
+"date": "2022-06-30",
+"seen": "2026-12-28T22:18:34Z"
+},
+{
+"id": "edfc6807b616",
+"name": "Lime Technologies",
+"from": 0.99,
+"to": 0.29,
+"date": "2022-09-23",
+"seen": "2026-12-28T22:18:34Z"
+},
+{
+"id": "70a9b72b8a67",
+"name": "Irisity",
+"from": 0.1,
+"to": 0.57,
+"date": "2022-09-26",
+"seen": "2026-12-28T22:18:34Z"
+},
+{
+"id": "72aa3da8a138",
+"name": "Kancera",
+"from": 0.19,
+"to": 0.33,
+"date": "2022-12-06",
+"seen": "2026-12-28T22:18:34Z"
+},
+{
+"id": "6000cb0ba598",
+"name": "Hexicon",
+"from": 0.28,
+"to": 0.2,
+"date": "2022-12-07",
+"seen": "2026-12-28T22:18:34Z"
+},
+{
+"id": "7920467f84e8",
+"name": "Zinzino",
+"from": 1.28,
+"to": 0.19,
+"date": "2022-12-12",
+"seen": "2026-12-28T22:18:34Z"
+},
+{
+"id": "330be76b2075",
+"name": "Investor B",
+"from": 0.15,
+"to": 0.1,
+"date": "2022-12-14",
+"seen": "2026-12-28T22:18:34Z"
+},
+{
+"id": "f3a53479af76",
+"name": "Orexo",
+"from": 0.24,
+"to": 3.2,
+"date": "2022-12-29",
+"seen": "2026-12-28T22:18:34Z"
+},
+{
+"id": "c40c8cfa6436",
+"name": "Boule Diagnostics",
+"from": 2.46,
+"to": 0.11,
+"date": "2023-01-02",
+"seen": "2026-12-28T22:18:34Z"
+},
+{
+"id": "255586b4c5fa",
+"name": "Electrolux Professional B",
+"from": 0.92,
+"to": 2.03,
+"date": "2023-01-03",
+"seen": "2026-12-28T22:18:34Z"
+},
+{
+"id": "69b24862a26e",
+"name": "Meko",
+"from": 2.22,
+"to": 0.68,
+"date": "2023-02-03",
+"seen": "2026-12-28T22:18:34Z"
+},
+{
+"id": "2cb3cff1a599",
+"name": "Addnode",
+"from": 2.49,
+"to": 0.36,
+"date": "2023-02-15",
+"seen": "2026-12-28T22:18:34Z"
+},
+{
+"id": "4ca4ba3c571e",
+"name": "Medicover B",
+"from": 0.4,
+"to": 0.21,
+"date": "2023-03-16",
+"seen": "2026-12-28T22:18:34Z"
+},
+{
+"id": "47fb3dbe8a61",
+"name": "Bioinvent International",
+"from": 3.23,
+"to": 0.29,
+"date": "2023-03-20",
+"seen": "2026-12-28T22:18:34Z"
+},
+{
+"id": "b60ea26a0720",
+"name": "Invisio",
+"from": 6.2,
+"to": 0.37,
+"date": "2023-03-22",
+"seen": "2026-12-28T22:18:34Z"
+},
+{
+"id": "00165eda8e1c",
+"name": "Acconeer",
+"from": 0.6,
+"to": 0.46,
+"date": "2023-03-29",
+"seen": "2026-12-28T22:18:34Z"
+},
+{
+"id": "91629afdcabb",
+"name": "Ovzon",
+"from": 1.48,
+"to": 0.29,
+"date": "2023-04-17",
+"seen": "2026-12-28T22:18:34Z"
+},
+{
+"id": "c352854a0511",
+"name": "Fasadgruppen",
+"from": 1.11,
+"to": 0.21,
+"date": "2023-04-25",
+"seen": "2026-12-28T22:18:34Z"
+},
+{
+"id": "7624b566acd9",
+"name": "Cdon",
+"from": 0.19,
+"to": 0.99,
+"date": "2023-04-25",
+"seen": "2026-12-28T22:18:34Z"
+},
+{
+"id": "5c70daea584c",
+"name": "Stora Enso R",
+"from": 0.17,
+"to": 0.1,
+"date": "2023-04-27",
+"seen": "2026-12-28T22:18:34Z"
+},
+{
+"id": "b42bcd5a7593",
+"name": "Bure Equity",
+"from": 0.52,
+"to": 0.69,
+"date": "2023-04-28",
+"seen": "2026-12-28T22:18:34Z"
+},
+{
+"id": "69f5ac576366",
+"name": "Np3 Fastigheter",
+"from": 0.42,
+"to": 0.3,
+"date": "2023-05-03",
+"seen": "2026-12-28T22:18:34Z"
+},
+{
+"id": "c623cf536f15",
+"name": "Impact Coatings",
+"from": 0.19,
+"to": 0.33,
+"date": "2023-05-11",
+"seen": "2026-12-28T22:18:34Z"
+},
+{
+"id": "f4d9c1c81c83",
+"name": "Gomspace",
+"from": 0.98,
+"to": 0.1,
+"date": "2023-05-12",
+"seen": "2026-12-28T22:18:34Z"
+},
+{
+"id": "bc9b8611825d",
+"name": "Oscar Properties",
+"from": 0.24,
+"to": 0.75,
+"date": "2023-05-16",
+"seen": "2026-12-28T22:18:34Z"
+},
+{
+"id": "7e3bc73d6ea4",
+"name": "Realfiction",
+"from": 0.19,
+"to": 0.38,
+"date": "2023-05-25",
+"seen": "2026-12-28T22:18:34Z"
+},
+{
+"id": "e452538edf0c",
+"name": "Investment Öresund",
+"from": 0.55,
+"to": 0.1,
+"date": "2023-05-26",
+"seen": "2026-12-28T22:18:34Z"
+},
+{
+"id": "04ae3b5402f8",
+"name": "Minesto",
+"from": 5.13,
+"to": 0.2,
+"date": "2023-05-30",
+"seen": "2026-12-28T22:18:34Z"
+},
+{
+"id": "c585cdb2a66d",
+"name": "Immunovia",
+"from": 1.08,
+"to": 0.37,
+"date": "2023-05-31",
+"seen": "2026-12-28T22:18:34Z"
+},
+{
+"id": "fb90fbea2c3a",
+"name": "Pandox B",
+"from": 0.49,
+"to": 1.36,
+"date": "2023-06-05",
+"seen": "2026-12-28T22:18:34Z"
+},
+{
+"id": "197f7c0c8aab",
+"name": "Bravida",
+"from": 2.5,
+"to": 0.5,
+"date": "2023-06-07",
+"seen": "2026-12-28T22:18:34Z"
+},
+{
+"id": "c4370dc4e2af",
+"name": "Lindab International",
+"from": 0.9,
+"to": 0.48,
+"date": "2023-06-09",
+"seen": "2026-12-28T22:18:34Z"
+},
+{
+"id": "7cef6f8d9ef4",
+"name": "Industrivarden C",
+"from": 2.09,
+"to": 1.07,
+"date": "2023-06-14",
+"seen": "2026-12-28T22:18:34Z"
+},
+{
+"id": "09507de5a4dc",
+"name": "Creades",
+"from": 0.2,
+"to": 0.48,
+"date": "2023-06-28",
+"seen": "2026-12-28T22:18:34Z"
+},
+{
+"id": "37d2681b44fb",
+"name": "Alligator Bioscience",
+"from": 1.23,
+"to": 0.48,
+"date": "2023-07-05",
+"seen": "2026-12-28T22:18:34Z"
+},
+{
+"id": "3d052d8cb6ca",
+"name": "Enea",
+"from": 0.8,
+"to": 0.47,
+"date": "2023-07-07",
+"seen": "2026-12-28T22:18:34Z"
+},
+{
+"id": "4f95f3238558",
+"name": "Dustin",
+"from": 0.1,
+"to": 0.68,
+"date": "2023-07-14",
+"seen": "2026-12-28T22:18:34Z"
+},
+{
+"id": "c8a5f127ea53",
+"name": "Indutrade",
+"from": 1.7,
+"to": 1.04,
+"date": "2023-07-14",
+"seen": "2026-12-28T22:18:34Z"
+},
+{
+"id": "e8dfed2513ae",
+"name": "Tobii",
+"from": 4.13,
+"to": 0.58,
+"date": "2023-07-17",
+"seen": "2026-12-28T22:18:34Z"
+},
+{
+"id": "3643aba5aab6",
+"name": "Net Insight",
+"from": 0.97,
+"to": 0.1,
+"date": "2023-07-18",
+"seen": "2026-12-28T22:18:34Z"
+},
+{
+"id": "f2c953610990",
+"name": "Vicore Pharma",
+"from": 6.71,
+"to": 0.75,
+"date": "2023-07-18",
+"seen": "2026-12-28T22:18:34Z"
+},
+{
+"id": "fa27e6665dad",
+"name": "Munters",
+"from": 7.69,
+"to": 0.58,
+"date": "2023-07-18",
+"seen": "2026-12-28T22:18:34Z"
+},
+{
+"id": "90ad330e8536",
+"name": "Aq",
+"from": 0.61,
+"to": 0.41,
+"date": "2023-07-20",
+"seen": "2026-12-28T22:18:34Z"
+},
+{
+"id": "125270f02687",
+"name": "Biogaia",
+"from": 0.59,
+"to": 0.6,
+"date": "2023-07-21",
+"seen": "2026-12-28T22:18:34Z"
+},
+{
+"id": "6852e57a5945",
+"name": "Polyplank",
+"from": 0.2,
+"to": 0.14,
+"date": "2023-07-28",
+"seen": "2026-12-28T22:18:34Z"
+},
+{
+"id": "75b7ac92dbe6",
+"name": "Svolder",
+"from": 2.05,
+"to": 0.58,
+"date": "2023-07-28",
+"seen": "2026-12-28T22:18:34Z"
+},
+{
+"id": "c849cd4c873c",
+"name": "Corem Property",
+"from": 4.68,
+"to": 2.2,
+"date": "2023-08-02",
+"seen": "2026-12-28T22:18:34Z"
+},
+{
+"id": "c06d352ba78c",
+"name": "Hufvudstaden A",
+"from": 2.0,
+"to": 1.17,
+"date": "2023-08-04",
+"seen": "2026-12-28T22:18:34Z"
+},
+{
+"id": "208978bf72c1",
+"name": "Sedana Medical",
+"from": 1.29,
+"to": 1.81,
+"date": "2023-08-07",
+"seen": "2026-12-28T22:18:34Z"
+},
+{
+"id": "9d7aca61a268",
+"name": "Ratos B",
+"from": 0.3,
+"to": 1.45,
+"date": "2023-08-07",
+"seen": "2026-12-28T22:18:34Z"
+},
+{
+"id": "e662b5e5f583",
+"name": "Bonesupport",
+"from": 3.7,
+"to": 0.68,
+"date": "2023-08-07",
+"seen": "2026-12-28T22:18:34Z"
+},
+{
+"id": "06300fed35f3",
+"name": "Cellavision",
+"from": 0.36,
+"to": 1.63,
+"date": "2023-08-09",
+"seen": "2026-12-28T22:18:34Z"
+},
+{
+"id": "ea30915c9440",
+"name": "Volvo A",
+"from": 1.04,
+"to": 0.9,
+"date": "2023-08-10",
+"seen": "2026-12-28T22:18:34Z"
+},
+{
+"id": "20892d2d8e9b",
+"name": "Skistar B",
+"from": 0.72,
+"to": 1.17,
+"date": "2023-08-11",
+"seen": "2026-12-28T22:18:34Z"
+},
+{
+"id": "d3cceac1fe62",
+"name": "Epiroc B",
+"from": 2.11,
+"to": 1.05,
+"date": "2023-08-11",
+"seen": "2026-12-28T22:18:34Z"
+},
+{
+"id": "836b4c1d846c",
+"name": "Catena",
+"from": 3.3,
+"to": 1.15,
+"date": "2023-08-15",
+"seen": "2026-12-28T22:18:34Z"
+},
+{
+"id": "e113ef6b38dc",
+"name": "Fagerhult",
+"from": 1.04,
+"to": 0.3,
+"date": "2023-08-16",
+"seen": "2026-12-28T22:18:34Z"
+},
+{
+"id": "d64bae17db33",
+"name": "Knowit",
+"from": 1.36,
+"to": 1.82,
+"date": "2023-08-16",
+"seen": "2026-12-28T22:18:34Z"
+},
+{
+"id": "e817c00a9cca",
+"name": "Kambi",
+"from": 0.58,
+"to": 0.46,
+"date": "2023-08-17",
+"seen": "2026-12-28T22:18:34Z"
+},
+{
+"id": "c4dec0a0b8b4",
+"name": "Arjo B",
+"from": 0.68,
+"to": 1.14,
+"date": "2023-08-18",
+"seen": "2026-12-28T22:18:34Z"
+},
+{
+"id": "d3493e3a4097",
+"name": "Rottneros",
+"from": 0.1,
+"to": 0.19,
+"date": "2023-08-21",
+"seen": "2026-12-28T22:18:34Z"
+},
+{
+"id": "54eb1b7ff8cc",
+"name": "Note",
+"from": 4.4,
+"to": 1.09,
+"date": "2023-08-23",
+"seen": "2026-12-28T22:18:34Z"
+},
+{
+"id": "20c14c0a5be3",
+"name": "Investmentaktiebolaget Latour",
+"from": 0.1,
+"to": 0.39,
+"date": "2023-08-24",
+"seen": "2026-12-28T22:18:34Z"
+},
+{
+"id": "542a44e2b8a4",
+"name": "EQT",
+"from": 3.07,
+"to": 1.01,
+"date": "2023-08-25",
+"seen": "2026-12-28T22:18:34Z"
+},
+{
+"id": "ca82df6dc0b9",
+"name": "Boozt",
+"from": 1.0,
+"to": 3.03,
+"date": "2023-08-25",
+"seen": "2026-12-28T22:18:34Z"
+},
+{
+"id": "c83ae281560c",
+"name": "Storytel B",
+"from": 3.03,
+"to": 2.49,
+"date": "2023-08-28",
+"seen": "2026-12-28T22:18:34Z"
+},
+{
+"id": "6ae869db34bf",
+"name": "Diös Fastigheter",
+"from": 0.94,
+"to": 0.88,
+"date": "2023-08-28",
+"seen": "2026-12-28T22:18:34Z"
+},
+{
+"id": "5d0758cb8d4f",
+"name": "Cortus Energy",
+"from": 0.1,
+"to": 1.18,
+"date": "2023-08-28",
+"seen": "2026-12-28T22:18:34Z"
+},
+{
+"id": "16ca08d27dc0",
+"name": "Eolus Vind",
+"from": 0.2,
+"to": 0.76,
+"date": "2023-08-28",
+"seen": "2026-12-28T22:18:34Z"
+},
+{
+"id": "e75bbcb58ee5",
+"name": "Lifco B",
+"from": 3.5,
+"to": 0.68,
+"date": "2023-08-29",
+"seen": "2026-12-28T22:18:34Z"
+},
+{
+"id": "daa245706648",
+"name": "Synsam",
+"from": 0.62,
+"to": 0.98,
+"date": "2023-08-30",
+"seen": "2026-12-28T22:18:34Z"
+},
+{
+"id": "2c15d80cbd92",
+"name": "Alfa Laval",
+"from": 0.9,
+"to": 1.24,
+"date": "2023-08-30",
+"seen": "2026-12-28T22:18:34Z"
+},
+{
+"id": "b6b365fc4728",
+"name": "Resurs",
+"from": 0.18,
+"to": 0.56,
+"date": "2023-08-30",
+"seen": "2026-12-28T22:18:34Z"
+},
+{
+"id": "8d66bdf96d4c",
+"name": "Better Collective A/s",
+"from": 2.86,
+"to": 0.19,
+"date": "2023-08-30",
+"seen": "2026-12-28T22:18:34Z"
+},
+{
+"id": "75f3b996f2c2",
+"name": "Atrium Ljungberg B",
+"from": 1.18,
+"to": 0.98,
+"date": "2023-08-30",
+"seen": "2026-12-28T22:18:34Z"
+},
+{
+"id": "e6554a0c0773",
+"name": "Stendörren Fastigheter",
+"from": 0.3,
+"to": 0.14,
+"date": "2023-08-31",
+"seen": "2026-12-28T22:18:34Z"
+},
+{
+"id": "6cba50c651f3",
+"name": "Swedencare",
+"from": 1.27,
+"to": 1.16,
+"date": "2023-08-31",
+"seen": "2026-12-28T22:18:34Z"
+},
+{
+"id": "5b70f92f73c0",
+"name": "NCC B",
+"from": 0.21,
+"to": 1.29,
+"date": "2023-08-31",
+"seen": "2026-12-28T22:18:34Z"
+},
+{
+"id": "f8317802351b",
+"name": "K-fast",
+"from": 0.4,
+"to": 1.34,
+"date": "2023-08-31",
+"seen": "2026-12-28T22:18:34Z"
+},
+{
+"id": "57c747f14d7d",
+"name": "Clas Ohlson B",
+"from": 1.45,
+"to": 1.86,
+"date": "2023-09-01",
+"seen": "2026-12-28T22:18:34Z"
+},
+{
+"id": "6d8002d6ce7c",
+"name": "Coala-life",
+"from": 0.2,
+"to": 0.67,
+"date": "2023-09-01",
+"seen": "2026-12-28T22:18:34Z"
+},
+{
+"id": "3e1568c1ea48",
+"name": "B3 Consulting",
+"from": 0.19,
+"to": 0.1,
+"date": "2023-09-04",
+"seen": "2026-12-28T22:18:34Z"
+},
+{
+"id": "712e71e009d3",
+"name": "W5 Solutions",
+"from": 0.3,
+"to": 0.19,
+"date": "2023-09-04",
+"seen": "2026-12-28T22:18:34Z"
+},
+{
+"id": "4c0d8f9d9524",
+"name": "Enad Global 7",
+"from": 0.77,
+"to": 0.2,
+"date": "2023-09-04",
+"seen": "2026-12-28T22:18:34Z"
+},
+{
+"id": "f061c8553083",
+"name": "Hoist Finance",
+"from": 1.07,
+"to": 1.33,
+"date": "2023-09-04",
+"seen": "2026-12-28T22:18:34Z"
+},
+{
+"id": "245e91a0d334",
+"name": "Sagax B",
+"from": 2.16,
+"to": 0.55,
+"date": "2023-09-04",
+"seen": "2026-12-28T22:18:34Z"
+},
+{
+"id": "423f8a5cf6cb",
+"name": "Maha Energy",
+"from": 1.98,
+"to": 1.16,
+"date": "2023-09-05",
+"seen": "2026-12-28T22:18:34Z"
+},
+{
+"id": "c3a3e76253f1",
+"name": "Sectra B",
+"from": 0.58,
+"to": 0.88,
+"date": "2023-09-05",
+"seen": "2026-12-28T22:18:34Z"
+},
+{
+"id": "c0e11028bf7b",
+"name": "Mendus",
+"from": 0.41,
+"to": 0.45,
+"date": "2023-09-05",
+"seen": "2026-12-28T22:18:34Z"
+},
+{
+"id": "21e246873bcc",
+"name": "Wihlborgs Fastigheter",
+"from": 3.01,
+"to": 1.68,
+"date": "2023-09-05",
+"seen": "2026-12-28T22:18:34Z"
+},
+{
+"id": "dcf8865864d2",
+"name": "Coor Service Management",
+"from": 0.62,
+"to": 0.43,
+"date": "2023-09-05",
+"seen": "2026-12-28T22:18:34Z"
+},
+{
+"id": "74aa239bf468",
+"name": "Logistea B",
+"from": 2.06,
+"to": 0.61,
+"date": "2023-09-05",
+"seen": "2026-12-28T22:18:34Z"
+},
+{
+"id": "3190f7d5f6f6",
+"name": "Saniona",
+"from": 0.34,
+"to": 0.83,
+"date": "2023-09-06",
+"seen": "2026-12-28T22:18:34Z"
+},
+{
+"id": "6930a743fbea",
+"name": "Axfood",
+"from": 3.62,
+"to": 1.85,
+"date": "2023-09-06",
+"seen": "2026-12-28T22:18:34Z"
+},
+{
+"id": "a261cbe460d7",
+"name": "Smart Eye",
+"from": 3.6,
+"to": 1.38,
+"date": "2023-09-06",
+"seen": "2026-12-28T22:18:34Z"
+},
+{
+"id": "30cc2db207b5",
+"name": "Alleima",
+"from": 2.11,
+"to": 0.3,
+"date": "2023-09-06",
+"seen": "2026-12-28T22:18:34Z"
+},
+{
+"id": "e60df80b6d89",
+"name": "Terranet",
+"from": 1.02,
+"to": 0.48,
+"date": "2023-09-06",
+"seen": "2026-12-28T22:18:34Z"
+},
+{
+"id": "19403a2438da",
+"name": "Re:newcell",
+"from": 0.64,
+"to": 2.61,
+"date": "2023-09-06",
+"seen": "2026-12-28T22:18:34Z"
+},
+{
+"id": "ff629a41db6a",
+"name": "Nolato B",
+"from": 0.91,
+"to": 0.84,
+"date": "2023-09-06",
+"seen": "2026-12-28T22:18:34Z"
+},
+{
+"id": "34c73b88d1b6",
+"name": "BioArctic B",
+"from": 1.48,
+"to": 2.25,
+"date": "2023-09-07",
+"seen": "2026-12-28T22:18:34Z"
+},
+{
+"id": "2155fe1cfc3b",
+"name": "Bergman & Beving",
+"from": 0.33,
+"to": 0.46,
+"date": "2023-09-07",
+"seen": "2026-12-28T22:18:34Z"
+},
+{
+"id": "8996b584d66f",
+"name": "Sivers Semiconductors",
+"from": 9.85,
+"to": 0.89,
+"date": "2023-09-07",
+"seen": "2026-12-28T22:18:34Z"
+},
+{
+"id": "ae3c9ae96bf9",
+"name": "Dometic",
+"from": 3.59,
+"to": 4.15,
+"date": "2023-09-07",
+"seen": "2026-12-28T22:18:34Z"
+},
+{
+"id": "7d66f4223b9a",
+"name": "AAK",
+"from": 7.21,
+"to": 1.68,
+"date": "2023-09-07",
+"seen": "2026-12-28T22:18:34Z"
+},
+{
+"id": "6cc85bdeec55",
+"name": "Ambea",
+"from": 1.29,
+"to": 1.05,
+"date": "2023-09-07",
+"seen": "2026-12-28T22:18:34Z"
+},
+{
+"id": "0ba9f4d2ca38",
+"name": "Rvrc",
+"from": 3.02,
+"to": 0.57,
+"date": "2023-09-08",
+"seen": "2026-12-28T22:18:34Z"
+},
+{
+"id": "1bbe3047f1b8",
+"name": "Bonava",
+"from": 1.96,
+"to": 3.43,
+"date": "2023-09-08",
+"seen": "2026-12-28T22:18:34Z"
+},
+{
+"id": "55fb55ea849e",
+"name": "Loomis",
+"from": 0.83,
+"to": 2.15,
+"date": "2023-09-08",
+"seen": "2026-12-28T22:18:34Z"
+},
+{
+"id": "396f8a74b667",
+"name": "Bufab",
+"from": 0.72,
+"to": 0.36,
+"date": "2023-09-08",
+"seen": "2026-12-28T22:18:34Z"
+},
+{
+"id": "16a82f556e97",
+"name": "Tele2 B",
+"from": 2.17,
+"to": 4.1,
+"date": "2023-09-08",
+"seen": "2026-12-28T22:18:34Z"
+},
+{
+"id": "f39a3214c6a4",
+"name": "Mildef",
+"from": 4.17,
+"to": 0.49,
+"date": "2023-09-08",
+"seen": "2026-12-28T22:18:34Z"
+},
+{
+"id": "055025823183",
+"name": "Truecaller B",
+"from": 7.7,
+"to": 8.11,
+"date": "2023-09-08",
+"seen": "2026-12-28T22:18:34Z"
+},
+{
+"id": "8f0535ff7ba8",
+"name": "Egetis Therapeutics",
+"from": 0.19,
+"to": 0.79,
+"date": "2023-09-11",
+"seen": "2026-12-28T22:18:34Z"
+},
+{
+"id": "f15e45546ea5",
+"name": "Proact IT",
+"from": 0.18,
+"to": 0.1,
+"date": "2023-09-11",
+"seen": "2026-12-28T22:18:34Z"
+},
+{
+"id": "ab361d91c513",
+"name": "Hemnet",
+"from": 13.41,
+"to": 2.29,
+"date": "2023-09-11",
+"seen": "2026-12-28T22:18:34Z"
+},
+{
+"id": "3c1efafa83d9",
+"name": "Millicom International Cellular",
+"from": 1.11,
+"to": 1.84,
+"date": "2023-09-11",
+"seen": "2026-12-28T22:18:34Z"
+},
+{
+"id": "7a067b28b9c0",
+"name": "SEB A",
+"from": 1.3,
+"to": 1.22,
+"date": "2023-09-11",
+"seen": "2026-12-28T22:18:34Z"
+},
+{
+"id": "f660e4ef0b32",
+"name": "Skanska B",
+"from": 2.05,
+"to": 3.01,
+"date": "2023-09-11",
+"seen": "2026-12-28T22:18:34Z"
+},
+{
+"id": "9e1968acd6c5",
+"name": "Hanza",
+"from": 1.41,
+"to": 0.41,
+"date": "2023-09-11",
+"seen": "2026-12-28T22:18:34Z"
+},
+{
+"id": "20183045eba9",
+"name": "Evolution",
+"from": 3.8,
+"to": 1.28,
+"date": "2023-09-11",
+"seen": "2026-12-28T22:18:34Z"
+},
+{
+"id": "9280a4a97559",
+"name": "Cell Impact",
+"from": 0.1,
+"to": 1.36,
+"date": "2023-09-11",
+"seen": "2026-12-28T22:18:34Z"
+},
+{
+"id": "d392a02ddbee",
+"name": "Saltx Technology",
+"from": 0.2,
+"to": 0.39,
+"date": "2023-09-11",
+"seen": "2026-12-28T22:18:34Z"
+},
+{
+"id": "fd7e6d53c384",
+"name": "Cantargia",
+"from": 1.76,
+"to": 1.47,
+"date": "2023-09-11",
+"seen": "2026-12-28T22:18:34Z"
+},
+{
+"id": "2acf06384b25",
+"name": "Scandic Hotels",
+"from": 2.62,
+"to": 9.8,
+"date": "2023-09-11",
+"seen": "2026-12-28T22:18:34Z"
+},
+{
+"id": "a4ac0ef2939d",
+"name": "Castellum",
+"from": 7.29,
+"to": 5.36,
+"date": "2023-09-12",
+"seen": "2026-12-28T22:18:34Z"
+},
+{
+"id": "36cf2852a22f",
+"name": "Addtech B",
+"from": 2.49,
+"to": 2.15,
+"date": "2023-09-12",
+"seen": "2026-12-28T22:18:34Z"
+},
+{
+"id": "0f38065bd0cf",
+"name": "G5 Entertainment",
+"from": 0.49,
+"to": 1.49,
+"date": "2023-09-12",
+"seen": "2026-12-28T22:18:34Z"
+},
+{
+"id": "adfe4187833a",
+"name": "Peab B",
+"from": 0.11,
+"to": 1.59,
+"date": "2023-09-12",
+"seen": "2026-12-28T22:18:34Z"
+},
+{
+"id": "8311510f0e56",
+"name": "Swedbank A",
+"from": 1.59,
+"to": 0.99,
+"date": "2023-09-12",
+"seen": "2026-12-28T22:18:34Z"
+},
+{
+"id": "bcbaaec757a0",
+"name": "Flat Capital",
+"from": 0.3,
+"to": 0.49,
+"date": "2023-09-12",
+"seen": "2026-12-28T22:18:34Z"
+},
+{
+"id": "77438d85c140",
+"name": "AddLife B",
+"from": 0.19,
+"to": 0.87,
+"date": "2023-09-12",
+"seen": "2026-12-28T22:18:34Z"
+},
+{
+"id": "8d7a046d1e42",
+"name": "Orrön Energy",
+"from": 2.19,
+"to": 6.65,
+"date": "2023-09-12",
+"seen": "2026-12-28T22:18:34Z"
+},
+{
+"id": "b422b5b9416e",
+"name": "Fabege",
+"from": 1.58,
+"to": 5.67,
+"date": "2023-09-12",
+"seen": "2026-12-28T22:18:34Z"
+},
+{
+"id": "916269b83287",
+"name": "Hexpol B",
+"from": 0.11,
+"to": 1.16,
+"date": "2023-09-12",
+"seen": "2026-12-28T22:18:34Z"
+},
+{
+"id": "8d10dcb35584",
+"name": "Holmen B",
+"from": 2.14,
+"to": 2.6,
+"date": "2023-09-12",
+"seen": "2026-12-28T22:18:34Z"
+},
+{
+"id": "a64cf14a1ded",
+"name": "Hansa Biopharma",
+"from": 4.99,
+"to": 5.68,
+"date": "2023-09-12",
+"seen": "2026-12-28T22:18:34Z"
+},
+{
+"id": "9a4f5cec0a8c",
+"name": "Avanza Bank",
+"from": 6.11,
+"to": 8.55,
+"date": "2023-09-12",
+"seen": "2026-12-28T22:18:34Z"
+},
+{
+"id": "5d5c9e869be1",
+"name": "Kinnevik B",
+"from": 5.83,
+"to": 1.99,
+"date": "2023-09-12",
+"seen": "2026-12-28T22:18:34Z"
+},
+{
+"id": "c59d7c808102",
+"name": "Hms Networks",
+"from": 0.7,
+"to": 3.31,
+"date": "2023-09-12",
+"seen": "2026-12-28T22:18:34Z"
+},
+{
+"id": "76019d6be6ac",
+"name": "Moberg Pharma",
+"from": 0.83,
+"to": 1.06,
+"date": "2023-09-12",
+"seen": "2026-12-28T22:18:34Z"
+},
+{
+"id": "5402f45781e8",
+"name": "Byggmax",
+"from": 0.44,
+"to": 2.33,
+"date": "2023-09-12",
+"seen": "2026-12-28T22:18:34Z"
+},
+{
+"id": "ee005aece107",
+"name": "Trelleborg B",
+"from": 1.07,
+"to": 2.45,
+"date": "2023-09-12",
+"seen": "2026-12-28T22:18:34Z"
+},
+{
+"id": "bcf58e78e26b",
+"name": "Inwido",
+"from": 1.38,
+"to": 1.21,
+"date": "2023-09-12",
+"seen": "2026-12-28T22:18:34Z"
+},
+{
+"id": "e3148920308c",
+"name": "Intellego Technologies",
+"from": 0.99,
+"to": 0.41,
+"date": "2023-09-12",
+"seen": "2026-12-28T22:18:34Z"
+},
+{
+"id": "637659f09ee7",
+"name": "Sas",
+"from": 0.19,
+"to": 5.85,
+"date": "2023-09-12",
+"seen": "2026-12-28T22:18:34Z"
+},
+{
+"id": "47564399a13b",
+"name": "Bhg",
+"from": 0.69,
+"to": 5.11,
+"date": "2023-09-12",
+"seen": "2026-12-28T22:18:34Z"
+},
+{
+"id": "f7092f5f3466",
+"name": "Garo",
+"from": 0.78,
+"to": 0.69,
+"date": "2023-09-13",
+"seen": "2026-12-28T22:18:34Z"
+},
+{
+"id": "be7c8b63d262",
+"name": "Fingerprint Cards",
+"from": 0.51,
+"to": 6.71,
+"date": "2023-09-13",
+"seen": "2026-12-28T22:18:34Z"
+},
+{
+"id": "1089ac1ed16a",
+"name": "Nanexa",
+"from": 0.55,
+"to": 0.47,
+"date": "2023-09-13",
+"seen": "2026-12-28T22:18:34Z"
+},
+{
+"id": "c5671e830461",
+"name": "Ncab",
+"from": 0.3,
+"to": 0.57,
+"date": "2023-09-13",
+"seen": "2026-12-28T22:18:34Z"
+},
+{
+"id": "64e8ca2ad760",
+"name": "Catena Media P.l.c",
+"from": 0.52,
+"to": 1.86,
+"date": "2023-09-13",
+"seen": "2026-12-28T22:18:34Z"
+},
+{
+"id": "a4b94af4ccfc",
+"name": "Xbrane Biopharma",
+"from": 0.1,
+"to": 1.14,
+"date": "2023-09-13",
+"seen": "2026-12-28T22:18:34Z"
+},
+{
+"id": "3c6e191ceadd",
+"name": "Surgical Science Sweden",
+"from": 0.32,
+"to": 0.6,
+"date": "2023-09-13",
+"seen": "2026-12-28T22:18:34Z"
+},
+{
+"id": "461d572d5194",
+"name": "Gränges",
+"from": 0.4,
+"to": 0.89,
+"date": "2023-09-13",
+"seen": "2026-12-28T22:18:34Z"
+},
+{
+"id": "52b05e87513c",
+"name": "Sprint Bioscience",
+"from": 0.12,
+"to": 0.1,
+"date": "2023-09-13",
+"seen": "2026-12-28T22:18:34Z"
+},
+{
+"id": "c01e71d1b3c6",
+"name": "Vitrolife",
+"from": 1.08,
+"to": 1.07,
+"date": "2023-09-13",
+"seen": "2026-12-28T22:18:34Z"
+},
+{
+"id": "013efe61d56b",
+"name": "Nordnet",
+"from": 2.05,
+"to": 0.66,
+"date": "2023-09-13",
+"seen": "2026-12-28T22:18:34Z"
+},
+{
+"id": "7134f04be069",
+"name": "Storskogen",
+"from": 1.94,
+"to": 2.3,
+"date": "2023-09-13",
+"seen": "2026-12-28T22:18:34Z"
+},
+{
+"id": "1c58d7edefb0",
+"name": "Modern Times Mtg",
+"from": 3.27,
+"to": 1.74,
+"date": "2023-09-13",
+"seen": "2026-12-28T22:18:34Z"
+},
+{
+"id": "74948a4d2c57",
+"name": "Beijer Ref B",
+"from": 7.76,
+"to": 6.41,
+"date": "2023-09-13",
+"seen": "2026-12-28T22:18:34Z"
+},
+{
+"id": "c38be10103b7",
+"name": "Autoliv SDB",
+"from": 0.75,
+"to": 0.47,
+"date": "2023-09-13",
+"seen": "2026-12-28T22:18:34Z"
+},
+{
+"id": "be9151492c81",
+"name": "Synact Pharma",
+"from": 1.38,
+"to": 1.82,
+"date": "2023-09-13",
+"seen": "2026-12-28T22:18:34Z"
+},
+{
+"id": "5ef8e51be8ac",
+"name": "Mips",
+"from": 8.9,
+"to": 11.75,
+"date": "2023-09-13",
+"seen": "2026-12-28T22:18:34Z"
+},
+{
+"id": "4f15ca4b25c3",
+"name": "Instalco",
+"from": 4.29,
+"to": 3.22,
+"date": "2023-09-13",
+"seen": "2026-12-28T22:18:34Z"
+},
+{
+"id": "592c4b0b9066",
+"name": "SCA B",
+"from": 8.44,
+"to": 3.42,
+"date": "2023-09-13",
+"seen": "2026-12-28T22:18:34Z"
+},
+{
+"id": "65ae155bcd5b",
+"name": "Hexagon B",
+"from": 2.03,
+"to": 1.1,
+"date": "2023-09-13",
+"seen": "2026-12-28T22:18:34Z"
+},
+{
+"id": "86076a950183",
+"name": "Stillfront",
+"from": 2.63,
+"to": 2.6,
+"date": "2023-09-14",
+"seen": "2026-12-28T22:18:34Z"
+},
+{
+"id": "057358d885f3",
+"name": "Embracer B",
+"from": 6.98,
+"to": 5.57,
+"date": "2023-09-14",
+"seen": "2026-12-28T22:18:34Z"
+},
+{
+"id": "cc6fddcdede4",
+"name": "Hexatronic",
+"from": 7.11,
+"to": 10.79,
+"date": "2023-09-14",
+"seen": "2026-12-28T22:18:34Z"
+},
+{
+"id": "a148a805f200",
+"name": "Nobia",
+"from": 6.33,
+"to": 1.2,
+"date": "2023-09-14",
+"seen": "2026-12-28T22:18:34Z"
+},
+{
+"id": "ae6d1a7c0216",
+"name": "Enquest",
+"from": 0.3,
+"to": 1.36,
+"date": "2023-09-14",
+"seen": "2026-12-28T22:18:34Z"
+},
+{
+"id": "7e2bb38c2a2b",
+"name": "Lagercrantz B",
+"from": 1.5,
+"to": 0.55,
+"date": "2023-09-14",
+"seen": "2026-12-28T22:18:34Z"
+},
+{
+"id": "7ca3e026fe85",
+"name": "Sdiptech B",
+"from": 0.89,
+"to": 1.95,
+"date": "2023-09-14",
+"seen": "2026-12-28T22:18:34Z"
+},
+{
+"id": "6b218b4a6135",
+"name": "Handelsbanken A",
+"from": 3.62,
+"to": 5.01,
+"date": "2023-09-14",
+"seen": "2026-12-28T22:18:34Z"
+},
+{
+"id": "b8611f885cb8",
+"name": "SSAB B",
+"from": 2.86,
+"to": 1.82,
+"date": "2023-09-14",
+"seen": "2026-12-28T22:18:34Z"
+},
+{
+"id": "90a88ecb1eba",
+"name": "Intrum",
+"from": 11.01,
+"to": 10.99,
+"date": "2023-09-14",
+"seen": "2026-12-28T22:18:34Z"
+},
+{
+"id": "859952ae766e",
+"name": "Sinch",
+"from": 3.13,
+"to": 11.54,
+"date": "2023-09-14",
+"seen": "2026-12-28T22:18:34Z"
+},
+{
+"id": "f79b904a0cc6",
+"name": "Saab B",
+"from": 1.47,
+"to": 1.59,
+"date": "2023-09-14",
+"seen": "2026-12-28T22:18:34Z"
+},
+{
+"id": "6fb00ad7696b",
+"name": "Ericsson B",
+"from": 2.1,
+"to": 3.36,
+"date": "2023-09-14",
+"seen": "2026-12-28T22:18:34Z"
+},
+{
+"id": "58b52b0491ac",
+"name": "Telia",
+"from": 0.69,
+"to": 3.89,
+"date": "2023-09-14",
+"seen": "2026-12-28T22:18:34Z"
+},
+{
+"id": "f73192e1af27",
+"name": "Assa Abloy B",
+"from": 0.9,
+"to": 1.37,
+"date": "2023-09-14",
+"seen": "2026-12-28T22:18:34Z"
+},
+{
+"id": "0999dd9ef7b5",
+"name": "Thule",
+"from": 4.18,
+"to": 5.68,
+"date": "2023-09-14",
+"seen": "2026-12-28T22:18:34Z"
+},
+{
+"id": "2f8b36065775",
+"name": "Boliden",
+"from": 4.86,
+"to": 3.82,
+"date": "2023-09-14",
+"seen": "2026-12-28T22:18:34Z"
+},
+{
+"id": "ad0ff4e1bac4",
+"name": "Swedish Orphan Biovitrum",
+"from": 1.74,
+"to": 3.06,
+"date": "2023-09-14",
+"seen": "2026-12-28T22:18:34Z"
+},
+{
+"id": "2c7d3acc4d95",
+"name": "International Petroleum Corporation",
+"from": 1.28,
+"to": 0.84,
+"date": "2023-09-14",
+"seen": "2026-12-28T22:18:34Z"
+},
+{
+"id": "2c198759fb50",
+"name": "Volvo Car B",
+"from": 4.4,
+"to": 1.86,
+"date": "2023-09-14",
+"seen": "2026-12-28T22:18:34Z"
+},
+{
+"id": "841c8233c9ab",
+"name": "Electrolux B",
+"from": 9.82,
+"to": 5.4,
+"date": "2023-09-14",
+"seen": "2026-12-28T22:18:34Z"
+},
+{
+"id": "89ab2496eacf",
+"name": "Sandvik",
+"from": 0.69,
+"to": 0.99,
+"date": "2023-09-14",
+"seen": "2026-12-28T22:18:34Z"
+},
+{
+"id": "3ac6d5d3866a",
+"name": "Atlas Copco A",
+"from": 0.7,
+"to": 0.9,
+"date": "2023-09-14",
+"seen": "2026-12-28T22:18:34Z"
+},
+{
+"id": "0262524eec4d",
+"name": "Neobo Fastigheter",
+"from": 1.91,
+"to": 0.57,
+"date": "2023-09-14",
+"seen": "2026-12-28T22:18:34Z"
+},
+{
+"id": "7d21ad22d1d4",
+"name": "Balder B",
+"from": 3.77,
+"to": 6.1,
+"date": "2023-09-14",
+"seen": "2026-12-28T22:18:34Z"
+},
+{
+"id": "fdeadb8d9f7f",
+"name": "Husqvarna B",
+"from": 4.71,
+"to": 4.68,
+"date": "2023-09-14",
+"seen": "2026-12-28T22:18:34Z"
+},
+{
+"id": "3ad73f30013f",
+"name": "Q-linea",
+"from": 0.1,
+"to": 0.22,
+"date": "2023-09-14",
+"seen": "2026-12-28T22:18:34Z"
+},
+{
+"id": "bafc6ced5ea6",
+"name": "Powercell Sweden",
+"from": 4.13,
+"to": 8.51,
+"date": "2023-09-14",
+"seen": "2026-12-28T22:18:34Z"
+},
+{
+"id": "8034e266d9c2",
+"name": "SBB B",
+"from": 13.61,
+"to": 18.76,
+"date": "2023-09-14",
+"seen": "2026-12-28T22:18:34Z"
+},
+{
+"id": "2ac8b24a9ee7",
+"name": "Oncopeptides",
+"from": 1.94,
+"to": 2.09,
+"date": "2023-09-14",
+"seen": "2026-12-28T22:18:34Z"
+},
+{
+"id": "7b78dcdd5c4a",
+"name": "Karnov",
+"from": 2.16,
+"to": 0.1,
+"date": "2021-01-07",
+"seen": "2026-12-28T22:18:34Z"
+},
+{
+"id": "42226612c2b3",
+"name": "Vitec Software",
+"from": 4.18,
+"to": 0.9,
+"date": "2023-09-14",
+"seen": "2026-12-28T22:18:34Z"
+},
+{
+"id": "d0f9c8daf6c8",
+"name": "Getinge B",
+"from": 2.38,
+"to": 2.13,
+"date": "2023-09-14",
+"seen": "2026-12-28T22:18:34Z"
+},
+{
+"id": "8cfb4f41fec6",
+"name": "Fortnox",
+"from": 0.2,
+"to": 3.24,
+"date": "2023-09-14",
+"seen": "2026-12-28T22:18:34Z"
+},
+{
+"id": "434647aebb4e",
+"name": "Elekta B",
+"from": 14.75,
+"to": 13.05,
+"date": "2023-09-14",
+"seen": "2026-12-28T22:18:34Z"
+},
+{
+"id": "02f636c4c2f1",
+"name": "New Wave",
+"from": 8.26,
+"to": 4.48,
+"date": "2023-09-14",
+"seen": "2026-12-28T22:18:34Z"
+},
+{
+"id": "276aa30cac85",
+"name": "Bico",
+"from": 0.58,
+"to": 3.95,
+"date": "2023-09-14",
+"seen": "2026-12-28T22:18:34Z"
+},
+{
+"id": "eb61d12f6f42",
+"name": "Vnv Global",
+"from": 0.59,
+"to": 3.05,
+"date": "2023-09-14",
+"seen": "2026-12-28T22:18:34Z"
+},
+{
+"id": "c92b6cfcea36",
+"name": "Viaplay B",
+"from": 0.21,
+"to": 11.88,
+"date": "2023-09-14",
+"seen": "2026-12-28T22:18:34Z"
+},
+{
+"id": "667424e87451",
+"name": "Engcon B",
+"from": 5.01,
+"to": 0.4,
+"date": "2023-09-15",
+"seen": "2026-12-28T22:18:34Z"
+},
+{
+"id": "bd7c9e805f7f",
+"name": "Nibe Industrier",
+"from": 6.39,
+"to": 3.86,
+"date": "2023-09-15",
+"seen": "2026-12-28T22:18:34Z"
+},
+{
+"id": "c5447b424020",
+"name": "Essity B",
+"from": 4.25,
+"to": 2.04,
+"date": "2023-09-15",
+"seen": "2026-12-28T22:18:34Z"
+},
+{
+"id": "47a2fc4800ee",
+"name": "Tethys Oil",
+"from": 0.12,
+"to": 0.68,
+"date": "2023-09-15",
+"seen": "2026-12-28T22:18:34Z"
+},
+{
+"id": "2cce38e0d6fa",
+"name": "Securitas B",
+"from": 5.04,
+"to": 6.09,
+"date": "2023-09-15",
+"seen": "2026-12-28T22:18:34Z"
+},
+{
+"id": "825cdc890448",
+"name": "Billerud",
+"from": 2.36,
+"to": 3.59,
+"date": "2023-09-15",
+"seen": "2026-12-28T22:18:34Z"
+},
+{
+"id": "b120a57a31ae",
+"name": "Jm",
+"from": 11.99,
+"to": 15.3,
+"date": "2023-09-15",
+"seen": "2026-12-28T22:18:34Z"
+},
+{
+"id": "09575006747a",
+"name": "Wallenstam B",
+"from": 3.61,
+"to": 3.25,
+"date": "2023-09-15",
+"seen": "2026-12-28T22:18:34Z"
+},
+{
+"id": "beb28f00ed18",
+"name": "H&M B",
+"from": 4.35,
+"to": 4.54,
+"date": "2023-09-15",
+"seen": "2026-12-28T22:18:34Z"
+},
+{
+"id": "2e3bd6e2fb5d",
+"name": "SKF B",
+"from": 7.69,
+"to": 4.54,
+"date": "2023-09-15",
+"seen": "2026-12-28T22:18:34Z"
+},
 {
 "id": "dba39f48bcd4",
 "name": "Index Pharmaceuticals",
@@ -23394,1966 +25820,6 @@
 "to": 1.48,
 "date": "2026-11-26",
 "seen": "2026-12-28T22:03:41Z"
-},
-{
-"id": "5f73fc65256a",
-"name": "Ratos B",
-"from": 1.45,
-"to": 0.3,
-"date": "2026-06-02",
-"seen": "2026-12-28T22:03:41Z"
-},
-{
-"id": "1a588b0514d0",
-"name": "Bufab",
-"from": 0.36,
-"to": 0.72,
-"date": "2026-12-01",
-"seen": "2026-12-28T22:03:41Z"
-},
-{
-"id": "aa9020c8fa7e",
-"name": "B3 Consulting",
-"from": 0.1,
-"to": 0.19,
-"date": "2026-12-01",
-"seen": "2026-12-28T22:03:41Z"
-},
-{
-"id": "b76e8db9e6aa",
-"name": "AFRY",
-"from": 0.19,
-"to": 0.49,
-"date": "2026-12-02",
-"seen": "2026-12-28T22:03:41Z"
-},
-{
-"id": "6e365818d196",
-"name": "Clas Ohlson B",
-"from": 1.86,
-"to": 1.45,
-"date": "2026-12-02",
-"seen": "2026-12-28T22:03:41Z"
-},
-{
-"id": "66ba517ca596",
-"name": "Egetis Therapeutics",
-"from": 0.79,
-"to": 0.19,
-"date": "2026-11-24",
-"seen": "2026-12-28T22:03:41Z"
-},
-{
-"id": "0c9f7ef4806f",
-"name": "Kambi",
-"from": 0.46,
-"to": 0.58,
-"date": "2026-12-02",
-"seen": "2026-12-28T22:03:41Z"
-},
-{
-"id": "d007b7ebb14d",
-"name": "Diös Fastigheter",
-"from": 0.88,
-"to": 0.94,
-"date": "2026-12-01",
-"seen": "2026-12-28T22:03:41Z"
-},
-{
-"id": "681725375b25",
-"name": "Coor Service Management",
-"from": 0.43,
-"to": 0.62,
-"date": "2026-12-03",
-"seen": "2026-12-28T22:03:41Z"
-},
-{
-"id": "a176a579ff52",
-"name": "Gränges",
-"from": 0.89,
-"to": 0.4,
-"date": "2026-12-03",
-"seen": "2026-12-28T22:03:41Z"
-},
-{
-"id": "de5e4aca2ba0",
-"name": "Rejlers",
-"from": 0.1,
-"to": 2.03,
-"date": "2026-12-03",
-"seen": "2026-12-28T22:03:41Z"
-},
-{
-"id": "6e34655cd5d2",
-"name": "Medicover B",
-"from": 0.21,
-"to": 0.4,
-"date": "2026-12-04",
-"seen": "2026-12-28T22:03:41Z"
-},
-{
-"id": "06a88d7937d3",
-"name": "Saniona",
-"from": 0.83,
-"to": 0.34,
-"date": "2026-11-24",
-"seen": "2026-12-28T22:03:41Z"
-},
-{
-"id": "bcfef5a37dd3",
-"name": "Eolus Vind",
-"from": 0.76,
-"to": 0.2,
-"date": "2026-12-04",
-"seen": "2026-12-28T22:03:41Z"
-},
-{
-"id": "a0d2d04bbf93",
-"name": "Industrivarden C",
-"from": 1.07,
-"to": 2.09,
-"date": "2026-12-03",
-"seen": "2026-12-28T22:03:41Z"
-},
-{
-"id": "5fd5787f4399",
-"name": "Xbrane Biopharma",
-"from": 1.14,
-"to": 0.1,
-"date": "2026-12-07",
-"seen": "2026-12-28T22:03:41Z"
-},
-{
-"id": "faf7ac497656",
-"name": "Investor B",
-"from": 0.1,
-"to": 0.15,
-"date": "2026-01-02",
-"seen": "2026-12-28T22:03:41Z"
-},
-{
-"id": "48d6116a7cfc",
-"name": "Sectra B",
-"from": 0.88,
-"to": 0.58,
-"date": "2026-09-28",
-"seen": "2026-12-28T22:03:41Z"
-},
-{
-"id": "7e1d5652fae8",
-"name": "Axfood",
-"from": 1.85,
-"to": 3.62,
-"date": "2026-11-18",
-"seen": "2026-12-28T22:03:41Z"
-},
-{
-"id": "a84349e6eb20",
-"name": "Viaplay B",
-"from": 11.88,
-"to": 0.21,
-"date": "2026-11-24",
-"seen": "2026-12-28T22:03:41Z"
-},
-{
-"id": "6e2caf4f1910",
-"name": "Atlas Copco A",
-"from": 0.9,
-"to": 0.7,
-"date": "2026-11-16",
-"seen": "2026-12-28T22:03:41Z"
-},
-{
-"id": "aabc7c8d95bb",
-"name": "Mycronic",
-"from": 0.64,
-"to": 0.84,
-"date": "2026-12-08",
-"seen": "2026-12-28T22:03:41Z"
-},
-{
-"id": "9091d4cc3dd1",
-"name": "Ncab",
-"from": 0.57,
-"to": 0.3,
-"date": "2026-12-08",
-"seen": "2026-12-28T22:03:41Z"
-},
-{
-"id": "477b5fa67e8a",
-"name": "Hexpol B",
-"from": 1.16,
-"to": 0.11,
-"date": "2026-10-26",
-"seen": "2026-12-28T22:03:41Z"
-},
-{
-"id": "8efd8ea234be",
-"name": "Attendo",
-"from": 1.14,
-"to": 0.38,
-"date": "2026-12-11",
-"seen": "2026-12-28T22:03:41Z"
-},
-{
-"id": "fbd7d7d8ccc5",
-"name": "Byggmax",
-"from": 2.33,
-"to": 0.44,
-"date": "2026-12-14",
-"seen": "2026-12-28T22:03:41Z"
-},
-{
-"id": "a9a6700c72c7",
-"name": "Trelleborg B",
-"from": 2.45,
-"to": 1.07,
-"date": "2026-12-14",
-"seen": "2026-12-28T22:03:41Z"
-},
-{
-"id": "b87f6a1d7110",
-"name": "G5 Entertainment",
-"from": 1.49,
-"to": 0.49,
-"date": "2026-12-01",
-"seen": "2026-12-28T22:03:41Z"
-},
-{
-"id": "6b0d7b1fdb52",
-"name": "Nelly",
-"from": 0.19,
-"to": 0.49,
-"date": "2026-12-14",
-"seen": "2026-12-28T22:03:41Z"
-},
-{
-"id": "6ffbca11fe15",
-"name": "Np3 Fastigheter",
-"from": 0.3,
-"to": 0.42,
-"date": "2026-10-16",
-"seen": "2026-12-28T22:03:41Z"
-},
-{
-"id": "ef8d5397707e",
-"name": "Sprint Bioscience",
-"from": 0.1,
-"to": 0.12,
-"date": "2026-12-14",
-"seen": "2026-12-28T22:03:41Z"
-},
-{
-"id": "0ac90ea6b0a0",
-"name": "Clavister",
-"from": 0.1,
-"to": 0.49,
-"date": "2026-12-15",
-"seen": "2026-12-28T22:03:41Z"
-},
-{
-"id": "2afe56236821",
-"name": "Indutrade",
-"from": 1.04,
-"to": 1.7,
-"date": "2026-12-14",
-"seen": "2026-12-28T22:03:41Z"
-},
-{
-"id": "cebbb8f204d4",
-"name": "Orexo",
-"from": 3.2,
-"to": 0.24,
-"date": "2025-09-09",
-"seen": "2026-12-28T22:03:41Z"
-},
-{
-"id": "6fcba6f10636",
-"name": "Bure Equity",
-"from": 0.69,
-"to": 0.52,
-"date": "2026-11-30",
-"seen": "2026-12-28T22:03:41Z"
-},
-{
-"id": "3f4279f6155a",
-"name": "W5 Solutions",
-"from": 0.19,
-"to": 0.3,
-"date": "2026-11-20",
-"seen": "2026-12-28T22:03:41Z"
-},
-{
-"id": "5cf33b2bf1cb",
-"name": "Vnv Global",
-"from": 3.05,
-"to": 0.59,
-"date": "2026-12-16",
-"seen": "2026-12-28T22:03:41Z"
-},
-{
-"id": "1fb33036f0df",
-"name": "Hanza",
-"from": 0.41,
-"to": 1.41,
-"date": "2026-12-16",
-"seen": "2026-12-28T22:03:41Z"
-},
-{
-"id": "3f6882cb863d",
-"name": "Autoliv SDB",
-"from": 0.47,
-"to": 0.75,
-"date": "2026-12-16",
-"seen": "2026-12-28T22:03:41Z"
-},
-{
-"id": "4555f93294ec",
-"name": "International Petroleum Corporation",
-"from": 0.84,
-"to": 1.28,
-"date": "2026-12-16",
-"seen": "2026-12-28T22:03:41Z"
-},
-{
-"id": "617a92a48369",
-"name": "Ambea",
-"from": 1.05,
-"to": 1.29,
-"date": "2026-12-16",
-"seen": "2026-12-28T22:03:41Z"
-},
-{
-"id": "beaf3bf6c5b1",
-"name": "EQT",
-"from": 1.01,
-"to": 3.07,
-"date": "2026-12-16",
-"seen": "2026-12-28T22:03:41Z"
-},
-{
-"id": "3b1cc1c958cc",
-"name": "NCC B",
-"from": 1.29,
-"to": 0.21,
-"date": "2026-12-09",
-"seen": "2026-12-28T22:03:41Z"
-},
-{
-"id": "8e3aa9e8aafa",
-"name": "Swedish Orphan Biovitrum",
-"from": 3.06,
-"to": 1.74,
-"date": "2026-12-16",
-"seen": "2026-12-28T22:03:41Z"
-},
-{
-"id": "ca7f1be9ef23",
-"name": "Cloetta B",
-"from": 0.81,
-"to": 0.1,
-"date": "2026-12-10",
-"seen": "2026-12-28T22:03:41Z"
-},
-{
-"id": "b4f2e08ff594",
-"name": "Husqvarna B",
-"from": 4.68,
-"to": 4.71,
-"date": "2026-12-17",
-"seen": "2026-12-28T22:03:41Z"
-},
-{
-"id": "a594dcb59dbf",
-"name": "Paradox Interactive",
-"from": 0.43,
-"to": 1.92,
-"date": "2026-12-17",
-"seen": "2026-12-28T22:03:41Z"
-},
-{
-"id": "53f69bd2614e",
-"name": "Lagercrantz B",
-"from": 0.55,
-"to": 1.5,
-"date": "2026-12-11",
-"seen": "2026-12-28T22:03:41Z"
-},
-{
-"id": "2f9bc4e6ad45",
-"name": "Volvo A",
-"from": 0.9,
-"to": 1.04,
-"date": "2026-12-17",
-"seen": "2026-12-28T22:03:41Z"
-},
-{
-"id": "01852f8b43fe",
-"name": "Hufvudstaden A",
-"from": 1.17,
-"to": 2.0,
-"date": "2026-12-01",
-"seen": "2026-12-28T22:03:41Z"
-},
-{
-"id": "64d153810bed",
-"name": "Stora Enso R",
-"from": 0.1,
-"to": 0.17,
-"date": "2026-04-01",
-"seen": "2026-12-28T22:03:41Z"
-},
-{
-"id": "eccd1d476901",
-"name": "Flat Capital",
-"from": 0.49,
-"to": 0.3,
-"date": "2026-12-01",
-"seen": "2026-12-28T22:03:41Z"
-},
-{
-"id": "c98c448ebcd5",
-"name": "Alfa Laval",
-"from": 1.24,
-"to": 0.9,
-"date": "2026-12-17",
-"seen": "2026-12-28T22:03:41Z"
-},
-{
-"id": "b67ab90ca118",
-"name": "Nolato B",
-"from": 0.84,
-"to": 0.91,
-"date": "2026-12-17",
-"seen": "2026-12-28T22:03:41Z"
-},
-{
-"id": "e8703727634f",
-"name": "Securitas B",
-"from": 6.09,
-"to": 5.04,
-"date": "2026-12-17",
-"seen": "2026-12-28T22:03:41Z"
-},
-{
-"id": "fba2bf6bebf1",
-"name": "Proact IT",
-"from": 0.1,
-"to": 0.18,
-"date": "2026-12-17",
-"seen": "2026-12-28T22:03:41Z"
-},
-{
-"id": "292b81b1741c",
-"name": "Atrium Ljungberg B",
-"from": 0.98,
-"to": 1.18,
-"date": "2026-12-17",
-"seen": "2026-12-28T22:03:41Z"
-},
-{
-"id": "a56b8c8d9bee",
-"name": "Knowit",
-"from": 1.82,
-"to": 1.36,
-"date": "2026-12-17",
-"seen": "2026-12-28T22:03:41Z"
-},
-{
-"id": "656384f6e3f8",
-"name": "Alligator Bioscience",
-"from": 0.48,
-"to": 1.23,
-"date": "2026-12-16",
-"seen": "2026-12-28T22:03:41Z"
-},
-{
-"id": "6719841c812c",
-"name": "Telia",
-"from": 3.89,
-"to": 0.69,
-"date": "2026-12-17",
-"seen": "2026-12-28T22:03:41Z"
-},
-{
-"id": "a5e8810d66cd",
-"name": "Mildef",
-"from": 0.49,
-"to": 4.17,
-"date": "2026-12-18",
-"seen": "2026-12-28T22:03:41Z"
-},
-{
-"id": "dde5a82002a6",
-"name": "Vitrolife",
-"from": 1.07,
-"to": 1.08,
-"date": "2026-12-18",
-"seen": "2026-12-28T22:03:41Z"
-},
-{
-"id": "5bd539d2c2e7",
-"name": "Scandic Hotels",
-"from": 9.8,
-"to": 2.62,
-"date": "2026-12-18",
-"seen": "2026-12-28T22:03:41Z"
-},
-{
-"id": "4e0bb2d6962f",
-"name": "Svolder",
-"from": 0.58,
-"to": 2.05,
-"date": "2026-12-18",
-"seen": "2026-12-28T22:03:41Z"
-},
-{
-"id": "e7bc2a601229",
-"name": "Hexagon B",
-"from": 1.1,
-"to": 2.03,
-"date": "2026-12-17",
-"seen": "2026-12-28T22:03:41Z"
-},
-{
-"id": "87cc417def5b",
-"name": "Synact Pharma",
-"from": 1.82,
-"to": 1.38,
-"date": "2026-12-18",
-"seen": "2026-12-28T22:03:41Z"
-},
-{
-"id": "ed6484a17c7d",
-"name": "Modern Times Mtg",
-"from": 1.74,
-"to": 3.27,
-"date": "2026-12-17",
-"seen": "2026-12-28T22:03:41Z"
-},
-{
-"id": "27d2f12cafa5",
-"name": "Catena",
-"from": 1.15,
-"to": 3.3,
-"date": "2026-12-18",
-"seen": "2026-12-28T22:03:41Z"
-},
-{
-"id": "0b59a76405be",
-"name": "Betsson B",
-"from": 2.17,
-"to": 2.49,
-"date": "2026-12-18",
-"seen": "2026-12-28T22:03:41Z"
-},
-{
-"id": "9dcdf09a707d",
-"name": "Addnode",
-"from": 0.36,
-"to": 2.49,
-"date": "2026-11-30",
-"seen": "2026-12-28T22:03:41Z"
-},
-{
-"id": "fb758b7559e8",
-"name": "Sandvik",
-"from": 0.99,
-"to": 0.69,
-"date": "2026-12-18",
-"seen": "2026-12-28T22:03:41Z"
-},
-{
-"id": "0204da58c614",
-"name": "Scandi Standard",
-"from": 0.37,
-"to": 0.22,
-"date": "2026-12-02",
-"seen": "2026-12-28T22:03:41Z"
-},
-{
-"id": "9b7a63cfcd82",
-"name": "Orrön Energy",
-"from": 6.65,
-"to": 2.19,
-"date": "2026-12-18",
-"seen": "2026-12-28T22:03:41Z"
-},
-{
-"id": "26a030ecf359",
-"name": "Fabege",
-"from": 5.67,
-"to": 1.58,
-"date": "2026-12-18",
-"seen": "2026-12-28T22:03:41Z"
-},
-{
-"id": "dfec9139c3d0",
-"name": "Assa Abloy B",
-"from": 1.37,
-"to": 0.9,
-"date": "2026-12-18",
-"seen": "2026-12-28T22:03:41Z"
-},
-{
-"id": "aac86f2a0f45",
-"name": "Corem Property",
-"from": 2.2,
-"to": 4.68,
-"date": "2026-12-18",
-"seen": "2026-12-28T22:03:41Z"
-},
-{
-"id": "6c26138f564e",
-"name": "Acconeer",
-"from": 0.46,
-"to": 0.6,
-"date": "2026-12-21",
-"seen": "2026-12-28T22:03:41Z"
-},
-{
-"id": "a84da12b04b3",
-"name": "H&M B",
-"from": 4.54,
-"to": 4.35,
-"date": "2026-12-21",
-"seen": "2026-12-28T22:03:41Z"
-},
-{
-"id": "207a2bc53b15",
-"name": "Biogaia",
-"from": 0.6,
-"to": 0.59,
-"date": "2026-12-21",
-"seen": "2026-12-28T22:03:41Z"
-},
-{
-"id": "f35271bd48d7",
-"name": "Skanska B",
-"from": 3.01,
-"to": 2.05,
-"date": "2026-12-21",
-"seen": "2026-12-28T22:03:41Z"
-},
-{
-"id": "2b43e27356d7",
-"name": "Immunovia",
-"from": 0.37,
-"to": 1.08,
-"date": "2026-12-21",
-"seen": "2026-12-28T22:03:41Z"
-},
-{
-"id": "858c3cfd8f86",
-"name": "Ericsson B",
-"from": 3.36,
-"to": 2.1,
-"date": "2026-12-21",
-"seen": "2026-12-28T22:03:41Z"
-},
-{
-"id": "fb0ba911cd0c",
-"name": "Creades",
-"from": 0.48,
-"to": 0.2,
-"date": "2026-12-10",
-"seen": "2026-12-28T22:03:41Z"
-},
-{
-"id": "8972afc2c10e",
-"name": "SSAB B",
-"from": 1.82,
-"to": 2.86,
-"date": "2026-12-21",
-"seen": "2026-12-28T22:03:41Z"
-},
-{
-"id": "044b620034cc",
-"name": "Storskogen",
-"from": 2.3,
-"to": 1.94,
-"date": "2026-12-21",
-"seen": "2026-12-28T22:03:41Z"
-},
-{
-"id": "f8c8ed277915",
-"name": "Cantargia",
-"from": 1.47,
-"to": 1.76,
-"date": "2026-12-21",
-"seen": "2026-12-28T22:03:41Z"
-},
-{
-"id": "38b270e745f0",
-"name": "Oncopeptides",
-"from": 2.09,
-"to": 1.94,
-"date": "2026-12-09",
-"seen": "2026-12-28T22:03:41Z"
-},
-{
-"id": "de5349fa1b40",
-"name": "Lifco B",
-"from": 0.68,
-"to": 3.5,
-"date": "2026-12-09",
-"seen": "2026-12-28T22:03:41Z"
-},
-{
-"id": "94500f47d45e",
-"name": "AddLife B",
-"from": 0.87,
-"to": 0.19,
-"date": "2026-11-16",
-"seen": "2026-12-28T22:03:41Z"
-},
-{
-"id": "63f28122d24b",
-"name": "Lime Technologies",
-"from": 0.29,
-"to": 0.99,
-"date": "2026-12-14",
-"seen": "2026-12-28T22:03:41Z"
-},
-{
-"id": "ce9ef72125e8",
-"name": "Bico",
-"from": 3.95,
-"to": 0.58,
-"date": "2026-12-21",
-"seen": "2026-12-28T22:03:41Z"
-},
-{
-"id": "87cc96e9333a",
-"name": "Hoist Finance",
-"from": 1.33,
-"to": 1.07,
-"date": "2026-12-21",
-"seen": "2026-12-28T22:03:41Z"
-},
-{
-"id": "f94d80ac4e64",
-"name": "Karnov",
-"from": 0.1,
-"to": 2.16,
-"date": "2026-11-13",
-"seen": "2026-12-28T22:03:41Z"
-},
-{
-"id": "ebccf3618dc8",
-"name": "Saab B",
-"from": 1.59,
-"to": 1.47,
-"date": "2026-12-15",
-"seen": "2026-12-28T22:03:41Z"
-},
-{
-"id": "6692b9b3c133",
-"name": "Fasadgruppen",
-"from": 0.21,
-"to": 1.11,
-"date": "2026-12-21",
-"seen": "2026-12-28T22:03:41Z"
-},
-{
-"id": "50de5ae35f24",
-"name": "Sdiptech B",
-"from": 1.95,
-"to": 0.89,
-"date": "2026-12-21",
-"seen": "2026-12-28T22:03:41Z"
-},
-{
-"id": "55c68b76f48f",
-"name": "Tobii",
-"from": 0.58,
-"to": 4.13,
-"date": "2026-12-21",
-"seen": "2026-12-28T22:03:41Z"
-},
-{
-"id": "0cd810e64794",
-"name": "Re:newcell",
-"from": 2.61,
-"to": 0.64,
-"date": "2024-01-24",
-"seen": "2026-12-28T22:03:41Z"
-},
-{
-"id": "86262f04e8d2",
-"name": "Enquest",
-"from": 1.36,
-"to": 0.3,
-"date": "2024-03-26",
-"seen": "2026-12-28T22:03:41Z"
-},
-{
-"id": "7f52c3b4eba0",
-"name": "Sinch",
-"from": 11.54,
-"to": 3.13,
-"date": "2026-12-22",
-"seen": "2026-12-28T22:03:41Z"
-},
-{
-"id": "57f03a2b81c7",
-"name": "Kinnevik B",
-"from": 1.99,
-"to": 5.83,
-"date": "2026-12-11",
-"seen": "2026-12-28T22:03:41Z"
-},
-{
-"id": "df18f90ed5e8",
-"name": "Holmen B",
-"from": 2.6,
-"to": 2.14,
-"date": "2026-12-22",
-"seen": "2026-12-28T22:03:41Z"
-},
-{
-"id": "773683857aa8",
-"name": "Nobia",
-"from": 1.2,
-"to": 6.33,
-"date": "2026-12-22",
-"seen": "2026-12-28T22:03:41Z"
-},
-{
-"id": "ecf8cd4fe08c",
-"name": "Swedbank A",
-"from": 0.99,
-"to": 1.59,
-"date": "2026-12-22",
-"seen": "2026-12-28T22:03:41Z"
-},
-{
-"id": "9b5e198542e2",
-"name": "Fagerhult",
-"from": 0.3,
-"to": 1.04,
-"date": "2026-12-22",
-"seen": "2026-12-28T22:03:41Z"
-},
-{
-"id": "f2584377c0b7",
-"name": "Enad Global 7",
-"from": 0.2,
-"to": 0.77,
-"date": "2026-12-22",
-"seen": "2026-12-28T22:03:41Z"
-},
-{
-"id": "e80f06545e1d",
-"name": "Acast",
-"from": 0.19,
-"to": 0.38,
-"date": "2026-12-22",
-"seen": "2026-12-28T22:03:41Z"
-},
-{
-"id": "dad00c142056",
-"name": "SKF B",
-"from": 4.54,
-"to": 7.69,
-"date": "2026-12-22",
-"seen": "2026-12-28T22:03:41Z"
-},
-{
-"id": "23299445d0d7",
-"name": "Bonava",
-"from": 3.43,
-"to": 1.96,
-"date": "2026-12-22",
-"seen": "2026-12-28T22:03:41Z"
-},
-{
-"id": "55e7f28c3f65",
-"name": "Sagax B",
-"from": 0.55,
-"to": 2.16,
-"date": "2026-12-16",
-"seen": "2026-12-28T22:03:41Z"
-},
-{
-"id": "094cd24a43ab",
-"name": "Embracer B",
-"from": 5.57,
-"to": 6.98,
-"date": "2026-12-22",
-"seen": "2026-12-28T22:03:41Z"
-},
-{
-"id": "e294cd4813bf",
-"name": "Stendörren Fastigheter",
-"from": 0.14,
-"to": 0.3,
-"date": "2026-12-22",
-"seen": "2026-12-28T22:03:41Z"
-},
-{
-"id": "ec7284ed53e1",
-"name": "Instalco",
-"from": 3.22,
-"to": 4.29,
-"date": "2026-12-21",
-"seen": "2026-12-28T22:03:41Z"
-},
-{
-"id": "6a3f5995cd70",
-"name": "Castellum",
-"from": 5.36,
-"to": 7.29,
-"date": "2026-12-22",
-"seen": "2026-12-28T22:03:41Z"
-},
-{
-"id": "804277e07443",
-"name": "Evolution",
-"from": 1.28,
-"to": 3.8,
-"date": "2026-12-22",
-"seen": "2026-12-28T22:03:41Z"
-},
-{
-"id": "c818690bdfb6",
-"name": "Nordnet",
-"from": 0.66,
-"to": 2.05,
-"date": "2026-12-22",
-"seen": "2026-12-28T22:03:41Z"
-},
-{
-"id": "7db7f841ddd8",
-"name": "Storytel B",
-"from": 2.49,
-"to": 3.03,
-"date": "2026-12-22",
-"seen": "2026-12-28T22:03:41Z"
-},
-{
-"id": "de0cbfcde828",
-"name": "Handelsbanken A",
-"from": 5.01,
-"to": 3.62,
-"date": "2026-12-22",
-"seen": "2026-12-28T22:03:41Z"
-},
-{
-"id": "7b81aa9bbd25",
-"name": "Smart Eye",
-"from": 1.38,
-"to": 3.6,
-"date": "2026-12-22",
-"seen": "2026-12-28T22:03:41Z"
-},
-{
-"id": "0aa2289625fb",
-"name": "Minesto",
-"from": 0.2,
-"to": 5.13,
-"date": "2026-12-22",
-"seen": "2026-12-28T22:03:41Z"
-},
-{
-"id": "bd255cc4ffb1",
-"name": "Xspray Pharma",
-"from": 0.29,
-"to": 0.53,
-"date": "2026-12-17",
-"seen": "2026-12-28T22:03:41Z"
-},
-{
-"id": "a5c8081ae8d7",
-"name": "Raysearch Laboratories",
-"from": 0.54,
-"to": 6.66,
-"date": "2026-12-22",
-"seen": "2026-12-28T22:03:41Z"
-},
-{
-"id": "2932b36c0002",
-"name": "Hemnet",
-"from": 2.29,
-"to": 13.41,
-"date": "2026-12-22",
-"seen": "2026-12-28T22:03:41Z"
-},
-{
-"id": "57368322ba40",
-"name": "Hexatronic",
-"from": 10.79,
-"to": 7.11,
-"date": "2026-12-22",
-"seen": "2026-12-28T22:03:41Z"
-},
-{
-"id": "d1f25200a764",
-"name": "Terranet",
-"from": 0.48,
-"to": 1.02,
-"date": "2026-12-23",
-"seen": "2026-12-28T22:03:41Z"
-},
-{
-"id": "85ca3b4b2174",
-"name": "New Wave",
-"from": 4.48,
-"to": 8.26,
-"date": "2026-12-23",
-"seen": "2026-12-28T22:03:41Z"
-},
-{
-"id": "735acd0491fa",
-"name": "Sivers Semiconductors",
-"from": 0.89,
-"to": 9.85,
-"date": "2026-12-23",
-"seen": "2026-12-28T22:03:41Z"
-},
-{
-"id": "b23fd45a2699",
-"name": "Sedana Medical",
-"from": 1.81,
-"to": 1.29,
-"date": "2026-12-14",
-"seen": "2026-12-28T22:03:41Z"
-},
-{
-"id": "f753951be3c1",
-"name": "Cellavision",
-"from": 1.63,
-"to": 0.36,
-"date": "2026-12-17",
-"seen": "2026-12-28T22:03:41Z"
-},
-{
-"id": "f6d1b70029cb",
-"name": "Alleima",
-"from": 0.3,
-"to": 2.11,
-"date": "2026-12-23",
-"seen": "2026-12-28T22:03:41Z"
-},
-{
-"id": "a7106fe2282a",
-"name": "Mips",
-"from": 11.75,
-"to": 8.9,
-"date": "2026-12-21",
-"seen": "2026-12-28T22:03:41Z"
-},
-{
-"id": "142789e0f127",
-"name": "Logistea B",
-"from": 0.61,
-"to": 2.06,
-"date": "2026-12-23",
-"seen": "2026-12-28T22:03:41Z"
-},
-{
-"id": "180ae55b02c0",
-"name": "Tele2 B",
-"from": 4.1,
-"to": 2.17,
-"date": "2026-12-23",
-"seen": "2026-12-28T22:03:41Z"
-},
-{
-"id": "4a58b608fa35",
-"name": "Bravida",
-"from": 0.5,
-"to": 2.5,
-"date": "2026-12-23",
-"seen": "2026-12-28T22:03:41Z"
-},
-{
-"id": "d0c7e8097cba",
-"name": "Beijer Ref B",
-"from": 6.41,
-"to": 7.76,
-"date": "2026-12-23",
-"seen": "2026-12-28T22:03:41Z"
-},
-{
-"id": "1e9ca6f294e0",
-"name": "Arjo B",
-"from": 1.14,
-"to": 0.68,
-"date": "2026-12-07",
-"seen": "2026-12-28T22:03:41Z"
-},
-{
-"id": "94d971ab52e9",
-"name": "Engcon B",
-"from": 0.4,
-"to": 5.01,
-"date": "2026-12-23",
-"seen": "2026-12-28T22:03:41Z"
-},
-{
-"id": "5242ae71689f",
-"name": "Inwido",
-"from": 1.21,
-"to": 1.38,
-"date": "2026-12-23",
-"seen": "2026-12-28T22:03:41Z"
-},
-{
-"id": "8ba0a316d09d",
-"name": "SCA B",
-"from": 3.42,
-"to": 8.44,
-"date": "2026-12-23",
-"seen": "2026-12-28T22:03:41Z"
-},
-{
-"id": "d9f4d2266499",
-"name": "Rvrc",
-"from": 0.57,
-"to": 3.02,
-"date": "2026-12-23",
-"seen": "2026-12-28T22:03:41Z"
-},
-{
-"id": "36e6edaf8180",
-"name": "Dometic",
-"from": 4.15,
-"to": 3.59,
-"date": "2026-12-23",
-"seen": "2026-12-28T22:03:41Z"
-},
-{
-"id": "46622d93dc4d",
-"name": "Vitec Software",
-"from": 0.9,
-"to": 4.18,
-"date": "2026-12-22",
-"seen": "2026-12-28T22:03:41Z"
-},
-{
-"id": "29c834617878",
-"name": "Maha Energy",
-"from": 1.16,
-"to": 1.98,
-"date": "2026-12-23",
-"seen": "2026-12-28T22:03:41Z"
-},
-{
-"id": "9ab1836d60b9",
-"name": "Skistar B",
-"from": 1.17,
-"to": 0.72,
-"date": "2026-12-23",
-"seen": "2026-12-28T22:03:41Z"
-},
-{
-"id": "b36a7c709b98",
-"name": "Wallenstam B",
-"from": 3.25,
-"to": 3.61,
-"date": "2026-12-23",
-"seen": "2026-12-28T22:03:41Z"
-},
-{
-"id": "99f586e9add9",
-"name": "Troax",
-"from": 0.19,
-"to": 1.95,
-"date": "2026-12-23",
-"seen": "2026-12-28T22:03:41Z"
-},
-{
-"id": "48364998b899",
-"name": "Wihlborgs Fastigheter",
-"from": 1.68,
-"to": 3.01,
-"date": "2026-12-23",
-"seen": "2026-12-28T22:03:41Z"
-},
-{
-"id": "6e232978e2e0",
-"name": "Swedencare",
-"from": 1.16,
-"to": 1.27,
-"date": "2026-12-18",
-"seen": "2026-12-28T22:03:41Z"
-},
-{
-"id": "4f6568af7a2c",
-"name": "Getinge B",
-"from": 2.13,
-"to": 2.38,
-"date": "2026-12-21",
-"seen": "2026-12-28T22:03:41Z"
-},
-{
-"id": "cd4152b92ece",
-"name": "Avanza Bank",
-"from": 8.55,
-"to": 6.11,
-"date": "2026-12-23",
-"seen": "2026-12-28T22:03:41Z"
-},
-{
-"id": "5e36521a4033",
-"name": "Gomspace",
-"from": 0.1,
-"to": 0.98,
-"date": "2026-12-23",
-"seen": "2026-12-28T22:03:41Z"
-},
-{
-"id": "d0ea8c07aa1a",
-"name": "Ovzon",
-"from": 0.29,
-"to": 1.48,
-"date": "2026-12-23",
-"seen": "2026-12-28T22:03:41Z"
-},
-{
-"id": "c64be1fada23",
-"name": "Elekta B",
-"from": 13.05,
-"to": 14.75,
-"date": "2026-12-24",
-"seen": "2026-12-28T22:03:41Z"
-},
-{
-"id": "9214b8297ead",
-"name": "Boliden",
-"from": 3.82,
-"to": 4.86,
-"date": "2026-12-23",
-"seen": "2026-12-28T22:03:41Z"
-},
-{
-"id": "ddc32449cd15",
-"name": "Meko",
-"from": 0.68,
-"to": 2.22,
-"date": "2026-12-23",
-"seen": "2026-12-28T22:03:41Z"
-},
-{
-"id": "eed26ecddbc3",
-"name": "Epiroc B",
-"from": 1.05,
-"to": 2.11,
-"date": "2026-12-22",
-"seen": "2026-12-28T22:03:41Z"
-},
-{
-"id": "c094ac137871",
-"name": "Bonesupport",
-"from": 0.68,
-"to": 3.7,
-"date": "2026-12-23",
-"seen": "2026-12-28T22:03:41Z"
-},
-{
-"id": "f949c08d20f7",
-"name": "Essity B",
-"from": 2.04,
-"to": 4.25,
-"date": "2026-12-23",
-"seen": "2026-12-28T22:03:41Z"
-},
-{
-"id": "94ddc5acee11",
-"name": "Balder B",
-"from": 6.1,
-"to": 3.77,
-"date": "2026-12-23",
-"seen": "2026-12-28T22:03:41Z"
-},
-{
-"id": "980d7c233acb",
-"name": "Munters",
-"from": 0.58,
-"to": 7.69,
-"date": "2026-12-23",
-"seen": "2026-12-28T22:03:41Z"
-},
-{
-"id": "1ca39f88f71f",
-"name": "Hms Networks",
-"from": 3.31,
-"to": 0.7,
-"date": "2026-12-16",
-"seen": "2026-12-28T22:03:41Z"
-},
-{
-"id": "9840f9df8030",
-"name": "Intrum",
-"from": 10.99,
-"to": 11.01,
-"date": "2026-12-23",
-"seen": "2026-12-28T22:03:41Z"
-},
-{
-"id": "bec8721384f5",
-"name": "Nibe Industrier",
-"from": 3.86,
-"to": 6.39,
-"date": "2026-12-23",
-"seen": "2026-12-28T22:03:41Z"
-},
-{
-"id": "78f459a8bc37",
-"name": "Enea",
-"from": 0.47,
-"to": 0.8,
-"date": "2026-12-23",
-"seen": "2026-12-28T22:03:41Z"
-},
-{
-"id": "4110079034c3",
-"name": "Volvo Car B",
-"from": 1.86,
-"to": 4.4,
-"date": "2026-12-23",
-"seen": "2026-12-28T22:03:41Z"
-},
-{
-"id": "b3a1dd0eaeb1",
-"name": "Neobo Fastigheter",
-"from": 0.57,
-"to": 1.91,
-"date": "2026-12-23",
-"seen": "2026-12-28T22:03:41Z"
-},
-{
-"id": "5957d5592c1d",
-"name": "Surgical Science Sweden",
-"from": 0.6,
-"to": 0.32,
-"date": "2026-12-22",
-"seen": "2026-12-28T22:03:41Z"
-},
-{
-"id": "f59a54680c39",
-"name": "Powercell Sweden",
-"from": 8.51,
-"to": 4.13,
-"date": "2026-12-23",
-"seen": "2026-12-28T22:03:41Z"
-},
-{
-"id": "9599b1c07096",
-"name": "Zinzino",
-"from": 0.19,
-"to": 1.28,
-"date": "2026-12-17",
-"seen": "2026-12-28T22:03:41Z"
-},
-{
-"id": "31ec7c3405c8",
-"name": "Stillfront",
-"from": 2.6,
-"to": 2.63,
-"date": "2026-12-23",
-"seen": "2026-12-28T22:03:41Z"
-},
-{
-"id": "499ad99148f8",
-"name": "Boozt",
-"from": 3.03,
-"to": 1.0,
-"date": "2026-12-23",
-"seen": "2026-12-28T22:03:41Z"
-},
-{
-"id": "de70fe2a18ff",
-"name": "Addtech B",
-"from": 2.15,
-"to": 2.49,
-"date": "2026-12-22",
-"seen": "2026-12-28T22:03:41Z"
-},
-{
-"id": "63da0e76ef9d",
-"name": "Billerud",
-"from": 3.59,
-"to": 2.36,
-"date": "2026-12-23",
-"seen": "2026-12-28T22:03:41Z"
-},
-{
-"id": "de80d502701d",
-"name": "Gapwaves",
-"from": 0.29,
-"to": 0.6,
-"date": "2026-12-23",
-"seen": "2026-12-28T22:03:41Z"
-},
-{
-"id": "131afab65614",
-"name": "Boule Diagnostics",
-"from": 0.11,
-"to": 2.46,
-"date": "2026-12-22",
-"seen": "2026-12-28T22:03:41Z"
-},
-{
-"id": "12bffe412975",
-"name": "Electrolux B",
-"from": 5.4,
-"to": 9.82,
-"date": "2026-12-23",
-"seen": "2026-12-28T22:03:41Z"
-},
-{
-"id": "a8b3af7302bb",
-"name": "Thule",
-"from": 5.68,
-"to": 4.18,
-"date": "2026-12-23",
-"seen": "2026-12-28T22:03:41Z"
-},
-{
-"id": "3a73c6e90244",
-"name": "Vicore Pharma",
-"from": 0.75,
-"to": 6.71,
-"date": "2026-12-23",
-"seen": "2026-12-28T22:03:41Z"
-},
-{
-"id": "ce24c7331f06",
-"name": "SEB A",
-"from": 1.22,
-"to": 1.3,
-"date": "2026-12-23",
-"seen": "2026-12-28T22:03:41Z"
-},
-{
-"id": "c81240707d10",
-"name": "Duni",
-"from": 0.2,
-"to": 1.47,
-"date": "2026-12-25",
-"seen": "2026-12-28T22:03:41Z"
-},
-{
-"id": "0906e8d8aea2",
-"name": "Jm",
-"from": 15.3,
-"to": 11.99,
-"date": "2026-12-25",
-"seen": "2026-12-28T22:03:41Z"
-},
-{
-"id": "def67bbbd233",
-"name": "Note",
-"from": 1.09,
-"to": 4.4,
-"date": "2026-12-25",
-"seen": "2026-12-28T22:03:41Z"
-},
-{
-"id": "a45a1115b3dd",
-"name": "Invisio",
-"from": 0.37,
-"to": 6.2,
-"date": "2026-12-25",
-"seen": "2026-12-28T22:03:41Z"
-},
-{
-"id": "d7dfcdd35d7f",
-"name": "SBB B",
-"from": 18.76,
-"to": 13.61,
-"date": "2026-12-25",
-"seen": "2026-12-28T22:03:41Z"
-},
-{
-"id": "068f2bf84e8a",
-"name": "Truecaller B",
-"from": 8.11,
-"to": 7.7,
-"date": "2026-12-25",
-"seen": "2026-12-28T22:03:41Z"
-},
-{
-"id": "a42e2265a060",
-"name": "Hansa Biopharma",
-"from": 5.68,
-"to": 4.99,
-"date": "2026-12-23",
-"seen": "2026-12-28T22:03:41Z"
-},
-{
-"id": "aed4e210907f",
-"name": "AAK",
-"from": 1.68,
-"to": 7.21,
-"date": "2026-12-14",
-"seen": "2026-12-28T22:03:41Z"
-},
-{
-"id": "fb99dff8947e",
-"name": "Bioinvent International",
-"from": 0.29,
-"to": 3.23,
-"date": "2026-12-24",
-"seen": "2026-12-28T22:03:41Z"
-},
-{
-"id": "f9ae92066dd6",
-"name": "Camurus",
-"from": 0.56,
-"to": 3.16,
-"date": "2026-12-28",
-"seen": "2026-12-28T22:03:41Z"
-},
-{
-"id": "a69c03abb6af",
-"name": "Better Collective A/s",
-"from": 0.19,
-"to": 2.86,
-"date": "2026-12-21",
-"seen": "2026-12-28T22:03:41Z"
-},
-{
-"id": "496a0a5aee75",
-"name": "Strax",
-"from": 0.24,
-"to": 0.2,
-"date": "2020-03-13",
-"seen": "2026-12-28T21:30:04Z"
-},
-{
-"id": "0bd02b1f3c91",
-"name": "Recipharm",
-"from": 0.17,
-"to": 0.37,
-"date": "2020-08-07",
-"seen": "2026-12-28T21:30:04Z"
-},
-{
-"id": "989e0eb6bb66",
-"name": "Nobina",
-"from": 0.21,
-"to": 0.33,
-"date": "2020-08-12",
-"seen": "2026-12-28T21:30:04Z"
-},
-{
-"id": "f487d436a1a9",
-"name": "Alimak",
-"from": 1.01,
-"to": 0.1,
-"date": "2021-01-12",
-"seen": "2026-12-28T21:30:04Z"
-},
-{
-"id": "a6b1144bb5c4",
-"name": "Troax",
-"from": 1.95,
-"to": 0.19,
-"date": "2021-02-22",
-"seen": "2026-12-28T21:30:04Z"
-},
-{
-"id": "3c2d426c121e",
-"name": "Index Pharmaceuticals",
-"from": 0.1,
-"to": 0.21,
-"date": "2021-03-04",
-"seen": "2026-12-28T21:30:04Z"
-},
-{
-"id": "8b0c7da633f9",
-"name": "Duni",
-"from": 1.47,
-"to": 0.2,
-"date": "2021-03-09",
-"seen": "2026-12-28T21:30:04Z"
-},
-{
-"id": "477e39370c28",
-"name": "Rejlers",
-"from": 2.03,
-"to": 0.1,
-"date": "2021-03-10",
-"seen": "2026-12-28T21:30:04Z"
-},
-{
-"id": "08f8b67b6da6",
-"name": "Sensys Gatso",
-"from": 0.1,
-"to": 0.23,
-"date": "2021-03-19",
-"seen": "2026-12-28T21:30:04Z"
-},
-{
-"id": "54924a13ce43",
-"name": "AFRY",
-"from": 0.49,
-"to": 0.19,
-"date": "2021-03-30",
-"seen": "2026-12-28T21:30:04Z"
-},
-{
-"id": "d75936ffa2ae",
-"name": "Klövern",
-"from": 0.18,
-"to": 0.52,
-"date": "2021-04-09",
-"seen": "2026-12-28T21:30:04Z"
-},
-{
-"id": "fabfab137e2c",
-"name": "Nelly",
-"from": 0.49,
-"to": 0.19,
-"date": "2021-04-26",
-"seen": "2026-12-28T21:30:04Z"
-},
-{
-"id": "9e46f3973be0",
-"name": "Medivir",
-"from": 1.0,
-"to": 0.19,
-"date": "2021-05-31",
-"seen": "2026-12-28T21:30:04Z"
-},
-{
-"id": "d23952aa681f",
-"name": "Mycronic",
-"from": 0.84,
-"to": 0.64,
-"date": "2021-07-08",
-"seen": "2026-12-28T21:30:04Z"
-},
-{
-"id": "156cc1120f7e",
-"name": "Attendo",
-"from": 0.38,
-"to": 1.14,
-"date": "2021-07-15",
-"seen": "2026-12-28T21:30:04Z"
-},
-{
-"id": "5bd281e9c865",
-"name": "Collector",
-"from": 0.22,
-"to": 0.77,
-"date": "2021-08-10",
-"seen": "2026-12-28T21:30:04Z"
-},
-{
-"id": "156be30b70a5",
-"name": "Cloetta B",
-"from": 0.1,
-"to": 0.81,
-"date": "2021-10-25",
-"seen": "2026-12-28T21:30:04Z"
-},
-{
-"id": "7d3e3bda9490",
-"name": "Raysearch Laboratories",
-"from": 6.66,
-"to": 0.54,
-"date": "2021-11-11",
-"seen": "2026-12-28T21:30:04Z"
-},
-{
-"id": "43205489fefa",
-"name": "Ica Gruppen",
-"from": 0.55,
-"to": 2.7,
-"date": "2021-11-25",
-"seen": "2026-12-28T21:30:04Z"
-},
-{
-"id": "5ef09969ac40",
-"name": "Camurus",
-"from": 3.16,
-"to": 0.56,
-"date": "2021-11-26",
-"seen": "2026-12-28T21:30:04Z"
-},
-{
-"id": "5d0af65e44ab",
-"name": "Acast",
-"from": 0.38,
-"to": 0.19,
-"date": "2021-11-29",
-"seen": "2026-12-28T21:30:04Z"
-},
-{
-"id": "7ff5346912ca",
-"name": "Haldex",
-"from": 0.2,
-"to": 0.95,
-"date": "2021-12-02",
-"seen": "2026-12-28T21:30:04Z"
-},
-{
-"id": "18ea874a3323",
-"name": "Betsson B",
-"from": 2.49,
-"to": 2.17,
-"date": "2021-12-13",
-"seen": "2026-12-28T21:30:04Z"
-},
-{
-"id": "1ffcb24dc422",
-"name": "Veoneer",
-"from": 0.36,
-"to": 0.89,
-"date": "2021-12-16",
-"seen": "2026-12-28T21:30:04Z"
-},
-{
-"id": "48181f32d2ee",
-"name": "Scandi Standard",
-"from": 0.22,
-"to": 0.37,
-"date": "2021-12-16",
-"seen": "2026-12-28T21:30:04Z"
-},
-{
-"id": "0d6c36b9599d",
-"name": "Paradox Interactive",
-"from": 1.92,
-"to": 0.43,
-"date": "2022-01-12",
-"seen": "2026-12-28T21:30:04Z"
-},
-{
-"id": "d38ac4157f6a",
-"name": "Nederman",
-"from": 0.39,
-"to": 0.15,
-"date": "2022-01-31",
-"seen": "2026-12-28T21:30:04Z"
-},
-{
-"id": "26052155ffc5",
-"name": "Kindred",
-"from": 0.3,
-"to": 1.37,
-"date": "2022-02-14",
-"seen": "2026-12-28T21:30:04Z"
-},
-{
-"id": "f402b1e7f637",
-"name": "Clavister",
-"from": 0.49,
-"to": 0.1,
-"date": "2022-03-28",
-"seen": "2026-12-28T21:30:04Z"
-},
-{
-"id": "35597d250e0b",
-"name": "Xspray Pharma",
-"from": 0.53,
-"to": 0.29,
-"date": "2022-05-02",
-"seen": "2026-12-28T21:30:04Z"
-},
-{
-"id": "82326b79e3a2",
-"name": "Gapwaves",
-"from": 0.6,
-"to": 0.29,
-"date": "2022-06-30",
-"seen": "2026-12-28T21:30:04Z"
-},
-{
-"id": "edfc6807b616",
-"name": "Lime Technologies",
-"from": 0.99,
-"to": 0.29,
-"date": "2022-09-23",
-"seen": "2026-12-28T21:30:04Z"
-},
-{
-"id": "70a9b72b8a67",
-"name": "Irisity",
-"from": 0.1,
-"to": 0.57,
-"date": "2022-09-26",
-"seen": "2026-12-28T21:30:04Z"
-},
-{
-"id": "72aa3da8a138",
-"name": "Kancera",
-"from": 0.19,
-"to": 0.33,
-"date": "2022-12-06",
-"seen": "2026-12-28T21:30:04Z"
-},
-{
-"id": "6000cb0ba598",
-"name": "Hexicon",
-"from": 0.28,
-"to": 0.2,
-"date": "2022-12-07",
-"seen": "2026-12-28T21:30:04Z"
-},
-{
-"id": "7920467f84e8",
-"name": "Zinzino",
-"from": 1.28,
-"to": 0.19,
-"date": "2022-12-12",
-"seen": "2026-12-28T21:30:04Z"
-},
-{
-"id": "330be76b2075",
-"name": "Investor B",
-"from": 0.15,
-"to": 0.1,
-"date": "2022-12-14",
-"seen": "2026-12-28T21:30:04Z"
-},
-{
-"id": "f3a53479af76",
-"name": "Orexo",
-"from": 0.24,
-"to": 3.2,
-"date": "2022-12-29",
-"seen": "2026-12-28T21:30:04Z"
-},
-{
-"id": "c40c8cfa6436",
-"name": "Boule Diagnostics",
-"from": 2.46,
-"to": 0.11,
-"date": "2023-01-02",
-"seen": "2026-12-28T21:30:04Z"
-},
-{
-"id": "255586b4c5fa",
-"name": "Electrolux Professional B",
-"from": 0.92,
-"to": 2.03,
-"date": "2023-01-03",
-"seen": "2026-12-28T21:30:04Z"
-},
-{
-"id": "69b24862a26e",
-"name": "Meko",
-"from": 2.22,
-"to": 0.68,
-"date": "2023-02-03",
-"seen": "2026-12-28T21:30:04Z"
-},
-{
-"id": "2cb3cff1a599",
-"name": "Addnode",
-"from": 2.49,
-"to": 0.36,
-"date": "2023-02-15",
-"seen": "2026-12-28T21:30:04Z"
-},
-{
-"id": "4ca4ba3c571e",
-"name": "Medicover B",
-"from": 0.4,
-"to": 0.21,
-"date": "2023-03-16",
-"seen": "2026-12-28T21:30:04Z"
-},
-{
-"id": "47fb3dbe8a61",
-"name": "Bioinvent International",
-"from": 3.23,
-"to": 0.29,
-"date": "2023-03-20",
-"seen": "2026-12-28T21:30:04Z"
-},
-{
-"id": "b60ea26a0720",
-"name": "Invisio",
-"from": 6.2,
-"to": 0.37,
-"date": "2023-03-22",
-"seen": "2026-12-28T21:30:04Z"
-},
-{
-"id": "00165eda8e1c",
-"name": "Acconeer",
-"from": 0.6,
-"to": 0.46,
-"date": "2023-03-29",
-"seen": "2026-12-28T21:30:04Z"
-},
-{
-"id": "91629afdcabb",
-"name": "Ovzon",
-"from": 1.48,
-"to": 0.29,
-"date": "2023-04-17",
-"seen": "2026-12-28T21:30:04Z"
-},
-{
-"id": "c352854a0511",
-"name": "Fasadgruppen",
-"from": 1.11,
-"to": 0.21,
-"date": "2023-04-25",
-"seen": "2026-12-28T21:30:04Z"
-},
-{
-"id": "7624b566acd9",
-"name": "Cdon",
-"from": 0.19,
-"to": 0.99,
-"date": "2023-04-25",
-"seen": "2026-12-28T21:30:04Z"
-},
-{
-"id": "5c70daea584c",
-"name": "Stora Enso R",
-"from": 0.17,
-"to": 0.1,
-"date": "2023-04-27",
-"seen": "2026-12-28T21:30:04Z"
-},
-{
-"id": "b42bcd5a7593",
-"name": "Bure Equity",
-"from": 0.52,
-"to": 0.69,
-"date": "2023-04-28",
-"seen": "2026-12-28T21:30:04Z"
-},
-{
-"id": "69f5ac576366",
-"name": "Np3 Fastigheter",
-"from": 0.42,
-"to": 0.3,
-"date": "2023-05-03",
-"seen": "2026-12-28T21:30:04Z"
-},
-{
-"id": "c623cf536f15",
-"name": "Impact Coatings",
-"from": 0.19,
-"to": 0.33,
-"date": "2023-05-11",
-"seen": "2026-12-28T21:30:04Z"
-},
-{
-"id": "f4d9c1c81c83",
-"name": "Gomspace",
-"from": 0.98,
-"to": 0.1,
-"date": "2023-05-12",
-"seen": "2026-12-28T21:30:04Z"
-},
-{
-"id": "bc9b8611825d",
-"name": "Oscar Properties",
-"from": 0.24,
-"to": 0.75,
-"date": "2023-05-16",
-"seen": "2026-12-28T21:30:04Z"
 }
 ],
 "analystCounts": {
@@ -25833,6 +26299,6 @@
 "sell": 0
 }
 },
-"fiAt": "2026-12-28T22:03:41Z",
+"fiAt": "2026-12-28T22:18:34Z",
 "checked": "2026-12-28T22:00:00Z"
 }
