@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-28T07:00:14Z",
+"updated": "2026-12-28T07:05:10Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -10,14 +10,68 @@
 "gnews-ratings": "empty https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-target": "ok 1 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-upgrade": "empty https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-cover": "empty https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-market": "ok 11 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-cover": "HTTPError: HTTP Error 429: Too Many Requests (https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv)",
+"gnews-market": "ok 10 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
-"yahoo": "ok 19",
-"fi-insiders": "ok 21",
-"fi-shorts": "ok 327"
+"yahoo": "ok 19"
 },
 "news": [
+{
+"id": "c80d3509e165",
+"title": "Dystert på Asienbörser – Nissan backar efter fusionssamtal",
+"url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQUkxoMXRUWl9oV0RueWVTVHBJWDBGbHRsVExnRHRXaURzcVFIYVdIcVQ5YXNRb01pWDhvRkpCN1NCTFhMQ3dTcFhqWjBzcDZ0N2ZCbU1nakh3TGh0VkVZMGl0SjFGS2I2RzZuWUFHaVNjSEh1MzlPTEkxeVhYVk1FVzYzbnpDN1Nn?oc=5",
+"source": "Omni – Alla nyheter. Alla perspektiv.",
+"sourceId": "gnews-market",
+"time": "2026-12-28T07:01:26Z",
+"seen": "2026-12-28T07:05:10Z",
+"companies": [],
+"kind": "news",
+"cause": "Deal or takeover",
+"effect": -1,
+"effects": {}
+},
+{
+"id": "03351ee5d3e5",
+"title": "Överskott i Sveriges handelsbalans på 2,7 miljarder kronor i november (uppdatering)",
+"url": "https://www.placera.se/telegram/overskott-i-sveriges-handelsbalans-pa-2-7-miljarder-kronor-i-november-uppdatering-20261228",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-28T07:01:16Z",
+"seen": "2026-12-28T07:05:10Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {}
+},
+{
+"id": "009a8260d6b9",
+"title": "Konjunkturindikatorn i Turkiet sjönk i december",
+"url": "https://www.placera.se/telegram/konjunkturindikatorn-i-turkiet-sjonk-i-december-20261228",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-28T07:00:41Z",
+"seen": "2026-12-28T07:05:10Z",
+"companies": [],
+"kind": "news",
+"cause": "Share move",
+"effect": -1,
+"effects": {}
+},
+{
+"id": "2649a6fd369b",
+"title": "Överskott i Sveriges handelsbalans på 2,7 miljarder kronor i november",
+"url": "https://www.placera.se/telegram/overskott-i-sveriges-handelsbalans-pa-2-7-miljarder-kronor-i-november-20261228",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-28T07:00:18Z",
+"seen": "2026-12-28T07:05:10Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {}
+},
 {
 "id": "449739d84be1",
 "title": "Huangs affär skakade techvärlden – nu åtalas älskarinnans bolag",
@@ -5504,38 +5558,6 @@
 "cause": "News",
 "effect": 0,
 "effects": {}
-},
-{
-"id": "abe243e19496",
-"title": "EFN:s experter: Medvind trots en alltmer stormig värld?",
-"url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE51X0tjWWhrTHk0RkpPbmFZcVExazRnZjRMcGhGbGRGQm5DaDVrUnQ2eDZWRGdIekVTRmxRakt5cUZabm9OajF5S3R0R0NkbFYxeEZ0SHFrTmtVQTdBaHdmUER0RDZ1cUljR21SRy1rWXMzX3Fqa1BF?oc=5",
-"source": "EFN",
-"sourceId": "gnews-market",
-"time": "2026-12-25T07:02:57Z",
-"seen": "2026-12-25T07:03:49Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {}
-},
-{
-"id": "78b7f15d8ac5",
-"title": "Nike Mekibes: Börsen ska upp tvåsiffrigt 2027",
-"url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBId0dZak1OdmxfRDJDVVJkcmRfT0JBTDFPMFE2NTB5Mk9BZ252VDh5Q1U4eVpRUUhaamh2THpVNi1Qd0ZHdU9TQnRKOHFId1dneVF3MVhwbHlyWFhuMU0yLXFzMWpyR1dTUHRB?oc=5",
-"source": "EFN",
-"sourceId": "gnews-market",
-"time": "2026-12-25T07:02:22Z",
-"seen": "2026-12-25T07:03:49Z",
-"companies": [
-"Nike"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Nike": 0
-}
 }
 ],
 "ratings": [
