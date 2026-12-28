@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-28T08:55:15Z",
+"updated": "2026-12-28T09:00:38Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -7,17 +7,49 @@
 "realtid": "ok 10 from https://www.realtid.se/feed/",
 "affarsvarlden": "HTTPError: HTTP Error 404: Not Found (https://www.affarsvarlden.se/rss)",
 "borsvarlden": "HTTPError: HTTP Error 404: Not Found (https://borsvarlden.com/feed.xml)",
-"gnews-ratings": "empty https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-ratings": "ok 1 from https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-target": "ok 2 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-upgrade": "empty https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-cover": "empty https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-market": "ok 13 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-market": "ok 15 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
-"yahoo": "ok 19",
-"fi-insiders": "TimeoutError: The read operation timed out",
-"fi-shorts": "ok 327"
+"yahoo": "ok 19"
 },
 "news": [
+{
+"id": "65bcf9228d40",
+"title": "Källor: OpenAI:s intäktstillväxt bromsar in – missar interna mål i fjärde kvartalet – FT",
+"url": "https://www.placera.se/telegram/kallor-openai-s-intaktstillvaxt-bromsar-in-missar-interna-mal-i-fjarde-kvartalet-ft-20261228",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-28T08:59:41Z",
+"seen": "2026-12-28T09:00:38Z",
+"companies": [],
+"kind": "news",
+"cause": "Quarterly report",
+"effect": 0,
+"effects": {}
+},
+{
+"id": "d7a290e59142",
+"title": "Coinbase utsatt för cyberattack - förluster uppskattas till över 86 miljoner dollar",
+"url": "https://www.placera.se/telegram/coinbase-global-coinbase-utsatt-for-cyberattack-forluster-uppskattas-till-over-86-miljoner-dollar-20261228",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-28T08:58:24Z",
+"seen": "2026-12-28T09:00:38Z",
+"companies": [
+"Coinbase",
+"Coinbase Global"
+],
+"kind": "news",
+"cause": "News",
+"effect": -1,
+"effects": {
+"Coinbase": 0,
+"Coinbase Global": -1
+}
+},
 {
 "id": "059213d812b8",
 "title": "Advenicas huvudägare säljer aktier för nära 0,4 miljoner kronor",
@@ -84,6 +116,24 @@
 "effect": 0,
 "effects": {
 "Tele2 B": 0
+}
+},
+{
+"id": "6c6c7530fc56",
+"title": "OMXS30 stiger 0,30 % till 3 374,94 – Boliden i topp medan guldet backar",
+"url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOeEJhMENVWWxHRHJlZDhhTV84U25GZm5GdkRhd2lXdkVETnpNRGNFWjdVZjRwMFVBa2ZGa3ZPbEtEbllVdlJrTjBBejlvTVJrXzMtUEU3UTNtT2JoY3k1SzVBcTZrY2xVWEY1SlZLRW1hbUdRTmxGVzFDaVJUR3lEY0h1SVRwb3lsTUlUZ2JweHltZlFBWjRhVXVWNkNfTVVxbEw3Wk53am1NczRSRVFkUjdNUmV3ZUJLampjcDd4OA?oc=5",
+"source": "Investing.com Sverige",
+"sourceId": "gnews-market",
+"time": "2026-12-28T08:50:00Z",
+"seen": "2026-12-28T09:00:38Z",
+"companies": [
+"Boliden"
+],
+"kind": "news",
+"cause": "Share move",
+"effect": 0,
+"effects": {
+"Boliden": -1
 }
 },
 {
@@ -6776,60 +6826,6 @@
 "sourceId": "yahoo",
 "time": "2026-12-25T13:18:36Z",
 "seen": "2026-12-25T13:44:44Z",
-"companies": [
-"Nvidia"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Nvidia": 0
-}
-},
-{
-"id": "f83d575f10fb",
-"title": "Berkshire Hathaway Inc. (BRK.B) is Attracting Investor Attention: Here is What You Should Know",
-"url": "https://finance.yahoo.com/markets/stocks/articles/berkshire-hathaway-inc-brk-b-130006042.html?.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-25T13:00:06Z",
-"seen": "2026-12-25T14:37:41Z",
-"companies": [
-"Berkshire Hathaway B"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Berkshire Hathaway B": 0
-}
-},
-{
-"id": "ea38da84e229",
-"title": "Opinion: A Capex Slowdown Is “Enough to Send the Stocks Down Another 25%.” Nvidia Holders Need Hyperscalers to Keep Spending",
-"url": "https://www.tikr.com/blog/opinion-a-capex-slowdown-is-enough-to-send-the-stocks-down-another-25-nvidia-holders-need-hyperscalers-to-keep-spending?ref=yahoofinance&tlnk=yf-261225-jc345c79&.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-25T12:50:25Z",
-"seen": "2026-12-25T13:44:44Z",
-"companies": [
-"Nvidia"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Nvidia": 0
-}
-},
-{
-"id": "3388b0644bf4",
-"title": "AMD vs. Nvidia: 1 Metric Shows the Better Buy for 2027",
-"url": "https://www.fool.com/investing/2026/12/25/amd-vs-nvidia-1-metric-shows-the-better-buy-for-2027/?.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-25T12:37:01Z",
-"seen": "2026-12-25T12:53:29Z",
 "companies": [
 "Nvidia"
 ],
@@ -25633,5 +25629,5 @@
 }
 },
 "fiAt": "2026-12-28T08:55:15Z",
-"checked": "2026-12-28T08:00:00Z"
+"checked": "2026-12-28T09:00:00Z"
 }
