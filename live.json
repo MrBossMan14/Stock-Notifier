@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-28T16:40:09Z",
+"updated": "2026-12-28T16:45:18Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -7,17 +7,47 @@
 "realtid": "ok 10 from https://www.realtid.se/feed/",
 "affarsvarlden": "HTTPError: HTTP Error 404: Not Found (https://www.affarsvarlden.se/rss)",
 "borsvarlden": "HTTPError: HTTP Error 404: Not Found (https://borsvarlden.com/feed.xml)",
-"gnews-ratings": "HTTPError: HTTP Error 429: Too Many Requests (https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv)",
+"gnews-ratings": "ok 1 from https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-target": "ok 2 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-upgrade": "empty https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-cover": "empty https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-market": "ok 39 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-market": "ok 38 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
-"yahoo": "ok 18",
-"fi-insiders": "ok 50",
-"fi-shorts": "ok 413"
+"yahoo": "ok 18"
 },
 "news": [
+{
+"id": "d9b940cbf758",
+"title": "Stockholmsbörsen steg för sjätte dagen i rad, Munters lyfte på rekordordrar",
+"url": "https://www.placera.se/telegram/stockholmsborsen-steg-for-sjatte-dagen-i-rad-munters-lyfte-pa-rekordordrar-20261228",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-28T16:42:09Z",
+"seen": "2026-12-28T16:45:18Z",
+"companies": [
+"Munters"
+],
+"kind": "news",
+"cause": "New order",
+"effect": 1,
+"effects": {
+"Munters": 1
+}
+},
+{
+"id": "d7f7a1973232",
+"title": "Stockholmsbörsen vände upp",
+"url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5SNkV0QXU4U0c0V3JMTXkxem93UzBnYk1GV3NGSTFyNDlaR05YYWFYaDR5VC12THh2Sm5EbmJRZXJtc1RMUUtoUTJ1YVBfWFMyUDNZ?oc=5",
+"source": "EFN",
+"sourceId": "gnews-market",
+"time": "2026-12-28T16:41:09Z",
+"seen": "2026-12-28T16:45:18Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {}
+},
 {
 "id": "bf47dedee85c",
 "title": "Europas nya inflationshot – Kinas billiga varor stiger i pris",
@@ -31,6 +61,24 @@
 "cause": "Share move",
 "effect": 1,
 "effects": {}
+},
+{
+"id": "57115c8fb712",
+"title": "FÅR DATACENTERORDER OM TOTALT 4,7 MDR KR",
+"url": "https://www.placera.se/telegram/munters-far-datacenterorder-om-totalt-4-7-mdr-kr-20261228",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-28T16:28:46Z",
+"seen": "2026-12-28T16:45:18Z",
+"companies": [
+"Munters"
+],
+"kind": "news",
+"cause": "New order",
+"effect": 1,
+"effects": {
+"Munters": 1
+}
 },
 {
 "id": "82f8e08332d9",
@@ -6488,6 +6536,20 @@
 "effects": {}
 },
 {
+"id": "77ecd936679f",
+"title": "Asienbörserna sjunker under måndagsmorgonen",
+"url": "https://www.placera.se/nyheter/asienborserna-sjunker-under-mandagsmorgonen-2026-12-28",
+"source": "Placera",
+"sourceId": "placera",
+"time": "2026-12-28T06:18:13Z",
+"seen": "2026-12-28T16:45:18Z",
+"companies": [],
+"kind": "news",
+"cause": "Share move",
+"effect": -1,
+"effects": {}
+},
+{
 "id": "11ab754d7f9d",
 "title": "Familjen Arnault vill köpa ut minoritetsägare i Christian Dior",
 "url": "https://www.placera.se/telegram/lvmh-moet-hennessy-louis-vuitton-familjen-arnault-vill-kopa-ut-minoritetsagare-i-christian-dior-20261228",
@@ -6657,66 +6719,6 @@
 "kind": "news",
 "cause": "Share move",
 "effect": 1,
-"effects": {}
-},
-{
-"id": "082f80de0f04",
-"title": "Orange och Morrison tecknar slutgiltigt avtal om samriskbolag för datacenter",
-"url": "https://www.placera.se/telegram/orange-orange-och-morrison-tecknar-slutgiltigt-avtal-om-samriskbolag-for-datacenter-20261228",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-28T06:03:58Z",
-"seen": "2026-12-28T06:07:30Z",
-"companies": [
-"Orange"
-],
-"kind": "news",
-"cause": "New order",
-"effect": 1,
-"effects": {
-"Orange": 1
-}
-},
-{
-"id": "26674f8e1ba1",
-"title": "Företagsförtroendet i Finland ökade i december",
-"url": "https://www.placera.se/telegram/foretagsfortroendet-i-finland-okade-i-december-20261228",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-28T06:02:37Z",
-"seen": "2026-12-28T06:07:30Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": 1,
-"effects": {}
-},
-{
-"id": "089f7c77b018",
-"title": "Börser i översikt - Nikkei 225-index sjunker 0,6 procent",
-"url": "https://www.placera.se/telegram/borser-i-oversikt-nikkei-225-index-sjunker-0-6-procent-20261228",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-28T06:02:30Z",
-"seen": "2026-12-28T06:07:30Z",
-"companies": [],
-"kind": "news",
-"cause": "Share move",
-"effect": -1,
-"effects": {}
-},
-{
-"id": "0c980c85e301",
-"title": "PM NYHETER I KORTHET TORSDAG-MÅNDAG 24-28 JANUARI",
-"url": "https://www.placera.se/telegram/pm-nyheter-i-korthet-torsdag-mandag-24-28-januari-20261228",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-28T06:01:18Z",
-"seen": "2026-12-28T06:17:15Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": 0,
 "effects": {}
 }
 ],
