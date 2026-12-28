@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-28T10:04:45Z",
+"updated": "2026-12-28T10:10:24Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -11,13 +11,57 @@
 "gnews-target": "ok 2 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-upgrade": "empty https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-cover": "empty https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-market": "ok 25 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-market": "ok 26 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
-"yahoo": "ok 19",
-"fi-insiders": "TimeoutError: The read operation timed out",
-"fi-shorts": "ok 327"
+"yahoo": "ok 19"
 },
 "news": [
+{
+"id": "1b5f3324c201",
+"title": "Ravelli är Lifcos 16:e nyförvärv i år – prislappen okänd",
+"url": "https://www.placera.se/nyheter/ravelli-ar-lifcos-16-e-nyforvarv-i-ar-prislappen-okand-2026-12-28",
+"source": "Placera",
+"sourceId": "placera",
+"time": "2026-12-28T10:09:42Z",
+"seen": "2026-12-28T10:10:24Z",
+"companies": [],
+"kind": "news",
+"cause": "Deal or takeover",
+"effect": 0,
+"effects": {}
+},
+{
+"id": "ccfaed8ec037",
+"title": "Standard Chartered drabbas av bankstörningar i flera asiatiska länder",
+"url": "https://www.placera.se/telegram/standard-chartered-standard-chartered-drabbas-av-bankstorningar-i-flera-asiatiska-lander-20261228",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-28T10:08:19Z",
+"seen": "2026-12-28T10:10:24Z",
+"companies": [
+"Standard Chartered PLC"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Standard Chartered PLC": 0
+}
+},
+{
+"id": "72619ad80f2d",
+"title": "Trump: Kuba redo att förhandla efter amerikansk attack",
+"url": "https://www.placera.se/telegram/trump-kuba-redo-att-forhandla-efter-amerikansk-attack-politico-20261228",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-28T10:06:13Z",
+"seen": "2026-12-28T10:10:24Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {}
+},
 {
 "id": "dde931e53fbe",
 "title": "HSBC skärper indrivningen av fastighetslån i Hongkong",
@@ -37,6 +81,20 @@
 "HSBC": 0,
 "HSBC Holdings PLC": 0
 }
+},
+{
+"id": "fe2c1667d8b7",
+"title": "Amazons AI-hälsoassistent avslöjade interna uppgifter",
+"url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQMndOT29rcUljMUdfbFpMMEFmNXk4TWpmSEFWMDE0LTRUZHhVSzgta3hHcXp2M1RLSlppUlI0RVRkYjZaLU1JakNFcE5oQ1JlM3QxdzJfLXlCRHllRllFQ21aMHFEV2VBZmJiRW92clJlXzVrMG1wVVpncUZqelBOTGoxZw?oc=5",
+"source": "DI",
+"sourceId": "gnews-market",
+"time": "2026-12-28T10:03:00Z",
+"seen": "2026-12-28T10:10:24Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {}
 },
 {
 "id": "7d211c5f2b0e",
@@ -78,6 +136,20 @@
 "sourceId": "placera",
 "time": "2026-12-28T09:55:37Z",
 "seen": "2026-12-28T09:59:55Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {}
+},
+{
+"id": "fc8888efc435",
+"title": "SEB om Trumps anfall: Då kan svensk ekonomi drabbas",
+"url": "https://www.placera.se/nyheter/chefsekonom-om-kuba-finns-ingen-choke-point-2026-12-28",
+"source": "Placera",
+"sourceId": "placera",
+"time": "2026-12-28T09:55:37Z",
+"seen": "2026-12-28T10:10:24Z",
 "companies": [],
 "kind": "news",
 "cause": "News",
@@ -230,11 +302,15 @@
 "sourceId": "placera-wire",
 "time": "2026-12-28T09:36:04Z",
 "seen": "2026-12-28T09:49:31Z",
-"companies": [],
+"companies": [
+"RevolutionRace"
+],
 "kind": "news",
 "cause": "Deal or takeover",
 "effect": 0,
-"effects": {}
+"effects": {
+"RevolutionRace": 0
+}
 },
 {
 "id": "62cdb80aeaff",
@@ -432,11 +508,15 @@
 "sourceId": "placera-wire",
 "time": "2026-12-28T09:25:29Z",
 "seen": "2026-12-28T09:49:31Z",
-"companies": [],
+"companies": [
+"Paradox Interactive"
+],
 "kind": "news",
 "cause": "Management change",
 "effect": 0,
-"effects": {}
+"effects": {
+"Paradox Interactive": 0
+}
 },
 {
 "id": "b3dd96b106d4",
@@ -785,6 +865,20 @@
 }
 },
 {
+"id": "edbcb8354e01",
+"title": "Alexej Manvelov om nya serien Top dog: ”Jag lever min dröm”",
+"url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNSlBRRE14ZG1jX1lnbWd1dUxZQWhvS2F0dWtSS0VNT2o5NnlMWEVmdnBkYmVqb2tMN1BZRTVsQ0ZEODczWkswdjBpOExHZXZ2dnlxLXlVRFdTVUxKZVRKOTNpVHRVbUl5NGlRNmtUSXg4azNOVEFCb1hfVUZ4OXQyUjd4MEtCVkxTRzhvX3hyWllaZEZrN1k2ZA?oc=5",
+"source": "TV4 Nyheterna",
+"sourceId": "gnews-market",
+"time": "2026-12-28T08:51:34Z",
+"seen": "2026-12-28T10:10:24Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {}
+},
+{
 "id": "37dbec00033f",
 "title": "SVAGARE AI-SENTIMENT, BANK OCH FÖRSVAR UPP",
 "url": "https://www.placera.se/telegram/europaborser-svagare-ai-sentiment-bank-och-forsvar-upp-20261228",
@@ -1008,6 +1102,7 @@
 "Swedbank A",
 "Elekta B",
 "Telia Company",
+"Tele2 B",
 "Volvo A",
 "AFRY",
 "Cibus Nordic",
@@ -1032,6 +1127,7 @@
 "Swedbank A": 0,
 "Elekta B": 0,
 "Telia Company": 0,
+"Tele2 B": 0,
 "Volvo A": 0,
 "AFRY": 0,
 "Cibus Nordic": 0,
@@ -6649,106 +6745,6 @@
 "cause": "Dividend or buyback",
 "effect": 0,
 "effects": {}
-},
-{
-"id": "76d53345d752",
-"title": "Cyberattackernas oväntade vinnare – ett 120 år gammalt företag",
-"url": "https://www.realtid.se/bors-finans/cyberattackernas-ovantade-vinnare-ett-120-ar-gammalt-foretag/",
-"source": "Realtid (Finwire)",
-"sourceId": "realtid",
-"time": "2026-12-26T06:25:00Z",
-"seen": "2026-12-26T06:39:52Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {}
-},
-{
-"id": "53252952671f",
-"title": "Gulf Keystone & ShaMaran: Billig olja på skakig mark",
-"url": "https://www.placera.se/analys/gulf-keystone-shamaran-billig-olja-pa-skakig-mark-2026-12-26",
-"source": "Placera",
-"sourceId": "placera",
-"time": "2026-12-26T06:00:00Z",
-"seen": "2026-12-26T06:34:45Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {}
-},
-{
-"id": "e544a4c22258",
-"title": "Opinion: Chip Stocks Are “Way Oversold” Against the AI Build-Out, per Dan Ives. Time to Buy Nvidia?",
-"url": "https://www.tikr.com/blog/opinion-chip-stocks-are-way-oversold-against-the-ai-build-out-per-dan-niles-time-to-buy-nvidia?ref=yahoofinance&tlnk=yf-261226-3h9pv462&.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-26T06:00:00Z",
-"seen": "2026-12-26T09:26:42Z",
-"companies": [
-"Nvidia"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Nvidia": 0
-}
-},
-{
-"id": "1419082f141c",
-"title": "Alphabet Stock Is Down About 27% From Its Record. Here's Where I Think It Will Be in 3 Years.",
-"url": "https://www.fool.com/investing/2026/12/26/alphabet-stock-is-down-about-27-from-its-record-here-s-where-i-think-it-will-be-in-3-years/?.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-26T05:44:02Z",
-"seen": "2026-12-26T05:55:11Z",
-"companies": [
-"Alphabet"
-],
-"kind": "news",
-"cause": "News",
-"effect": 1,
-"effects": {
-"Alphabet": 1
-}
-},
-{
-"id": "0545a390cd10",
-"title": "Walmart Stock Costs About 3 Times as Much as Nvidia's for Every Dollar of Profit. Here's What I Think It's Worth.",
-"url": "https://www.fool.com/investing/2026/12/26/walmart-stock-costs-about-3-times-as-much-as-nvidia-s-for-every-dollar-of-profit-here-s-what-i-think-it-s-worth/?.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-26T05:24:02Z",
-"seen": "2026-12-26T05:40:25Z",
-"companies": [
-"Nvidia"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Nvidia": 0
-}
-},
-{
-"id": "b9037554eca0",
-"title": "Amazon Stock Is Rewriting Digital Advertising Around The Buy Button",
-"url": "https://finance.yahoo.com/media-advertising/articles/amazon-stock-rewriting-digital-advertising-051035525.html?.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-26T05:10:35Z",
-"seen": "2026-12-26T05:30:29Z",
-"companies": [
-"Amazon"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Amazon": 0
-}
 }
 ],
 "ratings": [
