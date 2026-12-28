@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-28T16:05:13Z",
+"updated": "2026-12-28T16:10:07Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -11,11 +11,49 @@
 "gnews-target": "ok 2 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-upgrade": "empty https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-cover": "empty https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-market": "ok 38 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-market": "ok 39 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
-"yahoo": "ok 20"
+"yahoo": "ok 20",
+"fi-insiders": "TimeoutError: The read operation timed out",
+"fi-shorts": "ok 413"
 },
 "news": [
+{
+"id": "aafda29f3a05",
+"title": "Amazon AI health assistant flaw could have exposed patient data, FT reports",
+"url": "https://finance.yahoo.com/technology/article/amazon-ai-health-assistant-flaw-could-have-exposed-patient-data-ft-reports-160309821.html?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-28T16:03:09Z",
+"seen": "2026-12-28T16:10:07Z",
+"companies": [
+"Amazon"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Amazon": 0
+}
+},
+{
+"id": "a1006c33d826",
+"title": "Singapore charges Megaspeed over Nvidia chips: Why this probe 'will continue to unravel' in Congress",
+"url": "https://finance.yahoo.com/video/singapore-charges-megaspeed-over-nvidia-chips-why-this-probe-will-continue-to-unravel-in-congress-160157936.html?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-28T16:01:57Z",
+"seen": "2026-12-28T16:10:07Z",
+"companies": [
+"Nvidia"
+],
+"kind": "news",
+"cause": "Legal or probe",
+"effect": -1,
+"effects": {
+"Nvidia": -1
+}
+},
 {
 "id": "fc3bc4c65c32",
 "title": "Svenska doftljusbolaget ställer om till AI – 46 tjänster försvinner",
@@ -60,6 +98,24 @@
 "effect": 1,
 "effects": {
 "Scandinavian Enviro Systems": 1
+}
+},
+{
+"id": "483641d2f85a",
+"title": "Losing $4,200 a Truck vs. a $1.55T Robotaxi Cult: Pick Rivian’s Turnaround or Tesla’s Hype",
+"url": "https://247wallst.com/investing/2026/12/28/losing-4200-a-truck-vs-a-1-55t-robotaxi-cult-pick-rivians-turnaround-or-teslas-hype/?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-28T15:46:39Z",
+"seen": "2026-12-28T16:10:07Z",
+"companies": [
+"Tesla"
+],
+"kind": "news",
+"cause": "News",
+"effect": -1,
+"effects": {
+"Tesla": -1
 }
 },
 {
@@ -6647,52 +6703,6 @@
 "kind": "news",
 "cause": "News",
 "effect": 1,
-"effects": {}
-},
-{
-"id": "802430c49d8d",
-"title": "Börsen i dag: Tre handelsdagar kvar av 2026 – det här betyder de för ditt ISK",
-"url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1CY24xYk1UVEF5QjNlY0U3V0RyT0NMQjJ2NW5xdW1vY1FVZXg2ekE4eG5KQ3FWTkNvWFZjWExJek43U19ZNkxRbUh0Y1pNQzA1T0IxQVNsNWpReXJqSmdr?oc=5",
-"source": "Finanstid",
-"sourceId": "gnews-market",
-"time": "2026-12-28T05:46:28Z",
-"seen": "2026-12-28T05:52:54Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {}
-},
-{
-"id": "2d565d07eada",
-"title": "Fonderna med störst utflöden – Handelsbanken i topp",
-"url": "https://www.placera.se/nyheter/fonderna-med-storst-utfloden-handelsbanken-i-topp-2026-12-28",
-"source": "Placera",
-"sourceId": "placera",
-"time": "2026-12-28T05:45:00Z",
-"seen": "2026-12-28T05:52:54Z",
-"companies": [
-"Handelsbanken A"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Handelsbanken A": 0
-}
-},
-{
-"id": "4a0c451eb878",
-"title": "Jenoptik säljer Hommel Etamic och justerar prognoser",
-"url": "https://www.placera.se/telegram/jenoptik-saljer-hommel-etamic-och-justerar-prognoser-20261228",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-28T05:44:43Z",
-"seen": "2026-12-28T05:52:54Z",
-"companies": [],
-"kind": "news",
-"cause": "Outlook",
-"effect": 0,
 "effects": {}
 }
 ],
@@ -26131,6 +26141,6 @@
 "sell": 0
 }
 },
-"fiAt": "2026-12-28T15:54:59Z",
+"fiAt": "2026-12-28T16:10:07Z",
 "checked": "2026-12-28T16:00:00Z"
 }
