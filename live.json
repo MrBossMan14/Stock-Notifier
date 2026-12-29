@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-29T15:49:05Z",
+"updated": "2026-12-29T15:53:58Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -13,9 +13,32 @@
 "gnews-cover": "empty https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-market": "ok 44 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
-"yahoo": "ok 19"
+"yahoo": "ok 20",
+"fi-insiders": "TimeoutError: The read operation timed out",
+"fi-shorts": "ok 326"
 },
 "news": [
+{
+"id": "7f57c73b6fc7",
+"title": "Goldman Sachs höjer riktkursen för Sinch till 26,50 kronor (23,50), upprepar sälj",
+"url": "https://www.placera.se/telegram/sinch-goldman-sachs-hojer-riktkursen-for-sinch-till-26-50-kronor-23-50-upprepar-salj-20261229",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-29T15:50:34Z",
+"seen": "2026-12-29T15:53:58Z",
+"companies": [
+"Sinch",
+"Goldman Sachs"
+],
+"summary": "Goldman Sachs raised its Sinch target to 26.50 kr from 23.50 kr and still says sell. The share is at 44.2 kr, 40% above the target.",
+"kind": "rating",
+"cause": "Analyst rating",
+"effect": 1,
+"effects": {
+"Sinch": 1,
+"Goldman Sachs": 1
+}
+},
 {
 "id": "a6a5c8ca1435",
 "title": "AQR Capital Management ny publik blankare i Nokia",
@@ -6465,6 +6488,20 @@
 "effects": {}
 },
 {
+"id": "4f91d147eeb9",
+"title": "Stockholmsbörsen på plus – sjätte dagen i rad",
+"url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5SNkV0QXU4U0c0V3JMTXkxem93UzBnYk1GV3NGSTFyNDlaR05YYWFYaDR5VC12THh2Sm5EbmJRZXJtc1RMUUtoUTJ1YVBfWFMyUDNZ?oc=5",
+"source": "EFN",
+"sourceId": "gnews-market",
+"time": "2026-12-28T21:15:05Z",
+"seen": "2026-12-29T15:53:58Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {}
+},
+{
 "id": "afdfdd0c1979",
 "title": "Truckers have been waiting for electric semis. Now Tesla’s are ready to roll.",
 "url": "https://washingtonpost.com/technology/2026/12/22/elon-musk-is-ready-transform-trucking-will-it-work/?.tsrc=rss",
@@ -6599,42 +6636,6 @@
 "effects": {
 "Amazon": -1
 }
-},
-{
-"id": "970da2e23702",
-"title": "You can ask an outside AI bot to shop on Amazon now, but it still can’t hit “buy”",
-"url": "https://www.digitaltrends.com/computing/amazon-allows-ai-assistants-to-shop-on-its-platform/?.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-28T20:26:19Z",
-"seen": "2026-12-28T20:53:28Z",
-"companies": [
-"Amazon"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Amazon": 0
-}
-},
-{
-"id": "43ccac74b907",
-"title": "Di: Hexagon har levererat produkter till ryskkopplad aktör",
-"url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1iUGJfYThYRUpzWGpjeUhXUk5ZSWg3czBqYkgwNF85d1NwNkNJazNYc190Q0tJSHB4LVh3N09UbG1rWENMQ2U4MDNpcmlobzk4YV9hdmV3a0w2cjl4NHhzZVFicEVrbE9VSF8xZ2x3UkRTVEM5Wi0tZnFDTlo?oc=5",
-"source": "EFN",
-"sourceId": "gnews-market",
-"time": "2026-12-28T20:18:14Z",
-"seen": "2026-12-29T10:39:11Z",
-"companies": [
-"Hexagon B"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Hexagon B": 0
-}
 }
 ],
 "ratings": [
@@ -6652,6 +6653,21 @@
 "summary": "DNB Carnegie raised its Byggmax target to 65 kr from 60 kr and still says hold. The share is at 66.1 kr, 2% above the target.",
 "source": "Placera (Finwire)",
 "url": "https://www.placera.se/telegram/byggmax-group-dnb-carnegie-hojer-riktkursen-for-byggmax-till-65-kronor-60-upprepar-behall-20261229"
+},
+{
+"id": "e5cc6682fcd9",
+"name": "Sinch",
+"symbol": "SINCH.ST",
+"known": true,
+"firm": "Goldman Sachs",
+"kind": "sell",
+"action": "target_up",
+"rating": "repeats",
+"target": "26.50 kr",
+"date": "2026-12-29",
+"summary": "Goldman Sachs raised its Sinch target to 26.50 kr from 23.50 kr and still says sell. The share is at 44.2 kr, 40% above the target.",
+"source": "Placera (Finwire)",
+"url": "https://www.placera.se/telegram/sinch-goldman-sachs-hojer-riktkursen-for-sinch-till-26-50-kronor-23-50-upprepar-salj-20261229"
 },
 {
 "id": "2464feaedd26",
@@ -18800,6 +18816,13 @@
 "prev": 1.92,
 "changed": "2026-12-29"
 },
+"Yubico": {
+"pct": 2.39,
+"date": "2026-12-28",
+"issuer": "Yubico AB",
+"prev": 2.36,
+"changed": "2026-12-29"
+},
 "International Petroleum Corporation": {
 "pct": 1.27,
 "date": "2026-12-28",
@@ -18821,6 +18844,13 @@
 "prev": 8.9,
 "changed": "2026-12-29"
 },
+"Munters": {
+"pct": 7.78,
+"date": "2026-12-28",
+"issuer": "Munters Group AB",
+"prev": 7.79,
+"changed": "2026-12-29"
+},
 "Xvivo Perfusion": {
 "pct": 10.0,
 "date": "2026-12-28",
@@ -18833,6 +18863,20 @@
 "date": "2026-12-28",
 "issuer": "Modern Times Group MTG AB",
 "prev": 3.37,
+"changed": "2026-12-29"
+},
+"Lagercrantz B": {
+"pct": 1.4,
+"date": "2026-12-08",
+"issuer": "Lagercrantz Group Aktiebolag",
+"prev": 1.5,
+"changed": "2026-12-29"
+},
+"Itab": {
+"pct": 0.88,
+"date": "2026-12-28",
+"issuer": "ITAB Group AB",
+"prev": 0.78,
 "changed": "2026-12-29"
 },
 "Surgical Science Sweden": {
@@ -19171,23 +19215,11 @@
 "prev": 1.95,
 "changed": "2026-12-29"
 },
-"Gapwaves": {
-"pct": 0.46,
-"date": "2026-12-23",
-"issuer": "Gapwaves AB"
-},
 "H&M B": {
 "pct": 4.45,
 "date": "2026-12-28",
 "issuer": "H & M Hennes & Mauritz AB",
 "prev": 4.35,
-"changed": "2026-12-29"
-},
-"Munters": {
-"pct": 7.79,
-"date": "2026-12-28",
-"issuer": "Munters Group AB",
-"prev": 7.78,
 "changed": "2026-12-29"
 },
 "SBB B": {
@@ -19301,13 +19333,6 @@
 "date": "2026-12-17",
 "issuer": "ZinZino Holding AB",
 "prev": 0.19,
-"changed": "2026-12-29"
-},
-"Yubico": {
-"pct": 2.36,
-"date": "2026-12-23",
-"issuer": "Yubico AB",
-"prev": 2.39,
 "changed": "2026-12-29"
 },
 "Neobo Fastigheter": {
@@ -19665,13 +19690,6 @@
 "pct": 3.71,
 "date": "2026-12-22",
 "issuer": "Röko AB (publ)"
-},
-"Itab": {
-"pct": 0.78,
-"date": "2026-12-22",
-"issuer": "ITAB Group AB",
-"prev": 0.88,
-"changed": "2026-12-29"
 },
 "Sinch": {
 "pct": 3.13,
@@ -20031,13 +20049,6 @@
 "date": "2026-12-17",
 "issuer": "Aktiebolaget Volvo",
 "prev": 0.9,
-"changed": "2026-12-29"
-},
-"Lagercrantz B": {
-"pct": 1.5,
-"date": "2026-12-11",
-"issuer": "Lagercrantz Group Aktiebolag",
-"prev": 1.4,
 "changed": "2026-12-29"
 },
 "Husqvarna B": {
@@ -20941,6 +20952,38 @@
 }
 },
 "shortChanges": [
+{
+"id": "92274e908fad",
+"name": "Itab",
+"from": 0.78,
+"to": 0.88,
+"date": "2026-12-28",
+"seen": "2026-12-29T15:53:58Z"
+},
+{
+"id": "ea19922dac70",
+"name": "Lagercrantz B",
+"from": 1.5,
+"to": 1.4,
+"date": "2026-12-08",
+"seen": "2026-12-29T15:53:58Z"
+},
+{
+"id": "e5c208186ac3",
+"name": "Munters",
+"from": 7.79,
+"to": 7.78,
+"date": "2026-12-28",
+"seen": "2026-12-29T15:53:58Z"
+},
+{
+"id": "f536a2289231",
+"name": "Yubico",
+"from": 2.36,
+"to": 2.39,
+"date": "2026-12-28",
+"seen": "2026-12-29T15:53:58Z"
+},
 {
 "id": "53f69bd2614e",
 "name": "Lagercrantz B",
@@ -23308,38 +23351,6 @@
 "to": 0.1,
 "date": "2026-11-06",
 "seen": "2026-12-29T04:22:17Z"
-},
-{
-"id": "8729610f7e3f",
-"name": "Pandox B",
-"from": 1.36,
-"to": 0.49,
-"date": "2026-03-04",
-"seen": "2026-12-29T04:22:17Z"
-},
-{
-"id": "ae577283dc05",
-"name": "Medivir",
-"from": 0.19,
-"to": 1.0,
-"date": "2026-11-13",
-"seen": "2026-12-29T04:22:17Z"
-},
-{
-"id": "118b5a786f9d",
-"name": "Mendus",
-"from": 0.45,
-"to": 0.41,
-"date": "2026-11-17",
-"seen": "2026-12-29T04:22:17Z"
-},
-{
-"id": "5b35c495818c",
-"name": "Electrolux Professional B",
-"from": 2.03,
-"to": 0.92,
-"date": "2026-11-17",
-"seen": "2026-12-29T04:22:17Z"
 }
 ],
 "analystCounts": {
@@ -23417,6 +23428,11 @@
 "buy": 1,
 "hold": 2,
 "sell": 0
+},
+"Sinch": {
+"buy": 0,
+"hold": 0,
+"sell": 1
 },
 "Autoliv SDB": {
 "buy": 0,
@@ -23779,6 +23795,6 @@
 "sell": 0
 }
 },
-"fiAt": "2026-12-29T15:38:52Z",
+"fiAt": "2026-12-29T15:53:58Z",
 "checked": "2026-12-29T15:00:00Z"
 }
