@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-29T11:15:54Z",
+"updated": "2026-12-29T11:21:49Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -8,16 +8,46 @@
 "affarsvarlden": "HTTPError: HTTP Error 404: Not Found (https://www.affarsvarlden.se/rss)",
 "borsvarlden": "HTTPError: HTTP Error 404: Not Found (https://borsvarlden.com/feed.xml)",
 "gnews-ratings": "ok 1 from https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-target": "HTTPError: HTTP Error 429: Too Many Requests (https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv)",
+"gnews-target": "ok 2 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-upgrade": "empty https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-cover": "HTTPError: HTTP Error 429: Too Many Requests (https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv)",
-"gnews-market": "ok 35 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-cover": "empty https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-market": "ok 36 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
-"yahoo": "ok 18",
-"fi-insiders": "TimeoutError: The read operation timed out",
-"fi-shorts": "ok 327"
+"yahoo": "ok 18"
 },
 "news": [
+{
+"id": "bd51dd5c3d21",
+"title": "Gardells miljonpassning till svensk basket",
+"url": "https://www.placera.se/nyheter/gardell-dunkar-in-80-miljoner-i-svensk-basket-2026-12-29",
+"source": "Placera",
+"sourceId": "placera",
+"time": "2026-12-29T11:20:48Z",
+"seen": "2026-12-29T11:21:49Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {}
+},
+{
+"id": "320fa8e023b9",
+"title": "Stockholmsbörsen stiger svagt, Munters fortsätter upp efter rekordordern",
+"url": "https://www.placera.se/telegram/stockholmsborsen-stiger-svagt-munters-fortsatter-upp-efter-rekordordern-20261229",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-29T11:15:49Z",
+"seen": "2026-12-29T11:21:49Z",
+"companies": [
+"Munters"
+],
+"kind": "news",
+"cause": "New order",
+"effect": 1,
+"effects": {
+"Munters": 1
+}
+},
 {
 "id": "deb027221473",
 "title": "Trumps uttalande om Taiwan väcker oro för förändrad USA-politik – Reuters",
@@ -4329,6 +4359,20 @@
 }
 },
 {
+"id": "530ce5da1347",
+"title": "Trump går till motangrepp efter kritiken",
+"url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBNUDJ1SjhKQUxRLWdXSmY0bHg0YVdhQVRxdDBiLVRMQVROS2Qtdzh4R3FYUUxDUHAwV3dCWFRDeFF0MGdvSlp4aVItR3duczJHeVRUVnJjWTdscUp2S1R2b3hoTGc4Zw?oc=5",
+"source": "EFN",
+"sourceId": "gnews-market",
+"time": "2026-12-28T19:55:55Z",
+"seen": "2026-12-29T11:21:49Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {}
+},
+{
 "id": "df0585116c9f",
 "title": "OLJA NED NÅGOT",
 "url": "https://www.placera.se/telegram/ravaror-olja-ned-nagot-tabell-20261228",
@@ -6678,60 +6722,6 @@
 "effect": 1,
 "effects": {
 "Deutsche Lufthansa": 1
-}
-},
-{
-"id": "eef175917a15",
-"title": "Michael Burry Sees Broadcom Winning From a Weaker Nvidia",
-"url": "https://finance.yahoo.com/technology/ai/articles/michael-burry-sees-broadcom-winning-131841413.html?.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-28T13:18:41Z",
-"seen": "2026-12-28T13:54:36Z",
-"companies": [
-"Nvidia"
-],
-"kind": "news",
-"cause": "News",
-"effect": -1,
-"effects": {
-"Nvidia": -1
-}
-},
-{
-"id": "178a4a76daff",
-"title": "Microsoft CEO Sends Stark Warning on Dangerous AI Risks",
-"url": "https://finance.yahoo.com/technology/ai/articles/microsoft-ceo-sends-stark-warning-131728374.html?.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-28T13:17:28Z",
-"seen": "2026-12-28T13:54:36Z",
-"companies": [
-"Microsoft"
-],
-"kind": "news",
-"cause": "Management change",
-"effect": 0,
-"effects": {
-"Microsoft": 0
-}
-},
-{
-"id": "99393e29f69a",
-"title": "Jensen Huang Is Back, BofA Slashed 36%, and I’m Still Buying Nvidia",
-"url": "https://247wallst.com/investing/2026/12/28/jensen-huang-is-back-bofa-slashed-36-and-im-still-buying-nvidia/?.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-28T13:15:40Z",
-"seen": "2026-12-28T13:54:36Z",
-"companies": [
-"Nvidia"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Nvidia": 0
 }
 }
 ],
