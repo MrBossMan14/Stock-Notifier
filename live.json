@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-29T08:37:58Z",
+"updated": "2026-12-29T08:42:49Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -9,13 +9,77 @@
 "borsvarlden": "HTTPError: HTTP Error 404: Not Found (https://borsvarlden.com/feed.xml)",
 "gnews-ratings": "ok 1 from https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-target": "ok 2 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-upgrade": "empty https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-upgrade": "HTTPError: HTTP Error 429: Too Many Requests (https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv)",
 "gnews-cover": "empty https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-market": "ok 34 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
-"yahoo": "ok 18"
+"yahoo": "ok 18",
+"fi-insiders": "TimeoutError: The read operation timed out",
+"fi-shorts": "ok 327"
 },
 "news": [
+{
+"id": "7fb1b2a17fdf",
+"title": "Börsen inleder uppåt – Kuba i fokus",
+"url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9fU2ZKU3B4Zm43TWJGMTEyS0ZYd3MwTzVCRFZVSDF6bDZmRTRid3JpUkdlNHl4TlFRRldKMlZVT25rcE5IQ0MzOXRpUGhDVHlVWDBmY01fSEw5andwRGViQWJnTG1JdV9zYmpneF80Q3pCTjNheTJ1aklR?oc=5",
+"source": "Affärsvärlden",
+"sourceId": "gnews-market",
+"time": "2026-12-29T08:42:39Z",
+"seen": "2026-12-29T08:42:49Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {}
+},
+{
+"id": "c40d5c7a03a1",
+"title": "Michael Burry: AI-bubblan har spruckit - varnar för recession",
+"url": "https://www.placera.se/telegram/nvidia-michael-burry-ai-bubblan-har-spruckit-varnar-for-recession-20261229",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-29T08:41:08Z",
+"seen": "2026-12-29T08:42:49Z",
+"companies": [
+"Palantir Technologies",
+"Nvidia"
+],
+"kind": "news",
+"cause": "News",
+"effect": -1,
+"effects": {
+"Palantir Technologies": -1,
+"Nvidia": -1
+}
+},
+{
+"id": "1453efe430ad",
+"title": "Guldpriset har i allt högre grad följt aktiemarknaden under 2026 – WSJ",
+"url": "https://www.placera.se/telegram/guldpriset-har-i-allt-hogre-grad-foljt-aktiemarknaden-under-2026-wsj-20261229",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-29T08:39:59Z",
+"seen": "2026-12-29T08:42:49Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {}
+},
+{
+"id": "f190d42010e6",
+"title": "Kinas premiärminister bjuds inte in att tala inför brittiska parlamentet",
+"url": "https://www.placera.se/telegram/kinas-premiarminister-bjuds-inte-in-att-tala-infor-brittiska-parlamentet-ft-20261229",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-29T08:37:33Z",
+"seen": "2026-12-29T08:42:49Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {}
+},
 {
 "id": "e91d9754bdab",
 "title": "Stockholmsbörsen klättrar i den tidiga tisdagshandeln",
@@ -71,6 +135,24 @@
 "cause": "News",
 "effect": 0,
 "effects": {}
+},
+{
+"id": "5185c8373b05",
+"title": "Elon Musk Just Gave Nvidia and SpaceX Investors Great News for 2027",
+"url": "https://www.fool.com/investing/2026/12/29/elon-musk-just-gave-nvidia-and-spacex-investors-great-news-for-2027/?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-29T08:20:02Z",
+"seen": "2026-12-29T08:42:49Z",
+"companies": [
+"Nvidia"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Nvidia": 0
+}
 },
 {
 "id": "697cf189b44b",
@@ -497,6 +579,7 @@
 "companies": [
 "Skanska B",
 "Synact Pharma",
+"Munters",
 "Maha Capital"
 ],
 "kind": "news",
@@ -505,6 +588,7 @@
 "effects": {
 "Skanska B": 1,
 "Synact Pharma": 1,
+"Munters": 1,
 "Maha Capital": 1
 }
 },
@@ -648,11 +732,15 @@
 "sourceId": "placera-wire",
 "time": "2026-12-29T07:09:09Z",
 "seen": "2026-12-29T07:26:55Z",
-"companies": [],
+"companies": [
+"Synact Pharma"
+],
 "kind": "news",
 "cause": "Quarterly report",
 "effect": 0,
-"effects": {}
+"effects": {
+"Synact Pharma": 0
+}
 },
 {
 "id": "26e444c0071d",
@@ -662,11 +750,15 @@
 "sourceId": "placera-wire",
 "time": "2026-12-29T07:07:17Z",
 "seen": "2026-12-29T07:12:04Z",
-"companies": [],
+"companies": [
+"Synact Pharma"
+],
 "kind": "news",
 "cause": "Quarterly report",
 "effect": 1,
-"effects": {}
+"effects": {
+"Synact Pharma": 1
+}
 },
 {
 "id": "a18496365c3b",
@@ -6588,98 +6680,6 @@
 "kind": "news",
 "cause": "News",
 "effect": 1,
-"effects": {}
-},
-{
-"id": "22875ae9a6cc",
-"title": "Goldman Sachs räknar med amerikansk BNP-tillväxt på 2 procent 2027",
-"url": "https://www.placera.se/telegram/goldman-sachs-raknar-med-amerikansk-bnp-tillvaxt-pa-2-procent-2027-20261228",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-28T11:00:15Z",
-"seen": "2026-12-28T11:04:40Z",
-"companies": [
-"Goldman Sachs"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Goldman Sachs": 0
-}
-},
-{
-"id": "3d7e39525b4b",
-"title": "Lufthansa stoppar överflygningar över Havanna efter USA:s attacker",
-"url": "https://www.placera.se/telegram/deutsche-lufthansa-lufthansa-stoppar-overflygningar-over-havanna-efter-usa-s-attacker-20261228",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-28T10:58:40Z",
-"seen": "2026-12-28T10:59:36Z",
-"companies": [
-"Deutsche Lufthansa"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Deutsche Lufthansa": 0
-}
-},
-{
-"id": "50827f6c6d8e",
-"title": "Styrelseledamot säljer aktier i Attendo för drygt 0,75 miljoner",
-"url": "https://www.placera.se/telegram/attendo-styrelseledamot-saljer-aktier-i-attendo-for-drygt-0-75-miljoner-20261228",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-28T10:55:03Z",
-"seen": "2026-12-28T10:59:36Z",
-"companies": [
-"Attendo"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Attendo": 0
-}
-},
-{
-"id": "901c5979294f",
-"title": "Flyg- och kryssningsaktier backar efter amerikansk attack mot Kuba",
-"url": "https://www.placera.se/telegram/delta-air-lines-flyg-och-kryssningsaktier-backar-efter-amerikansk-attack-mot-kuba-20261228",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-28T10:53:04Z",
-"seen": "2026-12-28T10:54:43Z",
-"companies": [
-"Royal Caribbean Cruises",
-"American Airlines Group",
-"Norwegian Cruise Line Holdings",
-"Delta Air Lines"
-],
-"kind": "news",
-"cause": "Share move",
-"effect": -1,
-"effects": {
-"Royal Caribbean Cruises": -1,
-"American Airlines Group": -1,
-"Norwegian Cruise Line Holdings": -1,
-"Delta Air Lines": -1
-}
-},
-{
-"id": "52d636fcc617",
-"title": "Bubs siktar på miljardförsäljning – men liten effekt för Orkla",
-"url": "https://www.realtid.se/bors-finans/bubs-siktar-pa-miljardforsaljning-men-liten-effekt-for-orkla/",
-"source": "Realtid (Finwire)",
-"sourceId": "realtid",
-"time": "2026-12-28T10:52:00Z",
-"seen": "2026-12-28T11:04:40Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": 0,
 "effects": {}
 }
 ],
@@ -18807,11 +18807,11 @@
 }
 ],
 "shorts": {
-"Cibus Real Estate": {
-"pct": 12.4,
+"Nibe Industrier": {
+"pct": 6.38,
 "date": "2026-12-28",
-"issuer": "Cibus Real Estate AB (publ)",
-"prev": 12.31,
+"issuer": "NIBE Industrier AB",
+"prev": 6.39,
 "changed": "2026-12-29"
 },
 "Note": {
@@ -18819,6 +18819,27 @@
 "date": "2026-12-28",
 "issuer": "NOTE AB (publ)",
 "prev": 4.4,
+"changed": "2026-12-29"
+},
+"Billerud": {
+"pct": 2.46,
+"date": "2026-12-28",
+"issuer": "Billerud Aktiebolag (publ)",
+"prev": 2.36,
+"changed": "2026-12-29"
+},
+"Cibus Real Estate": {
+"pct": 12.31,
+"date": "2026-12-28",
+"issuer": "Cibus Real Estate AB (publ)",
+"prev": 12.4,
+"changed": "2026-12-29"
+},
+"Studsvik": {
+"pct": 2.9,
+"date": "2026-12-28",
+"issuer": "Studsvik AB",
+"prev": 2.89,
 "changed": "2026-12-29"
 },
 "Munters": {
@@ -19012,13 +19033,6 @@
 "date": "2026-12-23",
 "issuer": "Unibap Space Solutions AB (publ)"
 },
-"Billerud": {
-"pct": 2.36,
-"date": "2026-12-23",
-"issuer": "Billerud Aktiebolag (publ)",
-"prev": 3.59,
-"changed": "2026-12-29"
-},
 "Addtech B": {
 "pct": 2.49,
 "date": "2026-12-22",
@@ -19090,13 +19104,6 @@
 "date": "2026-12-23",
 "issuer": "Enea Aktiebolag",
 "prev": 0.47,
-"changed": "2026-12-29"
-},
-"Nibe Industrier": {
-"pct": 6.39,
-"date": "2026-12-23",
-"issuer": "NIBE Industrier AB",
-"prev": 3.86,
 "changed": "2026-12-29"
 },
 "Hms Networks": {
@@ -19321,13 +19328,6 @@
 "pct": 1.32,
 "date": "2026-12-23",
 "issuer": "Gruvaktiebolaget Viscaria"
-},
-"Studsvik": {
-"pct": 2.89,
-"date": "2026-12-23",
-"issuer": "Studsvik AB",
-"prev": 2.9,
-"changed": "2026-12-29"
 },
 "Sivers Semiconductors": {
 "pct": 9.85,
@@ -20942,6 +20942,38 @@
 }
 },
 "shortChanges": [
+{
+"id": "c2747ee02088",
+"name": "Studsvik",
+"from": 2.89,
+"to": 2.9,
+"date": "2026-12-28",
+"seen": "2026-12-29T08:42:49Z"
+},
+{
+"id": "09589102db52",
+"name": "Cibus Real Estate",
+"from": 12.4,
+"to": 12.31,
+"date": "2026-12-28",
+"seen": "2026-12-29T08:42:49Z"
+},
+{
+"id": "f42bbf75251e",
+"name": "Billerud",
+"from": 2.36,
+"to": 2.46,
+"date": "2026-12-28",
+"seen": "2026-12-29T08:42:49Z"
+},
+{
+"id": "38f58f9e1efc",
+"name": "Nibe Industrier",
+"from": 6.39,
+"to": 6.38,
+"date": "2026-12-28",
+"seen": "2026-12-29T08:42:49Z"
+},
 {
 "id": "2112c4211400",
 "name": "Note",
@@ -23309,38 +23341,6 @@
 "to": 0.21,
 "date": "2023-03-16",
 "seen": "2026-12-29T03:53:04Z"
-},
-{
-"id": "47fb3dbe8a61",
-"name": "Bioinvent International",
-"from": 3.23,
-"to": 0.29,
-"date": "2023-03-20",
-"seen": "2026-12-29T03:53:04Z"
-},
-{
-"id": "b60ea26a0720",
-"name": "Invisio",
-"from": 6.2,
-"to": 0.37,
-"date": "2023-03-22",
-"seen": "2026-12-29T03:53:04Z"
-},
-{
-"id": "00165eda8e1c",
-"name": "Acconeer",
-"from": 0.6,
-"to": 0.46,
-"date": "2023-03-29",
-"seen": "2026-12-29T03:53:04Z"
-},
-{
-"id": "91629afdcabb",
-"name": "Ovzon",
-"from": 1.48,
-"to": 0.29,
-"date": "2023-04-17",
-"seen": "2026-12-29T03:53:04Z"
 }
 ],
 "analystCounts": {
@@ -23820,6 +23820,6 @@
 "sell": 0
 }
 },
-"fiAt": "2026-12-29T08:27:31Z",
+"fiAt": "2026-12-29T08:42:49Z",
 "checked": "2026-12-29T08:00:00Z"
 }
