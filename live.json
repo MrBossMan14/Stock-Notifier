@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-29T23:18:55Z",
+"updated": "2026-12-29T23:28:42Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -13,7 +13,9 @@
 "gnews-cover": "empty https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-market": "ok 41 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
-"yahoo": "ok 20"
+"yahoo": "ok 19",
+"fi-insiders": "ok 50",
+"fi-shorts": "ok 326"
 },
 "news": [
 {
@@ -1163,13 +1165,31 @@
 "time": "2026-12-29T18:34:13Z",
 "seen": "2026-12-29T18:52:30Z",
 "companies": [
-"Moderna"
+"Moderna",
+"Broadcom",
+"CrowdStrike Holdings",
+"Anthropic",
+"Alphabet Pref B",
+"Alphabet",
+"Nvidia",
+"Alphabet Pref A",
+"AMD",
+"Anthropic PBC"
 ],
 "kind": "news",
 "cause": "Share move",
 "effect": 1,
 "effects": {
-"Moderna": 1
+"Moderna": 1,
+"Broadcom": 1,
+"CrowdStrike Holdings": 1,
+"Anthropic": 1,
+"Alphabet Pref B": 1,
+"Alphabet": 1,
+"Nvidia": 1,
+"Alphabet Pref A": 1,
+"AMD": 1,
+"Anthropic PBC": 1
 }
 },
 {
@@ -1240,11 +1260,15 @@
 "sourceId": "placera-wire",
 "time": "2026-12-29T18:09:13Z",
 "seen": "2026-12-29T18:37:41Z",
-"companies": [],
+"companies": [
+"Hoist"
+],
 "kind": "news",
 "cause": "News",
 "effect": 0,
-"effects": {}
+"effects": {
+"Hoist": 0
+}
 },
 {
 "id": "64296490b3c7",
@@ -2032,14 +2056,24 @@
 "seen": "2026-12-29T16:04:19Z",
 "companies": [
 "Meta Platforms",
-"SpaceX"
+"SpaceX",
+"Anthropic",
+"Alphabet",
+"Alphabet Pref B",
+"Alphabet Pref A",
+"Anthropic PBC"
 ],
 "kind": "news",
 "cause": "News",
 "effect": 0,
 "effects": {
 "Meta Platforms": 0,
-"SpaceX": 0
+"SpaceX": 0,
+"Anthropic": 0,
+"Alphabet": 0,
+"Alphabet Pref B": 0,
+"Alphabet Pref A": 0,
+"Anthropic PBC": 0
 }
 },
 {
@@ -2546,11 +2580,17 @@
 "sourceId": "placera-wire",
 "time": "2026-12-29T15:17:04Z",
 "seen": "2026-12-29T15:38:52Z",
-"companies": [],
+"companies": [
+"Anthropic",
+"Anthropic PBC"
+],
 "kind": "news",
 "cause": "News",
 "effect": 0,
-"effects": {}
+"effects": {
+"Anthropic": 0,
+"Anthropic PBC": 0
+}
 },
 {
 "id": "4d560a0261c5",
@@ -2639,13 +2679,17 @@
 "time": "2026-12-29T15:06:58Z",
 "seen": "2026-12-29T15:09:44Z",
 "companies": [
-"Alphabet"
+"Alphabet",
+"Alphabet Pref B",
+"Alphabet Pref A"
 ],
 "kind": "news",
 "cause": "News",
 "effect": 0,
 "effects": {
-"Alphabet": 0
+"Alphabet": 0,
+"Alphabet Pref B": 0,
+"Alphabet Pref A": 0
 }
 },
 {
@@ -2674,11 +2718,23 @@
 "sourceId": "placera-wire",
 "time": "2026-12-29T15:04:39Z",
 "seen": "2026-12-29T15:38:52Z",
-"companies": [],
+"companies": [
+"Anthropic",
+"Alphabet",
+"Alphabet Pref B",
+"Alphabet Pref A",
+"Anthropic PBC"
+],
 "kind": "news",
 "cause": "News",
 "effect": 0,
-"effects": {}
+"effects": {
+"Anthropic": 0,
+"Alphabet": 0,
+"Alphabet Pref B": 0,
+"Alphabet Pref A": 0,
+"Anthropic PBC": 0
+}
 },
 {
 "id": "86fde7e6bac4",
@@ -2880,11 +2936,15 @@
 "sourceId": "placera-wire",
 "time": "2026-12-29T14:37:22Z",
 "seen": "2026-12-29T14:39:34Z",
-"companies": [],
+"companies": [
+"Xspray Pharma"
+],
 "kind": "news",
 "cause": "Approval or launch",
 "effect": 1,
-"effects": {}
+"effects": {
+"Xspray Pharma": 1
+}
 },
 {
 "id": "effa2e3abbd5",
@@ -19094,11 +19154,32 @@
 }
 ],
 "shorts": {
+"New Wave": {
+"pct": 8.38,
+"date": "2026-12-29",
+"issuer": "New Wave Group AB",
+"prev": 8.37,
+"changed": "2026-12-29"
+},
+"Boliden": {
+"pct": 4.96,
+"date": "2026-12-29",
+"issuer": "Boliden AB",
+"prev": 4.95,
+"changed": "2026-12-29"
+},
 "Catena": {
 "pct": 3.4,
 "date": "2026-12-29",
 "issuer": "Catena AB",
 "prev": 3.3,
+"changed": "2026-12-29"
+},
+"Meko": {
+"pct": 2.32,
+"date": "2026-12-29",
+"issuer": "MEKO AB",
+"prev": 2.22,
 "changed": "2026-12-29"
 },
 "Acconeer": {
@@ -19290,13 +19371,6 @@
 "prev": 2.11,
 "changed": "2026-12-29"
 },
-"Boliden": {
-"pct": 4.95,
-"date": "2026-12-28",
-"issuer": "Boliden AB",
-"prev": 4.96,
-"changed": "2026-12-29"
-},
 "Ovzon": {
 "pct": 1.51,
 "date": "2026-12-28",
@@ -19470,13 +19544,6 @@
 "date": "2026-12-28",
 "issuer": "Billerud Aktiebolag (publ)",
 "prev": 2.46,
-"changed": "2026-12-29"
-},
-"New Wave": {
-"pct": 8.37,
-"date": "2026-12-28",
-"issuer": "New Wave Group AB",
-"prev": 8.38,
 "changed": "2026-12-29"
 },
 "NCC B": {
@@ -19674,13 +19741,6 @@
 "date": "2026-12-23",
 "issuer": "BONESUPPORT HOLDING AB",
 "prev": 0.68,
-"changed": "2026-12-29"
-},
-"Meko": {
-"pct": 2.22,
-"date": "2026-12-23",
-"issuer": "MEKO AB",
-"prev": 2.32,
 "changed": "2026-12-29"
 },
 "Green Landscaping": {
@@ -21246,6 +21306,30 @@
 }
 },
 "shortChanges": [
+{
+"id": "462e628ab1e8",
+"name": "Meko",
+"from": 2.22,
+"to": 2.32,
+"date": "2026-12-29",
+"seen": "2026-12-29T23:28:42Z"
+},
+{
+"id": "7a68f7ad265d",
+"name": "Boliden",
+"from": 4.95,
+"to": 4.96,
+"date": "2026-12-29",
+"seen": "2026-12-29T23:28:42Z"
+},
+{
+"id": "1ad772facff8",
+"name": "New Wave",
+"from": 8.37,
+"to": 8.38,
+"date": "2026-12-29",
+"seen": "2026-12-29T23:28:42Z"
+},
 {
 "id": "ddc32449cd15",
 "name": "Meko",
@@ -23621,30 +23705,6 @@
 "to": 0.1,
 "date": "2021-01-21",
 "seen": "2026-12-29T04:22:17Z"
-},
-{
-"id": "b1f43927e07c",
-"name": "Fingerprint Cards",
-"from": 6.71,
-"to": 0.51,
-"date": "2023-11-24",
-"seen": "2026-12-29T04:22:17Z"
-},
-{
-"id": "5ab65290dac7",
-"name": "Saltx Technology",
-"from": 0.39,
-"to": 0.2,
-"date": "2026-03-23",
-"seen": "2026-12-29T04:22:17Z"
-},
-{
-"id": "7bec1856cd60",
-"name": "Kindred",
-"from": 1.37,
-"to": 0.3,
-"date": "2021-09-24",
-"seen": "2026-12-29T04:22:17Z"
 }
 ],
 "analystCounts": {
@@ -24089,6 +24149,6 @@
 "sell": 0
 }
 },
-"fiAt": "2026-12-29T23:13:49Z",
+"fiAt": "2026-12-29T23:28:42Z",
 "checked": "2026-12-29T23:00:00Z"
 }
