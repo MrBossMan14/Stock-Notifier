@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-29T17:45:48Z",
+"updated": "2026-12-29T17:50:42Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -8,12 +8,14 @@
 "affarsvarlden": "HTTPError: HTTP Error 404: Not Found (https://www.affarsvarlden.se/rss)",
 "borsvarlden": "HTTPError: HTTP Error 404: Not Found (https://borsvarlden.com/feed.xml)",
 "gnews-ratings": "ok 2 from https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-target": "HTTPError: HTTP Error 429: Too Many Requests (https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv)",
-"gnews-upgrade": "ok 1 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-target": "ok 3 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-upgrade": "HTTPError: HTTP Error 429: Too Many Requests (https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv)",
 "gnews-cover": "empty https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-market": "ok 42 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
-"yahoo": "ok 20"
+"yahoo": "ok 20",
+"fi-insiders": "ok 50",
+"fi-shorts": "ok 326"
 },
 "news": [
 {
@@ -29,6 +31,24 @@
 "cause": "News",
 "effect": -1,
 "effects": {}
+},
+{
+"id": "0062d002355c",
+"title": "Michael Burry Says the AI Bubble Is Busted, Warns on Nvidia and Shorts Palantir (PLTR) Again",
+"url": "https://finance.yahoo.com/technology/ai/articles/michael-burry-says-ai-bubble-173201946.html?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-29T17:32:01Z",
+"seen": "2026-12-29T17:50:42Z",
+"companies": [
+"Nvidia"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Nvidia": 0
+}
 },
 {
 "id": "30e86afe077a",
@@ -1120,11 +1140,17 @@
 "sourceId": "placera-wire",
 "time": "2026-12-29T15:17:04Z",
 "seen": "2026-12-29T15:38:52Z",
-"companies": [],
+"companies": [
+"Anthropic",
+"Anthropic PBC"
+],
 "kind": "news",
 "cause": "News",
 "effect": 0,
-"effects": {}
+"effects": {
+"Anthropic": 0,
+"Anthropic PBC": 0
+}
 },
 {
 "id": "4d560a0261c5",
@@ -1213,13 +1239,17 @@
 "time": "2026-12-29T15:06:58Z",
 "seen": "2026-12-29T15:09:44Z",
 "companies": [
-"Alphabet"
+"Alphabet",
+"Alphabet Pref B",
+"Alphabet Pref A"
 ],
 "kind": "news",
 "cause": "News",
 "effect": 0,
 "effects": {
-"Alphabet": 0
+"Alphabet": 0,
+"Alphabet Pref B": 0,
+"Alphabet Pref A": 0
 }
 },
 {
@@ -1248,11 +1278,23 @@
 "sourceId": "placera-wire",
 "time": "2026-12-29T15:04:39Z",
 "seen": "2026-12-29T15:38:52Z",
-"companies": [],
+"companies": [
+"Anthropic",
+"Alphabet",
+"Alphabet Pref B",
+"Alphabet Pref A",
+"Anthropic PBC"
+],
 "kind": "news",
 "cause": "News",
 "effect": 0,
-"effects": {}
+"effects": {
+"Anthropic": 0,
+"Alphabet": 0,
+"Alphabet Pref B": 0,
+"Alphabet Pref A": 0,
+"Anthropic PBC": 0
+}
 },
 {
 "id": "86fde7e6bac4",
@@ -1454,11 +1496,15 @@
 "sourceId": "placera-wire",
 "time": "2026-12-29T14:37:22Z",
 "seen": "2026-12-29T14:39:34Z",
-"companies": [],
+"companies": [
+"Xspray Pharma"
+],
 "kind": "news",
 "cause": "Approval or launch",
 "effect": 1,
-"effects": {}
+"effects": {
+"Xspray Pharma": 1
+}
 },
 {
 "id": "effa2e3abbd5",
@@ -1942,11 +1988,15 @@
 "sourceId": "placera-wire",
 "time": "2026-12-29T13:33:22Z",
 "seen": "2026-12-29T13:36:31Z",
-"companies": [],
+"companies": [
+"NYAB"
+],
 "kind": "news",
 "cause": "Management change",
 "effect": 0,
-"effects": {}
+"effects": {
+"NYAB": 0
+}
 },
 {
 "id": "ce889ea384a0",
@@ -6642,20 +6692,6 @@
 "cause": "Outlook",
 "effect": 0,
 "effects": {}
-},
-{
-"id": "736d436b1c98",
-"title": "PM STYRRÄNTOR OCH STATSLÅNERÄNTA",
-"url": "https://www.placera.se/telegram/pm-styrrantor-och-statslaneranta-20261229",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-29T04:30:36Z",
-"seen": "2026-12-29T05:42:38Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {}
 }
 ],
 "ratings": [
@@ -8560,6 +8596,26 @@
 }
 ],
 "insiders": [
+{
+"id": "A004E9041",
+"published": "2026-12-29",
+"company": "Alpcot Holding AB ser. B",
+"person": "Björn Bringes",
+"role": "chair",
+"related": true,
+"kind": "Förvärv",
+"action": "bought",
+"instrument": "Alpcot Holding AB ser. B",
+"type": "Aktie",
+"date": "2026-12-29",
+"volume": 3833714.0,
+"price": 1.4,
+"currency": "SEK",
+"amount": 5367200,
+"status": "",
+"url": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Rapportsammanst%C3%A4llning/Index/A004E904-1?s%C3%B6kfunktion=Insyn",
+"name": "Alpcot Ser. B"
+},
 {
 "id": "A004E8991",
 "published": "2026-12-29",
@@ -23915,6 +23971,6 @@
 "sell": 0
 }
 },
-"fiAt": "2026-12-29T17:35:50Z",
+"fiAt": "2026-12-29T17:50:42Z",
 "checked": "2026-12-29T17:00:00Z"
 }
