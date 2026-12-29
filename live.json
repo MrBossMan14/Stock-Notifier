@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-29T17:03:45Z",
+"updated": "2026-12-29T17:08:39Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -11,9 +11,11 @@
 "gnews-target": "ok 3 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-upgrade": "ok 1 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-cover": "empty https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-market": "ok 44 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-market": "ok 43 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
-"yahoo": "ok 19"
+"yahoo": "ok 19",
+"fi-insiders": "ok 50",
+"fi-shorts": "ok 326"
 },
 "news": [
 {
@@ -886,11 +888,17 @@
 "sourceId": "placera-wire",
 "time": "2026-12-29T15:17:04Z",
 "seen": "2026-12-29T15:38:52Z",
-"companies": [],
+"companies": [
+"Anthropic",
+"Anthropic PBC"
+],
 "kind": "news",
 "cause": "News",
 "effect": 0,
-"effects": {}
+"effects": {
+"Anthropic": 0,
+"Anthropic PBC": 0
+}
 },
 {
 "id": "4d560a0261c5",
@@ -979,13 +987,17 @@
 "time": "2026-12-29T15:06:58Z",
 "seen": "2026-12-29T15:09:44Z",
 "companies": [
-"Alphabet"
+"Alphabet",
+"Alphabet Pref B",
+"Alphabet Pref A"
 ],
 "kind": "news",
 "cause": "News",
 "effect": 0,
 "effects": {
-"Alphabet": 0
+"Alphabet": 0,
+"Alphabet Pref B": 0,
+"Alphabet Pref A": 0
 }
 },
 {
@@ -1014,11 +1026,23 @@
 "sourceId": "placera-wire",
 "time": "2026-12-29T15:04:39Z",
 "seen": "2026-12-29T15:38:52Z",
-"companies": [],
+"companies": [
+"Anthropic",
+"Alphabet",
+"Alphabet Pref B",
+"Alphabet Pref A",
+"Anthropic PBC"
+],
 "kind": "news",
 "cause": "News",
 "effect": 0,
-"effects": {}
+"effects": {
+"Anthropic": 0,
+"Alphabet": 0,
+"Alphabet Pref B": 0,
+"Alphabet Pref A": 0,
+"Anthropic PBC": 0
+}
 },
 {
 "id": "86fde7e6bac4",
@@ -1220,11 +1244,15 @@
 "sourceId": "placera-wire",
 "time": "2026-12-29T14:37:22Z",
 "seen": "2026-12-29T14:39:34Z",
-"companies": [],
+"companies": [
+"Xspray Pharma"
+],
 "kind": "news",
 "cause": "Approval or launch",
 "effect": 1,
-"effects": {}
+"effects": {
+"Xspray Pharma": 1
+}
 },
 {
 "id": "effa2e3abbd5",
@@ -1708,11 +1736,15 @@
 "sourceId": "placera-wire",
 "time": "2026-12-29T13:33:22Z",
 "seen": "2026-12-29T13:36:31Z",
-"companies": [],
+"companies": [
+"NYAB"
+],
 "kind": "news",
 "cause": "Management change",
 "effect": 0,
-"effects": {}
+"effects": {
+"NYAB": 0
+}
 },
 {
 "id": "ce889ea384a0",
@@ -2020,6 +2052,20 @@
 "kind": "news",
 "cause": "Share move",
 "effect": 1,
+"effects": {}
+},
+{
+"id": "7b45ed32c0f3",
+"title": "Londons befolkning har minskat i 20 år – därför ratas huvudstaden",
+"url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOanA1bkxlaHJOdnlkMVRWNHVfSWVGdWxnekxDRzYweFhBakxwakcwMlliSVFhYXpvUUZjTVBHbDUtWmd2dFVyYVc5M3lzd1JmM3RlUkZoQXpwdkE5TG1Ndk1ydGRlLXJucXJyUnQ5OVc2VC1VRzZ1NzVPS2tKU1FGT2huVzM?oc=5",
+"source": "EFN",
+"sourceId": "gnews-market",
+"time": "2026-12-29T12:45:00Z",
+"seen": "2026-12-29T17:08:39Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": 0,
 "effects": {}
 },
 {
@@ -6643,26 +6689,6 @@
 "effect": 0,
 "effects": {
 "Microsoft": 0
-}
-},
-{
-"id": "6f90cc45b404",
-"title": "Alphabet’s Waymo Robotaxis Get Green Light In Pennsylvania Ahead Of Tesla Or Zoox",
-"url": "https://stocktwits.com/news-articles/markets/equity/alphabet-s-waymo-robotaxis-get-green-light-in-pennsylvania-ahead-of-tesla-or-zoox/cNdwBv4Raaj?.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-29T00:23:21Z",
-"seen": "2026-12-29T01:41:28Z",
-"companies": [
-"Alphabet",
-"Tesla"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Alphabet": 0,
-"Tesla": 0
 }
 }
 ],
@@ -18930,6 +18956,13 @@
 }
 ],
 "shorts": {
+"Bioinvent International": {
+"pct": 3.28,
+"date": "2026-12-28",
+"issuer": "BioInvent International Aktiebolag",
+"prev": 3.23,
+"changed": "2026-12-29"
+},
 "Paradox Interactive": {
 "pct": 2.02,
 "date": "2026-12-28",
@@ -19336,11 +19369,6 @@
 "prev": 1.95,
 "changed": "2026-12-29"
 },
-"Gapwaves": {
-"pct": 0.46,
-"date": "2026-12-23",
-"issuer": "Gapwaves AB"
-},
 "H&M B": {
 "pct": 4.45,
 "date": "2026-12-28",
@@ -19395,13 +19423,6 @@
 "date": "2026-12-28",
 "issuer": "Camurus AB",
 "prev": 0.56,
-"changed": "2026-12-29"
-},
-"Bioinvent International": {
-"pct": 3.23,
-"date": "2026-12-24",
-"issuer": "BioInvent International Aktiebolag",
-"prev": 3.28,
 "changed": "2026-12-29"
 },
 "SEB A": {
@@ -21085,6 +21106,14 @@
 }
 },
 "shortChanges": [
+{
+"id": "81afef3cbf89",
+"name": "Bioinvent International",
+"from": 3.23,
+"to": 3.28,
+"date": "2026-12-28",
+"seen": "2026-12-29T17:08:39Z"
+},
 {
 "id": "fb99dff8947e",
 "name": "Bioinvent International",
@@ -23476,14 +23505,6 @@
 "to": 0.11,
 "date": "2020-04-13",
 "seen": "2026-12-29T04:22:17Z"
-},
-{
-"id": "12b279e6964d",
-"name": "Garo",
-"from": 0.69,
-"to": 0.78,
-"date": "2026-10-22",
-"seen": "2026-12-29T04:22:17Z"
 }
 ],
 "analystCounts": {
@@ -23928,6 +23949,6 @@
 "sell": 0
 }
 },
-"fiAt": "2026-12-29T16:53:45Z",
+"fiAt": "2026-12-29T17:08:39Z",
 "checked": "2026-12-29T17:00:00Z"
 }
