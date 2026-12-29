@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-29T09:32:28Z",
+"updated": "2026-12-29T09:37:17Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -11,11 +11,31 @@
 "gnews-target": "ok 2 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-upgrade": "empty https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-cover": "empty https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-market": "ok 37 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-market": "ok 36 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
-"yahoo": "ok 18"
+"yahoo": "ok 19",
+"fi-insiders": "TimeoutError: The read operation timed out",
+"fi-shorts": "ok 327"
 },
 "news": [
+{
+"id": "c776a39547e4",
+"title": "Gomero tidigarelägger bokslutskommunikén",
+"url": "https://www.placera.se/telegram/gomero-group-gomero-tidigarelagger-bokslutskommuniken-20261229",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-29T09:36:03Z",
+"seen": "2026-12-29T09:37:17Z",
+"companies": [
+"Gomero"
+],
+"kind": "news",
+"cause": "Quarterly report",
+"effect": 0,
+"effects": {
+"Gomero": 0
+}
+},
 {
 "id": "a72fc3c68712",
 "title": "Invitation Homes handlas exklusive utdelning i dag",
@@ -768,6 +788,20 @@
 "sourceId": "placera-wire",
 "time": "2026-12-29T07:56:06Z",
 "seen": "2026-12-29T08:27:31Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {}
+},
+{
+"id": "8fe522cb773e",
+"title": "USA tar bort svartlistning av kinesiskt chipbolag",
+"url": "https://news.google.com/rss/articles/CBMickFVX3lxTE40NmV4U1RaWHN6VzZoaGpPdC1iOUFYckwxUVA0OUJOUllDdHRjaXlkTXgtdTA1NjZCVGZzVmJyaHRneEstNEtmekwwVWN0eGJNaDVHaHZ1UTMzMnRFX0lYNXc5LXI5VklKTU9TQi1xVVVJZw?oc=5",
+"source": "EFN",
+"sourceId": "gnews-market",
+"time": "2026-12-29T07:51:00Z",
+"seen": "2026-12-29T09:37:17Z",
 "companies": [],
 "kind": "news",
 "cause": "News",
@@ -6644,42 +6678,6 @@
 "effect": 0,
 "effects": {
 "Alphabet": 0
-}
-},
-{
-"id": "e134cedea2c2",
-"title": "Sound Dimension söker nytt patent, öppnar för nya kunddialoger",
-"url": "https://www.placera.se/telegram/sound-dimension-sound-dimension-soker-nytt-patent-oppnar-for-nya-kunddialoger-20261228",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-28T12:12:42Z",
-"seen": "2026-12-28T12:43:26Z",
-"companies": [
-"Sound Dimension"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Sound Dimension": 0
-}
-},
-{
-"id": "bf480a1ddd4b",
-"title": "Nvidia Chip Probe Widens Over $162 Million Server Transfers",
-"url": "https://finance.yahoo.com/technology/articles/nvidia-chip-probe-widens-over-121153812.html?.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-28T12:11:53Z",
-"seen": "2026-12-28T12:43:26Z",
-"companies": [
-"Nvidia"
-],
-"kind": "news",
-"cause": "Legal or probe",
-"effect": -1,
-"effects": {
-"Nvidia": -1
 }
 }
 ],
@@ -18807,6 +18805,34 @@
 }
 ],
 "shorts": {
+"Sivers Semiconductors": {
+"pct": 9.8,
+"date": "2026-12-28",
+"issuer": "Sivers Semiconductors AB",
+"prev": 9.85,
+"changed": "2026-12-29"
+},
+"Ericsson B": {
+"pct": 2.11,
+"date": "2026-12-28",
+"issuer": "Telefonaktiebolaget LM Ericsson",
+"prev": 2.1,
+"changed": "2026-12-29"
+},
+"Grangex": {
+"pct": 2.41,
+"date": "2026-12-28",
+"issuer": "GRANGEX AB (publ)",
+"prev": 2.52,
+"changed": "2026-12-29"
+},
+"Troax": {
+"pct": 1.85,
+"date": "2026-12-01",
+"issuer": "Troax Group AB (publ)",
+"prev": 1.95,
+"changed": "2026-12-29"
+},
 "Gapwaves": {
 "pct": 0.46,
 "date": "2026-12-23",
@@ -18833,6 +18859,13 @@
 "date": "2026-12-28",
 "issuer": "H & M Hennes & Mauritz AB",
 "prev": 4.35,
+"changed": "2026-12-29"
+},
+"Note": {
+"pct": 4.51,
+"date": "2026-12-28",
+"issuer": "NOTE AB (publ)",
+"prev": 4.4,
 "changed": "2026-12-29"
 },
 "Munters": {
@@ -18955,13 +18988,6 @@
 "date": "2026-12-25",
 "issuer": "INVISIO AB",
 "prev": 0.37,
-"changed": "2026-12-29"
-},
-"Note": {
-"pct": 4.4,
-"date": "2026-12-25",
-"issuer": "NOTE AB (publ)",
-"prev": 4.51,
 "changed": "2026-12-29"
 },
 "Jm": {
@@ -19188,13 +19214,6 @@
 "prev": 1.68,
 "changed": "2026-12-29"
 },
-"Troax": {
-"pct": 1.95,
-"date": "2026-12-23",
-"issuer": "Troax Group AB (publ)",
-"prev": 0.19,
-"changed": "2026-12-29"
-},
 "Wallenstam B": {
 "pct": 3.61,
 "date": "2026-12-23",
@@ -19336,13 +19355,6 @@
 "prev": 2.9,
 "changed": "2026-12-29"
 },
-"Sivers Semiconductors": {
-"pct": 9.85,
-"date": "2026-12-23",
-"issuer": "Sivers Semiconductors AB",
-"prev": 0.89,
-"changed": "2026-12-29"
-},
 "Haypp": {
 "pct": 3.39,
 "date": "2026-12-23",
@@ -19413,11 +19425,6 @@
 "issuer": "Smart Eye Aktiebolag (publ)",
 "prev": 1.38,
 "changed": "2026-12-29"
-},
-"Grangex": {
-"pct": 2.52,
-"date": "2026-12-22",
-"issuer": "GRANGEX AB (publ)"
 },
 "Cheffelo": {
 "pct": 0.76,
@@ -19714,13 +19721,6 @@
 "date": "2026-12-10",
 "issuer": "Creades AB (publ)",
 "prev": 0.48,
-"changed": "2026-12-29"
-},
-"Ericsson B": {
-"pct": 2.1,
-"date": "2026-12-21",
-"issuer": "Telefonaktiebolaget LM Ericsson",
-"prev": 3.36,
 "changed": "2026-12-29"
 },
 "Systemair": {
@@ -20942,6 +20942,46 @@
 }
 },
 "shortChanges": [
+{
+"id": "2112c4211400",
+"name": "Note",
+"from": 4.4,
+"to": 4.51,
+"date": "2026-12-28",
+"seen": "2026-12-29T09:37:17Z"
+},
+{
+"id": "18cd7c8475cf",
+"name": "Troax",
+"from": 1.95,
+"to": 1.85,
+"date": "2026-12-01",
+"seen": "2026-12-29T09:37:17Z"
+},
+{
+"id": "f0b72c5d7d87",
+"name": "Grangex",
+"from": 2.52,
+"to": 2.41,
+"date": "2026-12-28",
+"seen": "2026-12-29T09:37:17Z"
+},
+{
+"id": "4a83210dadc6",
+"name": "Ericsson B",
+"from": 2.1,
+"to": 2.11,
+"date": "2026-12-28",
+"seen": "2026-12-29T09:37:17Z"
+},
+{
+"id": "c0782edb1cf0",
+"name": "Sivers Semiconductors",
+"from": 9.85,
+"to": 9.8,
+"date": "2026-12-28",
+"seen": "2026-12-29T09:37:17Z"
+},
 {
 "id": "333dce3ebbf9",
 "name": "Studsvik",
@@ -23301,46 +23341,6 @@
 "to": 0.29,
 "date": "2022-06-30",
 "seen": "2026-12-29T03:53:04Z"
-},
-{
-"id": "edfc6807b616",
-"name": "Lime Technologies",
-"from": 0.99,
-"to": 0.29,
-"date": "2022-09-23",
-"seen": "2026-12-29T03:53:04Z"
-},
-{
-"id": "70a9b72b8a67",
-"name": "Irisity",
-"from": 0.1,
-"to": 0.57,
-"date": "2022-09-26",
-"seen": "2026-12-29T03:53:04Z"
-},
-{
-"id": "72aa3da8a138",
-"name": "Kancera",
-"from": 0.19,
-"to": 0.33,
-"date": "2022-12-06",
-"seen": "2026-12-29T03:53:04Z"
-},
-{
-"id": "6000cb0ba598",
-"name": "Hexicon",
-"from": 0.28,
-"to": 0.2,
-"date": "2022-12-07",
-"seen": "2026-12-29T03:53:04Z"
-},
-{
-"id": "7920467f84e8",
-"name": "Zinzino",
-"from": 1.28,
-"to": 0.19,
-"date": "2022-12-12",
-"seen": "2026-12-29T03:53:04Z"
 }
 ],
 "analystCounts": {
@@ -23820,6 +23820,6 @@
 "sell": 0
 }
 },
-"fiAt": "2026-12-29T09:22:10Z",
+"fiAt": "2026-12-29T09:37:17Z",
 "checked": "2026-12-29T09:00:00Z"
 }
