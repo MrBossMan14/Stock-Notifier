@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-29T16:43:54Z",
+"updated": "2026-12-29T16:48:51Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -11,7 +11,7 @@
 "gnews-target": "ok 3 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-upgrade": "ok 1 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-cover": "empty https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-market": "ok 44 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-market": "HTTPError: HTTP Error 429: Too Many Requests (https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv)",
 "placera-wire": "ok 50 from page",
 "yahoo": "ok 20"
 },
@@ -43,6 +43,44 @@
 "cause": "News",
 "effect": 1,
 "effects": {}
+},
+{
+"id": "62c14eda11f7",
+"title": "REDERIER STEG, BRYGGERIER NED, VINX 30 +0,2%",
+"url": "https://www.placera.se/telegram/norden-rederier-steg-bryggerier-ned-vinx-30-0-2-20261229",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-29T16:31:48Z",
+"seen": "2026-12-29T16:48:51Z",
+"companies": [
+"Royal Unibrew",
+"Genmab",
+"Equinor",
+"Frontline",
+"BW LPG",
+"Carlsberg B",
+"A.P. Møller-Mærsk B",
+"A.P. Møller - Mærsk",
+"Aker BP",
+"Vestas",
+"TORM A"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Royal Unibrew": 0,
+"Genmab": 0,
+"Equinor": 0,
+"Frontline": 0,
+"BW LPG": 0,
+"Carlsberg B": 0,
+"A.P. Møller-Mærsk B": 0,
+"A.P. Møller - Mærsk": 0,
+"Aker BP": 0,
+"Vestas": 0,
+"TORM A": 0
+}
 },
 {
 "id": "96944827a233",
@@ -666,11 +704,17 @@
 "sourceId": "placera-wire",
 "time": "2026-12-29T15:17:04Z",
 "seen": "2026-12-29T15:38:52Z",
-"companies": [],
+"companies": [
+"Anthropic",
+"Anthropic PBC"
+],
 "kind": "news",
 "cause": "News",
 "effect": 0,
-"effects": {}
+"effects": {
+"Anthropic": 0,
+"Anthropic PBC": 0
+}
 },
 {
 "id": "4d560a0261c5",
@@ -759,13 +803,17 @@
 "time": "2026-12-29T15:06:58Z",
 "seen": "2026-12-29T15:09:44Z",
 "companies": [
-"Alphabet"
+"Alphabet",
+"Alphabet Pref B",
+"Alphabet Pref A"
 ],
 "kind": "news",
 "cause": "News",
 "effect": 0,
 "effects": {
-"Alphabet": 0
+"Alphabet": 0,
+"Alphabet Pref B": 0,
+"Alphabet Pref A": 0
 }
 },
 {
@@ -794,11 +842,23 @@
 "sourceId": "placera-wire",
 "time": "2026-12-29T15:04:39Z",
 "seen": "2026-12-29T15:38:52Z",
-"companies": [],
+"companies": [
+"Anthropic",
+"Alphabet",
+"Alphabet Pref B",
+"Alphabet Pref A",
+"Anthropic PBC"
+],
 "kind": "news",
 "cause": "News",
 "effect": 0,
-"effects": {}
+"effects": {
+"Anthropic": 0,
+"Alphabet": 0,
+"Alphabet Pref B": 0,
+"Alphabet Pref A": 0,
+"Anthropic PBC": 0
+}
 },
 {
 "id": "86fde7e6bac4",
@@ -1000,11 +1060,15 @@
 "sourceId": "placera-wire",
 "time": "2026-12-29T14:37:22Z",
 "seen": "2026-12-29T14:39:34Z",
-"companies": [],
+"companies": [
+"Xspray Pharma"
+],
 "kind": "news",
 "cause": "Approval or launch",
 "effect": 1,
-"effects": {}
+"effects": {
+"Xspray Pharma": 1
+}
 },
 {
 "id": "effa2e3abbd5",
@@ -1488,11 +1552,15 @@
 "sourceId": "placera-wire",
 "time": "2026-12-29T13:33:22Z",
 "seen": "2026-12-29T13:36:31Z",
-"companies": [],
+"companies": [
+"NYAB"
+],
 "kind": "news",
 "cause": "Management change",
 "effect": 0,
-"effects": {}
+"effects": {
+"NYAB": 0
+}
 },
 {
 "id": "ce889ea384a0",
@@ -6605,26 +6673,6 @@
 "effect": -1,
 "effects": {
 "Hexagon B": -1
-}
-},
-{
-"id": "4b9fef876dfe",
-"title": "Risky business: Amazon’s purported $80B chip loan deal with Nvidia set to open",
-"url": "https://finance.yahoo.com/technology/ai/articles/risky-business-amazon-purported-80b-224232958.html?.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-28T22:42:32Z",
-"seen": "2026-12-28T23:06:11Z",
-"companies": [
-"Nvidia",
-"Amazon"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Nvidia": 0,
-"Amazon": 0
 }
 }
 ],
