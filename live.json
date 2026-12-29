@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-29T16:09:11Z",
+"updated": "2026-12-29T16:38:46Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -11,13 +11,143 @@
 "gnews-target": "ok 3 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-upgrade": "ok 1 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-cover": "empty https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-market": "ok 45 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-market": "ok 44 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
 "yahoo": "ok 20",
-"fi-insiders": "TimeoutError: The read operation timed out",
+"fi-insiders": "ok 50",
 "fi-shorts": "ok 326"
 },
 "news": [
+{
+"id": "618395f281e8",
+"title": "Stockholmsbörsen steg för sjunde dagen i rad, nytt rekord för OMXS30",
+"url": "https://www.placera.se/telegram/stockholmsborsen-steg-for-sjunde-dagen-i-rad-nytt-rekord-for-omxs30-20261229",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-29T16:36:18Z",
+"seen": "2026-12-29T16:38:46Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": 1,
+"effects": {}
+},
+{
+"id": "e28da59120cd",
+"title": "Stockholmsbörsen förlänger uppgångssviten",
+"url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE92VEh5NGdBRUs1eVFoNUF4dUprZ3k4Z3BDOXVtQjJPeG1peUVLWjhtM3dxRE5hTXJxNXpJdmFScmJNdUlvc2MwT254VU9xc1pZbmVfSl8yazBWZG12czVsc2pRVE9YcVk?oc=5",
+"source": "EFN",
+"sourceId": "gnews-market",
+"time": "2026-12-29T16:36:07Z",
+"seen": "2026-12-29T16:38:46Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": 1,
+"effects": {}
+},
+{
+"id": "96944827a233",
+"title": "Sjunde raka plusdagen på börsen – banksektorn draglok",
+"url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPNWVySXdMY3FCZlBkTExsamd3TElJUGlVQmsyeFRYSjQzbkFCcnlLMERLdm8xT0Z0U0Z6WWtNWFNLbmd6cGkzbkZSSXM4MnBfZlhVdWlPR2xxMzl4ZlZROGkyUzBlZjJQNlRBSjZVNVhvbVNQclE1c1pvcEFkRVZESg?oc=5",
+"source": "DI",
+"sourceId": "gnews-market",
+"time": "2026-12-29T16:31:04Z",
+"seen": "2026-12-29T16:38:46Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {}
+},
+{
+"id": "68233d50780f",
+"title": "Lämnade Storbritannien av skatteskäl – ger sig själv miljardlön",
+"url": "https://www.realtid.se/bors-finans/lamnade-storbritannien-av-skatteskal-ger-sig-sjalv-miljardlon/",
+"source": "Realtid (Finwire)",
+"sourceId": "realtid",
+"time": "2026-12-29T16:25:02Z",
+"seen": "2026-12-29T16:38:46Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {}
+},
+{
+"id": "22d68b7f957b",
+"title": "Amazon Is the ‘Best Robotics Play in the Market’ — ‘Even Better Than Tesla,’ Says Joseph Carlson",
+"url": "https://www.benzinga.com/markets/prediction-markets/26/12/64481148/joseph-carlson-amazon-tesla-robotics?utm_source=yahooFinance&utm_campaign=partner_feed&utm_medium=referral&.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-29T16:16:56Z",
+"seen": "2026-12-29T16:38:46Z",
+"companies": [
+"Amazon",
+"Tesla"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Amazon": 0,
+"Tesla": 0
+}
+},
+{
+"id": "c0cc984ac3ee",
+"title": "Apple (AAPL) Surged Following Record June Quarter Revenue and iPhone Growth",
+"url": "https://finance.yahoo.com/markets/stocks/articles/apple-aapl-surged-following-record-161621864.html?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-29T16:16:21Z",
+"seen": "2026-12-29T16:38:46Z",
+"companies": [
+"Apple"
+],
+"kind": "news",
+"cause": "Quarterly report",
+"effect": 1,
+"effects": {
+"Apple": 1
+}
+},
+{
+"id": "b1540d607c2c",
+"title": "S&P Global casts fresh doubt on Nvidia's financial outlook",
+"url": "https://www.thestreet.com/investing/nvidia-sp-credit-rating-downgrade?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-29T16:15:38Z",
+"seen": "2026-12-29T16:38:46Z",
+"companies": [
+"Nvidia"
+],
+"kind": "news",
+"cause": "Outlook",
+"effect": 0,
+"effects": {
+"Nvidia": 0
+}
+},
+{
+"id": "b154d372dfed",
+"title": "Alphabet (GOOGL) CDS Costs Hit Record Highs",
+"url": "https://finance.yahoo.com/markets/stocks/articles/alphabet-googl-cds-costs-hit-160714769.html?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-29T16:07:14Z",
+"seen": "2026-12-29T16:38:46Z",
+"companies": [
+"Alphabet"
+],
+"kind": "news",
+"cause": "News",
+"effect": 1,
+"effects": {
+"Alphabet": 1
+}
+},
 {
 "id": "e51ac7055091",
 "title": "Musk, Altman och Zuckerberg ska frågas ut om AI-säkerhet i USA:s kongress",
@@ -67,6 +197,78 @@
 }
 },
 {
+"id": "f1a499e0d10c",
+"title": "While Amazon Is Buying Nuclear Power, This Small Nuclear Stock Is Buying Uranium Assets. Is It Worth Investing In?",
+"url": "https://247wallst.com/investing/2026/12/29/while-amazon-is-buying-nuclear-power-this-small-nuclear-stock-is-buying-uranium-assets-is-it-worth-investing-in/?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-29T15:56:49Z",
+"seen": "2026-12-29T16:38:46Z",
+"companies": [
+"Amazon"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Amazon": 0
+}
+},
+{
+"id": "1ee65a6563c2",
+"title": "The Last Time Nvidia Stock Was the Magnificent Seven’s Worst, It Gained 76% the Next Year",
+"url": "https://247wallst.com/investing/2026/12/29/the-last-time-nvidia-stock-was-the-magnificent-sevens-worst-it-gained-76-the-next-year/?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-29T15:53:41Z",
+"seen": "2026-12-29T16:38:46Z",
+"companies": [
+"Nvidia"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Nvidia": 0
+}
+},
+{
+"id": "d78818a8f633",
+"title": "NVIDIA Already Took a $4.5 Billion Hit From China Restrictions. Anyone Investing in the Stock Needs to Watch Jan. 1",
+"url": "https://247wallst.com/investing/2026/12/29/nvidia-already-took-a-4-5-billion-hit-from-china-restrictions-anyone-investing-in-the-stock-needs-to-watch-jan-1/?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-29T15:51:24Z",
+"seen": "2026-12-29T16:38:46Z",
+"companies": [
+"Nvidia"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Nvidia": 0
+}
+},
+{
+"id": "3abe361f3450",
+"title": "Tesla Is Still “Insanely Expensive” at 182x 2027 Earnings, per Gary Black. So Why Are Bears Turning Bullish?",
+"url": "https://www.tikr.com/blog/tesla-is-still-insanely-expensive-at-182x-2027-earnings-per-gary-black-so-why-are-bears-turning-bullish?ref=yahoofinance&tlnk=yf-261229-r6jmc3mw&.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-29T15:50:55Z",
+"seen": "2026-12-29T16:38:46Z",
+"companies": [
+"Tesla"
+],
+"kind": "news",
+"cause": "Quarterly report",
+"effect": 0,
+"effects": {
+"Tesla": 0
+}
+},
+{
 "id": "7f57c73b6fc7",
 "title": "Goldman Sachs höjer riktkursen för Sinch till 26,50 kronor (23,50), upprepar sälj",
 "url": "https://www.placera.se/telegram/sinch-goldman-sachs-hojer-riktkursen-for-sinch-till-26-50-kronor-23-50-upprepar-salj-20261229",
@@ -85,6 +287,42 @@
 "effects": {
 "Sinch": 1,
 "Goldman Sachs": 1
+}
+},
+{
+"id": "fca745b9b358",
+"title": "Is Amazon Stock Increasing Your Market Risk?",
+"url": "https://www.trefis.com/stock/amzn/articles/639757/is-amazon-stock-increasing-your-market-risk/2026-12-29?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-29T15:50:04Z",
+"seen": "2026-12-29T16:38:46Z",
+"companies": [
+"Amazon"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Amazon": 0
+}
+},
+{
+"id": "9ae4abace002",
+"title": "Nvidia's Bigger Risk Is Your Holding Size, Not China",
+"url": "https://www.trefis.com/stock/nvda/articles/639926/nvidia-s-bigger-risk-is-your-holding-size-not-china/2026-12-29?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-29T15:50:04Z",
+"seen": "2026-12-29T16:38:46Z",
+"companies": [
+"Nvidia"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Nvidia": 0
 }
 },
 {
@@ -252,7 +490,7 @@
 "companies": [
 "Byggmax"
 ],
-"summary": "DNB Carnegie raised its Byggmax target to 65 kr from 60 kr and still says hold. The share is at 66.1 kr, 2% above the target.",
+"summary": "DNB Carnegie raised its Byggmax target to 65 kr from 60 kr and still says hold. The share is at 67.7 kr, 4% above the target.",
 "kind": "rating",
 "cause": "Analyst rating",
 "effect": 1,
@@ -416,17 +654,11 @@
 "sourceId": "placera-wire",
 "time": "2026-12-29T15:17:04Z",
 "seen": "2026-12-29T15:38:52Z",
-"companies": [
-"Anthropic",
-"Anthropic PBC"
-],
+"companies": [],
 "kind": "news",
 "cause": "News",
 "effect": 0,
-"effects": {
-"Anthropic": 0,
-"Anthropic PBC": 0
-}
+"effects": {}
 },
 {
 "id": "4d560a0261c5",
@@ -515,17 +747,13 @@
 "time": "2026-12-29T15:06:58Z",
 "seen": "2026-12-29T15:09:44Z",
 "companies": [
-"Alphabet",
-"Alphabet Pref B",
-"Alphabet Pref A"
+"Alphabet"
 ],
 "kind": "news",
 "cause": "News",
 "effect": 0,
 "effects": {
-"Alphabet": 0,
-"Alphabet Pref B": 0,
-"Alphabet Pref A": 0
+"Alphabet": 0
 }
 },
 {
@@ -554,23 +782,11 @@
 "sourceId": "placera-wire",
 "time": "2026-12-29T15:04:39Z",
 "seen": "2026-12-29T15:38:52Z",
-"companies": [
-"Anthropic",
-"Alphabet",
-"Alphabet Pref B",
-"Alphabet Pref A",
-"Anthropic PBC"
-],
+"companies": [],
 "kind": "news",
 "cause": "News",
 "effect": 0,
-"effects": {
-"Anthropic": 0,
-"Alphabet": 0,
-"Alphabet Pref B": 0,
-"Alphabet Pref A": 0,
-"Anthropic PBC": 0
-}
+"effects": {}
 },
 {
 "id": "86fde7e6bac4",
@@ -772,15 +988,11 @@
 "sourceId": "placera-wire",
 "time": "2026-12-29T14:37:22Z",
 "seen": "2026-12-29T14:39:34Z",
-"companies": [
-"Xspray Pharma"
-],
+"companies": [],
 "kind": "news",
 "cause": "Approval or launch",
 "effect": 1,
-"effects": {
-"Xspray Pharma": 1
-}
+"effects": {}
 },
 {
 "id": "effa2e3abbd5",
@@ -1264,15 +1476,11 @@
 "sourceId": "placera-wire",
 "time": "2026-12-29T13:33:22Z",
 "seen": "2026-12-29T13:36:31Z",
-"companies": [
-"NYAB"
-],
+"companies": [],
 "kind": "news",
 "cause": "Management change",
 "effect": 0,
-"effects": {
-"NYAB": 0
-}
+"effects": {}
 },
 {
 "id": "ce889ea384a0",
@@ -6424,230 +6632,6 @@
 "effects": {
 "Nvidia": 0
 }
-},
-{
-"id": "ac247cd5530a",
-"title": "Därför släpar storstäderna efter",
-"url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5XVmMxMC1maEhfLThDRVZYUkZDcTNoNVZ4LXlKYTExMjNFZTRwVmJvVnJqaFhaYVB4NXp4NVQ5M3lObHRHU3ZUcXB5ZHgtUnpOa0lxb2hWRkNTZi1CdDR2c2hBeHZIQWJfY1E?oc=5",
-"source": "DI",
-"sourceId": "gnews-market",
-"time": "2026-12-28T22:09:25Z",
-"seen": "2026-12-28T22:13:43Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {}
-},
-{
-"id": "dc0d6f73c290",
-"title": "Amazon Web Services Is Losing Market Share, but This Expected Problem Hasn't Shown Up Yet (and Maybe It Never Will)",
-"url": "https://www.fool.com/investing/2026/12/28/amazon-web-services-is-losing-market-share-but-this-expected-problem-hasn-t-shown-up-yet-and-maybe-it-never-will/?.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-28T21:52:01Z",
-"seen": "2026-12-28T22:03:41Z",
-"companies": [
-"Amazon"
-],
-"kind": "news",
-"cause": "News",
-"effect": -1,
-"effects": {
-"Amazon": -1
-}
-},
-{
-"id": "bffb0e9c7231",
-"title": "Musk: “China Is Making a Lot of Smart Moves” on Solar. Tesla’s 100GW Factory Has to Catch Up",
-"url": "https://www.tikr.com/blog/musk-china-is-making-a-lot-of-smart-moves-on-solar-teslas-100gw-factory-has-to-catch-up?ref=yahoofinance&tlnk=yf-261228-xvx9gx3m&.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-28T21:26:23Z",
-"seen": "2026-12-28T21:40:01Z",
-"companies": [
-"Tesla"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Tesla": 0
-}
-},
-{
-"id": "c05d9ffdfa62",
-"title": "Nvidia Stock Is Down 41% From Its Peak. Here's the Price I'd Start Buying More.",
-"url": "https://www.fool.com/investing/2026/12/28/nvidia-stock-is-down-41-from-its-peak-here-s-the-price-i-d-start-buying-more/?.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-28T21:22:01Z",
-"seen": "2026-12-28T21:35:09Z",
-"companies": [
-"Nvidia"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Nvidia": 0
-}
-},
-{
-"id": "d0316e2afbc3",
-"title": "TEKNIKAKTIER TYNDE BÖRSERNA, S&P 500 -0,2%",
-"url": "https://www.placera.se/telegram/new-york-teknikaktier-tynde-borserna-s-p-500-0-2-20261228",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-28T21:17:00Z",
-"seen": "2026-12-28T21:35:09Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {}
-},
-{
-"id": "775fb2f1ab1e",
-"title": "Nvidia, TSMC flat as Taiwan 'just became a riskier bet' for the AI boom",
-"url": "https://finance.yahoo.com/video/nvidia-tsmc-flat-as-taiwan-just-became-a-riskier-bet-for-the-ai-boom-211619804.html?.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-28T21:16:19Z",
-"seen": "2026-12-28T21:30:04Z",
-"companies": [
-"Nvidia"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Nvidia": 0
-}
-},
-{
-"id": "59e39e0b59fe",
-"title": "Så påverkades börsen av USA:s attack",
-"url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5NdkNQRTZkZTVlSkNVNjBOSXRtVm04T01QcUgwejdmNzZtaFN5VWFDRjNNTjhLUW5fZUJ5NEdlZ1l2cmdyQ1hTVWtKSklMcHZzZnNoanJrdVFfQ3FuR2c?oc=5",
-"source": "TV4 Nyheterna",
-"sourceId": "gnews-market",
-"time": "2026-12-28T21:15:19Z",
-"seen": "2026-12-29T12:07:29Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {}
-},
-{
-"id": "4133c85917cc",
-"title": "Kreml: ”Fördömer Washingtons agerande skarpt”",
-"url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1fSHZnWE5oeHJ4M1YzejhiM3pfWUk4QWpXY1RmbEdWQTlwZlBOY242bHl5RjVsNHpzeG83b3hXMzQ1LVJQbTJ6S1h1c2F2MjhPaWEycl9jdGZ3dUhOOVdwLVJLMjJ4SFB4?oc=5",
-"source": "EFN",
-"sourceId": "gnews-market",
-"time": "2026-12-28T21:15:05Z",
-"seen": "2026-12-29T15:38:52Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {}
-},
-{
-"id": "4f91d147eeb9",
-"title": "Stockholmsbörsen på plus – sjätte dagen i rad",
-"url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5SNkV0QXU4U0c0V3JMTXkxem93UzBnYk1GV3NGSTFyNDlaR05YYWFYaDR5VC12THh2Sm5EbmJRZXJtc1RMUUtoUTJ1YVBfWFMyUDNZ?oc=5",
-"source": "EFN",
-"sourceId": "gnews-market",
-"time": "2026-12-28T21:15:05Z",
-"seen": "2026-12-29T15:53:58Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {}
-},
-{
-"id": "afdfdd0c1979",
-"title": "Truckers have been waiting for electric semis. Now Tesla’s are ready to roll.",
-"url": "https://washingtonpost.com/technology/2026/12/22/elon-musk-is-ready-transform-trucking-will-it-work/?.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-28T21:12:49Z",
-"seen": "2026-12-28T21:25:10Z",
-"companies": [
-"Tesla"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Tesla": 0
-}
-},
-{
-"id": "50e1ba9a3437",
-"title": "Småsurt på Wall Street – svagt upp i Stockholm",
-"url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNejA4RHR6R0dmdHFZQ0tlTXgzTVpDRGplNHMtNEMxcm11STh0WE9oVndtd0JBdThhb25Gd0hEUFhmS1hOY084N1AyTk1INGY4a0ZSdWFIb2VFVWdnbjdNQ3RRMnBla0hkUWprUnNWNVAxRnpsNDJVcE12ZEMxcnpacUlyY2RpczhCd19xdE5HNA?oc=5",
-"source": "Ålandstidningen",
-"sourceId": "gnews-market",
-"time": "2026-12-28T21:03:55Z",
-"seen": "2026-12-29T01:41:28Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": -1,
-"effects": {}
-},
-{
-"id": "371ae8befefe",
-"title": "Apple Stock (AAPL): A Premium Business Worth a Premium Price",
-"url": "https://finance.yahoo.com/markets/stocks/articles/apple-stock-aapl-premium-business-204900254.html?.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-28T20:49:00Z",
-"seen": "2026-12-28T21:10:11Z",
-"companies": [
-"Apple"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Apple": 0
-}
-},
-{
-"id": "ae948663f002",
-"title": "Martin Blomgren: 2027 års kursvinnare – aktierna att gå efter",
-"url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE11NFNZS1k2RTFTZXVoaUlLSXVTdm5KRVBwdklNaHFiX1JmZ0htN2xvWlhVSFV6Y1NBdUVEWjIzRG1PSUtOT09GWWkxelZUZzhjTVlLTGJOLUdFNXFhUjQ1RkRQRnZZY2xTLVhDZ3ZFbVRxdXozZmVCdGRYZkxJQQ?oc=5",
-"source": "EFN",
-"sourceId": "gnews-market",
-"time": "2026-12-28T20:45:05Z",
-"seen": "2026-12-28T23:06:11Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {}
-},
-{
-"id": "a4a388f344d0",
-"title": "Meta Stock Has Gained About 30% Since Nov. 20. Here's the 1 Number That Could Change My Mind About It.",
-"url": "https://www.fool.com/investing/2026/12/28/meta-stock-has-gained-31-since-nov-20-here-s-the-1-number-that-could-change-my-mind-about-it/?.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-28T20:39:02Z",
-"seen": "2026-12-28T20:53:28Z",
-"companies": [
-"Meta"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Meta": 0
-}
 }
 ],
 "ratings": [
@@ -6662,7 +6646,7 @@
 "rating": "repeats",
 "target": "65 kr",
 "date": "2026-12-29",
-"summary": "DNB Carnegie raised its Byggmax target to 65 kr from 60 kr and still says hold. The share is at 66.1 kr, 2% above the target.",
+"summary": "DNB Carnegie raised its Byggmax target to 65 kr from 60 kr and still says hold. The share is at 67.7 kr, 4% above the target.",
 "source": "Placera (Finwire)",
 "url": "https://www.placera.se/telegram/byggmax-group-dnb-carnegie-hojer-riktkursen-for-byggmax-till-65-kronor-60-upprepar-behall-20261229"
 },
@@ -8432,10 +8416,10 @@
 ],
 "since": "2026-12-22",
 "expires": "2027-01-04",
-"price": 353.2,
+"price": 353.6,
 "currency": "SEK",
 "avgTarget": 398.5,
-"upside": 12.8
+"upside": 12.7
 },
 {
 "name": "Beijer Alma B",
@@ -8446,10 +8430,10 @@
 ],
 "since": "2026-12-21",
 "expires": "2026-12-30",
-"price": 367.5,
+"price": 368.5,
 "currency": "SEK",
 "avgTarget": 390.0,
-"upside": 6.1
+"upside": 5.8
 },
 {
 "name": "HMS Networks",
@@ -8470,10 +8454,10 @@
 ],
 "since": "2026-12-18",
 "expires": "2027-01-01",
-"price": 46.7,
+"price": 46.88,
 "currency": "SEK",
 "avgTarget": 50.5,
-"upside": 8.1
+"upside": 7.7
 },
 {
 "name": "SSAB A",
@@ -8485,10 +8469,10 @@
 ],
 "since": "2026-12-17",
 "expires": "2026-12-31",
-"price": 96.62,
+"price": 96.1,
 "currency": "SEK",
 "avgTarget": 125.67,
-"upside": 30.1
+"upside": 30.8
 },
 {
 "name": "Swedbank A",
@@ -8499,10 +8483,10 @@
 ],
 "since": "2026-12-18",
 "expires": "2026-12-30",
-"price": 404.9,
+"price": 405.1,
 "currency": "SEK",
 "avgTarget": 467.5,
-"upside": 15.5
+"upside": 15.4
 },
 {
 "name": "Vestas",
@@ -8513,10 +8497,10 @@
 ],
 "since": "2026-12-17",
 "expires": "2026-12-31",
-"price": 174.3,
+"price": 173.35,
 "currency": "DKK",
 "avgTarget": 217.0,
-"upside": 24.5
+"upside": 25.2
 }
 ],
 "dropped": [
@@ -8552,6 +8536,46 @@
 }
 ],
 "insiders": [
+{
+"id": "A004E8991",
+"published": "2026-12-29",
+"company": "Zoomability Int AB (publ)",
+"person": "Mathias Lewén",
+"role": "board member",
+"related": false,
+"kind": "Förvärv",
+"action": "bought",
+"instrument": "Zoomability",
+"type": "Aktie",
+"date": "2026-12-29",
+"volume": 20000.0,
+"price": 1.14,
+"currency": "SEK",
+"amount": 22800,
+"status": "",
+"url": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Rapportsammanst%C3%A4llning/Index/A004E899-1?s%C3%B6kfunktion=Insyn",
+"name": "Zoomability Int"
+},
+{
+"id": "A004E9011",
+"published": "2026-12-29",
+"company": "NYAB",
+"person": "Johan Nilsson",
+"role": "board member",
+"related": false,
+"kind": "Förvärv",
+"action": "bought",
+"instrument": "NYAB",
+"type": "Aktie",
+"date": "2026-12-29",
+"volume": 13282.0,
+"price": 8.14,
+"currency": "SEK",
+"amount": 108115,
+"status": "",
+"url": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Rapportsammanst%C3%A4llning/Index/A004E901-1?s%C3%B6kfunktion=Insyn",
+"name": "Nyab"
+},
 {
 "id": "A004E8981",
 "published": "2026-12-29",
@@ -8751,6 +8775,26 @@
 "status": "",
 "url": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Rapportsammanst%C3%A4llning/Index/A004E888-1?s%C3%B6kfunktion=Insyn",
 "name": "Sweden Buyersclub"
+},
+{
+"id": "A004E9001",
+"published": "2026-12-29",
+"company": "Northern CapSek Ventures AB",
+"person": "G Carlson Company Invest AB",
+"role": "board member",
+"related": false,
+"kind": "Teckning",
+"action": "subscribed for",
+"instrument": "Northern CapSek Ventures",
+"type": "BTU (betald tecknad unit)",
+"date": "2026-12-23",
+"volume": 18519.0,
+"price": 27.0,
+"currency": "SEK",
+"amount": 500013,
+"status": "",
+"url": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Rapportsammanst%C3%A4llning/Index/A004E900-1?s%C3%B6kfunktion=Insyn",
+"name": "Northern Capsek Ventures"
 },
 {
 "id": "A004E8941",
@@ -23807,6 +23851,6 @@
 "sell": 0
 }
 },
-"fiAt": "2026-12-29T16:09:11Z",
+"fiAt": "2026-12-29T16:38:46Z",
 "checked": "2026-12-29T16:00:00Z"
 }
