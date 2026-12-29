@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-29T21:55:04Z",
+"updated": "2026-12-29T21:59:58Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -7,15 +7,67 @@
 "realtid": "ok 10 from https://www.realtid.se/feed/",
 "affarsvarlden": "HTTPError: HTTP Error 404: Not Found (https://www.affarsvarlden.se/rss)",
 "borsvarlden": "HTTPError: HTTP Error 404: Not Found (https://borsvarlden.com/feed.xml)",
-"gnews-ratings": "HTTPError: HTTP Error 429: Too Many Requests (https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv)",
+"gnews-ratings": "ok 2 from https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-target": "ok 10 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-upgrade": "ok 1 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-cover": "empty https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-market": "ok 41 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-market": "ok 42 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
-"yahoo": "ok 19"
+"yahoo": "ok 19",
+"fi-insiders": "ok 50",
+"fi-shorts": "ok 326"
 },
 "news": [
+{
+"id": "1292c4590307",
+"title": "Lyx-vd:ns ord om Guccis storkunder: ”Mjölkar dem som kor”",
+"url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1qWHNzQmpOaWs1S3pYeDd2MkliaHMyZ2RJUDlRclV5TXZXWll1M3ZUaGVEa3V1aU1veVQtNGVoYldDaHRwdlRrQW9zX21ieGJlWlN3RXZVT0VLcXRrb0czMXVWSGU5ckpKeFhRQ005cE13VmF4MF9fbA?oc=5",
+"source": "EFN",
+"sourceId": "gnews-market",
+"time": "2026-12-29T21:57:41Z",
+"seen": "2026-12-29T21:59:58Z",
+"companies": [],
+"kind": "news",
+"cause": "Management change",
+"effect": 0,
+"effects": {}
+},
+{
+"id": "fc80acd73fb9",
+"title": "Trump: “Almost All Chips Are Made in China (Taiwan!).” Here’s the Downside Scenario for TSMC and Nvidia",
+"url": "https://www.tikr.com/blog/trump-almost-all-chips-are-made-in-china-taiwan-heres-the-downside-scenario-for-tsmc-and-nvidia?ref=yahoofinance&tlnk=yf-261229-ffpm33m9&.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-29T21:48:40Z",
+"seen": "2026-12-29T21:59:58Z",
+"companies": [
+"Nvidia"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Nvidia": 0
+}
+},
+{
+"id": "a56bea6919f8",
+"title": "Nvidia Is “a True Show Me Story.” Its Low Multiple Won’t Lift Until Next Year’s Estimates Show Up in Earnings",
+"url": "https://www.tikr.com/blog/nvidia-is-a-true-show-me-story-its-low-multiple-wont-lift-until-next-years-estimates-show-up-in-earnings?ref=yahoofinance&tlnk=yf-261229-5f2g6rhv&.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-29T21:38:06Z",
+"seen": "2026-12-29T21:59:58Z",
+"companies": [
+"Nvidia"
+],
+"kind": "news",
+"cause": "Quarterly report",
+"effect": 0,
+"effects": {
+"Nvidia": 0
+}
+},
 {
 "id": "4fb16ec15cba",
 "title": "How Google's Gemini hack is a 'double-edged sword' for AI adoption",
@@ -869,13 +921,31 @@
 "time": "2026-12-29T18:34:13Z",
 "seen": "2026-12-29T18:52:30Z",
 "companies": [
-"Moderna"
+"Moderna",
+"Broadcom",
+"CrowdStrike Holdings",
+"Anthropic",
+"Alphabet Pref B",
+"Alphabet",
+"Nvidia",
+"Alphabet Pref A",
+"AMD",
+"Anthropic PBC"
 ],
 "kind": "news",
 "cause": "Share move",
 "effect": 1,
 "effects": {
-"Moderna": 1
+"Moderna": 1,
+"Broadcom": 1,
+"CrowdStrike Holdings": 1,
+"Anthropic": 1,
+"Alphabet Pref B": 1,
+"Alphabet": 1,
+"Nvidia": 1,
+"Alphabet Pref A": 1,
+"AMD": 1,
+"Anthropic PBC": 1
 }
 },
 {
@@ -946,11 +1016,15 @@
 "sourceId": "placera-wire",
 "time": "2026-12-29T18:09:13Z",
 "seen": "2026-12-29T18:37:41Z",
-"companies": [],
+"companies": [
+"Hoist"
+],
 "kind": "news",
 "cause": "News",
 "effect": 0,
-"effects": {}
+"effects": {
+"Hoist": 0
+}
 },
 {
 "id": "64296490b3c7",
@@ -1724,14 +1798,24 @@
 "seen": "2026-12-29T16:04:19Z",
 "companies": [
 "Meta Platforms",
-"SpaceX"
+"SpaceX",
+"Anthropic",
+"Alphabet",
+"Alphabet Pref B",
+"Alphabet Pref A",
+"Anthropic PBC"
 ],
 "kind": "news",
 "cause": "News",
 "effect": 0,
 "effects": {
 "Meta Platforms": 0,
-"SpaceX": 0
+"SpaceX": 0,
+"Anthropic": 0,
+"Alphabet": 0,
+"Alphabet Pref B": 0,
+"Alphabet Pref A": 0,
+"Anthropic PBC": 0
 }
 },
 {
@@ -2238,11 +2322,17 @@
 "sourceId": "placera-wire",
 "time": "2026-12-29T15:17:04Z",
 "seen": "2026-12-29T15:38:52Z",
-"companies": [],
+"companies": [
+"Anthropic",
+"Anthropic PBC"
+],
 "kind": "news",
 "cause": "News",
 "effect": 0,
-"effects": {}
+"effects": {
+"Anthropic": 0,
+"Anthropic PBC": 0
+}
 },
 {
 "id": "4d560a0261c5",
@@ -2331,13 +2421,17 @@
 "time": "2026-12-29T15:06:58Z",
 "seen": "2026-12-29T15:09:44Z",
 "companies": [
-"Alphabet"
+"Alphabet",
+"Alphabet Pref B",
+"Alphabet Pref A"
 ],
 "kind": "news",
 "cause": "News",
 "effect": 0,
 "effects": {
-"Alphabet": 0
+"Alphabet": 0,
+"Alphabet Pref B": 0,
+"Alphabet Pref A": 0
 }
 },
 {
@@ -2366,11 +2460,23 @@
 "sourceId": "placera-wire",
 "time": "2026-12-29T15:04:39Z",
 "seen": "2026-12-29T15:38:52Z",
-"companies": [],
+"companies": [
+"Anthropic",
+"Alphabet",
+"Alphabet Pref B",
+"Alphabet Pref A",
+"Anthropic PBC"
+],
 "kind": "news",
 "cause": "News",
 "effect": 0,
-"effects": {}
+"effects": {
+"Anthropic": 0,
+"Alphabet": 0,
+"Alphabet Pref B": 0,
+"Alphabet Pref A": 0,
+"Anthropic PBC": 0
+}
 },
 {
 "id": "86fde7e6bac4",
@@ -2572,11 +2678,15 @@
 "sourceId": "placera-wire",
 "time": "2026-12-29T14:37:22Z",
 "seen": "2026-12-29T14:39:34Z",
-"companies": [],
+"companies": [
+"Xspray Pharma"
+],
 "kind": "news",
 "cause": "Approval or launch",
 "effect": 1,
-"effects": {}
+"effects": {
+"Xspray Pharma": 1
+}
 },
 {
 "id": "effa2e3abbd5",
@@ -6656,52 +6766,6 @@
 "source": "Placera (Finwire)",
 "sourceId": "placera-wire",
 "time": "2026-12-29T06:31:39Z",
-"seen": "2026-12-29T07:02:02Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {}
-},
-{
-"id": "e8ff30b9227a",
-"title": "FÅR ORDER I USA VÄRD 540 MLN KR",
-"url": "https://www.placera.se/telegram/skanska-far-order-i-usa-vard-540-mln-kr-20261229",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-29T06:31:36Z",
-"seen": "2026-12-29T07:02:02Z",
-"companies": [
-"Skanska B"
-],
-"kind": "news",
-"cause": "New order",
-"effect": 1,
-"effects": {
-"Skanska B": 1
-}
-},
-{
-"id": "96fe20a95efa",
-"title": "Kina sänker importtullarna på 936 varor vid årsskiftet",
-"url": "https://www.placera.se/telegram/kina-sanker-importtullarna-pa-936-varor-vid-arsskiftet-20261229",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-29T06:29:24Z",
-"seen": "2026-12-29T07:02:02Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": -1,
-"effects": {}
-},
-{
-"id": "2eade32e09c8",
-"title": "PM NYHETER I KORTHET TISDAG 29 JANUARI",
-"url": "https://www.placera.se/telegram/pm-nyheter-i-korthet-tisdag-29-januari-20261229",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-29T06:26:19Z",
 "seen": "2026-12-29T07:02:02Z",
 "companies": [],
 "kind": "news",
@@ -19074,6 +19138,13 @@
 }
 ],
 "shorts": {
+"Hilbert": {
+"pct": 1.27,
+"date": "2026-12-23",
+"issuer": "Hilbert Group AB (publ)",
+"prev": 1.47,
+"changed": "2026-12-29"
+},
 "Bioinvent International": {
 "pct": 3.28,
 "date": "2026-12-28",
@@ -19702,11 +19773,6 @@
 "issuer": "Vitec Software Group AB (publ)",
 "prev": 0.9,
 "changed": "2026-12-29"
-},
-"Hilbert": {
-"pct": 1.47,
-"date": "2026-12-23",
-"issuer": "Hilbert Group AB (publ)"
 },
 "Rvrc": {
 "pct": 3.02,
@@ -21224,6 +21290,14 @@
 }
 },
 "shortChanges": [
+{
+"id": "1ab60722aa2b",
+"name": "Hilbert",
+"from": 1.47,
+"to": 1.27,
+"date": "2026-12-23",
+"seen": "2026-12-29T21:59:58Z"
+},
 {
 "id": "81afef3cbf89",
 "name": "Bioinvent International",
@@ -23615,14 +23689,6 @@
 "to": 0.1,
 "date": "2026-07-13",
 "seen": "2026-12-29T04:22:17Z"
-},
-{
-"id": "27f4af331584",
-"name": "Peab B",
-"from": 1.59,
-"to": 0.11,
-"date": "2020-04-13",
-"seen": "2026-12-29T04:22:17Z"
 }
 ],
 "analystCounts": {
@@ -24067,6 +24133,6 @@
 "sell": 0
 }
 },
-"fiAt": "2026-12-29T21:44:57Z",
+"fiAt": "2026-12-29T21:59:58Z",
 "checked": "2026-12-29T21:00:00Z"
 }
