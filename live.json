@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-29T22:10:01Z",
+"updated": "2026-12-29T22:14:55Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -7,15 +7,31 @@
 "realtid": "ok 10 from https://www.realtid.se/feed/",
 "affarsvarlden": "HTTPError: HTTP Error 404: Not Found (https://www.affarsvarlden.se/rss)",
 "borsvarlden": "HTTPError: HTTP Error 404: Not Found (https://borsvarlden.com/feed.xml)",
-"gnews-ratings": "ok 2 from https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-ratings": "HTTPError: HTTP Error 429: Too Many Requests (https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv)",
 "gnews-target": "ok 10 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-upgrade": "ok 1 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-cover": "empty https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-market": "ok 41 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
-"yahoo": "ok 19"
+"yahoo": "ok 18",
+"fi-insiders": "ok 50",
+"fi-shorts": "ok 326"
 },
 "news": [
+{
+"id": "d74fb21b3baf",
+"title": "USA-RÅOLJELAGER STEG FÖRRA VECKAN – API",
+"url": "https://www.placera.se/telegram/olja-usa-raoljelager-steg-forra-veckan-api-20261229",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-29T21:58:04Z",
+"seen": "2026-12-29T22:14:55Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {}
+},
 {
 "id": "1292c4590307",
 "title": "Lyx-vd:ns ord om Guccis storkunder: ”Mjölkar dem som kor”",
@@ -29,6 +45,24 @@
 "cause": "Management change",
 "effect": 0,
 "effects": {}
+},
+{
+"id": "972dd9f3abc6",
+"title": "Update: US Equities Fall for Second Day as Alphabet Slides After Google Cyberattack",
+"url": "https://finance.yahoo.com/markets/stocks/articles/us-equities-fall-second-day-215506467.html?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-29T21:55:06Z",
+"seen": "2026-12-29T22:14:55Z",
+"companies": [
+"Alphabet"
+],
+"kind": "news",
+"cause": "Share move",
+"effect": -1,
+"effects": {
+"Alphabet": -1
+}
 },
 {
 "id": "b4e1a3a7dd0f",
@@ -991,31 +1025,13 @@
 "time": "2026-12-29T18:34:13Z",
 "seen": "2026-12-29T18:52:30Z",
 "companies": [
-"Moderna",
-"Broadcom",
-"CrowdStrike Holdings",
-"Anthropic",
-"Alphabet Pref B",
-"Alphabet",
-"Nvidia",
-"Alphabet Pref A",
-"AMD",
-"Anthropic PBC"
+"Moderna"
 ],
 "kind": "news",
 "cause": "Share move",
 "effect": 1,
 "effects": {
-"Moderna": 1,
-"Broadcom": 1,
-"CrowdStrike Holdings": 1,
-"Anthropic": 1,
-"Alphabet Pref B": 1,
-"Alphabet": 1,
-"Nvidia": 1,
-"Alphabet Pref A": 1,
-"AMD": 1,
-"Anthropic PBC": 1
+"Moderna": 1
 }
 },
 {
@@ -1086,15 +1102,11 @@
 "sourceId": "placera-wire",
 "time": "2026-12-29T18:09:13Z",
 "seen": "2026-12-29T18:37:41Z",
-"companies": [
-"Hoist"
-],
+"companies": [],
 "kind": "news",
 "cause": "News",
 "effect": 0,
-"effects": {
-"Hoist": 0
-}
+"effects": {}
 },
 {
 "id": "64296490b3c7",
@@ -1882,24 +1894,14 @@
 "seen": "2026-12-29T16:04:19Z",
 "companies": [
 "Meta Platforms",
-"SpaceX",
-"Anthropic",
-"Alphabet",
-"Alphabet Pref B",
-"Alphabet Pref A",
-"Anthropic PBC"
+"SpaceX"
 ],
 "kind": "news",
 "cause": "News",
 "effect": 0,
 "effects": {
 "Meta Platforms": 0,
-"SpaceX": 0,
-"Anthropic": 0,
-"Alphabet": 0,
-"Alphabet Pref B": 0,
-"Alphabet Pref A": 0,
-"Anthropic PBC": 0
+"SpaceX": 0
 }
 },
 {
@@ -2406,17 +2408,11 @@
 "sourceId": "placera-wire",
 "time": "2026-12-29T15:17:04Z",
 "seen": "2026-12-29T15:38:52Z",
-"companies": [
-"Anthropic",
-"Anthropic PBC"
-],
+"companies": [],
 "kind": "news",
 "cause": "News",
 "effect": 0,
-"effects": {
-"Anthropic": 0,
-"Anthropic PBC": 0
-}
+"effects": {}
 },
 {
 "id": "4d560a0261c5",
@@ -2505,17 +2501,13 @@
 "time": "2026-12-29T15:06:58Z",
 "seen": "2026-12-29T15:09:44Z",
 "companies": [
-"Alphabet",
-"Alphabet Pref B",
-"Alphabet Pref A"
+"Alphabet"
 ],
 "kind": "news",
 "cause": "News",
 "effect": 0,
 "effects": {
-"Alphabet": 0,
-"Alphabet Pref B": 0,
-"Alphabet Pref A": 0
+"Alphabet": 0
 }
 },
 {
@@ -2544,23 +2536,11 @@
 "sourceId": "placera-wire",
 "time": "2026-12-29T15:04:39Z",
 "seen": "2026-12-29T15:38:52Z",
-"companies": [
-"Anthropic",
-"Alphabet",
-"Alphabet Pref B",
-"Alphabet Pref A",
-"Anthropic PBC"
-],
+"companies": [],
 "kind": "news",
 "cause": "News",
 "effect": 0,
-"effects": {
-"Anthropic": 0,
-"Alphabet": 0,
-"Alphabet Pref B": 0,
-"Alphabet Pref A": 0,
-"Anthropic PBC": 0
-}
+"effects": {}
 },
 {
 "id": "86fde7e6bac4",
@@ -2762,15 +2742,11 @@
 "sourceId": "placera-wire",
 "time": "2026-12-29T14:37:22Z",
 "seen": "2026-12-29T14:39:34Z",
-"companies": [
-"Xspray Pharma"
-],
+"companies": [],
 "kind": "news",
 "cause": "Approval or launch",
 "effect": 1,
-"effects": {
-"Xspray Pharma": 1
-}
+"effects": {}
 },
 {
 "id": "effa2e3abbd5",
@@ -6110,6 +6086,20 @@
 }
 },
 {
+"id": "4f91d147eeb9",
+"title": "Stockholmsbörsen på plus – sjätte dagen i rad",
+"url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5SNkV0QXU4U0c0V3JMTXkxem93UzBnYk1GV3NGSTFyNDlaR05YYWFYaDR5VC12THh2Sm5EbmJRZXJtc1RMUUtoUTJ1YVBfWFMyUDNZ?oc=5",
+"source": "EFN",
+"sourceId": "gnews-market",
+"time": "2026-12-29T07:40:06Z",
+"seen": "2026-12-29T22:14:55Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {}
+},
+{
 "id": "819f4505f0a2",
 "title": "Italien bötfäller kabeltillverkare för kartellsamarbete",
 "url": "https://www.placera.se/telegram/prysmian-italien-botfaller-kabeltillverkare-for-kartellsamarbete-20261229",
@@ -6708,68 +6698,6 @@
 "cause": "Deal or takeover",
 "effect": 0,
 "effects": {}
-},
-{
-"id": "fcca925a4d3e",
-"title": "Nordex får två order på totalt 165 megawatt i Spanien",
-"url": "https://www.placera.se/telegram/nordex-nordex-far-tva-order-pa-totalt-165-megawatt-i-spanien-20261229",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-29T06:42:01Z",
-"seen": "2026-12-29T07:02:02Z",
-"companies": [
-"Nordex"
-],
-"kind": "news",
-"cause": "New order",
-"effect": 1,
-"effects": {
-"Nordex": 1
-}
-},
-{
-"id": "d625988c6f17",
-"title": "Europa sämst på börsnoteringar 2026 trots globalt uppsving – FT",
-"url": "https://www.placera.se/telegram/europa-samst-pa-borsnoteringar-2026-trots-globalt-uppsving-ft-20261229",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-29T06:38:43Z",
-"seen": "2026-12-29T07:02:02Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {}
-},
-{
-"id": "73db3e334fc8",
-"title": "Inderes ser fyndlägen bland konsumentbolagen inför 2027 – lyfter fram flera aktier",
-"url": "https://www.placera.se/telegram/lyko-group-inderes-ser-fyndlagen-bland-konsumentbolagen-infor-2027-lyfter-fram-flera-aktier-20261229",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-29T06:37:11Z",
-"seen": "2026-12-29T07:02:02Z",
-"companies": [
-"Clas Ohlson B",
-"H\\u0026M",
-"Björn Borg",
-"Nelly Group",
-"Thule",
-"Lyko",
-"Kjell Group"
-],
-"kind": "news",
-"cause": "Share move",
-"effect": 1,
-"effects": {
-"Clas Ohlson B": 1,
-"H\\u0026M": 1,
-"Björn Borg": 1,
-"Nelly Group": 1,
-"Thule": 1,
-"Lyko": 1,
-"Kjell Group": 1
-}
 }
 ],
 "ratings": [
@@ -8873,6 +8801,26 @@
 "status": "",
 "url": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Rapportsammanst%C3%A4llning/Index/A004E889-1?s%C3%B6kfunktion=Insyn",
 "name": "Done.ai"
+},
+{
+"id": "A004E9091",
+"published": "2026-12-29",
+"company": "Stillfront Group AB (publ)",
+"person": "Anders Tobias Joakim Julén",
+"role": "insider",
+"related": false,
+"kind": "Förvärv",
+"action": "bought",
+"instrument": "Stillfront Group AB",
+"type": "Aktie",
+"date": "2026-12-28",
+"volume": 13122.0,
+"price": 6.8582,
+"currency": "SEK",
+"amount": 89993,
+"status": "",
+"url": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Rapportsammanst%C3%A4llning/Index/A004E909-1?s%C3%B6kfunktion=Insyn",
+"name": "Stillfront"
 },
 {
 "id": "A004E9021",
@@ -19136,6 +19084,13 @@
 }
 ],
 "shorts": {
+"Acconeer": {
+"pct": 0.59,
+"date": "2026-12-29",
+"issuer": "Acconeer AB",
+"prev": 0.6,
+"changed": "2026-12-29"
+},
 "Hilbert": {
 "pct": 1.27,
 "date": "2026-12-23",
@@ -20180,13 +20135,6 @@
 "date": "2026-12-21",
 "issuer": "BioGaia AB",
 "prev": 0.6,
-"changed": "2026-12-29"
-},
-"Acconeer": {
-"pct": 0.6,
-"date": "2026-12-21",
-"issuer": "Acconeer AB",
-"prev": 0.46,
 "changed": "2026-12-29"
 },
 "Corem Property": {
@@ -21288,6 +21236,14 @@
 }
 },
 "shortChanges": [
+{
+"id": "cf8ebb824c71",
+"name": "Acconeer",
+"from": 0.6,
+"to": 0.59,
+"date": "2026-12-29",
+"seen": "2026-12-29T22:14:55Z"
+},
 {
 "id": "1ab60722aa2b",
 "name": "Hilbert",
@@ -23679,14 +23635,6 @@
 "to": 0.1,
 "date": "2026-09-09",
 "seen": "2026-12-29T04:22:17Z"
-},
-{
-"id": "a698aa86929d",
-"name": "Investmentaktiebolaget Latour",
-"from": 0.39,
-"to": 0.1,
-"date": "2026-07-13",
-"seen": "2026-12-29T04:22:17Z"
 }
 ],
 "analystCounts": {
@@ -24131,6 +24079,6 @@
 "sell": 0
 }
 },
-"fiAt": "2026-12-29T21:59:58Z",
+"fiAt": "2026-12-29T22:14:55Z",
 "checked": "2026-12-29T22:00:00Z"
 }
