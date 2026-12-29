@@ -1,23 +1,69 @@
 {
-"updated": "2026-12-29T13:46:10Z",
+"updated": "2026-12-29T13:52:33Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
 "placera": "ok 30 from https://www.placera.se/artiklar/rss.xml",
 "realtid": "ok 10 from https://www.realtid.se/feed/",
 "affarsvarlden": "HTTPError: HTTP Error 404: Not Found (https://www.affarsvarlden.se/rss)",
-"borsvarlden": "TimeoutError: The read operation timed out (https://borsvarlden.com/feed.xml)",
+"borsvarlden": "HTTPError: HTTP Error 404: Not Found (https://borsvarlden.com/feed.xml)",
 "gnews-ratings": "ok 1 from https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-target": "ok 2 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-upgrade": "HTTPError: HTTP Error 429: Too Many Requests (https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv)",
+"gnews-upgrade": "empty https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-cover": "empty https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-market": "ok 40 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-market": "ok 41 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
-"yahoo": "ok 19",
-"fi-insiders": "TimeoutError: The read operation timed out",
-"fi-shorts": "ok 327"
+"yahoo": "ok 19"
 },
 "news": [
+{
+"id": "fe36d50c6ac2",
+"title": "Eastnine förlänger hyresavtal med Telia till 2037",
+"url": "https://www.placera.se/telegram/eastnine-eastnine-forlanger-hyresavtal-med-telia-till-2037-20261229",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-29T13:50:16Z",
+"seen": "2026-12-29T13:52:33Z",
+"companies": [
+"Telia",
+"Eastnine"
+],
+"kind": "news",
+"cause": "New order",
+"effect": 1,
+"effects": {
+"Telia": 1,
+"Eastnine": 1
+}
+},
+{
+"id": "ad00ca44ce9f",
+"title": "Kina förlänger konsumtionsstödet – slopar subventioner för bensinbilar och smartphones",
+"url": "https://www.placera.se/telegram/kina-forlanger-konsumtionsstodet-slopar-subventioner-for-bensinbilar-och-smartphones-20261229",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-29T13:48:27Z",
+"seen": "2026-12-29T13:52:33Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {}
+},
+{
+"id": "b9d883e70e8c",
+"title": "Vattenfall skjuter upp återstarten av Ringhals 3",
+"url": "https://www.placera.se/telegram/vattenfall-skjuter-upp-aterstarten-av-ringhals-3-bn-20261229",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-29T13:47:17Z",
+"seen": "2026-12-29T13:52:33Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {}
+},
 {
 "id": "903c051dccd7",
 "title": "Mestadels nedåt bland basmetaller - kopparpriset sjunker 0,7 procent",
@@ -327,6 +373,24 @@
 "cause": "News",
 "effect": 0,
 "effects": {}
+},
+{
+"id": "a4b7aae8f04f",
+"title": "Jim Cramer: Nvidia Is the Rare Stock Where “Everyone Has a Tax Loss.” That Selling Ends December 31st",
+"url": "https://www.tikr.com/blog/jim-cramer-nvidia-is-the-rare-stock-where-everyone-has-a-tax-loss-that-selling-ends-december-31st?ref=yahoofinance&tlnk=yf-261229-jj6rq9qc&.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-29T12:50:40Z",
+"seen": "2026-12-29T13:52:33Z",
+"companies": [
+"Nvidia"
+],
+"kind": "news",
+"cause": "News",
+"effect": -1,
+"effects": {
+"Nvidia": -1
+}
 },
 {
 "id": "f3d6903ec5c8",
@@ -2758,6 +2822,20 @@
 "effects": {
 "Munters": 1
 }
+},
+{
+"id": "61c5c87ab8fb",
+"title": "Börsen kämpar för att nå sjunde raka plusdagen",
+"url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBlWVpVYVZUWnB2aGJCUVlxZkVyT2pvOEpSbmE3ZFh6RU1jTHhDVDVRMVlmb0RGUlVpSUVhWnhXZlkyekdIU0JiWi1CVHh0OTZOMlJoT2NxMU9EeGRNZWxsV3RlZjlFdFlrckFOa3VIc1dfUjVOZGo0?oc=5",
+"source": "Omni – Alla nyheter. Alla perspektiv.",
+"sourceId": "gnews-market",
+"time": "2026-12-29T07:49:10Z",
+"seen": "2026-12-29T13:52:33Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {}
 },
 {
 "id": "2b174333dd01",
@@ -6643,88 +6721,6 @@
 "effect": 0,
 "effects": {
 "Nvidia": 0
-}
-},
-{
-"id": "aafda29f3a05",
-"title": "Amazon AI health assistant flaw could have exposed patient data, FT reports",
-"url": "https://finance.yahoo.com/technology/article/amazon-ai-health-assistant-flaw-could-have-exposed-patient-data-ft-reports-160309821.html?.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-28T16:03:09Z",
-"seen": "2026-12-28T16:10:07Z",
-"companies": [
-"Amazon"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Amazon": 0
-}
-},
-{
-"id": "a1006c33d826",
-"title": "Singapore charges Megaspeed over Nvidia chips: Why this probe 'will continue to unravel' in Congress",
-"url": "https://finance.yahoo.com/video/singapore-charges-megaspeed-over-nvidia-chips-why-this-probe-will-continue-to-unravel-in-congress-160157936.html?.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-28T16:01:57Z",
-"seen": "2026-12-28T16:10:07Z",
-"companies": [
-"Nvidia"
-],
-"kind": "news",
-"cause": "Legal or probe",
-"effect": -1,
-"effects": {
-"Nvidia": -1
-}
-},
-{
-"id": "fc3bc4c65c32",
-"title": "Svenska doftljusbolaget ställer om till AI – 46 tjänster försvinner",
-"url": "https://www.realtid.se/bors-finans/svenska-doftljusbolaget-staller-om-till-ai-46-tjanster-forsvinner/",
-"source": "Realtid (Finwire)",
-"sourceId": "realtid",
-"time": "2026-12-28T15:54:54Z",
-"seen": "2026-12-28T16:00:16Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": 1,
-"effects": {}
-},
-{
-"id": "9e64c83f15d9",
-"title": "USA tar bort kinesiska CXMT från lista över militärbolag",
-"url": "https://www.placera.se/telegram/usa-tar-bort-kinesiska-cxmt-fran-lista-over-militarbolag-20261228",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-28T15:54:38Z",
-"seen": "2026-12-28T16:00:16Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {}
-},
-{
-"id": "ae7872558261",
-"title": "KONKURSANSÖKAN GODKÄNNS",
-"url": "https://www.placera.se/telegram/enviro-konkursansokan-godkanns-20261228",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-28T15:49:05Z",
-"seen": "2026-12-28T16:05:13Z",
-"companies": [
-"Scandinavian Enviro Systems"
-],
-"kind": "news",
-"cause": "Approval or launch",
-"effect": 1,
-"effects": {
-"Scandinavian Enviro Systems": 1
 }
 }
 ],
