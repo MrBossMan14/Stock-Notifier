@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-29T15:53:58Z",
+"updated": "2026-12-29T15:59:25Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -13,11 +13,27 @@
 "gnews-cover": "empty https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-market": "ok 44 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
-"yahoo": "ok 20",
-"fi-insiders": "TimeoutError: The read operation timed out",
-"fi-shorts": "ok 326"
+"yahoo": "ok 20"
 },
 "news": [
+{
+"id": "5a093f28ce0e",
+"title": "Styrelseledamot i Nyab köper aktier för 0,1 miljoner kronor",
+"url": "https://www.placera.se/telegram/nyab-styrelseledamot-i-nyab-koper-aktier-for-0-1-miljoner-kronor-20261229",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-29T15:58:53Z",
+"seen": "2026-12-29T15:59:25Z",
+"companies": [
+"NYAB"
+],
+"kind": "news",
+"cause": "Deal or takeover",
+"effect": 0,
+"effects": {
+"NYAB": 0
+}
+},
 {
 "id": "7f57c73b6fc7",
 "title": "Goldman Sachs höjer riktkursen för Sinch till 26,50 kronor (23,50), upprepar sälj",
@@ -309,6 +325,24 @@
 "cause": "News",
 "effect": 0,
 "effects": {}
+},
+{
+"id": "968984d466ff",
+"title": "Jim Cramer: “Robots Use a Huge Amount of CPUs, Not GPUs.” Is AMD the Robotics Winner Instead of Nvidia?",
+"url": "https://www.tikr.com/blog/jim-cramer-robots-cpus-amd-vs-nvidia-stock?ref=yahoofinance&tlnk=yf-261229-j9c6g7v9&.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-29T15:21:23Z",
+"seen": "2026-12-29T15:59:25Z",
+"companies": [
+"Nvidia"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Nvidia": 0
+}
 },
 {
 "id": "f85449073621",
@@ -6599,42 +6633,6 @@
 "effect": 0,
 "effects": {
 "Alphabet": 0
-}
-},
-{
-"id": "d20cccb99086",
-"title": "Target Stock Is Beating Nvidia by 86% in 2026",
-"url": "https://247wallst.com/investing/2026/12/28/target-stock-is-beating-nvidia-by-86-in-2026/?.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-28T20:32:43Z",
-"seen": "2026-12-28T20:48:35Z",
-"companies": [
-"Nvidia"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Nvidia": 0
-}
-},
-{
-"id": "2a771f1ec485",
-"title": "Amazon Trails Musk's Starlink as Satellite Launch Delays Mount",
-"url": "https://finance.yahoo.com/technology/articles/amazon-trails-musks-starlink-satellite-203122570.html?.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-28T20:31:22Z",
-"seen": "2026-12-28T20:43:34Z",
-"companies": [
-"Amazon"
-],
-"kind": "news",
-"cause": "Approval or launch",
-"effect": -1,
-"effects": {
-"Amazon": -1
 }
 }
 ],
