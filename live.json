@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-29T19:41:44Z",
+"updated": "2026-12-29T19:46:48Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -11,11 +11,9 @@
 "gnews-target": "ok 10 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-upgrade": "ok 1 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-cover": "empty https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-market": "ok 41 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-market": "ok 42 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
-"yahoo": "ok 20",
-"fi-insiders": "ok 50",
-"fi-shorts": "ok 326"
+"yahoo": "ok 20"
 },
 "news": [
 {
@@ -1146,14 +1144,24 @@
 "seen": "2026-12-29T16:04:19Z",
 "companies": [
 "Meta Platforms",
-"SpaceX"
+"SpaceX",
+"Anthropic",
+"Alphabet",
+"Alphabet Pref B",
+"Alphabet Pref A",
+"Anthropic PBC"
 ],
 "kind": "news",
 "cause": "News",
 "effect": 0,
 "effects": {
 "Meta Platforms": 0,
-"SpaceX": 0
+"SpaceX": 0,
+"Anthropic": 0,
+"Alphabet": 0,
+"Alphabet Pref B": 0,
+"Alphabet Pref A": 0,
+"Anthropic PBC": 0
 }
 },
 {
@@ -1440,6 +1448,20 @@
 "effects": {}
 },
 {
+"id": "d4ebc2551dba",
+"title": "Guldpriset stiger svagt – men mot sämsta året sedan 2013",
+"url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5Oeml2UW1SNGlvdjZmMU52SEROQ0F3VTJqb0tfa1p1Z09JNFdBR2p1MmFQVWdseDl0VVBjZkhJWld0T3dISFhKNEhJMVVIcjU5SDFnLTFWcV9fb1MweHpldnNDY0xwUjNrQlQxMWRPOXZVZ3htMm4yLQ?oc=5",
+"source": "EFN",
+"sourceId": "gnews-target",
+"time": "2026-12-29T15:30:08Z",
+"seen": "2026-12-29T19:46:48Z",
+"companies": [],
+"kind": "news",
+"cause": "Share move",
+"effect": 0,
+"effects": {}
+},
+{
 "id": "32048bdcd508",
 "title": "Musk's Tesla and SpaceX see $1.2B paper loss on Bitcoin in 2026",
 "url": "https://www.thestreet.com/crypto/markets/musks-billion-dollar-bitcoin-hit-how-much-spacex-and-tesla-lost-in-2026?.tsrc=rss",
@@ -1632,11 +1654,17 @@
 "sourceId": "placera-wire",
 "time": "2026-12-29T15:17:04Z",
 "seen": "2026-12-29T15:38:52Z",
-"companies": [],
+"companies": [
+"Anthropic",
+"Anthropic PBC"
+],
 "kind": "news",
 "cause": "News",
 "effect": 0,
-"effects": {}
+"effects": {
+"Anthropic": 0,
+"Anthropic PBC": 0
+}
 },
 {
 "id": "4d560a0261c5",
@@ -1725,13 +1753,17 @@
 "time": "2026-12-29T15:06:58Z",
 "seen": "2026-12-29T15:09:44Z",
 "companies": [
-"Alphabet"
+"Alphabet",
+"Alphabet Pref B",
+"Alphabet Pref A"
 ],
 "kind": "news",
 "cause": "News",
 "effect": 0,
 "effects": {
-"Alphabet": 0
+"Alphabet": 0,
+"Alphabet Pref B": 0,
+"Alphabet Pref A": 0
 }
 },
 {
@@ -1760,11 +1792,23 @@
 "sourceId": "placera-wire",
 "time": "2026-12-29T15:04:39Z",
 "seen": "2026-12-29T15:38:52Z",
-"companies": [],
+"companies": [
+"Anthropic",
+"Alphabet",
+"Alphabet Pref B",
+"Alphabet Pref A",
+"Anthropic PBC"
+],
 "kind": "news",
 "cause": "News",
 "effect": 0,
-"effects": {}
+"effects": {
+"Anthropic": 0,
+"Alphabet": 0,
+"Alphabet Pref B": 0,
+"Alphabet Pref A": 0,
+"Anthropic PBC": 0
+}
 },
 {
 "id": "86fde7e6bac4",
@@ -1966,11 +2010,15 @@
 "sourceId": "placera-wire",
 "time": "2026-12-29T14:37:22Z",
 "seen": "2026-12-29T14:39:34Z",
-"companies": [],
+"companies": [
+"Xspray Pharma"
+],
 "kind": "news",
 "cause": "Approval or launch",
 "effect": 1,
-"effects": {}
+"effects": {
+"Xspray Pharma": 1
+}
 },
 {
 "id": "effa2e3abbd5",
@@ -6072,6 +6120,20 @@
 "effects": {}
 },
 {
+"id": "e16f70d18432",
+"title": "Trump beskriver attacken mot Kuba som första fasen",
+"url": "https://www.placera.se/nyheter/trump-beskriver-attacken-mot-kuba-som-forsta-fasen-2026-12-29",
+"source": "Placera",
+"sourceId": "placera",
+"time": "2026-12-29T06:22:05Z",
+"seen": "2026-12-29T19:46:48Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {}
+},
+{
 "id": "14c7ed52faef",
 "title": "Trendbrott: Mäklare tror på sjunkande bostadsrättspriser",
 "url": "https://www.placera.se/nyheter/trendbrott-maklare-tror-pa-sjunkande-bostadsrattspriser-2026-12-29",
@@ -6623,40 +6685,6 @@
 "kind": "news",
 "cause": "Deal or takeover",
 "effect": 0,
-"effects": {}
-},
-{
-"id": "9ed018a344f6",
-"title": "Beth Kindig Sees Google Rivaling Nvidia In 2027 AI Chip Race — But Sees A Bigger Threat Putting Micron In Focus",
-"url": "https://stocktwits.com/news-articles/markets/equity/beth-kindig-google-rivaling-nvidia-2027-ai-chip-race-bigger-threat-micron-focus/cNdw1b7Raay?.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-29T05:29:16Z",
-"seen": "2026-12-29T05:42:38Z",
-"companies": [
-"Nvidia",
-"Alphabet"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Nvidia": 0,
-"Alphabet": 0
-}
-},
-{
-"id": "449d6a546600",
-"title": "Harry Potter-serien slår tittarrekord för HBO Max",
-"url": "https://www.placera.se/telegram/skydance-harry-potter-serien-slar-tittarrekord-for-hbo-max-20261229",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-29T05:27:31Z",
-"seen": "2026-12-29T05:42:38Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": 1,
 "effects": {}
 }
 ],
