@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-29T22:14:55Z",
+"updated": "2026-12-29T22:20:01Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -7,17 +7,33 @@
 "realtid": "ok 10 from https://www.realtid.se/feed/",
 "affarsvarlden": "HTTPError: HTTP Error 404: Not Found (https://www.affarsvarlden.se/rss)",
 "borsvarlden": "HTTPError: HTTP Error 404: Not Found (https://borsvarlden.com/feed.xml)",
-"gnews-ratings": "HTTPError: HTTP Error 429: Too Many Requests (https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv)",
+"gnews-ratings": "ok 2 from https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-target": "ok 10 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-upgrade": "ok 1 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-cover": "empty https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-market": "ok 41 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
-"yahoo": "ok 18",
-"fi-insiders": "ok 50",
-"fi-shorts": "ok 326"
+"yahoo": "ok 18"
 },
 "news": [
+{
+"id": "1808869bd213",
+"title": "Google's Gemini breach: Can AI labs protect their most valuable asset?",
+"url": "https://finance.yahoo.com/video/googles-gemini-breach-can-ai-labs-protect-their-most-valuable-asset-221431581.html?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-29T22:14:31Z",
+"seen": "2026-12-29T22:20:01Z",
+"companies": [
+"Alphabet"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Alphabet": 0
+}
+},
 {
 "id": "d74fb21b3baf",
 "title": "USA-RÅOLJELAGER STEG FÖRRA VECKAN – API",
@@ -6682,20 +6698,6 @@
 "companies": [],
 "kind": "news",
 "cause": "News",
-"effect": 0,
-"effects": {}
-},
-{
-"id": "80e8c578b2da",
-"title": "Teracom förvärvar flygplatsområde i Västervik för drönarsatsning",
-"url": "https://www.placera.se/telegram/teracom-forvarvar-flygplatsomrade-i-vastervik-for-dronarsatsning-20261229",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-29T06:46:37Z",
-"seen": "2026-12-29T07:02:02Z",
-"companies": [],
-"kind": "news",
-"cause": "Deal or takeover",
 "effect": 0,
 "effects": {}
 }
