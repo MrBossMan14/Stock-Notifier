@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-29T16:48:51Z",
+"updated": "2026-12-29T16:53:45Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -11,11 +11,99 @@
 "gnews-target": "ok 3 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-upgrade": "ok 1 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-cover": "empty https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-market": "HTTPError: HTTP Error 429: Too Many Requests (https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv)",
+"gnews-market": "ok 43 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
-"yahoo": "ok 20"
+"yahoo": "ok 20",
+"fi-insiders": "ok 50",
+"fi-shorts": "ok 327"
 },
 "news": [
+{
+"id": "8fd171bc66e0",
+"title": "Rederier upp – bryggerier ned på Nordenbörserna",
+"url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5qRFU2VE81dDRxbzBnOTY5TjFXay1LLWFBU2d2cXV5ZFJfUm16b0U3SWYtNUVFYlV6QW1KMGp4RDRieHdyQjE3YU9yZGRld0ZoWkplR1ZUa3EzeHRSR1BDaExCMEd0Sl8tX3daUg?oc=5",
+"source": "EFN",
+"sourceId": "gnews-market",
+"time": "2026-12-29T16:45:12Z",
+"seen": "2026-12-29T16:53:45Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {}
+},
+{
+"id": "89ed9d4a25ce",
+"title": "Here’s What Solidifies NVIDIA’s (NVDA) Position in AI Workloads",
+"url": "https://finance.yahoo.com/technology/ai/articles/solidifies-nvidia-nvda-position-ai-164255552.html?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-29T16:42:55Z",
+"seen": "2026-12-29T16:53:45Z",
+"companies": [
+"Nvidia"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Nvidia": 0
+}
+},
+{
+"id": "8f434d2bfdf3",
+"title": "Hexagon kommenterar DI-granskning – ”tar uppgifter på allvar”",
+"url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1pZTVFUy0xYnkyTTFkcTVxY3lSa1ZxeUR5Mm82Q3U2eVBSMm9JcmJONEcwYjE2bDlKRlhCS3FwUDFPVVBMNEpXV1A0MDVqZEFYcnVsVEsyR2haZG5yZVd2el9tLWJVY2djTFJhWl9mdURpWFl0Slk1Q3FFSWc?oc=5",
+"source": "EFN",
+"sourceId": "gnews-market",
+"time": "2026-12-29T16:41:15Z",
+"seen": "2026-12-29T16:53:45Z",
+"companies": [
+"Hexagon B"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Hexagon B": 0
+}
+},
+{
+"id": "42bf7e971b5c",
+"title": "Autonomous Driving, Robotics, and Energy Storage Drive Tesla’s (TSLA) Physical AI Thesis",
+"url": "https://finance.yahoo.com/technology/ai/articles/autonomous-driving-robotics-energy-storage-163937942.html?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-29T16:39:37Z",
+"seen": "2026-12-29T16:53:45Z",
+"companies": [
+"Tesla"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Tesla": 0
+}
+},
+{
+"id": "ae94ee7ac9a3",
+"title": "Why Does Nightview Capital Believe Microsoft’s (MSFT) AI Distribution Advantage Is Difficult to Replicate?",
+"url": "https://finance.yahoo.com/technology/ai/articles/why-does-nightview-capital-believe-163714413.html?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-29T16:37:14Z",
+"seen": "2026-12-29T16:53:45Z",
+"companies": [
+"Microsoft"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Microsoft": 0
+}
+},
 {
 "id": "618395f281e8",
 "title": "Stockholmsbörsen steg för sjunde dagen i rad, nytt rekord för OMXS30",
@@ -43,6 +131,84 @@
 "cause": "News",
 "effect": 1,
 "effects": {}
+},
+{
+"id": "cbe4e0d11991",
+"title": "Amazon.com (AMZN): Top Holding Status Supported by Enterprise Cloud and Logistics Dominance",
+"url": "https://finance.yahoo.com/markets/stocks/articles/amazon-com-amzn-top-holding-163533107.html?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-29T16:35:33Z",
+"seen": "2026-12-29T16:53:45Z",
+"companies": [
+"Amazon"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Amazon": 0
+}
+},
+{
+"id": "dc7cda04b6a3",
+"title": "SMÅ RÖRELSER, ENERGIAKTIER I TOPP, STOXX 600 +0,1%",
+"url": "https://www.placera.se/telegram/europaborser-sma-rorelser-energiaktier-i-topp-stoxx-600-0-1-20261229",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-29T16:34:44Z",
+"seen": "2026-12-29T16:53:45Z",
+"companies": [
+"Shell",
+"Deutsche Lufthansa",
+"Air France KLM",
+"BP",
+"Rheinmetall"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Shell": 0,
+"Deutsche Lufthansa": 0,
+"Air France KLM": 0,
+"BP": 0,
+"Rheinmetall": 0
+}
+},
+{
+"id": "8830c266c4cf",
+"title": "TAPPADE FART, MYCRONIC OCH MUNTERS STEG, OMXS30 +0,1%",
+"url": "https://www.placera.se/telegram/borsen-tappade-fart-mycronic-och-munters-steg-omxs30-0-1-20261229",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-29T16:34:36Z",
+"seen": "2026-12-29T16:53:45Z",
+"companies": [
+"Munters",
+"Mycronic",
+"Handelsbanken A",
+"SEB A",
+"Nordea",
+"Saab B",
+"Advenica",
+"Swedish Orphan Biovitrum",
+"Maha Capital"
+],
+"kind": "news",
+"cause": "Share move",
+"effect": -1,
+"effects": {
+"Munters": -1,
+"Mycronic": -1,
+"Handelsbanken A": -1,
+"SEB A": -1,
+"Nordea": -1,
+"Saab B": -1,
+"Advenica": -1,
+"Swedish Orphan Biovitrum": -1,
+"Maha Capital": -1
+}
 },
 {
 "id": "62c14eda11f7",
@@ -704,17 +870,11 @@
 "sourceId": "placera-wire",
 "time": "2026-12-29T15:17:04Z",
 "seen": "2026-12-29T15:38:52Z",
-"companies": [
-"Anthropic",
-"Anthropic PBC"
-],
+"companies": [],
 "kind": "news",
 "cause": "News",
 "effect": 0,
-"effects": {
-"Anthropic": 0,
-"Anthropic PBC": 0
-}
+"effects": {}
 },
 {
 "id": "4d560a0261c5",
@@ -803,17 +963,13 @@
 "time": "2026-12-29T15:06:58Z",
 "seen": "2026-12-29T15:09:44Z",
 "companies": [
-"Alphabet",
-"Alphabet Pref B",
-"Alphabet Pref A"
+"Alphabet"
 ],
 "kind": "news",
 "cause": "News",
 "effect": 0,
 "effects": {
-"Alphabet": 0,
-"Alphabet Pref B": 0,
-"Alphabet Pref A": 0
+"Alphabet": 0
 }
 },
 {
@@ -842,23 +998,11 @@
 "sourceId": "placera-wire",
 "time": "2026-12-29T15:04:39Z",
 "seen": "2026-12-29T15:38:52Z",
-"companies": [
-"Anthropic",
-"Alphabet",
-"Alphabet Pref B",
-"Alphabet Pref A",
-"Anthropic PBC"
-],
+"companies": [],
 "kind": "news",
 "cause": "News",
 "effect": 0,
-"effects": {
-"Anthropic": 0,
-"Alphabet": 0,
-"Alphabet Pref B": 0,
-"Alphabet Pref A": 0,
-"Anthropic PBC": 0
-}
+"effects": {}
 },
 {
 "id": "86fde7e6bac4",
@@ -1060,15 +1204,11 @@
 "sourceId": "placera-wire",
 "time": "2026-12-29T14:37:22Z",
 "seen": "2026-12-29T14:39:34Z",
-"companies": [
-"Xspray Pharma"
-],
+"companies": [],
 "kind": "news",
 "cause": "Approval or launch",
 "effect": 1,
-"effects": {
-"Xspray Pharma": 1
-}
+"effects": {}
 },
 {
 "id": "effa2e3abbd5",
@@ -1552,15 +1692,11 @@
 "sourceId": "placera-wire",
 "time": "2026-12-29T13:33:22Z",
 "seen": "2026-12-29T13:36:31Z",
-"companies": [
-"NYAB"
-],
+"companies": [],
 "kind": "news",
 "cause": "Management change",
 "effect": 0,
-"effects": {
-"NYAB": 0
-}
+"effects": {}
 },
 {
 "id": "ce889ea384a0",
@@ -6530,150 +6666,6 @@
 "effects": {
 "Amazon": 0
 }
-},
-{
-"id": "0cc23c3155b3",
-"title": "Hive chairman says strong results get lost when Bitcoin and Nvidia fall",
-"url": "https://www.thestreet.com/crypto/markets/hive-chairman-says-strong-results-get-lost-when-bitcoin-and-nvidia-fall?.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-29T00:00:00Z",
-"seen": "2026-12-29T00:10:31Z",
-"companies": [
-"Nvidia"
-],
-"kind": "news",
-"cause": "Share move",
-"effect": 0,
-"effects": {
-"Nvidia": 0
-}
-},
-{
-"id": "16a1ca22a93a",
-"title": "Stockholmsbörsen stiger – miljardavtal stärker Munters",
-"url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPcThnNXlyQ0U2VVA5TFA2M2tRbHRuMUZOTkQyVFJIb2tvdFVXdFQwQkVWNmZMZzBSazlvOTZxVExGZVJLZ3puZElBU0pPbkRnNnNCZ3hZcmJSdUlQRFktcDFfV25zUEZ4eEhqYzg4TUk3LUIzREFsaW10VmpZdG5CNVlfTEk3T3ZjYzU2Si1pYXZldFdvZkdpSkY5QWI5TlJFam1IX202cGktVTFGV0E?oc=5",
-"source": "Privata Affärer",
-"sourceId": "gnews-market",
-"time": "2026-12-28T23:42:00Z",
-"seen": "2026-12-29T09:22:10Z",
-"companies": [
-"Munters"
-],
-"kind": "news",
-"cause": "New order",
-"effect": 1,
-"effects": {
-"Munters": 1
-}
-},
-{
-"id": "7f9367801b76",
-"title": "Would Warren Buffett Buy Nvidia Right Now?",
-"url": "https://www.fool.com/investing/2026/12/28/would-warren-buffett-buy-nvidia-right-now/?.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-28T23:20:02Z",
-"seen": "2026-12-28T23:35:52Z",
-"companies": [
-"Nvidia"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Nvidia": 0
-}
-},
-{
-"id": "6663a0e21b41",
-"title": "Apple (AAPL) In Focus After Lawmakers Warn China Chip Curbs Could Threaten Taiwan",
-"url": "https://finance.yahoo.com/technology/articles/apple-aapl-focus-lawmakers-warn-231204121.html?.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-28T23:12:04Z",
-"seen": "2026-12-28T23:35:52Z",
-"companies": [
-"Apple"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Apple": 0
-}
-},
-{
-"id": "c8cc18106bca",
-"title": "What Could Amazon.com (AMZN) Lose If AI Shopping Agents Reshape Its Marketplace?",
-"url": "https://finance.yahoo.com/technology/ai/articles/could-amazon-com-amzn-lose-231147245.html?.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-28T23:11:47Z",
-"seen": "2026-12-28T23:35:52Z",
-"companies": [
-"Amazon"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Amazon": 0
-}
-},
-{
-"id": "a1cc05aa2c68",
-"title": "Tesla Built the Cybercab’s Manual Controls “in Collaboration With First Responders.” That Eases One Robotaxi Risk",
-"url": "https://www.tikr.com/blog/tesla-built-the-cybercabs-manual-controls-in-collaboration-with-first-responders-that-eases-one-robotaxi-risk?ref=yahoofinance&tlnk=yf-261228-23q9ccf8&.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-28T23:10:51Z",
-"seen": "2026-12-28T23:30:59Z",
-"companies": [
-"Tesla"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Tesla": 0
-}
-},
-{
-"id": "a47aafbf86c5",
-"title": "Uppgångssviten håller i sig – Munters lyfter",
-"url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPeUFKYVJyTG1GazJleXYxN1djQXQzRTQyaWh6V193RFdIeTZ4d25ySGNzV1pUUmNtdzFPWklKRkU3MFptenRtUnB5YXhQLUUzNm1rd3BnZ2VIeXZFYzRDZXptSVFqYlhDbVBvYkhId1NYTFdDX2tlYXJHTjBLSmp6NE5GNlRtdU5ZSjMyRjhkN01BV3ZjcEoycGpsZVRuYVNo?oc=5",
-"source": "Privata Affärer",
-"sourceId": "gnews-market",
-"time": "2026-12-28T23:06:00Z",
-"seen": "2026-12-29T08:27:31Z",
-"companies": [
-"Munters"
-],
-"kind": "news",
-"cause": "Share move",
-"effect": 1,
-"effects": {
-"Munters": 1
-}
-},
-{
-"id": "4411c382e43a",
-"title": "Börsen i sidled efter amerikansk attack – Hexagon faller",
-"url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5GdmVqc1U1MGZDbHhlME1SX01zbWFOeXRkSkE2TXFnUkJRZFR2cUVLS1F5ZXZnLVZBYUN5d0xqdkhjbXg1bld6bEFIaG9RUkFsaVNRV1lmQnRwTExEMGc4SkdjdjZaUjRCOWd0alVfN1pYRHlFbWxNSQ?oc=5",
-"source": "EFN",
-"sourceId": "gnews-market",
-"time": "2026-12-28T23:00:05Z",
-"seen": "2026-12-29T10:23:06Z",
-"companies": [
-"Hexagon B"
-],
-"kind": "news",
-"cause": "Share move",
-"effect": -1,
-"effects": {
-"Hexagon B": -1
-}
 }
 ],
 "ratings": [
@@ -8697,6 +8689,46 @@
 "status": "",
 "url": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Rapportsammanst%C3%A4llning/Index/A004E889-1?s%C3%B6kfunktion=Insyn",
 "name": "Done.ai"
+},
+{
+"id": "A004E9021",
+"published": "2026-12-29",
+"company": "Fagerhult Group AB",
+"person": "Jan Svensson",
+"role": "chair",
+"related": false,
+"kind": "Förvärv",
+"action": "bought",
+"instrument": "Fagerhult ser B",
+"type": "Aktie",
+"date": "2026-12-28",
+"volume": 10321.0,
+"price": 10.98,
+"currency": "SEK",
+"amount": 113325,
+"status": "",
+"url": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Rapportsammanst%C3%A4llning/Index/A004E902-1?s%C3%B6kfunktion=Insyn",
+"name": "Fagerhult"
+},
+{
+"id": "A004E9031",
+"published": "2026-12-29",
+"company": "Vaccinium Holding ApS",
+"person": "Karl Kristian Bergman Jensen",
+"role": "CEO",
+"related": false,
+"kind": "Avyttring",
+"action": "sold",
+"instrument": "New Nordic Healthbrands AB",
+"type": "Aktie",
+"date": "2026-12-28",
+"volume": 5282.0,
+"price": 14.25,
+"currency": "SEK",
+"amount": 75268,
+"status": "",
+"url": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Rapportsammanst%C3%A4llning/Index/A004E903-1?s%C3%B6kfunktion=Insyn",
+"name": "Vaccinium Aps"
 },
 {
 "id": "A004E8952",
@@ -18900,13 +18932,6 @@
 }
 ],
 "shorts": {
-"Bioinvent International": {
-"pct": 3.28,
-"date": "2026-12-28",
-"issuer": "BioInvent International Aktiebolag",
-"prev": 3.23,
-"changed": "2026-12-29"
-},
 "Paradox Interactive": {
 "pct": 2.02,
 "date": "2026-12-28",
@@ -19313,6 +19338,11 @@
 "prev": 1.95,
 "changed": "2026-12-29"
 },
+"Gapwaves": {
+"pct": 0.46,
+"date": "2026-12-23",
+"issuer": "Gapwaves AB"
+},
 "H&M B": {
 "pct": 4.45,
 "date": "2026-12-28",
@@ -19367,6 +19397,13 @@
 "date": "2026-12-28",
 "issuer": "Camurus AB",
 "prev": 0.56,
+"changed": "2026-12-29"
+},
+"Bioinvent International": {
+"pct": 3.23,
+"date": "2026-12-24",
+"issuer": "BioInvent International Aktiebolag",
+"prev": 3.28,
 "changed": "2026-12-29"
 },
 "SEB A": {
@@ -21050,6 +21087,14 @@
 }
 },
 "shortChanges": [
+{
+"id": "fb99dff8947e",
+"name": "Bioinvent International",
+"from": 3.28,
+"to": 3.23,
+"date": "2026-12-24",
+"seen": "2026-12-29T16:53:45Z"
+},
 {
 "id": "92274e908fad",
 "name": "Itab",
@@ -23441,14 +23486,6 @@
 "to": 0.78,
 "date": "2026-10-22",
 "seen": "2026-12-29T04:22:17Z"
-},
-{
-"id": "087f350089ed",
-"name": "Rottneros",
-"from": 0.19,
-"to": 0.1,
-"date": "2026-11-06",
-"seen": "2026-12-29T04:22:17Z"
 }
 ],
 "analystCounts": {
@@ -23893,6 +23930,6 @@
 "sell": 0
 }
 },
-"fiAt": "2026-12-29T16:38:46Z",
+"fiAt": "2026-12-29T16:53:45Z",
 "checked": "2026-12-29T16:00:00Z"
 }
