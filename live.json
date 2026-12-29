@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-29T11:36:48Z",
+"updated": "2026-12-29T11:41:41Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -10,12 +10,40 @@
 "gnews-ratings": "ok 1 from https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-target": "ok 2 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-upgrade": "empty https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-cover": "HTTPError: HTTP Error 429: Too Many Requests (https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv)",
+"gnews-cover": "empty https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-market": "ok 38 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
 "yahoo": "ok 17"
 },
 "news": [
+{
+"id": "adecc34ff665",
+"title": "Dagens aktierekommendationer i översikt",
+"url": "https://www.placera.se/telegram/dagens-aktierekommendationer-i-oversikt-20261229",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-29T11:39:14Z",
+"seen": "2026-12-29T11:41:41Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {}
+},
+{
+"id": "f32229c52248",
+"title": "Brittiska regeringen anlitar rådgivare inför Capitas kapitalanskaffning – Sky News",
+"url": "https://www.placera.se/telegram/brittiska-regeringen-anlitar-radgivare-infor-capitas-kapitalanskaffning-sky-news-20261229",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-29T11:38:10Z",
+"seen": "2026-12-29T11:41:41Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {}
+},
 {
 "id": "7366ddd35524",
 "title": "Tusk: Drönare som föll i Polen under julhelgen var rysk",
@@ -74,11 +102,15 @@
 "sourceId": "placera-wire",
 "time": "2026-12-29T11:21:54Z",
 "seen": "2026-12-29T11:36:48Z",
-"companies": [],
+"companies": [
+"Thule"
+],
 "kind": "news",
 "cause": "News",
 "effect": 0,
-"effects": {}
+"effects": {
+"Thule": 0
+}
 },
 {
 "id": "5228e76af5cf",
@@ -236,11 +268,15 @@
 "sourceId": "placera-wire",
 "time": "2026-12-29T10:52:27Z",
 "seen": "2026-12-29T11:15:54Z",
-"companies": [],
+"companies": [
+"Gullberg \\u0026 Jansson"
+],
 "kind": "news",
 "cause": "New order",
 "effect": 1,
-"effects": {}
+"effects": {
+"Gullberg \\u0026 Jansson": 1
+}
 },
 {
 "id": "37f1ab431cbb",
@@ -356,11 +392,15 @@
 "sourceId": "placera-wire",
 "time": "2026-12-29T10:41:57Z",
 "seen": "2026-12-29T11:15:54Z",
-"companies": [],
+"companies": [
+"Synact Pharma"
+],
 "kind": "news",
 "cause": "News",
 "effect": 0,
-"effects": {}
+"effects": {
+"Synact Pharma": 0
+}
 },
 {
 "id": "bd062c436bc7",
@@ -612,11 +652,15 @@
 "sourceId": "placera-wire",
 "time": "2026-12-29T10:13:58Z",
 "seen": "2026-12-29T10:17:48Z",
-"companies": [],
+"companies": [
+"Saniona"
+],
 "kind": "news",
 "cause": "News",
 "effect": 0,
-"effects": {}
+"effects": {
+"Saniona": 0
+}
 },
 {
 "id": "2be02f8bf4ce",
@@ -758,11 +802,19 @@
 "sourceId": "placera-wire",
 "time": "2026-12-29T09:52:46Z",
 "seen": "2026-12-29T10:17:48Z",
-"companies": [],
+"companies": [
+"Tingsvalvet Pref",
+"Tingsvalvet Fastigheter",
+"Tingsvalvet Fastighets A"
+],
 "kind": "news",
 "cause": "Deal or takeover",
 "effect": 0,
-"effects": {}
+"effects": {
+"Tingsvalvet Pref": 0,
+"Tingsvalvet Fastigheter": 0,
+"Tingsvalvet Fastighets A": 0
+}
 },
 {
 "id": "de7037319098",
@@ -818,11 +870,21 @@
 "sourceId": "placera-wire",
 "time": "2026-12-29T09:50:36Z",
 "seen": "2026-12-29T10:17:48Z",
-"companies": [],
+"companies": [
+"Frontline",
+"ASML Holding",
+"Rheinmetall",
+"ASML HOLDING"
+],
 "kind": "news",
 "cause": "News",
 "effect": 0,
-"effects": {}
+"effects": {
+"Frontline": 0,
+"ASML Holding": 0,
+"Rheinmetall": 0,
+"ASML HOLDING": 0
+}
 },
 {
 "id": "2b8201c3885a",
@@ -868,11 +930,15 @@
 "sourceId": "placera-wire",
 "time": "2026-12-29T09:38:12Z",
 "seen": "2026-12-29T09:42:48Z",
-"companies": [],
+"companies": [
+"Synact Pharma"
+],
 "kind": "news",
 "cause": "News",
 "effect": 0,
-"effects": {}
+"effects": {
+"Synact Pharma": 0
+}
 },
 {
 "id": "c776a39547e4",
@@ -1024,11 +1090,15 @@
 "sourceId": "placera-wire",
 "time": "2026-12-29T09:03:32Z",
 "seen": "2026-12-29T09:22:10Z",
-"companies": [],
+"companies": [
+"AstraZeneca"
+],
 "kind": "news",
 "cause": "Management change",
 "effect": 0,
-"effects": {}
+"effects": {
+"AstraZeneca": 0
+}
 },
 {
 "id": "444d45813515",
@@ -1222,17 +1292,11 @@
 "sourceId": "placera-wire",
 "time": "2026-12-29T08:41:08Z",
 "seen": "2026-12-29T08:42:49Z",
-"companies": [
-"Palantir Technologies",
-"Nvidia"
-],
+"companies": [],
 "kind": "news",
 "cause": "News",
 "effect": -1,
-"effects": {
-"Palantir Technologies": -1,
-"Nvidia": -1
-}
+"effects": {}
 },
 {
 "id": "109d1fff3f7e",
@@ -6679,40 +6743,6 @@
 "cause": "Deal or takeover",
 "effect": 0,
 "effects": {}
-},
-{
-"id": "3f673baa26c0",
-"title": "Storbritannien förbjuder reklam och sponsring från olicensierade spelbolag",
-"url": "https://www.placera.se/telegram/storbritannien-forbjuder-reklam-och-sponsring-fran-olicensierade-spelbolag-20261228",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-28T13:32:09Z",
-"seen": "2026-12-28T13:54:36Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {}
-},
-{
-"id": "de3f72ad5cdb",
-"title": "Fidelity Global Consumer Brands Fund steg 1,5 procent i november - avyttrade Microsoft",
-"url": "https://www.placera.se/telegram/fidelity-global-consumer-brds-a-dis-eur-fidelity-global-consumer-brands-fund-steg-1-5-procent-i-november-avyttrade-microsoft-20261228",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-28T13:31:00Z",
-"seen": "2026-12-28T13:54:36Z",
-"companies": [
-"Microsoft",
-"Fidelity Sust Cnsmr Brds A-Dis-EUR"
-],
-"kind": "news",
-"cause": "Deal or takeover",
-"effect": 0,
-"effects": {
-"Microsoft": 0,
-"Fidelity Sust Cnsmr Brds A-Dis-EUR": 0
-}
 }
 ],
 "ratings": [
