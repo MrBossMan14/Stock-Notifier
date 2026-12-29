@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-29T19:02:30Z",
+"updated": "2026-12-29T19:07:22Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -13,7 +13,9 @@
 "gnews-cover": "empty https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-market": "ok 42 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
-"yahoo": "ok 20"
+"yahoo": "ok 20",
+"fi-insiders": "ok 50",
+"fi-shorts": "ok 326"
 },
 "news": [
 {
@@ -31,6 +33,42 @@
 "effects": {}
 },
 {
+"id": "01e01c2506b5",
+"title": "Tesla Door-Handle Probe Grows to 3.7 Million Vehicles From 174,000",
+"url": "https://finance.yahoo.com/markets/stocks/articles/tesla-door-handle-probe-grows-185759121.html?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-29T18:57:59Z",
+"seen": "2026-12-29T19:07:22Z",
+"companies": [
+"Tesla"
+],
+"kind": "news",
+"cause": "Legal or probe",
+"effect": -1,
+"effects": {
+"Tesla": -1
+}
+},
+{
+"id": "aab1813ffb1c",
+"title": "SpaceX CEO Elon Musk Just Delivered Fantastic News for Nvidia Shareholders for 2027",
+"url": "https://www.fool.com/investing/2026/12/29/spacex-ceo-elon-musk-just-delivered-fantastic-news-for-nvidia-shareholders/?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-29T18:56:51Z",
+"seen": "2026-12-29T19:07:22Z",
+"companies": [
+"Nvidia"
+],
+"kind": "news",
+"cause": "Management change",
+"effect": 0,
+"effects": {
+"Nvidia": 0
+}
+},
+{
 "id": "6fc87f38f5f5",
 "title": "Nordens börser 2026 – Oslo upp 31 procent hittills",
 "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1oVkFtSzQxVG1VelhXX1drT1JyV2s5Sk9kWGd3bU02YzlZYURNQUtrWUg0NmZYQi1BdUQ0dmR0Q3hMZnlua1ROMl9ENWh3TGxfTDIzTUVBNUk3b0tRVDBHd3JUejVZOEU1RnpCbWlweTgxUQ?oc=5",
@@ -45,6 +83,24 @@
 "effects": {}
 },
 {
+"id": "bef22fe07902",
+"title": "Microsoft Turned $1,000 Into More Than $7,300 in 10 Years Before Counting Dividends",
+"url": "https://247wallst.com/investing/2026/12/29/microsoft-turned-1000-into-more-than-7300-in-10-years-before-counting-dividends/?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-29T18:47:02Z",
+"seen": "2026-12-29T19:07:22Z",
+"companies": [
+"Microsoft"
+],
+"kind": "news",
+"cause": "Dividend or buyback",
+"effect": 0,
+"effects": {
+"Microsoft": 0
+}
+},
+{
 "id": "4ac807dc52c0",
 "title": "Nissan återkallar nära 200 000 bilar",
 "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9rOTc3SlVIUjY2RDZuNnl6TElWTWRNVmR2SEFwNVQ0bTl3cjNOMmZwQ19qbmJEMTRTY1ZNM0Q4OWdQUXVMNkVLdlBxMXBSNEs4RTIxdGNEcVBIWXZKRTdJZQ?oc=5",
@@ -57,6 +113,24 @@
 "cause": "News",
 "effect": 0,
 "effects": {}
+},
+{
+"id": "2f1581fcc757",
+"title": "Michael Burry Sends a Chilling Warning for Nvidia Stock Investors",
+"url": "https://finance.yahoo.com/markets/stocks/articles/michael-burry-sends-chilling-warning-184045481.html?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-29T18:40:45Z",
+"seen": "2026-12-29T19:07:22Z",
+"companies": [
+"Nvidia"
+],
+"kind": "news",
+"cause": "News",
+"effect": -1,
+"effects": {
+"Nvidia": -1
+}
 },
 {
 "id": "c268e7038d5b",
@@ -6623,80 +6697,6 @@
 "effect": 0,
 "effects": {
 "Nvidia": 0
-}
-},
-{
-"id": "677575a8ca08",
-"title": "Meren inför automatiskt aktieåterköpsprogram",
-"url": "https://www.placera.se/telegram/meren-energy-meren-infor-automatiskt-aktieaterkopsprogram-20261229",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-29T05:15:47Z",
-"seen": "2026-12-29T05:42:38Z",
-"companies": [
-"Meren Energy"
-],
-"kind": "news",
-"cause": "Dividend or buyback",
-"effect": 0,
-"effects": {
-"Meren Energy": 0
-}
-},
-{
-"id": "08cfce0c3330",
-"title": "Storägaren Starboard begär extra bolagsstämma i Keo Capital för styrelseval",
-"url": "https://www.placera.se/telegram/keo-capital-storagaren-starboard-begar-extra-bolagsstamma-i-keo-capital-for-styrelseval-20261229",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-29T05:15:09Z",
-"seen": "2026-12-29T05:42:38Z",
-"companies": [
-"Maha Capital"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Maha Capital": 0
-}
-},
-{
-"id": "aa510e54c7fe",
-"title": "PART I PETROURDANETAS SWAPAVTAL OM RÅOLJA MED PDVSA",
-"url": "https://www.placera.se/telegram/keo-capital-part-i-petrourdanetas-swapavtal-om-raolja-med-pdvsa-20261229",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-29T05:14:47Z",
-"seen": "2026-12-29T05:42:38Z",
-"companies": [
-"Maha Capital"
-],
-"kind": "news",
-"cause": "New order",
-"effect": 1,
-"effects": {
-"Maha Capital": 1
-}
-},
-{
-"id": "4885f24cff6a",
-"title": "Nvidia Will Reportedly Spend Its Full $227 Billion Buyback in 5 Quarters, About 1.6x Apple’s Record Pace. Time to Buy?",
-"url": "https://www.tikr.com/blog/nvidia-will-reportedly-spend-its-full-227-billion-buyback-in-5-quarters-about-1-6x-apples-record-pace-time-to-buy?ref=yahoofinance&tlnk=yf-261229-r2fg7w2g&.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-29T05:13:57Z",
-"seen": "2026-12-29T09:22:10Z",
-"companies": [
-"Apple",
-"Nvidia"
-],
-"kind": "news",
-"cause": "Quarterly report",
-"effect": 1,
-"effects": {
-"Apple": 1,
-"Nvidia": 1
 }
 }
 ],
@@ -23977,6 +23977,6 @@
 "sell": 0
 }
 },
-"fiAt": "2026-12-29T18:52:30Z",
+"fiAt": "2026-12-29T19:07:22Z",
 "checked": "2026-12-29T19:00:00Z"
 }
