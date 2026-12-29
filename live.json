@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-29T13:52:33Z",
+"updated": "2026-12-29T14:02:11Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -11,11 +11,55 @@
 "gnews-target": "ok 2 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-upgrade": "empty https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-cover": "empty https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-market": "ok 41 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-market": "ok 40 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
-"yahoo": "ok 19"
+"yahoo": "ok 19",
+"fi-insiders": "TimeoutError: The read operation timed out",
+"fi-shorts": "ok 327"
 },
 "news": [
+{
+"id": "fe72c30b3d10",
+"title": "Kalender onsdag 30 december",
+"url": "https://www.placera.se/telegram/kalender-onsdag-30-december-20261229",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-29T14:01:00Z",
+"seen": "2026-12-29T14:02:11Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {}
+},
+{
+"id": "e29cd64a1255",
+"title": "Huspriserna i 20 storstadsområden i USA ökade mer än väntat i årstakt i oktober",
+"url": "https://www.placera.se/telegram/huspriserna-i-20-storstadsomraden-i-usa-okade-mer-an-vantat-i-arstakt-i-oktober-20261229",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-29T14:00:33Z",
+"seen": "2026-12-29T14:02:11Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": 1,
+"effects": {}
+},
+{
+"id": "4f698906a498",
+"title": "FHFA husprisindex i USA sjönk oväntat i månadstakt i oktober",
+"url": "https://www.placera.se/telegram/fhfa-husprisindex-i-usa-sjonk-ovantat-i-manadstakt-i-oktober-20261229",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-29T14:00:16Z",
+"seen": "2026-12-29T14:02:11Z",
+"companies": [],
+"kind": "news",
+"cause": "Share move",
+"effect": -1,
+"effects": {}
+},
 {
 "id": "fe36d50c6ac2",
 "title": "Eastnine förlänger hyresavtal med Telia till 2037",
@@ -58,6 +102,20 @@
 "sourceId": "placera-wire",
 "time": "2026-12-29T13:47:17Z",
 "seen": "2026-12-29T13:52:33Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {}
+},
+{
+"id": "b53b44bda7af",
+"title": "PM I FOKUS ONSDAG 30 DECEMBER",
+"url": "https://www.placera.se/telegram/pm-i-fokus-onsdag-30-december-20261229",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-29T13:46:18Z",
+"seen": "2026-12-29T14:02:11Z",
 "companies": [],
 "kind": "news",
 "cause": "News",
@@ -160,6 +218,24 @@
 "effect": 0,
 "effects": {
 "NYAB": 0
+}
+},
+{
+"id": "ce889ea384a0",
+"title": "Nvidia Has “Become the Co-Signer for the AI Boom.” Its Holders Now Carry Its Customers’ Debts",
+"url": "https://www.tikr.com/blog/nvidia-has-become-the-co-signer-for-the-ai-boom-its-holders-now-carry-its-customers-debts?ref=yahoofinance&tlnk=yf-261229-m47jgffj&.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-29T13:32:46Z",
+"seen": "2026-12-29T14:02:11Z",
+"companies": [
+"Nvidia"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Nvidia": 0
 }
 },
 {
@@ -6622,96 +6698,6 @@
 "source": "Yahoo Finance",
 "sourceId": "yahoo",
 "time": "2026-12-28T16:20:06Z",
-"seen": "2026-12-28T16:40:09Z",
-"companies": [
-"Nvidia"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Nvidia": 0
-}
-},
-{
-"id": "99f66684d75a",
-"title": "Why 2028 GOP hopefuls are 'going after Nvidia' over China chip sales",
-"url": "https://finance.yahoo.com/video/why-2028-gop-hopefuls-are-going-after-nvidia-over-china-chip-sales-161529844.html?.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-28T16:15:29Z",
-"seen": "2026-12-28T16:40:09Z",
-"companies": [
-"Nvidia"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Nvidia": 0
-}
-},
-{
-"id": "d42649a56756",
-"title": "Forget Palantir and Nvidia: Comfort Systems Beat Every S&P 500 Stock Over 5 Years",
-"url": "https://247wallst.com/investing/2026/12/28/forget-palantir-and-nvidia-comfort-systems-beat-every-sp-500-stock-over-5-years/?.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-28T16:12:02Z",
-"seen": "2026-12-28T16:40:09Z",
-"companies": [
-"Nvidia"
-],
-"kind": "news",
-"cause": "News",
-"effect": 1,
-"effects": {
-"Nvidia": 1
-}
-},
-{
-"id": "4d68dd1962b9",
-"title": "Wall Street Hates Berkshire Hathaway. Is the Warren Buffett Premium Completely Gone?",
-"url": "https://247wallst.com/investing/2026/12/28/wall-street-hates-berkshire-hathaway-is-the-warren-buffett-premium-completely-gone/?.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-28T16:07:39Z",
-"seen": "2026-12-28T16:40:09Z",
-"companies": [
-"Berkshire Hathaway B"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Berkshire Hathaway B": 0
-}
-},
-{
-"id": "794695f26b02",
-"title": "Musk: SpaceX Is Tuning the “Realism of Sims and Games.” He Agrees That Could Train Tesla’s Optimus",
-"url": "https://www.tikr.com/blog/musk-spacex-is-tuning-the-realism-of-sims-and-games-he-agrees-that-could-train-teslas-optimus?ref=yahoofinance&tlnk=yf-261228-7crhx6cw&.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-28T16:06:46Z",
-"seen": "2026-12-28T16:40:09Z",
-"companies": [
-"Tesla"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Tesla": 0
-}
-},
-{
-"id": "33c48bd33162",
-"title": "Cathie Wood’s Flagship ARK Fund Sold About Half Its NVIDIA Stake in Two Weeks. The Stock Is Down 25% This Year as Chip Export Fears Mount",
-"url": "https://247wallst.com/investing/2026/12/28/cathie-woods-flagship-ark-fund-sold-about-half-its-nvidia-stake-in-two-weeks-the-stock-is-down-25-this-year-as-chip-export-fears-mount/?.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-28T16:03:19Z",
 "seen": "2026-12-28T16:40:09Z",
 "companies": [
 "Nvidia"
@@ -23728,6 +23714,6 @@
 "sell": 0
 }
 },
-"fiAt": "2026-12-29T13:46:10Z",
-"checked": "2026-12-29T13:00:00Z"
+"fiAt": "2026-12-29T14:02:11Z",
+"checked": "2026-12-29T14:00:00Z"
 }
