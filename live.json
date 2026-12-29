@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-29T05:42:38Z",
+"updated": "2026-12-29T05:47:45Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -13,11 +13,63 @@
 "gnews-cover": "empty https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-market": "ok 36 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
-"yahoo": "ok 19",
-"fi-insiders": "ok 46",
-"fi-shorts": "ok 327"
+"yahoo": "ok 19"
 },
 "news": [
+{
+"id": "66bfe59b2b8e",
+"title": "Wall Street sjönk något efter amerikanska attacker mot Kuba",
+"url": "https://www.placera.se/telegram/wall-street-sjonk-nagot-efter-amerikanska-attacker-mot-kuba-20261229",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-29T05:46:14Z",
+"seen": "2026-12-29T05:47:45Z",
+"companies": [],
+"kind": "news",
+"cause": "Share move",
+"effect": -1,
+"effects": {}
+},
+{
+"id": "51398d1c8bb7",
+"title": "Hushållens köpkraft stärks marginellt 2027 – Swedbank",
+"url": "https://www.placera.se/telegram/hushallens-kopkraft-starks-marginellt-2027-swedbank-20261229",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-29T05:44:53Z",
+"seen": "2026-12-29T05:47:45Z",
+"companies": [
+"Swedbank A"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Swedbank A": 0
+}
+},
+{
+"id": "97b153b63759",
+"title": "Lockheed Martin och Kratos bland bolagen som tilldelas nya Pentagonkontrakt",
+"url": "https://www.placera.se/telegram/lockheed-martin-lockheed-martin-och-kratos-bland-bolagen-som-tilldelas-nya-pentagonkontrakt-20261229",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-29T05:43:48Z",
+"seen": "2026-12-29T05:47:45Z",
+"companies": [
+"Lockheed Martin",
+"GE Aerospace",
+"Northrop Grumman"
+],
+"kind": "news",
+"cause": "New order",
+"effect": 1,
+"effects": {
+"Lockheed Martin": 1,
+"GE Aerospace": 1,
+"Northrop Grumman": 1
+}
+},
 {
 "id": "6a1e5561d14a",
 "title": "JD.com uppges förhandla om minoritetspost i brasilianska Magazine Luiza",
@@ -121,6 +173,20 @@
 "Logistri A": 0,
 "Aquaticus Real Estate": 0
 }
+},
+{
+"id": "5e2fb3f02a12",
+"title": "PM RÄNTOR/VALUTOR KL 6.30",
+"url": "https://www.placera.se/telegram/pm-rantor-valutor-kl-6-30-20261229",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-29T05:30:17Z",
+"seen": "2026-12-29T05:47:45Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {}
 },
 {
 "id": "5872583e6d42",
@@ -5331,6 +5397,20 @@
 }
 },
 {
+"id": "14bc0e7335a6",
+"title": "Stockholmsbörsen öppnar uppåt",
+"url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE4tLUszWGpKR3RRVkpCOXFuTFltR1V2MjV5Y0JWbjJSczdQbVJONFZMWGowcC1BYWRneWlvY0x3YURCS0s4QS1IUTAzWmc0azlVVElEZHloUHNEc2tmeEw4bHBfZmowWjM3M0Y2NHIyQl9hanpFeVE?oc=5",
+"source": "TradeVenue",
+"sourceId": "gnews-market",
+"time": "2026-12-28T10:22:37Z",
+"seen": "2026-12-29T05:47:45Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {}
+},
+{
 "id": "cfe09f6add2e",
 "title": "Hexagon har levererat avancerad mätutrustning till Rysslandskopplad aktör – Di",
 "url": "https://www.placera.se/telegram/hexagon-hexagon-har-levererat-avancerad-matutrustning-till-rysslandskopplad-aktor-di-20261228",
@@ -6654,122 +6734,6 @@
 "sourceId": "gnews-market",
 "time": "2026-12-28T08:41:22Z",
 "seen": "2026-12-28T10:54:43Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {}
-},
-{
-"id": "cb903dfb0034",
-"title": "Börsen idag: Stockholmsbörsen stiger trots USA:s attack mot Kuba",
-"url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNOEFFT3hrLTFPOWFkUTdKZVAxUERNdjRQQmZnV2dRYTlrNkdOZHU1cEdmRi1NbjRtbWRTNzlPMGJGNG51QktFQ0FnMWxubUt1bXdLSjNlb2xzVXFCajhBbl9aMlAyRWdDWjcyamVFV3ZBMGFndUpTNjFuZHB0NkJpVXNjeS1vRjNGcERydkg2ZlBNNjJUTFAyZ2I3VVV2azgzelE?oc=5",
-"source": "Börskollen",
-"sourceId": "gnews-market",
-"time": "2026-12-28T08:39:00Z",
-"seen": "2026-12-28T08:50:25Z",
-"companies": [],
-"kind": "news",
-"cause": "Share move",
-"effect": 1,
-"effects": {}
-},
-{
-"id": "f30d6925ec99",
-"title": "Spelbolag, matkassar och banker bland nästa års väntade högutdelare",
-"url": "https://www.placera.se/telegram/hacksaw-spelbolag-matkassar-och-banker-bland-nasta-ars-vantade-hogutdelare-afv-20261228",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-28T08:35:39Z",
-"seen": "2026-12-28T08:40:01Z",
-"companies": [
-"Betsson B",
-"Cheffelo",
-"Handelsbanken A",
-"Lindab",
-"Swedbank A",
-"Elekta B",
-"Telia Company",
-"Tele2 B",
-"Volvo A",
-"AFRY",
-"Cibus Nordic",
-"Hacksaw",
-"NCC B",
-"Lea Bank",
-"Public Property Invest",
-"Coor",
-"Bilia A",
-"H\\u0026M",
-"NOBA",
-"Hexpol B"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Betsson B": 0,
-"Cheffelo": 0,
-"Handelsbanken A": 0,
-"Lindab": 0,
-"Swedbank A": 0,
-"Elekta B": 0,
-"Telia Company": 0,
-"Tele2 B": 0,
-"Volvo A": 0,
-"AFRY": 0,
-"Cibus Nordic": 0,
-"Hacksaw": 0,
-"NCC B": 0,
-"Lea Bank": 0,
-"Public Property Invest": 0,
-"Coor": 0,
-"Bilia A": 0,
-"H\\u0026M": 0,
-"NOBA": 0,
-"Hexpol B": 0
-}
-},
-{
-"id": "19f3174347bb",
-"title": "Episurf köper fastighet i Österåker",
-"url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9rLXptWWgtVHYwOHFLa1Q5d2NtN20xWXhNUFhtMk5fUTA3aDlpMVMzRHlqV2NTdlU2dUFKeDBsNDhleVFob3B5Q2ZrWUg0MlNaY0JUaDYtRFpaNmpGNHRGcGZJaV9lb1hUc3pv?oc=5",
-"source": "DI",
-"sourceId": "gnews-market",
-"time": "2026-12-28T08:35:20Z",
-"seen": "2026-12-28T09:49:31Z",
-"companies": [],
-"kind": "news",
-"cause": "Deal or takeover",
-"effect": 0,
-"effects": {}
-},
-{
-"id": "1d253a7db0c9",
-"title": "Tieto makulerar 710 000 återköpta aktier",
-"url": "https://www.placera.se/telegram/tieto-tieto-makulerar-710-000-aterkopta-aktier-20261228",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-28T08:34:21Z",
-"seen": "2026-12-28T08:40:01Z",
-"companies": [
-"Tieto Evry"
-],
-"kind": "news",
-"cause": "Dividend or buyback",
-"effect": 0,
-"effects": {
-"Tieto Evry": 0
-}
-},
-{
-"id": "046a413c54c3",
-"title": "Bergman & Beving: Väntar på rätt pris",
-"url": "https://www.placera.se/analys/bergman-beving-vantar-pa-ratt-pris-2026-12-28",
-"source": "Placera",
-"sourceId": "placera",
-"time": "2026-12-28T08:33:27Z",
-"seen": "2026-12-28T08:40:01Z",
 "companies": [],
 "kind": "news",
 "cause": "News",
