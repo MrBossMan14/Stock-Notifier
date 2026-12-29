@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-29T20:58:23Z",
+"updated": "2026-12-29T21:03:11Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -8,14 +8,34 @@
 "affarsvarlden": "HTTPError: HTTP Error 404: Not Found (https://www.affarsvarlden.se/rss)",
 "borsvarlden": "HTTPError: HTTP Error 404: Not Found (https://borsvarlden.com/feed.xml)",
 "gnews-ratings": "ok 2 from https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-target": "ok 9 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-target": "ok 10 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-upgrade": "ok 1 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-cover": "empty https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-market": "ok 41 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
-"yahoo": "ok 20"
+"yahoo": "ok 20",
+"fi-insiders": "ok 50",
+"fi-shorts": "ok 326"
 },
 "news": [
+{
+"id": "ea08ad1a31b9",
+"title": "Amazon Stock (AMZN) Looks Cheap for a Cloud Business Growing This Fast",
+"url": "https://finance.yahoo.com/markets/stocks/articles/amazon-stock-amzn-looks-cheap-205300172.html?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-29T20:53:00Z",
+"seen": "2026-12-29T21:03:11Z",
+"companies": [
+"Amazon"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Amazon": 0
+}
+},
 {
 "id": "4665aa67a30d",
 "title": "Tesla's Optimus vs. Agility's Digit: Only 1 Humanoid Robot Has Paying Customers Today",
@@ -1698,6 +1718,20 @@
 "Sandvik": 1,
 "Swedbank A": 1
 }
+},
+{
+"id": "65fdc56be9b5",
+"title": "Räntorna stiger på bred front",
+"url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBva1B3aV9VQWNaYjZpVmZWNXB0U29uc0hFUTg5Z1hySWRJTnJhZ3hTWHJXS2Q5MTRVNXh3dk9INWZWaWtYVVNOZkZiWlo5ajg3ZktpNzZkaw?oc=5",
+"source": "EFN",
+"sourceId": "gnews-target",
+"time": "2026-12-29T15:36:00Z",
+"seen": "2026-12-29T21:03:11Z",
+"companies": [],
+"kind": "news",
+"cause": "Share move",
+"effect": 1,
+"effects": {}
 },
 {
 "id": "6b1faa5a7b5d",
@@ -4560,6 +4594,20 @@
 }
 },
 {
+"id": "65144269367c",
+"title": "Global nedgång i bostadspriser – snabbaste nedgången sedan 2023",
+"url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNT3d4Nktsd0U2WUE5eXRBcFlvMVdQNGNLeTI2MUxKYUpBdTNwZnl6NTA5UnRrM21sZmUtc0luUjNad1N6SjlaVXVhTThLUE5ISDlNVS1NbFhTQnhEUUVrdmM3Q2RYY2NaeWIzYi1WWTJNYUhIUHhvVDRGcVFCQ1JNODdR?oc=5",
+"source": "EFN",
+"sourceId": "gnews-market",
+"time": "2026-12-29T09:52:45Z",
+"seen": "2026-12-29T21:03:11Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": -1,
+"effects": {}
+},
+{
 "id": "de7037319098",
 "title": "Sex aktier har hittills i dag noterat nytt 52-veckorslägsta på Stockholmsbörsen",
 "url": "https://www.placera.se/telegram/sex-aktier-har-hittills-i-dag-noterat-nytt-52-veckorslagsta-pa-stockholmsborsen-20261229",
@@ -6670,48 +6718,6 @@
 "effects": {
 "Glencore plc": 0
 }
-},
-{
-"id": "73d5350a03aa",
-"title": "Inköpschefsindex för industrin i Ryssland ökade i december",
-"url": "https://www.placera.se/telegram/inkopschefsindex-for-industrin-i-ryssland-okade-i-december-20261229",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-29T06:00:35Z",
-"seen": "2026-12-29T06:02:35Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": 1,
-"effects": {}
-},
-{
-"id": "21f233b7e8fe",
-"title": "Ant Groups robotikavknoppning Robbyant tar in närmare 900 miljoner dollar",
-"url": "https://www.placera.se/telegram/ant-groups-robotikavknoppning-robbyant-tar-in-narmare-900-miljoner-dollar-20261229",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-29T06:00:10Z",
-"seen": "2026-12-29T06:02:35Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {}
-},
-{
-"id": "19e1d4c9bf78",
-"title": "Kryptocheferna spår bitcoinvändning – pekar ut ny favorit",
-"url": "https://www.placera.se/intervju/kryptocheferna-spar-bitcoinvandning-pekar-ut-ny-favorit-2026-12-29",
-"source": "Placera",
-"sourceId": "placera",
-"time": "2026-12-29T06:00:00Z",
-"seen": "2026-12-29T06:02:35Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {}
 }
 ],
 "ratings": [
@@ -8616,6 +8622,46 @@
 }
 ],
 "insiders": [
+{
+"id": "A004E9071",
+"published": "2026-12-29",
+"company": "Nodebis Applications AB (publ)",
+"person": "Lars Save",
+"role": "chair",
+"related": true,
+"kind": "Avyttring",
+"action": "sold",
+"instrument": "Nodebis Applications",
+"type": "Aktie",
+"date": "2026-12-29",
+"volume": 28685.0,
+"price": 24.0,
+"currency": "SEK",
+"amount": 688440,
+"status": "",
+"url": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Rapportsammanst%C3%A4llning/Index/A004E907-1?s%C3%B6kfunktion=Insyn",
+"name": "Nodebis Applications"
+},
+{
+"id": "A004E9081",
+"published": "2026-12-29",
+"company": "Nodebis Applications AB (publ)",
+"person": "Lars Save",
+"role": "chair",
+"related": true,
+"kind": "Förvärv",
+"action": "bought",
+"instrument": "Nodebis Applications",
+"type": "Aktie",
+"date": "2026-12-29",
+"volume": 28685.0,
+"price": 24.0,
+"currency": "SEK",
+"amount": 688440,
+"status": "",
+"url": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Rapportsammanst%C3%A4llning/Index/A004E908-1?s%C3%B6kfunktion=Insyn",
+"name": "Nodebis Applications"
+},
 {
 "id": "A004E9051",
 "published": "2026-12-29",
@@ -24031,6 +24077,6 @@
 "sell": 0
 }
 },
-"fiAt": "2026-12-29T20:48:35Z",
-"checked": "2026-12-29T20:00:00Z"
+"fiAt": "2026-12-29T21:03:11Z",
+"checked": "2026-12-29T21:00:00Z"
 }
