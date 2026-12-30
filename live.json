@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-30T16:56:16Z",
+"updated": "2026-12-30T17:01:08Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -8,10 +8,10 @@
 "affarsvarlden": "HTTPError: HTTP Error 404: Not Found (https://www.affarsvarlden.se/rss)",
 "borsvarlden": "HTTPError: HTTP Error 404: Not Found (https://borsvarlden.com/feed.xml)",
 "gnews-ratings": "ok 5 from https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-target": "ok 5 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-upgrade": "ok 3 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-target": "HTTPError: HTTP Error 429: Too Many Requests (https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv)",
+"gnews-upgrade": "HTTPError: HTTP Error 429: Too Many Requests (https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv)",
 "gnews-cover": "empty https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-market": "ok 35 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-market": "ok 34 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
 "yahoo": "ok 19"
 },
@@ -28,6 +28,40 @@
 "kind": "news",
 "cause": "News",
 "effect": 0,
+"effects": {}
+},
+{
+"id": "dc084abcb5c6",
+"title": "Amazon keeps raising the rent on Nvidia’s chips, but not on its own",
+"url": "https://finance.yahoo.com/technology/ai/articles/amazon-keeps-raising-rent-nvidia-165111087.html?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-30T16:51:11Z",
+"seen": "2026-12-30T17:01:08Z",
+"companies": [
+"Nvidia",
+"Amazon"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Nvidia": 0,
+"Amazon": 0
+}
+},
+{
+"id": "5aeff4079b4a",
+"title": "AI-miljardärerna jagar fotbollsklubbar – rekordår för sportaffärer",
+"url": "https://www.realtid.se/bors-finans/ai-miljardarerna-jagar-fotbollsklubbar-rekordar-for-sportaffarer/",
+"source": "Realtid (Finwire)",
+"sourceId": "realtid",
+"time": "2026-12-30T16:51:00Z",
+"seen": "2026-12-30T17:01:08Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": 1,
 "effects": {}
 },
 {
@@ -344,15 +378,11 @@
 "sourceId": "placera-wire",
 "time": "2026-12-30T16:17:24Z",
 "seen": "2026-12-30T16:36:20Z",
-"companies": [
-"Annexin Pharmaceuticals"
-],
+"companies": [],
 "kind": "news",
 "cause": "Quarterly report",
 "effect": 0,
-"effects": {
-"Annexin Pharmaceuticals": 0
-}
+"effects": {}
 },
 {
 "id": "5c58ef19b4be",
@@ -380,6 +410,24 @@
 "sourceId": "yahoo",
 "time": "2026-12-30T16:17:04Z",
 "seen": "2026-12-30T16:36:20Z",
+"companies": [
+"Nvidia"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Nvidia": 0
+}
+},
+{
+"id": "e1c24d23fd28",
+"title": "Voters Sided Against Data Centers in 40 of 41 Ballot Measures. That’s a Risk to Nvidia’s Buyers",
+"url": "https://www.tikr.com/blog/voters-sided-against-data-centers-in-40-of-41-ballot-measures-thats-a-risk-to-nvidias-buyers?ref=yahoofinance&tlnk=yf-261230-6q5g2hfq&.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-30T16:11:43Z",
+"seen": "2026-12-30T17:01:08Z",
 "companies": [
 "Nvidia"
 ],
@@ -668,15 +716,11 @@
 "sourceId": "placera-wire",
 "time": "2026-12-30T15:36:16Z",
 "seen": "2026-12-30T15:53:53Z",
-"companies": [
-"Kering"
-],
+"companies": [],
 "kind": "news",
 "cause": "Management change",
 "effect": 0,
-"effects": {
-"Kering": 0
-}
+"effects": {}
 },
 {
 "id": "068b9c933a1c",
@@ -686,15 +730,11 @@
 "sourceId": "placera-wire",
 "time": "2026-12-30T15:35:53Z",
 "seen": "2026-12-30T15:39:08Z",
-"companies": [
-"Kering"
-],
+"companies": [],
 "kind": "news",
 "cause": "Management change",
 "effect": 0,
-"effects": {
-"Kering": 0
-}
+"effects": {}
 },
 {
 "id": "09d8928964f0",
@@ -783,15 +823,13 @@
 "time": "2026-12-30T15:30:04Z",
 "seen": "2026-12-30T15:49:02Z",
 "companies": [
-"Swedbank A",
-"Sandvik"
+"Swedbank A"
 ],
 "kind": "news",
 "cause": "News",
 "effect": 0,
 "effects": {
-"Swedbank A": 0,
-"Sandvik": 0
+"Swedbank A": 0
 }
 },
 {
@@ -858,15 +896,11 @@
 "sourceId": "placera-wire",
 "time": "2026-12-30T15:26:03Z",
 "seen": "2026-12-30T15:44:12Z",
-"companies": [
-"Episurf Medical"
-],
+"companies": [],
 "kind": "news",
 "cause": "Deal or takeover",
 "effect": 0,
-"effects": {
-"Episurf Medical": 0
-}
+"effects": {}
 },
 {
 "id": "23acb605197b",
@@ -1730,15 +1764,11 @@
 "sourceId": "placera-wire",
 "time": "2026-12-30T13:58:06Z",
 "seen": "2026-12-30T13:59:48Z",
-"companies": [
-"Xspray Pharma"
-],
+"companies": [],
 "kind": "news",
 "cause": "Approval or launch",
 "effect": 1,
-"effects": {
-"Xspray Pharma": 1
-}
+"effects": {}
 },
 {
 "id": "91a689b9370e",
@@ -1748,29 +1778,11 @@
 "sourceId": "placera-wire",
 "time": "2026-12-30T13:56:02Z",
 "seen": "2026-12-30T14:14:46Z",
-"companies": [
-"Broadcom",
-"CrowdStrike Holdings",
-"Oracle",
-"Chevron Corp.",
-"Chevron",
-"Alphabet",
-"Alphabet Pref B",
-"Alphabet Pref A"
-],
+"companies": [],
 "kind": "news",
 "cause": "News",
 "effect": 0,
-"effects": {
-"Broadcom": 0,
-"CrowdStrike Holdings": 0,
-"Oracle": 0,
-"Chevron Corp.": 0,
-"Chevron": 0,
-"Alphabet": 0,
-"Alphabet Pref B": 0,
-"Alphabet Pref A": 0
-}
+"effects": {}
 },
 {
 "id": "ab01178b5a25",
@@ -6693,48 +6705,6 @@
 "source": "Placera (Finwire)",
 "sourceId": "placera-wire",
 "time": "2026-12-30T04:32:40Z",
-"seen": "2026-12-30T04:50:25Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {}
-},
-{
-"id": "85985ea237d7",
-"title": "Börsen idag: Sjunde raka uppgången gav nytt rekord – OMXS30 upp 0,1 procent",
-"url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQNXNrMFdoUnIwbW10Tk9IVjRlcGQxamJrdTNnZ09JUFRKUkE3aUNDeGYyLTVERDVvQTBKRnNhNThiQWYxTkFIVVJUWHJYN2dVTnBYd1ZVc1JnQ2ozdWNjXzhqUkpOeWtZRnNlVG5SWkpMWnNsRC01U2c4SDBPZWJxX1FuNmE?oc=5",
-"source": "Finanstid",
-"sourceId": "gnews-market",
-"time": "2026-12-30T04:32:38Z",
-"seen": "2026-12-30T13:54:58Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": 1,
-"effects": {}
-},
-{
-"id": "88822f45ca57",
-"title": "USA I \"EXTREMT GODA SAMTAL\" MED KUBA",
-"url": "https://www.placera.se/telegram/trump-usa-i-extremt-goda-samtal-med-kuba-20261230",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-30T04:32:25Z",
-"seen": "2026-12-30T04:50:25Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {}
-},
-{
-"id": "3a6f98fffddd",
-"title": "SUBVENTIONERAR KÖP AV NYA ELBILAR 2027 (OMS)",
-"url": "https://www.placera.se/telegram/kina-subventionerar-kop-av-nya-elbilar-2027-oms-20261230",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-30T04:32:08Z",
 "seen": "2026-12-30T04:50:25Z",
 "companies": [],
 "kind": "news",
@@ -22887,5 +22857,5 @@
 }
 },
 "fiAt": "2026-12-30T16:51:10Z",
-"checked": "2026-12-30T16:00:00Z"
+"checked": "2026-12-30T17:00:00Z"
 }
