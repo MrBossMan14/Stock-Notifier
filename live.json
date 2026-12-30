@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-30T06:58:57Z",
+"updated": "2026-12-30T07:03:43Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -11,11 +11,87 @@
 "gnews-target": "ok 5 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-upgrade": "ok 1 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-cover": "empty https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-market": "ok 30 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-market": "ok 31 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
-"yahoo": "ok 17"
+"yahoo": "ok 17",
+"fi-insiders": "ok 50",
+"fi-shorts": "HTTPError: HTTP Error 404: Not Found"
 },
 "news": [
+{
+"id": "1a6030d410b0",
+"title": "NCC får order på 150 miljoner för anstaltsutbyggnad",
+"url": "https://www.placera.se/telegram/ncc-ncc-far-order-pa-150-miljoner-for-anstaltsutbyggnad-20261230",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-30T07:02:09Z",
+"seen": "2026-12-30T07:03:43Z",
+"companies": [
+"NCC B"
+],
+"kind": "news",
+"cause": "New order",
+"effect": 1,
+"effects": {
+"NCC B": 1
+}
+},
+{
+"id": "a4c13148adc3",
+"title": "Finlands handelsbalans reviderades upp till ett underskott på 1 177 miljoner euro i oktober",
+"url": "https://www.placera.se/telegram/finlands-handelsbalans-reviderades-upp-till-ett-underskott-pa-1-177-miljoner-euro-i-oktober-20261230",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-30T07:01:28Z",
+"seen": "2026-12-30T07:03:43Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {}
+},
+{
+"id": "188063b42f09",
+"title": "Arbetslösheten i Turkiet uppgick till 9,3 procent i november (8,3)",
+"url": "https://www.placera.se/telegram/arbetslosheten-i-turkiet-uppgick-till-9-3-procent-i-november-8-3-20261230",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-30T07:00:59Z",
+"seen": "2026-12-30T07:03:43Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {}
+},
+{
+"id": "f38f453a74e9",
+"title": "Årets mest lästa artiklar",
+"url": "https://www.placera.se/nyheter/arets-mest-lasta-artiklar-2026-12-30",
+"source": "Placera",
+"sourceId": "placera",
+"time": "2026-12-30T07:00:00Z",
+"seen": "2026-12-30T07:03:43Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {}
+},
+{
+"id": "f44fa0367b29",
+"title": "Utländska direktinvesteringar i Vietnam ökade med 17,7 procent under 2026",
+"url": "https://www.placera.se/telegram/utlandska-direktinvesteringar-i-vietnam-okade-med-17-7-procent-under-2026-20261230",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-30T06:59:36Z",
+"seen": "2026-12-30T07:03:43Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": 1,
+"effects": {}
+},
 {
 "id": "f3b2c23344ca",
 "title": "Metas AI-chef ber om ursäkt efter läckta uttalanden om AI:s överlägsenhet",
@@ -33,6 +109,20 @@
 "effects": {
 "Meta Platforms": 0
 }
+},
+{
+"id": "5469f3b24672",
+"title": "Börsen idag: Öppning uppåt väntas",
+"url": "https://www.placera.se/telegram/borsen-idag-borsen-idag-oppning-uppat-vantas-20261230",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-30T06:48:00Z",
+"seen": "2026-12-30T07:03:43Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {}
 },
 {
 "id": "bee2d62be88b",
@@ -70,6 +160,20 @@
 "sourceId": "placera-wire",
 "time": "2026-12-30T06:40:24Z",
 "seen": "2026-12-30T06:58:57Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {}
+},
+{
+"id": "cdf0be8402ea",
+"title": "Dataintrång mot storbank – 10 000 kunduppgifter kan ha läckt",
+"url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1ESzM0TFhpOEljY3Y2MlNYZF9KV3hkdDhjNHZIQk1abUx2MTk3Mll5S1VEN2JzTEpSUmlFVElfUGwyQm0tUUI4dmJjbW10TmswNkVxV2x5dkJBd2R3Wm85b2M2QXQzempBSUVBQVZCVldoMGRfUGVBZDhDRm9jZw?oc=5",
+"source": "EFN",
+"sourceId": "gnews-market",
+"time": "2026-12-30T06:38:24Z",
+"seen": "2026-12-30T07:03:43Z",
 "companies": [],
 "kind": "news",
 "cause": "News",
@@ -6712,138 +6816,6 @@
 "cause": "News",
 "effect": 0,
 "effects": {}
-},
-{
-"id": "4a8517c4fdfa",
-"title": "USA utökar utredning av Teslas dörrhandtag till 3,7 miljoner fordon",
-"url": "https://www.placera.se/telegram/tesla-usa-utokar-utredning-av-teslas-dorrhandtag-till-3-7-miljoner-fordon-20261229",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-29T09:51:26Z",
-"seen": "2026-12-29T10:17:48Z",
-"companies": [
-"Tesla"
-],
-"kind": "news",
-"cause": "Legal or probe",
-"effect": -1,
-"effects": {
-"Tesla": -1
-}
-},
-{
-"id": "65b941306171",
-"title": "NÅGOT UPP FÖR HALVLEDARAKTIER OCH FÖRSVARSBOLAG, FLYGBOLAG NED",
-"url": "https://www.placera.se/telegram/europaborser-nagot-upp-for-halvledaraktier-och-forsvarsbolag-flygbolag-ned-20261229",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-29T09:50:36Z",
-"seen": "2026-12-29T10:17:48Z",
-"companies": [
-"Frontline",
-"ASML Holding",
-"Rheinmetall",
-"ASML HOLDING"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Frontline": 0,
-"ASML Holding": 0,
-"Rheinmetall": 0,
-"ASML HOLDING": 0
-}
-},
-{
-"id": "2b8201c3885a",
-"title": "Nvidia's Moat Is Under Assault. But No Matter Who Wins AI, These 3 Cash-Cow Semiconductor Stocks Are Poised to Benefit",
-"url": "https://www.fool.com/investing/2026/12/29/nvidia-s-moat-is-under-assault-but-no-matter-who-wins-ai-these-3-cash-cow-semiconductor-stocks-are-poised-to-benefit/?.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-29T09:50:02Z",
-"seen": "2026-12-29T10:17:48Z",
-"companies": [
-"Nvidia"
-],
-"kind": "news",
-"cause": "News",
-"effect": 1,
-"effects": {
-"Nvidia": 1
-}
-},
-{
-"id": "932c4ca86041",
-"title": "TILLVÄXTTAKT 6-7% RÄCKER FÖR ATT NÅ MÅL ENL VD",
-"url": "https://www.placera.se/telegram/astra-zeneca-tillvaxttakt-6-7-racker-for-att-na-mal-enl-vd-di-20261229",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-29T09:46:56Z",
-"seen": "2026-12-29T10:17:48Z",
-"companies": [
-"AstraZeneca"
-],
-"kind": "news",
-"cause": "Management change",
-"effect": 0,
-"effects": {
-"AstraZeneca": 0
-}
-},
-{
-"id": "2b89d9a419d7",
-"title": "Saab i topp när försvarsaktierna lyfter",
-"url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9yVmlvWDdFQkloZG5PTUhKMF9PR04yakdMWnFxWHp3b1ByLU9WX0p0NDJ6b2x3WHFnaGZiY0FzWVRULTJiVVppcHdzYXY5TnVHTlRJUGkybFdPV1VCbHg0TUJnWHY?oc=5",
-"source": "EFN",
-"sourceId": "gnews-target",
-"time": "2026-12-29T09:41:06Z",
-"seen": "2026-12-29T21:29:56Z",
-"companies": [
-"Saab B"
-],
-"kind": "news",
-"cause": "Share move",
-"effect": 1,
-"effects": {
-"Saab B": 1
-}
-},
-{
-"id": "5f770958b8e4",
-"title": "Synact Pharma blir av med publik blankare",
-"url": "https://www.placera.se/telegram/synact-pharma-synact-pharma-blir-av-med-publik-blankare-20261229",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-29T09:38:12Z",
-"seen": "2026-12-29T09:42:48Z",
-"companies": [
-"Synact Pharma"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Synact Pharma": 0
-}
-},
-{
-"id": "c776a39547e4",
-"title": "Gomero tidigarelägger bokslutskommunikén",
-"url": "https://www.placera.se/telegram/gomero-group-gomero-tidigarelagger-bokslutskommuniken-20261229",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-29T09:36:03Z",
-"seen": "2026-12-29T09:37:17Z",
-"companies": [
-"Gomero"
-],
-"kind": "news",
-"cause": "Quarterly report",
-"effect": 0,
-"effects": {
-"Gomero": 0
-}
 }
 ],
 "ratings": [
@@ -22865,6 +22837,6 @@
 "sell": 0
 }
 },
-"fiAt": "2026-12-30T06:49:06Z",
-"checked": "2026-12-30T06:00:00Z"
+"fiAt": "2026-12-30T07:03:43Z",
+"checked": "2026-12-30T07:00:00Z"
 }
