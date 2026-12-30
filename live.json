@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-30T12:37:51Z",
+"updated": "2026-12-30T12:42:56Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -7,17 +7,53 @@
 "realtid": "ok 10 from https://www.realtid.se/feed/",
 "affarsvarlden": "HTTPError: HTTP Error 404: Not Found (https://www.affarsvarlden.se/rss)",
 "borsvarlden": "HTTPError: HTTP Error 404: Not Found (https://borsvarlden.com/feed.xml)",
-"gnews-ratings": "ok 2 from https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-ratings": "ok 3 from https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-target": "ok 4 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-upgrade": "ok 1 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-cover": "empty https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-market": "ok 29 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
-"yahoo": "ok 19",
-"fi-insiders": "ok 50",
-"fi-shorts": "ok 326"
+"yahoo": "ok 19"
 },
 "news": [
+{
+"id": "9ff0a8607324",
+"title": "Arla lämnar mjölkpriset oförändrat i januari",
+"url": "https://www.placera.se/telegram/arla-lamnar-mjolkpriset-oforandrat-i-januari-20261230",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-30T12:41:51Z",
+"seen": "2026-12-30T12:42:56Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {}
+},
+{
+"id": "ec751806aac8",
+"title": "Cybersäkerhetsaktier stiger i förhandeln i USA",
+"url": "https://www.placera.se/telegram/okta-cybersakerhetsaktier-stiger-i-forhandeln-i-usa-20261230",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-30T12:40:23Z",
+"seen": "2026-12-30T12:42:56Z",
+"companies": [
+"CrowdStrike Holdings",
+"Palo Alto Networks",
+"Fortinet",
+"Okta"
+],
+"kind": "news",
+"cause": "Share move",
+"effect": 1,
+"effects": {
+"CrowdStrike Holdings": 1,
+"Palo Alto Networks": 1,
+"Fortinet": 1,
+"Okta": 1
+}
+},
 {
 "id": "963ceaddfff7",
 "title": "Svenska vattenmagasinen sjönk under förra veckan",
@@ -592,11 +628,15 @@
 "sourceId": "placera-wire",
 "time": "2026-12-30T11:21:55Z",
 "seen": "2026-12-30T11:33:07Z",
-"companies": [],
+"companies": [
+"Byggmästare Anders J Ahlström Holding B"
+],
 "kind": "news",
 "cause": "News",
 "effect": 1,
-"effects": {}
+"effects": {
+"Byggmästare Anders J Ahlström Holding B": 1
+}
 },
 {
 "id": "6232cab47c3e",
@@ -987,6 +1027,7 @@
 "Rheinmetall",
 "ASML HOLDING",
 "SAP",
+"Kering",
 "DAIMLER TRUCK HLDG NA ON",
 "Zalando"
 ],
@@ -1002,6 +1043,7 @@
 "Rheinmetall": 0,
 "ASML HOLDING": 0,
 "SAP": 0,
+"Kering": 0,
 "DAIMLER TRUCK HLDG NA ON": 0,
 "Zalando": 0
 }
@@ -1178,11 +1220,15 @@
 "sourceId": "placera-wire",
 "time": "2026-12-30T09:54:15Z",
 "seen": "2026-12-30T10:10:46Z",
-"companies": [],
+"companies": [
+"Inhalation Sciences"
+],
 "kind": "news",
 "cause": "New order",
 "effect": 1,
-"effects": {}
+"effects": {
+"Inhalation Sciences": 1
+}
 },
 {
 "id": "7a70195cd71c",
@@ -1210,11 +1256,15 @@
 "sourceId": "placera-wire",
 "time": "2026-12-30T09:47:27Z",
 "seen": "2026-12-30T10:05:56Z",
-"companies": [],
+"companies": [
+"Enea"
+],
 "kind": "news",
 "cause": "News",
 "effect": 0,
-"effects": {}
+"effects": {
+"Enea": 0
+}
 },
 {
 "id": "c12bbe5625d9",
@@ -1224,11 +1274,15 @@
 "sourceId": "placera-wire",
 "time": "2026-12-30T09:46:45Z",
 "seen": "2026-12-30T09:51:04Z",
-"companies": [],
+"companies": [
+"Enea"
+],
 "kind": "news",
 "cause": "News",
 "effect": -1,
-"effects": {}
+"effects": {
+"Enea": 0
+}
 },
 {
 "id": "86a129bea011",
@@ -6706,42 +6760,6 @@
 "effect": 0,
 "effects": {
 "Nvidia": 0
-}
-},
-{
-"id": "d78818a8f633",
-"title": "NVIDIA Already Took a $4.5 Billion Hit From China Restrictions. Anyone Investing in the Stock Needs to Watch Jan. 1",
-"url": "https://247wallst.com/investing/2026/12/29/nvidia-already-took-a-4-5-billion-hit-from-china-restrictions-anyone-investing-in-the-stock-needs-to-watch-jan-1/?.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-29T15:51:24Z",
-"seen": "2026-12-29T16:38:46Z",
-"companies": [
-"Nvidia"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Nvidia": 0
-}
-},
-{
-"id": "3abe361f3450",
-"title": "Tesla Is Still “Insanely Expensive” at 182x 2027 Earnings, per Gary Black. So Why Are Bears Turning Bullish?",
-"url": "https://www.tikr.com/blog/tesla-is-still-insanely-expensive-at-182x-2027-earnings-per-gary-black-so-why-are-bears-turning-bullish?ref=yahoofinance&tlnk=yf-261229-r6jmc3mw&.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-29T15:50:55Z",
-"seen": "2026-12-29T16:38:46Z",
-"companies": [
-"Tesla"
-],
-"kind": "news",
-"cause": "Quarterly report",
-"effect": 0,
-"effects": {
-"Tesla": 0
 }
 }
 ],
