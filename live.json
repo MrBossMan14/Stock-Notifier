@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-30T14:47:46Z",
+"updated": "2026-12-30T14:52:35Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -11,11 +11,61 @@
 "gnews-target": "ok 5 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-upgrade": "ok 1 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-cover": "empty https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-market": "ok 31 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-market": "ok 30 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
 "yahoo": "ok 20"
 },
 "news": [
+{
+"id": "7b64e4b2da24",
+"title": "Icelandair utökar Airbus-order med fyra A321XLR",
+"url": "https://www.placera.se/telegram/icelandair-utokar-airbus-order-med-fyra-a321xlr-20261230",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-30T14:50:39Z",
+"seen": "2026-12-30T14:52:35Z",
+"companies": [
+"Airbus"
+],
+"kind": "news",
+"cause": "New order",
+"effect": 1,
+"effects": {
+"Airbus": 1
+}
+},
+{
+"id": "bcbda2dc5c5b",
+"title": "Snap ingår förlikning på 350 miljoner dollar i mål om barns säkerhet",
+"url": "https://www.placera.se/telegram/snap-snap-ingar-forlikning-pa-350-miljoner-dollar-i-mal-om-barns-sakerhet-20261230",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-30T14:50:20Z",
+"seen": "2026-12-30T14:52:35Z",
+"companies": [
+"Snap"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Snap": 0
+}
+},
+{
+"id": "b8ed36dee153",
+"title": "Trump: Ryssland och Ukraina genomför fångutväxling före årsskiftet",
+"url": "https://www.placera.se/telegram/trump-ryssland-och-ukraina-genomfor-fangutvaxling-fore-arsskiftet-20261230",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-30T14:49:08Z",
+"seen": "2026-12-30T14:52:35Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {}
+},
 {
 "id": "b6272b9c8037",
 "title": "Chicago inköpschefsindex lägre än väntat i december",
@@ -330,11 +380,15 @@
 "sourceId": "placera-wire",
 "time": "2026-12-30T13:58:06Z",
 "seen": "2026-12-30T13:59:48Z",
-"companies": [],
+"companies": [
+"Xspray Pharma"
+],
 "kind": "news",
 "cause": "Approval or launch",
 "effect": 1,
-"effects": {}
+"effects": {
+"Xspray Pharma": 1
+}
 },
 {
 "id": "91a689b9370e",
@@ -973,6 +1027,7 @@
 "time": "2026-12-30T12:40:23Z",
 "seen": "2026-12-30T12:42:56Z",
 "companies": [
+"CrowdStrike Holdings",
 "Palo Alto Networks",
 "Fortinet",
 "Okta"
@@ -981,6 +1036,7 @@
 "cause": "Share move",
 "effect": 1,
 "effects": {
+"CrowdStrike Holdings": 1,
 "Palo Alto Networks": 1,
 "Fortinet": 1,
 "Okta": 1
@@ -1236,6 +1292,7 @@
 "Xvivo",
 "New Wave Group",
 "Electrolux B",
+"Munters",
 "SKF B",
 "Elekta B",
 "Intrum",
@@ -1255,6 +1312,7 @@
 "Xvivo": 0,
 "New Wave Group": 0,
 "Electrolux B": 0,
+"Munters": 0,
 "SKF B": 0,
 "Elekta B": 0,
 "Intrum": 0,
@@ -1459,13 +1517,15 @@
 "time": "2026-12-30T11:44:55Z",
 "seen": "2026-12-30T12:02:50Z",
 "companies": [
-"Broadcom"
+"Broadcom",
+"Oracle"
 ],
 "kind": "news",
 "cause": "News",
 "effect": 0,
 "effects": {
-"Broadcom": 0
+"Broadcom": 0,
+"Oracle": 0
 }
 },
 {
@@ -1542,6 +1602,7 @@
 "seen": "2026-12-30T11:33:07Z",
 "companies": [
 "Amazon",
+"CrowdStrike Holdings",
 "Apple",
 "Microsoft",
 "Palantir Technologies"
@@ -1551,6 +1612,7 @@
 "effect": 0,
 "effects": {
 "Amazon": 0,
+"CrowdStrike Holdings": 0,
 "Apple": 0,
 "Microsoft": 0,
 "Palantir Technologies": 0
@@ -1636,11 +1698,15 @@
 "sourceId": "placera-wire",
 "time": "2026-12-30T11:21:55Z",
 "seen": "2026-12-30T11:33:07Z",
-"companies": [],
+"companies": [
+"Byggmästare Anders J Ahlström Holding B"
+],
 "kind": "news",
 "cause": "News",
 "effect": 1,
-"effects": {}
+"effects": {
+"Byggmästare Anders J Ahlström Holding B": 1
+}
 },
 {
 "id": "3a05e97ef75b",
@@ -6605,52 +6671,6 @@
 "Nvidia": 1,
 "Alphabet": 1
 }
-},
-{
-"id": "29d1cf3ab82a",
-"title": "OpenAI Now Leads the AI Race, but Google’s Gemini Is Close Behind at Half the Price per Token",
-"url": "https://www.benzinga.com/markets/prediction-markets/26/12/64490271/micron-sandisk-nand-price-outlook-2?utm_source=yahooFinance&utm_campaign=partner_feed&utm_medium=referral&.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-29T19:30:07Z",
-"seen": "2026-12-29T19:41:44Z",
-"companies": [
-"Alphabet"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Alphabet": 0
-}
-},
-{
-"id": "f89177762c9f",
-"title": "Skydda dig mot AI-ras – aktierna som står emot",
-"url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQNVVDMy1DQng1dkZBclluc3V1MUdVLWhzNEE0WmROeWxUZXlKdE05SkVNOHUxeGhlOFk4a2FCLW5XZGJiQk5TeEFsM3N3OVFHa19zbUxXbF9ILUFsRk9FQzZ1cDU3UW9HUFhtbXc3S1J3Q0FRbWkyZE5HYmRid1ZMRTlnUFBELS05b1luUTJ3REJ2YVY3TF9TdFVB?oc=5",
-"source": "Privata Affärer",
-"sourceId": "gnews-market",
-"time": "2026-12-29T19:30:00Z",
-"seen": "2026-12-30T04:45:22Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {}
-},
-{
-"id": "6bd1bdd260d5",
-"title": "Kina ska subventionera elbilar",
-"url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1rUjZ2UEFKMmxSd0NscE9KeW8xR3B4YmNiZGRTS3U3MHFXNjR3b0VCT2F2Qkp1R1BldW03TWJWdWdHaEp6NjJhNXpQY00zUTdTSTRJTUhTSFM?oc=5",
-"source": "EFN",
-"sourceId": "gnews-target",
-"time": "2026-12-29T19:15:53Z",
-"seen": "2026-12-29T19:41:44Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {}
 }
 ],
 "ratings": [
