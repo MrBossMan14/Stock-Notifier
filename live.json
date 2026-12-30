@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-30T14:57:25Z",
+"updated": "2026-12-30T15:03:09Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -9,15 +9,67 @@
 "borsvarlden": "HTTPError: HTTP Error 404: Not Found (https://borsvarlden.com/feed.xml)",
 "gnews-ratings": "ok 5 from https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-target": "ok 5 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-upgrade": "ok 1 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-upgrade": "HTTPError: HTTP Error 429: Too Many Requests (https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv)",
 "gnews-cover": "empty https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-market": "ok 30 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
-"yahoo": "ok 20",
-"fi-insiders": "ok 50",
-"fi-shorts": "ok 326"
+"yahoo": "ok 20"
 },
 "news": [
+{
+"id": "ab39cf063ade",
+"title": "Anglo American avsätter 100 miljoner dollar i stöd efter utsläpp i Chile",
+"url": "https://www.placera.se/telegram/anglo-american-anglo-american-avsatter-100-miljoner-dollar-i-stod-efter-utslapp-i-chile-20261230",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-30T15:01:39Z",
+"seen": "2026-12-30T15:03:09Z",
+"companies": [
+"Anglo American PLC"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Anglo American PLC": 0
+}
+},
+{
+"id": "39ccc3929f6f",
+"title": "Palo Alto Networks sänks till behåll av StoneX efter kraftig kursuppgång",
+"url": "https://www.placera.se/telegram/palo-alto-networks-palo-alto-networks-sanks-till-behall-av-stonex-efter-kraftig-kursuppgang-20261230",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-30T15:00:19Z",
+"seen": "2026-12-30T15:03:09Z",
+"companies": [
+"Palo Alto Networks"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Palo Alto Networks": 0
+}
+},
+{
+"id": "40a0b67f249e",
+"title": "Fagerhults styrelseordförande köper aktier för 342 000 kronor",
+"url": "https://www.placera.se/telegram/fagerhult-group-fagerhults-styrelseordforande-koper-aktier-for-342-000-kronor-20261230",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-30T14:57:02Z",
+"seen": "2026-12-30T15:03:09Z",
+"companies": [
+"Fagerhult"
+],
+"kind": "news",
+"cause": "Deal or takeover",
+"effect": 0,
+"effects": {
+"Fagerhult": 0
+}
+},
 {
 "id": "7b64e4b2da24",
 "title": "Icelandair utökar Airbus-order med fyra A321XLR",
@@ -81,6 +133,56 @@
 "cause": "News",
 "effect": 0,
 "effects": {}
+},
+{
+"id": "944321dc0cae",
+"title": "CHICAGO INKÖPSCHEFSINDEX SJÖNK TILL 53,9 I DECEMBER",
+"url": "https://www.placera.se/telegram/usa-chicago-inkopschefsindex-sjonk-till-53-9-i-december-20261230",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-30T14:45:33Z",
+"seen": "2026-12-30T15:03:09Z",
+"companies": [],
+"kind": "news",
+"cause": "Share move",
+"effect": -1,
+"effects": {}
+},
+{
+"id": "a9182965dade",
+"title": "Nvidia Is Down 41%. Still Hold It For Heirs?",
+"url": "https://www.trefis.com/stock/nvda/articles/629917/nvidia-is-down-41-still-hold-it-for-heirs/2026-12-30?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-30T14:40:07Z",
+"seen": "2026-12-30T15:03:09Z",
+"companies": [
+"Nvidia"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Nvidia": 0
+}
+},
+{
+"id": "3c8ab956ffa9",
+"title": "Meta Stock Once Turned $500,000 Into $116,000",
+"url": "https://www.trefis.com/stock/meta/articles/640385/owners-of-meta-stock-once-saw-500-000-fall-to-116-000/2026-12-30?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-30T14:35:32Z",
+"seen": "2026-12-30T15:03:09Z",
+"companies": [
+"Meta"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Meta": 0
+}
 },
 {
 "id": "5828f060abe5",
@@ -6574,104 +6676,6 @@
 "effect": 0,
 "effects": {
 "Meta": 0
-}
-},
-{
-"id": "a0846a377d42",
-"title": "‘NVIDIA Is Rigorous About Consistent Pricing,’ Says Elon Musk, Pushing Back on Talk of a SpaceX Discount. NVDA Stock Has Lost 25% This Year",
-"url": "https://247wallst.com/investing/2026/12/29/nvidia-is-rigorous-about-consistent-pricing-says-elon-musk-pushing-back-on-talk-of-a-spacex-discount-nvda-stock-has-lost-25-this-year/?.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-29T19:55:44Z",
-"seen": "2026-12-29T20:11:17Z",
-"companies": [
-"Nvidia"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Nvidia": 0
-}
-},
-{
-"id": "17969b3971cf",
-"title": "Ekonom: Små marginaler väntar hushållen 2027",
-"url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9GcE41eUVfUW1HLUVoYmJFcnFubjA1S1ZHd1VTVXVyN3RQLTM4amFxbUE5a1pHN0JxM04wa2d4SWxKYUgyVDVVajZLMGlTU2lnNmxDYm1hRnNHNFpkUFBKUUtSNGVkWnkzb2c?oc=5",
-"source": "EFN",
-"sourceId": "gnews-market",
-"time": "2026-12-29T19:55:09Z",
-"seen": "2026-12-30T03:53:08Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {}
-},
-{
-"id": "54864ad8fd51",
-"title": "Opinion: A Tesla-SpaceX Combination Would Be “the Best Positioned AI Company, Period,” per Gene Munster. Time to Buy Tesla?",
-"url": "https://www.tikr.com/blog/opinion-a-tesla-spacex-combination-would-be-the-best-positioned-ai-company-period-per-gene-munster-time-to-buy-tesla?ref=yahoofinance&tlnk=yf-261229-v69v2mjc&.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-29T19:44:43Z",
-"seen": "2026-12-29T20:01:36Z",
-"companies": [
-"Tesla"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Tesla": 0
-}
-},
-{
-"id": "05d9515c8ff2",
-"title": "OLJEPRISET VÄNDER NED, METALLER TAPPAR",
-"url": "https://www.placera.se/telegram/ravaror-oljepriset-vander-ned-metaller-tappar-tabell-20261229",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-29T19:42:14Z",
-"seen": "2026-12-29T20:01:36Z",
-"companies": [],
-"kind": "news",
-"cause": "Share move",
-"effect": -1,
-"effects": {}
-},
-{
-"id": "ae873e66fa8b",
-"title": "AI-agenter får tillgång till kreditkortet – men vem betalar om de gör fel?",
-"url": "https://www.realtid.se/bors-finans/ai-agenter-far-tillgang-till-kreditkortet-men-vem-betalar-om-de-gor-fel/",
-"source": "Realtid (Finwire)",
-"sourceId": "realtid",
-"time": "2026-12-29T19:41:00Z",
-"seen": "2026-12-29T19:41:44Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {}
-},
-{
-"id": "960808c416cd",
-"title": "Google, AMD Reportedly Gain Ground On Nvidia As Huang Faces Washington Fallout",
-"url": "https://stocktwits.com/news-articles/markets/equity/google-amd-reportedly-gain-ground-on-nvidia-as-huang-faces-washington-fallout/cNdDcoKRafJ?.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-29T19:38:57Z",
-"seen": "2026-12-29T20:01:36Z",
-"companies": [
-"Nvidia",
-"Alphabet"
-],
-"kind": "news",
-"cause": "News",
-"effect": 1,
-"effects": {
-"Nvidia": 1,
-"Alphabet": 1
 }
 }
 ],
@@ -22795,5 +22799,5 @@
 }
 },
 "fiAt": "2026-12-30T14:57:25Z",
-"checked": "2026-12-30T14:00:00Z"
+"checked": "2026-12-30T15:00:00Z"
 }
