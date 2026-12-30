@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-30T07:57:12Z",
+"updated": "2026-12-30T08:02:15Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -9,15 +9,55 @@
 "borsvarlden": "HTTPError: HTTP Error 404: Not Found (https://borsvarlden.com/feed.xml)",
 "gnews-ratings": "ok 2 from https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-target": "ok 5 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-upgrade": "ok 1 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-upgrade": "HTTPError: HTTP Error 429: Too Many Requests (https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv)",
 "gnews-cover": "empty https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-market": "ok 31 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-market": "ok 30 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
-"yahoo": "ok 18",
-"fi-insiders": "ok 50",
-"fi-shorts": "HTTPError: HTTP Error 404: Not Found"
+"yahoo": "ok 18"
 },
 "news": [
+{
+"id": "62e4a29f9aaf",
+"title": "Detaljhandelsförsäljningen i Spanien sjönk mindre än väntat i årstakt i november",
+"url": "https://www.placera.se/telegram/detaljhandelsforsaljningen-i-spanien-sjonk-mindre-an-vantat-i-arstakt-i-november-20261230",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-30T08:01:03Z",
+"seen": "2026-12-30T08:02:15Z",
+"companies": [],
+"kind": "news",
+"cause": "Share move",
+"effect": -1,
+"effects": {}
+},
+{
+"id": "b223903b7f31",
+"title": "Konsumentpriserna i Spanien ökade mindre än väntat i årstakt i december",
+"url": "https://www.placera.se/telegram/konsumentpriserna-i-spanien-okade-mindre-an-vantat-i-arstakt-i-december-20261230",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-30T08:01:00Z",
+"seen": "2026-12-30T08:02:15Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": 1,
+"effects": {}
+},
+{
+"id": "ae2a039a065e",
+"title": "Svensk Fastighetsförmedling spår bostadsprisuppgång på 2-4 procent 2027",
+"url": "https://www.placera.se/telegram/svensk-fastighetsformedling-spar-bostadsprisuppgang-pa-2-4-procent-2027-20261230",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-30T07:57:02Z",
+"seen": "2026-12-30T08:02:15Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": 1,
+"effects": {}
+},
 {
 "id": "377d9033a72f",
 "title": "Midsummer och forskningscenter når verkningsgrad på 28,75 procent i tandemsolcell",
@@ -6698,56 +6738,6 @@
 "cause": "Share move",
 "effect": -1,
 "effects": {}
-},
-{
-"id": "abb67c10ae7d",
-"title": "MORGONENS OLJEPRISUPPGÅNG MATTATS AV",
-"url": "https://www.placera.se/telegram/ravaror-morgonens-oljeprisuppgang-mattats-av-tabell-20261229",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-29T11:32:44Z",
-"seen": "2026-12-29T12:07:29Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": 1,
-"effects": {}
-},
-{
-"id": "d59da7dfb561",
-"title": "Vestas får beställningar på totalt 358 megawatt",
-"url": "https://www.placera.se/telegram/vestas-wind-systems-vestas-far-bestallningar-pa-totalt-358-megawatt-20261229",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-29T11:26:38Z",
-"seen": "2026-12-29T11:31:32Z",
-"companies": [
-"Vestas"
-],
-"kind": "news",
-"cause": "New order",
-"effect": 1,
-"effects": {
-"Vestas": 1
-}
-},
-{
-"id": "40582e80d5a1",
-"title": "Fjjärde AP-fonden flaggar upp i Thule",
-"url": "https://www.placera.se/telegram/thule-group-fjjarde-ap-fonden-flaggar-upp-i-thule-20261229",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-29T11:21:55Z",
-"seen": "2026-12-29T11:26:41Z",
-"companies": [
-"Thule"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Thule": 0
-}
 }
 ],
 "ratings": [
@@ -23050,5 +23040,5 @@
 }
 },
 "fiAt": "2026-12-30T07:57:12Z",
-"checked": "2026-12-30T07:00:00Z"
+"checked": "2026-12-30T08:00:00Z"
 }
