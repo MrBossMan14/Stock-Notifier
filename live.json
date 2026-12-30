@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-30T07:13:33Z",
+"updated": "2026-12-30T07:18:22Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -11,11 +11,77 @@
 "gnews-target": "ok 5 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-upgrade": "ok 1 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-cover": "empty https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-market": "ok 32 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-market": "ok 31 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
-"yahoo": "ok 17"
+"yahoo": "ok 17",
+"fi-insiders": "ok 50",
+"fi-shorts": "ok 326"
 },
 "news": [
+{
+"id": "6405913afd43",
+"title": "HR-chef i Stillfront gör sitt första insynsköp",
+"url": "https://www.placera.se/telegram/stillfront-group-hr-chef-i-stillfront-gor-sitt-forsta-insynskop-20261230",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-30T07:16:59Z",
+"seen": "2026-12-30T07:18:22Z",
+"companies": [
+"Stillfront"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Stillfront": 0
+}
+},
+{
+"id": "aaac1a8e9be1",
+"title": "Reckitt når förlikning i USA – pausar aktieåterköp",
+"url": "https://www.placera.se/telegram/reckitt-nar-forlikning-i-usa-pausar-aktieaterkop-20261230",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-30T07:15:57Z",
+"seen": "2026-12-30T07:18:22Z",
+"companies": [],
+"kind": "news",
+"cause": "Dividend or buyback",
+"effect": 0,
+"effects": {}
+},
+{
+"id": "b0de4700e69e",
+"title": "Alpcot Holdings styrelseordförande säljer aktier - köper tillbaka via bolag (uppdatering)",
+"url": "https://www.placera.se/telegram/alpcot-alpcot-holdings-styrelseordforande-saljer-aktier-koper-tillbaka-via-bolag-uppdatering-20261230",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-30T07:14:47Z",
+"seen": "2026-12-30T07:18:22Z",
+"companies": [
+"Alpcot Holding"
+],
+"kind": "news",
+"cause": "Deal or takeover",
+"effect": 0,
+"effects": {
+"Alpcot Holding": 0
+}
+},
+{
+"id": "41540ac5e1d2",
+"title": "Fem saker att ha koll på inför börsöppningen",
+"url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8tRW1pem1jUGhKNXk3UmtTTmQtb0tsN2VkYjVtX0lzRXFINzNsUVkwRmplc2pEY1ZwbHpwTXh3RVZQZkVDb1VKYlMtcEs2TVJ5OWdsZzdDeW9URDJGMVV2enUtdmVpNkNLc0EyMXQ0a3pvdjlhaEtYMlhZOGdzcUU?oc=5",
+"source": "DI",
+"sourceId": "gnews-market",
+"time": "2026-12-30T07:13:06Z",
+"seen": "2026-12-30T07:18:22Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {}
+},
 {
 "id": "e67a95fc274e",
 "title": "Årets bästa (och sämsta) aktier 2026",
@@ -77,6 +143,24 @@
 "effects": {}
 },
 {
+"id": "a65ee84902f2",
+"title": "AMZN, VZ, T Lead US Companies’ Debt Ranking — AI Spending Pushes Amazon Past Telecom Giants",
+"url": "https://stocktwits.com/news-articles/markets/equity/amzn-vz-t-lead-us-companies-debt-ranking-ai-spending-amazon-telecom-giants/cNdyA8SRaQG?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-30T07:02:29Z",
+"seen": "2026-12-30T07:18:22Z",
+"companies": [
+"Amazon"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Amazon": 0
+}
+},
+{
 "id": "1a6030d410b0",
 "title": "NCC får order på 150 miljoner för anstaltsutbyggnad",
 "url": "https://www.placera.se/telegram/ncc-ncc-far-order-pa-150-miljoner-for-anstaltsutbyggnad-20261230",
@@ -93,6 +177,20 @@
 "effects": {
 "NCC B": 1
 }
+},
+{
+"id": "7c52bf81e76e",
+"title": "HUSPRISER SJÖNK I DECEMBER JMF NOVEMBER – NATIONWIDE",
+"url": "https://www.placera.se/telegram/storbrit-huspriser-sjonk-i-december-jmf-november-nationwide-20261230",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-30T07:01:40Z",
+"seen": "2026-12-30T07:18:22Z",
+"companies": [],
+"kind": "news",
+"cause": "Share move",
+"effect": -1,
+"effects": {}
 },
 {
 "id": "a4c13148adc3",
@@ -472,6 +570,20 @@
 "sourceId": "placera-wire",
 "time": "2026-12-30T06:16:44Z",
 "seen": "2026-12-30T06:49:06Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {}
+},
+{
+"id": "daf05bbf91ac",
+"title": "Stockholmsbörsen fortsätter uppåt",
+"url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPdVlUYWY4U0Joa1dRbkVxTGx1amtEaFBZdnZ6RmNzY0MtcFRQdlhnTmdZQzY2YlpjUnkzSE5MaXA5Y0Jyc3RnbWxoWUZDb1pJang0T2l5V0xMMTFLamNNWDNTQ1BqbzUwUGtOazVqMWJoRFRfZmtCckFYemYxQmVFUW9GOHNFNnY0eGF1eWc4aW5hT1B1?oc=5",
+"source": "TV4 Nyheterna",
+"sourceId": "gnews-market",
+"time": "2026-12-30T06:11:15Z",
+"seen": "2026-12-30T07:18:22Z",
 "companies": [],
 "kind": "news",
 "cause": "News",
@@ -6670,146 +6782,6 @@
 "effects": {
 "Saniona": 0
 }
-},
-{
-"id": "c0847dc6812c",
-"title": "Nielsen: Mobilanvändningen ökar kraftigt i USA - streaming tar tid från linjär-tv",
-"url": "https://www.placera.se/telegram/the-walt-disney-company-nielsen-mobilanvandningen-okar-kraftigt-i-usa-streaming-tar-tid-fran-linjar-tv-20261229",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-29T10:14:47Z",
-"seen": "2026-12-29T10:17:48Z",
-"companies": [
-"Comcast",
-"Paramount Skydance",
-"Alphabet",
-"Alphabet Pref A",
-"Amazon",
-"Apple",
-"The Walt Disney Company",
-"Netflix",
-"Fox A",
-"Comcast Corp Class A",
-"Alphabet Pref B",
-"Fox"
-],
-"kind": "news",
-"cause": "News",
-"effect": 1,
-"effects": {
-"Comcast": 1,
-"Paramount Skydance": 1,
-"Alphabet": 1,
-"Alphabet Pref A": 1,
-"Amazon": 1,
-"Apple": 1,
-"The Walt Disney Company": 1,
-"Netflix": 1,
-"Fox A": 1,
-"Comcast Corp Class A": 1,
-"Alphabet Pref B": 1,
-"Fox": 1
-}
-},
-{
-"id": "b6b4635d9fb7",
-"title": "KOMMENTERAR GRANSKNING, VIDTAR ÅTGÄRDER VID BEHOV",
-"url": "https://www.placera.se/telegram/hexagon-kommenterar-granskning-vidtar-atgarder-vid-behov-di-20261229",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-29T10:14:18Z",
-"seen": "2026-12-29T10:32:54Z",
-"companies": [
-"Hexagon B"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Hexagon B": 0
-}
-},
-{
-"id": "27ac17bec735",
-"title": "Saniona lämnar in ansökan om klinisk prövning för SAN2668 i EU",
-"url": "https://www.placera.se/telegram/saniona-saniona-lamnar-in-ansokan-om-klinisk-provning-for-san2668-i-eu-20261229",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-29T10:13:58Z",
-"seen": "2026-12-29T10:17:48Z",
-"companies": [
-"Saniona"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Saniona": 0
-}
-},
-{
-"id": "2be02f8bf4ce",
-"title": "Broadcom CEO Hock Tan Delivers Bad News for Nvidia Stock Investors. Is It Time to Sell?",
-"url": "https://www.fool.com/investing/2026/12/29/broadcom-hock-tan-bad-news-nvidia-stock-time-to-sell/?.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-29T10:13:02Z",
-"seen": "2026-12-29T10:28:00Z",
-"companies": [
-"Nvidia"
-],
-"kind": "news",
-"cause": "Management change",
-"effect": 0,
-"effects": {
-"Nvidia": 0
-}
-},
-{
-"id": "b7739477d813",
-"title": "Di: Hexagon svarar på Rysslandsgranskning - 'tar alla uppgifter på allvar'",
-"url": "https://www.placera.se/telegram/hexagon-di-hexagon-svarar-pa-rysslandsgranskning-tar-alla-uppgifter-pa-allvar-20261229",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-29T10:11:06Z",
-"seen": "2026-12-29T10:17:48Z",
-"companies": [
-"Hexagon B"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Hexagon B": 0
-}
-},
-{
-"id": "a9af99c550e5",
-"title": "Tyst myndighet är ett ja – så lockar Italien miljarderna",
-"url": "https://www.realtid.se/bors-finans/makro/tyst-myndighet-ar-ett-ja-sa-lockar-italien-miljarderna/",
-"source": "Realtid (Finwire)",
-"sourceId": "realtid",
-"time": "2026-12-29T10:01:21Z",
-"seen": "2026-12-29T10:17:48Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {}
-},
-{
-"id": "59fda961c2d6",
-"title": "Mest köpta och sålda aktier – vecka 52, 2026",
-"url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQdFJYU1lGU2NlUzVHQmFlLU5IdGwzT0JfUzkwYmI0eDQ0c0Rwb3lEcVZTNXJQaEVfR1pYQVgybTY0eWJpQnJUWklXRXNmMGlnZGZwTlMzaWl3UnhMbTlmTzR6cDdfVmNFTGw2YWYtamNqTnNkQ094NzZMNVFoOFVtX1BGTm1SbmFYdEpsYXlKSHNCMmtpQ1k0?oc=5",
-"source": "Aktiellt",
-"sourceId": "gnews-market",
-"time": "2026-12-29T10:01:19Z",
-"seen": "2026-12-29T10:44:04Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {}
 }
 ],
 "ratings": [
@@ -17836,6 +17808,27 @@
 }
 ],
 "shorts": {
+"Engcon B": {
+"pct": 5.11,
+"date": "2026-12-29",
+"issuer": "engcon AB",
+"prev": 5.01,
+"changed": "2026-12-30"
+},
+"Bufab": {
+"pct": 0.62,
+"date": "2026-12-01",
+"issuer": "Bufab AB (publ)",
+"prev": 0.72,
+"changed": "2026-12-30"
+},
+"Kinnevik B": {
+"pct": 5.94,
+"date": "2026-12-29",
+"issuer": "Kinnevik AB",
+"prev": 5.83,
+"changed": "2026-12-30"
+},
 "Ericsson B": {
 "pct": 2.21,
 "date": "2026-12-29",
@@ -18514,13 +18507,6 @@
 "prev": 1.21,
 "changed": "2026-12-29"
 },
-"Engcon B": {
-"pct": 5.01,
-"date": "2026-12-23",
-"issuer": "engcon AB",
-"prev": 0.4,
-"changed": "2026-12-29"
-},
 "Arjo B": {
 "pct": 0.68,
 "date": "2026-12-07",
@@ -18734,13 +18720,6 @@
 "date": "2026-12-22",
 "issuer": "Holmen Aktiebolag",
 "prev": 2.6,
-"changed": "2026-12-29"
-},
-"Kinnevik B": {
-"pct": 5.83,
-"date": "2026-12-11",
-"issuer": "Kinnevik AB",
-"prev": 1.99,
 "changed": "2026-12-29"
 },
 "Röko": {
@@ -19479,13 +19458,6 @@
 "date": "2026-11-25",
 "issuer": "AAC Clyde Space AB"
 },
-"Bufab": {
-"pct": 0.72,
-"date": "2026-12-01",
-"issuer": "Bufab AB (publ)",
-"prev": 0.36,
-"changed": "2026-12-29"
-},
 "Nordrest": {
 "pct": 0.19,
 "date": "2026-11-30",
@@ -19988,6 +19960,30 @@
 }
 },
 "shortChanges": [
+{
+"id": "2cc9301d7216",
+"name": "Kinnevik B",
+"from": 5.83,
+"to": 5.94,
+"date": "2026-12-29",
+"seen": "2026-12-30T07:18:22Z"
+},
+{
+"id": "99d0824773bf",
+"name": "Bufab",
+"from": 0.72,
+"to": 0.62,
+"date": "2026-12-01",
+"seen": "2026-12-30T07:18:22Z"
+},
+{
+"id": "b55dd9f0859a",
+"name": "Engcon B",
+"from": 5.01,
+"to": 5.11,
+"date": "2026-12-29",
+"seen": "2026-12-30T07:18:22Z"
+},
 {
 "id": "5a122c19dc08",
 "name": "Ericsson B",
@@ -22363,30 +22359,6 @@
 "to": 0.1,
 "date": "2026-01-30",
 "seen": "2026-12-29T04:22:17Z"
-},
-{
-"id": "4e65742c1a51",
-"name": "Cortus Energy",
-"from": 1.18,
-"to": 0.1,
-"date": "2024-06-04",
-"seen": "2026-12-29T04:22:17Z"
-},
-{
-"id": "5fb5388e83f8",
-"name": "Kancera",
-"from": 0.33,
-"to": 0.19,
-"date": "2021-03-03",
-"seen": "2026-12-29T04:22:17Z"
-},
-{
-"id": "db6f9181d72d",
-"name": "Polyplank",
-"from": 0.14,
-"to": 0.2,
-"date": "2024-03-18",
-"seen": "2026-12-29T04:22:17Z"
 }
 ],
 "analystCounts": {
@@ -22831,6 +22803,6 @@
 "sell": 0
 }
 },
-"fiAt": "2026-12-30T07:03:43Z",
+"fiAt": "2026-12-30T07:18:22Z",
 "checked": "2026-12-30T07:00:00Z"
 }
