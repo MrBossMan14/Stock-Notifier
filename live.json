@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-30T08:26:47Z",
+"updated": "2026-12-30T08:48:09Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -11,13 +11,159 @@
 "gnews-target": "ok 5 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-upgrade": "ok 1 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-cover": "empty https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-market": "HTTPError: HTTP Error 429: Too Many Requests (https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv)",
+"gnews-market": "ok 28 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
-"yahoo": "ok 18",
+"yahoo": "ok 19",
 "fi-insiders": "TimeoutError: The read operation timed out",
-"fi-shorts": "ok 326"
+"fi-shorts": "HTTPError: HTTP Error 404: Not Found"
 },
 "news": [
+{
+"id": "2a0925e0c5d7",
+"title": "Indonesien tillbakavisar att det vidareexporterar Nvidia-chip",
+"url": "https://www.placera.se/telegram/nvidia-indonesien-tillbakavisar-att-det-vidareexporterar-nvidia-chip-20261230",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-30T08:46:19Z",
+"seen": "2026-12-30T08:48:09Z",
+"companies": [
+"Nvidia"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Nvidia": 0
+}
+},
+{
+"id": "71e945115f29",
+"title": "Chefsdominansen: Så blev Sandvik Sveriges nya ledarskola",
+"url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE4wR2llazY4cWlCSzk0cllpVDU3SWNGZ3htQWR0aW02QTFOQk5RczFsTC1GSy1UTVpaRF9BbXZMQzhGazFwVHZsRU0ybE90Wkp2T1dxT0ZVV2RYMDdhQV9uMUc0X1dLdU5XdS1iZG1LMDdLNTVOUEJKa2hB?oc=5",
+"source": "EFN",
+"sourceId": "gnews-market",
+"time": "2026-12-30T08:45:12Z",
+"seen": "2026-12-30T08:48:09Z",
+"companies": [
+"Sandvik"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Sandvik": 0
+}
+},
+{
+"id": "c46458d30ec7",
+"title": "Europa viktiga bolag klockan 09.27 - SAP ökar 1,1 procent",
+"url": "https://www.placera.se/telegram/europa-viktiga-bolag-klockan-09-27-sap-okar-1-1-procent-20261230",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-30T08:45:02Z",
+"seen": "2026-12-30T08:48:09Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": 1,
+"effects": {}
+},
+{
+"id": "073fe678d978",
+"title": "Storbritanniens huspriser (Nationwide) sjönk oväntat i årstakt i december (uppdatering)",
+"url": "https://www.placera.se/telegram/storbritanniens-huspriser-nationwide-sjonk-ovantat-i-arstakt-i-december-uppdatering-20261230",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-30T08:42:44Z",
+"seen": "2026-12-30T08:48:09Z",
+"companies": [],
+"kind": "news",
+"cause": "Share move",
+"effect": -1,
+"effects": {}
+},
+{
+"id": "4f6daa4f713b",
+"title": "Börsen stiger på årets sista handelsdag",
+"url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNWVRBZmNEaFdMSFZDTGxRM0R0QnZPNUcyaFFaWDd0SUcyV0lyeUMxUV9qbHdmZU5uQUtHelp3RFE1Z0FEWmFHR21SWi1Yekdwc09KZmdqWDBzeFJ4aWxHUTZtVGpKXzZJTVV4LXp0NEhEcHpFWm5SWUJSaldadHE1QXlB?oc=5",
+"source": "Affärsvärlden",
+"sourceId": "gnews-market",
+"time": "2026-12-30T08:42:20Z",
+"seen": "2026-12-30T08:48:09Z",
+"companies": [],
+"kind": "news",
+"cause": "Share move",
+"effect": 1,
+"effects": {}
+},
+{
+"id": "daefa340573c",
+"title": "Liten uppgång på Stockholmsbörsen, Orrön klättrar",
+"url": "https://www.placera.se/telegram/liten-uppgang-pa-stockholmsborsen-orron-klattrar-20261230",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-30T08:34:56Z",
+"seen": "2026-12-30T08:48:09Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": 1,
+"effects": {}
+},
+{
+"id": "fd6b8d32ad29",
+"title": "Amazon Just Signed Up for 20 Years of Nuclear Power",
+"url": "https://www.fool.com/investing/2026/12/30/amazon-just-signed-up-for-20-years-of-nuclear-power/?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-30T08:33:01Z",
+"seen": "2026-12-30T08:48:09Z",
+"companies": [
+"Amazon"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Amazon": 0
+}
+},
+{
+"id": "23e21bc805d1",
+"title": "Investor årets mest köpta bland Handelsbankens privatsparare",
+"url": "https://www.placera.se/nyheter/investor-arets-mest-kopta-bland-handelsbankens-privatsparare-2026-12-30",
+"source": "Placera",
+"sourceId": "placera",
+"time": "2026-12-30T08:28:58Z",
+"seen": "2026-12-30T08:48:09Z",
+"companies": [
+"Investor B"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Investor B": 0
+}
+},
+{
+"id": "c3a542f1a858",
+"title": "Sivers Semiconductors har fått ny publik blankare",
+"url": "https://www.placera.se/telegram/sivers-semiconductors-sivers-semiconductors-har-fatt-ny-publik-blankare-20261230",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-30T08:27:37Z",
+"seen": "2026-12-30T08:48:09Z",
+"companies": [
+"Sivers Semiconductors"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Sivers Semiconductors": 0
+}
+},
 {
 "id": "1c5b9d55371f",
 "title": "Kinnevik har fått en ny publik blankare",
@@ -58,6 +204,26 @@
 "SK hynix ADR": 0,
 "ASML Holding": 0,
 "ASML HOLDING": 0
+}
+},
+{
+"id": "927aa6dfe4d4",
+"title": "META-CHEF BER OM URSÄKT FÖR UTTALANDE OM AI OCH MÄNNISKOR",
+"url": "https://www.placera.se/telegram/ai-meta-chef-ber-om-ursakt-for-uttalande-om-ai-och-manniskor-20261230",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-30T08:18:29Z",
+"seen": "2026-12-30T08:48:09Z",
+"companies": [
+"Meta",
+"Meta Platforms"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Meta": 0,
+"Meta Platforms": 0
 }
 },
 {
@@ -508,11 +674,15 @@
 "sourceId": "placera-wire",
 "time": "2026-12-30T07:32:21Z",
 "seen": "2026-12-30T07:57:12Z",
-"companies": [],
+"companies": [
+"Scandi Standard"
+],
 "kind": "news",
 "cause": "News",
 "effect": 0,
-"effects": {}
+"effects": {
+"Scandi Standard": 0
+}
 },
 {
 "id": "6058952aabe0",
@@ -774,11 +944,15 @@
 "sourceId": "placera-wire",
 "time": "2026-12-30T07:11:18Z",
 "seen": "2026-12-30T07:57:12Z",
-"companies": [],
+"companies": [
+"Scandinavian Real Heart"
+],
 "kind": "news",
 "cause": "News",
 "effect": 0,
-"effects": {}
+"effects": {
+"Scandinavian Real Heart": 0
+}
 },
 {
 "id": "e67a95fc274e",
@@ -902,11 +1076,15 @@
 "sourceId": "placera-wire",
 "time": "2026-12-30T07:02:09Z",
 "seen": "2026-12-30T07:03:43Z",
-"companies": [],
+"companies": [
+"NCC B"
+],
 "kind": "news",
 "cause": "New order",
 "effect": 1,
-"effects": {}
+"effects": {
+"NCC B": 1
+}
 },
 {
 "id": "7c52bf81e76e",
@@ -1018,11 +1196,15 @@
 "sourceId": "placera-wire",
 "time": "2026-12-30T06:54:28Z",
 "seen": "2026-12-30T07:13:33Z",
-"companies": [],
+"companies": [
+"Cereno Scientific"
+],
 "kind": "news",
 "cause": "News",
 "effect": 0,
-"effects": {}
+"effects": {
+"Cereno Scientific": 0
+}
 },
 {
 "id": "24ff291d0a2b",
@@ -6533,182 +6715,6 @@
 "effect": 0,
 "effects": {
 "Volkswagen": 0
-}
-},
-{
-"id": "d9b908132a10",
-"title": "Pernod Ricard följer utvecklingen på Kuba efter amerikanska attacker",
-"url": "https://www.placera.se/telegram/pernod-ricard-pernod-ricard-foljer-utvecklingen-pa-kuba-efter-amerikanska-attacker-20261229",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-29T12:26:00Z",
-"seen": "2026-12-29T12:27:38Z",
-"companies": [
-"Pernod Ricard"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Pernod Ricard": 0
-}
-},
-{
-"id": "a6bd939295a8",
-"title": "Microsoft Fell By 10% In 3 Months: Wells Fargo Expects 60% Growth From Here",
-"url": "https://247wallst.com/investing/2026/12/29/microsoft-fell-by-10-in-3-months-wells-fargo-expects-60-growth-from-here/?.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-29T12:15:37Z",
-"seen": "2026-12-29T12:32:30Z",
-"companies": [
-"Microsoft"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Microsoft": 0
-}
-},
-{
-"id": "8c42c338d624",
-"title": "Uppgången på börsen tappar fart",
-"url": "https://www.placera.se/nyheter/uppgangen-pa-borsen-tappar-fart-2026-12-29",
-"source": "Placera",
-"sourceId": "placera",
-"time": "2026-12-29T12:12:34Z",
-"seen": "2026-12-29T12:17:28Z",
-"companies": [],
-"kind": "news",
-"cause": "Share move",
-"effect": 0,
-"effects": {}
-},
-{
-"id": "9841887e61ac",
-"title": "Liberty Global säljer majoritetspost i belgiska Wyre",
-"url": "https://www.placera.se/telegram/liberty-global-saljer-majoritetspost-i-belgiska-wyre-20261229",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-29T12:11:33Z",
-"seen": "2026-12-29T12:12:35Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {}
-},
-{
-"id": "403f83220a08",
-"title": "FDA tar upp Samsung Bioepis ansökan om biosimilar till Keytruda för granskning",
-"url": "https://www.placera.se/telegram/merck-co-fda-tar-upp-samsung-bioepis-ansokan-om-biosimilar-till-keytruda-for-granskning-20261229",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-29T12:10:27Z",
-"seen": "2026-12-29T12:12:35Z",
-"companies": [
-"Merck \\u0026 Co"
-],
-"kind": "news",
-"cause": "Approval or launch",
-"effect": 1,
-"effects": {
-"Merck \\u0026 Co": 1
-}
-},
-{
-"id": "b78c9b0760e7",
-"title": "Update: Tesla Faces NHTSA Engineering Probe Over Door Handle Failures Affecting 3.7 Million Vehicles",
-"url": "https://finance.yahoo.com/news/tesla-faces-nhtsa-engineering-probe-120903814.html?.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-29T12:09:03Z",
-"seen": "2026-12-29T12:22:17Z",
-"companies": [
-"Tesla"
-],
-"kind": "news",
-"cause": "Legal or probe",
-"effect": -1,
-"effects": {
-"Tesla": -1
-}
-},
-{
-"id": "e256e2159cf5",
-"title": "Trump's Chip Decision Exposes a Bigger Risk Than Nvidia",
-"url": "https://finance.yahoo.com/technology/articles/trumps-chip-decision-exposes-bigger-120830091.html?.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-29T12:08:30Z",
-"seen": "2026-12-29T12:32:30Z",
-"companies": [
-"Nvidia"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Nvidia": 0
-}
-},
-{
-"id": "c26bacdb031c",
-"title": "Here’s What Happens to Meta and Amazon’s Earnings When Depreciation Catches Up With AI Capex",
-"url": "https://www.tikr.com/blog/heres-what-happens-to-meta-and-amazons-earnings-when-depreciation-catches-up-with-ai-capex?ref=yahoofinance&tlnk=yf-261229-hxw5ww8q&.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-29T12:07:33Z",
-"seen": "2026-12-29T12:32:30Z",
-"companies": [
-"Amazon",
-"Meta"
-],
-"kind": "news",
-"cause": "Quarterly report",
-"effect": 0,
-"effects": {
-"Amazon": 0,
-"Meta": 0
-}
-},
-{
-"id": "dda099b50dae",
-"title": "Polar Capital flaggar upp i Hansa Biopharma",
-"url": "https://www.placera.se/telegram/hansa-biopharma-polar-capital-flaggar-upp-i-hansa-biopharma-20261229",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-29T12:07:17Z",
-"seen": "2026-12-29T12:12:35Z",
-"companies": [
-"Hansa Biopharma"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Hansa Biopharma": 0
-}
-},
-{
-"id": "fa2ba8cc0909",
-"title": "Meta Or Alphabet? Media Fund XLC's Biggest Stock Changed 15 Times Since 2019",
-"url": "https://www.trefis.com/stock/xlc/articles/639512/meta-or-alphabet-media-fund-xlc-s-biggest-stock-changed-15-times-since-2019/2026-12-29?.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-29T12:00:56Z",
-"seen": "2026-12-29T12:27:38Z",
-"companies": [
-"Alphabet",
-"Meta"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Alphabet": 0,
-"Meta": 0
 }
 }
 ],
@@ -23011,6 +23017,6 @@
 "sell": 0
 }
 },
-"fiAt": "2026-12-30T08:26:47Z",
+"fiAt": "2026-12-30T08:48:09Z",
 "checked": "2026-12-30T08:00:00Z"
 }
