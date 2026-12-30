@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-30T05:48:37Z",
+"updated": "2026-12-30T05:53:31Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -11,11 +11,43 @@
 "gnews-target": "ok 5 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-upgrade": "ok 1 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-cover": "empty https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-market": "ok 32 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-market": "ok 31 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
 "yahoo": "ok 18"
 },
 "news": [
+{
+"id": "77ad51bc02a9",
+"title": "Nordiska aktier i Nordamerika - Autoliv steg 0,6 procent",
+"url": "https://www.placera.se/telegram/nordiska-aktier-i-nordamerika-autoliv-steg-0-6-procent-20261230",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-30T05:51:41Z",
+"seen": "2026-12-30T05:53:31Z",
+"companies": [
+"Autoliv SDB"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Autoliv SDB": 0
+}
+},
+{
+"id": "a2d8d795c79e",
+"title": "Börser i översikt - Nasdaq Composite index backade 0,6 procent på tisdagen",
+"url": "https://www.placera.se/telegram/borser-i-oversikt-nasdaq-composite-index-backade-0-6-procent-pa-tisdagen-20261230",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-30T05:50:15Z",
+"seen": "2026-12-30T05:53:31Z",
+"companies": [],
+"kind": "news",
+"cause": "Share move",
+"effect": -1,
+"effects": {}
+},
 {
 "id": "ac85644eaf97",
 "title": "Små nedgångar på Wall Street, S&P 500-index ned 0,3 procent",
@@ -637,6 +669,24 @@
 "cause": "News",
 "effect": 0,
 "effects": {}
+},
+{
+"id": "d488177975b0",
+"title": "Nvidia Chips Were Never the Lever on China, Says Daniel Newman: It's 'a Dutch Company Most Americans Can't Name'",
+"url": "https://finance.yahoo.com/technology/ai/articles/nvidia-chips-were-never-lever-044427931.html?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-30T04:44:27Z",
+"seen": "2026-12-30T05:53:31Z",
+"companies": [
+"Nvidia"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Nvidia": 0
+}
 },
 {
 "id": "df5f0ee1db00",
@@ -6782,58 +6832,6 @@
 "effects": {
 "Munters": 0
 }
-},
-{
-"id": "1453efe430ad",
-"title": "Guldpriset har i allt högre grad följt aktiemarknaden under 2026 – WSJ",
-"url": "https://www.placera.se/telegram/guldpriset-har-i-allt-hogre-grad-foljt-aktiemarknaden-under-2026-wsj-20261229",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-29T08:39:59Z",
-"seen": "2026-12-29T08:42:49Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {}
-},
-{
-"id": "269808e72ce2",
-"title": "MUNTERS STIGER EFTER STORORDER, OMXS30 +0,4%",
-"url": "https://www.placera.se/telegram/borsen-munters-stiger-efter-stororder-omxs30-0-4-20261229",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-29T08:38:14Z",
-"seen": "2026-12-29T08:57:48Z",
-"companies": [
-"Munters",
-"Skanska B",
-"Synact Pharma",
-"Maha Capital"
-],
-"kind": "news",
-"cause": "New order",
-"effect": 1,
-"effects": {
-"Munters": 1,
-"Skanska B": 1,
-"Synact Pharma": 1,
-"Maha Capital": 1
-}
-},
-{
-"id": "f190d42010e6",
-"title": "Kinas premiärminister bjuds inte in att tala inför brittiska parlamentet",
-"url": "https://www.placera.se/telegram/kinas-premiarminister-bjuds-inte-in-att-tala-infor-brittiska-parlamentet-ft-20261229",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-29T08:37:33Z",
-"seen": "2026-12-29T08:42:49Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {}
 }
 ],
 "ratings": [
