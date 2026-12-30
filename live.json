@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-30T17:01:08Z",
+"updated": "2026-12-30T17:06:02Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -7,15 +7,37 @@
 "realtid": "ok 10 from https://www.realtid.se/feed/",
 "affarsvarlden": "HTTPError: HTTP Error 404: Not Found (https://www.affarsvarlden.se/rss)",
 "borsvarlden": "HTTPError: HTTP Error 404: Not Found (https://borsvarlden.com/feed.xml)",
-"gnews-ratings": "ok 5 from https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-target": "HTTPError: HTTP Error 429: Too Many Requests (https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv)",
-"gnews-upgrade": "HTTPError: HTTP Error 429: Too Many Requests (https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv)",
+"gnews-ratings": "HTTPError: HTTP Error 429: Too Many Requests (https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv)",
+"gnews-target": "ok 5 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-upgrade": "ok 3 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-cover": "empty https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-market": "ok 34 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-market": "ok 35 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
-"yahoo": "ok 19"
+"yahoo": "ok 18",
+"fi-insiders": "ok 50",
+"fi-shorts": "ok 326"
 },
 "news": [
+{
+"id": "d2d4ae6cd89b",
+"title": "Svolders substansvärde oförändrat den här veckan - slog index under året",
+"url": "https://www.placera.se/telegram/svolder-svolders-substansvarde-oforandrat-den-har-veckan-slog-index-under-aret-20261230",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-30T17:02:37Z",
+"seen": "2026-12-30T17:06:02Z",
+"companies": [
+"Svolder A",
+"Svolder B"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Svolder A": 0,
+"Svolder B": 0
+}
+},
 {
 "id": "72d6db9d5ef8",
 "title": "Irankriget och AI präglade börsåret 2026 - OMXS30 steg 17,26 procent",
@@ -211,6 +233,24 @@
 "effects": {}
 },
 {
+"id": "7f9ab247d04f",
+"title": "Microsoft Could Cut 111,500 Jobs By 2028. History Says It Won't",
+"url": "https://www.trefis.com/stock/msft/articles/631650/microsoft-could-cut-111-500-jobs-by-2028-history-says-it-won-t/2026-12-30?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-30T16:35:15Z",
+"seen": "2026-12-30T17:06:02Z",
+"companies": [
+"Microsoft"
+],
+"kind": "news",
+"cause": "News",
+"effect": -1,
+"effects": {
+"Microsoft": -1
+}
+},
+{
 "id": "ef0aacb9a1c4",
 "title": "Nvidia vs. AMD: My Prediction Is That a $5,000 Investment in This One Will Be Worth More by Year-End 2027",
 "url": "https://www.fool.com/investing/2026/12/30/nvidia-vs-amd-my-prediction-is-that-a-usd5-000-investment-in-this-stock-will-be-worth-more-by-year-end-2027/?.tsrc=rss",
@@ -378,11 +418,15 @@
 "sourceId": "placera-wire",
 "time": "2026-12-30T16:17:24Z",
 "seen": "2026-12-30T16:36:20Z",
-"companies": [],
+"companies": [
+"Annexin Pharmaceuticals"
+],
 "kind": "news",
 "cause": "Quarterly report",
 "effect": 0,
-"effects": {}
+"effects": {
+"Annexin Pharmaceuticals": 0
+}
 },
 {
 "id": "5c58ef19b4be",
@@ -716,11 +760,15 @@
 "sourceId": "placera-wire",
 "time": "2026-12-30T15:36:16Z",
 "seen": "2026-12-30T15:53:53Z",
-"companies": [],
+"companies": [
+"Kering"
+],
 "kind": "news",
 "cause": "Management change",
 "effect": 0,
-"effects": {}
+"effects": {
+"Kering": 0
+}
 },
 {
 "id": "068b9c933a1c",
@@ -730,11 +778,15 @@
 "sourceId": "placera-wire",
 "time": "2026-12-30T15:35:53Z",
 "seen": "2026-12-30T15:39:08Z",
-"companies": [],
+"companies": [
+"Kering"
+],
 "kind": "news",
 "cause": "Management change",
 "effect": 0,
-"effects": {}
+"effects": {
+"Kering": 0
+}
 },
 {
 "id": "09d8928964f0",
@@ -823,13 +875,15 @@
 "time": "2026-12-30T15:30:04Z",
 "seen": "2026-12-30T15:49:02Z",
 "companies": [
-"Swedbank A"
+"Swedbank A",
+"Sandvik"
 ],
 "kind": "news",
 "cause": "News",
 "effect": 0,
 "effects": {
-"Swedbank A": 0
+"Swedbank A": 0,
+"Sandvik": 0
 }
 },
 {
@@ -896,11 +950,15 @@
 "sourceId": "placera-wire",
 "time": "2026-12-30T15:26:03Z",
 "seen": "2026-12-30T15:44:12Z",
-"companies": [],
+"companies": [
+"Episurf Medical"
+],
 "kind": "news",
 "cause": "Deal or takeover",
 "effect": 0,
-"effects": {}
+"effects": {
+"Episurf Medical": 0
+}
 },
 {
 "id": "23acb605197b",
@@ -1764,11 +1822,15 @@
 "sourceId": "placera-wire",
 "time": "2026-12-30T13:58:06Z",
 "seen": "2026-12-30T13:59:48Z",
-"companies": [],
+"companies": [
+"Xspray Pharma"
+],
 "kind": "news",
 "cause": "Approval or launch",
 "effect": 1,
-"effects": {}
+"effects": {
+"Xspray Pharma": 1
+}
 },
 {
 "id": "91a689b9370e",
@@ -6683,34 +6745,6 @@
 "cause": "News",
 "effect": 1,
 "effects": {}
-},
-{
-"id": "565aeddd6eed",
-"title": "KINAS MILITÄRA FÖRMÅGA ÖKAR ENLIGT PENTAGON",
-"url": "https://www.placera.se/telegram/usa-kinas-militara-formaga-okar-enligt-pentagon-20261230",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-30T04:32:47Z",
-"seen": "2026-12-30T04:50:25Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": 1,
-"effects": {}
-},
-{
-"id": "a80796fc8fae",
-"title": "TRUMP ANTYDER IRAN KAN VARA KÄLLA TILL \"KRAFTFULLA\" KUBANSKA VAPEN",
-"url": "https://www.placera.se/telegram/usa-trump-antyder-iran-kan-vara-kalla-till-kraftfulla-kubanska-vapen-20261230",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-30T04:32:40Z",
-"seen": "2026-12-30T04:50:25Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {}
 }
 ],
 "ratings": [
@@ -8204,6 +8238,46 @@
 }
 ],
 "insiders": [
+{
+"id": "A004E9281",
+"published": "2026-12-30",
+"company": "Qlife AB",
+"person": "Flemming Pedersen",
+"role": "chair",
+"related": false,
+"kind": "Teckning",
+"action": "subscribed for",
+"instrument": "Aktievikt Plus S",
+"type": "Aktie",
+"date": "2026-12-30",
+"volume": 537634.0,
+"price": 0.93,
+"currency": "SEK",
+"amount": 500000,
+"status": "",
+"url": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Rapportsammanst%C3%A4llning/Index/A004E928-1?s%C3%B6kfunktion=Insyn",
+"name": "Qlife"
+},
+{
+"id": "A004E9291",
+"published": "2026-12-30",
+"company": "Qlife AB",
+"person": "Flemming Pedersen",
+"role": "chair",
+"related": false,
+"kind": "Tilldelning",
+"action": "was given",
+"instrument": "Warrant",
+"type": "Warrant",
+"date": "2026-12-30",
+"volume": 268817.0,
+"price": 0.0,
+"currency": "SEK",
+"amount": null,
+"status": "",
+"url": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Rapportsammanst%C3%A4llning/Index/A004E929-1?s%C3%B6kfunktion=Insyn",
+"name": "Qlife"
+},
 {
 "id": "A004E9271",
 "published": "2026-12-30",
@@ -17926,6 +18000,41 @@
 }
 ],
 "shorts": {
+"B3 Consulting": {
+"pct": 0.2,
+"date": "2026-12-29",
+"issuer": "B3 Consulting Group AB (publ)",
+"prev": 0.19,
+"changed": "2026-12-30"
+},
+"Engcon B": {
+"pct": 5.2,
+"date": "2026-12-29",
+"issuer": "engcon AB",
+"prev": 5.21,
+"changed": "2026-12-30"
+},
+"Storytel B": {
+"pct": 2.95,
+"date": "2026-12-28",
+"issuer": "Storytel AB (publ)",
+"prev": 3.13,
+"changed": "2026-12-30"
+},
+"Fasadgruppen": {
+"pct": 1.1,
+"date": "2026-12-29",
+"issuer": "Fasadgruppen Group AB (publ)",
+"prev": 1.11,
+"changed": "2026-12-30"
+},
+"Dynavox": {
+"pct": 6.73,
+"date": "2026-12-29",
+"issuer": "Dynavox Group AB",
+"prev": 6.83,
+"changed": "2026-12-30"
+},
 "Egetis Therapeutics": {
 "pct": 0.19,
 "date": "2026-11-24",
@@ -17952,6 +18061,13 @@
 "date": "2026-12-29",
 "issuer": "Thule Group AB",
 "prev": 4.18,
+"changed": "2026-12-30"
+},
+"Hexagon B": {
+"pct": 2.15,
+"date": "2026-12-29",
+"issuer": "Hexagon Aktiebolag",
+"prev": 2.05,
 "changed": "2026-12-30"
 },
 "Ericsson B": {
@@ -18325,13 +18441,6 @@
 "prev": 3.93,
 "changed": "2026-12-30"
 },
-"Engcon B": {
-"pct": 5.21,
-"date": "2026-12-29",
-"issuer": "engcon AB",
-"prev": 5.2,
-"changed": "2026-12-30"
-},
 "Nobia": {
 "pct": 6.23,
 "date": "2026-12-29",
@@ -18372,13 +18481,6 @@
 "date": "2026-12-22",
 "issuer": "Holmen Aktiebolag",
 "prev": 2.14,
-"changed": "2026-12-30"
-},
-"Hexagon B": {
-"pct": 2.05,
-"date": "2026-12-29",
-"issuer": "Hexagon Aktiebolag",
-"prev": 2.15,
 "changed": "2026-12-30"
 },
 "Indutrade": {
@@ -18668,13 +18770,6 @@
 "prev": 0.21,
 "changed": "2026-12-29"
 },
-"Storytel B": {
-"pct": 3.13,
-"date": "2026-12-28",
-"issuer": "Storytel AB (publ)",
-"prev": 2.95,
-"changed": "2026-12-30"
-},
 "Essity B": {
 "pct": 4.35,
 "date": "2026-12-28",
@@ -18861,13 +18956,6 @@
 "prev": 0.48,
 "changed": "2026-12-29"
 },
-"Dynavox": {
-"pct": 6.83,
-"date": "2026-12-22",
-"issuer": "Dynavox Group AB",
-"prev": 6.73,
-"changed": "2026-12-30"
-},
 "Intea Fastigheter": {
 "pct": 0.39,
 "date": "2026-12-22",
@@ -18996,13 +19084,6 @@
 "date": "2026-12-21",
 "issuer": "Sdiptech AB (publ)",
 "prev": 1.95,
-"changed": "2026-12-29"
-},
-"Fasadgruppen": {
-"pct": 1.11,
-"date": "2026-12-21",
-"issuer": "Fasadgruppen Group AB (publ)",
-"prev": 0.21,
 "changed": "2026-12-29"
 },
 "Saab B": {
@@ -19581,13 +19662,6 @@
 "prev": 0.19,
 "changed": "2026-12-29"
 },
-"B3 Consulting": {
-"pct": 0.19,
-"date": "2026-12-01",
-"issuer": "B3 Consulting Group AB (publ)",
-"prev": 0.2,
-"changed": "2026-12-30"
-},
 "Aac Clyde Space": {
 "pct": 0.2,
 "date": "2026-11-25",
@@ -20088,6 +20162,54 @@
 }
 },
 "shortChanges": [
+{
+"id": "0ba4f5b911de",
+"name": "Hexagon B",
+"from": 2.05,
+"to": 2.15,
+"date": "2026-12-29",
+"seen": "2026-12-30T17:06:02Z"
+},
+{
+"id": "f1a6227d82f8",
+"name": "Dynavox",
+"from": 6.83,
+"to": 6.73,
+"date": "2026-12-29",
+"seen": "2026-12-30T17:06:02Z"
+},
+{
+"id": "06b1c9e23a64",
+"name": "Fasadgruppen",
+"from": 1.11,
+"to": 1.1,
+"date": "2026-12-29",
+"seen": "2026-12-30T17:06:02Z"
+},
+{
+"id": "3d4db64af30b",
+"name": "Storytel B",
+"from": 3.13,
+"to": 2.95,
+"date": "2026-12-28",
+"seen": "2026-12-30T17:06:02Z"
+},
+{
+"id": "771d63ffc0bd",
+"name": "Engcon B",
+"from": 5.21,
+"to": 5.2,
+"date": "2026-12-29",
+"seen": "2026-12-30T17:06:02Z"
+},
+{
+"id": "4b4092570bad",
+"name": "B3 Consulting",
+"from": 0.19,
+"to": 0.2,
+"date": "2026-12-29",
+"seen": "2026-12-30T17:06:02Z"
+},
 {
 "id": "d705f334d86a",
 "name": "Hansa Biopharma",
@@ -22439,54 +22561,6 @@
 "to": 10.02,
 "date": "2026-12-28",
 "seen": "2026-12-29T12:37:21Z"
-},
-{
-"id": "bd7ec4184554",
-"name": "Billerud",
-"from": 2.46,
-"to": 2.56,
-"date": "2026-12-28",
-"seen": "2026-12-29T12:37:21Z"
-},
-{
-"id": "2d327fb89bfe",
-"name": "Nibe Industrier",
-"from": 6.38,
-"to": 6.48,
-"date": "2026-12-28",
-"seen": "2026-12-29T12:37:21Z"
-},
-{
-"id": "c5ceb1742c7b",
-"name": "Skf Vertevo",
-"from": 2.27,
-"to": 2.32,
-"date": "2026-12-28",
-"seen": "2026-12-29T12:37:21Z"
-},
-{
-"id": "45d0df02122b",
-"name": "Bonava",
-"from": 1.96,
-"to": 1.97,
-"date": "2026-12-28",
-"seen": "2026-12-29T12:37:21Z"
-},
-{
-"id": "09cb5eb9883d",
-"name": "Cantargia",
-"from": 1.76,
-"to": 1.85,
-"date": "2026-12-28",
-"seen": "2026-12-29T12:37:21Z"
-},
-{
-"id": "cb562acd8256",
-"name": "Powercell Sweden",
-"from": 4.13,
-"to": 4.23,
-"date": "2026-12-28",
-"seen": "2026-12-29T12:37:21Z"
 }
 ],
 "analystCounts": {
@@ -22856,6 +22930,6 @@
 "sell": 0
 }
 },
-"fiAt": "2026-12-30T16:51:10Z",
+"fiAt": "2026-12-30T17:06:02Z",
 "checked": "2026-12-30T17:00:00Z"
 }
