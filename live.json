@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-30T09:55:53Z",
+"updated": "2026-12-30T10:01:05Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -10,14 +10,44 @@
 "gnews-ratings": "ok 2 from https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-target": "ok 5 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-upgrade": "ok 1 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-cover": "empty https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-market": "ok 27 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-cover": "HTTPError: HTTP Error 429: Too Many Requests (https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv)",
+"gnews-market": "ok 29 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
-"yahoo": "ok 19",
-"fi-insiders": "TimeoutError: The read operation timed out",
-"fi-shorts": "ok 326"
+"yahoo": "ok 19"
 },
 "news": [
+{
+"id": "dcde5da182dd",
+"title": "Makroveckan 4–8 januari – USA:s jobbrapport och svensk inflation i fokus",
+"url": "https://www.placera.se/telegram/makroveckan-4-8-januari-usa-s-jobbrapport-och-svensk-inflation-i-fokus-20261230",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-30T09:58:36Z",
+"seen": "2026-12-30T10:01:05Z",
+"companies": [],
+"kind": "news",
+"cause": "Quarterly report",
+"effect": 0,
+"effects": {}
+},
+{
+"id": "ddc1849296c5",
+"title": "Inhalation Sciences får serviceordrar på 725 000 kronor",
+"url": "https://www.placera.se/telegram/inhalation-sciences-sweden-inhalation-sciences-far-serviceordrar-pa-725-000-kronor-20261230",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-30T09:55:20Z",
+"seen": "2026-12-30T10:01:05Z",
+"companies": [
+"Inhalation Sciences"
+],
+"kind": "news",
+"cause": "New order",
+"effect": 1,
+"effects": {
+"Inhalation Sciences": 1
+}
+},
 {
 "id": "cb5b09f8b4f0",
 "title": "Antalet börsintroduktioner i London tangerar lägsta nivån på över 30 år",
@@ -483,6 +513,20 @@
 "effects": {
 "Munters": 1
 }
+},
+{
+"id": "9d7a1b310e6c",
+"title": "Därför ska börsen falla 2027",
+"url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1rQVhRM2c1ZWFVOUJLNU5fd1JSM2tXLXRVdGUyR19fM0RzTXR2c3pSd2Z1M05vM2p0NDhFM1NmcVVYSnZfVy14dmlzbk5mTmVzdHFnMnlnZEZhcFdCdXZ0M1ZCMlo?oc=5",
+"source": "DI",
+"sourceId": "gnews-market",
+"time": "2026-12-30T08:46:52Z",
+"seen": "2026-12-30T10:01:05Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {}
 },
 {
 "id": "2a0925e0c5d7",
@@ -1158,6 +1202,20 @@
 "kind": "news",
 "cause": "News",
 "effect": -1,
+"effects": {}
+},
+{
+"id": "076ba2e78ca5",
+"title": "Stockholm mot starkt avslut på året – och åttonde raka plusd",
+"url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQNDdmSHFJUHQ5OENSMU9NQ1c2SkwzaGZUZjV3MmVTV29OX2pvOGNWZnA0RjY5ZEYtd3FGbVlhS05NUzYyNklGeE13aGw2c1o5WHhpSEQ5Z2hObEdrcWpBOUJRR0xJZ1dzTWY3XzExbEJ1VHBfOVE4engyckp2MDF0MjN0UDlEX1AteEVlSXdSdVdLeVhDTW91NFpNMFZUNVdNbnc?oc=5",
+"source": "TradeVenue",
+"sourceId": "gnews-market",
+"time": "2026-12-30T07:37:02Z",
+"seen": "2026-12-30T10:01:05Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": 0,
 "effects": {}
 },
 {
@@ -6361,6 +6419,20 @@
 "effects": {}
 },
 {
+"id": "50e1ba9a3437",
+"title": "Småsurt på Wall Street – svagt upp i Stockholm",
+"url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNR2YtWGhQU0VHNElYci1FdERWLVd5QjdOQmcwQmZxMFpRUGtucmVpa2xKX3dzVWxkWFRvb241OERoT3ItQmQ1NlVrcGpoOHF4V3gzbjFMbTZqNXhqQmdLUnAwT2dCdEdTR1JVZ1VmTFR0UnBDV2RhZVlMY2p1Y2h6MnU4VEdtSmhKRTBBMjE0cTM?oc=5",
+"source": "Västerbotten | Folkbladet",
+"sourceId": "gnews-market",
+"time": "2026-12-29T14:14:34Z",
+"seen": "2026-12-30T10:01:05Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": -1,
+"effects": {}
+},
+{
 "id": "c43628678f0b",
 "title": "Tesla, SpaceX Will Likely ‘Come Back To The Table’ Within 3 To 6 Months, Says ARK’s Chief Futurist",
 "url": "https://stocktwits.com/news-articles/markets/equity/tesla-spacex-will-likely-come-back-to-the-table-within-3-to-6-months-says-ark-s-chief-futurist/cNdwH6NRaOA?.tsrc=rss",
@@ -6642,82 +6714,6 @@
 "kind": "news",
 "cause": "News",
 "effect": 0,
-"effects": {}
-},
-{
-"id": "b53b44bda7af",
-"title": "PM I FOKUS ONSDAG 30 DECEMBER",
-"url": "https://www.placera.se/telegram/pm-i-fokus-onsdag-30-december-20261229",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-29T13:46:18Z",
-"seen": "2026-12-29T14:02:11Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {}
-},
-{
-"id": "903c051dccd7",
-"title": "Mestadels nedåt bland basmetaller - kopparpriset sjunker 0,7 procent",
-"url": "https://www.placera.se/telegram/mestadels-nedat-bland-basmetaller-kopparpriset-sjunker-0-7-procent-20261229",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-29T13:45:20Z",
-"seen": "2026-12-29T13:46:10Z",
-"companies": [],
-"kind": "news",
-"cause": "Share move",
-"effect": -1,
-"effects": {}
-},
-{
-"id": "38b1e3e983f3",
-"title": "Samtliga aktieägande styrelseledamöter i Shelly Group har accepterat Schneider Electrics bud",
-"url": "https://www.placera.se/telegram/shelly-samtliga-aktieagande-styrelseledamoter-i-shelly-group-har-accepterat-schneider-electrics-bud-20261229",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-29T13:41:49Z",
-"seen": "2026-12-29T13:46:10Z",
-"companies": [
-"Shelly Group",
-"Schneider Electric"
-],
-"kind": "news",
-"cause": "Deal or takeover",
-"effect": 0,
-"effects": {
-"Shelly Group": 0,
-"Schneider Electric": 0
-}
-},
-{
-"id": "2a0af08a9cb6",
-"title": "mResell: Dags att lyfta luren?",
-"url": "https://www.placera.se/analys/mresell-dags-att-lyfta-luren-2026-12-29",
-"source": "Placera",
-"sourceId": "placera",
-"time": "2026-12-29T13:40:26Z",
-"seen": "2026-12-29T13:41:21Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {}
-},
-{
-"id": "b663714e8efc",
-"title": "Börsterminer pekar svagt nedåt inför Wall Streets öppning",
-"url": "https://www.placera.se/telegram/borsterminer-pekar-svagt-nedat-infor-wall-streets-oppning-20261229",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-29T13:34:15Z",
-"seen": "2026-12-29T13:36:31Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": -1,
 "effects": {}
 }
 ],
@@ -23083,5 +23079,5 @@
 }
 },
 "fiAt": "2026-12-30T09:55:53Z",
-"checked": "2026-12-30T09:00:00Z"
+"checked": "2026-12-30T10:00:00Z"
 }
