@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-30T15:44:12Z",
+"updated": "2026-12-30T15:49:02Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -9,13 +9,31 @@
 "borsvarlden": "HTTPError: HTTP Error 404: Not Found (https://borsvarlden.com/feed.xml)",
 "gnews-ratings": "ok 5 from https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-target": "ok 5 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-upgrade": "ok 3 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-upgrade": "HTTPError: HTTP Error 429: Too Many Requests (https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv)",
 "gnews-cover": "empty https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-market": "ok 30 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
 "yahoo": "ok 20"
 },
 "news": [
+{
+"id": "1854eb166b1c",
+"title": "AQR Capital Management inte längre publik blankare i SSAB",
+"url": "https://www.placera.se/telegram/ssab-aqr-capital-management-inte-langre-publik-blankare-i-ssab-20261230",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-30T15:46:57Z",
+"seen": "2026-12-30T15:49:02Z",
+"companies": [
+"SSAB B"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"SSAB B": 0
+}
+},
 {
 "id": "f3e1efcf7c9a",
 "title": "USA viktiga bolag klockan 16.18 - Abbott Laboratories stiger 4,4 procent",
@@ -145,6 +163,20 @@
 }
 },
 {
+"id": "a0af7c0edaad",
+"title": "RÅOLJELAGER STEG MED 5,0 MLN FAT FÖRRA VECKAN – DOE",
+"url": "https://www.placera.se/telegram/olja-raoljelager-steg-med-5-0-mln-fat-forra-veckan-doe-20261230",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-30T15:32:16Z",
+"seen": "2026-12-30T15:49:02Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {}
+},
+{
 "id": "7fdc768e42f2",
 "title": "Amerikanska propanlager sjönk till 85,8 miljoner fat i förra veckan",
 "url": "https://www.placera.se/telegram/amerikanska-propanlager-sjonk-till-85-8-miljoner-fat-i-forra-veckan-20261230",
@@ -171,6 +203,26 @@
 "cause": "News",
 "effect": 1,
 "effects": {}
+},
+{
+"id": "2c5835088b81",
+"title": "SWEDBANK ROBUR MINSKAT UNDER 5% AV KAPITALET",
+"url": "https://www.placera.se/telegram/sandvik-swedbank-robur-minskat-under-5-av-kapitalet-20261230",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-30T15:30:04Z",
+"seen": "2026-12-30T15:49:02Z",
+"companies": [
+"Swedbank A",
+"Sandvik"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Swedbank A": 0,
+"Sandvik": 0
+}
 },
 {
 "id": "a386339641ac",
@@ -226,6 +278,26 @@
 "effect": 0,
 "effects": {
 "Episurf Medical": 0
+}
+},
+{
+"id": "23acb605197b",
+"title": "Google's AI Chip Production Could Catch Nvidia's Next Year",
+"url": "https://finance.yahoo.com/technology/ai/articles/googles-ai-chip-production-could-152521834.html?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-30T15:25:21Z",
+"seen": "2026-12-30T15:49:02Z",
+"companies": [
+"Nvidia",
+"Alphabet"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Nvidia": 0,
+"Alphabet": 0
 }
 },
 {
@@ -6597,74 +6669,6 @@
 "cause": "News",
 "effect": 0,
 "effects": {}
-},
-{
-"id": "1292c4590307",
-"title": "Lyx-vd:ns ord om Guccis storkunder: ”Mjölkar dem som kor”",
-"url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1qWHNzQmpOaWs1S3pYeDd2MkliaHMyZ2RJUDlRclV5TXZXWll1M3ZUaGVEa3V1aU1veVQtNGVoYldDaHRwdlRrQW9zX21ieGJlWlN3RXZVT0VLcXRrb0czMXVWSGU5ckpKeFhRQ005cE13VmF4MF9fbA?oc=5",
-"source": "EFN",
-"sourceId": "gnews-market",
-"time": "2026-12-29T21:57:41Z",
-"seen": "2026-12-29T21:59:58Z",
-"companies": [],
-"kind": "news",
-"cause": "Management change",
-"effect": 0,
-"effects": {}
-},
-{
-"id": "972dd9f3abc6",
-"title": "Update: US Equities Fall for Second Day as Alphabet Slides After Google Cyberattack",
-"url": "https://finance.yahoo.com/markets/stocks/articles/us-equities-fall-second-day-215506467.html?.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-29T21:55:06Z",
-"seen": "2026-12-29T22:14:55Z",
-"companies": [
-"Alphabet"
-],
-"kind": "news",
-"cause": "Share move",
-"effect": -1,
-"effects": {
-"Alphabet": -1
-}
-},
-{
-"id": "3eb895e5b374",
-"title": "Opinion: Renting Chips Is “Actually Positive for the Nvidia Model,” per Dan Ives. CoreWeave Holders Should Hope He’s Wrong",
-"url": "https://www.tikr.com/blog/opinion-renting-chips-is-actually-positive-for-the-nvidia-model-per-dan-ives-coreweave-holders-should-hope-hes-wrong?ref=yahoofinance&tlnk=yf-261229-9qj73grj&.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-29T21:54:11Z",
-"seen": "2026-12-29T22:58:53Z",
-"companies": [
-"Nvidia"
-],
-"kind": "news",
-"cause": "News",
-"effect": 1,
-"effects": {
-"Nvidia": 1
-}
-},
-{
-"id": "b4e1a3a7dd0f",
-"title": "BESLUTAT OM FÖRETRÄDESEMISSION PÅ CA 202 MLN KR, TAR BRYGGLÅN",
-"url": "https://www.placera.se/telegram/cereno-scientific-beslutat-om-foretradesemission-pa-ca-202-mln-kr-tar-brygglan-20261229",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-29T21:52:46Z",
-"seen": "2026-12-29T22:10:01Z",
-"companies": [
-"Cereno Scientific"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Cereno Scientific": 0
-}
 }
 ],
 "ratings": [
