@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-30T11:02:48Z",
+"updated": "2026-12-30T11:07:39Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -11,11 +11,31 @@
 "gnews-target": "ok 5 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-upgrade": "ok 1 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-cover": "empty https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-market": "ok 29 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-market": "ok 28 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
-"yahoo": "ok 19"
+"yahoo": "ok 20",
+"fi-insiders": "TimeoutError: The read operation timed out",
+"fi-shorts": "ok 326"
 },
 "news": [
+{
+"id": "1265405c9306",
+"title": "Stockholm Treasury tecknar slutligt avtal om förvärv av Aralyth",
+"url": "https://www.placera.se/telegram/stockholm-treasury-stockholm-treasury-tecknar-slutligt-avtal-om-forvarv-av-aralyth-20261230",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-30T11:02:21Z",
+"seen": "2026-12-30T11:07:39Z",
+"companies": [
+"Bodyflight"
+],
+"kind": "news",
+"cause": "New order",
+"effect": 1,
+"effects": {
+"Bodyflight": 1
+}
+},
 {
 "id": "9bb5df3887e4",
 "title": "Lyxjättens VD: Kunderna är sjuka – vi mjölkar dem som kor",
@@ -117,6 +137,24 @@
 "cause": "News",
 "effect": 0,
 "effects": {}
+},
+{
+"id": "4f9921202d20",
+"title": "4 Berkshire Hathaway Dividend Stocks to Buy That Yield 2% to 4%",
+"url": "https://www.fool.com/investing/2026/12/30/4-berkshire-hathaway-dividend-stocks-to-buy-that-yield-2-to-4/?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-30T10:50:02Z",
+"seen": "2026-12-30T11:07:39Z",
+"companies": [
+"Berkshire Hathaway B"
+],
+"kind": "news",
+"cause": "Dividend or buyback",
+"effect": 0,
+"effects": {
+"Berkshire Hathaway B": 0
+}
 },
 {
 "id": "5caa3cad2d1d",
@@ -6701,42 +6739,6 @@
 "cause": "News",
 "effect": 0,
 "effects": {}
-},
-{
-"id": "ed507a83e6b7",
-"title": "Google says hacker stole code from two Gemini AI models",
-"url": "https://finance.yahoo.com/technology/article/google-says-hacker-stole-code-from-two-gemini-ai-models-143905984.html?.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-29T14:39:05Z",
-"seen": "2026-12-29T14:39:34Z",
-"companies": [
-"Alphabet"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Alphabet": 0
-}
-},
-{
-"id": "c7c768b76ed0",
-"title": "Google says hacker stole code from 2 Gemini AI models",
-"url": "https://finance.yahoo.com/technology/article/google-says-hacker-stole-code-from-2-gemini-ai-models-144350942.html?.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-29T14:39:05Z",
-"seen": "2026-12-29T14:49:40Z",
-"companies": [
-"Alphabet"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Alphabet": 0
-}
 }
 ],
 "ratings": [
@@ -18123,11 +18125,46 @@
 }
 ],
 "shorts": {
+"Hexatronic": {
+"pct": 6.99,
+"date": "2026-12-22",
+"issuer": "Hexatronic Group AB",
+"prev": 7.11,
+"changed": "2026-12-30"
+},
+"Hexagon B": {
+"pct": 2.05,
+"date": "2026-12-29",
+"issuer": "Hexagon Aktiebolag",
+"prev": 1.95,
+"changed": "2026-12-30"
+},
 "Indutrade": {
 "pct": 1.6,
 "date": "2026-12-14",
 "issuer": "Indutrade Aktiebolag",
 "prev": 1.7,
+"changed": "2026-12-30"
+},
+"Stillfront": {
+"pct": 2.73,
+"date": "2026-12-29",
+"issuer": "Stillfront Group AB (publ)",
+"prev": 2.63,
+"changed": "2026-12-30"
+},
+"Munters": {
+"pct": 7.66,
+"date": "2026-12-29",
+"issuer": "Munters Group AB",
+"prev": 7.82,
+"changed": "2026-12-30"
+},
+"SBB B": {
+"pct": 13.39,
+"date": "2026-12-29",
+"issuer": "Samhällsbyggnadsbolaget i Norden AB",
+"prev": 13.5,
 "changed": "2026-12-30"
 },
 "Castellum": {
@@ -18149,6 +18186,13 @@
 "date": "2026-12-28",
 "issuer": "JM AB",
 "prev": 12.03,
+"changed": "2026-12-30"
+},
+"Rvrc": {
+"pct": 3.04,
+"date": "2026-12-29",
+"issuer": "RVRC Group AB",
+"prev": 3.02,
 "changed": "2026-12-30"
 },
 "Beijer Ref B": {
@@ -18186,18 +18230,18 @@
 "prev": 0.9,
 "changed": "2026-12-30"
 },
-"Munters": {
-"pct": 7.82,
-"date": "2026-12-29",
-"issuer": "Munters Group AB",
-"prev": 7.78,
-"changed": "2026-12-30"
-},
 "SCA B": {
 "pct": 8.5,
 "date": "2026-12-29",
 "issuer": "Svenska Cellulosa Aktiebolaget SCA",
 "prev": 8.43,
+"changed": "2026-12-30"
+},
+"Invisio": {
+"pct": 6.44,
+"date": "2026-12-29",
+"issuer": "INVISIO AB",
+"prev": 6.43,
 "changed": "2026-12-30"
 },
 "AAK": {
@@ -18219,6 +18263,27 @@
 "date": "2026-12-28",
 "issuer": "Hansa Biopharma AB",
 "prev": 5.09,
+"changed": "2026-12-30"
+},
+"Engcon B": {
+"pct": 5.11,
+"date": "2026-12-29",
+"issuer": "engcon AB",
+"prev": 5.01,
+"changed": "2026-12-30"
+},
+"Bufab": {
+"pct": 0.62,
+"date": "2026-12-01",
+"issuer": "Bufab AB (publ)",
+"prev": 0.72,
+"changed": "2026-12-30"
+},
+"Kinnevik B": {
+"pct": 5.94,
+"date": "2026-12-29",
+"issuer": "Kinnevik AB",
+"prev": 5.83,
 "changed": "2026-12-30"
 },
 "Vicore Pharma": {
@@ -18431,13 +18496,6 @@
 "prev": 0.55,
 "changed": "2026-12-29"
 },
-"Hexagon B": {
-"pct": 1.95,
-"date": "2026-12-28",
-"issuer": "Hexagon Aktiebolag",
-"prev": 2.13,
-"changed": "2026-12-29"
-},
 "Addtech B": {
 "pct": 2.39,
 "date": "2026-12-22",
@@ -18499,13 +18557,6 @@
 "date": "2026-12-16",
 "issuer": "VNV Global AB (publ)",
 "prev": 0.59,
-"changed": "2026-12-29"
-},
-"Invisio": {
-"pct": 6.43,
-"date": "2026-12-28",
-"issuer": "INVISIO AB",
-"prev": 6.41,
 "changed": "2026-12-29"
 },
 "Elekta B": {
@@ -18641,13 +18692,6 @@
 "prev": 1.95,
 "changed": "2026-12-29"
 },
-"SBB B": {
-"pct": 13.5,
-"date": "2026-12-28",
-"issuer": "Samhällsbyggnadsbolaget i Norden AB",
-"prev": 13.61,
-"changed": "2026-12-29"
-},
 "Essity B": {
 "pct": 4.35,
 "date": "2026-12-28",
@@ -18731,13 +18775,6 @@
 "date": "2026-12-23",
 "issuer": "Boozt AB",
 "prev": 3.03,
-"changed": "2026-12-29"
-},
-"Stillfront": {
-"pct": 2.63,
-"date": "2026-12-23",
-"issuer": "Stillfront Group AB (publ)",
-"prev": 2.6,
 "changed": "2026-12-29"
 },
 "Zinzino": {
@@ -18836,26 +18873,12 @@
 "prev": 0.9,
 "changed": "2026-12-29"
 },
-"Rvrc": {
-"pct": 3.02,
-"date": "2026-12-23",
-"issuer": "RVRC Group AB",
-"prev": 0.57,
-"changed": "2026-12-29"
-},
 "Inwido": {
 "pct": 1.38,
 "date": "2026-12-23",
 "issuer": "Inwido AB (publ)",
 "prev": 1.21,
 "changed": "2026-12-29"
-},
-"Engcon B": {
-"pct": 5.01,
-"date": "2026-12-23",
-"issuer": "engcon AB",
-"prev": 5.11,
-"changed": "2026-12-30"
 },
 "Asker Healthcare": {
 "pct": 3.93,
@@ -18918,13 +18941,6 @@
 "pct": 6.83,
 "date": "2026-12-22",
 "issuer": "Dynavox Group AB"
-},
-"Hexatronic": {
-"pct": 7.11,
-"date": "2026-12-22",
-"issuer": "Hexatronic Group AB",
-"prev": 10.79,
-"changed": "2026-12-29"
 },
 "Raysearch Laboratories": {
 "pct": 6.66,
@@ -19050,13 +19066,6 @@
 "issuer": "Holmen Aktiebolag",
 "prev": 2.6,
 "changed": "2026-12-29"
-},
-"Kinnevik B": {
-"pct": 5.83,
-"date": "2026-12-11",
-"issuer": "Kinnevik AB",
-"prev": 5.94,
-"changed": "2026-12-30"
 },
 "Röko": {
 "pct": 3.71,
@@ -19768,13 +19777,6 @@
 "date": "2026-11-25",
 "issuer": "AAC Clyde Space AB"
 },
-"Bufab": {
-"pct": 0.72,
-"date": "2026-12-01",
-"issuer": "Bufab AB (publ)",
-"prev": 0.62,
-"changed": "2026-12-30"
-},
 "Nordrest": {
 "pct": 0.19,
 "date": "2026-11-30",
@@ -20277,6 +20279,86 @@
 }
 },
 "shortChanges": [
+{
+"id": "2cc9301d7216",
+"name": "Kinnevik B",
+"from": 5.83,
+"to": 5.94,
+"date": "2026-12-29",
+"seen": "2026-12-30T11:07:39Z"
+},
+{
+"id": "99d0824773bf",
+"name": "Bufab",
+"from": 0.72,
+"to": 0.62,
+"date": "2026-12-01",
+"seen": "2026-12-30T11:07:39Z"
+},
+{
+"id": "b55dd9f0859a",
+"name": "Engcon B",
+"from": 5.01,
+"to": 5.11,
+"date": "2026-12-29",
+"seen": "2026-12-30T11:07:39Z"
+},
+{
+"id": "2332b4b93e68",
+"name": "Invisio",
+"from": 6.43,
+"to": 6.44,
+"date": "2026-12-29",
+"seen": "2026-12-30T11:07:39Z"
+},
+{
+"id": "12d1aba76029",
+"name": "Rvrc",
+"from": 3.02,
+"to": 3.04,
+"date": "2026-12-29",
+"seen": "2026-12-30T11:07:39Z"
+},
+{
+"id": "bf512831d161",
+"name": "SBB B",
+"from": 13.5,
+"to": 13.39,
+"date": "2026-12-29",
+"seen": "2026-12-30T11:07:39Z"
+},
+{
+"id": "410db5e00157",
+"name": "Munters",
+"from": 7.82,
+"to": 7.66,
+"date": "2026-12-29",
+"seen": "2026-12-30T11:07:39Z"
+},
+{
+"id": "d521fe184f11",
+"name": "Stillfront",
+"from": 2.63,
+"to": 2.73,
+"date": "2026-12-29",
+"seen": "2026-12-30T11:07:39Z"
+},
+{
+"id": "c7614dd090a9",
+"name": "Hexagon B",
+"from": 1.95,
+"to": 2.05,
+"date": "2026-12-29",
+"seen": "2026-12-30T11:07:39Z"
+},
+{
+"id": "b83b0be564fc",
+"name": "Hexatronic",
+"from": 7.11,
+"to": 6.99,
+"date": "2026-12-22",
+"seen": "2026-12-30T11:07:39Z"
+},
 {
 "id": "1a588b0514d0",
 "name": "Bufab",
@@ -22596,86 +22678,6 @@
 "to": 12.31,
 "date": "2026-12-28",
 "seen": "2026-12-29T08:42:49Z"
-},
-{
-"id": "f42bbf75251e",
-"name": "Billerud",
-"from": 2.36,
-"to": 2.46,
-"date": "2026-12-28",
-"seen": "2026-12-29T08:42:49Z"
-},
-{
-"id": "38f58f9e1efc",
-"name": "Nibe Industrier",
-"from": 6.39,
-"to": 6.38,
-"date": "2026-12-28",
-"seen": "2026-12-29T08:42:49Z"
-},
-{
-"id": "2112c4211400",
-"name": "Note",
-"from": 4.4,
-"to": 4.51,
-"date": "2026-12-28",
-"seen": "2026-12-29T08:27:31Z"
-},
-{
-"id": "cf2af9d6da62",
-"name": "Cibus Real Estate",
-"from": 12.31,
-"to": 12.4,
-"date": "2026-12-28",
-"seen": "2026-12-29T08:27:31Z"
-},
-{
-"id": "333dce3ebbf9",
-"name": "Studsvik",
-"from": 2.9,
-"to": 2.89,
-"date": "2026-12-23",
-"seen": "2026-12-29T07:16:57Z"
-},
-{
-"id": "669a9728ba80",
-"name": "Munters",
-"from": 7.69,
-"to": 7.79,
-"date": "2026-12-28",
-"seen": "2026-12-29T07:02:02Z"
-},
-{
-"id": "c2747ee02088",
-"name": "Studsvik",
-"from": 2.89,
-"to": 2.9,
-"date": "2026-12-28",
-"seen": "2026-12-29T07:02:02Z"
-},
-{
-"id": "7eacb8f5b762",
-"name": "Intrum",
-"from": 11.01,
-"to": 10.97,
-"date": "2026-12-28",
-"seen": "2026-12-29T06:12:22Z"
-},
-{
-"id": "7eb821029fc4",
-"name": "Essity B",
-"from": 4.25,
-"to": 4.35,
-"date": "2026-12-28",
-"seen": "2026-12-29T06:12:22Z"
-},
-{
-"id": "d8082571fb81",
-"name": "SBB B",
-"from": 13.61,
-"to": 13.5,
-"date": "2026-12-28",
-"seen": "2026-12-29T06:12:22Z"
 }
 ],
 "analystCounts": {
@@ -23120,6 +23122,6 @@
 "sell": 0
 }
 },
-"fiAt": "2026-12-30T10:52:54Z",
+"fiAt": "2026-12-30T11:07:39Z",
 "checked": "2026-12-30T11:00:00Z"
 }
