@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-30T11:58:00Z",
+"updated": "2026-12-30T12:02:50Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -7,15 +7,59 @@
 "realtid": "ok 10 from https://www.realtid.se/feed/",
 "affarsvarlden": "HTTPError: HTTP Error 404: Not Found (https://www.affarsvarlden.se/rss)",
 "borsvarlden": "HTTPError: HTTP Error 404: Not Found (https://borsvarlden.com/feed.xml)",
-"gnews-ratings": "ok 3 from https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-target": "ok 5 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-ratings": "ok 2 from https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-target": "ok 4 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-upgrade": "ok 1 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-cover": "empty https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-market": "ok 31 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
-"yahoo": "ok 19"
+"yahoo": "ok 19",
+"fi-insiders": "TimeoutError: The read operation timed out",
+"fi-shorts": "ok 326"
 },
 "news": [
+{
+"id": "2aca9577bb30",
+"title": "Rekordbörsen i fara: ”Inte konstigt”",
+"url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1kN0l4MG9VVEFhanlxbGhGU3ZyT0hJSlJxdDl6OEdpaFF3TWMyWUlObFZoN2p6WDlTUW1ZR200dlprcFR3dThsTFQ0a0tGV0g3SGNxZjczYmVMelB5?oc=5",
+"source": "EFN",
+"sourceId": "gnews-market",
+"time": "2026-12-30T12:00:12Z",
+"seen": "2026-12-30T12:02:50Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": 1,
+"effects": {}
+},
+{
+"id": "764d58ef87be",
+"title": "Polen vill köpa japanska vapen och fördjupa försvarssamarbetet",
+"url": "https://www.placera.se/telegram/polen-vill-kopa-japanska-vapen-och-fordjupa-forsvarssamarbetet-20261230",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-30T11:59:39Z",
+"seen": "2026-12-30T12:02:50Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {}
+},
+{
+"id": "dce193bb8d2d",
+"title": "ECB:s Kocher: Minskade budgetunderskott nyckeln till att dämpa obligationsoron",
+"url": "https://www.placera.se/telegram/ecb-s-kocher-minskade-budgetunderskott-nyckeln-till-att-dampa-obligationsoron-20261230",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-30T11:58:00Z",
+"seen": "2026-12-30T12:02:50Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": -1,
+"effects": {}
+},
 {
 "id": "a8b9f848ab73",
 "title": "Carlsberg fortsätter ta marknadsandelar inom läsk i Storbritannien – Barclays",
@@ -51,6 +95,26 @@
 "cause": "Share move",
 "effect": -1,
 "effects": {}
+},
+{
+"id": "10f14c7ab214",
+"title": "LÅNAR 16 MDR USD FRÅN BROADCOM FÖR OPEN AI-CHIP",
+"url": "https://www.placera.se/telegram/oracle-lanar-16-mdr-usd-fran-broadcom-for-open-ai-chip-information-20261230",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-30T11:44:55Z",
+"seen": "2026-12-30T12:02:50Z",
+"companies": [
+"Broadcom",
+"Oracle"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Broadcom": 0,
+"Oracle": 0
+}
 },
 {
 "id": "e82497f0e01a",
@@ -6685,68 +6749,6 @@
 "effects": {
 "Alphabet": 0
 }
-},
-{
-"id": "a43f7ff2414e",
-"title": "Partido Popular får uppdrag att bilda regering i Spanien",
-"url": "https://www.placera.se/telegram/partido-popular-far-uppdrag-att-bilda-regering-i-spanien-20261229",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-29T15:25:01Z",
-"seen": "2026-12-29T15:38:52Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {}
-},
-{
-"id": "af81cbfb6682",
-"title": "Kinas bilförsäljning väntas öka 3 procent 2027 bedömer branschorganisation",
-"url": "https://www.placera.se/telegram/kinas-bilforsaljning-vantas-oka-3-procent-2027-bedomer-branschorganisation-20261229",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-29T15:24:45Z",
-"seen": "2026-12-29T15:38:52Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {}
-},
-{
-"id": "553d4da8cd92",
-"title": "FAA förlänger flygförbud över Kuba efter amerikanska militära attacker",
-"url": "https://www.placera.se/telegram/american-airlines-group-faa-forlanger-flygforbud-over-kuba-efter-amerikanska-militara-attacker-20261229",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-29T15:23:59Z",
-"seen": "2026-12-29T15:38:52Z",
-"companies": [
-"Southwest Airlines",
-"American Airlines Group"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Southwest Airlines": 0,
-"American Airlines Group": 0
-}
-},
-{
-"id": "27e9bb08a6b7",
-"title": "Viss dragning nedåt på Wall Street, Norwegian Cruise Line fortsätter att sjunka",
-"url": "https://www.placera.se/telegram/viss-dragning-nedat-pa-wall-street-norwegian-cruise-line-fortsatter-att-sjunka-20261229",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-29T15:23:12Z",
-"seen": "2026-12-29T15:38:52Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {}
 }
 ],
 "ratings": [
@@ -8129,396 +8131,6 @@
 "summary": "Goldman Sachs lowered its Hexagon target to 111 kr from 113 kr and still says neutral. The share is at 108 kr, 3% below the target.",
 "source": "Placera (Finwire)",
 "url": "https://www.placera.se/telegram/hexagon-goldman-sachs-sanker-riktkursen-for-hexagon-till-111-kronor-113-upprepar-neutral-bn-20261217"
-},
-{
-"id": "7faacf25c7da",
-"name": "Handelsbanken A",
-"symbol": "SHB-A.ST",
-"known": true,
-"firm": "SEB",
-"kind": "sell",
-"action": "target_up",
-"rating": "repeats",
-"target": "140 kr",
-"date": "2026-12-16",
-"summary": "SEB raised its Handelsbanken target to 140 kr from 133 kr and still says sell. The share is at 151 kr, 7% above the target.",
-"source": "Aktiellt",
-"url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1zNXoxN01lTExqSnpic19jSDNEejV4amZhUXhmZmJ3WEw2UGY4WG9xR1NFQjUxUjhUMnQtbTctYTBOd1ZaR0x0TFM0NjNZU2RudU1lN21wRGwzVnRfRTdr?oc=5"
-},
-{
-"id": "21e1eea33f5a",
-"name": "Volvo Car B",
-"symbol": "VOLCAR-B.ST",
-"known": true,
-"firm": "HSBC",
-"kind": "hold",
-"action": "target_down",
-"rating": "repeats",
-"target": "9.50 kr",
-"date": "2026-12-16",
-"summary": "HSBC lowered its Volvo Car target to 9.50 kr from 15 kr and still says hold. The share is at 9.5 kr.",
-"source": "Placera (Finwire)",
-"url": "https://www.placera.se/telegram/volvo-car-hsbc-sanker-riktkursen-for-volvo-cars-till-9-50-kronor-15-upprepar-behall-bn-20261216"
-},
-{
-"id": "d6e294c8d546",
-"name": "Assa Abloy B",
-"symbol": "ASSA-B.ST",
-"known": true,
-"firm": "Morgan Stanley",
-"kind": "hold",
-"action": "target_up",
-"rating": "repeats",
-"target": "400 kr",
-"date": "2026-12-16",
-"summary": "Morgan Stanley raised its Assa Abloy target to 400 kr from 396 kr and still says equal weight. The share is at 392 kr, 2% below the target.",
-"source": "Placera (Finwire)",
-"url": "https://www.placera.se/telegram/assa-abloy-morgan-stanley-hojer-riktkursen-for-assa-abloy-till-400-kronor-396-upprepar-jamvikt-bn-20261216"
-},
-{
-"id": "9e7d22387a5d",
-"name": "AstraZeneca",
-"symbol": "AZN.ST",
-"known": true,
-"firm": "Barclays",
-"kind": "buy",
-"action": "target_up",
-"rating": "repeats",
-"target": "175 GBP",
-"date": "2026-12-16",
-"summary": "Barclays raised its AstraZeneca target to 175 GBP from 170 GBP and still says overweight. The share is at 1 888 kr.",
-"source": "Placera (Finwire)",
-"url": "https://www.placera.se/telegram/astrazeneca-barclays-hojer-riktkursen-for-astra-zeneca-till-175-pund-170-upprepar-overvikt-20261216"
-},
-{
-"id": "7c8d024f6046",
-"name": "Oracle",
-"symbol": "ORCL",
-"known": true,
-"firm": "BMO",
-"kind": "buy",
-"action": "target_down",
-"rating": "repeats",
-"target": "135 USD",
-"date": "2026-12-16",
-"summary": "BMO lowered its Oracle target to 135 USD from 195 USD but still says outperform. The share is at 108 USD, 25% below the target.",
-"source": "Placera (Finwire)",
-"url": "https://www.placera.se/telegram/oracle-bmo-sanker-riktkursen-for-oracle-till-135-dollar-195-upprepar-outperform-20261216"
-},
-{
-"id": "a6155edfbe25",
-"name": "Swedbank A",
-"symbol": "SWED-A.ST",
-"known": true,
-"firm": "SEB",
-"kind": "buy",
-"action": "target_up",
-"rating": "repeats",
-"target": "475 kr",
-"date": "2026-12-16",
-"summary": "SEB raised its Swedbank target to 475 kr from 470 kr and still says buy. The share is at 380 kr, 25% below the target.",
-"source": "Aktiellt",
-"url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1yMzdMRWtrZ194Qmpzc1BvdkozN0hrOXdKaDVlc2dPb2IyMFBtQm9NQXE4WkJmc1ZEV3hmSlRGZTFfbEN2cFhFX3RIU2NjeXB4R0dQSncwTk5yVGFxVzNZ?oc=5"
-},
-{
-"id": "2dd21f1fbc4d",
-"name": "HMS Networks",
-"symbol": "",
-"known": false,
-"firm": "DNB Carnegie",
-"kind": "buy",
-"action": "target_down",
-"rating": "repeats",
-"target": "615 kr",
-"date": "2026-12-16",
-"summary": "DNB Carnegie lowered its HMS Networks target to 615 kr from 654 kr but still says buy.",
-"source": "Placera (Finwire)",
-"url": "https://www.placera.se/telegram/hms-networks-dnb-carnegie-sanker-riktkursen-for-hms-networks-till-615-kronor-654-upprepar-kop-20261216"
-},
-{
-"id": "59228caa6ecd",
-"name": "HMS Networks",
-"symbol": "",
-"known": false,
-"firm": "ABG Sundal Collier",
-"kind": "buy",
-"action": "upgrade",
-"rating": "upgrade",
-"target": "560 kr",
-"date": "2026-12-16",
-"summary": "ABG Sundal Collier upgraded HMS Networks to buy (from hold), target 560 kr.",
-"source": "Placera (Finwire)",
-"url": "https://www.placera.se/telegram/hms-networks-abg-sundal-collier-hojer-hms-networks-till-kop-behall-riktkurs-560-kronor-bn-20261216"
-},
-{
-"id": "c758f905d68f",
-"name": "Yara",
-"symbol": "YAR.OL",
-"known": true,
-"firm": "SEB",
-"kind": "buy",
-"action": "upgrade",
-"rating": "upgrade",
-"target": "450 NOK",
-"date": "2026-12-16",
-"summary": "SEB upgraded Yara to buy (from hold), target 450 NOK (was 420 NOK). The share is at 384 NOK, 17% below the target.",
-"source": "Placera (Finwire)",
-"url": "https://www.placera.se/telegram/yara-international-seb-hojer-yara-till-kop-behall-riktkurs-450-norska-kronor-420-20261216"
-},
-{
-"id": "780fece17cc1",
-"name": "Lifco B",
-"symbol": "LIFCO-B.ST",
-"known": true,
-"firm": "Pareto Securities",
-"kind": "hold",
-"action": "target_up",
-"rating": "repeats",
-"target": "310 kr",
-"date": "2026-12-16",
-"summary": "Pareto Securities raised its Lifco target to 310 kr from 300 kr and still says hold. The share is at 293 kr, 6% below the target.",
-"source": "Placera (Finwire)",
-"url": "https://www.placera.se/telegram/lifco-pareto-securities-hojer-riktkursen-for-lifco-till-310-kronor-300-upprepar-behall-20261216"
-},
-{
-"id": "0a382eaaab99",
-"name": "Beijer Alma B",
-"symbol": "BEIA-B.ST",
-"known": true,
-"firm": "Pareto Securities",
-"kind": "buy",
-"action": "target_up",
-"rating": "repeats",
-"target": "385 kr",
-"date": "2026-12-16",
-"summary": "Pareto Securities raised its Beijer Alma target to 385 kr and still says buy. The share is at 342 kr, 13% below the target.",
-"source": "Börsvärlden",
-"url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPOU1LOFVxY0ZTcjJOODJQVDhJZVhHMDJoUlNibDBSRmo0QmRsQ3VHUHc2UXRFcjZQU1FjN3ZTX1lwZ05VTVJubFJHMm5jNHM4TUR1cVZfMXpzY0JmaWVDRGRRcW5nRTNMRnVvVWJHejdUZmN5MzdQaVNqYWZxZk9PYktFZHpKYWs0bjBjaFBwSjZGcXI4em9lcHcxMTZEbDJ4VGE4?oc=5"
-},
-{
-"id": "d6d0fc0de0bc",
-"name": "AAK",
-"symbol": "AAK.ST",
-"known": true,
-"firm": "BNP Paribas",
-"kind": "sell",
-"action": "target_down",
-"rating": "repeats",
-"target": "157 kr",
-"date": "2026-12-16",
-"summary": "BNP Paribas lowered its AAK target to 157 kr from 172 kr and still says underperform. The share is at 182 kr, 14% above the target.",
-"source": "Placera (Finwire)",
-"url": "https://www.placera.se/telegram/aak-bnp-paribas-sanker-riktkursen-for-aak-till-157-kronor-172-upprepar-underperform-bn-20261216"
-},
-{
-"id": "b825cceead16",
-"name": "Hemnet",
-"symbol": "HEM.ST",
-"known": true,
-"firm": "UBS",
-"kind": "hold",
-"action": "target_down",
-"rating": "repeats",
-"target": "50 kr",
-"date": "2026-12-16",
-"summary": "UBS lowered its Hemnet target to 50 kr from 80 kr and still says neutral. The share is at 49.0 kr, 2% below the target.",
-"source": "Placera (Finwire)",
-"url": "https://www.placera.se/telegram/hemnet-group-ubs-sanker-riktkursen-for-hemnet-till-50-kronor-80-upprepar-neutral-20261216"
-},
-{
-"id": "de386cdd1b2f",
-"name": "Aker BP",
-"symbol": "AKRBP.OL",
-"known": true,
-"firm": "ABG Sundal Collier",
-"kind": "buy",
-"action": "upgrade",
-"rating": "upgrade",
-"target": "1 050 NOK",
-"date": "2026-12-16",
-"summary": "ABG Sundal Collier upgraded Aker BP to buy (from hold), target 1 050 NOK. The share is at 289 NOK, 263% below the target.",
-"source": "Placera (Finwire)",
-"url": "https://www.placera.se/telegram/aker-abg-sundal-collier-hojer-aker-till-kop-behall-riktkurs-1-050-norska-kronor-bn-20261216"
-},
-{
-"id": "7055f6c2edf2",
-"name": "SSAB B",
-"symbol": "SSAB-B.ST",
-"known": true,
-"firm": "Oddo",
-"kind": "buy",
-"action": "target_down",
-"rating": "repeats",
-"target": "122 kr",
-"date": "2026-12-16",
-"summary": "Oddo lowered its SSAB target to 122 kr from 126 kr but still says outperform. The share is at 86.5 kr, 41% below the target.",
-"source": "Placera (Finwire)",
-"url": "https://www.placera.se/telegram/ssab-oddo-sanker-riktkursen-for-ssab-till-122-kronor-126-upprepar-outperform-bn-20261216"
-},
-{
-"id": "64e76884702c",
-"name": "AAK",
-"symbol": "AAK.ST",
-"known": true,
-"firm": "Bank of America",
-"kind": "hold",
-"action": "downgrade",
-"rating": "downgrade",
-"target": "",
-"date": "2026-12-16",
-"summary": "Bank of America cut AAK to neutral (from buy). The share is at 182 kr.",
-"source": "Placera (Finwire)",
-"url": "https://www.placera.se/telegram/aak-bank-of-america-sanker-aak-till-neutral-kop-bn-20261216"
-},
-{
-"id": "0ee5bef199d2",
-"name": "General Motors",
-"symbol": "GM",
-"known": true,
-"firm": "HSBC",
-"kind": "buy",
-"action": "upgrade",
-"rating": "upgrade",
-"target": "105 USD",
-"date": "2026-12-16",
-"summary": "HSBC upgraded General Motors to buy (from hold), target 105 USD. The share is at 80.9 USD, 30% below the target.",
-"source": "Placera (Finwire)",
-"url": "https://www.placera.se/telegram/general-motors-hsbc-hojer-general-motors-till-kop-behall-riktkurs-105-dollar-bn-20261216"
-},
-{
-"id": "78a34bca237b",
-"name": "Mycronic",
-"symbol": "MYCR.ST",
-"known": true,
-"firm": "Danske Bank",
-"kind": "buy",
-"action": "initiate",
-"rating": "new coverage",
-"target": "335 kr",
-"date": "2026-12-16",
-"summary": "Danske Bank started covering Mycronic with buy, target 335 kr. The share is at 300 kr, 12% below the target.",
-"source": "Placera (Finwire)",
-"url": "https://www.placera.se/telegram/mycronic-danske-bank-inleder-bevakning-pa-mycronic-med-kop-och-riktkurs-335-kronor-20261216"
-},
-{
-"id": "5fd0c66e3656",
-"name": "Beijer Ref B",
-"symbol": "BEIJ-B.ST",
-"known": true,
-"firm": "Danske Bank",
-"kind": "buy",
-"action": "target_up",
-"rating": "repeats",
-"target": "190 kr",
-"date": "2026-12-16",
-"summary": "Danske Bank raised its Beijer Ref target to 190 kr from 180 kr and still says buy. The share is at 172 kr, 11% below the target.",
-"source": "Placera (Finwire)",
-"url": "https://www.placera.se/telegram/beijer-ref-danske-bank-hojer-riktkursen-for-beijer-ref-till-190-kronor-180-upprepar-kop-bn-20261216"
-},
-{
-"id": "a35e230163f8",
-"name": "Alfa Laval",
-"symbol": "ALFA.ST",
-"known": true,
-"firm": "Danske Bank",
-"kind": "hold",
-"action": "target_down",
-"rating": "repeats",
-"target": "560 kr",
-"date": "2026-12-16",
-"summary": "Danske Bank lowered its Alfa Laval target to 560 kr from 605 kr and still says hold. The share is at 520 kr, 8% below the target.",
-"source": "Placera (Finwire)",
-"url": "https://www.placera.se/telegram/alfa-laval-danske-bank-sanker-riktkursen-for-alfa-laval-till-560-kronor-605-upprepar-behall-bn-20261216"
-},
-{
-"id": "54ede6cba957",
-"name": "Systemair",
-"symbol": "SYSR.ST",
-"known": true,
-"firm": "Arctic",
-"kind": "buy",
-"action": "initiate",
-"rating": "new coverage",
-"target": "104 kr",
-"date": "2026-12-16",
-"summary": "Arctic started covering Systemair with buy, target 104 kr. The share is at 79.4 kr, 31% below the target.",
-"source": "Placera (Finwire)",
-"url": "https://www.placera.se/telegram/systemair-arctic-inleder-bevakning-pa-systemair-med-kop-och-riktkurs-104-kronor-bn-20261216"
-},
-{
-"id": "cbd48566ba8b",
-"name": "Unilever",
-"symbol": "UL",
-"known": true,
-"firm": "Wells Fargo",
-"kind": "buy",
-"action": "initiate",
-"rating": "new coverage",
-"target": "",
-"date": "2026-12-16",
-"summary": "Wells Fargo started covering Unilever with overweight. The share is at 65.3 USD.",
-"source": "Placera (Finwire)",
-"url": "https://www.placera.se/telegram/wells-fargo-inleder-bevakning-pa-unilever-med-rekommendationen-overvikt-20261216"
-},
-{
-"id": "70b6f5a9e2f7",
-"name": "Caterpillar",
-"symbol": "CAT",
-"known": true,
-"firm": "Barclays",
-"kind": "buy",
-"action": "upgrade",
-"rating": "upgrade",
-"target": "625 USD",
-"date": "2026-12-16",
-"summary": "Barclays upgraded Caterpillar to overweight (from equal weight), target 625 USD (was 900 USD). The share is at 528 USD, 18% below the target.",
-"source": "Placera (Finwire)",
-"url": "https://www.placera.se/telegram/caterpillar-barclays-hojer-caterpillar-till-overvikt-jamvikt-riktkurs-625-dollar-900-20261216"
-},
-{
-"id": "8cef2fc0fc59",
-"name": "PepsiCo",
-"symbol": "PEP",
-"known": true,
-"firm": "Piper Sandler",
-"kind": "hold",
-"action": "downgrade",
-"rating": "downgrade",
-"target": "134 USD",
-"date": "2026-12-16",
-"summary": "Piper Sandler cut PepsiCo to neutral (from overweight), target 134 USD (was 140 USD). The share is at 137 USD, 2% above the target.",
-"source": "Placera (Finwire)",
-"url": "https://www.placera.se/telegram/pepsico-piper-sandler-sanker-pepsico-till-neutral-overvikt-riktkurs-134-dollar-140-20261216"
-},
-{
-"id": "fffde1a22745",
-"name": "Procter & Gamble",
-"symbol": "PG",
-"known": true,
-"firm": "Piper Sandler",
-"kind": "buy",
-"action": "upgrade",
-"rating": "upgrade",
-"target": "",
-"date": "2026-12-16",
-"summary": "Piper Sandler upgraded Procter & Gamble to overweight. The share is at 174 USD.",
-"source": "Affärsvärlden",
-"url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPR25VQ1hvQVZ4bkQ1REVVY2c2U21tM2ZsOUNQY1FVZmpoV1ZDazhmMkE4S3dCbmtGM2RfbkZIXzEwVGgzQlhqdnNhTjNsU0FUQXUxczRMdTdKbG1HRDEyNHE2ajdDdVJ4OGhSS0hDaURHUmg2Qkl6WUhxQ1R1N0tNaEpkUlFSV0pJelkyQ1Y4VWVCNHNWVVBnNnFtZXQ5Q1V5M1VQWVBUM1hvZnpYNTZINGlvTk9scmVnSnk4WlBBZHJEcEwwU1pvdg?oc=5"
-},
-{
-"id": "2a0f8d1b8925",
-"name": "Avarda Bank",
-"symbol": "",
-"known": false,
-"firm": "ABG Sundal Collier",
-"kind": "buy",
-"action": "target_up",
-"rating": "repeats",
-"target": "250 kr",
-"date": "2026-12-16",
-"summary": "ABG Sundal Collier raised its Avarda Bank target to 250 kr from 230 kr and still says buy.",
-"source": "Affärsvärlden",
-"url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQVzR2Y00xWmEyQzExS3QxWGlOQWNMREt5bTFuTjN3VjUzOGVfRlBLbXFTRXFET05ENzQ0QlhiaFM2S0pYQ0FpZXRlRlFNNms5Yi12MEdVM3VaQ2FjSjhQaEo3c1c3Q0J0N1lVOWVoMHRnbVlmeGJIYk91TE5yRlJPb0ZWOEVpX3BqRnMtUGlWSU1MbGNrcWYteGV6Ql9uX0xseVFRaHZFRzFpMGZXNlRWVjV1dngwMl9LdEJJeS1pYVZieFU?oc=5"
 }
 ],
 "highly": [
@@ -8531,34 +8143,10 @@
 ],
 "since": "2026-12-22",
 "expires": "2027-01-04",
-"price": 352.4,
+"price": 353.0,
 "currency": "SEK",
 "avgTarget": 398.5,
-"upside": 13.1
-},
-{
-"name": "Beijer Alma B",
-"symbol": "BEIA-B.ST",
-"firms": [
-"Pareto Securities",
-"DNB Carnegie"
-],
-"since": "2026-12-21",
-"expires": "2026-12-30",
-"price": 366.0,
-"currency": "SEK",
-"avgTarget": 390.0,
-"upside": 6.6
-},
-{
-"name": "HMS Networks",
-"symbol": "",
-"firms": [
-"DNB Carnegie",
-"ABG Sundal Collier"
-],
-"since": "2026-12-16",
-"expires": "2026-12-30"
+"upside": 12.9
 },
 {
 "name": "Instalco",
@@ -8569,39 +8157,24 @@
 ],
 "since": "2026-12-18",
 "expires": "2027-01-01",
-"price": 46.5,
+"price": 46.58,
 "currency": "SEK",
 "avgTarget": 50.5,
-"upside": 8.6
+"upside": 8.4
 },
 {
 "name": "SSAB A",
 "symbol": "SSAB-A.ST",
 "firms": [
-"Oddo",
 "Danske Bank",
 "Morgan Stanley"
 ],
-"since": "2026-12-17",
+"since": "2026-12-21",
 "expires": "2026-12-31",
-"price": 97.0,
+"price": 97.18,
 "currency": "SEK",
-"avgTarget": 125.67,
-"upside": 29.6
-},
-{
-"name": "Swedbank A",
-"symbol": "SWED-A.ST",
-"firms": [
-"SEB",
-"Nordea"
-],
-"since": "2026-12-18",
-"expires": "2026-12-30",
-"price": 405.7,
-"currency": "SEK",
-"avgTarget": 467.5,
-"upside": 15.2
+"avgTarget": 127.5,
+"upside": 31.2
 },
 {
 "name": "Vestas",
@@ -8612,13 +8185,31 @@
 ],
 "since": "2026-12-17",
 "expires": "2026-12-31",
-"price": 173.15,
+"price": 173.25,
 "currency": "DKK",
 "avgTarget": 217.0,
 "upside": 25.3
 }
 ],
 "dropped": [
+{
+"name": "Swedbank A",
+"date": "2026-12-30",
+"time": "2026-12-30T12:02:50Z",
+"why": "fewer than 2 banks say buy in the last 2 weeks"
+},
+{
+"name": "HMS Networks",
+"date": "2026-12-30",
+"time": "2026-12-30T12:02:50Z",
+"why": "its ratings are older than 2 weeks"
+},
+{
+"name": "Beijer Alma B",
+"date": "2026-12-30",
+"time": "2026-12-30T12:02:50Z",
+"why": "fewer than 2 banks say buy in the last 2 weeks"
+},
 {
 "name": "Sandvik",
 "date": "2026-12-29",
@@ -22704,38 +22295,23 @@
 "hold": 0,
 "sell": 0
 },
-"Handelsbanken A": {
-"buy": 0,
-"hold": 0,
-"sell": 1
-},
 "Swedbank A": {
-"buy": 2,
-"hold": 0,
-"sell": 0
-},
-"Systemair": {
 "buy": 1,
 "hold": 0,
 "sell": 0
 },
 "Hemnet": {
 "buy": 0,
-"hold": 1,
+"hold": 0,
 "sell": 1
-},
-"Alfa Laval": {
-"buy": 0,
-"hold": 1,
-"sell": 0
 },
 "Assa Abloy B": {
 "buy": 1,
-"hold": 2,
+"hold": 1,
 "sell": 0
 },
 "AstraZeneca": {
-"buy": 1,
+"buy": 0,
 "hold": 1,
 "sell": 0
 },
@@ -22750,13 +22326,13 @@
 "sell": 0
 },
 "SSAB A": {
-"buy": 3,
+"buy": 2,
 "hold": 0,
 "sell": 0
 },
 "Volvo Car B": {
 "buy": 0,
-"hold": 3,
+"hold": 2,
 "sell": 0
 },
 "Hansa Biopharma": {
@@ -22810,7 +22386,7 @@
 "sell": 0
 },
 "Avarda Bank": {
-"buy": 1,
+"buy": 0,
 "hold": 1,
 "sell": 0
 },
@@ -22885,7 +22461,7 @@
 "sell": 0
 },
 "Beijer Alma B": {
-"buy": 2,
+"buy": 1,
 "hold": 0,
 "sell": 0
 },
@@ -23061,75 +22637,15 @@
 },
 "AAK": {
 "buy": 0,
-"hold": 2,
-"sell": 1
+"hold": 1,
+"sell": 0
 },
 "Lime Technologies med riktkurs 295 kronor": {
 "buy": 1,
 "hold": 0,
 "sell": 0
-},
-"Oracle": {
-"buy": 1,
-"hold": 0,
-"sell": 0
-},
-"HMS Networks": {
-"buy": 2,
-"hold": 0,
-"sell": 0
-},
-"Yara": {
-"buy": 1,
-"hold": 0,
-"sell": 0
-},
-"Lifco B": {
-"buy": 0,
-"hold": 1,
-"sell": 0
-},
-"Aker BP": {
-"buy": 1,
-"hold": 0,
-"sell": 0
-},
-"General Motors": {
-"buy": 1,
-"hold": 0,
-"sell": 0
-},
-"Mycronic": {
-"buy": 1,
-"hold": 0,
-"sell": 0
-},
-"Beijer Ref B": {
-"buy": 1,
-"hold": 0,
-"sell": 0
-},
-"Unilever": {
-"buy": 1,
-"hold": 0,
-"sell": 0
-},
-"Caterpillar": {
-"buy": 1,
-"hold": 0,
-"sell": 0
-},
-"PepsiCo": {
-"buy": 0,
-"hold": 1,
-"sell": 0
-},
-"Procter & Gamble": {
-"buy": 1,
-"hold": 0,
-"sell": 0
 }
 },
-"fiAt": "2026-12-30T11:47:57Z",
-"checked": "2026-12-30T11:00:00Z"
+"fiAt": "2026-12-30T12:02:50Z",
+"checked": "2026-12-30T12:00:00Z"
 }
