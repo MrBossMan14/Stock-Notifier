@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-30T16:46:17Z",
+"updated": "2026-12-30T16:51:10Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -10,12 +10,42 @@
 "gnews-ratings": "ok 5 from https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-target": "ok 5 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-upgrade": "ok 3 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-cover": "empty https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-market": "ok 33 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-cover": "HTTPError: HTTP Error 429: Too Many Requests (https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv)",
+"gnews-market": "ok 34 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
-"yahoo": "ok 19"
+"yahoo": "ok 19",
+"fi-insiders": "ok 50",
+"fi-shorts": "ok 326"
 },
 "news": [
+{
+"id": "a1b71ee68b31",
+"title": "Stockholmsbörsen avslutade året oregelbundet, Enea rasade",
+"url": "https://www.placera.se/telegram/stockholmsborsen-avslutade-aret-oregelbundet-enea-rasade-20261230",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-30T16:45:42Z",
+"seen": "2026-12-30T16:51:10Z",
+"companies": [],
+"kind": "news",
+"cause": "Share move",
+"effect": -1,
+"effects": {}
+},
+{
+"id": "5a1ad23c7f5a",
+"title": "Lista: Här är alla vinnare på börsen",
+"url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBBYTNVSC1LMXIyN1JQNGVIeDZBeDkycHpGclUwd01FVG5HMzBFLTdBXzB3OUhPWTdhSnFIcUtpaHdRNVJvVTdtQW5OYjlGOGxjWHN0TjFvVkVYUU4xYVVr?oc=5",
+"source": "EFN",
+"sourceId": "gnews-market",
+"time": "2026-12-30T16:42:50Z",
+"seen": "2026-12-30T16:51:10Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {}
+},
 {
 "id": "2753f7711653",
 "title": "Spararna byter fot om börsen – igen och igen",
@@ -60,6 +90,46 @@
 "effect": 0,
 "effects": {
 "Nvidia": 0
+}
+},
+{
+"id": "6388bbbbbf44",
+"title": "GRANNBÖRSERNA AVSLUTADE ÅRET ODRAMATISKT, VINX 30 +0,2%",
+"url": "https://www.placera.se/telegram/norden-grannborserna-avslutade-aret-odramatiskt-vinx-30-0-2-20261230",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-30T16:32:29Z",
+"seen": "2026-12-30T16:51:10Z",
+"companies": [
+"Royal Unibrew",
+"Nokia",
+"Frontline",
+"Equinor",
+"Qt Group",
+"BW LPG",
+"Carlsberg B",
+"A.P. Møller-Mærsk B",
+"Bittium Oyj",
+"A.P. Møller - Mærsk",
+"Aker BP",
+"TORM A"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Royal Unibrew": 0,
+"Nokia": 0,
+"Frontline": 0,
+"Equinor": 0,
+"Qt Group": 0,
+"BW LPG": 0,
+"Carlsberg B": 0,
+"A.P. Møller-Mærsk B": 0,
+"Bittium Oyj": 0,
+"A.P. Møller - Mærsk": 0,
+"Aker BP": 0,
+"TORM A": 0
 }
 },
 {
@@ -216,6 +286,26 @@
 "effect": 0,
 "effects": {
 "Nvidia": 0
+}
+},
+{
+"id": "1372949bb37f",
+"title": "Alphabet Is Down 11% in 2026 While Apple Is Up 26%: Which Is the Better Buy?",
+"url": "https://www.tikr.com/blog/alphabet-is-down-11-in-2026-while-apple-is-up-26-which-is-the-better-buy?ref=yahoofinance&tlnk=yf-261230-97j4f5wg&.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-30T16:10:35Z",
+"seen": "2026-12-30T16:51:10Z",
+"companies": [
+"Apple",
+"Alphabet"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Apple": 0,
+"Alphabet": 0
 }
 },
 {
@@ -6604,66 +6694,6 @@
 "kind": "news",
 "cause": "News",
 "effect": 0,
-"effects": {}
-},
-{
-"id": "ea3028354c5b",
-"title": "PM PROGNOSER RIKSBANKENS STYRRÄNTA",
-"url": "https://www.placera.se/telegram/pm-prognoser-riksbankens-styrranta-20261230",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-30T04:30:25Z",
-"seen": "2026-12-30T04:50:25Z",
-"companies": [],
-"kind": "news",
-"cause": "Outlook",
-"effect": 0,
-"effects": {}
-},
-{
-"id": "4b7aef5c4805",
-"title": "PM SVERIGEPROGNOSER OCH UTFALL",
-"url": "https://www.placera.se/telegram/pm-sverigeprognoser-och-utfall-20261230",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-30T04:30:14Z",
-"seen": "2026-12-30T04:50:25Z",
-"companies": [],
-"kind": "news",
-"cause": "Outlook",
-"effect": 0,
-"effects": {}
-},
-{
-"id": "cc698ed029ea",
-"title": "Microsoft's Own Leaders Are Worried About AI. Should Stock Investors Be?",
-"url": "https://beincrypto.com/microsoft-leaders-ai-concerns-spending/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-30T04:28:38Z",
-"seen": "2026-12-30T04:55:16Z",
-"companies": [
-"Microsoft"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Microsoft": 0
-}
-},
-{
-"id": "cc0c1843c388",
-"title": "Lyko lyfter efter bankens riktkurshöjning",
-"url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOUGg1M2FUcnFpeTN0dkZhWWRVWHdDeVRGeFhzZmM5TmNkYndFQ2ducDlFbmJ3YkJDNnBZbGZFVXR5dy1uR3JKYmhaQlVXQnUwaEViaWEta1lkaDJxZkJKSzMtZktaWVF1VDd1czA1VGhvRG1fXzlCTUhiUi1ZNGt6R2ZEdTBEeHlXd1lSZmZwZlN6MkZwU3pzT3VnMA?oc=5",
-"source": "Privata Affärer",
-"sourceId": "gnews-target",
-"time": "2026-12-30T04:28:00Z",
-"seen": "2026-12-30T13:49:44Z",
-"companies": [],
-"kind": "news",
-"cause": "Analyst view",
-"effect": 1,
 "effects": {}
 }
 ],
@@ -17922,6 +17952,13 @@
 "prev": 2.05,
 "changed": "2026-12-30"
 },
+"Hansa Biopharma": {
+"pct": 4.79,
+"date": "2026-12-28",
+"issuer": "Hansa Biopharma AB",
+"prev": 4.9,
+"changed": "2026-12-30"
+},
 "SBB B": {
 "pct": 13.25,
 "date": "2026-12-29",
@@ -18375,13 +18412,6 @@
 "date": "2026-12-29",
 "issuer": "Svenska Cellulosa Aktiebolaget SCA",
 "prev": 8.43,
-"changed": "2026-12-30"
-},
-"Hansa Biopharma": {
-"pct": 4.9,
-"date": "2026-12-28",
-"issuer": "Hansa Biopharma AB",
-"prev": 4.79,
 "changed": "2026-12-30"
 },
 "Bufab": {
@@ -20042,6 +20072,14 @@
 }
 },
 "shortChanges": [
+{
+"id": "d705f334d86a",
+"name": "Hansa Biopharma",
+"from": 4.9,
+"to": 4.79,
+"date": "2026-12-28",
+"seen": "2026-12-30T16:51:10Z"
+},
 {
 "id": "aa9020c8fa7e",
 "name": "B3 Consulting",
@@ -22433,14 +22471,6 @@
 "to": 4.23,
 "date": "2026-12-28",
 "seen": "2026-12-29T12:37:21Z"
-},
-{
-"id": "d5aed461ee7e",
-"name": "Duni",
-"from": 1.47,
-"to": 1.53,
-"date": "2026-12-28",
-"seen": "2026-12-29T12:37:21Z"
 }
 ],
 "analystCounts": {
@@ -22810,6 +22840,6 @@
 "sell": 0
 }
 },
-"fiAt": "2026-12-30T16:36:20Z",
+"fiAt": "2026-12-30T16:51:10Z",
 "checked": "2026-12-30T16:00:00Z"
 }
