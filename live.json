@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-30T11:07:39Z",
+"updated": "2026-12-30T11:33:07Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -7,17 +7,219 @@
 "realtid": "ok 10 from https://www.realtid.se/feed/",
 "affarsvarlden": "HTTPError: HTTP Error 404: Not Found (https://www.affarsvarlden.se/rss)",
 "borsvarlden": "HTTPError: HTTP Error 404: Not Found (https://borsvarlden.com/feed.xml)",
-"gnews-ratings": "ok 2 from https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-ratings": "ok 3 from https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-target": "ok 5 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-upgrade": "ok 1 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-cover": "empty https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-market": "ok 28 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-market": "ok 30 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
 "yahoo": "ok 20",
-"fi-insiders": "TimeoutError: The read operation timed out",
+"fi-insiders": "ok 50",
 "fi-shorts": "ok 326"
 },
 "news": [
+{
+"id": "4c64d30bbb10",
+"title": "Dan Ives spår starkt teknikår 2027 – pekar ut fem favoritaktier",
+"url": "https://www.placera.se/telegram/microsoft-dan-ives-spar-starkt-teknikar-2027-pekar-ut-fem-favoritaktier-20261230",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-30T11:32:01Z",
+"seen": "2026-12-30T11:33:07Z",
+"companies": [
+"Amazon",
+"CrowdStrike Holdings",
+"Apple",
+"Microsoft",
+"Palantir Technologies"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Amazon": 0,
+"CrowdStrike Holdings": 0,
+"Apple": 0,
+"Microsoft": 0,
+"Palantir Technologies": 0
+}
+},
+{
+"id": "76c3235e6fab",
+"title": "Förvaltaresset utser favoriter för 2027: \"Troax gör mycket rätt\"",
+"url": "https://www.placera.se/intervju/forvaltaresset-utser-favoriter-for-2027-troax-gor-mycket-ratt-2026-12-30",
+"source": "Placera",
+"sourceId": "placera",
+"time": "2026-12-30T11:30:26Z",
+"seen": "2026-12-30T11:33:07Z",
+"companies": [
+"Troax"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Troax": 0
+}
+},
+{
+"id": "abb23ae19a6a",
+"title": "Jim Cramer Calls Amazon Stock Cheap at 21 Times Earnings. Is It?",
+"url": "https://finance.yahoo.com/markets/stocks/articles/jim-cramer-calls-amazon-stock-112859565.html?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-30T11:28:59Z",
+"seen": "2026-12-30T11:33:07Z",
+"companies": [
+"Amazon"
+],
+"kind": "news",
+"cause": "Quarterly report",
+"effect": 0,
+"effects": {
+"Amazon": 0
+}
+},
+{
+"id": "f57e75dd6fe4",
+"title": "Berkshire Hathaway Buys $308 Million of Delta, but Its Bigger Purchase Is Berkshire Stock",
+"url": "https://finance.yahoo.com/markets/stocks/articles/berkshire-hathaway-buys-308-million-112636477.html?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-30T11:26:36Z",
+"seen": "2026-12-30T11:33:07Z",
+"companies": [
+"Berkshire Hathaway B"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Berkshire Hathaway B": 0
+}
+},
+{
+"id": "80d23eb4ac09",
+"title": "Julnie ökar till över 10 procent av rösterna i Byggmästare AJA Holding",
+"url": "https://www.placera.se/telegram/byggmastare-anders-j-ahlstrom-holding-julnie-okar-till-over-10-procent-av-rosterna-i-byggmastare-aja-holding-20261230",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-30T11:21:55Z",
+"seen": "2026-12-30T11:33:07Z",
+"companies": [
+"Byggmästare Anders J Ahlström Holding B"
+],
+"kind": "news",
+"cause": "News",
+"effect": 1,
+"effects": {
+"Byggmästare Anders J Ahlström Holding B": 1
+}
+},
+{
+"id": "6232cab47c3e",
+"title": "Jim Cramer Predicted an Amazon Breakout and Shares Gained Nearly 6% in Less Than 2 Weeks",
+"url": "https://247wallst.com/investing/2026/12/30/jim-cramer-predicted-an-amazon-breakout-and-shares-gained-nearly-6-in-less-than-2-weeks/?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-30T11:17:33Z",
+"seen": "2026-12-30T11:33:07Z",
+"companies": [
+"Amazon"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Amazon": 0
+}
+},
+{
+"id": "dff70abf99ca",
+"title": "Xpeng når 100 000 billeveranser utanför Kina i år",
+"url": "https://www.placera.se/telegram/xpeng-xpeng-nar-100-000-billeveranser-utanfor-kina-i-ar-20261230",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-30T11:16:22Z",
+"seen": "2026-12-30T11:33:07Z",
+"companies": [
+"XPeng"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"XPeng": 0
+}
+},
+{
+"id": "141c02fc4fd5",
+"title": "Reuters: Tesla väntas öka leveranserna för första gången på tre år – återhämtning i Europa",
+"url": "https://www.placera.se/telegram/tesla-reuters-tesla-vantas-oka-leveranserna-for-forsta-gangen-pa-tre-ar-aterhamtning-i-europa-20261230",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-30T11:14:49Z",
+"seen": "2026-12-30T11:33:07Z",
+"companies": [
+"Tesla"
+],
+"kind": "news",
+"cause": "News",
+"effect": 1,
+"effects": {
+"Tesla": 0
+}
+},
+{
+"id": "29c98b6e703c",
+"title": "Yubico bäst och Hemnet sämst på Stockholmsbörsen i år",
+"url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOZ1ZUSTNPZVZ1TFVaLW53aHpGX1YzaV9zcW1nazk4cC1XLXQxSEdPb2NYcEtvdFBTeTMyMXh6S0tZZkJvZUJka243X1c2NklnSm1DRC02MjVaM0FIMXFJVEkxUlFmSjNncURIS3hhamcxUlA1c0l4ZGJ2a3M3YS1BUWw4QWE?oc=5",
+"source": "Omni – Alla nyheter. Alla perspektiv.",
+"sourceId": "gnews-market",
+"time": "2026-12-30T11:12:11Z",
+"seen": "2026-12-30T11:33:07Z",
+"companies": [
+"Hemnet"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Hemnet": 0
+}
+},
+{
+"id": "0ad0376a274c",
+"title": "RÄNTOR UPP, STARKARE DOLLAR INFÖR ÅRSSKIFTET",
+"url": "https://www.placera.se/telegram/rantor-valutor-rantor-upp-starkare-dollar-infor-arsskiftet-20261230",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-30T11:07:43Z",
+"seen": "2026-12-30T11:33:07Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": 1,
+"effects": {}
+},
+{
+"id": "eae1fb45ae86",
+"title": "Tesla’s Gains Since SpaceX Merger Talks Collapsed Signal Shift In Investor Focus, Says Baird – Flags Two Potential Catalysts For 2027",
+"url": "https://stocktwits.com/news-articles/markets/equity/tesla-gains-since-spacex-merger-talks-collapsed-signal-shift-in-investor-focus-says-baird-flags-two-potential-catalysts-for-2027/cNdyU4ERaQa?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-30T11:06:32Z",
+"seen": "2026-12-30T11:33:07Z",
+"companies": [
+"Tesla"
+],
+"kind": "news",
+"cause": "Deal or takeover",
+"effect": 1,
+"effects": {
+"Tesla": 1
+}
+},
 {
 "id": "1265405c9306",
 "title": "Stockholm Treasury tecknar slutligt avtal om förvärv av Aralyth",
@@ -79,6 +281,20 @@
 "effects": {}
 },
 {
+"id": "c933f1642f79",
+"title": "PM RÄNTOR/VALUTOR KL 12.00",
+"url": "https://www.placera.se/telegram/pm-rantor-valutor-kl-12-00-20261230",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-30T11:01:04Z",
+"seen": "2026-12-30T11:33:07Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {}
+},
+{
 "id": "f92d5389417a",
 "title": "OMXS30 har i genomsnitt stigit 0,68 procent på årets första handelsdag",
 "url": "https://www.placera.se/telegram/omxs30-har-i-genomsnitt-stigit-0-68-procent-pa-arets-forsta-handelsdag-20261230",
@@ -109,6 +325,20 @@
 "effects": {
 "Danske Bank": 1
 }
+},
+{
+"id": "83dc5600ff8b",
+"title": "FREDRIK LINDGREN UTSEDD TILL NY VD",
+"url": "https://www.placera.se/telegram/attana-fredrik-lindgren-utsedd-till-ny-vd-20261230",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-30T10:56:22Z",
+"seen": "2026-12-30T11:33:07Z",
+"companies": [],
+"kind": "news",
+"cause": "Management change",
+"effect": 0,
+"effects": {}
 },
 {
 "id": "833076d7ea71",
@@ -3947,6 +4177,20 @@
 }
 },
 {
+"id": "09005dac7c04",
+"title": "Orrön höjer investeringsprognos",
+"url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPNHJrRVNxZmFRY3pZcC1tVHhhYXRoNTk3Zngtd0s0V2dUUGRGc1RHalpnLXo1RTBjbzlUTnRuS01zWTZKYjdCV19HM2E3RjRWc1hYOENhV3l4ZkpGbnk3NjVZdUIzbl9kUHdMRE5zdGJRLTFVNE9QMWVHZlg0Q2Y4bkNFSUtiMWdP?oc=5",
+"source": "Privata Affärer",
+"sourceId": "gnews-ratings",
+"time": "2026-12-29T22:00:00Z",
+"seen": "2026-12-30T11:33:07Z",
+"companies": [],
+"kind": "news",
+"cause": "Outlook",
+"effect": 1,
+"effects": {}
+},
+{
 "id": "d74fb21b3baf",
 "title": "USA-RÅOLJELAGER STEG FÖRRA VECKAN – API",
 "url": "https://www.placera.se/telegram/olja-usa-raoljelager-steg-forra-veckan-api-20261229",
@@ -6489,256 +6733,6 @@
 "effects": {
 "Nvidia": 0
 }
-},
-{
-"id": "0428e42dd8fe",
-"title": "MAJORITET AV AMERIKANER EMOT KUBA-ATTACKEN",
-"url": "https://www.placera.se/telegram/usa-majoritet-av-amerikaner-emot-kuba-attacken-wp-20261229",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-29T15:12:45Z",
-"seen": "2026-12-29T15:38:52Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {}
-},
-{
-"id": "56398da8e8cd",
-"title": "Regeringen fördjupar analysen av Stegra inför eventuellt statligt stöd",
-"url": "https://www.placera.se/telegram/regeringen-fordjupar-analysen-av-stegra-infor-eventuellt-statligt-stod-20261229",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-29T15:10:30Z",
-"seen": "2026-12-29T15:38:52Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {}
-},
-{
-"id": "88dc5d5b8b39",
-"title": "OpenAI May Soon Compete With Nvidia as It Wants to Sell Its Jalapeno Chip",
-"url": "https://247wallst.com/investing/2026/12/29/openai-may-soon-compete-with-nvidia-as-it-wants-to-sell-its-jalapeno-chip/?.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-29T15:08:34Z",
-"seen": "2026-12-29T15:38:52Z",
-"companies": [
-"Nvidia"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Nvidia": 0
-}
-},
-{
-"id": "0deb7468f3c3",
-"title": "Google utsatt för dataintrång – kod till två AI-modeller stulen",
-"url": "https://www.placera.se/telegram/alphabet-google-utsatt-for-dataintrang-kod-till-tva-ai-modeller-stulen-20261229",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-29T15:06:58Z",
-"seen": "2026-12-29T15:09:44Z",
-"companies": [
-"Alphabet",
-"Alphabet Pref B",
-"Alphabet Pref A"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Alphabet": 0,
-"Alphabet Pref B": 0,
-"Alphabet Pref A": 0
-}
-},
-{
-"id": "f446c2b3f05c",
-"title": "Alpcot Holdings styrelseordförande säljer aktier för 5,4 miljoner kronor",
-"url": "https://www.placera.se/telegram/alpcot-alpcot-holdings-styrelseordforande-saljer-aktier-for-5-4-miljoner-kronor-20261229",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-29T15:06:13Z",
-"seen": "2026-12-29T15:09:44Z",
-"companies": [
-"Alpcot Holding"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Alpcot Holding": 0
-}
-},
-{
-"id": "9be8577a4127",
-"title": "BLANDAT MED KUBA OCH IRAN I FOKUS, S&P 500 -0,1%",
-"url": "https://www.placera.se/telegram/new-york-blandat-med-kuba-och-iran-i-fokus-s-p-500-0-1-20261229",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-29T15:04:39Z",
-"seen": "2026-12-29T15:38:52Z",
-"companies": [
-"Anthropic",
-"Alphabet",
-"Alphabet Pref B",
-"Alphabet Pref A",
-"Anthropic PBC"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Anthropic": 0,
-"Alphabet": 0,
-"Alphabet Pref B": 0,
-"Alphabet Pref A": 0,
-"Anthropic PBC": 0
-}
-},
-{
-"id": "86fde7e6bac4",
-"title": "$10,000 in Microsoft Stock vs. $10,000 in Amazon: Which Could Be Worth More by 2030?",
-"url": "https://247wallst.com/investing/2026/12/29/10000-in-microsoft-stock-vs-10000-in-amazon-which-could-be-worth-more-by-2030/?.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-29T15:03:31Z",
-"seen": "2026-12-29T15:38:52Z",
-"companies": [
-"Microsoft",
-"Amazon"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Microsoft": 0,
-"Amazon": 0
-}
-},
-{
-"id": "309afdbd5a86",
-"title": "Regeringen ska fördjupa sin analys om Stegra-investering",
-"url": "https://www.placera.se/nyheter/regeringen-ska-fordjupa-sin-analys-om-stegra-investering-2026-12-29",
-"source": "Placera",
-"sourceId": "placera",
-"time": "2026-12-29T14:55:25Z",
-"seen": "2026-12-29T14:59:55Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {}
-},
-{
-"id": "1386869b5baa",
-"title": "Härmade proffsen – blev årets bästa svenska fond",
-"url": "https://www.placera.se/nyheter/harmade-proffsen-blev-arets-basta-svenska-fond-2026-12-29",
-"source": "Placera",
-"sourceId": "placera",
-"time": "2026-12-29T14:54:31Z",
-"seen": "2026-12-29T14:59:55Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {}
-},
-{
-"id": "579c0819a567",
-"title": "Sintercasts styrelseordförande köper 2 000 aktier",
-"url": "https://www.placera.se/telegram/sintercast-sintercasts-styrelseordforande-koper-2-000-aktier-20261229",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-29T14:53:23Z",
-"seen": "2026-12-29T14:54:34Z",
-"companies": [
-"Sintercast"
-],
-"kind": "news",
-"cause": "Deal or takeover",
-"effect": 0,
-"effects": {
-"Sintercast": 0
-}
-},
-{
-"id": "782fad869149",
-"title": "‘Combined They Would Be a More Powerful Force,’ Says ARK’s Brett Winton. Tesla Has Sunk 14% This Year. Here’s When He Expects Merger Talks to Resume",
-"url": "https://247wallst.com/investing/2026/12/29/combined-they-would-be-a-more-powerful-force-says-arks-brett-winton-tesla-has-sunk-14-this-year-heres-when-he-expects-merger-talks-to-resume/?.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-29T14:52:25Z",
-"seen": "2026-12-29T15:04:50Z",
-"companies": [
-"Tesla"
-],
-"kind": "news",
-"cause": "Deal or takeover",
-"effect": 0,
-"effects": {
-"Tesla": 0
-}
-},
-{
-"id": "696954522cb7",
-"title": "Jensen Huang's Massive Nvidia Stock Gift Reveals Bigger Story",
-"url": "https://finance.yahoo.com/markets/stocks/articles/jensen-huangs-massive-nvidia-stock-145124818.html?.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-29T14:51:24Z",
-"seen": "2026-12-29T15:04:50Z",
-"companies": [
-"Nvidia"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Nvidia": 0
-}
-},
-{
-"id": "0e4126a73029",
-"title": "Amerikanska fritidsfordonsmarknaden sjönk 13,5 procent i november",
-"url": "https://www.placera.se/telegram/dometic-group-amerikanska-fritidsfordonsmarknaden-sjonk-13-5-procent-i-november-rvia-20261229",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-29T14:49:16Z",
-"seen": "2026-12-29T14:54:34Z",
-"companies": [
-"Thor Industries",
-"Winnebago Industries",
-"Dometic"
-],
-"kind": "news",
-"cause": "Share move",
-"effect": -1,
-"effects": {
-"Thor Industries": -1,
-"Winnebago Industries": -1,
-"Dometic": -1
-}
-},
-{
-"id": "039844993e9f",
-"title": "REGERINGEN SKA FÖRDJUPA SIN ANALYS OM INVESTERING I STEGRA",
-"url": "https://www.placera.se/telegram/stal-regeringen-ska-fordjupa-sin-analys-om-investering-i-stegra-20261229",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-29T14:40:50Z",
-"seen": "2026-12-29T14:59:55Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {}
 }
 ],
 "ratings": [
@@ -8537,10 +8531,10 @@
 ],
 "since": "2026-12-21",
 "expires": "2026-12-30",
-"price": 367.0,
+"price": 366.0,
 "currency": "SEK",
 "avgTarget": 390.0,
-"upside": 6.3
+"upside": 6.6
 },
 {
 "name": "HMS Networks",
@@ -8561,10 +8555,10 @@
 ],
 "since": "2026-12-18",
 "expires": "2027-01-01",
-"price": 46.66,
+"price": 46.5,
 "currency": "SEK",
 "avgTarget": 50.5,
-"upside": 8.2
+"upside": 8.6
 },
 {
 "name": "SSAB A",
@@ -8576,10 +8570,10 @@
 ],
 "since": "2026-12-17",
 "expires": "2026-12-31",
-"price": 97.06,
+"price": 97.0,
 "currency": "SEK",
 "avgTarget": 125.67,
-"upside": 29.5
+"upside": 29.6
 },
 {
 "name": "Swedbank A",
@@ -8590,10 +8584,10 @@
 ],
 "since": "2026-12-18",
 "expires": "2026-12-30",
-"price": 406.1,
+"price": 405.7,
 "currency": "SEK",
 "avgTarget": 467.5,
-"upside": 15.1
+"upside": 15.2
 },
 {
 "name": "Vestas",
@@ -23122,6 +23116,6 @@
 "sell": 0
 }
 },
-"fiAt": "2026-12-30T11:07:39Z",
+"fiAt": "2026-12-30T11:33:07Z",
 "checked": "2026-12-30T11:00:00Z"
 }
