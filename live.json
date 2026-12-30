@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-30T11:47:57Z",
+"updated": "2026-12-30T11:53:08Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -10,14 +10,40 @@
 "gnews-ratings": "ok 2 from https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-target": "ok 5 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-upgrade": "ok 1 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-cover": "empty https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-market": "ok 31 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-cover": "HTTPError: HTTP Error 429: Too Many Requests (https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv)",
+"gnews-market": "ok 30 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
-"yahoo": "ok 20",
-"fi-insiders": "TimeoutError: The read operation timed out",
-"fi-shorts": "ok 326"
+"yahoo": "ok 20"
 },
 "news": [
+{
+"id": "b23911300d9d",
+"title": "Stockholmsbörsen kring oförändrade nivåer, Enea rasar",
+"url": "https://www.placera.se/telegram/stockholmsborsen-kring-oforandrade-nivaer-enea-rasar-20261230",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-30T11:49:23Z",
+"seen": "2026-12-30T11:53:08Z",
+"companies": [],
+"kind": "news",
+"cause": "Share move",
+"effect": -1,
+"effects": {}
+},
+{
+"id": "b140131c48d5",
+"title": "Idioter, galningar och mjölkkor – här är näringslivets värsta kundförolämpningar",
+"url": "https://www.realtid.se/bors-finans/makro/idioter-galningar-och-mjolkkor-har-ar-naringslivets-varsta-kundforolampningar/",
+"source": "Realtid (Finwire)",
+"sourceId": "realtid",
+"time": "2026-12-30T11:39:14Z",
+"seen": "2026-12-30T11:53:08Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {}
+},
 {
 "id": "e2fd5dee54da",
 "title": "Rysslands LNG-export ökade med 12,5 procent 2026 inför EU:s importförbud",
@@ -6698,40 +6724,6 @@
 "effect": 0,
 "effects": {
 "Microsoft": 0
-}
-},
-{
-"id": "71ddbe5457ab",
-"title": "RÄNTOR UPP, DOLLARN SIDLEDES",
-"url": "https://www.placera.se/telegram/rantor-valutor-rantor-upp-dollarn-sidledes-20261229",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-29T15:20:45Z",
-"seen": "2026-12-29T15:38:52Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {}
-},
-{
-"id": "63d46e882416",
-"title": "Anthropic stoppar datainsamling i Claude efter integritetskritik",
-"url": "https://www.placera.se/telegram/anthropic-anthropic-stoppar-datainsamling-i-claude-efter-integritetskritik-20261229",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-29T15:17:04Z",
-"seen": "2026-12-29T15:38:52Z",
-"companies": [
-"Anthropic",
-"Anthropic PBC"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Anthropic": 0,
-"Anthropic PBC": 0
 }
 }
 ],
