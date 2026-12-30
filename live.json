@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-30T12:47:46Z",
+"updated": "2026-12-30T12:52:35Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -7,15 +7,67 @@
 "realtid": "ok 10 from https://www.realtid.se/feed/",
 "affarsvarlden": "HTTPError: HTTP Error 404: Not Found (https://www.affarsvarlden.se/rss)",
 "borsvarlden": "HTTPError: HTTP Error 404: Not Found (https://borsvarlden.com/feed.xml)",
-"gnews-ratings": "ok 2 from https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-ratings": "ok 3 from https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-target": "ok 4 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-upgrade": "ok 1 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-cover": "empty https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-market": "ok 29 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
-"yahoo": "ok 19"
+"yahoo": "ok 19",
+"fi-insiders": "TimeoutError: The read operation timed out",
+"fi-shorts": "ok 326"
 },
 "news": [
+{
+"id": "bcfe5b5c1e20",
+"title": "Danske Bank höjer Lyko – aktien lyfter",
+"url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9fODE3VXhjMG96ZmZYaDVROEJxbVlrR2t4TDZ1YnNBdFZVWFhNVmtKY2laMmZHQ3dheUJSSEl1X29hODJsX21heUpzdkxxYVo1TGRncGNKbWxNZGZFTlZHTw?oc=5",
+"source": "EFN",
+"sourceId": "gnews-ratings",
+"time": "2026-12-30T12:51:11Z",
+"seen": "2026-12-30T12:52:35Z",
+"companies": [
+"Danske Bank"
+],
+"kind": "news",
+"cause": "Share move",
+"effect": 1,
+"effects": {
+"Danske Bank": 1
+}
+},
+{
+"id": "f624baff676c",
+"title": "Årets vinnare och förlorare på börsen: Läkemedel toppar båda listorna",
+"url": "https://www.placera.se/nyheter/arets-vinnare-och-forlorare-pa-borsen-lakemedel-toppar-bada-listorna-2026-12-30",
+"source": "Placera",
+"sourceId": "placera",
+"time": "2026-12-30T12:50:00Z",
+"seen": "2026-12-30T12:52:35Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {}
+},
+{
+"id": "e74f313ea4ca",
+"title": "Alzinova stärker medicinsk kompetens inför fas 2-studie",
+"url": "https://www.placera.se/telegram/alzinova-alzinova-starker-medicinsk-kompetens-infor-fas-2-studie-20261230",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-30T12:48:47Z",
+"seen": "2026-12-30T12:52:35Z",
+"companies": [
+"Alzinova"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Alzinova": 0
+}
+},
 {
 "id": "d6339c3dcd4d",
 "title": "Cybersäkerhetsaktier stiger i förhandeln",
@@ -27,6 +79,20 @@
 "companies": [],
 "kind": "news",
 "cause": "Share move",
+"effect": 1,
+"effects": {}
+},
+{
+"id": "f74dda993114",
+"title": "Investerarna skulle fly Trumps USA – nu tar landet rekordandel",
+"url": "https://www.realtid.se/bors-finans/investerarna-skulle-fly-trumps-usa-nu-tar-landet-rekordandel/",
+"source": "Realtid (Finwire)",
+"sourceId": "realtid",
+"time": "2026-12-30T12:44:53Z",
+"seen": "2026-12-30T12:52:35Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
 "effect": 1,
 "effects": {}
 },
@@ -66,6 +132,24 @@
 "Palo Alto Networks": 1,
 "Fortinet": 1,
 "Okta": 1
+}
+},
+{
+"id": "50e667ceae79",
+"title": "Alphabet Stock's Bigger Risk Is Spending, Not Stolen Code",
+"url": "https://www.trefis.com/stock/googl/articles/640224/alphabet-stock-s-bigger-risk-is-spending-not-stolen-code/2026-12-30?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-30T12:35:34Z",
+"seen": "2026-12-30T12:52:35Z",
+"companies": [
+"Alphabet"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Alphabet": 0
 }
 },
 {
@@ -6654,108 +6738,6 @@
 "effect": 1,
 "effects": {
 "Apple": 1
-}
-},
-{
-"id": "b1540d607c2c",
-"title": "S&P Global casts fresh doubt on Nvidia's financial outlook",
-"url": "https://www.thestreet.com/investing/nvidia-sp-credit-rating-downgrade?.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-29T16:15:38Z",
-"seen": "2026-12-29T16:38:46Z",
-"companies": [
-"Nvidia"
-],
-"kind": "news",
-"cause": "Outlook",
-"effect": 0,
-"effects": {
-"Nvidia": 0
-}
-},
-{
-"id": "b154d372dfed",
-"title": "Alphabet (GOOGL) CDS Costs Hit Record Highs",
-"url": "https://finance.yahoo.com/markets/stocks/articles/alphabet-googl-cds-costs-hit-160714769.html?.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-29T16:07:14Z",
-"seen": "2026-12-29T16:38:46Z",
-"companies": [
-"Alphabet"
-],
-"kind": "news",
-"cause": "News",
-"effect": 1,
-"effects": {
-"Alphabet": 1
-}
-},
-{
-"id": "e51ac7055091",
-"title": "Musk, Altman och Zuckerberg ska frågas ut om AI-säkerhet i USA:s kongress",
-"url": "https://www.placera.se/telegram/spacex-musk-altman-och-zuckerberg-ska-fragas-ut-om-ai-sakerhet-i-usa-s-kongress-20261229",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-29T16:00:48Z",
-"seen": "2026-12-29T16:04:19Z",
-"companies": [
-"Meta Platforms",
-"SpaceX",
-"Anthropic",
-"Alphabet",
-"Alphabet Pref B",
-"Alphabet Pref A",
-"Anthropic PBC"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Meta Platforms": 0,
-"SpaceX": 0,
-"Anthropic": 0,
-"Alphabet": 0,
-"Alphabet Pref B": 0,
-"Alphabet Pref A": 0,
-"Anthropic PBC": 0
-}
-},
-{
-"id": "5a093f28ce0e",
-"title": "Styrelseledamot i Nyab köper aktier för 0,1 miljoner kronor",
-"url": "https://www.placera.se/telegram/nyab-styrelseledamot-i-nyab-koper-aktier-for-0-1-miljoner-kronor-20261229",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-29T15:58:53Z",
-"seen": "2026-12-29T15:59:25Z",
-"companies": [
-"NYAB"
-],
-"kind": "news",
-"cause": "Deal or takeover",
-"effect": 0,
-"effects": {
-"NYAB": 0
-}
-},
-{
-"id": "f1a499e0d10c",
-"title": "While Amazon Is Buying Nuclear Power, This Small Nuclear Stock Is Buying Uranium Assets. Is It Worth Investing In?",
-"url": "https://247wallst.com/investing/2026/12/29/while-amazon-is-buying-nuclear-power-this-small-nuclear-stock-is-buying-uranium-assets-is-it-worth-investing-in/?.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-29T15:56:49Z",
-"seen": "2026-12-29T16:38:46Z",
-"companies": [
-"Amazon"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Amazon": 0
 }
 }
 ],
@@ -17812,32 +17794,25 @@
 }
 ],
 "shorts": {
-"International Petroleum Corporation": {
-"pct": 1.29,
+"Munters": {
+"pct": 7.79,
 "date": "2026-12-29",
-"issuer": "INTERNATIONAL PETROLEUM CORPORATION",
-"prev": 1.27,
+"issuer": "Munters Group AB",
+"prev": 7.66,
 "changed": "2026-12-30"
 },
-"Hacksaw": {
-"pct": 7.12,
+"SBB B": {
+"pct": 13.29,
 "date": "2026-12-29",
-"issuer": "Hacksaw AB",
-"prev": 7.03,
-"changed": "2026-12-30"
-},
-"Holmen B": {
-"pct": 2.04,
-"date": "2026-12-22",
-"issuer": "Holmen Aktiebolag",
-"prev": 2.14,
+"issuer": "Samhällsbyggnadsbolaget i Norden AB",
+"prev": 13.39,
 "changed": "2026-12-30"
 },
 "Hexatronic": {
-"pct": 6.99,
+"pct": 6.88,
 "date": "2026-12-22",
 "issuer": "Hexatronic Group AB",
-"prev": 7.11,
+"prev": 6.99,
 "changed": "2026-12-30"
 },
 "Hexagon B": {
@@ -17859,20 +17834,6 @@
 "date": "2026-12-29",
 "issuer": "Stillfront Group AB (publ)",
 "prev": 2.63,
-"changed": "2026-12-30"
-},
-"Munters": {
-"pct": 7.66,
-"date": "2026-12-29",
-"issuer": "Munters Group AB",
-"prev": 7.82,
-"changed": "2026-12-30"
-},
-"SBB B": {
-"pct": 13.39,
-"date": "2026-12-29",
-"issuer": "Samhällsbyggnadsbolaget i Norden AB",
-"prev": 13.5,
 "changed": "2026-12-30"
 },
 "Castellum": {
@@ -18091,6 +18052,13 @@
 "issuer": "Yubico AB",
 "prev": 2.36,
 "changed": "2026-12-29"
+},
+"International Petroleum Corporation": {
+"pct": 1.27,
+"date": "2026-12-28",
+"issuer": "INTERNATIONAL PETROLEUM CORPORATION",
+"prev": 1.29,
+"changed": "2026-12-30"
 },
 "Hemnet": {
 "pct": 13.31,
@@ -18461,6 +18429,13 @@
 "date": "2026-12-23",
 "issuer": "White Pearl Technology Group AB"
 },
+"Hacksaw": {
+"pct": 7.03,
+"date": "2026-12-23",
+"issuer": "Hacksaw AB",
+"prev": 7.12,
+"changed": "2026-12-30"
+},
 "Unibap Space Solutions": {
 "pct": 0.19,
 "date": "2026-12-23",
@@ -18755,6 +18730,13 @@
 "issuer": "Nobia AB",
 "prev": 1.2,
 "changed": "2026-12-29"
+},
+"Holmen B": {
+"pct": 2.14,
+"date": "2026-12-22",
+"issuer": "Holmen Aktiebolag",
+"prev": 2.04,
+"changed": "2026-12-30"
 },
 "Röko": {
 "pct": 3.71,
@@ -19968,6 +19950,54 @@
 }
 },
 "shortChanges": [
+{
+"id": "df18f90ed5e8",
+"name": "Holmen B",
+"from": 2.04,
+"to": 2.14,
+"date": "2026-12-22",
+"seen": "2026-12-30T12:52:35Z"
+},
+{
+"id": "4a790cf4f0e8",
+"name": "Hacksaw",
+"from": 7.12,
+"to": 7.03,
+"date": "2026-12-23",
+"seen": "2026-12-30T12:52:35Z"
+},
+{
+"id": "0c5d518e168f",
+"name": "International Petroleum Corporation",
+"from": 1.29,
+"to": 1.27,
+"date": "2026-12-28",
+"seen": "2026-12-30T12:52:35Z"
+},
+{
+"id": "4287b131ec0e",
+"name": "Hexatronic",
+"from": 6.99,
+"to": 6.88,
+"date": "2026-12-22",
+"seen": "2026-12-30T12:52:35Z"
+},
+{
+"id": "1d5c84bb0c00",
+"name": "SBB B",
+"from": 13.39,
+"to": 13.29,
+"date": "2026-12-29",
+"seen": "2026-12-30T12:52:35Z"
+},
+{
+"id": "98a50afbebcb",
+"name": "Munters",
+"from": 7.66,
+"to": 7.79,
+"date": "2026-12-29",
+"seen": "2026-12-30T12:52:35Z"
+},
 {
 "id": "d549fd5a7793",
 "name": "Holmen B",
@@ -22319,54 +22349,6 @@
 "to": 9.8,
 "date": "2026-12-28",
 "seen": "2026-12-29T09:37:17Z"
-},
-{
-"id": "333dce3ebbf9",
-"name": "Studsvik",
-"from": 2.9,
-"to": 2.89,
-"date": "2026-12-23",
-"seen": "2026-12-29T09:22:10Z"
-},
-{
-"id": "63da0e76ef9d",
-"name": "Billerud",
-"from": 2.46,
-"to": 2.36,
-"date": "2026-12-23",
-"seen": "2026-12-29T09:22:10Z"
-},
-{
-"id": "4e0b6065044d",
-"name": "Cibus Real Estate",
-"from": 12.4,
-"to": 12.5,
-"date": "2026-12-28",
-"seen": "2026-12-29T09:22:10Z"
-},
-{
-"id": "12d4b007da38",
-"name": "Gapwaves",
-"from": 0.6,
-"to": 0.46,
-"date": "2026-12-23",
-"seen": "2026-12-29T09:22:10Z"
-},
-{
-"id": "def67bbbd233",
-"name": "Note",
-"from": 4.51,
-"to": 4.4,
-"date": "2026-12-25",
-"seen": "2026-12-29T08:57:48Z"
-},
-{
-"id": "cf2af9d6da62",
-"name": "Cibus Real Estate",
-"from": 12.31,
-"to": 12.4,
-"date": "2026-12-28",
-"seen": "2026-12-29T08:57:48Z"
 }
 ],
 "analystCounts": {
@@ -22736,6 +22718,6 @@
 "sell": 0
 }
 },
-"fiAt": "2026-12-30T12:37:51Z",
+"fiAt": "2026-12-30T12:52:35Z",
 "checked": "2026-12-30T12:00:00Z"
 }
