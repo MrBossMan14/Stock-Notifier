@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-30T08:48:09Z",
+"updated": "2026-12-30T08:53:26Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -13,11 +13,27 @@
 "gnews-cover": "empty https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-market": "ok 28 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
-"yahoo": "ok 19",
-"fi-insiders": "TimeoutError: The read operation timed out",
-"fi-shorts": "HTTPError: HTTP Error 404: Not Found"
+"yahoo": "ok 19"
 },
 "news": [
+{
+"id": "0602707fdc78",
+"title": "Börsen stiger – Munters lyfter på stororder",
+"url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPanZfOVlPd0E1MHMtMFd6Q1d1OVUzQXg1Y3FBbzNrM0s1OVRkekx3YnhZV2JrREI3UkVxSng3N0UwTXlOLXV5UWRJOEhLUVhwNENhQlFYb3M3MG1SejFsR1pwWF9wU05RR2tmSVVBUjZzN0ZySnhmZWhWbDdJWTV4WlNXLXM?oc=5",
+"source": "Affärsvärlden",
+"sourceId": "gnews-market",
+"time": "2026-12-30T08:48:19Z",
+"seen": "2026-12-30T08:53:26Z",
+"companies": [
+"Munters"
+],
+"kind": "news",
+"cause": "New order",
+"effect": 1,
+"effects": {
+"Munters": 1
+}
+},
 {
 "id": "2a0925e0c5d7",
 "title": "Indonesien tillbakavisar att det vidareexporterar Nvidia-chip",
@@ -94,6 +110,20 @@
 "kind": "news",
 "cause": "Share move",
 "effect": 1,
+"effects": {}
+},
+{
+"id": "93f2b94df1f1",
+"title": "UPPMANAR BANKER SIMULERA CYBERATTACKER",
+"url": "https://www.placera.se/telegram/indien-uppmanar-banker-simulera-cyberattacker-rtrs-20261230",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-30T08:35:27Z",
+"seen": "2026-12-30T08:53:26Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": 0,
 "effects": {}
 },
 {
@@ -637,6 +667,20 @@
 "effects": {
 "Scandi Standard": 0
 }
+},
+{
+"id": "5a4efdb985f8",
+"title": "Stockholmsbörsen väntas öppna svagt upp på årets sista handelsdag",
+"url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPaC1LUlZLWGxFeFhFazRFSXBMdG1PekRkZjZta1RYQUNBLWczS3VscVBMWlBTS0lrZmluQS1TNDhtbWhTZXluaDNXZTB1YnRJS3R1VFpPUUlMT2pYOHhpVm5sTkptc2pTal9MSVNxb3FjaEROUTl3M1RRN3hvNnN3OE9EWkk0Z2EtR2R6MmZmbm1Yb2IzODF1a2VuZkhmQQ?oc=5",
+"source": "https://morgonbladet.se/",
+"sourceId": "gnews-market",
+"time": "2026-12-30T07:37:58Z",
+"seen": "2026-12-30T08:53:26Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": -1,
+"effects": {}
 },
 {
 "id": "57957b3e811b",
@@ -6666,56 +6710,6 @@
 ],
 "summary": "Danske Bank raised its Chemometec target to 975 DKK from 760 DKK and still says buy.",
 "kind": "rating"
-},
-{
-"id": "063a13eaa6d4",
-"title": "Europeiska gaspriser sjunker på prognoser om milt väder",
-"url": "https://www.placera.se/telegram/europeiska-gaspriser-sjunker-pa-prognoser-om-milt-vader-20261229",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-29T12:31:23Z",
-"seen": "2026-12-29T12:32:30Z",
-"companies": [],
-"kind": "news",
-"cause": "Outlook",
-"effect": -1,
-"effects": {}
-},
-{
-"id": "5fedbc0b15c8",
-"title": "US dramatically expands Tesla door handle investigation to include all five models",
-"url": "https://finance.yahoo.com/markets/stocks/article/us-dramatically-expands-tesla-door-handle-investigation-to-include-all-five-models-123029006.html?.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-29T12:30:29Z",
-"seen": "2026-12-29T12:37:21Z",
-"companies": [
-"Tesla"
-],
-"kind": "news",
-"cause": "Legal or probe",
-"effect": -1,
-"effects": {
-"Tesla": -1
-}
-},
-{
-"id": "72e977d5ff75",
-"title": "Volkswagen återupplivar småbilen Up som elbil",
-"url": "https://www.placera.se/telegram/volkswagen-aterupplivar-smabilen-up-som-elbil-20261229",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-29T12:29:40Z",
-"seen": "2026-12-29T12:32:30Z",
-"companies": [
-"Volkswagen"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Volkswagen": 0
-}
 }
 ],
 "ratings": [
