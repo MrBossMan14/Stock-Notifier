@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-30T08:58:19Z",
+"updated": "2026-12-30T09:03:11Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -11,11 +11,83 @@
 "gnews-target": "ok 5 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-upgrade": "ok 1 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-cover": "empty https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-market": "ok 28 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-market": "ok 29 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
-"yahoo": "ok 19"
+"yahoo": "ok 19",
+"fi-insiders": "TimeoutError: The read operation timed out",
+"fi-shorts": "HTTPError: HTTP Error 404: Not Found"
 },
 "news": [
+{
+"id": "80d9cea75673",
+"title": "Gazproms gasexport till Europa kvar på lägsta nivån på 50 år",
+"url": "https://www.placera.se/telegram/gazproms-gasexport-till-europa-kvar-pa-lagsta-nivan-pa-50-ar-20261230",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-30T09:01:24Z",
+"seen": "2026-12-30T09:03:11Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {}
+},
+{
+"id": "374c81d73ea8",
+"title": "Företagsförtroendet i Italien ökade i december",
+"url": "https://www.placera.se/telegram/foretagsfortroendet-i-italien-okade-i-december-20261230",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-30T09:01:12Z",
+"seen": "2026-12-30T09:03:11Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": 1,
+"effects": {}
+},
+{
+"id": "f42c988ef7b6",
+"title": "Konsumentförtroendet i Italien lägre än väntat i december",
+"url": "https://www.placera.se/telegram/konsumentfortroendet-i-italien-lagre-an-vantat-i-december-20261230",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-30T09:01:08Z",
+"seen": "2026-12-30T09:03:11Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {}
+},
+{
+"id": "8ffd2f2d3425",
+"title": "Penningmängden i EMU ökade mindre än väntat i årstakt i november",
+"url": "https://www.placera.se/telegram/penningmangden-i-emu-okade-mindre-an-vantat-i-arstakt-i-november-20261230",
+"source": "Placera (Finwire)",
+"sourceId": "placera-wire",
+"time": "2026-12-30T09:00:17Z",
+"seen": "2026-12-30T09:03:11Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": 1,
+"effects": {}
+},
+{
+"id": "a22419bc966c",
+"title": "Börsen idag: Årets sista handelsdag inleds i grönt",
+"url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQMmV4UGNXY1VORElBT3dXU3c0QmlrcGtVNHNRN1h6N0F2VXJlWDQyUnJWelJPWHlvcERscGlka0xfbVl2WTFtdUVoMFJMeEJRN2RmTXFFMUtHUFAyRTdod1lfS19qZVdsTU9WaDZzV0FabFA1eFIySEhmUzY4eFQ1RFhTekNYOWRBNTdNQmhEYw?oc=5",
+"source": "Börskollen",
+"sourceId": "gnews-market",
+"time": "2026-12-30T08:52:00Z",
+"seen": "2026-12-30T09:03:11Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {}
+},
 {
 "id": "e1d2092fb821",
 "title": "OMXS30 stiger 0,16 % till 3 385,80 – Hexagon B i topp medan oljan faller över 1 %",
@@ -6645,88 +6717,6 @@
 "cause": "News",
 "effect": 0,
 "effects": {}
-},
-{
-"id": "0b4b3b9ffc84",
-"title": "Barclays räknar med lägre inflation i euroområdet i december, men stiger igen i januari",
-"url": "https://www.placera.se/telegram/barclays-raknar-med-lagre-inflation-i-euroomradet-i-december-men-stiger-igen-i-januari-20261229",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-29T12:46:52Z",
-"seen": "2026-12-29T13:30:22Z",
-"companies": [],
-"kind": "news",
-"cause": "Share move",
-"effect": 1,
-"effects": {}
-},
-{
-"id": "7b45ed32c0f3",
-"title": "Londons befolkning har minskat i 20 år – därför ratas huvudstaden",
-"url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOanA1bkxlaHJOdnlkMVRWNHVfSWVGdWxnekxDRzYweFhBakxwakcwMlliSVFhYXpvUUZjTVBHbDUtWmd2dFVyYVc5M3lzd1JmM3RlUkZoQXpwdkE5TG1Ndk1ydGRlLXJucXJyUnQ5OVc2VC1VRzZ1NzVPS2tKU1FGT2huVzM?oc=5",
-"source": "EFN",
-"sourceId": "gnews-market",
-"time": "2026-12-29T12:45:00Z",
-"seen": "2026-12-29T17:08:39Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {}
-},
-{
-"id": "005a02423db1",
-"title": "Elon Musk says SpaceX pays 'same price as everyone else' for Nvidia chips",
-"url": "https://finance.yahoo.com/markets/stocks/article/elon-musk-says-spacex-pays-same-price-as-everyone-else-for-nvidia-chips-123658320.html?.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-29T12:36:58Z",
-"seen": "2026-12-29T13:30:22Z",
-"companies": [
-"Nvidia"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Nvidia": 0
-}
-},
-{
-"id": "ae008880cef2",
-"title": "Nvidia Stock Could Hit $400 by 2028. Here's What Has to Happen.",
-"url": "https://www.fool.com/investing/2026/12/29/nvidia-stock-could-hit-usd400-by-2028-here-s-what-has-to-happen/?.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-29T12:35:01Z",
-"seen": "2026-12-29T13:30:22Z",
-"companies": [
-"Nvidia"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Nvidia": 0
-}
-},
-{
-"id": "35fefb12d120",
-"title": "Breakfast News: Nvidia’s Road Ahead",
-"url": "https://www.fool.com/investing/breakfast-news/2026/12/29/breakfast-news/?.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-29T12:35:01Z",
-"seen": "2026-12-29T13:30:22Z",
-"companies": [
-"Nvidia"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Nvidia": 0
-}
 }
 ],
 "ratings": [
@@ -23028,6 +23018,6 @@
 "sell": 0
 }
 },
-"fiAt": "2026-12-30T08:48:09Z",
-"checked": "2026-12-30T08:00:00Z"
+"fiAt": "2026-12-30T09:03:11Z",
+"checked": "2026-12-30T09:00:00Z"
 }
