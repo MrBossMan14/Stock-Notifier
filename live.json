@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-30T20:47:48Z",
+"updated": "2026-12-30T21:02:30Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -7,17 +7,53 @@
 "realtid": "ok 10 from https://www.realtid.se/feed/",
 "affarsvarlden": "HTTPError: HTTP Error 404: Not Found (https://www.affarsvarlden.se/rss)",
 "borsvarlden": "HTTPError: HTTP Error 404: Not Found (https://borsvarlden.com/feed.xml)",
-"gnews-ratings": "ok 5 from https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-ratings": "ok 6 from https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-target": "ok 5 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-upgrade": "ok 3 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-cover": "empty https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-market": "ok 39 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-market": "ok 40 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
-"yahoo": "ok 19",
+"yahoo": "ok 20",
 "fi-insiders": "ok 50",
 "fi-shorts": "ok 326"
 },
 "news": [
+{
+"id": "4a528f7e3e65",
+"title": "Berkshire Hathaway (BRK-B) Is Up 18% Since September. Can It Compound Without Buffett?",
+"url": "https://finance.yahoo.com/markets/stocks/articles/berkshire-hathaway-brk-b-18-204526497.html?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-30T20:45:26Z",
+"seen": "2026-12-30T21:02:30Z",
+"companies": [
+"Berkshire Hathaway B"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Berkshire Hathaway B": 0
+}
+},
+{
+"id": "3d59de8bb20b",
+"title": "Musk: “Tesla Shanghai Is Incredible.” It Built 1 Million Cars in 2026, and a Record Year Is in Reach",
+"url": "https://www.tikr.com/blog/musk-tesla-shanghai-is-incredible-it-built-1-million-cars-in-2026-and-a-record-year-is-in-reach?ref=yahoofinance&tlnk=yf-261230-68vcx88m&.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-30T20:44:37Z",
+"seen": "2026-12-30T21:02:30Z",
+"companies": [
+"Tesla"
+],
+"kind": "news",
+"cause": "News",
+"effect": 1,
+"effects": {
+"Tesla": 1
+}
+},
 {
 "id": "cca9ccacc78a",
 "title": "Should You Forget Anthropic and Buy Nvidia Instead?",
@@ -6779,38 +6815,6 @@
 "effects": {
 "Moderna": 1
 }
-},
-{
-"id": "82dc5f0294e3",
-"title": "USA viktiga bolag - Whirlpool backade 9,5 procent",
-"url": "https://www.placera.se/telegram/usa-viktiga-bolag-whirlpool-backade-9-5-procent-20261230",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-30T05:53:03Z",
-"seen": "2026-12-30T05:58:24Z",
-"companies": [],
-"kind": "news",
-"cause": "Share move",
-"effect": -1,
-"effects": {}
-},
-{
-"id": "77ad51bc02a9",
-"title": "Nordiska aktier i Nordamerika - Autoliv steg 0,6 procent",
-"url": "https://www.placera.se/telegram/nordiska-aktier-i-nordamerika-autoliv-steg-0-6-procent-20261230",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-30T05:51:41Z",
-"seen": "2026-12-30T05:53:31Z",
-"companies": [
-"Autoliv SDB"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Autoliv SDB": 0
-}
 }
 ],
 "ratings": [
@@ -8305,6 +8309,26 @@
 ],
 "insiders": [
 {
+"id": "A004E9341",
+"published": "2026-12-30",
+"company": "Micropos Medical AB (publ)",
+"person": "Richard Birger Forsberg",
+"role": "CEO",
+"related": false,
+"kind": "Förvärv",
+"action": "bought",
+"instrument": "Micropos Medical / SE0002834507",
+"type": "Aktie",
+"date": "2026-12-30",
+"volume": 4300.0,
+"price": 1.52,
+"currency": "SEK",
+"amount": 6536,
+"status": "",
+"url": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Rapportsammanst%C3%A4llning/Index/A004E934-1?s%C3%B6kfunktion=Insyn",
+"name": "Micropos Medical"
+},
+{
 "id": "A004E9331",
 "published": "2026-12-30",
 "company": "Boho Group AB",
@@ -8523,6 +8547,26 @@
 "status": "",
 "url": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Rapportsammanst%C3%A4llning/Index/A004E918-1?s%C3%B6kfunktion=Insyn",
 "name": "Sarsys-asft"
+},
+{
+"id": "A004E9341",
+"published": "2026-12-30",
+"company": "Micropos Medical AB (publ)",
+"person": "Richard Birger Forsberg",
+"role": "CEO",
+"related": false,
+"kind": "Förvärv",
+"action": "bought",
+"instrument": "Micropos Medical / SE0002834507",
+"type": "Aktie",
+"date": "2026-12-29",
+"volume": 16000.0,
+"price": 1.47,
+"currency": "SEK",
+"amount": 23520,
+"status": "",
+"url": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Rapportsammanst%C3%A4llning/Index/A004E934-1?s%C3%B6kfunktion=Insyn",
+"name": "Micropos Medical"
 },
 {
 "id": "A004E9331",
@@ -8983,6 +9027,26 @@
 "status": "",
 "url": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Rapportsammanst%C3%A4llning/Index/A004E913-1?s%C3%B6kfunktion=Insyn",
 "name": "Skolon"
+},
+{
+"id": "A004E9341",
+"published": "2026-12-30",
+"company": "Micropos Medical AB (publ)",
+"person": "Richard Birger Forsberg",
+"role": "CEO",
+"related": false,
+"kind": "Förvärv",
+"action": "bought",
+"instrument": "Micropos Medical / SE0002834507",
+"type": "Aktie",
+"date": "2026-12-28",
+"volume": 37000.0,
+"price": 1.49,
+"currency": "SEK",
+"amount": 55130,
+"status": "",
+"url": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Rapportsammanst%C3%A4llning/Index/A004E934-1?s%C3%B6kfunktion=Insyn",
+"name": "Micropos Medical"
 },
 {
 "id": "A004E9331",
@@ -23176,6 +23240,6 @@
 "sell": 0
 }
 },
-"fiAt": "2026-12-30T20:47:48Z",
-"checked": "2026-12-30T20:00:00Z"
+"fiAt": "2026-12-30T21:02:30Z",
+"checked": "2026-12-30T21:00:00Z"
 }
