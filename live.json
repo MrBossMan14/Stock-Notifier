@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-30T23:26:48Z",
+"updated": "2026-12-30T23:31:39Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -7,13 +7,15 @@
 "realtid": "ok 10 from https://www.realtid.se/feed/",
 "affarsvarlden": "HTTPError: HTTP Error 404: Not Found (https://www.affarsvarlden.se/rss)",
 "borsvarlden": "HTTPError: HTTP Error 404: Not Found (https://borsvarlden.com/feed.xml)",
-"gnews-ratings": "ok 5 from https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-ratings": "ok 6 from https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-target": "ok 5 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-upgrade": "ok 3 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-cover": "empty https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-market": "ok 35 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
-"yahoo": "ok 20"
+"yahoo": "ok 20",
+"fi-insiders": "ok 50",
+"fi-shorts": "ok 326"
 },
 "news": [
 {
@@ -18384,6 +18386,13 @@
 }
 ],
 "shorts": {
+"Storskogen": {
+"pct": 1.75,
+"date": "2026-12-21",
+"issuer": "Storskogen Group AB (publ)",
+"prev": 1.94,
+"changed": "2026-12-30"
+},
 "New Wave": {
 "pct": 8.37,
 "date": "2026-12-30",
@@ -18396,13 +18405,6 @@
 "date": "2026-12-30",
 "issuer": "Hexagon Aktiebolag",
 "prev": 2.15,
-"changed": "2026-12-30"
-},
-"Camurus": {
-"pct": 3.36,
-"date": "2026-12-30",
-"issuer": "Camurus AB",
-"prev": 3.16,
 "changed": "2026-12-30"
 },
 "Skanska B": {
@@ -19189,6 +19191,13 @@
 "prev": 0.19,
 "changed": "2026-12-29"
 },
+"Camurus": {
+"pct": 3.16,
+"date": "2026-12-28",
+"issuer": "Camurus AB",
+"prev": 3.36,
+"changed": "2026-12-30"
+},
 "SEB A": {
 "pct": 1.3,
 "date": "2026-12-23",
@@ -19529,13 +19538,6 @@
 "date": "2026-12-09",
 "issuer": "Oncopeptides AB",
 "prev": 2.09,
-"changed": "2026-12-29"
-},
-"Storskogen": {
-"pct": 1.94,
-"date": "2026-12-21",
-"issuer": "Storskogen Group AB (publ)",
-"prev": 2.3,
 "changed": "2026-12-29"
 },
 "Creades": {
@@ -20546,6 +20548,22 @@
 }
 },
 "shortChanges": [
+{
+"id": "f9ae92066dd6",
+"name": "Camurus",
+"from": 3.36,
+"to": 3.16,
+"date": "2026-12-28",
+"seen": "2026-12-30T23:31:39Z"
+},
+{
+"id": "b41a3cb277bb",
+"name": "Storskogen",
+"from": 1.94,
+"to": 1.75,
+"date": "2026-12-21",
+"seen": "2026-12-30T23:31:39Z"
+},
 {
 "id": "b20d4b567e09",
 "name": "Hexagon B",
@@ -22929,22 +22947,6 @@
 "to": 2.02,
 "date": "2026-12-28",
 "seen": "2026-12-29T13:46:10Z"
-},
-{
-"id": "92274e908fad",
-"name": "Itab",
-"from": 0.78,
-"to": 0.88,
-"date": "2026-12-28",
-"seen": "2026-12-29T13:30:22Z"
-},
-{
-"id": "3e247bd0321d",
-"name": "Hemnet",
-"from": 13.41,
-"to": 13.31,
-"date": "2026-12-22",
-"seen": "2026-12-29T13:30:22Z"
 }
 ],
 "analystCounts": {
@@ -23314,6 +23316,6 @@
 "sell": 0
 }
 },
-"fiAt": "2026-12-30T23:16:54Z",
+"fiAt": "2026-12-30T23:31:39Z",
 "checked": "2026-12-30T23:00:00Z"
 }
