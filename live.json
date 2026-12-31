@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-31T07:15:36Z",
+"updated": "2026-12-31T07:20:27Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -11,11 +11,27 @@
 "gnews-target": "ok 5 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-upgrade": "ok 3 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-cover": "empty https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-market": "ok 38 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-market": "ok 37 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
-"yahoo": "ok 18"
+"yahoo": "ok 18",
+"fi-insiders": "ok 50",
+"fi-shorts": "ok 326"
 },
 "news": [
+{
+"id": "a908f92b637a",
+"title": "Hackare bakom tusentals obehöriga banköverföringar",
+"url": "https://www.realtid.se/bors-finans/bank-fintech/hackare-bakom-tusentals-obehoriga-bankoverforingar/",
+"source": "Realtid (Finwire)",
+"sourceId": "realtid",
+"time": "2026-12-31T07:15:29Z",
+"seen": "2026-12-31T07:20:27Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {}
+},
 {
 "id": "3aad38ef5629",
 "title": "Stockholmsbörsen hade flest noteringar i Europa 2026",
@@ -6897,20 +6913,6 @@
 "source": "Placera",
 "sourceId": "placera",
 "time": "2026-12-30T07:22:29Z",
-"seen": "2026-12-30T07:57:12Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {}
-},
-{
-"id": "9dbeb3baf470",
-"title": "Stockholm mot starkt avslut på året – och åttonde raka plusdagen",
-"url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQVzhCeEtpd0p6TG1TUk9kcklLb2x5Ums3SnBaSjhaZENYc2hGcXdSYzZ1YS1peVpKQUw0NE1LQW1RSnFmMTJhUE53SWt6MWRqYnBvVXdGMEl0Ui1lMzA4Ymw3N25md21VcEt3bVRXSUlXdzNjM2hoTlpfZDkwZmE1LXFkNA?oc=5",
-"source": "EFN",
-"sourceId": "gnews-market",
-"time": "2026-12-30T07:21:50Z",
 "seen": "2026-12-30T07:57:12Z",
 "companies": [],
 "kind": "news",
@@ -16772,18 +16774,18 @@
 }
 ],
 "shorts": {
+"Intrum": {
+"pct": 10.76,
+"date": "2026-12-30",
+"issuer": "Intrum AB",
+"prev": 10.86,
+"changed": "2026-12-31"
+},
 "Note": {
 "pct": 4.58,
 "date": "2026-12-30",
 "issuer": "NOTE AB (publ)",
 "prev": 4.68,
-"changed": "2026-12-31"
-},
-"Intrum": {
-"pct": 10.86,
-"date": "2026-12-30",
-"issuer": "Intrum AB",
-"prev": 10.93,
 "changed": "2026-12-31"
 },
 "Cibus Real Estate": {
@@ -18934,6 +18936,14 @@
 }
 },
 "shortChanges": [
+{
+"id": "8dad81628562",
+"name": "Intrum",
+"from": 10.86,
+"to": 10.76,
+"date": "2026-12-30",
+"seen": "2026-12-31T07:20:27Z"
+},
 {
 "id": "8eaf3f67a953",
 "name": "Note",
@@ -21325,14 +21335,6 @@
 "to": 4.95,
 "date": "2026-12-28",
 "seen": "2026-12-29T23:13:49Z"
-},
-{
-"id": "5d73ab33e951",
-"name": "Catena",
-"from": 3.3,
-"to": 3.4,
-"date": "2026-12-29",
-"seen": "2026-12-29T22:58:53Z"
 }
 ],
 "analystCounts": {
@@ -21702,6 +21704,6 @@
 "sell": 0
 }
 },
-"fiAt": "2026-12-31T07:05:42Z",
+"fiAt": "2026-12-31T07:20:27Z",
 "checked": "2026-12-31T07:00:00Z"
 }
