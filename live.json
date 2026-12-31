@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-31T08:51:03Z",
+"updated": "2026-12-31T09:00:57Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -9,13 +9,11 @@
 "borsvarlden": "HTTPError: HTTP Error 404: Not Found (https://borsvarlden.com/feed.xml)",
 "gnews-ratings": "ok 5 from https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-target": "ok 4 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-upgrade": "ok 3 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-upgrade": "HTTPError: HTTP Error 429: Too Many Requests (https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv)",
 "gnews-cover": "empty https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-market": "ok 32 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
-"yahoo": "ok 19",
-"fi-insiders": "ok 50",
-"fi-shorts": "ok 326"
+"yahoo": "ok 19"
 },
 "news": [
 {
@@ -3293,6 +3291,20 @@
 "effects": {
 "Nvidia": -1
 }
+},
+{
+"id": "055deb36000a",
+"title": "Wall Street fortsatte ner – cybersäkerhet mot strömmen",
+"url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9qS09HSnVPUHFhSjAwVktoRVV6TWVIOEV1N3lJeWQ4ajhiSG5NSFpJVzRjTVU4Ni00YTdJZmFxbFpzMkMweDNIbllpWnM2SkEtc3Q5eUEzQ2d5em1zcEtzUnoxeUZJZU1jQzg0TGwwUW56YjBjbDE1Sg?oc=5",
+"source": "Omni – Alla nyheter. Alla perspektiv.",
+"sourceId": "gnews-market",
+"time": "2026-12-30T14:37:03Z",
+"seen": "2026-12-31T09:00:57Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {}
 },
 {
 "id": "3c8ab956ffa9",
@@ -6916,20 +6928,6 @@
 "kind": "news",
 "cause": "News",
 "effect": 0,
-"effects": {}
-},
-{
-"id": "0aefd145c612",
-"title": "Bostadsmarknaden splittras – nya räntehöjningar hotar prisfesten",
-"url": "https://www.realtid.se/fastigheter/bostadsmarknaden-splittras-nya-rantehojningar-hotar-prisfesten/",
-"source": "Realtid (Finwire)",
-"sourceId": "realtid",
-"time": "2026-12-30T07:26:27Z",
-"seen": "2026-12-30T07:57:12Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": 1,
 "effects": {}
 }
 ],
@@ -21717,5 +21715,5 @@
 }
 },
 "fiAt": "2026-12-31T08:51:03Z",
-"checked": "2026-12-31T08:00:00Z"
+"checked": "2026-12-31T09:00:00Z"
 }
