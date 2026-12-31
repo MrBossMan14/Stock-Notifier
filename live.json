@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-31T13:56:28Z",
+"updated": "2026-12-31T14:01:20Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -7,15 +7,35 @@
 "realtid": "ok 10 from https://www.realtid.se/feed/",
 "affarsvarlden": "HTTPError: HTTP Error 404: Not Found (https://www.affarsvarlden.se/rss)",
 "borsvarlden": "HTTPError: HTTP Error 404: Not Found (https://borsvarlden.com/feed.xml)",
-"gnews-ratings": "ok 5 from https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-ratings": "HTTPError: HTTP Error 429: Too Many Requests (https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv)",
 "gnews-target": "ok 4 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-upgrade": "ok 2 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-cover": "empty https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-market": "ok 36 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-market": "HTTPError: HTTP Error 429: Too Many Requests (https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv)",
 "placera-wire": "ok 50 from page",
 "yahoo": "ok 20"
 },
 "news": [
+{
+"id": "a2216ac13b97",
+"title": "28 Funds Dumped Alphabet While 14 Piled Into Meta—Quit Buying the Loser’s Dip",
+"url": "https://247wallst.com/investing/2026/12/31/28-funds-dumped-alphabet-while-14-piled-into-meta-quit-buying-the-losers-dip/?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-31T13:45:44Z",
+"seen": "2026-12-31T14:01:20Z",
+"companies": [
+"Alphabet",
+"Meta"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Alphabet": 0,
+"Meta": 0
+}
+},
 {
 "id": "8e77483992b6",
 "title": "NIL Club Brought Subway, Meta and Amazon to College Athletes in 2026 and Added New Ways to Earn",
@@ -52,6 +72,24 @@
 "effect": 0,
 "effects": {
 "Amazon": 0
+}
+},
+{
+"id": "ead584d57c25",
+"title": "Claude “Feels Pretty Clunky” Next to Meta’s Muse, per SaaStr’s Jason Lemkin. That’s Great News for Meta",
+"url": "https://www.tikr.com/blog/claude-feels-pretty-clunky-next-to-metas-muse-per-saastrs-jason-lemkin-thats-great-news-for-meta?ref=yahoofinance&tlnk=yf-261231-v24g4vrq&.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-31T13:37:49Z",
+"seen": "2026-12-31T14:01:20Z",
+"companies": [
+"Meta"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Meta": 0
 }
 },
 {
@@ -6965,34 +7003,6 @@
 "source": "Placera",
 "sourceId": "placera",
 "time": "2026-12-30T09:16:02Z",
-"seen": "2026-12-30T09:18:10Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {}
-},
-{
-"id": "71bd87b28652",
-"title": "Di spår börsnedgång på 5–10 procent under 2027",
-"url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQYjFsMzlNQ3ZoZElScnJMR29RUS1SZ1dwRFN1YzlKbGxWVFNRODhzV09jZXI4WXhvbzVfOUNGei1FS3ZfU2Y1RlNKeENTa05Gdm9fampCVzNJU0VXbG03LU9TNmgzbHJObENRQW8wLXhsRWZYVWx1QTNNZG9BUkJvemhTQ1I?oc=5",
-"source": "Börsvärlden",
-"sourceId": "gnews-market",
-"time": "2026-12-30T09:14:00Z",
-"seen": "2026-12-30T09:18:10Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": -1,
-"effects": {}
-},
-{
-"id": "6a18096e9cf3",
-"title": "Två aktier har hittills i dag noterat nytt 52-veckorslägsta på Stockholmsbörsen",
-"url": "https://www.placera.se/telegram/tva-aktier-har-hittills-i-dag-noterat-nytt-52-veckorslagsta-pa-stockholmsborsen-20261230",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-30T09:13:13Z",
 "seen": "2026-12-30T09:18:10Z",
 "companies": [],
 "kind": "news",
@@ -21409,5 +21419,5 @@
 }
 },
 "fiAt": "2026-12-31T13:51:23Z",
-"checked": "2026-12-31T13:00:00Z"
+"checked": "2026-12-31T14:00:00Z"
 }
