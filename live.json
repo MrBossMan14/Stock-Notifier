@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-31T19:04:01Z",
+"updated": "2026-12-31T19:35:55Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -8,16 +8,88 @@
 "affarsvarlden": "HTTPError: HTTP Error 404: Not Found (https://www.affarsvarlden.se/rss)",
 "borsvarlden": "HTTPError: HTTP Error 404: Not Found (https://borsvarlden.com/feed.xml)",
 "gnews-ratings": "ok 5 from https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-target": "ok 2 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-target": "HTTPError: HTTP Error 429: Too Many Requests (https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv)",
 "gnews-upgrade": "ok 1 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-cover": "empty https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-market": "ok 28 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-market": "ok 27 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
-"yahoo": "ok 20",
+"yahoo": "ok 19",
 "fi-insiders": "ok 50",
 "fi-shorts": "ok 327"
 },
 "news": [
+{
+"id": "4dd87b71d519",
+"title": "NexusTek Earns Microsoft Secure AI Productivity Advanced Specialization",
+"url": "https://finance.yahoo.com/technology/ai/articles/nexustek-earns-microsoft-secure-ai-192300307.html?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-31T19:23:00Z",
+"seen": "2026-12-31T19:35:55Z",
+"companies": [
+"Microsoft"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Microsoft": 0
+}
+},
+{
+"id": "e1bfd395116d",
+"title": "Tesla debuts Optimus V3 in action",
+"url": "https://finance.yahoo.com/technology/article/tesla-debuts-optimus-v3-in-action-190518232.html?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-31T19:05:18Z",
+"seen": "2026-12-31T19:35:55Z",
+"companies": [
+"Tesla"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Tesla": 0
+}
+},
+{
+"id": "509a0e90f997",
+"title": "Wall Street veteran warns Anthropic stock investors about Nvidia",
+"url": "https://www.thestreet.com/investing/stocks/wall-street-veteran-warns-anthropic-stock-investors-about-nvidia?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-31T19:03:00Z",
+"seen": "2026-12-31T19:35:55Z",
+"companies": [
+"Nvidia"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Nvidia": 0
+}
+},
+{
+"id": "d6b845243531",
+"title": "Is Nvidia Still the Best AI Stock to Own?",
+"url": "https://www.fool.com/investing/2026/12/31/is-nvidia-still-the-best-ai-stock-to-own/?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-31T18:55:02Z",
+"seen": "2026-12-31T19:35:55Z",
+"companies": [
+"Nvidia"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Nvidia": 0
+}
+},
 {
 "id": "390e4975c486",
 "title": "Kryptostölderna har aldrig varit fler – nu tror experter på ett mörkt 2027",
@@ -3186,17 +3258,11 @@
 "sourceId": "placera-wire",
 "time": "2026-12-30T20:14:48Z",
 "seen": "2026-12-30T20:33:05Z",
-"companies": [
-"Anthropic",
-"Anthropic PBC"
-],
+"companies": [],
 "kind": "news",
 "cause": "News",
 "effect": 0,
-"effects": {
-"Anthropic": 0,
-"Anthropic PBC": 0
-}
+"effects": {}
 },
 {
 "id": "d7a4b9253740",
@@ -3458,47 +3524,11 @@
 "sourceId": "placera-wire",
 "time": "2026-12-30T18:25:35Z",
 "seen": "2026-12-30T18:40:50Z",
-"companies": [
-"Meta Platforms",
-"Broadcom",
-"CrowdStrike Holdings",
-"Microsoft",
-"Anthropic",
-"Chevron",
-"Delta Air Lines",
-"Nvidia",
-"Alphabet Pref A",
-"Alphabet",
-"AMD",
-"Anthropic PBC",
-"Chevron Corp.",
-"Amazon",
-"Apple",
-"SpaceX",
-"Alphabet Pref B"
-],
+"companies": [],
 "kind": "news",
 "cause": "News",
 "effect": 0,
-"effects": {
-"Meta Platforms": 0,
-"Broadcom": 0,
-"CrowdStrike Holdings": 0,
-"Microsoft": 0,
-"Anthropic": 0,
-"Chevron": 0,
-"Delta Air Lines": 0,
-"Nvidia": 0,
-"Alphabet Pref A": 0,
-"Alphabet": 0,
-"AMD": 0,
-"Anthropic PBC": 0,
-"Chevron Corp.": 0,
-"Amazon": 0,
-"Apple": 0,
-"SpaceX": 0,
-"Alphabet Pref B": 0
-}
+"effects": {}
 },
 {
 "id": "b1153e7afc90",
@@ -3612,19 +3642,11 @@
 "sourceId": "placera-wire",
 "time": "2026-12-30T18:01:40Z",
 "seen": "2026-12-30T18:35:39Z",
-"companies": [
-"SpaceX",
-"Anthropic",
-"Anthropic PBC"
-],
+"companies": [],
 "kind": "news",
 "cause": "News",
 "effect": 0,
-"effects": {
-"SpaceX": 0,
-"Anthropic": 0,
-"Anthropic PBC": 0
-}
+"effects": {}
 },
 {
 "id": "50f32cab4911",
@@ -4318,15 +4340,11 @@
 "sourceId": "placera-wire",
 "time": "2026-12-30T16:17:24Z",
 "seen": "2026-12-30T16:36:20Z",
-"companies": [
-"Annexin Pharmaceuticals"
-],
+"companies": [],
 "kind": "news",
 "cause": "Quarterly report",
 "effect": 0,
-"effects": {
-"Annexin Pharmaceuticals": 0
-}
+"effects": {}
 },
 {
 "id": "5c58ef19b4be",
@@ -4493,15 +4511,13 @@
 "time": "2026-12-30T15:55:35Z",
 "seen": "2026-12-30T15:59:06Z",
 "companies": [
-"Meta",
-"Meta Platforms"
+"Meta"
 ],
 "kind": "news",
 "cause": "News",
 "effect": 0,
 "effects": {
-"Meta": 0,
-"Meta Platforms": 0
+"Meta": 0
 }
 },
 {
@@ -4624,19 +4640,11 @@
 "sourceId": "placera-wire",
 "time": "2026-12-30T15:41:24Z",
 "seen": "2026-12-30T15:44:12Z",
-"companies": [
-"SpaceX",
-"Anthropic",
-"Anthropic PBC"
-],
+"companies": [],
 "kind": "news",
 "cause": "News",
 "effect": 0,
-"effects": {
-"SpaceX": 0,
-"Anthropic": 0,
-"Anthropic PBC": 0
-}
+"effects": {}
 },
 {
 "id": "a98ba40b76b9",
@@ -4702,15 +4710,11 @@
 "sourceId": "placera-wire",
 "time": "2026-12-30T15:36:16Z",
 "seen": "2026-12-30T15:53:53Z",
-"companies": [
-"Kering"
-],
+"companies": [],
 "kind": "news",
 "cause": "Management change",
 "effect": 0,
-"effects": {
-"Kering": 0
-}
+"effects": {}
 },
 {
 "id": "068b9c933a1c",
@@ -4720,15 +4724,11 @@
 "sourceId": "placera-wire",
 "time": "2026-12-30T15:35:53Z",
 "seen": "2026-12-30T15:39:08Z",
-"companies": [
-"Kering"
-],
+"companies": [],
 "kind": "news",
 "cause": "Management change",
 "effect": 0,
-"effects": {
-"Kering": 0
-}
+"effects": {}
 },
 {
 "id": "09d8928964f0",
@@ -4817,15 +4817,13 @@
 "time": "2026-12-30T15:30:04Z",
 "seen": "2026-12-30T15:49:02Z",
 "companies": [
-"Swedbank A",
-"Sandvik"
+"Swedbank A"
 ],
 "kind": "news",
 "cause": "News",
 "effect": 0,
 "effects": {
-"Swedbank A": 0,
-"Sandvik": 0
+"Swedbank A": 0
 }
 },
 {
@@ -4892,15 +4890,11 @@
 "sourceId": "placera-wire",
 "time": "2026-12-30T15:26:03Z",
 "seen": "2026-12-30T15:44:12Z",
-"companies": [
-"Episurf Medical"
-],
+"companies": [],
 "kind": "news",
 "cause": "Deal or takeover",
 "effect": 0,
-"effects": {
-"Episurf Medical": 0
-}
+"effects": {}
 },
 {
 "id": "23acb605197b",
@@ -5249,31 +5243,13 @@
 "time": "2026-12-30T14:55:54Z",
 "seen": "2026-12-30T15:12:52Z",
 "companies": [
-"Broadcom",
-"CrowdStrike Holdings",
-"Oracle",
-"Chevron",
-"Nvidia",
-"Alphabet Pref A",
-"Alphabet",
-"AMD",
-"Chevron Corp.",
-"Alphabet Pref B"
+"Oracle"
 ],
 "kind": "news",
 "cause": "News",
 "effect": 0,
 "effects": {
-"Broadcom": 0,
-"CrowdStrike Holdings": 0,
-"Oracle": 0,
-"Chevron": 0,
-"Nvidia": 0,
-"Alphabet Pref A": 0,
-"Alphabet": 0,
-"AMD": 0,
-"Chevron Corp.": 0,
-"Alphabet Pref B": 0
+"Oracle": 0
 }
 },
 {
@@ -6948,90 +6924,6 @@
 "kind": "news",
 "cause": "News",
 "effect": -1,
-"effects": {}
-},
-{
-"id": "10f14c7ab214",
-"title": "LÅNAR 16 MDR USD FRÅN BROADCOM FÖR OPEN AI-CHIP",
-"url": "https://www.placera.se/telegram/oracle-lanar-16-mdr-usd-fran-broadcom-for-open-ai-chip-information-20261230",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-30T11:44:55Z",
-"seen": "2026-12-30T12:02:50Z",
-"companies": [
-"Broadcom",
-"Oracle"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Broadcom": 0,
-"Oracle": 0
-}
-},
-{
-"id": "e82497f0e01a",
-"title": "UPP FÖR ÅTTONDE DAGEN I RAD, ENEA RASAR, OMXS30 +0,1%",
-"url": "https://www.placera.se/telegram/borsen-upp-for-attonde-dagen-i-rad-enea-rasar-omxs30-0-1-20261230",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-30T11:40:55Z",
-"seen": "2026-12-30T11:58:00Z",
-"companies": [
-"Ericsson B",
-"EQT",
-"Cereno Scientific",
-"Goodbye Kansas Group",
-"Hexagon B",
-"Enea",
-"Assa Abloy B",
-"Orrön Energy",
-"Ericsson (ADR/ADS)",
-"Saab B"
-],
-"kind": "news",
-"cause": "Share move",
-"effect": -1,
-"effects": {
-"Ericsson B": -1,
-"EQT": -1,
-"Cereno Scientific": -1,
-"Goodbye Kansas Group": -1,
-"Hexagon B": -1,
-"Enea": -1,
-"Assa Abloy B": -1,
-"Orrön Energy": -1,
-"Ericsson (ADR/ADS)": -1,
-"Saab B": -1
-}
-},
-{
-"id": "b140131c48d5",
-"title": "Idioter, galningar och mjölkkor – här är näringslivets värsta kundförolämpningar",
-"url": "https://www.realtid.se/bors-finans/makro/idioter-galningar-och-mjolkkor-har-ar-naringslivets-varsta-kundforolampningar/",
-"source": "Realtid (Finwire)",
-"sourceId": "realtid",
-"time": "2026-12-30T11:39:14Z",
-"seen": "2026-12-30T11:53:08Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {}
-},
-{
-"id": "e2fd5dee54da",
-"title": "Rysslands LNG-export ökade med 12,5 procent 2026 inför EU:s importförbud",
-"url": "https://www.placera.se/telegram/rysslands-lng-export-okade-med-12-5-procent-2026-infor-eu-s-importforbud-20261230",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-30T11:33:01Z",
-"seen": "2026-12-30T11:38:19Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": 1,
 "effects": {}
 }
 ],
@@ -21442,6 +21334,6 @@
 "sell": 1
 }
 },
-"fiAt": "2026-12-31T19:04:01Z",
+"fiAt": "2026-12-31T19:35:55Z",
 "checked": "2026-12-31T19:00:00Z"
 }
