@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-31T10:41:26Z",
+"updated": "2026-12-31T10:56:06Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -7,11 +7,11 @@
 "realtid": "ok 10 from https://www.realtid.se/feed/",
 "affarsvarlden": "HTTPError: HTTP Error 404: Not Found (https://www.affarsvarlden.se/rss)",
 "borsvarlden": "HTTPError: HTTP Error 404: Not Found (https://borsvarlden.com/feed.xml)",
-"gnews-ratings": "HTTPError: HTTP Error 429: Too Many Requests (https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv)",
+"gnews-ratings": "ok 5 from https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-target": "ok 4 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-upgrade": "ok 3 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-cover": "empty https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-market": "ok 33 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-market": "ok 31 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
 "yahoo": "ok 20",
 "fi-insiders": "ok 50",
@@ -16790,6 +16790,34 @@
 }
 ],
 "shorts": {
+"Sandvik": {
+"pct": 0.59,
+"date": "2026-12-11",
+"issuer": "Sandvik Aktiebolag",
+"prev": 0.69,
+"changed": "2026-12-31"
+},
+"Skf Vertevo": {
+"pct": 2.07,
+"date": "2026-12-30",
+"issuer": "SKF Vertevo AB",
+"prev": 2.32,
+"changed": "2026-12-31"
+},
+"SEB A": {
+"pct": 1.2,
+"date": "2026-12-30",
+"issuer": "Skandinaviska Enskilda Banken AB",
+"prev": 1.3,
+"changed": "2026-12-31"
+},
+"Intrum": {
+"pct": 10.69,
+"date": "2026-12-30",
+"issuer": "Intrum AB",
+"prev": 10.76,
+"changed": "2026-12-31"
+},
 "Epiroc B": {
 "pct": 2.1,
 "date": "2026-12-30",
@@ -16858,11 +16886,11 @@
 "prev": 4.79,
 "changed": "2026-12-31"
 },
-"Dynavox": {
-"pct": 6.63,
+"Ericsson B": {
+"pct": 2.29,
 "date": "2026-12-30",
-"issuer": "Dynavox Group AB",
-"prev": 6.73,
+"issuer": "Telefonaktiebolaget LM Ericsson",
+"prev": 2.19,
 "changed": "2026-12-31"
 },
 "Röko": {
@@ -16870,6 +16898,13 @@
 "date": "2026-12-30",
 "issuer": "Röko AB (publ)",
 "prev": 3.71,
+"changed": "2026-12-31"
+},
+"Securitas B": {
+"pct": 5.14,
+"date": "2026-12-30",
+"issuer": "Securitas AB",
+"prev": 5.04,
 "changed": "2026-12-31"
 },
 "Hexagon B": {
@@ -16900,18 +16935,11 @@
 "prev": 2.49,
 "changed": "2026-12-31"
 },
-"Nibe Industrier": {
-"pct": 6.56,
+"Electrolux B": {
+"pct": 10.02,
 "date": "2026-12-30",
-"issuer": "NIBE Industrier AB",
-"prev": 6.58,
-"changed": "2026-12-31"
-},
-"Intrum": {
-"pct": 10.76,
-"date": "2026-12-30",
-"issuer": "Intrum AB",
-"prev": 10.69,
+"issuer": "Aktiebolaget Electrolux",
+"prev": 9.92,
 "changed": "2026-12-31"
 },
 "Note": {
@@ -17005,6 +17033,13 @@
 "prev": 1.11,
 "changed": "2026-12-30"
 },
+"Dynavox": {
+"pct": 6.73,
+"date": "2026-12-29",
+"issuer": "Dynavox Group AB",
+"prev": 6.63,
+"changed": "2026-12-31"
+},
 "Egetis Therapeutics": {
 "pct": 0.19,
 "date": "2026-11-24",
@@ -17025,13 +17060,6 @@
 "issuer": "Thule Group AB",
 "prev": 4.18,
 "changed": "2026-12-30"
-},
-"Ericsson B": {
-"pct": 2.19,
-"date": "2026-12-29",
-"issuer": "Telefonaktiebolaget LM Ericsson",
-"prev": 2.29,
-"changed": "2026-12-31"
 },
 "SBB B": {
 "pct": 13.25,
@@ -17144,6 +17172,13 @@
 "issuer": "BioGaia AB",
 "prev": 0.59,
 "changed": "2026-12-30"
+},
+"Nibe Industrier": {
+"pct": 6.58,
+"date": "2026-12-29",
+"issuer": "NIBE Industrier AB",
+"prev": 6.56,
+"changed": "2026-12-31"
 },
 "BioArctic B": {
 "pct": 1.48,
@@ -17586,13 +17621,6 @@
 "prev": 1.96,
 "changed": "2026-12-29"
 },
-"Skf Vertevo": {
-"pct": 2.32,
-"date": "2026-12-28",
-"issuer": "SKF Vertevo AB",
-"prev": 2.13,
-"changed": "2026-12-31"
-},
 "Billerud": {
 "pct": 2.56,
 "date": "2026-12-28",
@@ -17614,13 +17642,6 @@
 "prev": 4.25,
 "changed": "2026-12-29"
 },
-"Electrolux B": {
-"pct": 9.92,
-"date": "2026-12-28",
-"issuer": "Aktiebolaget Electrolux",
-"prev": 5.4,
-"changed": "2026-12-29"
-},
 "Mildef": {
 "pct": 4.07,
 "date": "2026-12-28",
@@ -17633,13 +17654,6 @@
 "date": "2026-12-21",
 "issuer": "Better Collective A/S",
 "prev": 0.19,
-"changed": "2026-12-29"
-},
-"SEB A": {
-"pct": 1.3,
-"date": "2026-12-23",
-"issuer": "Skandinaviska Enskilda Banken AB",
-"prev": 1.22,
 "changed": "2026-12-29"
 },
 "Boule Diagnostics": {
@@ -18016,13 +18030,6 @@
 "prev": 0.37,
 "changed": "2026-12-29"
 },
-"Sandvik": {
-"pct": 0.69,
-"date": "2026-12-18",
-"issuer": "Sandvik Aktiebolag",
-"prev": 0.99,
-"changed": "2026-12-29"
-},
 "Guldbrev": {
 "pct": 0.94,
 "date": "2026-12-18",
@@ -18095,13 +18102,6 @@
 "date": "2026-12-17",
 "issuer": "Proact IT Group AB",
 "prev": 0.1,
-"changed": "2026-12-29"
-},
-"Securitas B": {
-"pct": 5.04,
-"date": "2026-12-17",
-"issuer": "Securitas AB",
-"prev": 6.09,
 "changed": "2026-12-29"
 },
 "Nolato B": {
@@ -18965,6 +18965,78 @@
 }
 },
 "shortChanges": [
+{
+"id": "5a79fa4fc9e7",
+"name": "Nibe Industrier",
+"from": 6.56,
+"to": 6.58,
+"date": "2026-12-29",
+"seen": "2026-12-31T10:56:06Z"
+},
+{
+"id": "f1a6227d82f8",
+"name": "Dynavox",
+"from": 6.63,
+"to": 6.73,
+"date": "2026-12-29",
+"seen": "2026-12-31T10:56:06Z"
+},
+{
+"id": "95a136ac3d87",
+"name": "Electrolux B",
+"from": 9.92,
+"to": 10.02,
+"date": "2026-12-30",
+"seen": "2026-12-31T10:56:06Z"
+},
+{
+"id": "99b2e7f3ff99",
+"name": "Securitas B",
+"from": 5.04,
+"to": 5.14,
+"date": "2026-12-30",
+"seen": "2026-12-31T10:56:06Z"
+},
+{
+"id": "ed8e987bd831",
+"name": "Ericsson B",
+"from": 2.19,
+"to": 2.29,
+"date": "2026-12-30",
+"seen": "2026-12-31T10:56:06Z"
+},
+{
+"id": "97f37a8b5d2a",
+"name": "Intrum",
+"from": 10.76,
+"to": 10.69,
+"date": "2026-12-30",
+"seen": "2026-12-31T10:56:06Z"
+},
+{
+"id": "da88e7c5a21a",
+"name": "SEB A",
+"from": 1.3,
+"to": 1.2,
+"date": "2026-12-30",
+"seen": "2026-12-31T10:56:06Z"
+},
+{
+"id": "aa8ed019c3d1",
+"name": "Skf Vertevo",
+"from": 2.32,
+"to": 2.07,
+"date": "2026-12-30",
+"seen": "2026-12-31T10:56:06Z"
+},
+{
+"id": "eb94ef40d39f",
+"name": "Sandvik",
+"from": 0.69,
+"to": 0.59,
+"date": "2026-12-11",
+"seen": "2026-12-31T10:56:06Z"
+},
 {
 "id": "da2d9f24e878",
 "name": "Gruvaktiebolaget Viscaria",
@@ -21292,78 +21364,6 @@
 "to": 4.08,
 "date": "2026-12-23",
 "seen": "2026-12-30T13:07:28Z"
-},
-{
-"id": "50a1ba5ba478",
-"name": "International Petroleum Corporation",
-"from": 1.27,
-"to": 1.29,
-"date": "2026-12-29",
-"seen": "2026-12-30T13:07:28Z"
-},
-{
-"id": "8dd313630ede",
-"name": "Cantargia",
-"from": 1.85,
-"to": 1.75,
-"date": "2026-12-29",
-"seen": "2026-12-30T13:07:28Z"
-},
-{
-"id": "fd2ad9fcbbaf",
-"name": "Nobia",
-"from": 6.33,
-"to": 6.23,
-"date": "2026-12-29",
-"seen": "2026-12-30T13:07:28Z"
-},
-{
-"id": "99f4abb17741",
-"name": "Engcon B",
-"from": 5.11,
-"to": 5.21,
-"date": "2026-12-29",
-"seen": "2026-12-30T13:07:28Z"
-},
-{
-"id": "38918ab1307e",
-"name": "Grangex",
-"from": 2.41,
-"to": 2.35,
-"date": "2026-12-29",
-"seen": "2026-12-30T13:07:28Z"
-},
-{
-"id": "b59a0bcb6037",
-"name": "Asmodee",
-"from": 0.66,
-"to": 0.76,
-"date": "2026-12-29",
-"seen": "2026-12-30T13:07:28Z"
-},
-{
-"id": "7ee3a375a056",
-"name": "Asker Healthcare",
-"from": 3.93,
-"to": 4.03,
-"date": "2026-12-29",
-"seen": "2026-12-30T13:07:28Z"
-},
-{
-"id": "df18f90ed5e8",
-"name": "Holmen B",
-"from": 2.04,
-"to": 2.14,
-"date": "2026-12-22",
-"seen": "2026-12-30T12:52:35Z"
-},
-{
-"id": "4a790cf4f0e8",
-"name": "Hacksaw",
-"from": 7.12,
-"to": 7.03,
-"date": "2026-12-23",
-"seen": "2026-12-30T12:52:35Z"
 }
 ],
 "analystCounts": {
@@ -21733,6 +21733,6 @@
 "sell": 0
 }
 },
-"fiAt": "2026-12-31T10:41:26Z",
+"fiAt": "2026-12-31T10:56:06Z",
 "checked": "2026-12-31T10:00:00Z"
 }
