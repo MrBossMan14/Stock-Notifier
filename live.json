@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-31T17:08:33Z",
+"updated": "2026-12-31T17:36:56Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -8,16 +8,72 @@
 "affarsvarlden": "HTTPError: HTTP Error 404: Not Found (https://www.affarsvarlden.se/rss)",
 "borsvarlden": "HTTPError: HTTP Error 404: Not Found (https://borsvarlden.com/feed.xml)",
 "gnews-ratings": "ok 5 from https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-target": "ok 3 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-target": "HTTPError: HTTP Error 429: Too Many Requests (https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv)",
 "gnews-upgrade": "ok 1 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-cover": "empty https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-market": "ok 32 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-market": "ok 31 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
 "yahoo": "ok 20",
 "fi-insiders": "ok 50",
 "fi-shorts": "ok 327"
 },
 "news": [
+{
+"id": "8c3caeea6153",
+"title": "Not Nvidia. Not Alphabet. This Stock Is My Top Holding for the AI Era",
+"url": "https://www.fool.com/investing/2026/12/31/not-nvidia-not-alphabet-this-stock-is-my-top-holding-for-the-ai-era/?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-31T17:30:02Z",
+"seen": "2026-12-31T17:36:56Z",
+"companies": [
+"Nvidia",
+"Alphabet"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Nvidia": 0,
+"Alphabet": 0
+}
+},
+{
+"id": "0b1e8acde32b",
+"title": "Apple Will Reportedly Pay Samsung About 30% More for Phone DRAM. So Much for Cheap Chinese Memory Rescuing Apple",
+"url": "https://www.tikr.com/blog/apple-will-reportedly-pay-samsung-about-30-more-for-phone-dram-so-much-for-cheap-chinese-memory-rescuing-apple?ref=yahoofinance&tlnk=yf-261231-m44pfm6w&.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-31T17:07:21Z",
+"seen": "2026-12-31T17:36:56Z",
+"companies": [
+"Apple"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Apple": 0
+}
+},
+{
+"id": "3d2a6ce3ae7f",
+"title": "2 Things Nvidia Has to Do in 2027 to Hit Wall Street's $217 Price Target",
+"url": "https://www.fool.com/investing/2026/12/31/2-things-nvidia-has-to-do-in-2027-to-hit-wall-street-s-usd217-price-target/?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-31T17:05:01Z",
+"seen": "2026-12-31T17:36:56Z",
+"companies": [
+"Nvidia"
+],
+"kind": "news",
+"cause": "Analyst view",
+"effect": 0,
+"effects": {
+"Nvidia": 0
+}
+},
 {
 "id": "fba905b7fe92",
 "title": "Data Center ROI Confidence Offsets Capital Spending Concerns at Amazon.com (AMZN)",
@@ -555,6 +611,20 @@
 "effects": {
 "Nvidia": 1
 }
+},
+{
+"id": "9b500e4d4e2b",
+"title": "Nyårsquiz Börsåret 2026",
+"url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA4MFdHbnFKS0VsRDFnYW9uX1RTNlJvYXNBd2lmTVFaRXJoT3ZodjIxT0FNQmpLRExjbEpLXzhtVURNby1Ed0RfS2NnUkNRbEpYNHRLQThuTU5OMzBWbS1N?oc=5",
+"source": "Affärsvärlden",
+"sourceId": "gnews-market",
+"time": "2026-12-31T14:31:19Z",
+"seen": "2026-12-31T17:36:56Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {}
 },
 {
 "id": "7f6eed08ac5f",
@@ -2904,17 +2974,11 @@
 "sourceId": "placera-wire",
 "time": "2026-12-30T20:14:48Z",
 "seen": "2026-12-30T20:33:05Z",
-"companies": [
-"Anthropic",
-"Anthropic PBC"
-],
+"companies": [],
 "kind": "news",
 "cause": "News",
 "effect": 0,
-"effects": {
-"Anthropic": 0,
-"Anthropic PBC": 0
-}
+"effects": {}
 },
 {
 "id": "d7a4b9253740",
@@ -3176,47 +3240,11 @@
 "sourceId": "placera-wire",
 "time": "2026-12-30T18:25:35Z",
 "seen": "2026-12-30T18:40:50Z",
-"companies": [
-"Meta Platforms",
-"Broadcom",
-"CrowdStrike Holdings",
-"Microsoft",
-"Anthropic",
-"Chevron",
-"Delta Air Lines",
-"Nvidia",
-"Alphabet Pref A",
-"Alphabet",
-"AMD",
-"Anthropic PBC",
-"Chevron Corp.",
-"Amazon",
-"Apple",
-"SpaceX",
-"Alphabet Pref B"
-],
+"companies": [],
 "kind": "news",
 "cause": "News",
 "effect": 0,
-"effects": {
-"Meta Platforms": 0,
-"Broadcom": 0,
-"CrowdStrike Holdings": 0,
-"Microsoft": 0,
-"Anthropic": 0,
-"Chevron": 0,
-"Delta Air Lines": 0,
-"Nvidia": 0,
-"Alphabet Pref A": 0,
-"Alphabet": 0,
-"AMD": 0,
-"Anthropic PBC": 0,
-"Chevron Corp.": 0,
-"Amazon": 0,
-"Apple": 0,
-"SpaceX": 0,
-"Alphabet Pref B": 0
-}
+"effects": {}
 },
 {
 "id": "b1153e7afc90",
@@ -3330,19 +3358,11 @@
 "sourceId": "placera-wire",
 "time": "2026-12-30T18:01:40Z",
 "seen": "2026-12-30T18:35:39Z",
-"companies": [
-"SpaceX",
-"Anthropic",
-"Anthropic PBC"
-],
+"companies": [],
 "kind": "news",
 "cause": "News",
 "effect": 0,
-"effects": {
-"SpaceX": 0,
-"Anthropic": 0,
-"Anthropic PBC": 0
-}
+"effects": {}
 },
 {
 "id": "50f32cab4911",
@@ -4036,15 +4056,11 @@
 "sourceId": "placera-wire",
 "time": "2026-12-30T16:17:24Z",
 "seen": "2026-12-30T16:36:20Z",
-"companies": [
-"Annexin Pharmaceuticals"
-],
+"companies": [],
 "kind": "news",
 "cause": "Quarterly report",
 "effect": 0,
-"effects": {
-"Annexin Pharmaceuticals": 0
-}
+"effects": {}
 },
 {
 "id": "5c58ef19b4be",
@@ -4211,15 +4227,13 @@
 "time": "2026-12-30T15:55:35Z",
 "seen": "2026-12-30T15:59:06Z",
 "companies": [
-"Meta",
-"Meta Platforms"
+"Meta"
 ],
 "kind": "news",
 "cause": "News",
 "effect": 0,
 "effects": {
-"Meta": 0,
-"Meta Platforms": 0
+"Meta": 0
 }
 },
 {
@@ -4342,19 +4356,11 @@
 "sourceId": "placera-wire",
 "time": "2026-12-30T15:41:24Z",
 "seen": "2026-12-30T15:44:12Z",
-"companies": [
-"SpaceX",
-"Anthropic",
-"Anthropic PBC"
-],
+"companies": [],
 "kind": "news",
 "cause": "News",
 "effect": 0,
-"effects": {
-"SpaceX": 0,
-"Anthropic": 0,
-"Anthropic PBC": 0
-}
+"effects": {}
 },
 {
 "id": "a98ba40b76b9",
@@ -4420,15 +4426,11 @@
 "sourceId": "placera-wire",
 "time": "2026-12-30T15:36:16Z",
 "seen": "2026-12-30T15:53:53Z",
-"companies": [
-"Kering"
-],
+"companies": [],
 "kind": "news",
 "cause": "Management change",
 "effect": 0,
-"effects": {
-"Kering": 0
-}
+"effects": {}
 },
 {
 "id": "068b9c933a1c",
@@ -4438,15 +4440,11 @@
 "sourceId": "placera-wire",
 "time": "2026-12-30T15:35:53Z",
 "seen": "2026-12-30T15:39:08Z",
-"companies": [
-"Kering"
-],
+"companies": [],
 "kind": "news",
 "cause": "Management change",
 "effect": 0,
-"effects": {
-"Kering": 0
-}
+"effects": {}
 },
 {
 "id": "09d8928964f0",
@@ -4535,15 +4533,13 @@
 "time": "2026-12-30T15:30:04Z",
 "seen": "2026-12-30T15:49:02Z",
 "companies": [
-"Swedbank A",
-"Sandvik"
+"Swedbank A"
 ],
 "kind": "news",
 "cause": "News",
 "effect": 0,
 "effects": {
-"Swedbank A": 0,
-"Sandvik": 0
+"Swedbank A": 0
 }
 },
 {
@@ -4610,15 +4606,11 @@
 "sourceId": "placera-wire",
 "time": "2026-12-30T15:26:03Z",
 "seen": "2026-12-30T15:44:12Z",
-"companies": [
-"Episurf Medical"
-],
+"companies": [],
 "kind": "news",
 "cause": "Deal or takeover",
 "effect": 0,
-"effects": {
-"Episurf Medical": 0
-}
+"effects": {}
 },
 {
 "id": "23acb605197b",
@@ -4967,31 +4959,13 @@
 "time": "2026-12-30T14:55:54Z",
 "seen": "2026-12-30T15:12:52Z",
 "companies": [
-"Broadcom",
-"CrowdStrike Holdings",
-"Oracle",
-"Chevron",
-"Nvidia",
-"Alphabet Pref A",
-"Alphabet",
-"AMD",
-"Chevron Corp.",
-"Alphabet Pref B"
+"Oracle"
 ],
 "kind": "news",
 "cause": "News",
 "effect": 0,
 "effects": {
-"Broadcom": 0,
-"CrowdStrike Holdings": 0,
-"Oracle": 0,
-"Chevron": 0,
-"Nvidia": 0,
-"Alphabet Pref A": 0,
-"Alphabet": 0,
-"AMD": 0,
-"Chevron Corp.": 0,
-"Alphabet Pref B": 0
+"Oracle": 0
 }
 },
 {
@@ -6962,74 +6936,6 @@
 "effect": 1,
 "effects": {
 "Tesla": 0
-}
-},
-{
-"id": "29c98b6e703c",
-"title": "Yubico bäst och Hemnet sämst på Stockholmsbörsen i år",
-"url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOZ1ZUSTNPZVZ1TFVaLW53aHpGX1YzaV9zcW1nazk4cC1XLXQxSEdPb2NYcEtvdFBTeTMyMXh6S0tZZkJvZUJka243X1c2NklnSm1DRC02MjVaM0FIMXFJVEkxUlFmSjNncURIS3hhamcxUlA1c0l4ZGJ2a3M3YS1BUWw4QWE?oc=5",
-"source": "Omni – Alla nyheter. Alla perspektiv.",
-"sourceId": "gnews-market",
-"time": "2026-12-30T11:12:11Z",
-"seen": "2026-12-30T11:33:07Z",
-"companies": [
-"Hemnet"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Hemnet": 0
-}
-},
-{
-"id": "0ad0376a274c",
-"title": "RÄNTOR UPP, STARKARE DOLLAR INFÖR ÅRSSKIFTET",
-"url": "https://www.placera.se/telegram/rantor-valutor-rantor-upp-starkare-dollar-infor-arsskiftet-20261230",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-30T11:07:43Z",
-"seen": "2026-12-30T11:33:07Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": 1,
-"effects": {}
-},
-{
-"id": "eae1fb45ae86",
-"title": "Tesla’s Gains Since SpaceX Merger Talks Collapsed Signal Shift In Investor Focus, Says Baird – Flags Two Potential Catalysts For 2027",
-"url": "https://stocktwits.com/news-articles/markets/equity/tesla-gains-since-spacex-merger-talks-collapsed-signal-shift-in-investor-focus-says-baird-flags-two-potential-catalysts-for-2027/cNdyU4ERaQa?.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-30T11:06:32Z",
-"seen": "2026-12-30T11:33:07Z",
-"companies": [
-"Tesla"
-],
-"kind": "news",
-"cause": "Deal or takeover",
-"effect": 1,
-"effects": {
-"Tesla": 1
-}
-},
-{
-"id": "1265405c9306",
-"title": "Stockholm Treasury tecknar slutligt avtal om förvärv av Aralyth",
-"url": "https://www.placera.se/telegram/stockholm-treasury-stockholm-treasury-tecknar-slutligt-avtal-om-forvarv-av-aralyth-20261230",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-30T11:02:21Z",
-"seen": "2026-12-30T11:07:39Z",
-"companies": [
-"Bodyflight"
-],
-"kind": "news",
-"cause": "New order",
-"effect": 1,
-"effects": {
-"Bodyflight": 1
 }
 }
 ],
@@ -21440,6 +21346,6 @@
 "sell": 1
 }
 },
-"fiAt": "2026-12-31T17:08:33Z",
+"fiAt": "2026-12-31T17:36:56Z",
 "checked": "2026-12-31T17:00:00Z"
 }
