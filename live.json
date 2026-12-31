@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-31T14:01:20Z",
+"updated": "2026-12-31T14:06:13Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -7,15 +7,49 @@
 "realtid": "ok 10 from https://www.realtid.se/feed/",
 "affarsvarlden": "HTTPError: HTTP Error 404: Not Found (https://www.affarsvarlden.se/rss)",
 "borsvarlden": "HTTPError: HTTP Error 404: Not Found (https://borsvarlden.com/feed.xml)",
-"gnews-ratings": "HTTPError: HTTP Error 429: Too Many Requests (https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv)",
+"gnews-ratings": "ok 5 from https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-target": "ok 4 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-upgrade": "ok 2 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-cover": "empty https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-market": "HTTPError: HTTP Error 429: Too Many Requests (https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv)",
+"gnews-market": "ok 35 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
-"yahoo": "ok 20"
+"yahoo": "ok 20",
+"fi-insiders": "ok 50",
+"fi-shorts": "ok 327"
 },
 "news": [
+{
+"id": "fb2328b40aec",
+"title": "What Apple needs to do — and not just say — about AI in 2027",
+"url": "https://finance.yahoo.com/technology/article/what-apple-needs-to-do--and-not-just-say--about-ai-in-2027-140000496.html?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-31T14:00:00Z",
+"seen": "2026-12-31T14:06:13Z",
+"companies": [
+"Apple"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Apple": 0
+}
+},
+{
+"id": "a279d3356c24",
+"title": "Nordkoreansk hackare gripen – misstänks för inblandning i jättestöld",
+"url": "https://www.realtid.se/samhalle/nordkoreansk-hackare-gripen-misstanks-for-inblandning-i-jattestold/",
+"source": "Realtid (Finwire)",
+"sourceId": "realtid",
+"time": "2026-12-31T13:51:00Z",
+"seen": "2026-12-31T14:06:13Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {}
+},
 {
 "id": "a2216ac13b97",
 "title": "28 Funds Dumped Alphabet While 14 Piled Into Meta—Quit Buying the Loser’s Dip",
@@ -64,6 +98,24 @@
 "sourceId": "yahoo",
 "time": "2026-12-31T13:38:16Z",
 "seen": "2026-12-31T13:51:23Z",
+"companies": [
+"Amazon"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Amazon": 0
+}
+},
+{
+"id": "bc79b365d7e2",
+"title": "Amazon Deprecates Ad-Pacing Metrics, Says Data Unreliable",
+"url": "https://www.mediapost.com/publications/article/420427/amazon-removes-some-ad-pacing-metrics-says-data-i.html?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-31T13:38:16Z",
+"seen": "2026-12-31T14:06:13Z",
 "companies": [
 "Amazon"
 ],
@@ -6963,52 +7015,6 @@
 "effects": {
 "Betsson B": 0
 }
-},
-{
-"id": "cbbb9236a018",
-"title": "Dragning uppåt på Europabörserna",
-"url": "https://www.placera.se/telegram/dragning-uppat-pa-europaborserna-20261230",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-30T09:19:46Z",
-"seen": "2026-12-30T09:40:30Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {}
-},
-{
-"id": "56392a0bab51",
-"title": "ABG mäklar storpost på nära 0,8 procent i Norion",
-"url": "https://www.placera.se/telegram/norion-bank-abg-maklar-storpost-pa-nara-0-8-procent-i-norion-20261230",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-30T09:18:04Z",
-"seen": "2026-12-30T09:40:30Z",
-"companies": [
-"Norion"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Norion": 0
-}
-},
-{
-"id": "ca64a330916f",
-"title": "LF:s \"smarta\" pension tio gånger så dyr",
-"url": "https://www.placera.se/kronika/lf-s-smarta-pension-tio-ganger-sa-dyr-2026-12-30",
-"source": "Placera",
-"sourceId": "placera",
-"time": "2026-12-30T09:16:02Z",
-"seen": "2026-12-30T09:18:10Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {}
 }
 ],
 "ratings": [
@@ -16563,6 +16569,13 @@
 }
 ],
 "shorts": {
+"Vicore Pharma": {
+"pct": 6.89,
+"date": "2026-12-30",
+"issuer": "Vicore Pharma Holding AB",
+"prev": 6.8,
+"changed": "2026-12-31"
+},
 "SCA B": {
 "pct": 8.65,
 "date": "2026-12-30",
@@ -16570,11 +16583,32 @@
 "prev": 8.62,
 "changed": "2026-12-31"
 },
+"Smart Eye": {
+"pct": 2.87,
+"date": "2026-12-29",
+"issuer": "Smart Eye Aktiebolag (publ)",
+"prev": 3.01,
+"changed": "2026-12-31"
+},
 "Synact Pharma": {
 "pct": 1.62,
 "date": "2026-12-30",
 "issuer": "SynAct Pharma AB",
 "prev": 1.52,
+"changed": "2026-12-31"
+},
+"Enad Global 7": {
+"pct": 0.58,
+"date": "2026-12-22",
+"issuer": "Enad Global 7 AB (publ)",
+"prev": 0.77,
+"changed": "2026-12-31"
+},
+"Coffee Stain": {
+"pct": 1.48,
+"date": "2026-12-30",
+"issuer": "Coffee Stain Group AB",
+"prev": 1.38,
 "changed": "2026-12-31"
 },
 "Surgical Science Sweden": {
@@ -16823,13 +16857,6 @@
 "date": "2026-12-23",
 "issuer": "GomSpace Group AB",
 "prev": 0.89,
-"changed": "2026-12-31"
-},
-"Smart Eye": {
-"pct": 3.01,
-"date": "2026-12-29",
-"issuer": "Smart Eye Aktiebolag (publ)",
-"prev": 3.18,
 "changed": "2026-12-31"
 },
 "Vef": {
@@ -17308,13 +17335,6 @@
 "prev": 5.83,
 "changed": "2026-12-30"
 },
-"Vicore Pharma": {
-"pct": 6.8,
-"date": "2026-12-29",
-"issuer": "Vicore Pharma Holding AB",
-"prev": 6.71,
-"changed": "2026-12-30"
-},
 "Rejlers": {
 "pct": 2.02,
 "date": "2026-12-29",
@@ -17376,13 +17396,6 @@
 "date": "2026-12-28",
 "issuer": "ITAB Group AB",
 "prev": 0.78,
-"changed": "2026-12-29"
-},
-"Coffee Stain": {
-"pct": 1.38,
-"date": "2026-12-28",
-"issuer": "Coffee Stain Group AB",
-"prev": 1.28,
 "changed": "2026-12-29"
 },
 "Coor Service Management": {
@@ -17660,13 +17673,6 @@
 "date": "2026-12-22",
 "issuer": "Acast AB (publ)",
 "prev": 0.19,
-"changed": "2026-12-29"
-},
-"Enad Global 7": {
-"pct": 0.77,
-"date": "2026-12-22",
-"issuer": "Enad Global 7 AB (publ)",
-"prev": 0.2,
 "changed": "2026-12-29"
 },
 "Fagerhult": {
@@ -18740,6 +18746,38 @@
 }
 },
 "shortChanges": [
+{
+"id": "6ae5baa34a73",
+"name": "Coffee Stain",
+"from": 1.38,
+"to": 1.48,
+"date": "2026-12-30",
+"seen": "2026-12-31T14:06:13Z"
+},
+{
+"id": "566f88b20183",
+"name": "Enad Global 7",
+"from": 0.77,
+"to": 0.58,
+"date": "2026-12-22",
+"seen": "2026-12-31T14:06:13Z"
+},
+{
+"id": "f9ca9874a73a",
+"name": "Smart Eye",
+"from": 3.01,
+"to": 2.87,
+"date": "2026-12-29",
+"seen": "2026-12-31T14:06:13Z"
+},
+{
+"id": "79eeb54ecc21",
+"name": "Vicore Pharma",
+"from": 6.8,
+"to": 6.89,
+"date": "2026-12-30",
+"seen": "2026-12-31T14:06:13Z"
+},
 {
 "id": "5ee0b85b749b",
 "name": "Handelsbanken A",
@@ -21107,38 +21145,6 @@
 "to": 3.51,
 "date": "2026-12-23",
 "seen": "2026-12-30T15:12:52Z"
-},
-{
-"id": "cb562acd8256",
-"name": "Powercell Sweden",
-"from": 4.13,
-"to": 4.23,
-"date": "2026-12-28",
-"seen": "2026-12-30T14:57:25Z"
-},
-{
-"id": "f604915e56f3",
-"name": "H&M B",
-"from": 4.66,
-"to": 4.55,
-"date": "2026-12-29",
-"seen": "2026-12-30T14:57:25Z"
-},
-{
-"id": "14eba965731c",
-"name": "Altra Fastigheter",
-"from": 2.55,
-"to": 2.45,
-"date": "2026-12-29",
-"seen": "2026-12-30T14:57:25Z"
-},
-{
-"id": "bf512831d161",
-"name": "SBB B",
-"from": 13.29,
-"to": 13.39,
-"date": "2026-12-29",
-"seen": "2026-12-30T14:57:25Z"
 }
 ],
 "analystCounts": {
@@ -21418,6 +21424,6 @@
 "sell": 1
 }
 },
-"fiAt": "2026-12-31T13:51:23Z",
+"fiAt": "2026-12-31T14:06:13Z",
 "checked": "2026-12-31T14:00:00Z"
 }
