@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-31T00:51:25Z",
+"updated": "2026-12-31T00:56:14Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -7,13 +7,15 @@
 "realtid": "ok 10 from https://www.realtid.se/feed/",
 "affarsvarlden": "HTTPError: HTTP Error 404: Not Found (https://www.affarsvarlden.se/rss)",
 "borsvarlden": "HTTPError: HTTP Error 404: Not Found (https://borsvarlden.com/feed.xml)",
-"gnews-ratings": "ok 5 from https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-ratings": "ok 6 from https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-target": "ok 5 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-upgrade": "ok 3 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-cover": "empty https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-market": "ok 35 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-market": "ok 34 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
-"yahoo": "ok 19"
+"yahoo": "ok 19",
+"fi-insiders": "ok 50",
+"fi-shorts": "ok 326"
 },
 "news": [
 {
@@ -4175,6 +4177,20 @@
 "effects": {}
 },
 {
+"id": "d54c8d776b36",
+"title": "Pentagon: Kinas militära förmåga ökar",
+"url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9ybnJvb2JyQmdEamh0RXRKVDFkZWNPejdyUXFxZ3Rod1JINkM2bTZmd19OSWY3dm5vYVpQdUw3d1ZFWk9pSXlCajY2RXNDOGJxZHF5RG9xaXNfVkFkYWRsOQ?oc=5",
+"source": "EFN",
+"sourceId": "gnews-market",
+"time": "2026-12-30T12:00:12Z",
+"seen": "2026-12-31T00:56:14Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": 1,
+"effects": {}
+},
+{
 "id": "3fcf50d0571e",
 "title": "Tesla is on the cusp of record annual sales after 2 years of declines",
 "url": "https://finance.yahoo.com/technology/article/tesla-is-on-the-cusp-of-record-annual-sales-after-2-years-of-declines-120000552.html?.tsrc=rss",
@@ -6885,20 +6901,6 @@
 "source": "Placera (Finwire)",
 "sourceId": "placera-wire",
 "time": "2026-12-30T07:01:28Z",
-"seen": "2026-12-30T07:03:43Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {}
-},
-{
-"id": "188063b42f09",
-"title": "Arbetslösheten i Turkiet uppgick till 9,3 procent i november (8,3)",
-"url": "https://www.placera.se/telegram/arbetslosheten-i-turkiet-uppgick-till-9-3-procent-i-november-8-3-20261230",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-30T07:00:59Z",
 "seen": "2026-12-30T07:03:43Z",
 "companies": [],
 "kind": "news",
@@ -16740,26 +16742,26 @@
 }
 ],
 "shorts": {
-"Storskogen": {
-"pct": 1.75,
-"date": "2026-12-21",
-"issuer": "Storskogen Group AB (publ)",
-"prev": 1.94,
-"changed": "2026-12-31"
-},
-"New Wave": {
-"pct": 8.37,
-"date": "2026-12-30",
-"issuer": "New Wave Group AB",
-"prev": 8.38,
-"changed": "2026-12-31"
-},
 "Hexagon B": {
 "pct": 2.25,
 "date": "2026-12-30",
 "issuer": "Hexagon Aktiebolag",
 "prev": 2.15,
 "changed": "2026-12-30"
+},
+"Enea": {
+"pct": 0.8,
+"date": "2026-12-30",
+"issuer": "Enea Aktiebolag",
+"prev": 0.71,
+"changed": "2026-12-31"
+},
+"Camurus": {
+"pct": 3.36,
+"date": "2026-12-30",
+"issuer": "Camurus AB",
+"prev": 3.16,
+"changed": "2026-12-31"
 },
 "Skanska B": {
 "pct": 2.25,
@@ -16809,13 +16811,6 @@
 "issuer": "Egetis Therapeutics AB (publ)",
 "prev": 0.66,
 "changed": "2026-12-30"
-},
-"Enea": {
-"pct": 0.71,
-"date": "2026-12-29",
-"issuer": "Enea Aktiebolag",
-"prev": 0.8,
-"changed": "2026-12-31"
 },
 "Sivers Semiconductors": {
 "pct": 10.0,
@@ -17328,6 +17323,13 @@
 "prev": 3.8,
 "changed": "2026-12-30"
 },
+"New Wave": {
+"pct": 8.38,
+"date": "2026-12-29",
+"issuer": "New Wave Group AB",
+"prev": 8.37,
+"changed": "2026-12-31"
+},
 "Boliden": {
 "pct": 4.96,
 "date": "2026-12-29",
@@ -17544,13 +17546,6 @@
 "issuer": "Better Collective A/S",
 "prev": 0.19,
 "changed": "2026-12-29"
-},
-"Camurus": {
-"pct": 3.16,
-"date": "2026-12-28",
-"issuer": "Camurus AB",
-"prev": 3.36,
-"changed": "2026-12-31"
 },
 "SEB A": {
 "pct": 1.3,
@@ -17893,6 +17888,13 @@
 "issuer": "Oncopeptides AB",
 "prev": 2.09,
 "changed": "2026-12-29"
+},
+"Storskogen": {
+"pct": 1.94,
+"date": "2026-12-21",
+"issuer": "Storskogen Group AB (publ)",
+"prev": 1.75,
+"changed": "2026-12-31"
 },
 "Creades": {
 "pct": 0.2,
@@ -18902,6 +18904,38 @@
 }
 },
 "shortChanges": [
+{
+"id": "044b620034cc",
+"name": "Storskogen",
+"from": 1.75,
+"to": 1.94,
+"date": "2026-12-21",
+"seen": "2026-12-31T00:56:14Z"
+},
+{
+"id": "1ad772facff8",
+"name": "New Wave",
+"from": 8.37,
+"to": 8.38,
+"date": "2026-12-29",
+"seen": "2026-12-31T00:56:14Z"
+},
+{
+"id": "551df0368924",
+"name": "Camurus",
+"from": 3.16,
+"to": 3.36,
+"date": "2026-12-30",
+"seen": "2026-12-31T00:56:14Z"
+},
+{
+"id": "4608b28851fc",
+"name": "Enea",
+"from": 0.71,
+"to": 0.8,
+"date": "2026-12-30",
+"seen": "2026-12-31T00:56:14Z"
+},
 {
 "id": "f9ae92066dd6",
 "name": "Camurus",
@@ -21269,38 +21303,6 @@
 "to": 0.78,
 "date": "2026-12-22",
 "seen": "2026-12-29T15:38:52Z"
-},
-{
-"id": "da6a6aa5acb1",
-"name": "Yubico",
-"from": 2.39,
-"to": 2.36,
-"date": "2026-12-23",
-"seen": "2026-12-29T15:38:52Z"
-},
-{
-"id": "669a9728ba80",
-"name": "Munters",
-"from": 7.78,
-"to": 7.79,
-"date": "2026-12-28",
-"seen": "2026-12-29T15:38:52Z"
-},
-{
-"id": "81afef3cbf89",
-"name": "Bioinvent International",
-"from": 3.23,
-"to": 3.28,
-"date": "2026-12-28",
-"seen": "2026-12-29T15:38:52Z"
-},
-{
-"id": "fb99dff8947e",
-"name": "Bioinvent International",
-"from": 3.28,
-"to": 3.23,
-"date": "2026-12-24",
-"seen": "2026-12-29T15:09:44Z"
 }
 ],
 "analystCounts": {
@@ -21670,6 +21672,6 @@
 "sell": 0
 }
 },
-"fiAt": "2026-12-31T00:41:35Z",
+"fiAt": "2026-12-31T00:56:14Z",
 "checked": "2026-12-31T00:00:00Z"
 }
