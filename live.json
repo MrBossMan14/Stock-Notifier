@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-31T05:18:46Z",
+"updated": "2026-12-31T05:43:35Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -7,17 +7,51 @@
 "realtid": "ok 10 from https://www.realtid.se/feed/",
 "affarsvarlden": "HTTPError: HTTP Error 404: Not Found (https://www.affarsvarlden.se/rss)",
 "borsvarlden": "HTTPError: HTTP Error 404: Not Found (https://borsvarlden.com/feed.xml)",
-"gnews-ratings": "HTTPError: HTTP Error 503: Service Unavailable (https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv)",
-"gnews-target": "HTTPError: HTTP Error 503: Service Unavailable (https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv)",
-"gnews-upgrade": "HTTPError: HTTP Error 503: Service Unavailable (https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv)",
-"gnews-cover": "HTTPError: HTTP Error 503: Service Unavailable (https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv)",
-"gnews-market": "HTTPError: HTTP Error 503: Service Unavailable (https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv)",
+"gnews-ratings": "ok 5 from https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-target": "ok 5 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-upgrade": "ok 3 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-cover": "empty https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-market": "ok 37 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
 "yahoo": "ok 19",
 "fi-insiders": "ok 50",
 "fi-shorts": "ok 326"
 },
 "news": [
+{
+"id": "dab69643eaa5",
+"title": "IREN Co-CEO Touts Microsoft, Nvidia Wins As Bitcoin Mining Era Winds Down — So Why Are Investors Still Worried?",
+"url": "https://stocktwits.com/news-articles/markets/equity/iren-ceo-touts-microsoft-nvidia-wins-bitcoin-mining-era-winds-down-investors-worried/cN3GwOMRaXj?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-31T05:29:48Z",
+"seen": "2026-12-31T05:43:35Z",
+"companies": [
+"Microsoft",
+"Nvidia"
+],
+"kind": "news",
+"cause": "Management change",
+"effect": 1,
+"effects": {
+"Microsoft": 1,
+"Nvidia": 1
+}
+},
+{
+"id": "56b44c953520",
+"title": "Stockholmsbörsen lockade flest bolag i Europa",
+"url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOWUdIWVY3SHhucmc5UWM4bUtlcnRsR3Q5QnlJQVY3eE1vdXVSYnlnZzFfWWhBY0JSSlBXTGhfcVQ2aUJZREd4bTFDT1VEQVJWS0x1QkJVQl8zdmJPdXdhS2pFa1hZYmo1Z3l6b1Q0SFdoZVB3Mk4tLXZXZllIUzhtdE9zU3RBRDdBa1E?oc=5",
+"source": "Sveriges Radio",
+"sourceId": "gnews-market",
+"time": "2026-12-31T05:22:22Z",
+"seen": "2026-12-31T05:43:35Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {}
+},
 {
 "id": "d86031ed76b5",
 "title": "AMD Could Steal The Spotlight From Nvidia And Intel In 2027, Says SemiAnalysis — Sees AI’s ‘Most Underappreciated’ Trade Taking Off",
@@ -62,6 +96,24 @@
 "sourceId": "yahoo",
 "time": "2026-12-31T04:28:02Z",
 "seen": "2026-12-31T04:45:34Z",
+"companies": [
+"Alphabet"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Alphabet": 0
+}
+},
+{
+"id": "a8a6484a03da",
+"title": "Google to Appeal as California’s Crackdown on Addictive Social Media Features Clears Legal Hurdle: Report (UPDATED)",
+"url": "https://finance.yahoo.com/media-advertising/articles/google-appeal-california-crackdown-addictive-041834230.html?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-31T04:18:34Z",
+"seen": "2026-12-31T05:43:35Z",
 "companies": [
 "Alphabet"
 ],
@@ -4653,6 +4705,20 @@
 }
 },
 {
+"id": "c0ca87e81033",
+"title": "Stockholmsbörsen vände glad trend och föll",
+"url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNMUtXZGhhVXlsa1F6LTZGdDRKblloQTJQa010ejZLSWRnM1BrOFQxcGdmTVZObmd1SzY5dzd0aWJ6NkNlSFdTLXFka3ZJTW0xRE5NcW1faThtWFRmYjhCMlFSQWJSR24zenB1MDdsS2hPZHNBT0dNY1pHZDJyVFB2NHpRNA?oc=5",
+"source": "Västerbottens-Kuriren",
+"sourceId": "gnews-market",
+"time": "2026-12-30T11:30:41Z",
+"seen": "2026-12-31T05:43:35Z",
+"companies": [],
+"kind": "news",
+"cause": "Share move",
+"effect": -1,
+"effects": {}
+},
+{
 "id": "76c3235e6fab",
 "title": "Förvaltaresset utser favoriter för 2027: \"Troax gör mycket rätt\"",
 "url": "https://www.placera.se/intervju/forvaltaresset-utser-favoriter-for-2027-troax-gor-mycket-ratt-2026-12-30",
@@ -6811,6 +6877,20 @@
 }
 },
 {
+"id": "e28da59120cd",
+"title": "Stockholmsbörsen förlänger uppgångssviten",
+"url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE92VEh5NGdBRUs1eVFoNUF4dUprZ3k4Z3BDOXVtQjJPeG1peUVLWjhtM3dxRE5hTXJxNXpJdmFScmJNdUlvc2MwT254VU9xc1pZbmVfSl8yazBWZG12czVsc2pRVE9YcVk?oc=5",
+"source": "EFN",
+"sourceId": "gnews-market",
+"time": "2026-12-30T07:20:12Z",
+"seen": "2026-12-31T05:43:35Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": 1,
+"effects": {}
+},
+{
 "id": "1adddc8ebde2",
 "title": "Små nedgångar på Wall Street",
 "url": "https://www.placera.se/nyheter/sma-nedgangar-pa-wall-street-2026-12-30",
@@ -6832,88 +6912,6 @@
 "sourceId": "placera",
 "time": "2026-12-30T07:17:17Z",
 "seen": "2026-12-30T07:57:12Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {}
-},
-{
-"id": "6405913afd43",
-"title": "HR-chef i Stillfront gör sitt första insynsköp",
-"url": "https://www.placera.se/telegram/stillfront-group-hr-chef-i-stillfront-gor-sitt-forsta-insynskop-20261230",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-30T07:16:59Z",
-"seen": "2026-12-30T07:18:22Z",
-"companies": [
-"Stillfront"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Stillfront": 0
-}
-},
-{
-"id": "aaac1a8e9be1",
-"title": "Reckitt når förlikning i USA – pausar aktieåterköp",
-"url": "https://www.placera.se/telegram/reckitt-nar-forlikning-i-usa-pausar-aktieaterkop-20261230",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-30T07:15:57Z",
-"seen": "2026-12-30T07:18:22Z",
-"companies": [],
-"kind": "news",
-"cause": "Dividend or buyback",
-"effect": 0,
-"effects": {}
-},
-{
-"id": "b459b5e78795",
-"title": "Meta AI chief apologizes for using a slur to describe humans, says comments ‘taken out of context’",
-"url": "https://www.cnn.com/2026/12/30/business/video/meta-ai-chief-alexandr-wang-apology-after-using-slur-to-describe-humans?cid=external-feeds_iluminar_yahoo&.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-30T07:15:17Z",
-"seen": "2026-12-30T07:57:12Z",
-"companies": [
-"Meta"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Meta": 0
-}
-},
-{
-"id": "b0de4700e69e",
-"title": "Alpcot Holdings styrelseordförande säljer aktier - köper tillbaka via bolag (uppdatering)",
-"url": "https://www.placera.se/telegram/alpcot-alpcot-holdings-styrelseordforande-saljer-aktier-koper-tillbaka-via-bolag-uppdatering-20261230",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-30T07:14:47Z",
-"seen": "2026-12-30T07:18:22Z",
-"companies": [
-"Alpcot Holding"
-],
-"kind": "news",
-"cause": "Deal or takeover",
-"effect": 0,
-"effects": {
-"Alpcot Holding": 0
-}
-},
-{
-"id": "41540ac5e1d2",
-"title": "Fem saker att ha koll på inför börsöppningen",
-"url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8tRW1pem1jUGhKNXk3UmtTTmQtb0tsN2VkYjVtX0lzRXFINzNsUVkwRmplc2pEY1ZwbHpwTXh3RVZQZkVDb1VKYlMtcEs2TVJ5OWdsZzdDeW9URDJGMVV2enUtdmVpNkNLc0EyMXQ0a3pvdjlhaEtYMlhZOGdzcUU?oc=5",
-"source": "DI",
-"sourceId": "gnews-market",
-"time": "2026-12-30T07:13:06Z",
-"seen": "2026-12-30T07:18:22Z",
 "companies": [],
 "kind": "news",
 "cause": "News",
@@ -21704,6 +21702,6 @@
 "sell": 0
 }
 },
-"fiAt": "2026-12-31T05:18:46Z",
+"fiAt": "2026-12-31T05:43:35Z",
 "checked": "2026-12-31T05:00:00Z"
 }
