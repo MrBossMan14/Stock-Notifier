@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-31T10:13:16Z",
+"updated": "2026-12-31T10:41:26Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -7,17 +7,71 @@
 "realtid": "ok 10 from https://www.realtid.se/feed/",
 "affarsvarlden": "HTTPError: HTTP Error 404: Not Found (https://www.affarsvarlden.se/rss)",
 "borsvarlden": "HTTPError: HTTP Error 404: Not Found (https://borsvarlden.com/feed.xml)",
-"gnews-ratings": "ok 5 from https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-ratings": "HTTPError: HTTP Error 429: Too Many Requests (https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv)",
 "gnews-target": "ok 4 from https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-upgrade": "ok 3 from https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-cover": "empty https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-market": "ok 33 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
-"yahoo": "ok 19",
+"yahoo": "ok 20",
 "fi-insiders": "ok 50",
 "fi-shorts": "ok 327"
 },
 "news": [
+{
+"id": "2f8cdb2447d4",
+"title": "Warren Buffett's Successor, Greg Abel, Enters 2027 With 61% of Berkshire Hathaway's $352 Billion Portfolio in 5 Unstoppable Stocks",
+"url": "https://www.fool.com/investing/2026/12/31/warren-buffett-successor-greg-abel-enters-2027-with-61-berkshire-hathaway-352-billion-portfolio-5-unstoppable-stocks/?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-31T10:26:02Z",
+"seen": "2026-12-31T10:41:26Z",
+"companies": [
+"Berkshire Hathaway B"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Berkshire Hathaway B": 0
+}
+},
+{
+"id": "47c5b8e4ee21",
+"title": "Cybersecurity stocks extend rally as Google, Anthropic incidents spark alarm",
+"url": "https://finance.yahoo.com/technology/ai/articles/cybersecurity-stocks-extend-rally-google-100739543.html?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-31T10:07:39Z",
+"seen": "2026-12-31T10:41:26Z",
+"companies": [
+"Alphabet"
+],
+"kind": "news",
+"cause": "Share move",
+"effect": 1,
+"effects": {
+"Alphabet": 1
+}
+},
+{
+"id": "80d860850d75",
+"title": "AI Was Supposed to Shrink Google Search. Instead, Query Growth Hit a 5-Year High.",
+"url": "https://www.fool.com/investing/2026/12/31/ai-was-supposed-to-shrink-google-search-instead-query-growth-hit-a-5-year-high/?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2026-12-31T10:05:02Z",
+"seen": "2026-12-31T10:41:26Z",
+"companies": [
+"Alphabet"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Alphabet": 0
+}
+},
 {
 "id": "12e787ee5c8b",
 "title": "Kallade storkunder galningar – nu har Gucci inte råd att förlora dem",
@@ -6881,48 +6935,6 @@
 "effects": {
 "Scandi Standard": 0
 }
-},
-{
-"id": "5a4efdb985f8",
-"title": "Stockholmsbörsen väntas öppna svagt upp på årets sista handelsdag",
-"url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPaC1LUlZLWGxFeFhFazRFSXBMdG1PekRkZjZta1RYQUNBLWczS3VscVBMWlBTS0lrZmluQS1TNDhtbWhTZXluaDNXZTB1YnRJS3R1VFpPUUlMT2pYOHhpVm5sTkptc2pTal9MSVNxb3FjaEROUTl3M1RRN3hvNnN3OE9EWkk0Z2EtR2R6MmZmbm1Yb2IzODF1a2VuZkhmQQ?oc=5",
-"source": "https://morgonbladet.se/",
-"sourceId": "gnews-market",
-"time": "2026-12-30T07:37:58Z",
-"seen": "2026-12-30T08:53:26Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": -1,
-"effects": {}
-},
-{
-"id": "076ba2e78ca5",
-"title": "Stockholm mot starkt avslut på året – och åttonde raka plusd",
-"url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQNDdmSHFJUHQ5OENSMU9NQ1c2SkwzaGZUZjV3MmVTV29OX2pvOGNWZnA0RjY5ZEYtd3FGbVlhS05NUzYyNklGeE13aGw2c1o5WHhpSEQ5Z2hObEdrcWpBOUJRR0xJZ1dzTWY3XzExbEJ1VHBfOVE4engyckp2MDF0MjN0UDlEX1AteEVlSXdSdVdLeVhDTW91NFpNMFZUNVdNbnc?oc=5",
-"source": "TradeVenue",
-"sourceId": "gnews-market",
-"time": "2026-12-30T07:37:02Z",
-"seen": "2026-12-30T10:01:05Z",
-"companies": [],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {}
-},
-{
-"id": "57957b3e811b",
-"title": "Storbritanniens huspriser (Nationwide) sjönk oväntat i årstakt i december",
-"url": "https://www.placera.se/telegram/storbritanniens-huspriser-nationwide-sjonk-ovantat-i-arstakt-i-december-20261230",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-30T07:34:26Z",
-"seen": "2026-12-30T07:57:12Z",
-"companies": [],
-"kind": "news",
-"cause": "Share move",
-"effect": -1,
-"effects": {}
 }
 ],
 "ratings": [
@@ -16778,13 +16790,6 @@
 }
 ],
 "shorts": {
-"Intrum": {
-"pct": 10.69,
-"date": "2026-12-30",
-"issuer": "Intrum AB",
-"prev": 10.76,
-"changed": "2026-12-31"
-},
 "Epiroc B": {
 "pct": 2.1,
 "date": "2026-12-30",
@@ -16860,25 +16865,32 @@
 "prev": 6.73,
 "changed": "2026-12-31"
 },
-"Ericsson B": {
-"pct": 2.29,
+"Röko": {
+"pct": 3.7,
 "date": "2026-12-30",
-"issuer": "Telefonaktiebolaget LM Ericsson",
-"prev": 2.19,
+"issuer": "Röko AB (publ)",
+"prev": 3.71,
 "changed": "2026-12-31"
 },
-"Gruvaktiebolaget Viscaria": {
-"pct": 1.35,
+"Hexagon B": {
+"pct": 2.15,
 "date": "2026-12-30",
-"issuer": "Gruvaktiebolaget Viscaria",
-"prev": 1.32,
+"issuer": "Hexagon Aktiebolag",
+"prev": 2.25,
 "changed": "2026-12-31"
 },
-"Skf Vertevo": {
-"pct": 2.13,
-"date": "2026-12-28",
-"issuer": "SKF Vertevo AB",
-"prev": 2.32,
+"Catena": {
+"pct": 3.3,
+"date": "2026-12-29",
+"issuer": "Catena AB",
+"prev": 3.4,
+"changed": "2026-12-31"
+},
+"Boliden": {
+"pct": 5.06,
+"date": "2026-12-30",
+"issuer": "Boliden AB",
+"prev": 4.96,
 "changed": "2026-12-31"
 },
 "Betsson B": {
@@ -16893,6 +16905,13 @@
 "date": "2026-12-30",
 "issuer": "NIBE Industrier AB",
 "prev": 6.58,
+"changed": "2026-12-31"
+},
+"Intrum": {
+"pct": 10.76,
+"date": "2026-12-30",
+"issuer": "Intrum AB",
+"prev": 10.69,
 "changed": "2026-12-31"
 },
 "Note": {
@@ -16935,13 +16954,6 @@
 "date": "2026-12-30",
 "issuer": "New Wave Group AB",
 "prev": 8.38,
-"changed": "2026-12-31"
-},
-"Hexagon B": {
-"pct": 2.25,
-"date": "2026-12-30",
-"issuer": "Hexagon Aktiebolag",
-"prev": 2.15,
 "changed": "2026-12-31"
 },
 "Enea": {
@@ -17013,6 +17025,13 @@
 "issuer": "Thule Group AB",
 "prev": 4.18,
 "changed": "2026-12-30"
+},
+"Ericsson B": {
+"pct": 2.19,
+"date": "2026-12-29",
+"issuer": "Telefonaktiebolaget LM Ericsson",
+"prev": 2.29,
+"changed": "2026-12-31"
 },
 "SBB B": {
 "pct": 13.25,
@@ -17420,20 +17439,6 @@
 "prev": 3.8,
 "changed": "2026-12-30"
 },
-"Boliden": {
-"pct": 4.96,
-"date": "2026-12-29",
-"issuer": "Boliden AB",
-"prev": 5.06,
-"changed": "2026-12-31"
-},
-"Catena": {
-"pct": 3.4,
-"date": "2026-12-29",
-"issuer": "Catena AB",
-"prev": 3.3,
-"changed": "2026-12-31"
-},
 "Meko": {
 "pct": 2.32,
 "date": "2026-12-29",
@@ -17580,6 +17585,13 @@
 "issuer": "Bonava AB (publ)",
 "prev": 1.96,
 "changed": "2026-12-29"
+},
+"Skf Vertevo": {
+"pct": 2.32,
+"date": "2026-12-28",
+"issuer": "SKF Vertevo AB",
+"prev": 2.13,
+"changed": "2026-12-31"
 },
 "Billerud": {
 "pct": 2.56,
@@ -17757,6 +17769,13 @@
 "prev": 1.81,
 "changed": "2026-12-29"
 },
+"Gruvaktiebolaget Viscaria": {
+"pct": 1.32,
+"date": "2026-12-23",
+"issuer": "Gruvaktiebolaget Viscaria",
+"prev": 1.35,
+"changed": "2026-12-31"
+},
 "Haypp": {
 "pct": 3.39,
 "date": "2026-12-23",
@@ -17853,13 +17872,6 @@
 "issuer": "Swedbank AB",
 "prev": 0.99,
 "changed": "2026-12-29"
-},
-"Röko": {
-"pct": 3.71,
-"date": "2026-12-22",
-"issuer": "Röko AB (publ)",
-"prev": 3.7,
-"changed": "2026-12-31"
 },
 "Sinch": {
 "pct": 3.13,
@@ -18953,6 +18965,70 @@
 }
 },
 "shortChanges": [
+{
+"id": "da2d9f24e878",
+"name": "Gruvaktiebolaget Viscaria",
+"from": 1.35,
+"to": 1.32,
+"date": "2026-12-23",
+"seen": "2026-12-31T10:41:26Z"
+},
+{
+"id": "c5ceb1742c7b",
+"name": "Skf Vertevo",
+"from": 2.13,
+"to": 2.32,
+"date": "2026-12-28",
+"seen": "2026-12-31T10:41:26Z"
+},
+{
+"id": "d483ed36126e",
+"name": "Ericsson B",
+"from": 2.29,
+"to": 2.19,
+"date": "2026-12-29",
+"seen": "2026-12-31T10:41:26Z"
+},
+{
+"id": "8dad81628562",
+"name": "Intrum",
+"from": 10.69,
+"to": 10.76,
+"date": "2026-12-30",
+"seen": "2026-12-31T10:41:26Z"
+},
+{
+"id": "e3242e671a2f",
+"name": "Boliden",
+"from": 4.96,
+"to": 5.06,
+"date": "2026-12-30",
+"seen": "2026-12-31T10:41:26Z"
+},
+{
+"id": "571c9c659017",
+"name": "Catena",
+"from": 3.4,
+"to": 3.3,
+"date": "2026-12-29",
+"seen": "2026-12-31T10:41:26Z"
+},
+{
+"id": "5335eb04aa9d",
+"name": "Hexagon B",
+"from": 2.25,
+"to": 2.15,
+"date": "2026-12-30",
+"seen": "2026-12-31T10:41:26Z"
+},
+{
+"id": "5d036d5be9cb",
+"name": "Röko",
+"from": 3.71,
+"to": 3.7,
+"date": "2026-12-30",
+"seen": "2026-12-31T10:41:26Z"
+},
 {
 "id": "6fe66ecc3368",
 "name": "Röko",
@@ -21288,70 +21364,6 @@
 "to": 7.03,
 "date": "2026-12-23",
 "seen": "2026-12-30T12:52:35Z"
-},
-{
-"id": "0c5d518e168f",
-"name": "International Petroleum Corporation",
-"from": 1.29,
-"to": 1.27,
-"date": "2026-12-28",
-"seen": "2026-12-30T12:52:35Z"
-},
-{
-"id": "4287b131ec0e",
-"name": "Hexatronic",
-"from": 6.99,
-"to": 6.88,
-"date": "2026-12-22",
-"seen": "2026-12-30T12:52:35Z"
-},
-{
-"id": "1d5c84bb0c00",
-"name": "SBB B",
-"from": 13.39,
-"to": 13.29,
-"date": "2026-12-29",
-"seen": "2026-12-30T12:52:35Z"
-},
-{
-"id": "98a50afbebcb",
-"name": "Munters",
-"from": 7.66,
-"to": 7.79,
-"date": "2026-12-29",
-"seen": "2026-12-30T12:52:35Z"
-},
-{
-"id": "d549fd5a7793",
-"name": "Holmen B",
-"from": 2.14,
-"to": 2.04,
-"date": "2026-12-22",
-"seen": "2026-12-30T12:37:51Z"
-},
-{
-"id": "3963d1788232",
-"name": "Hacksaw",
-"from": 7.03,
-"to": 7.12,
-"date": "2026-12-29",
-"seen": "2026-12-30T12:37:51Z"
-},
-{
-"id": "50a1ba5ba478",
-"name": "International Petroleum Corporation",
-"from": 1.27,
-"to": 1.29,
-"date": "2026-12-29",
-"seen": "2026-12-30T12:37:51Z"
-},
-{
-"id": "2cc9301d7216",
-"name": "Kinnevik B",
-"from": 5.83,
-"to": 5.94,
-"date": "2026-12-29",
-"seen": "2026-12-30T11:07:39Z"
 }
 ],
 "analystCounts": {
@@ -21721,6 +21733,6 @@
 "sell": 0
 }
 },
-"fiAt": "2026-12-31T10:13:16Z",
+"fiAt": "2026-12-31T10:41:26Z",
 "checked": "2026-12-31T10:00:00Z"
 }
