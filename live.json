@@ -1,5 +1,5 @@
 {
-"updated": "2027-01-02T10:11:15Z",
+"updated": "2027-01-02T10:16:07Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -8,12 +8,14 @@
 "affarsvarlden": "HTTPError: HTTP Error 404: Not Found (https://www.affarsvarlden.se/rss)",
 "borsvarlden": "HTTPError: HTTP Error 404: Not Found (https://borsvarlden.com/feed.xml)",
 "gnews-ratings": "empty https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-target": "empty https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-target": "HTTPError: HTTP Error 429: Too Many Requests (https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv)",
 "gnews-upgrade": "empty https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-cover": "empty https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-market": "ok 10 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
-"yahoo": "ok 20"
+"yahoo": "ok 20",
+"fi-insiders": "ok 50",
+"fi-shorts": "ok 327"
 },
 "news": [
 {
@@ -5420,11 +5422,17 @@
 "sourceId": "placera-wire",
 "time": "2026-12-30T20:14:48Z",
 "seen": "2026-12-30T20:33:05Z",
-"companies": [],
+"companies": [
+"Anthropic",
+"Anthropic PBC"
+],
 "kind": "news",
 "cause": "News",
 "effect": 0,
-"effects": {}
+"effects": {
+"Anthropic": 0,
+"Anthropic PBC": 0
+}
 },
 {
 "id": "d7a4b9253740",
@@ -5686,11 +5694,47 @@
 "sourceId": "placera-wire",
 "time": "2026-12-30T18:25:35Z",
 "seen": "2026-12-30T18:40:50Z",
-"companies": [],
+"companies": [
+"Meta Platforms",
+"Broadcom",
+"CrowdStrike Holdings",
+"Microsoft",
+"Anthropic",
+"Chevron",
+"Delta Air Lines",
+"Nvidia",
+"Alphabet Pref A",
+"Alphabet",
+"AMD",
+"Anthropic PBC",
+"Chevron Corp.",
+"Amazon",
+"Apple",
+"SpaceX",
+"Alphabet Pref B"
+],
 "kind": "news",
 "cause": "News",
 "effect": 0,
-"effects": {}
+"effects": {
+"Meta Platforms": 0,
+"Broadcom": 0,
+"CrowdStrike Holdings": 0,
+"Microsoft": 0,
+"Anthropic": 0,
+"Chevron": 0,
+"Delta Air Lines": 0,
+"Nvidia": 0,
+"Alphabet Pref A": 0,
+"Alphabet": 0,
+"AMD": 0,
+"Anthropic PBC": 0,
+"Chevron Corp.": 0,
+"Amazon": 0,
+"Apple": 0,
+"SpaceX": 0,
+"Alphabet Pref B": 0
+}
 },
 {
 "id": "b1153e7afc90",
@@ -5804,11 +5848,19 @@
 "sourceId": "placera-wire",
 "time": "2026-12-30T18:01:40Z",
 "seen": "2026-12-30T18:35:39Z",
-"companies": [],
+"companies": [
+"SpaceX",
+"Anthropic",
+"Anthropic PBC"
+],
 "kind": "news",
 "cause": "News",
 "effect": 0,
-"effects": {}
+"effects": {
+"SpaceX": 0,
+"Anthropic": 0,
+"Anthropic PBC": 0
+}
 },
 {
 "id": "50f32cab4911",
@@ -6516,11 +6568,15 @@
 "sourceId": "placera-wire",
 "time": "2026-12-30T16:17:24Z",
 "seen": "2026-12-30T16:36:20Z",
-"companies": [],
+"companies": [
+"Annexin Pharmaceuticals"
+],
 "kind": "news",
 "cause": "Quarterly report",
 "effect": 0,
-"effects": {}
+"effects": {
+"Annexin Pharmaceuticals": 0
+}
 },
 {
 "id": "5c58ef19b4be",
@@ -6687,13 +6743,15 @@
 "time": "2026-12-30T15:55:35Z",
 "seen": "2026-12-30T15:59:06Z",
 "companies": [
-"Meta"
+"Meta",
+"Meta Platforms"
 ],
 "kind": "news",
 "cause": "News",
 "effect": 0,
 "effects": {
-"Meta": 0
+"Meta": 0,
+"Meta Platforms": 0
 }
 },
 {
@@ -6816,11 +6874,19 @@
 "sourceId": "placera-wire",
 "time": "2026-12-30T15:41:24Z",
 "seen": "2026-12-30T15:44:12Z",
-"companies": [],
+"companies": [
+"SpaceX",
+"Anthropic",
+"Anthropic PBC"
+],
 "kind": "news",
 "cause": "News",
 "effect": 0,
-"effects": {}
+"effects": {
+"SpaceX": 0,
+"Anthropic": 0,
+"Anthropic PBC": 0
+}
 },
 {
 "id": "a98ba40b76b9",
@@ -6886,11 +6952,15 @@
 "sourceId": "placera-wire",
 "time": "2026-12-30T15:36:16Z",
 "seen": "2026-12-30T15:53:53Z",
-"companies": [],
+"companies": [
+"Kering"
+],
 "kind": "news",
 "cause": "Management change",
 "effect": 0,
-"effects": {}
+"effects": {
+"Kering": 0
+}
 },
 {
 "id": "068b9c933a1c",
@@ -6900,11 +6970,15 @@
 "sourceId": "placera-wire",
 "time": "2026-12-30T15:35:53Z",
 "seen": "2026-12-30T15:39:08Z",
-"companies": [],
+"companies": [
+"Kering"
+],
 "kind": "news",
 "cause": "Management change",
 "effect": 0,
-"effects": {}
+"effects": {
+"Kering": 0
+}
 },
 {
 "id": "09d8928964f0",
@@ -13777,6 +13851,34 @@
 }
 ],
 "shorts": {
+"Lifco B": {
+"pct": 3.31,
+"date": "2026-12-09",
+"issuer": "Lifco AB (publ)",
+"prev": 3.5,
+"changed": "2027-01-02"
+},
+"Balder B": {
+"pct": 3.67,
+"date": "2026-12-31",
+"issuer": "Fastighets AB Balder",
+"prev": 3.77,
+"changed": "2027-01-02"
+},
+"Embracer B": {
+"pct": 6.79,
+"date": "2026-12-22",
+"issuer": "Embracer Group AB",
+"prev": 6.98,
+"changed": "2027-01-02"
+},
+"Epiroc B": {
+"pct": 2.01,
+"date": "2026-12-31",
+"issuer": "Epiroc Aktiebolag",
+"prev": 2.21,
+"changed": "2027-01-02"
+},
 "Boliden": {
 "pct": 4.81,
 "date": "2026-12-31",
@@ -13798,6 +13900,11 @@
 "prev": 2.38,
 "changed": "2027-01-02"
 },
+"Sweco B": {
+"pct": 0.1,
+"date": "2026-12-31",
+"issuer": "SWECO AB (publ)"
+},
 "Securitas B": {
 "pct": 5.39,
 "date": "2026-12-31",
@@ -13810,13 +13917,6 @@
 "date": "2026-12-31",
 "issuer": "Scandic Hotels Group AB",
 "prev": 2.62,
-"changed": "2027-01-02"
-},
-"Raysearch Laboratories": {
-"pct": 7.07,
-"date": "2026-12-31",
-"issuer": "RaySearch Laboratories AB (publ)",
-"prev": 6.84,
 "changed": "2027-01-02"
 },
 "Plejd": {
@@ -13838,41 +13938,6 @@
 "date": "2026-12-31",
 "issuer": "Modern Times Group MTG AB",
 "prev": 3.48,
-"changed": "2027-01-02"
-},
-"Lagercrantz B": {
-"pct": 1.45,
-"date": "2026-12-31",
-"issuer": "Lagercrantz Group Aktiebolag",
-"prev": 1.4,
-"changed": "2027-01-02"
-},
-"Jm": {
-"pct": 12.08,
-"date": "2026-12-31",
-"issuer": "JM AB",
-"prev": 11.97,
-"changed": "2027-01-02"
-},
-"Balder B": {
-"pct": 3.77,
-"date": "2026-12-31",
-"issuer": "Fastighets AB Balder",
-"prev": 3.66,
-"changed": "2027-01-02"
-},
-"Essity B": {
-"pct": 4.46,
-"date": "2026-12-31",
-"issuer": "Essity Aktiebolag (publ)",
-"prev": 4.34,
-"changed": "2027-01-02"
-},
-"Epiroc B": {
-"pct": 2.21,
-"date": "2026-12-31",
-"issuer": "Epiroc Aktiebolag",
-"prev": 2.1,
 "changed": "2027-01-02"
 },
 "Electrolux B": {
@@ -13915,6 +13980,13 @@
 "date": "2026-12-30",
 "issuer": "BioInvent International Aktiebolag",
 "prev": 2.26,
+"changed": "2027-01-02"
+},
+"Essity B": {
+"pct": 4.34,
+"date": "2026-12-31",
+"issuer": "Essity Aktiebolag (publ)",
+"prev": 4.46,
 "changed": "2027-01-02"
 },
 "Vicore Pharma": {
@@ -14040,6 +14112,13 @@
 "issuer": "INVISIO AB",
 "prev": 6.43,
 "changed": "2026-12-31"
+},
+"Jm": {
+"pct": 11.97,
+"date": "2026-12-30",
+"issuer": "JM AB",
+"prev": 12.08,
+"changed": "2027-01-02"
 },
 "Hacksaw": {
 "pct": 7.07,
@@ -14417,6 +14496,13 @@
 "prev": 1.58,
 "changed": "2026-12-30"
 },
+"Raysearch Laboratories": {
+"pct": 6.84,
+"date": "2026-12-29",
+"issuer": "RaySearch Laboratories AB (publ)",
+"prev": 7.07,
+"changed": "2027-01-02"
+},
 "Wihlborgs Fastigheter": {
 "pct": 3.07,
 "date": "2026-12-29",
@@ -14647,6 +14733,13 @@
 "issuer": "Hemnet Group AB (publ)",
 "prev": 13.41,
 "changed": "2026-12-29"
+},
+"Lagercrantz B": {
+"pct": 1.4,
+"date": "2026-12-08",
+"issuer": "Lagercrantz Group Aktiebolag",
+"prev": 1.45,
+"changed": "2027-01-02"
 },
 "Itab": {
 "pct": 0.88,
@@ -14880,13 +14973,6 @@
 "prev": 0.14,
 "changed": "2026-12-29"
 },
-"Embracer B": {
-"pct": 6.98,
-"date": "2026-12-22",
-"issuer": "Embracer Group AB",
-"prev": 5.57,
-"changed": "2026-12-29"
-},
 "Catella": {
 "pct": 0.89,
 "date": "2026-12-22",
@@ -14984,13 +15070,6 @@
 "date": "2026-11-16",
 "issuer": "AddLife AB",
 "prev": 0.87,
-"changed": "2026-12-29"
-},
-"Lifco B": {
-"pct": 3.5,
-"date": "2026-12-09",
-"issuer": "Lifco AB (publ)",
-"prev": 0.68,
 "changed": "2026-12-29"
 },
 "Oncopeptides": {
@@ -15947,6 +16026,70 @@
 }
 },
 "shortChanges": [
+{
+"id": "ea19922dac70",
+"name": "Lagercrantz B",
+"from": 1.45,
+"to": 1.4,
+"date": "2026-12-08",
+"seen": "2027-01-02T10:16:07Z"
+},
+{
+"id": "fd3300b09910",
+"name": "Raysearch Laboratories",
+"from": 7.07,
+"to": 6.84,
+"date": "2026-12-29",
+"seen": "2027-01-02T10:16:07Z"
+},
+{
+"id": "9840c93fd8c6",
+"name": "Jm",
+"from": 12.08,
+"to": 11.97,
+"date": "2026-12-30",
+"seen": "2027-01-02T10:16:07Z"
+},
+{
+"id": "26ae2917ccf6",
+"name": "Essity B",
+"from": 4.46,
+"to": 4.34,
+"date": "2026-12-31",
+"seen": "2027-01-02T10:16:07Z"
+},
+{
+"id": "ac247d67fb5a",
+"name": "Epiroc B",
+"from": 2.21,
+"to": 2.01,
+"date": "2026-12-31",
+"seen": "2027-01-02T10:16:07Z"
+},
+{
+"id": "bfb72dec23c3",
+"name": "Embracer B",
+"from": 6.98,
+"to": 6.79,
+"date": "2026-12-22",
+"seen": "2027-01-02T10:16:07Z"
+},
+{
+"id": "476ea415cd96",
+"name": "Balder B",
+"from": 3.77,
+"to": 3.67,
+"date": "2026-12-31",
+"seen": "2027-01-02T10:16:07Z"
+},
+{
+"id": "51c034fe4b8c",
+"name": "Lifco B",
+"from": 3.5,
+"to": 3.31,
+"date": "2026-12-09",
+"seen": "2027-01-02T10:16:07Z"
+},
 {
 "id": "c8cafd6f0b2c",
 "name": "Beijer Ref B",
@@ -18282,70 +18425,6 @@
 "to": 4.18,
 "date": "2026-12-22",
 "seen": "2026-12-30T15:39:08Z"
-},
-{
-"id": "c094ac137871",
-"name": "Bonesupport",
-"from": 3.57,
-"to": 3.7,
-"date": "2026-12-23",
-"seen": "2026-12-30T15:39:08Z"
-},
-{
-"id": "f0b72c5d7d87",
-"name": "Grangex",
-"from": 2.35,
-"to": 2.41,
-"date": "2026-12-28",
-"seen": "2026-12-30T15:39:08Z"
-},
-{
-"id": "09cb5eb9883d",
-"name": "Cantargia",
-"from": 1.75,
-"to": 1.85,
-"date": "2026-12-28",
-"seen": "2026-12-30T15:39:08Z"
-},
-{
-"id": "cb562acd8256",
-"name": "Powercell Sweden",
-"from": 4.13,
-"to": 4.23,
-"date": "2026-12-28",
-"seen": "2026-12-30T15:39:08Z"
-},
-{
-"id": "acaef7859022",
-"name": "SKF B",
-"from": 7.71,
-"to": 7.69,
-"date": "2026-12-28",
-"seen": "2026-12-30T15:39:08Z"
-},
-{
-"id": "e587bfe69849",
-"name": "Cibus Real Estate",
-"from": 12.62,
-"to": 12.51,
-"date": "2026-12-28",
-"seen": "2026-12-30T15:39:08Z"
-},
-{
-"id": "9d301d613bcc",
-"name": "Epiroc B",
-"from": 2.0,
-"to": 2.01,
-"date": "2026-12-22",
-"seen": "2026-12-30T15:39:08Z"
-},
-{
-"id": "10320eebe3e4",
-"name": "BioArctic B",
-"from": 1.48,
-"to": 1.58,
-"date": "2026-12-28",
-"seen": "2026-12-30T15:39:08Z"
 }
 ],
 "analystCounts": {
@@ -18520,6 +18599,6 @@
 "sell": 0
 }
 },
-"fiAt": "2027-01-02T09:57:37Z",
+"fiAt": "2027-01-02T10:16:07Z",
 "checked": "2027-01-02T10:00:00Z"
 }
