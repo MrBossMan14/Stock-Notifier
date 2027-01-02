@@ -1,5 +1,5 @@
 {
-"updated": "2027-01-02T08:03:21Z",
+"updated": "2027-01-02T08:12:58Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -7,13 +7,15 @@
 "realtid": "ok 10 from https://www.realtid.se/feed/",
 "affarsvarlden": "HTTPError: HTTP Error 404: Not Found (https://www.affarsvarlden.se/rss)",
 "borsvarlden": "HTTPError: HTTP Error 404: Not Found (https://borsvarlden.com/feed.xml)",
-"gnews-ratings": "empty https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-ratings": "HTTPError: HTTP Error 429: Too Many Requests (https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv)",
 "gnews-target": "empty https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-upgrade": "empty https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-cover": "empty https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-market": "ok 10 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
-"yahoo": "ok 20"
+"yahoo": "ok 20",
+"fi-insiders": "ok 50",
+"fi-shorts": "ok 326"
 },
 "news": [
 {
@@ -5324,11 +5326,17 @@
 "sourceId": "placera-wire",
 "time": "2026-12-30T20:14:48Z",
 "seen": "2026-12-30T20:33:05Z",
-"companies": [],
+"companies": [
+"Anthropic",
+"Anthropic PBC"
+],
 "kind": "news",
 "cause": "News",
 "effect": 0,
-"effects": {}
+"effects": {
+"Anthropic": 0,
+"Anthropic PBC": 0
+}
 },
 {
 "id": "d7a4b9253740",
@@ -5590,11 +5598,47 @@
 "sourceId": "placera-wire",
 "time": "2026-12-30T18:25:35Z",
 "seen": "2026-12-30T18:40:50Z",
-"companies": [],
+"companies": [
+"Meta Platforms",
+"Broadcom",
+"CrowdStrike Holdings",
+"Microsoft",
+"Anthropic",
+"Chevron",
+"Delta Air Lines",
+"Nvidia",
+"Alphabet Pref A",
+"Alphabet",
+"AMD",
+"Anthropic PBC",
+"Chevron Corp.",
+"Amazon",
+"Apple",
+"SpaceX",
+"Alphabet Pref B"
+],
 "kind": "news",
 "cause": "News",
 "effect": 0,
-"effects": {}
+"effects": {
+"Meta Platforms": 0,
+"Broadcom": 0,
+"CrowdStrike Holdings": 0,
+"Microsoft": 0,
+"Anthropic": 0,
+"Chevron": 0,
+"Delta Air Lines": 0,
+"Nvidia": 0,
+"Alphabet Pref A": 0,
+"Alphabet": 0,
+"AMD": 0,
+"Anthropic PBC": 0,
+"Chevron Corp.": 0,
+"Amazon": 0,
+"Apple": 0,
+"SpaceX": 0,
+"Alphabet Pref B": 0
+}
 },
 {
 "id": "b1153e7afc90",
@@ -5708,11 +5752,19 @@
 "sourceId": "placera-wire",
 "time": "2026-12-30T18:01:40Z",
 "seen": "2026-12-30T18:35:39Z",
-"companies": [],
+"companies": [
+"SpaceX",
+"Anthropic",
+"Anthropic PBC"
+],
 "kind": "news",
 "cause": "News",
 "effect": 0,
-"effects": {}
+"effects": {
+"SpaceX": 0,
+"Anthropic": 0,
+"Anthropic PBC": 0
+}
 },
 {
 "id": "50f32cab4911",
@@ -6420,11 +6472,15 @@
 "sourceId": "placera-wire",
 "time": "2026-12-30T16:17:24Z",
 "seen": "2026-12-30T16:36:20Z",
-"companies": [],
+"companies": [
+"Annexin Pharmaceuticals"
+],
 "kind": "news",
 "cause": "Quarterly report",
 "effect": 0,
-"effects": {}
+"effects": {
+"Annexin Pharmaceuticals": 0
+}
 },
 {
 "id": "5c58ef19b4be",
@@ -6591,13 +6647,15 @@
 "time": "2026-12-30T15:55:35Z",
 "seen": "2026-12-30T15:59:06Z",
 "companies": [
-"Meta"
+"Meta",
+"Meta Platforms"
 ],
 "kind": "news",
 "cause": "News",
 "effect": 0,
 "effects": {
-"Meta": 0
+"Meta": 0,
+"Meta Platforms": 0
 }
 },
 {
@@ -6720,11 +6778,19 @@
 "sourceId": "placera-wire",
 "time": "2026-12-30T15:41:24Z",
 "seen": "2026-12-30T15:44:12Z",
-"companies": [],
+"companies": [
+"SpaceX",
+"Anthropic",
+"Anthropic PBC"
+],
 "kind": "news",
 "cause": "News",
 "effect": 0,
-"effects": {}
+"effects": {
+"SpaceX": 0,
+"Anthropic": 0,
+"Anthropic PBC": 0
+}
 },
 {
 "id": "a98ba40b76b9",
@@ -6790,11 +6856,15 @@
 "sourceId": "placera-wire",
 "time": "2026-12-30T15:36:16Z",
 "seen": "2026-12-30T15:53:53Z",
-"companies": [],
+"companies": [
+"Kering"
+],
 "kind": "news",
 "cause": "Management change",
 "effect": 0,
-"effects": {}
+"effects": {
+"Kering": 0
+}
 },
 {
 "id": "068b9c933a1c",
@@ -6804,11 +6874,15 @@
 "sourceId": "placera-wire",
 "time": "2026-12-30T15:35:53Z",
 "seen": "2026-12-30T15:39:08Z",
-"companies": [],
+"companies": [
+"Kering"
+],
 "kind": "news",
 "cause": "Management change",
 "effect": 0,
-"effects": {}
+"effects": {
+"Kering": 0
+}
 },
 {
 "id": "09d8928964f0",
@@ -6897,13 +6971,15 @@
 "time": "2026-12-30T15:30:04Z",
 "seen": "2026-12-30T15:49:02Z",
 "companies": [
-"Swedbank A"
+"Swedbank A",
+"Sandvik"
 ],
 "kind": "news",
 "cause": "News",
 "effect": 0,
 "effects": {
-"Swedbank A": 0
+"Swedbank A": 0,
+"Sandvik": 0
 }
 },
 {
@@ -13717,6 +13793,27 @@
 }
 ],
 "shorts": {
+"Bravida": {
+"pct": 2.41,
+"date": "2026-12-31",
+"issuer": "Bravida Holding AB",
+"prev": 2.4,
+"changed": "2027-01-02"
+},
+"Boliden": {
+"pct": 5.02,
+"date": "2026-12-31",
+"issuer": "Boliden AB",
+"prev": 4.91,
+"changed": "2027-01-02"
+},
+"Axfood": {
+"pct": 3.64,
+"date": "2026-12-31",
+"issuer": "Axfood AB",
+"prev": 3.62,
+"changed": "2027-01-02"
+},
 "Aq": {
 "pct": 0.74,
 "date": "2026-12-31",
@@ -13923,13 +14020,6 @@
 "date": "2026-12-29",
 "issuer": "Powercell Sweden AB (publ)",
 "prev": 4.13,
-"changed": "2026-12-31"
-},
-"Boliden": {
-"pct": 4.91,
-"date": "2026-12-30",
-"issuer": "Boliden AB",
-"prev": 5.06,
 "changed": "2026-12-31"
 },
 "Electrolux B": {
@@ -14623,13 +14713,6 @@
 "prev": 0.58,
 "changed": "2026-12-29"
 },
-"Bravida": {
-"pct": 2.4,
-"date": "2026-12-23",
-"issuer": "Bravida Holding AB",
-"prev": 2.5,
-"changed": "2026-12-29"
-},
 "Bonava": {
 "pct": 1.97,
 "date": "2026-12-28",
@@ -15302,13 +15385,6 @@
 "prev": 11.88,
 "changed": "2026-12-29"
 },
-"Axfood": {
-"pct": 3.62,
-"date": "2026-11-18",
-"issuer": "Axfood AB",
-"prev": 1.85,
-"changed": "2026-12-29"
-},
 "Sectra B": {
 "pct": 0.58,
 "date": "2026-09-28",
@@ -15887,6 +15963,30 @@
 }
 },
 "shortChanges": [
+{
+"id": "dbf29ff229cf",
+"name": "Axfood",
+"from": 3.62,
+"to": 3.64,
+"date": "2026-12-31",
+"seen": "2027-01-02T08:12:58Z"
+},
+{
+"id": "8876c5d75448",
+"name": "Boliden",
+"from": 4.91,
+"to": 5.02,
+"date": "2026-12-31",
+"seen": "2027-01-02T08:12:58Z"
+},
+{
+"id": "7e6d6be505a6",
+"name": "Bravida",
+"from": 2.4,
+"to": 2.41,
+"date": "2026-12-31",
+"seen": "2027-01-02T08:12:58Z"
+},
 {
 "id": "590ee20932fd",
 "name": "Alleima",
@@ -18262,30 +18362,6 @@
 "to": 1.75,
 "date": "2026-12-29",
 "seen": "2026-12-30T15:12:52Z"
-},
-{
-"id": "1d5c84bb0c00",
-"name": "SBB B",
-"from": 13.39,
-"to": 13.29,
-"date": "2026-12-29",
-"seen": "2026-12-30T15:12:52Z"
-},
-{
-"id": "7bd8709456e8",
-"name": "H&M B",
-"from": 4.55,
-"to": 4.66,
-"date": "2026-12-29",
-"seen": "2026-12-30T15:12:52Z"
-},
-{
-"id": "b66b5fdac551",
-"name": "Altra Fastigheter",
-"from": 2.45,
-"to": 2.55,
-"date": "2026-12-29",
-"seen": "2026-12-30T15:12:52Z"
 }
 ],
 "analystCounts": {
@@ -18460,6 +18536,6 @@
 "sell": 0
 }
 },
-"fiAt": "2027-01-02T07:58:21Z",
+"fiAt": "2027-01-02T08:12:58Z",
 "checked": "2027-01-02T08:00:00Z"
 }
