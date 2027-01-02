@@ -1,5 +1,5 @@
 {
-"updated": "2027-01-02T08:12:58Z",
+"updated": "2027-01-02T08:33:41Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -7,7 +7,7 @@
 "realtid": "ok 10 from https://www.realtid.se/feed/",
 "affarsvarlden": "HTTPError: HTTP Error 404: Not Found (https://www.affarsvarlden.se/rss)",
 "borsvarlden": "HTTPError: HTTP Error 404: Not Found (https://borsvarlden.com/feed.xml)",
-"gnews-ratings": "HTTPError: HTTP Error 429: Too Many Requests (https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv)",
+"gnews-ratings": "empty https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-target": "empty https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-upgrade": "empty https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-cover": "empty https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
@@ -86,6 +86,20 @@
 "sourceId": "realtid",
 "time": "2027-01-02T06:00:00Z",
 "seen": "2027-01-02T06:33:53Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {}
+},
+{
+"id": "2952283013db",
+"title": "AI skakar techbörsen inför 2027: \"Bumpigt men hett\"",
+"url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPei1XU2hfMFVQcnB5MUdTeVlOd08wRFZLYzFfVFczZ0lNZll0aTV4b0Zsa28wNVNYdUxubEw5eU45Y3JqaXVab0ZqMXh1OWFtbDJFQ2xCMDhKM2w1TDB6SUNiUEMteGFOblBfMmFsV1U1c0J0VTdGc2Nrbzk5a0FoUnl6R0txZUlJaEdWMjhn?oc=5",
+"source": "Affärsvärlden",
+"sourceId": "gnews-market",
+"time": "2027-01-02T06:00:00Z",
+"seen": "2027-01-02T08:33:41Z",
 "companies": [],
 "kind": "news",
 "cause": "News",
@@ -6999,24 +7013,6 @@
 "effects": {
 "Tesla": 0
 }
-},
-{
-"id": "a386339641ac",
-"title": "Zscaler Soars 6%, Palo Alto Up 5% as FBI Probes Theft of Google’s Gemini Code",
-"url": "https://www.tikr.com/blog/zscaler-soars-6-palo-alto-up-5-as-fbi-probes-theft-of-googles-gemini-code?ref=yahoofinance&tlnk=yf-261230-xp7r4mpv&.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-30T15:27:45Z",
-"seen": "2026-12-30T15:39:08Z",
-"companies": [
-"Alphabet"
-],
-"kind": "news",
-"cause": "Legal or probe",
-"effect": -1,
-"effects": {
-"Alphabet": -1
-}
 }
 ],
 "ratings": [
@@ -13793,6 +13789,20 @@
 }
 ],
 "shorts": {
+"Epiroc B": {
+"pct": 2.21,
+"date": "2026-12-31",
+"issuer": "Epiroc Aktiebolag",
+"prev": 2.1,
+"changed": "2027-01-02"
+},
+"Electrolux B": {
+"pct": 10.38,
+"date": "2026-12-31",
+"issuer": "Aktiebolaget Electrolux",
+"prev": 10.12,
+"changed": "2027-01-02"
+},
 "Bravida": {
 "pct": 2.41,
 "date": "2026-12-31",
@@ -14022,13 +14032,6 @@
 "prev": 4.13,
 "changed": "2026-12-31"
 },
-"Electrolux B": {
-"pct": 10.12,
-"date": "2026-12-30",
-"issuer": "Aktiebolaget Electrolux",
-"prev": 10.02,
-"changed": "2026-12-31"
-},
 "Camurus": {
 "pct": 3.07,
 "date": "2026-12-30",
@@ -14083,13 +14086,6 @@
 "date": "2026-12-30",
 "issuer": "Tobii AB",
 "prev": 4.13,
-"changed": "2026-12-31"
-},
-"Epiroc B": {
-"pct": 2.1,
-"date": "2026-12-30",
-"issuer": "Epiroc Aktiebolag",
-"prev": 2.0,
 "changed": "2026-12-31"
 },
 "Nivika Fastigheter": {
@@ -15963,6 +15959,22 @@
 }
 },
 "shortChanges": [
+{
+"id": "1ff00ce3722f",
+"name": "Electrolux B",
+"from": 10.12,
+"to": 10.38,
+"date": "2026-12-31",
+"seen": "2027-01-02T08:33:41Z"
+},
+{
+"id": "3239f98f82a8",
+"name": "Epiroc B",
+"from": 2.1,
+"to": 2.21,
+"date": "2026-12-31",
+"seen": "2027-01-02T08:33:41Z"
+},
 {
 "id": "dbf29ff229cf",
 "name": "Axfood",
@@ -18346,22 +18358,6 @@
 "to": 3.66,
 "date": "2026-12-28",
 "seen": "2026-12-30T15:39:08Z"
-},
-{
-"id": "c80237eb0ec8",
-"name": "SBB B",
-"from": 13.29,
-"to": 13.25,
-"date": "2026-12-29",
-"seen": "2026-12-30T15:39:08Z"
-},
-{
-"id": "8dd313630ede",
-"name": "Cantargia",
-"from": 1.85,
-"to": 1.75,
-"date": "2026-12-29",
-"seen": "2026-12-30T15:12:52Z"
 }
 ],
 "analystCounts": {
@@ -18536,6 +18532,6 @@
 "sell": 0
 }
 },
-"fiAt": "2027-01-02T08:12:58Z",
+"fiAt": "2027-01-02T08:33:41Z",
 "checked": "2027-01-02T08:00:00Z"
 }
