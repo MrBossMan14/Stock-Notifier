@@ -1,5 +1,5 @@
 {
-"updated": "2027-01-02T11:18:51Z",
+"updated": "2027-01-02T11:28:34Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -11,9 +11,11 @@
 "gnews-target": "empty https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-upgrade": "empty https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-cover": "empty https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-market": "ok 9 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-market": "ok 10 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
-"yahoo": "ok 20"
+"yahoo": "ok 20",
+"fi-insiders": "ok 50",
+"fi-shorts": "ok 327"
 },
 "news": [
 {
@@ -132,6 +134,20 @@
 "kind": "news",
 "cause": "Share move",
 "effect": -1,
+"effects": {}
+},
+{
+"id": "7229fdbe8279",
+"title": "Bitcoin släpptes på Stockholmsbörsen",
+"url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNTy1HcVlpaWVsYWtjeTBQM1dJTUZGZHZmRjEyd1dLMm1OUmlxUzF3OFU0YVY1cVpUQ0NRZm40TGZ2QTMzUGJNOHhaSmJxWWFoWVh2S2dmUkFYbFFUV1FJR1l4Q1FMWDB0eGxLb3NVQUpteWdTVU1PS2Uya1RDblNIVjlHVmNaTFVwaG03V0JR?oc=5",
+"source": "TV4 Nyheterna",
+"sourceId": "gnews-market",
+"time": "2027-01-02T09:24:00Z",
+"seen": "2027-01-02T11:28:34Z",
+"companies": [],
+"kind": "news",
+"cause": "News",
+"effect": 0,
 "effects": {}
 },
 {
@@ -6994,24 +7010,6 @@
 "effect": 0,
 "effects": {
 "Episurf Medical": 0
-}
-},
-{
-"id": "534d229c1e4b",
-"title": "Trelleborg slutför förvärvet av amerikanska Tri-Mack",
-"url": "https://www.placera.se/telegram/trelleborg-trelleborg-slutfor-forvarvet-av-amerikanska-tri-mack-20261230",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-30T15:37:14Z",
-"seen": "2026-12-30T15:39:08Z",
-"companies": [
-"Trelleborg B"
-],
-"kind": "news",
-"cause": "Deal or takeover",
-"effect": 0,
-"effects": {
-"Trelleborg B": 0
 }
 }
 ],
@@ -18597,6 +18595,6 @@
 "sell": 0
 }
 },
-"fiAt": "2027-01-02T11:13:46Z",
+"fiAt": "2027-01-02T11:28:34Z",
 "checked": "2027-01-02T11:00:00Z"
 }
