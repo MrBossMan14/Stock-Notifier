@@ -1,5 +1,5 @@
 {
-"updated": "2027-01-02T10:30:55Z",
+"updated": "2027-01-02T10:58:52Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -7,17 +7,35 @@
 "realtid": "ok 10 from https://www.realtid.se/feed/",
 "affarsvarlden": "HTTPError: HTTP Error 404: Not Found (https://www.affarsvarlden.se/rss)",
 "borsvarlden": "HTTPError: HTTP Error 404: Not Found (https://borsvarlden.com/feed.xml)",
-"gnews-ratings": "HTTPError: HTTP Error 429: Too Many Requests (https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv)",
+"gnews-ratings": "empty https://news.google.com/rss/search?q=riktkurs+%28h%C3%B6jer+OR+s%C3%A4nker+OR+inleder+OR+upprepar%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-target": "empty https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-upgrade": "HTTPError: HTTP Error 429: Too Many Requests (https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv)",
+"gnews-upgrade": "empty https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-cover": "empty https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-market": "HTTPError: HTTP Error 429: Too Many Requests (https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv)",
+"gnews-market": "ok 10 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
 "yahoo": "ok 20",
 "fi-insiders": "ok 50",
-"fi-shorts": "ok 327"
+"fi-shorts": "ok 326"
 },
 "news": [
+{
+"id": "64905151f418",
+"title": "2 Reasons to Buy Nvidia Stock in the New Year and 1 Reason to Sell",
+"url": "https://www.fool.com/investing/2027/01/02/2-reasons-to-buy-nvidia-stock-in-the-new-year-and-1-reason-to-sell/?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2027-01-02T10:25:02Z",
+"seen": "2027-01-02T10:58:52Z",
+"companies": [
+"Nvidia"
+],
+"kind": "news",
+"cause": "News",
+"effect": 0,
+"effects": {
+"Nvidia": 0
+}
+},
 {
 "id": "a50cfa5c6ef0",
 "title": "Nvidia Stock Investors Just Got Great News From Wall Street (Hint: Analysts Expect the Stock to Soar)",
@@ -5440,17 +5458,11 @@
 "sourceId": "placera-wire",
 "time": "2026-12-30T20:14:48Z",
 "seen": "2026-12-30T20:33:05Z",
-"companies": [
-"Anthropic",
-"Anthropic PBC"
-],
+"companies": [],
 "kind": "news",
 "cause": "News",
 "effect": 0,
-"effects": {
-"Anthropic": 0,
-"Anthropic PBC": 0
-}
+"effects": {}
 },
 {
 "id": "d7a4b9253740",
@@ -5712,47 +5724,11 @@
 "sourceId": "placera-wire",
 "time": "2026-12-30T18:25:35Z",
 "seen": "2026-12-30T18:40:50Z",
-"companies": [
-"Meta Platforms",
-"Broadcom",
-"CrowdStrike Holdings",
-"Microsoft",
-"Anthropic",
-"Chevron",
-"Delta Air Lines",
-"Nvidia",
-"Alphabet Pref A",
-"Alphabet",
-"AMD",
-"Anthropic PBC",
-"Chevron Corp.",
-"Amazon",
-"Apple",
-"SpaceX",
-"Alphabet Pref B"
-],
+"companies": [],
 "kind": "news",
 "cause": "News",
 "effect": 0,
-"effects": {
-"Meta Platforms": 0,
-"Broadcom": 0,
-"CrowdStrike Holdings": 0,
-"Microsoft": 0,
-"Anthropic": 0,
-"Chevron": 0,
-"Delta Air Lines": 0,
-"Nvidia": 0,
-"Alphabet Pref A": 0,
-"Alphabet": 0,
-"AMD": 0,
-"Anthropic PBC": 0,
-"Chevron Corp.": 0,
-"Amazon": 0,
-"Apple": 0,
-"SpaceX": 0,
-"Alphabet Pref B": 0
-}
+"effects": {}
 },
 {
 "id": "b1153e7afc90",
@@ -5866,19 +5842,11 @@
 "sourceId": "placera-wire",
 "time": "2026-12-30T18:01:40Z",
 "seen": "2026-12-30T18:35:39Z",
-"companies": [
-"SpaceX",
-"Anthropic",
-"Anthropic PBC"
-],
+"companies": [],
 "kind": "news",
 "cause": "News",
 "effect": 0,
-"effects": {
-"SpaceX": 0,
-"Anthropic": 0,
-"Anthropic PBC": 0
-}
+"effects": {}
 },
 {
 "id": "50f32cab4911",
@@ -6586,15 +6554,11 @@
 "sourceId": "placera-wire",
 "time": "2026-12-30T16:17:24Z",
 "seen": "2026-12-30T16:36:20Z",
-"companies": [
-"Annexin Pharmaceuticals"
-],
+"companies": [],
 "kind": "news",
 "cause": "Quarterly report",
 "effect": 0,
-"effects": {
-"Annexin Pharmaceuticals": 0
-}
+"effects": {}
 },
 {
 "id": "5c58ef19b4be",
@@ -6761,15 +6725,13 @@
 "time": "2026-12-30T15:55:35Z",
 "seen": "2026-12-30T15:59:06Z",
 "companies": [
-"Meta",
-"Meta Platforms"
+"Meta"
 ],
 "kind": "news",
 "cause": "News",
 "effect": 0,
 "effects": {
-"Meta": 0,
-"Meta Platforms": 0
+"Meta": 0
 }
 },
 {
@@ -6892,19 +6854,11 @@
 "sourceId": "placera-wire",
 "time": "2026-12-30T15:41:24Z",
 "seen": "2026-12-30T15:44:12Z",
-"companies": [
-"SpaceX",
-"Anthropic",
-"Anthropic PBC"
-],
+"companies": [],
 "kind": "news",
 "cause": "News",
 "effect": 0,
-"effects": {
-"SpaceX": 0,
-"Anthropic": 0,
-"Anthropic PBC": 0
-}
+"effects": {}
 },
 {
 "id": "a98ba40b76b9",
@@ -6970,15 +6924,11 @@
 "sourceId": "placera-wire",
 "time": "2026-12-30T15:36:16Z",
 "seen": "2026-12-30T15:53:53Z",
-"companies": [
-"Kering"
-],
+"companies": [],
 "kind": "news",
 "cause": "Management change",
 "effect": 0,
-"effects": {
-"Kering": 0
-}
+"effects": {}
 },
 {
 "id": "068b9c933a1c",
@@ -6988,33 +6938,11 @@
 "sourceId": "placera-wire",
 "time": "2026-12-30T15:35:53Z",
 "seen": "2026-12-30T15:39:08Z",
-"companies": [
-"Kering"
-],
+"companies": [],
 "kind": "news",
 "cause": "Management change",
 "effect": 0,
-"effects": {
-"Kering": 0
-}
-},
-{
-"id": "09d8928964f0",
-"title": "Dan Ives Sees ‘Black Cloud’ Over Nvidia Stock Ahead of CES 2027. Here’s Why",
-"url": "https://finance.yahoo.com/markets/stocks/articles/dan-ives-sees-black-cloud-153448852.html?.tsrc=rss",
-"source": "Yahoo Finance",
-"sourceId": "yahoo",
-"time": "2026-12-30T15:34:48Z",
-"seen": "2026-12-30T15:53:53Z",
-"companies": [
-"Nvidia"
-],
-"kind": "news",
-"cause": "News",
-"effect": 0,
-"effects": {
-"Nvidia": 0
-}
+"effects": {}
 }
 ],
 "ratings": [
@@ -13851,6 +13779,20 @@
 }
 ],
 "shorts": {
+"Swedbank A": {
+"pct": 1.49,
+"date": "2026-12-22",
+"issuer": "Swedbank AB",
+"prev": 1.59,
+"changed": "2027-01-02"
+},
+"Securitas B": {
+"pct": 5.29,
+"date": "2026-12-31",
+"issuer": "Securitas AB",
+"prev": 5.39,
+"changed": "2027-01-02"
+},
 "Raysearch Laboratories": {
 "pct": 6.97,
 "date": "2026-12-31",
@@ -13858,18 +13800,11 @@
 "prev": 6.84,
 "changed": "2027-01-02"
 },
-"Embracer B": {
-"pct": 6.79,
-"date": "2026-12-22",
-"issuer": "Embracer Group AB",
-"prev": 6.98,
-"changed": "2027-01-02"
-},
-"Epiroc B": {
-"pct": 2.01,
-"date": "2026-12-31",
-"issuer": "Epiroc Aktiebolag",
-"prev": 2.21,
+"Nibe Industrier": {
+"pct": 6.37,
+"date": "2026-12-30",
+"issuer": "NIBE Industrier AB",
+"prev": 6.56,
 "changed": "2027-01-02"
 },
 "Boliden": {
@@ -13879,13 +13814,6 @@
 "prev": 5.02,
 "changed": "2027-01-02"
 },
-"Beijer Ref B": {
-"pct": 7.4,
-"date": "2026-12-23",
-"issuer": "Beijer Ref AB (publ)",
-"prev": 7.58,
-"changed": "2027-01-02"
-},
 "Yubico": {
 "pct": 2.48,
 "date": "2026-12-31",
@@ -13893,23 +13821,11 @@
 "prev": 2.38,
 "changed": "2027-01-02"
 },
-"Sweco B": {
-"pct": 0.1,
-"date": "2026-12-31",
-"issuer": "SWECO AB (publ)"
-},
 "SCA B": {
 "pct": 8.9,
 "date": "2026-12-31",
 "issuer": "Svenska Cellulosa Aktiebolaget SCA",
 "prev": 8.65,
-"changed": "2027-01-02"
-},
-"Securitas B": {
-"pct": 5.39,
-"date": "2026-12-31",
-"issuer": "Securitas AB",
-"prev": 5.24,
 "changed": "2027-01-02"
 },
 "Scandic Hotels": {
@@ -13919,11 +13835,60 @@
 "prev": 2.62,
 "changed": "2027-01-02"
 },
+"Plejd": {
+"pct": 2.68,
+"date": "2026-12-31",
+"issuer": "Plejd AB",
+"prev": 2.55,
+"changed": "2027-01-02"
+},
+"Mycronic": {
+"pct": 0.94,
+"date": "2026-12-31",
+"issuer": "Mycronic AB (publ)",
+"prev": 0.84,
+"changed": "2027-01-02"
+},
+"Modern Times Mtg": {
+"pct": 3.57,
+"date": "2026-12-31",
+"issuer": "Modern Times Group MTG AB",
+"prev": 3.48,
+"changed": "2027-01-02"
+},
+"Lagercrantz B": {
+"pct": 1.45,
+"date": "2026-12-31",
+"issuer": "Lagercrantz Group Aktiebolag",
+"prev": 1.4,
+"changed": "2027-01-02"
+},
+"Jm": {
+"pct": 12.08,
+"date": "2026-12-31",
+"issuer": "JM AB",
+"prev": 11.97,
+"changed": "2027-01-02"
+},
 "Balder B": {
 "pct": 3.77,
 "date": "2026-12-31",
 "issuer": "Fastighets AB Balder",
 "prev": 3.67,
+"changed": "2027-01-02"
+},
+"Essity B": {
+"pct": 4.46,
+"date": "2026-12-31",
+"issuer": "Essity Aktiebolag (publ)",
+"prev": 4.34,
+"changed": "2027-01-02"
+},
+"Epiroc B": {
+"pct": 2.21,
+"date": "2026-12-31",
+"issuer": "Epiroc Aktiebolag",
+"prev": 2.01,
 "changed": "2027-01-02"
 },
 "Electrolux B": {
@@ -13966,13 +13931,6 @@
 "date": "2026-12-30",
 "issuer": "BioInvent International Aktiebolag",
 "prev": 2.26,
-"changed": "2027-01-02"
-},
-"Essity B": {
-"pct": 4.34,
-"date": "2026-12-31",
-"issuer": "Essity Aktiebolag (publ)",
-"prev": 4.46,
 "changed": "2027-01-02"
 },
 "Vicore Pharma": {
@@ -14091,13 +14049,6 @@
 "issuer": "INVISIO AB",
 "prev": 6.43,
 "changed": "2026-12-31"
-},
-"Jm": {
-"pct": 11.97,
-"date": "2026-12-30",
-"issuer": "JM AB",
-"prev": 12.08,
-"changed": "2027-01-02"
 },
 "Hacksaw": {
 "pct": 7.07,
@@ -14291,13 +14242,6 @@
 "date": "2026-12-29",
 "issuer": "Betsson AB",
 "prev": 2.49,
-"changed": "2026-12-31"
-},
-"Nibe Industrier": {
-"pct": 6.56,
-"date": "2026-12-30",
-"issuer": "NIBE Industrier AB",
-"prev": 6.58,
 "changed": "2026-12-31"
 },
 "Note": {
@@ -14636,6 +14580,13 @@
 "prev": 3.02,
 "changed": "2026-12-30"
 },
+"Beijer Ref B": {
+"pct": 7.58,
+"date": "2026-12-23",
+"issuer": "Beijer Ref AB (publ)",
+"prev": 7.4,
+"changed": "2027-01-02"
+},
 "Arjo B": {
 "pct": 0.58,
 "date": "2026-12-29",
@@ -14706,20 +14657,6 @@
 "prev": 13.41,
 "changed": "2026-12-29"
 },
-"Modern Times Mtg": {
-"pct": 3.48,
-"date": "2026-12-28",
-"issuer": "Modern Times Group MTG AB",
-"prev": 3.57,
-"changed": "2027-01-02"
-},
-"Lagercrantz B": {
-"pct": 1.4,
-"date": "2026-12-08",
-"issuer": "Lagercrantz Group Aktiebolag",
-"prev": 1.45,
-"changed": "2027-01-02"
-},
 "Itab": {
 "pct": 0.88,
 "date": "2026-12-28",
@@ -14761,13 +14698,6 @@
 "issuer": "Cynca Nordic AB (publ)",
 "prev": 2.6,
 "changed": "2026-12-29"
-},
-"Plejd": {
-"pct": 2.55,
-"date": "2026-12-28",
-"issuer": "Plejd AB",
-"prev": 2.68,
-"changed": "2027-01-02"
 },
 "Vnv Global": {
 "pct": 0.49,
@@ -14959,6 +14889,13 @@
 "prev": 0.14,
 "changed": "2026-12-29"
 },
+"Embracer B": {
+"pct": 6.98,
+"date": "2026-12-22",
+"issuer": "Embracer Group AB",
+"prev": 6.79,
+"changed": "2027-01-02"
+},
 "Catella": {
 "pct": 0.89,
 "date": "2026-12-22",
@@ -14981,13 +14918,6 @@
 "date": "2026-12-22",
 "issuer": "Fagerhult Group AB",
 "prev": 0.3,
-"changed": "2026-12-29"
-},
-"Swedbank A": {
-"pct": 1.59,
-"date": "2026-12-22",
-"issuer": "Swedbank AB",
-"prev": 0.99,
 "changed": "2026-12-29"
 },
 "Sinch": {
@@ -15421,13 +15351,6 @@
 "pct": 0.99,
 "date": "2026-12-08",
 "issuer": "VBG GROUP AB (publ)"
-},
-"Mycronic": {
-"pct": 0.84,
-"date": "2026-12-08",
-"issuer": "Mycronic AB (publ)",
-"prev": 0.94,
-"changed": "2027-01-02"
 },
 "Ossdsign": {
 "pct": 0.69,
@@ -16026,6 +15949,102 @@
 }
 },
 "shortChanges": [
+{
+"id": "094cd24a43ab",
+"name": "Embracer B",
+"from": 6.79,
+"to": 6.98,
+"date": "2026-12-22",
+"seen": "2027-01-02T10:58:52Z"
+},
+{
+"id": "6381b4bfc59c",
+"name": "Beijer Ref B",
+"from": 7.4,
+"to": 7.58,
+"date": "2026-12-23",
+"seen": "2027-01-02T10:58:52Z"
+},
+{
+"id": "3239f98f82a8",
+"name": "Epiroc B",
+"from": 2.01,
+"to": 2.21,
+"date": "2026-12-31",
+"seen": "2027-01-02T10:58:52Z"
+},
+{
+"id": "2db67a9c23bc",
+"name": "Essity B",
+"from": 4.34,
+"to": 4.46,
+"date": "2026-12-31",
+"seen": "2027-01-02T10:58:52Z"
+},
+{
+"id": "a7aa6368e4f8",
+"name": "Jm",
+"from": 11.97,
+"to": 12.08,
+"date": "2026-12-31",
+"seen": "2027-01-02T10:58:52Z"
+},
+{
+"id": "1346274742c4",
+"name": "Lagercrantz B",
+"from": 1.4,
+"to": 1.45,
+"date": "2026-12-31",
+"seen": "2027-01-02T10:58:52Z"
+},
+{
+"id": "9021208984c3",
+"name": "Modern Times Mtg",
+"from": 3.48,
+"to": 3.57,
+"date": "2026-12-31",
+"seen": "2027-01-02T10:58:52Z"
+},
+{
+"id": "c6c0470cae2f",
+"name": "Mycronic",
+"from": 0.84,
+"to": 0.94,
+"date": "2026-12-31",
+"seen": "2027-01-02T10:58:52Z"
+},
+{
+"id": "3de360673f4a",
+"name": "Plejd",
+"from": 2.55,
+"to": 2.68,
+"date": "2026-12-31",
+"seen": "2027-01-02T10:58:52Z"
+},
+{
+"id": "0e9d9efe6917",
+"name": "Nibe Industrier",
+"from": 6.56,
+"to": 6.37,
+"date": "2026-12-30",
+"seen": "2027-01-02T10:58:52Z"
+},
+{
+"id": "f3c93b37b586",
+"name": "Securitas B",
+"from": 5.39,
+"to": 5.29,
+"date": "2026-12-31",
+"seen": "2027-01-02T10:58:52Z"
+},
+{
+"id": "0894cd927abd",
+"name": "Swedbank A",
+"from": 1.59,
+"to": 1.49,
+"date": "2026-12-22",
+"seen": "2027-01-02T10:58:52Z"
+},
 {
 "id": "aabc7c8d95bb",
 "name": "Mycronic",
@@ -18329,102 +18348,6 @@
 "to": 7.42,
 "date": "2026-12-29",
 "seen": "2026-12-30T15:53:53Z"
-},
-{
-"id": "58ea19a27853",
-"name": "Castellum",
-"from": 7.29,
-"to": 7.22,
-"date": "2026-12-29",
-"seen": "2026-12-30T15:53:53Z"
-},
-{
-"id": "0c594df30490",
-"name": "Wihlborgs Fastigheter",
-"from": 3.01,
-"to": 3.07,
-"date": "2026-12-29",
-"seen": "2026-12-30T15:53:53Z"
-},
-{
-"id": "fd3300b09910",
-"name": "Raysearch Laboratories",
-"from": 6.76,
-"to": 6.84,
-"date": "2026-12-29",
-"seen": "2026-12-30T15:53:53Z"
-},
-{
-"id": "41b4d372c277",
-"name": "Intrum",
-"from": 10.84,
-"to": 10.93,
-"date": "2026-12-29",
-"seen": "2026-12-30T15:53:53Z"
-},
-{
-"id": "4975923127ce",
-"name": "BioArctic B",
-"from": 1.58,
-"to": 1.48,
-"date": "2026-12-28",
-"seen": "2026-12-30T15:53:53Z"
-},
-{
-"id": "789fab93291b",
-"name": "Cibus Real Estate",
-"from": 12.51,
-"to": 12.62,
-"date": "2026-12-29",
-"seen": "2026-12-30T15:53:53Z"
-},
-{
-"id": "758bcf5eb4a1",
-"name": "Studsvik",
-"from": 3.01,
-"to": 2.83,
-"date": "2026-12-28",
-"seen": "2026-12-30T15:53:53Z"
-},
-{
-"id": "ad6c3cebfda1",
-"name": "Systemair",
-"from": 0.1,
-"to": 0.3,
-"date": "2026-12-29",
-"seen": "2026-12-30T15:53:53Z"
-},
-{
-"id": "173f063de570",
-"name": "Grangex",
-"from": 2.41,
-"to": 2.31,
-"date": "2026-12-29",
-"seen": "2026-12-30T15:53:53Z"
-},
-{
-"id": "7a4e0466349d",
-"name": "Husqvarna B",
-"from": 4.71,
-"to": 4.84,
-"date": "2026-12-29",
-"seen": "2026-12-30T15:53:53Z"
-},
-{
-"id": "d705f334d86a",
-"name": "Hansa Biopharma",
-"from": 4.9,
-"to": 4.79,
-"date": "2026-12-28",
-"seen": "2026-12-30T15:53:53Z"
-},
-{
-"id": "07b410a037ea",
-"name": "Skanska B",
-"from": 2.05,
-"to": 2.15,
-"date": "2026-12-29",
-"seen": "2026-12-30T15:53:53Z"
 }
 ],
 "analystCounts": {
@@ -18599,6 +18522,6 @@
 "sell": 0
 }
 },
-"fiAt": "2027-01-02T10:30:55Z",
+"fiAt": "2027-01-02T10:58:52Z",
 "checked": "2027-01-02T10:00:00Z"
 }
