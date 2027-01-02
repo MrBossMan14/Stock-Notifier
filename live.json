@@ -1,5 +1,5 @@
 {
-"updated": "2027-01-02T09:52:44Z",
+"updated": "2027-01-02T09:57:37Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -13,7 +13,9 @@
 "gnews-cover": "empty https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-market": "ok 10 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
-"yahoo": "ok 20"
+"yahoo": "ok 20",
+"fi-insiders": "ok 50",
+"fi-shorts": "ok 326"
 },
 "news": [
 {
@@ -5388,11 +5390,17 @@
 "sourceId": "placera-wire",
 "time": "2026-12-30T20:14:48Z",
 "seen": "2026-12-30T20:33:05Z",
-"companies": [],
+"companies": [
+"Anthropic",
+"Anthropic PBC"
+],
 "kind": "news",
 "cause": "News",
 "effect": 0,
-"effects": {}
+"effects": {
+"Anthropic": 0,
+"Anthropic PBC": 0
+}
 },
 {
 "id": "d7a4b9253740",
@@ -5654,11 +5662,47 @@
 "sourceId": "placera-wire",
 "time": "2026-12-30T18:25:35Z",
 "seen": "2026-12-30T18:40:50Z",
-"companies": [],
+"companies": [
+"Meta Platforms",
+"Broadcom",
+"CrowdStrike Holdings",
+"Microsoft",
+"Anthropic",
+"Chevron",
+"Delta Air Lines",
+"Nvidia",
+"Alphabet Pref A",
+"Alphabet",
+"AMD",
+"Anthropic PBC",
+"Chevron Corp.",
+"Amazon",
+"Apple",
+"SpaceX",
+"Alphabet Pref B"
+],
 "kind": "news",
 "cause": "News",
 "effect": 0,
-"effects": {}
+"effects": {
+"Meta Platforms": 0,
+"Broadcom": 0,
+"CrowdStrike Holdings": 0,
+"Microsoft": 0,
+"Anthropic": 0,
+"Chevron": 0,
+"Delta Air Lines": 0,
+"Nvidia": 0,
+"Alphabet Pref A": 0,
+"Alphabet": 0,
+"AMD": 0,
+"Anthropic PBC": 0,
+"Chevron Corp.": 0,
+"Amazon": 0,
+"Apple": 0,
+"SpaceX": 0,
+"Alphabet Pref B": 0
+}
 },
 {
 "id": "b1153e7afc90",
@@ -5772,11 +5816,19 @@
 "sourceId": "placera-wire",
 "time": "2026-12-30T18:01:40Z",
 "seen": "2026-12-30T18:35:39Z",
-"companies": [],
+"companies": [
+"SpaceX",
+"Anthropic",
+"Anthropic PBC"
+],
 "kind": "news",
 "cause": "News",
 "effect": 0,
-"effects": {}
+"effects": {
+"SpaceX": 0,
+"Anthropic": 0,
+"Anthropic PBC": 0
+}
 },
 {
 "id": "50f32cab4911",
@@ -6484,11 +6536,15 @@
 "sourceId": "placera-wire",
 "time": "2026-12-30T16:17:24Z",
 "seen": "2026-12-30T16:36:20Z",
-"companies": [],
+"companies": [
+"Annexin Pharmaceuticals"
+],
 "kind": "news",
 "cause": "Quarterly report",
 "effect": 0,
-"effects": {}
+"effects": {
+"Annexin Pharmaceuticals": 0
+}
 },
 {
 "id": "5c58ef19b4be",
@@ -6655,13 +6711,15 @@
 "time": "2026-12-30T15:55:35Z",
 "seen": "2026-12-30T15:59:06Z",
 "companies": [
-"Meta"
+"Meta",
+"Meta Platforms"
 ],
 "kind": "news",
 "cause": "News",
 "effect": 0,
 "effects": {
-"Meta": 0
+"Meta": 0,
+"Meta Platforms": 0
 }
 },
 {
@@ -6784,11 +6842,19 @@
 "sourceId": "placera-wire",
 "time": "2026-12-30T15:41:24Z",
 "seen": "2026-12-30T15:44:12Z",
-"companies": [],
+"companies": [
+"SpaceX",
+"Anthropic",
+"Anthropic PBC"
+],
 "kind": "news",
 "cause": "News",
 "effect": 0,
-"effects": {}
+"effects": {
+"SpaceX": 0,
+"Anthropic": 0,
+"Anthropic PBC": 0
+}
 },
 {
 "id": "a98ba40b76b9",
@@ -6854,11 +6920,15 @@
 "sourceId": "placera-wire",
 "time": "2026-12-30T15:36:16Z",
 "seen": "2026-12-30T15:53:53Z",
-"companies": [],
+"companies": [
+"Kering"
+],
 "kind": "news",
 "cause": "Management change",
 "effect": 0,
-"effects": {}
+"effects": {
+"Kering": 0
+}
 },
 {
 "id": "068b9c933a1c",
@@ -6868,11 +6938,15 @@
 "sourceId": "placera-wire",
 "time": "2026-12-30T15:35:53Z",
 "seen": "2026-12-30T15:39:08Z",
-"companies": [],
+"companies": [
+"Kering"
+],
 "kind": "news",
 "cause": "Management change",
 "effect": 0,
-"effects": {}
+"effects": {
+"Kering": 0
+}
 },
 {
 "id": "09d8928964f0",
@@ -13773,6 +13847,20 @@
 }
 ],
 "shorts": {
+"Boliden": {
+"pct": 4.81,
+"date": "2026-12-31",
+"issuer": "Boliden AB",
+"prev": 5.02,
+"changed": "2027-01-02"
+},
+"Beijer Ref B": {
+"pct": 7.4,
+"date": "2026-12-23",
+"issuer": "Beijer Ref AB (publ)",
+"prev": 7.58,
+"changed": "2027-01-02"
+},
 "Yubico": {
 "pct": 2.48,
 "date": "2026-12-31",
@@ -13869,13 +13957,6 @@
 "date": "2026-12-31",
 "issuer": "Bravida Holding AB",
 "prev": 2.4,
-"changed": "2027-01-02"
-},
-"Boliden": {
-"pct": 5.02,
-"date": "2026-12-31",
-"issuer": "Boliden AB",
-"prev": 4.91,
 "changed": "2027-01-02"
 },
 "Axfood": {
@@ -14565,13 +14646,6 @@
 "date": "2026-12-29",
 "issuer": "RVRC Group AB",
 "prev": 3.02,
-"changed": "2026-12-30"
-},
-"Beijer Ref B": {
-"pct": 7.58,
-"date": "2026-12-23",
-"issuer": "Beijer Ref AB (publ)",
-"prev": 7.76,
 "changed": "2026-12-30"
 },
 "Arjo B": {
@@ -15943,6 +16017,22 @@
 }
 },
 "shortChanges": [
+{
+"id": "c8cafd6f0b2c",
+"name": "Beijer Ref B",
+"from": 7.58,
+"to": 7.4,
+"date": "2026-12-23",
+"seen": "2027-01-02T09:57:37Z"
+},
+{
+"id": "ad31e2117999",
+"name": "Boliden",
+"from": 5.02,
+"to": 4.81,
+"date": "2026-12-31",
+"seen": "2027-01-02T09:57:37Z"
+},
 {
 "id": "2db67a9c23bc",
 "name": "Essity B",
@@ -18326,22 +18416,6 @@
 "to": 1.58,
 "date": "2026-12-28",
 "seen": "2026-12-30T15:39:08Z"
-},
-{
-"id": "0c5d518e168f",
-"name": "International Petroleum Corporation",
-"from": 1.29,
-"to": 1.27,
-"date": "2026-12-28",
-"seen": "2026-12-30T15:39:08Z"
-},
-{
-"id": "81afef3cbf89",
-"name": "Bioinvent International",
-"from": 2.83,
-"to": 3.28,
-"date": "2026-12-28",
-"seen": "2026-12-30T15:39:08Z"
 }
 ],
 "analystCounts": {
@@ -18516,6 +18590,6 @@
 "sell": 0
 }
 },
-"fiAt": "2027-01-02T09:42:47Z",
+"fiAt": "2027-01-02T09:57:37Z",
 "checked": "2027-01-02T09:00:00Z"
 }
