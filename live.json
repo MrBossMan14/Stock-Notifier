@@ -1,5 +1,5 @@
 {
-"updated": "2027-01-02T11:28:34Z",
+"updated": "2027-01-02T11:39:09Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -11,13 +11,29 @@
 "gnews-target": "empty https://news.google.com/rss/search?q=%22riktkursen+f%C3%B6r%22+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-upgrade": "empty https://news.google.com/rss/search?q=%28%22h%C3%B6jer%22+OR+%22s%C3%A4nker%22%29+%28%22till+k%C3%B6p%22+OR+%22till+s%C3%A4lj%22+OR+%22till+beh%C3%A5ll%22+OR+%22till+neutral%22%29+when%3A2d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-cover": "empty https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
-"gnews-market": "ok 10 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
+"gnews-market": "ok 9 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
-"yahoo": "ok 20",
-"fi-insiders": "ok 50",
-"fi-shorts": "ok 327"
+"yahoo": "ok 20"
 },
 "news": [
+{
+"id": "0048165fc75f",
+"title": "65% of Berkshire Hathaway's Stock Portfolio Sits in 5 Companies, and 2 of Them Beat the S&P 500 in 2026. Which One Is the Best Buy Now?",
+"url": "https://www.fool.com/investing/2027/01/02/65-of-berkshire-hathaways-stock-portfolio-sits-in-5-companies-and-2-of-them-beat-the-sp-500-in-2026-which-one-is-the-best-buy-now/?.tsrc=rss",
+"source": "Yahoo Finance",
+"sourceId": "yahoo",
+"time": "2027-01-02T11:30:02Z",
+"seen": "2027-01-02T11:39:09Z",
+"companies": [
+"Berkshire Hathaway B"
+],
+"kind": "news",
+"cause": "News",
+"effect": 1,
+"effects": {
+"Berkshire Hathaway B": 1
+}
+},
 {
 "id": "bc157b322bb8",
 "title": "Prediction: This Is When Amazon Stock Will Hit $500 a Share",
@@ -6992,24 +7008,6 @@
 "effects": {
 "Sandvik": -1,
 "Swedbank A": -1
-}
-},
-{
-"id": "4487479b765d",
-"title": "Episurfs fastighetsförvärv på drygt 600 miljoner kronor riskerar att utebli – Fastighetsnytt",
-"url": "https://www.placera.se/telegram/episurf-medical-episurfs-fastighetsforvarv-pa-drygt-600-miljoner-kronor-riskerar-att-utebli-fastighetsnytt-20261230",
-"source": "Placera (Finwire)",
-"sourceId": "placera-wire",
-"time": "2026-12-30T15:37:25Z",
-"seen": "2026-12-30T15:39:08Z",
-"companies": [
-"Episurf Medical"
-],
-"kind": "news",
-"cause": "Deal or takeover",
-"effect": 0,
-"effects": {
-"Episurf Medical": 0
 }
 }
 ],
