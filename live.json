@@ -1,5 +1,5 @@
 {
-"updated": "2027-01-02T09:37:55Z",
+"updated": "2027-01-02T09:42:47Z",
 "about": "Headlines from public news feeds, checked every 5 minutes. Analyst ratings are the banks' opinions, not advice from Stock Notifier.",
 "sources": {
 "placera-telegram": "HTTPError: HTTP Error 404: Not Found (https://www.placera.se/rss/telegram.xml)",
@@ -13,7 +13,9 @@
 "gnews-cover": "empty https://news.google.com/rss/search?q=%22inleder+bevakning%22+when%3A3d&hl=sv&gl=SE&ceid=SE%3Asv",
 "gnews-market": "ok 10 from https://news.google.com/rss/search?q=Stockholmsb%C3%B6rsen+OR+OMXS30+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
 "placera-wire": "ok 50 from page",
-"yahoo": "ok 20"
+"yahoo": "ok 20",
+"fi-insiders": "ok 50",
+"fi-shorts": "ok 326"
 },
 "news": [
 {
@@ -13769,6 +13771,13 @@
 }
 ],
 "shorts": {
+"Yubico": {
+"pct": 2.48,
+"date": "2026-12-31",
+"issuer": "Yubico AB",
+"prev": 2.38,
+"changed": "2027-01-02"
+},
 "Securitas B": {
 "pct": 5.39,
 "date": "2026-12-31",
@@ -13781,6 +13790,13 @@
 "date": "2026-12-31",
 "issuer": "Scandic Hotels Group AB",
 "prev": 2.62,
+"changed": "2027-01-02"
+},
+"Raysearch Laboratories": {
+"pct": 7.07,
+"date": "2026-12-31",
+"issuer": "RaySearch Laboratories AB (publ)",
+"prev": 6.84,
 "changed": "2027-01-02"
 },
 "Plejd": {
@@ -13797,11 +13813,39 @@
 "prev": 0.84,
 "changed": "2027-01-02"
 },
+"Modern Times Mtg": {
+"pct": 3.57,
+"date": "2026-12-31",
+"issuer": "Modern Times Group MTG AB",
+"prev": 3.48,
+"changed": "2027-01-02"
+},
+"Lagercrantz B": {
+"pct": 1.45,
+"date": "2026-12-31",
+"issuer": "Lagercrantz Group Aktiebolag",
+"prev": 1.4,
+"changed": "2027-01-02"
+},
+"Jm": {
+"pct": 12.08,
+"date": "2026-12-31",
+"issuer": "JM AB",
+"prev": 11.97,
+"changed": "2027-01-02"
+},
 "Balder B": {
 "pct": 3.77,
 "date": "2026-12-31",
 "issuer": "Fastighets AB Balder",
 "prev": 3.66,
+"changed": "2027-01-02"
+},
+"Essity B": {
+"pct": 4.46,
+"date": "2026-12-31",
+"issuer": "Essity Aktiebolag (publ)",
+"prev": 4.34,
 "changed": "2027-01-02"
 },
 "Epiroc B": {
@@ -13858,13 +13902,6 @@
 "date": "2026-12-30",
 "issuer": "BioInvent International Aktiebolag",
 "prev": 2.26,
-"changed": "2027-01-02"
-},
-"Essity B": {
-"pct": 4.34,
-"date": "2026-12-31",
-"issuer": "Essity Aktiebolag (publ)",
-"prev": 4.46,
 "changed": "2027-01-02"
 },
 "Vicore Pharma": {
@@ -13990,13 +14027,6 @@
 "issuer": "INVISIO AB",
 "prev": 6.43,
 "changed": "2026-12-31"
-},
-"Jm": {
-"pct": 11.97,
-"date": "2026-12-30",
-"issuer": "JM AB",
-"prev": 12.08,
-"changed": "2027-01-02"
 },
 "Hacksaw": {
 "pct": 7.07,
@@ -14332,13 +14362,6 @@
 "prev": 0.76,
 "changed": "2026-12-30"
 },
-"Yubico": {
-"pct": 2.38,
-"date": "2026-12-29",
-"issuer": "Yubico AB",
-"prev": 2.39,
-"changed": "2026-12-30"
-},
 "Grangex": {
 "pct": 2.31,
 "date": "2026-12-29",
@@ -14379,13 +14402,6 @@
 "date": "2026-12-28",
 "issuer": "BioArctic AB",
 "prev": 1.58,
-"changed": "2026-12-30"
-},
-"Raysearch Laboratories": {
-"pct": 6.84,
-"date": "2026-12-29",
-"issuer": "RaySearch Laboratories AB (publ)",
-"prev": 6.76,
 "changed": "2026-12-30"
 },
 "Wihlborgs Fastigheter": {
@@ -14625,20 +14641,6 @@
 "issuer": "Hemnet Group AB (publ)",
 "prev": 13.41,
 "changed": "2026-12-29"
-},
-"Modern Times Mtg": {
-"pct": 3.48,
-"date": "2026-12-28",
-"issuer": "Modern Times Group MTG AB",
-"prev": 3.57,
-"changed": "2027-01-02"
-},
-"Lagercrantz B": {
-"pct": 1.4,
-"date": "2026-12-08",
-"issuer": "Lagercrantz Group Aktiebolag",
-"prev": 1.45,
-"changed": "2027-01-02"
 },
 "Itab": {
 "pct": 0.88,
@@ -15939,6 +15941,54 @@
 }
 },
 "shortChanges": [
+{
+"id": "2db67a9c23bc",
+"name": "Essity B",
+"from": 4.34,
+"to": 4.46,
+"date": "2026-12-31",
+"seen": "2027-01-02T09:42:47Z"
+},
+{
+"id": "a7aa6368e4f8",
+"name": "Jm",
+"from": 11.97,
+"to": 12.08,
+"date": "2026-12-31",
+"seen": "2027-01-02T09:42:47Z"
+},
+{
+"id": "1346274742c4",
+"name": "Lagercrantz B",
+"from": 1.4,
+"to": 1.45,
+"date": "2026-12-31",
+"seen": "2027-01-02T09:42:47Z"
+},
+{
+"id": "9021208984c3",
+"name": "Modern Times Mtg",
+"from": 3.48,
+"to": 3.57,
+"date": "2026-12-31",
+"seen": "2027-01-02T09:42:47Z"
+},
+{
+"id": "1a87bf0852d5",
+"name": "Raysearch Laboratories",
+"from": 6.84,
+"to": 7.07,
+"date": "2026-12-31",
+"seen": "2027-01-02T09:42:47Z"
+},
+{
+"id": "14d64af1dde0",
+"name": "Yubico",
+"from": 2.38,
+"to": 2.48,
+"date": "2026-12-31",
+"seen": "2027-01-02T09:42:47Z"
+},
 {
 "id": "ea19922dac70",
 "name": "Lagercrantz B",
@@ -18290,54 +18340,6 @@
 "to": 3.28,
 "date": "2026-12-28",
 "seen": "2026-12-30T15:39:08Z"
-},
-{
-"id": "f604915e56f3",
-"name": "H&M B",
-"from": 4.66,
-"to": 4.55,
-"date": "2026-12-29",
-"seen": "2026-12-30T15:39:08Z"
-},
-{
-"id": "996a70241811",
-"name": "AAK",
-"from": 7.42,
-"to": 7.52,
-"date": "2026-12-29",
-"seen": "2026-12-30T15:39:08Z"
-},
-{
-"id": "c754383022a2",
-"name": "Jm",
-"from": 11.9,
-"to": 11.93,
-"date": "2026-12-28",
-"seen": "2026-12-30T15:39:08Z"
-},
-{
-"id": "14eba965731c",
-"name": "Altra Fastigheter",
-"from": 2.55,
-"to": 2.45,
-"date": "2026-12-29",
-"seen": "2026-12-30T15:39:08Z"
-},
-{
-"id": "1e19a915b31b",
-"name": "Intrum",
-"from": 10.93,
-"to": 10.84,
-"date": "2026-12-29",
-"seen": "2026-12-30T15:39:08Z"
-},
-{
-"id": "a53344ed623f",
-"name": "Castellum",
-"from": 7.22,
-"to": 7.29,
-"date": "2026-12-29",
-"seen": "2026-12-30T15:39:08Z"
 }
 ],
 "analystCounts": {
@@ -18512,6 +18514,6 @@
 "sell": 0
 }
 },
-"fiAt": "2027-01-02T09:27:56Z",
+"fiAt": "2027-01-02T09:42:47Z",
 "checked": "2027-01-02T09:00:00Z"
 }
